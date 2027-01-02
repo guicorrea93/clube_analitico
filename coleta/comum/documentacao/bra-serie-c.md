@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 39, de 1981 a 2026.
-- **Jogos:** 8703; **gols:** 21226; **gols com autor:** 6215 (29%); **cartões:** 0.
+- **Jogos:** 8703; **gols:** 21226; **gols com autor:** 6271 (30%); **cartões:** 0.
 - **Clubes:** 379; **artilheiros:** 34 temporadas com artilheiro (46 linhas, com empates).
 - **Classificação final:** 39 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1963 linhas.
@@ -35,7 +35,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 1857 | 100% | 64% | 28% | 0% | 0% | 0% | 6% | 0.0 |
 | 2000s | 3144 | 100% | 25% | 78% | 0% | 0% | 0% | 10% | 0.0 |
 | 2010s | 1772 | 100% | 100% | 51% | 55% | 53% | 0% | 69% | 0.0 |
-| 2020s | 1492 | 100% | 100% | 68% | 43% | 43% | 0% | 68% | 0.0 |
+| 2020s | 1492 | 100% | 100% | 68% | 43% | 43% | 0% | 69% | 0.0 |
 
 **Fonte de cada jogo:** RSSSF Brasil: 7686; Bola n@ Área: 582; ogol: 435.
 

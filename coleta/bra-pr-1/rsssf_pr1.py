@@ -23,6 +23,7 @@ from edicoes import PASTA_DADOS, TEMPORADAS, ano_de, pagina_rsssf  # noqa: E402
 
 rsssf.PASTA = PASTA_DADOS / "rsssfbrasil"
 rsssf.MODELO = "pr{ano}.htm"
+rsssf.NOTA_EM_COLUNA = True   # a nota que continua à direita das linhas de baixo (RC5-631)
 rsssf.QUEBRA_BLOCOS = True   # <P>/<PRE>/<H2> sem <br>: o título ficava colado no jogo
 rsssf.RESULTADO_SEM_PLACAR = True   # "[X won]", "[Tie]", "bt", "W0-0", "WO x 0" (revisão de 23/12, item 1)
 
@@ -218,10 +219,14 @@ def _quadrangulares_1981(t: str) -> str:
 
 
 rsssf.CORRECOES.setdefault("pr1981.htm", []).insert(0, (_quadrangulares_1981, None, "o quadrangular de cada turno"))
+# 2005: "[Luiz Carlos Capixaba, ... e Reginaldo Vital | ??)" fechado com ")": o Rio Branco 0-2 Paraná de baixo entrava nos
+# autores do Coritiba 5-1 União Bandeirante e não era lido (RC5-632)
+rsssf.CORRECOES.setdefault("pr2005.htm", []).insert(0, (r"(Reginaldo Vital) \| \?\?\)", r"\1]",
+                                                          "colchete dos autores fechado com parêntese"))
 # 1941: a data da volta da final sem o "]" ("[Out 26" / "Belfort Duarte" / "Coritiba 1-0 Atlético" / "Gol: Neno"): o
 # jogo entrava no texto dos autores da ida e sumia (RC5-574)
 rsssf.CORRECOES.setdefault("pr1941.htm", []).insert(0, (r"(?m)^\[Out 26[ \t]*$", "[Out 26]", "data da volta da final sem o \"]\""))
-rsssf.CORRECOES["pr1941.htm"].insert(1, (r"(?m)^(Coritiba[ \t]+1-0[ \t]+Atl\S*tico)[ \t]*\n[ \t]*Gol:[ \t]*(Neno)[ \t]*$", r"\1  [\2]",
+rsssf.CORRECOES["pr1941.htm"].insert(1, (r"(?m)^(Coritiba[ \t]+1-0[ \t]+Atl\S*tico)[ \t]*\n[ \t]*Gol:[ \t]*(Neno)[ \t]*$", r"\1\n[\2]",
                                          "o autor do gol da volta da final (\"Gol: Neno\")"))
 # 1961 e 1962: o "Operario (Cambara)" da Zona Norte Velho é o CER Operário de Cambará, não o Operário Ferroviário de Ponta
 # Grossa da Zona Sul; o leitor tirava a cidade dos parênteses e juntava os dois (RC5-009). Vira "Operário Cambará"
@@ -560,6 +565,12 @@ def trofeu(temporada: str) -> list:
 # jogos anulados ou cancelados que a página traz ("[annulled]", "[cancelled]"): ficam fora; temporada -> jogos tirados
 # (o importador registra no relatório e tira os mesmos do ogol)
 ANULADO = re.compile(r"\bannul|\bcancel|\banulad", re.I)
+# "[cancelled]" / "[Cancelados]" é o rótulo do jogo de baixo, não jogado; o jogo onde ficou conta, só o texto sai
+# (RC5-509, como a D-307; rsssf.notas_d307)
+NOTAS_D307: dict[str, list[tuple[str, str]]] = {
+    "1961": [(r"\[cancelled\]", "fora")],
+    "1962": [(r"\[Cancelados\]", "fora")],
+}
 ANULADOS: dict[str, list] = {}
 
 
@@ -670,6 +681,7 @@ def ler(temporada: str):
     import edicoes
     if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
         rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
+    rsssf.notas_d307(jogos, NOTAS_D307.get(temporada, []))   # antes da regra dos anulados
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase)]
     tabelas = [tb for tb in tabelas if not A_PARTE.match(tb.fase)]

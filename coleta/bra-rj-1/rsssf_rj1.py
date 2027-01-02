@@ -318,6 +318,23 @@ def sem_sumulas(jogos: list) -> list:
     return saida
 
 
+_SP_RIO_1924 = "São Paulo-Rio used an ineligible player Ângelo Danzalotti"
+
+
+def _sp_rio_1924(t: str) -> str:
+    """1924 (LMDT, Série B): os 3 jogos marcados "[*]" ("match awarded as win of Americano FC, Metropolitano e Confiança
+    due to São Paulo-Rio used an ineligible player Ângelo Danzalotti") são vitórias dadas fora de campo aos adversários,
+    sem gols (D-15, D-59), com o placar de campo na nota; a tabela da Série B da página conta assim (RC5-633, RC5-636)."""
+    t = re.sub(r"(?m)^[ \t]*\[\*\][ \t]+match awarded as win of Americano FC, Metropolitano e Confiança due to[ \t]*\n"
+               r"[ \t]*São Paulo-Rio used an ineligible player Ângelo Danzalotti[ \t]*$", "", t)
+    for data, m, placar, v, venc in (("May 25", "Americano FC", "1-2", "São Paulo-Rio", "Americano FC"),
+                                     ("Jun 01", "Metropolitano", "0-0", "São Paulo-Rio", "Metropolitano"),
+                                     ("Jun 08", "São Paulo-Rio", "2-2", "Confiança", "Confiança")):
+        t = re.sub(rf"(?m)^[ \t]*\[{data}\][ \t]+{m} {placar} {v}[ \t]+\[\*\][ \t]*$",
+                   f"[{data}]\n{m}  awd  {v}  [W.O.: victory awarded to {venc}; em campo {placar}; {_SP_RIO_1924}]", t)
+    return t
+
+
 # correções de cada página da revisão de 23/12 (item 1), com o motivo
 _POR_PAGINA: list[tuple[str, list]] = [
     # 1925: a data da ficha do Engenho de Dentro 5-0 Americano ("08 / 11 / 1925 (Rua João Pinheiro)") não era lida; o jogo
@@ -333,7 +350,11 @@ _POR_PAGINA: list[tuple[str, list]] = [
                      r"\1\nRio Cricket  awd  Riachuelo  [W.O.: victory awarded to Rio Cricket; \2]", "W.O. com a data na frente")]),
     # 1924 (LMDT): três W.O. da 1ª divisão com a data na frente, que o ogol não tem e não entravam no pacote ("[Oct 26]
     # Confiança 0-wo Americano FC" ficava no texto dos autores do jogo de cima; RC5-577). O "wo" marca quem faltou
-    ("rj1924.htm", [(r"(?m)^[ \t]*(\[Oct 26\])[ \t]+Confiança 0-wo Americano FC[ \t]*$",
+    # 1953: "[Pinga-3, Vavá-2 e Alvinho; Haroldo-contra" sem o "]": o Botafogo 6-0 Bangu de baixo entrava nos autores do
+    # Vasco 6-1 Canto do Rio e não era lido (RC5-632)
+    ("rj1953.htm", [(r"(?m)(Alvinho; Haroldo-contra)[ \t]*$", r"\1]", "colchete dos autores sem o \"]\"")]),
+    ("rj1924.htm", [(_sp_rio_1924, None, "os 3 jogos da Série B dados aos adversários do São Paulo-Rio (jogador irregular)"),
+                    (r"(?m)^[ \t]*(\[Oct 26\])[ \t]+Confiança 0-wo Americano FC[ \t]*$",
                      r"\1\nConfiança  awd  Americano FC  [W.O.: victory awarded to Confiança]", "W.O. com a data na frente"),
                     (r"(?m)^[ \t]*(\[Nov 02\])[ \t]+Carioca 0-wo Villa Isabel[ \t]*$",
                      r"\1\nCarioca  awd  Villa Isabel  [W.O.: victory awarded to Carioca]", "W.O. com a data na frente"),

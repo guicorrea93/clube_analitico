@@ -259,6 +259,12 @@ def _planilha_2026(t: str) -> str:
 
 # correções de cada página, com o motivo (a mesma página pode estar em mais de um grupo: as listas se somam)
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1999: a nota do Atlético awd Anápolis da 1ª rodada continua à direita dos autores de baixo ("[63' (pen) Mário, 77'
+    # Anderson]  only 5 eligible players; originally 0-2]"): a nota inteira no jogo e os autores (do 0-2 de campo) na
+    # linha deles (RC5-631)
+    ("go1999.htm", [(r"(?m)^(Atlético[ \t]+awd[ \t]+Anápolis[ \t]+\[awarded 0-0 to Atlético, since Anápolis fielded)[ \t]*\n"
+                     r"(\[63' \(pen\) Mário, 77' Anderson\])[ \t]+(only 5 eligible players; originally 0-2\])[ \t]*$",
+                     r"\1 \3\n\2", "a nota do W.O. partida pelos autores de baixo")]),
     # 1998: a série das quartas Itumbiara x Goiás numa linha só, com o 1º jogo dado no tribunal ("awd 1-4", nota [*]: "1st match
     # abandoned in 2nd half by Itumbiara at 0-0, awarded 0-1 to Goiás"): a linha não era lida e os dois jogos sumiam
     ("go1998.htm", [(r"^Apr/26, Apr/30 - Itumbiara[ \t]+awd 1-4[ \t]+Goiás \[\*\][ \t]*$",
@@ -321,6 +327,9 @@ rsssf.FASE = re.compile(rsssf.FASE.pattern[:-1] + r"|tournament|^league$|tie-?br
 # fim) -> fase. O importador usa o nome como está.
 # "fase|grupo": a fase e o grupo
 FASE_ANO: dict[str, dict[str, str]] = {
+    # 1998: o "FIRST STAGE" e o "SECOND STAGE" são o turno e o returno do quadrangular semifinal ("SEMIFINAL ... Top 2 qualify
+    # to the final"); eram a 1ª e a 2ª fase, abaixo das quartas, e o CRAC, eliminado nas quartas, virava isento e 3º (D-321)
+    "1998": {"FIRST STAGE": "Semifinal", "SECOND STAGE": "Semifinal"},
     # 1990 (BRAGO1-001): dois turnos ("stages"), cada um com semifinais e final; o grupo de rebaixamento à parte
     "1990": {"FIRST STAGE": "1º Turno", "FIRST STAGE PLAYOFFS - SEMIFINALS": "1º Turno - Semifinal",
              "FIRST STAGE PLAYOFFS - FINAL": "1º Turno - Final", "RELEGATION TOURNAMENT": "Torneio de rebaixamento",
@@ -427,6 +436,8 @@ ANULADO = re.compile(r"\bannul|\bcancel|\banulad", re.I)
 # "anulado" (anulado de fato: sai da conta, D-59) ou "fora" (a palavra é de outra linha da página: o jogo fica e conta)
 NOTAS_D307: dict[str, list[tuple[str, str]]] = {
     "1985": [(r"\[1\] Nacional withdrew; its points were cancelled", "fora")],
+    # "[cancelled]" é o rótulo do jogo de baixo, não jogado; o jogo onde ficou conta (RC5-509, como a D-307)
+    "1982": [(r"\[cancelled\]", "fora")],
 }
 ANULADOS: dict[str, list] = {}
 

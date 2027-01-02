@@ -3486,86 +3486,86 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0048,2021,Semifinal,,,2021-05-09,16:30,Princesa,São Raimundo,3,2,,,,,,,ogol,ogol:7989693,,
 2021-0049,2021,Final,,,2021-05-15,17:05,São Raimundo,Manaus FC,2,1,,,,,,,RSSSF Brasil,ogol:7997537,,
 2021-0050,2021,Final,,,2021-05-22,17:05,Manaus FC,São Raimundo,3,2,,,,,,,RSSSF Brasil,ogol:7997538,,
-2022-0001,2022,Primeira fase,,,2022-01-26,16:30,Manaus FC,Fast-AM,1,0,,,,,,,RSSSF Brasil,ogol:8433823,,Júnior Palmares 19
-2022-0002,2022,Primeira fase,,,2022-01-26,16:30,Amazonas,Manauara EC,1,1,,,,,,,RSSSF Brasil,ogol:8433825,,Diogo Dolem 13 | Patrick 10
-2022-0003,2022,Primeira fase,,,2022-01-26,16:30,São Raimundo,Operário-AM,0,1,,,,,,,RSSSF Brasil,ogol:8433824,,Jerinha 25
+2022-0001,2022,Primeira fase,,,2022-01-26,16:30,Manaus FC,Fast-AM,1,0,,,,,,,RSSSF Brasil,ogol:8433823,,
+2022-0002,2022,Primeira fase,,,2022-01-26,16:30,Amazonas,Manauara EC,1,1,,,,,,,RSSSF Brasil,ogol:8433825,,
+2022-0003,2022,Primeira fase,,,2022-01-26,16:30,São Raimundo,Operário-AM,0,1,,,,,,,RSSSF Brasil,ogol:8433824,,
 2022-0004,2022,Primeira fase,,,2022-01-26,16:30,Princesa,Iranduba,1,0,,,,,,,RSSSF Brasil,ogol:8433826,,Toró
-2022-0005,2022,Primeira fase,,,2022-01-27,16:30,Nacional-AM,Itacoatiara FC,2,0,,,,,,,RSSSF Brasil,ogol:8433827,,"Pedro Augusto 19, Caíque 41"
-2022-0006,2022,Primeira fase,,,2022-01-27,16:30,Cliper,Penarol-AM,2,1,,,,,,,RSSSF Brasil,ogol:8433828,,"Acassio 63, Raphinha 78 | Ezequiel 44"
+2022-0005,2022,Primeira fase,,,2022-01-27,16:30,Nacional-AM,Itacoatiara FC,2,0,,,,,,,RSSSF Brasil,ogol:8433827,,
+2022-0006,2022,Primeira fase,,,2022-01-27,16:30,Cliper,Penarol-AM,2,1,,,,,,,RSSSF Brasil,ogol:8433828,,
 2022-0007,2022,Primeira fase,,,2022-01-29,16:30,Manauara EC,Princesa,0,0,,,,,,,RSSSF Brasil,ogol:8433829,,
-2022-0008,2022,Primeira fase,,,2022-01-29,16:30,Manaus FC,São Raimundo,2,1,,,,,,,RSSSF Brasil,ogol:8433831,,"Silvano 27, Alvinho 50 | Werlleson 45+2"
-2022-0009,2022,Primeira fase,,,2022-01-29,16:30,Operário-AM,Amazonas,0,1,,,,,,,RSSSF Brasil,ogol:8433830,,Ibson 15
-2022-0010,2022,Primeira fase,,,2022-01-30,16:00,Itacoatiara FC,Cliper,0,5,,,,,,,RSSSF Brasil,ogol:8433833,,"Binho 9,Felipe (3) 63, 75 e 91, Wendel 90+1"
-2022-0011,2022,Primeira fase,,,2022-01-30,16:00,Iranduba,Nacional-AM,1,0,,,,,,,RSSSF Brasil,ogol:8433834,,Diego 43
-2022-0012,2022,Primeira fase,,,2022-01-30,16:30,Fast-AM,Penarol-AM,1,1,,,,,,,RSSSF Brasil,ogol:8433832,,Radamés 41 | Pedro Igor 45+2
-2022-0013,2022,Primeira fase,,,2022-02-02,16:00,Penarol-AM,Itacoatiara FC,1,1,,,,,,,RSSSF Brasil,ogol:8433837,,Erivelton 24 | Cristian 90+2
-2022-0014,2022,Primeira fase,,,2022-02-02,16:00,São Raimundo,Fast-AM,1,2,,,,,,,RSSSF Brasil,ogol:8517689,,"Cléberson 03 | Alex 35, Neto 90+4"
-2022-0015,2022,Primeira fase,,,2022-02-02,16:30,Amazonas,Manaus FC,1,1,,,,,,,RSSSF Brasil,ogol:8433835,,Gabriel Davis 87 | Alvinho 18
-2022-0016,2022,Primeira fase,,,2022-02-02,16:30,Princesa,Operário-AM,3,0,,,,,,,RSSSF Brasil,ogol:8433836,,"Eric 05, Jerferson Monte Alegre (2) 39, 65"
-2022-0017,2022,Primeira fase,,,2022-02-03,16:30,Nacional-AM,Manauara EC,2,0,,,,,,,RSSSF Brasil,ogol:8433838,,"Pedro Augusto 36, Pingo 59"
-2022-0018,2022,Primeira fase,,,2022-02-03,16:30,Cliper,Iranduba,1,1,,,,,,,RSSSF Brasil,ogol:8433839,,Binho 90+3 | Naílton 45+3
-2022-0019,2022,Primeira fase,,,2022-02-05,16:30,Fast-AM,Itacoatiara FC,2,0,,,,,,,RSSSF Brasil,ogol:8433840,,"Rafael Tanque 53, George 59"
-2022-0020,2022,Primeira fase,,,2022-02-05,16:30,Manaus FC,Princesa,2,2,,,,,,,RSSSF Brasil,ogol:8433841,,"Alvinho 29, Jackie Chan 77 | Ivan 55, Max 90+5"
-2022-0021,2022,Primeira fase,,,2022-02-05,16:30,São Raimundo,Amazonas,0,2,,,,,,,RSSSF Brasil,ogol:8433842,,"Soares 59, Dedeco 73"
-2022-0022,2022,Primeira fase,,,2022-02-06,16:00,Iranduba,Penarol-AM,5,0,,,,,,,RSSSF Brasil,ogol:8433845,,"Domingos 12, Vitor Felix 23, Fafa Hissendjy (2) 49, 68, Cocote 90+3"
-2022-0023,2022,Primeira fase,,,2022-02-06,16:30,Operário-AM,Nacional-AM,0,1,,,,,,,RSSSF Brasil,ogol:8433843,,Lopeu 46
-2022-0024,2022,Primeira fase,,,2022-02-06,16:30,Manauara EC,Cliper,3,0,,,,,,,RSSSF Brasil,ogol:8433844,,"Giovanni 33, Michel Potiguar 42, Matheus Sacramento 45+3"
-2022-0025,2022,Primeira fase,,,2022-02-09,16:00,Penarol-AM,Manauara EC,0,3,,,,,,,RSSSF Brasil,ogol:8433849,,"Matheus Sacramento (2) 25, 43, Kamdem 56"
-2022-0026,2022,Primeira fase,,,2022-02-09,16:30,Amazonas,Fast-AM,1,1,,,,,,,RSSSF Brasil,ogol:8433846,,Igor Quadrado 42 | Bruce 51
-2022-0027,2022,Primeira fase,,,2022-02-09,16:30,Princesa,São Raimundo,2,1,,,,,,,RSSSF Brasil,ogol:8433847,,"Miliano 72, erica, 90+4 | Sergio 11"
-2022-0028,2022,Primeira fase,,,2022-02-09,16:30,Cliper,Operário-AM,1,2,,,,,,,RSSSF Brasil,ogol:8433848,,"Raphinha 6 | Juda 13, Pedro Vitor 90"
-2022-0029,2022,Primeira fase,,,2022-02-10,16:00,Itacoatiara FC,Iranduba,2,2,,,,,,,RSSSF Brasil,ogol:8433851,,"Josivaldo 33, Breno 47 | Rafael 28,  José 75"
-2022-0030,2022,Primeira fase,,,2022-02-10,16:30,Nacional-AM,Manaus FC,3,0,,,,,,,RSSSF Brasil,ogol:8433850,,"Matheus Padilha 34, Lucas Lopeu 55, Jô 90"
-2022-0031,2022,Primeira fase,,,2022-02-12,16:30,Operário-AM,Penarol-AM,4,1,,,,,,,RSSSF Brasil,ogol:8433852,,"Hemerson (3) 45+2, 51, 90+2, Marcelo 64 | Pedro Igor 15"
-2022-0032,2022,Primeira fase,,,2022-02-12,16:30,Amazonas,Princesa,0,1,,,,,,,RSSSF Brasil,ogol:8433853,,Miliano 45+2
-2022-0033,2022,Primeira fase,,,2022-02-13,16:30,Fast-AM,Iranduba,1,1,,,,,,,RSSSF Brasil,ogol:8433854,,Rafael Tanque 90+2 (pk)| Douglas (Og) 30
-2022-0034,2022,Primeira fase,,,2022-02-13,16:30,Manaus FC,Cliper,6,1,,,,,,,RSSSF Brasil,ogol:8433855,,"Rafael Rosa 03, Jackie Chan (2) 08, 54, Vitinho 12, Gilson 38, Alvinho 61 | Binho 81"
+2022-0008,2022,Primeira fase,,,2022-01-29,16:30,Manaus FC,São Raimundo,2,1,,,,,,,RSSSF Brasil,ogol:8433831,,
+2022-0009,2022,Primeira fase,,,2022-01-29,16:30,Operário-AM,Amazonas,0,1,,,,,,,RSSSF Brasil,ogol:8433830,,
+2022-0010,2022,Primeira fase,,,2022-01-30,16:00,Itacoatiara FC,Cliper,0,5,,,,,,,RSSSF Brasil,ogol:8433833,,
+2022-0011,2022,Primeira fase,,,2022-01-30,16:00,Iranduba,Nacional-AM,1,0,,,,,,,RSSSF Brasil,ogol:8433834,,
+2022-0012,2022,Primeira fase,,,2022-01-30,16:30,Fast-AM,Penarol-AM,1,1,,,,,,,RSSSF Brasil,ogol:8433832,,
+2022-0013,2022,Primeira fase,,,2022-02-02,16:00,Penarol-AM,Itacoatiara FC,1,1,,,,,,,RSSSF Brasil,ogol:8433837,,
+2022-0014,2022,Primeira fase,,,2022-02-02,16:00,São Raimundo,Fast-AM,1,2,,,,,,,RSSSF Brasil,ogol:8517689,,
+2022-0015,2022,Primeira fase,,,2022-02-02,16:30,Amazonas,Manaus FC,1,1,,,,,,,RSSSF Brasil,ogol:8433835,,
+2022-0016,2022,Primeira fase,,,2022-02-02,16:30,Princesa,Operário-AM,3,0,,,,,,,RSSSF Brasil,ogol:8433836,,
+2022-0017,2022,Primeira fase,,,2022-02-03,16:30,Nacional-AM,Manauara EC,2,0,,,,,,,RSSSF Brasil,ogol:8433838,,
+2022-0018,2022,Primeira fase,,,2022-02-03,16:30,Cliper,Iranduba,1,1,,,,,,,RSSSF Brasil,ogol:8433839,,
+2022-0019,2022,Primeira fase,,,2022-02-05,16:30,Fast-AM,Itacoatiara FC,2,0,,,,,,,RSSSF Brasil,ogol:8433840,,
+2022-0020,2022,Primeira fase,,,2022-02-05,16:30,Manaus FC,Princesa,2,2,,,,,,,RSSSF Brasil,ogol:8433841,,
+2022-0021,2022,Primeira fase,,,2022-02-05,16:30,São Raimundo,Amazonas,0,2,,,,,,,RSSSF Brasil,ogol:8433842,,
+2022-0022,2022,Primeira fase,,,2022-02-06,16:00,Iranduba,Penarol-AM,5,0,,,,,,,RSSSF Brasil,ogol:8433845,,
+2022-0023,2022,Primeira fase,,,2022-02-06,16:30,Operário-AM,Nacional-AM,0,1,,,,,,,RSSSF Brasil,ogol:8433843,,
+2022-0024,2022,Primeira fase,,,2022-02-06,16:30,Manauara EC,Cliper,3,0,,,,,,,RSSSF Brasil,ogol:8433844,,
+2022-0025,2022,Primeira fase,,,2022-02-09,16:00,Penarol-AM,Manauara EC,0,3,,,,,,,RSSSF Brasil,ogol:8433849,,
+2022-0026,2022,Primeira fase,,,2022-02-09,16:30,Amazonas,Fast-AM,1,1,,,,,,,RSSSF Brasil,ogol:8433846,,
+2022-0027,2022,Primeira fase,,,2022-02-09,16:30,Princesa,São Raimundo,2,1,,,,,,,RSSSF Brasil,ogol:8433847,"[Miliano 72, erica, 90+4; Sergio 11]",
+2022-0028,2022,Primeira fase,,,2022-02-09,16:30,Cliper,Operário-AM,1,2,,,,,,,RSSSF Brasil,ogol:8433848,,
+2022-0029,2022,Primeira fase,,,2022-02-10,16:00,Itacoatiara FC,Iranduba,2,2,,,,,,,RSSSF Brasil,ogol:8433851,,
+2022-0030,2022,Primeira fase,,,2022-02-10,16:30,Nacional-AM,Manaus FC,3,0,,,,,,,RSSSF Brasil,ogol:8433850,,
+2022-0031,2022,Primeira fase,,,2022-02-12,16:30,Operário-AM,Penarol-AM,4,1,,,,,,,RSSSF Brasil,ogol:8433852,,
+2022-0032,2022,Primeira fase,,,2022-02-12,16:30,Amazonas,Princesa,0,1,,,,,,,RSSSF Brasil,ogol:8433853,,
+2022-0033,2022,Primeira fase,,,2022-02-13,16:30,Fast-AM,Iranduba,1,1,,,,,,,RSSSF Brasil,ogol:8433854,,
+2022-0034,2022,Primeira fase,,,2022-02-13,16:30,Manaus FC,Cliper,6,1,,,,,,,RSSSF Brasil,ogol:8433855,,
 2022-0035,2022,Primeira fase,,,2022-02-13,16:30,São Raimundo,Nacional-AM,0,0,,,,,,,RSSSF Brasil,ogol:8433856,,
-2022-0036,2022,Primeira fase,,,2022-02-14,16:30,Manauara EC,Itacoatiara FC,1,0,,,,,,,RSSSF Brasil,ogol:8433857,,Guilherme Moller 52
-2022-0037,2022,Primeira fase,,,2022-02-16,16:00,Penarol-AM,Manaus FC,0,4,,,,,,,RSSSF Brasil,ogol:8433861,,"Jackie Chan 40, Júnior Palmares 72, Claudinho 85, Alvinho 87"
-2022-0038,2022,Primeira fase,,,2022-02-16,16:30,Princesa,Fast-AM,1,1,,,,,,,RSSSF Brasil,ogol:8433858,,Fabrico 90+1 | Bruce 90+3
-2022-0039,2022,Primeira fase,,,2022-02-16,16:30,Nacional-AM,Amazonas,2,1,,,,,,,RSSSF Brasil,ogol:8433859,,"Gonçalves 24, Thiago Spice 60 | Biel Potiguar 72"
-2022-0040,2022,Primeira fase,,,2022-02-16,16:30,Cliper,São Raimundo,1,6,,,,,,,RSSSF Brasil,ogol:8433860,,"Binho 22 | Ramon Tanque (3) 08, 13, 21, David Cruz 54, Diego Vitor 59, Leozinho 66"
-2022-0041,2022,Primeira fase,,,2022-02-17,16:00,Itacoatiara FC,Operário-AM,0,2,,,,,,,RSSSF Brasil,ogol:8433862,,"Pedro Guga 54, Marcelinho 83"
-2022-0042,2022,Primeira fase,,,2022-02-17,16:00,Iranduba,Manauara EC,2,1,,,,,,,RSSSF Brasil,ogol:8433863,,"Lucas 83, Danilson 87 | Michel Potiguar 01"
-2022-0043,2022,Primeira fase,,,2022-02-19,16:30,São Raimundo,Penarol-AM,5,0,,,,,,,RSSSF Brasil,ogol:8433864,,"Diego Vitor (2) 18, 19, Rossini 26, Lucas Peteca 66, Negueba 86"
-2022-0044,2022,Primeira fase,,,2022-02-19,16:30,Amazonas,Cliper,2,1,,,,,,,RSSSF Brasil,ogol:8433865,,"Soares (2) 12, 79 | Adrianinho 08"
+2022-0036,2022,Primeira fase,,,2022-02-14,16:30,Manauara EC,Itacoatiara FC,1,0,,,,,,,RSSSF Brasil,ogol:8433857,,
+2022-0037,2022,Primeira fase,,,2022-02-16,16:00,Penarol-AM,Manaus FC,0,4,,,,,,,RSSSF Brasil,ogol:8433861,,
+2022-0038,2022,Primeira fase,,,2022-02-16,16:30,Princesa,Fast-AM,1,1,,,,,,,RSSSF Brasil,ogol:8433858,,
+2022-0039,2022,Primeira fase,,,2022-02-16,16:30,Nacional-AM,Amazonas,2,1,,,,,,,RSSSF Brasil,ogol:8433859,,
+2022-0040,2022,Primeira fase,,,2022-02-16,16:30,Cliper,São Raimundo,1,6,,,,,,,RSSSF Brasil,ogol:8433860,,
+2022-0041,2022,Primeira fase,,,2022-02-17,16:00,Itacoatiara FC,Operário-AM,0,2,,,,,,,RSSSF Brasil,ogol:8433862,,
+2022-0042,2022,Primeira fase,,,2022-02-17,16:00,Iranduba,Manauara EC,2,1,,,,,,,RSSSF Brasil,ogol:8433863,,
+2022-0043,2022,Primeira fase,,,2022-02-19,16:30,São Raimundo,Penarol-AM,5,0,,,,,,,RSSSF Brasil,ogol:8433864,,
+2022-0044,2022,Primeira fase,,,2022-02-19,16:30,Amazonas,Cliper,2,1,,,,,,,RSSSF Brasil,ogol:8433865,,
 2022-0045,2022,Primeira fase,,,2022-02-19,16:30,Princesa,Nacional-AM,0,0,,,,,,,RSSSF Brasil,ogol:8433866,,
 2022-0046,2022,Primeira fase,,,2022-02-20,16:30,Fast-AM,Manauara EC,0,0,,,,,,,RSSSF Brasil,ogol:8433867,,
 2022-0047,2022,Primeira fase,,,2022-02-20,16:30,Operário-AM,Iranduba,0,0,,,,,,,RSSSF Brasil,ogol:8433868,,
-2022-0048,2022,Primeira fase,,,2022-02-20,16:30,Manaus FC,Itacoatiara FC,6,0,,,,,,,RSSSF Brasil,ogol:8433869,,"Alvinho 16, Thiaguinho 39, Júnior Palmares 43, Silvano 48, Rafael Rosa 61, Toninho 85"
+2022-0048,2022,Primeira fase,,,2022-02-20,16:30,Manaus FC,Itacoatiara FC,6,0,,,,,,,RSSSF Brasil,ogol:8433869,,
 2022-0049,2022,Primeira fase,,,2022-02-26,16:00,Penarol-AM,Amazonas,1,0,,,,,,,RSSSF Brasil,ogol:8433872,,Kelvin
-2022-0050,2022,Primeira fase,,,2022-02-26,16:30,Nacional-AM,Fast-AM,1,2,,,,,,,RSSSF Brasil,ogol:8433870,,"Pingo 04 | Felipe 53, Pedro 87"
-2022-0051,2022,Primeira fase,,,2022-02-26,16:30,Cliper,Princesa,0,7,,,,,,,RSSSF Brasil,ogol:8433871,,"Miliano 18p, Toró (2) 20, 77, Max 39, Frank 81, Ivan 88, Jerferson Monte Alegre 90"
-2022-0052,2022,Primeira fase,,,2022-02-26,16:30,Manauara EC,Operário-AM,2,1,,,,,,,RSSSF Brasil,ogol:8433873,,"Diogo 45 | Marcílio 48, Rafael Moraes 67"
-2022-0053,2022,Primeira fase,,,2022-02-27,16:00,Iranduba,Manaus FC,1,1,,,,,,,RSSSF Brasil,ogol:8433874,,Elanardo 64 | Claudinho 66
-2022-0054,2022,Primeira fase,,,2022-02-27,16:00,Itacoatiara FC,São Raimundo,0,7,,,,,,,RSSSF Brasil,ogol:8433875,,"Fernando Júnior 03c, David Cruz 20c, Diego Vitor (2) 40p, 74, Jussimar 42p, Rodrigo Amorim 60, Ramon 86"
-2022-0055,2022,Primeira fase,,,2022-03-05,16:30,Fast-AM,Operário-AM,2,0,,,,,,,RSSSF Brasil,ogol:8433876,,"Radamés 1T, Oswaldinho 1Tf"
-2022-0056,2022,Primeira fase,,,2022-03-05,16:30,Manaus FC,Manauara EC,4,0,,,,,,,RSSSF Brasil,ogol:8433877,,"Moreira 10, Silvano 16, Alvinho 58c, Mendonça 78 (contra)"
-2022-0057,2022,Primeira fase,,,2022-03-05,16:30,São Raimundo,Iranduba,1,2,,,,,,,RSSSF Brasil,ogol:8433878,,"Ramon Tanque 78 | Fafa Hissendjy 36, Davi Torres 58"
-2022-0058,2022,Primeira fase,,,2022-03-05,16:30,Princesa,Penarol-AM,1,0,,,,,,,RSSSF Brasil,ogol:8433879,,Ivan 67
-2022-0059,2022,Primeira fase,,,2022-03-06,16:30,Amazonas,Itacoatiara FC,7,0,,,,,,,RSSSF Brasil,ogol:8433880,,"Soares (2) 02, 23, Ibson 10, Diogo Dolem 20, Gabriel Davis (2) 26, 37, Dedeco 2T"
-2022-0060,2022,Primeira fase,,,2022-03-06,16:30,Nacional-AM,Cliper,9,1,,,,,,,RSSSF Brasil,ogol:8433881,,"Madson 09, Pingo (2) 21, 32, Thiago Spice (2) 39, 81, Digão 55, Alison 77, Erivan 83, Yuri 89 | Luiz Henrique 42"
-2022-0061,2022,Primeira fase,,,2022-03-09,16:00,Cliper,Fast-AM,0,6,,,,,,,RSSSF Brasil,ogol:8433882,,"Radamés 01, Clécio 39, Maranhão (2) 44, 73, Digão 51, Alex 82"
+2022-0050,2022,Primeira fase,,,2022-02-26,16:30,Nacional-AM,Fast-AM,1,2,,,,,,,RSSSF Brasil,ogol:8433870,,
+2022-0051,2022,Primeira fase,,,2022-02-26,16:30,Cliper,Princesa,0,7,,,,,,,RSSSF Brasil,ogol:8433871,,
+2022-0052,2022,Primeira fase,,,2022-02-26,16:30,Manauara EC,Operário-AM,2,1,,,,,,,RSSSF Brasil,ogol:8433873,"[Diogo 45; Marcílio 48, Rafael Moraes 67]",
+2022-0053,2022,Primeira fase,,,2022-02-27,16:00,Iranduba,Manaus FC,1,1,,,,,,,RSSSF Brasil,ogol:8433874,,
+2022-0054,2022,Primeira fase,,,2022-02-27,16:00,Itacoatiara FC,São Raimundo,0,7,,,,,,,RSSSF Brasil,ogol:8433875,,
+2022-0055,2022,Primeira fase,,,2022-03-05,16:30,Fast-AM,Operário-AM,2,0,,,,,,,RSSSF Brasil,ogol:8433876,,
+2022-0056,2022,Primeira fase,,,2022-03-05,16:30,Manaus FC,Manauara EC,4,0,,,,,,,RSSSF Brasil,ogol:8433877,,
+2022-0057,2022,Primeira fase,,,2022-03-05,16:30,São Raimundo,Iranduba,1,2,,,,,,,RSSSF Brasil,ogol:8433878,,
+2022-0058,2022,Primeira fase,,,2022-03-05,16:30,Princesa,Penarol-AM,1,0,,,,,,,RSSSF Brasil,ogol:8433879,,
+2022-0059,2022,Primeira fase,,,2022-03-06,16:30,Amazonas,Itacoatiara FC,7,0,,,,,,,RSSSF Brasil,ogol:8433880,,
+2022-0060,2022,Primeira fase,,,2022-03-06,16:30,Nacional-AM,Cliper,9,1,,,,,,,RSSSF Brasil,ogol:8433881,,
+2022-0061,2022,Primeira fase,,,2022-03-09,16:00,Cliper,Fast-AM,0,6,,,,,,,RSSSF Brasil,ogol:8433882,,
 2022-0062,2022,Primeira fase,,,2022-03-09,16:00,Penarol-AM,Nacional-AM,0,1,,,,,,,RSSSF Brasil,ogol:8433883,,Yuri
-2022-0063,2022,Primeira fase,,,2022-03-09,16:00,Itacoatiara FC,Princesa,1,9,,,,,,,RSSSF Brasil,ogol:8433884,,"Marcelo 26p | Max (2) 16, 59, Miliano (2) 35p, 50p, Frank 37, Jonas 62, Felipe Tiririca 63, Lucas Fabrício 79, Sidi 83"
-2022-0064,2022,Primeira fase,,,2022-03-09,16:00,Iranduba,Amazonas,0,1,,,,,,,RSSSF Brasil,ogol:8433885,,Domingos 79 (contra)
-2022-0065,2022,Primeira fase,,,2022-03-09,16:00,Manauara EC,São Raimundo,4,1,,,,,,,RSSSF Brasil,ogol:8433886,,"Matheus Sacramento 50, Danilo 63, Michel (2) 72, 85 | Ramon Tanque 20"
+2022-0063,2022,Primeira fase,,,2022-03-09,16:00,Itacoatiara FC,Princesa,1,9,,,,,,,RSSSF Brasil,ogol:8433884,,
+2022-0064,2022,Primeira fase,,,2022-03-09,16:00,Iranduba,Amazonas,0,1,,,,,,,RSSSF Brasil,ogol:8433885,,
+2022-0065,2022,Primeira fase,,,2022-03-09,16:00,Manauara EC,São Raimundo,4,1,,,,,,,RSSSF Brasil,ogol:8433886,,
 2022-0066,2022,Primeira fase,,,2022-03-09,16:00,Operário-AM,Manaus FC,0,0,,,,,,,RSSSF Brasil,ogol:8433887,,
-2022-0067,2022,Quartas de final,,,2022-03-12,16:30,Amazonas,Fast-AM,1,0,,,,,,,RSSSF Brasil,ogol:8597411,,Soares 47c
-2022-0068,2022,Quartas de final,,,2022-03-13,16:30,Operário-AM,Princesa,1,1,,,,,,,RSSSF Brasil,ogol:8597414,,Marcelinho 84f | Max 31c
-2022-0069,2022,Quartas de final,,,2022-03-13,16:30,Manauara EC,Manaus FC,1,1,,,,,,,RSSSF Brasil,ogol:8597413,,Sacramento 03 | Paranhos 08
-2022-0070,2022,Quartas de final,,,2022-03-13,16:30,Iranduba,Nacional-AM,1,2,,,,,,,RSSSF Brasil,ogol:8597412,,"Dan 26 | Jô 45f, Thiago Spice 79"
-2022-0071,2022,Quartas de final,,,2022-03-19,16:30,Fast-AM,Amazonas,2,0,,,,,,,RSSSF Brasil,ogol:8597415,,"Cris Maranhense 46, China 86"
-2022-0072,2022,Quartas de final,,,2022-03-19,16:30,Nacional-AM,Iranduba,2,0,,,,,,,RSSSF Brasil,ogol:8597416,,"Caíque 07, Madson 22"
-2022-0073,2022,Quartas de final,,,2022-03-20,16:30,Princesa,Operário-AM,1,1,,,,,,,RSSSF Brasil,ogol:8597418,,Felipe 90+3 | Marcelinho 83p
-2022-0074,2022,Quartas de final,,,2022-03-20,16:30,Manaus FC,Manauara EC,1,1,,,,,,,RSSSF Brasil,ogol:8597417,,Rafael Ibiapino 90+5 | Sacramento 44
-2022-0075,2022,Semifinal,,,2022-03-23,16:30,Manaus FC,Nacional-AM,1,0,,,,,,,RSSSF Brasil,ogol:8621623,,Gutierrez 28
-2022-0076,2022,Semifinal,,,2022-03-23,16:30,Fast-AM,Princesa,2,1,,,,,,,RSSSF Brasil,ogol:8621622,,"Pedro Pires 74, Felipe Matheus 90+4 | Max 36"
-2022-0077,2022,Semifinal,,,2022-03-26,16:30,Nacional-AM,Manaus FC,2,2,,,,,,,RSSSF Brasil,ogol:8621625,,"Madson 68, Thiago Spice 81 | Júnior Palmares 30, Rafael Ibiapino 45+1"
-2022-0078,2022,Semifinal,,,2022-03-27,16:30,Princesa,Fast-AM,2,0,,,,,,,RSSSF Brasil,ogol:8621624,,"Max (2) 06p, 54p"
-2022-0079,2022,Final,,,2022-03-30,16:30,Manaus FC,Princesa,2,1,,,,,,,RSSSF Brasil,ogol:8630256,,"Gílson 58, Moreira 82 | Max 84"
-2022-0080,2022,Final,,,2022-04-02,16:30,Princesa,Manaus FC,1,2,,,,,,,RSSSF Brasil,ogol:8630257,,"Jonas 66 | Júnior Palmares 64, Rayne 89"
+2022-0067,2022,Quartas de final,,,2022-03-12,16:30,Amazonas,Fast-AM,1,0,,,,,,,RSSSF Brasil,ogol:8597411,,
+2022-0068,2022,Quartas de final,,,2022-03-13,16:30,Operário-AM,Princesa,1,1,,,,,,,RSSSF Brasil,ogol:8597414,,
+2022-0069,2022,Quartas de final,,,2022-03-13,16:30,Manauara EC,Manaus FC,1,1,,,,,,,RSSSF Brasil,ogol:8597413,,
+2022-0070,2022,Quartas de final,,,2022-03-13,16:30,Iranduba,Nacional-AM,1,2,,,,,,,RSSSF Brasil,ogol:8597412,,
+2022-0071,2022,Quartas de final,,,2022-03-19,16:30,Fast-AM,Amazonas,2,0,,,,,,,RSSSF Brasil,ogol:8597415,,
+2022-0072,2022,Quartas de final,,,2022-03-19,16:30,Nacional-AM,Iranduba,2,0,,,,,,,RSSSF Brasil,ogol:8597416,,
+2022-0073,2022,Quartas de final,,,2022-03-20,16:30,Princesa,Operário-AM,1,1,,,,,,,RSSSF Brasil,ogol:8597418,,
+2022-0074,2022,Quartas de final,,,2022-03-20,16:30,Manaus FC,Manauara EC,1,1,,,,,,,RSSSF Brasil,ogol:8597417,,
+2022-0075,2022,Semifinal,,,2022-03-23,16:30,Manaus FC,Nacional-AM,1,0,,,,,,,RSSSF Brasil,ogol:8621623,,
+2022-0076,2022,Semifinal,,,2022-03-23,16:30,Fast-AM,Princesa,2,1,,,,,,,RSSSF Brasil,ogol:8621622,,
+2022-0077,2022,Semifinal,,,2022-03-26,16:30,Nacional-AM,Manaus FC,2,2,,,,,,,RSSSF Brasil,ogol:8621625,,
+2022-0078,2022,Semifinal,,,2022-03-27,16:30,Princesa,Fast-AM,2,0,,,,,,,RSSSF Brasil,ogol:8621624,,
+2022-0079,2022,Final,,,2022-03-30,16:30,Manaus FC,Princesa,2,1,,,,,,,RSSSF Brasil,ogol:8630256,,
+2022-0080,2022,Final,,,2022-04-02,16:30,Princesa,Manaus FC,1,2,,,,,,,RSSSF Brasil,ogol:8630257,,
 2023-0001,2023,Primeira fase,,1,2023-01-28,21:00,Nacional-AM,Rio Negro-AM,1,1,,,,,,,RSSSF Brasil,ogol:9072046,[Léo Aquino 22’; Vitinho 90’+5],
 2023-0002,2023,Primeira fase,,1,2023-01-29,11:00,Iranduba,Princesa,1,2,,,,,,,RSSSF Brasil,ogol:9072047,,Played Ismael Benigno Stadium
 2023-0003,2023,Primeira fase,,1,2023-01-29,11:00,Manaus FC,Parintins FC,1,1,,,,,,,RSSSF Brasil,ogol:9072044,,

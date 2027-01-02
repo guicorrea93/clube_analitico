@@ -48,6 +48,8 @@ def _lado(texto: str) -> list[dict] | None:
     faltam = 0   # gols do "(n)" ainda sem minuto ("Andremedes (2) ?p, ?p")
     for parte in re.split(r",|\s+e\s+|\s+and\s+|\s+&\s+", texto):
         parte = parte.strip().strip(".")
+        # o resultado dos pênaltis colado no nome ("PK: 6-5 Alef Manga", Copa do Brasil 2023; já nas colunas do jogo; RC5-634)
+        parte = re.sub(r"^PK:\s*\d+\s*-\s*\d+\s*", "", parte, flags=re.I)
         if not parte:
             continue
         if re.match(r"^\d", parte):   # "Marcos Dener 8', 45', 62'": minuto do mesmo jogador
@@ -58,7 +60,10 @@ def _lado(texto: str) -> list[dict] | None:
         # gol contra escrito no nome ("Acrinelson/OG"): era gravado como gol normal (revisão de 23/12, item 9)
         contra = False
         # (também o "og" solto depois do nome: "Marco Antônio og (2)", Capixaba 2012, BRES1-008)
-        if mo := re.search(r"\s*/\s*o\.?g\.?(?=[\s\d']|$)|\s+og(?=\s*(?:\(\s*\d\s*\))?\s*$)", parte, re.I):
+        # (e "[og] Israel" na frente do nome, Série C 2021-2022, RC5-570; "Patric 'og" e "Arouca-og", PR 2013 e SE 2015, RC5-634)
+        # (e "Naldo og 7'", com o minuto depois, RJ 2012)
+        if mo := re.search(r"\s*/\s*o\.?g\.?(?=[\s\d']|$)|\s+og(?=\s*(?:\(\s*\d\s*\))?\s*$)|\s+og(?=\s+\d)|\s*\[\s*o\.?g\.?\s*\]\s*|"
+                           r"\s*['\-]\s*og(?=[\s\d']|$)", parte, re.I):
             parte, contra = (parte[:mo.start()] + " " + parte[mo.end():]).strip(), True
         # parêntese solto no fim do nome ("Marcelo Cabeção)", Capixaba 2003)
         if parte.endswith(")") and parte.count(")") > parte.count("("):

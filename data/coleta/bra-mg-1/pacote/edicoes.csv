@@ -4,7 +4,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1917,1917,1917,Campeonato Mineiro,5,2,pontos corridos,América-MG,Atlético-MG,,RSSSF Brasil + ogol,
 1918,1918,1918,Campeonato Mineiro,5,2,pontos corridos,América-MG,Atlético-MG,,RSSSF Brasil + ogol,
 1919,1919,1919,Campeonato Mineiro,4,2,pontos corridos,América-MG,Sete de Setembro-MG,,RSSSF Brasil + ogol,
-1920,1920,1921,Campeonato Mineiro,6,2,pontos corridos + mata-mata,América-MG,Sete de Setembro-MG,,RSSSF Brasil + ogol,
+1920,1920,1921,Campeonato Mineiro,6,2,pontos corridos + mata-mata,América-MG,Sete de Setembro-MG,,RSSSF Brasil + ogol,o Yale 5-6 Sete de Setembro de 16/01/1921 foi cancelado pela LMDT e jogado de novo em 20/02: fica de fora (D-307)
 1921,1921,1921,Campeonato Mineiro,12,2,pontos corridos + mata-mata,América-MG,Atlético-MG,,RSSSF Brasil + ogol,
 1922,1922,1922,Campeonato Mineiro,7,2,pontos corridos + mata-mata,América-MG,Cruzeiro,,RSSSF Brasil + ogol,
 1923,1923,1923,Campeonato Mineiro,7,2,pontos corridos,América-MG,Atlético-MG,,RSSSF Brasil + ogol,
@@ -18,7 +18,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1931,1931,1931,Campeonato Mineiro,5,2,pontos corridos + mata-mata,Atlético-MG,Cruzeiro,,RSSSF Brasil + ogol,
 1932 LMDT,1932,1932,Campeonato Mineiro (LMDT),8,2,pontos corridos,Atlético-MG,Retiro,,RSSSF Brasil + ogol,"torneio da LMDT (Liga Mineira de Desportos Terrestres); no mesmo ano a AMEG fez o seu (""1932 AMEG""), e a FMF reconhece os dois campeões"
 1932 AMEG,1932,1932,Campeonato Mineiro (AMEG),6,2,pontos corridos,Villa Nova-MG,Cruzeiro,,RSSSF Brasil + ogol,"torneio da AMEG (Associação Mineira de Esportes Gerais); no mesmo ano a LMDT fez o seu (""1932 LMDT""), e a FMF reconhece os dois campeões"
-1933,1933,1934,Campeonato Mineiro,9,2,pontos corridos,Villa Nova-MG,Tupi,,RSSSF Brasil + ogol,
+1933,1933,1934,Campeonato Mineiro,9,2,pontos corridos,Villa Nova-MG,Tupi,,RSSSF Brasil + ogol,"o Tupynambás 2-2 Tupi de 05/11 foi anulado pelo tribunal em 04/01/1934, sem vencedor: fica de fora (D-307)"
 1934,1934,1934,Campeonato Mineiro,8,2,pontos corridos + mata-mata,Villa Nova-MG,Tupynambás,,RSSSF Brasil + ogol,
 1935,1935,1935,Campeonato Mineiro,6,2,pontos corridos,Villa Nova-MG,Atlético-MG,,RSSSF Brasil + ogol,
 1936,1936,1937,Campeonato Mineiro,3,2,pontos corridos,Atlético-MG,Siderúrgica,,RSSSF Brasil + ogol,
@@ -40,7 +40,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1952,1952,1953,Campeonato Mineiro,9,2,pontos corridos + mata-mata + pontos corridos,Atlético-MG,América-MG,,RSSSF Brasil + ogol,
 1953,1953,1953,Campeonato Mineiro,10,2,pontos corridos + mata-mata,Atlético-MG,Villa Nova-MG,,RSSSF Brasil + ogol,
 1954,1954,1955,Campeonato Mineiro,9,2,pontos corridos + mata-mata + pontos corridos + mata-mata + pontos corridos + mata-mata,Atlético-MG,Cruzeiro,,RSSSF Brasil + ogol,
-1955,1955,1956,Campeonato Mineiro,9,2,pontos corridos + mata-mata + pontos corridos,Atlético-MG,Democrata-SL,,RSSSF Brasil + ogol,
+1955,1955,1956,Campeonato Mineiro,9,2,pontos corridos + mata-mata + pontos corridos,Atlético-MG,Democrata-SL,,RSSSF Brasil + ogol,"o Atlético 1-0 Villa Nova de 25/09 foi interrompido (21 expulsos) e anulado pelo tribunal, com novo jogo: fica de fora (D-307)"
 1956,1956,1957,Campeonato Mineiro,10,2,pontos corridos + mata-mata + pontos corridos + mata-mata,Atlético-MG,,Cruzeiro,RSSSF Brasil + ogol,título dividido entre Atlético e Cruzeiro (D-07); sem vice
 1957,1957,1958,Campeonato Mineiro,10,2,pontos corridos + mata-mata,América-MG,Democrata-SL,,RSSSF Brasil + ogol,
 1958,1958,1959,Campeonato Mineiro,16,2,pontos corridos + mata-mata + pontos corridos + mata-mata,Atlético-MG,América-MG,,RSSSF Brasil + ogol,

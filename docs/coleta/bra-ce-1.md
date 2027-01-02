@@ -29,7 +29,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1920 | RSSSF + ogol | 4 | 13 (12) | 29 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1921 | RSSSF | 5 | 6 (0) | 17 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF | 5 | 17 (0) | 82 | 0 | 1 / 0 | Ceará | RSSSF (classificação geral publicada) |
-| 1923 | RSSSF | 8 | 29 (0) | 109 | 1 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1923 | RSSSF | 8 | 29 (0) | 109 | 0 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -108,7 +108,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1999 | RSSSF | 10 | 168 (0) | 490 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 10 | 132 (0) | 340 | 0 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 102 (102) | 315 | 0 | 1 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 10 | 151 (151) | 490 | 481 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 10 | 151 (151) | 490 | 487 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 96 (95) | 300 | 7 | 2 / 1 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2004 | RSSSF + ogol | 10 | 102 (102) | 312 | 304 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 10 | 102 (102) | 303 | 298 | 3 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
@@ -1415,7 +1415,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Limoeiro x Ceará (2002-06-23): RSSSF 1-2, ogol 1-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Boa Viagem 2-0 Maranguape: RSSSF 2002-05-12, ogol 2002-04-12; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fortaleza 0-1 Ceará: RSSSF 2002-05-12, ogol 2002-04-12; fica a da RSSSF
-- jogo só no ogol, incluído em Third Stage: Ceará 4-2 Boa Viagem (2002-07-16)
 - datas_corrigidas.csv: Boa Viagem x Maranguape achado pelo confronto e o placar (data no pacote 2002-05-12, na linha 2002-06-02) -> 2002-05-12
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Boa Viagem x Maranguape 2002-06-02 -> 2002-05-12, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ceará

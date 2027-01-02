@@ -298,6 +298,8 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
                     estadio=j.estadio or None, publico=j.publico, fonte=FONTE_RSSSF.format(ano=ano), gols_texto=j.gols, obs=j.nota, linha=j.linha)
         p.pen_m, p.pen_v = penaltis(f"{j.nota} {j.gols}")
         txt = limpar_gols_texto(re.sub(r"\[pen \d+-\d+\]", "", j.gols or ""))   # pênaltis junto dos autores (2015); notas (QC-007)
+        # ... e o "PK: 6-5 " na frente dos autores (2023; os pênaltis já estão nas colunas do jogo; RC5-634)
+        txt = re.sub(r"^\s*PK:\s*\d+\s*-\s*\d+\s*", "", txt)
         p.gols_texto = txt
         if txt:
             lidos = gols_rsssf.ler_planilha(txt, j.gm, j.gv) if j.hora or j.estadio else None

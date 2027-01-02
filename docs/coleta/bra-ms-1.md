@@ -168,7 +168,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo anulado ou cancelado fica de fora: Ubiratan 1-1 Operário/CG (1996-05-12) [cancelled: Ubiratan forfeited the tournament]
 - jogo anulado ou cancelado fica de fora: Marítimos 0-3 Ubiratan (1996-05-19) [cancelled: Ubiratan forfeited the tournament]
 - jogo anulado ou cancelado fica de fora: Comercial 2-0 Ubiratan (1996-05-26) [cancelled: Ubiratan forfeited the tournament]
-- jogo anulado ou cancelado fica de fora: Ubiratan - Comercial (1996-06-02) [cancelled: Ubiratan forfeited the tournament; abandoned at halftime in 0-0 due to; - match replay                 pitch invasion and aggression on the]
+- jogo anulado ou cancelado fica de fora: Ubiratan - Comercial (1996-06-02) [cancelled: Ubiratan forfeited the tournament; abandoned at halftime in 0-0 due to]
 - jogo anulado ou cancelado fica de fora: Ubiratan - Comercial (1996-06-02) [cancelled: Ubiratan forfeited the tournament; referee by the fans; Ubiratan forfeited]
 - jogo anulado ou cancelado fica de fora: Operário/CG 1-1 Ubiratan (1996-06-09) [cancelled: Ubiratan forfeited the tournament]
 - jogo anulado ou cancelado fica de fora: Ubiratan - Marítimos (1996-06-23) [cancelled: Ubiratan forfeited the tournament]

@@ -1,4 +1,5 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1941-0042,Coritiba,Neno,,,normal,RSSSF
 1955-0087,Monte Alegre,Cezar Frizio,10,,normal,RSSSF
 1955-0087,Monte Alegre,Cezar Frizio,35,,normal,RSSSF
 1955-0087,Monte Alegre,Cezar Frizio,57,,normal,RSSSF
@@ -102,7 +103,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1977-0167,Iguaçu,Taco,,,normal,RSSSF
 1977-0171,Rio Branco-PR,Schavalla,46,,normal,RSSSF
 1977-0171,Grêmio Maringá,Ferreirinha,81,,normal,RSSSF
-1981-0131,Colorado-PR,anulado,,,normal,RSSSF
 1982-0204,Athletico-PR,Lino,,,normal,RSSSF
 1982-0204,Athletico-PR,Washington,,,normal,RSSSF
 1982-0204,Athletico-PR,Washington,,,normal,RSSSF
@@ -125,6 +125,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0190,Cascavel,Lela,,,normal,RSSSF
 1992-0190,Batel,,,,normal,RSSSF
 2005-0011,Coritiba,Marciano,,,normal,RSSSF
+2005-0018,Paraná,Beto,,,normal,RSSSF
+2005-0018,Paraná,Marlon,,,normal,RSSSF
 2005-0024,Coritiba,Marquinhos,,,normal,RSSSF
 2010-0001,J.Malucelli,Oliveira,,,normal,RSSSF
 2010-0001,J.Malucelli,Willian,,,normal,RSSSF
@@ -1154,7 +1156,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0134,Londrina,Dirceu,25,,normal,RSSSF
 2013-0134,Londrina,Neílson,67,,normal,RSSSF
 2013-0134,Operário-PR,Paulo Sérgio,39,,normal,RSSSF
-2013-0135,Athletico-PR,Patric 'og,,,normal,RSSSF
+2013-0135,Athletico-PR,Patric,,,contra,RSSSF
 2013-0135,Athletico-PR,Hernani,79,,normal,RSSSF
 2013-0135,Coritiba,Deivid,4,,normal,RSSSF
 2013-0135,Coritiba,Geraldo,85,,normal,RSSSF

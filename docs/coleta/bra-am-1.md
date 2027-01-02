@@ -124,7 +124,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2019 | RSSSF + ogol | 8 | 64 (64) | 149 | 147 | 3 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 8 | 44 (13) | 114 | 113 | 2 / 1 | Penarol-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 9 | 50 (50) | 167 | 123 | 1 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 12 | 80 (80) | 227 | 0 | 2 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 12 | 80 (80) | 227 | 218 | 2 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 9 | 50 (50) | 107 | 74 | 1 / 0 | Amazonas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 10 | 60 (60) | 159 | 0 | 4 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 8 | 39 (39) | 95 | 0 | 0 / 0 | Amazonas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

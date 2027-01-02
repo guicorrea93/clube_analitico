@@ -67,8 +67,8 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 | 2018 | RSSSF + ogol + ESPN | 20 | 194 (194) | 456 | 445 | 9 / 0 | Operário-PR | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2019 | ogol + ESPN | 20 | 194 (194) | 439 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol + ESPN | 20 | 206 (206) | 498 | 498 | 2 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol + ESPN | 20 | 206 (206) | 423 | 393 | 5 / 0 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol + ESPN | 20 | 216 (216) | 501 | 471 | 4 / 0 | Mirassol | RSSSF (classificação geral publicada) |
+| 2021 | RSSSF + ogol + ESPN | 20 | 206 (206) | 423 | 423 | 5 / 0 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol + ESPN | 20 | 216 (216) | 501 | 497 | 4 / 0 | Mirassol | RSSSF (classificação geral publicada) |
 | 2023 | RSSSF + ogol + ESPN | 20 | 216 (216) | 465 | 464 | 1 / 0 | Amazonas | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol + ESPN | 20 | 216 (216) | 522 | 0 | 3 / 0 | Volta Redonda | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol + ESPN | 20 | 216 (216) | 432 | 425 | 4 / 0 | Ponte Preta | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |

@@ -1,7 +1,7 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-1963-0059,River-PI,Zequinha,85,,normal,RSSSF
-1963-0059,River-PI,Tassu,89,,normal,RSSSF
-1963-0059,River-PI,Waldeck,90,,normal,RSSSF
+1963-0056,River-PI,Zequinha,85,,normal,RSSSF
+1963-0056,River-PI,Tassu,89,,normal,RSSSF
+1963-0056,River-PI,Waldeck,90,,normal,RSSSF
 1976-0001,Flamengo-PI,Joãozinho,60,,normal,RSSSF
 1976-0001,Flamengo-PI,Décio Costa,82,,normal,RSSSF
 1976-0001,Botafogo-PI,Xavier,76,,normal,RSSSF
@@ -713,6 +713,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0053,Comercial-PI,Macedo,,,normal,RSSSF
 2004-0053,Oeiras AC,Nevada,,,normal,RSSSF
 2004-0054,River-PI,Evair,15,,normal,RSSSF
+2004-0055,4 de Julho,Esquerdinha,,,penalti,RSSSF
 2004-0056,Caiçara,Silvan,,,normal,RSSSF
 2004-0056,Caiçara,Silvan,,,normal,RSSSF
 2004-0057,Piauí,Zé Rodrigues,,,normal,RSSSF

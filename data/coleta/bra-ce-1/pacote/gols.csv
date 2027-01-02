@@ -1,5 +1,4 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-1923-0026,Fortaleza,Nov,,,normal,RSSSF
 1974-0018,Ceará,Reinaldo,10,,normal,RSSSF
 1974-0018,Ceará,Reinaldo,89,,normal,RSSSF
 1974-0018,Tiradentes-CE,Ramos,71,,normal,RSSSF
@@ -453,12 +452,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0125,Ceará,Cléber,,,normal,RSSSF
 2002-0125,Ferroviário-CE,Júnior Cearense,,,normal,RSSSF
 2002-0125,Ferroviário-CE,Danilo,,,normal,RSSSF
-2002-0127,Fortaleza,Cristiano,,,normal,RSSSF
-2002-0128,Maranguape,Litônio,,,normal,RSSSF
-2002-0128,Maranguape,Wisley,,,normal,RSSSF
-2002-0128,Maranguape,Maradona,,,normal,RSSSF
-2002-0128,Maranguape,Maradona,,,normal,RSSSF
-2002-0128,Limoeiro,Wilsinho,,,normal,RSSSF
+2002-0126,Fortaleza,Cristiano,,,normal,RSSSF
+2002-0127,Maranguape,Litônio,,,normal,RSSSF
+2002-0127,Maranguape,Wisley,,,normal,RSSSF
+2002-0127,Maranguape,Maradona,,,normal,RSSSF
+2002-0127,Maranguape,Maradona,,,normal,RSSSF
+2002-0127,Limoeiro,Wilsinho,,,normal,RSSSF
+2002-0128,Ceará,Mota,,,normal,RSSSF
+2002-0128,Ceará,Cléber,,,normal,RSSSF
+2002-0128,Ceará,Lica,,,normal,RSSSF
+2002-0128,Ceará,Wagner Mancini,,,normal,RSSSF
+2002-0128,Boa Viagem,Thompson,,,normal,RSSSF
+2002-0128,Boa Viagem,Fabrício,,,normal,RSSSF
 2002-0129,Boa Viagem,Sidnei,,,normal,RSSSF
 2002-0129,Fortaleza,Erandir,,,normal,RSSSF
 2002-0129,Fortaleza,Renato Peixe,,,normal,RSSSF

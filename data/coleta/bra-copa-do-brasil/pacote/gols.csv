@@ -5046,7 +5046,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0047,Santos,Marcos Leonardo,76,,normal,RSSSF
 2023-0048,Maringá,Morelli,16,,normal,RSSSF
 2023-0048,Maringá,Roberto,45,2,normal,RSSSF
-2023-0049,Coritiba,PK: 6-5 Alef Manga,85,,normal,RSSSF
+2023-0049,Coritiba,Alef Manga,85,,normal,RSSSF
 2023-0049,Criciúma,Marquinhos Gabriel,1,,normal,RSSSF
 2023-0050,América-MG,Martin Benitez,45,2,normal,RSSSF
 2023-0051,Nova Iguaçu,Breno,3,,normal,RSSSF
@@ -5056,9 +5056,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0051,Nova Iguaçu,Icaro,90,4,normal,RSSSF
 2023-0051,Nova Mutum,Lorran,76,,normal,RSSSF
 2023-0051,Nova Mutum,Ewerton,81,,normal,RSSSF
-2023-0052,Ituano,PK: 4-2 Quirino,44,,normal,RSSSF
+2023-0052,Ituano,Quirino,44,,normal,RSSSF
 2023-0052,Ceará,Guilherme Castilho,16,,normal,RSSSF
-2023-0054,Atlético-GO,PK: 4-5 Felipe Vizeu,48,,normal,RSSSF
+2023-0054,Atlético-GO,Felipe Vizeu,48,,normal,RSSSF
 2023-0054,Volta Redonda,Berg,54,,normal,RSSSF
 2023-0055,CRB,Anselmo Ramon,5,,normal,RSSSF
 2023-0055,CRB,Mike,11,,normal,RSSSF
@@ -5128,7 +5128,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0078,Fluminense,Keno,43,,normal,RSSSF
 2023-0078,Fluminense,John Kennedy,72,,normal,RSSSF
 2023-0079,São Paulo,Wellington Rato,62,,normal,RSSSF
-2023-0080,Athletico-PR,PK: 4-2 Alex Santana,63,,normal,RSSSF
+2023-0080,Athletico-PR,Alex Santana,63,,normal,RSSSF
 2023-0080,Athletico-PR,Alex Santana,81,,normal,RSSSF
 2023-0080,CRB,Anselmo Ramon,9,,normal,RSSSF
 2023-0081,Santos,Messias,50,,normal,RSSSF
@@ -5155,11 +5155,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0087,Flamengo,Pedro,87,,normal,RSSSF
 2023-0087,Maringá,Fabricio Bruno,39,,contra,RSSSF
 2023-0087,Maringá,Serginho,64,,normal,RSSSF
-2023-0088,Corinthians,PK: 5-4 Adson,2,,normal,RSSSF
+2023-0088,Corinthians,Adson,2,,normal,RSSSF
 2023-0088,Corinthians,Roger Guedes,90,3,normal,RSSSF
 2023-0090,Botafogo,Matheus Nascimento,4,,normal,RSSSF
 2023-0090,Botafogo,Janderson,87,,normal,RSSSF
-2023-0091,CSA,PK: 6-7 Tomas Bastos,41,,normal,RSSSF
+2023-0091,CSA,Tomas Bastos,41,,normal,RSSSF
 2023-0091,CSA,Thiaguinho,81,,normal,RSSSF
 2023-0091,Internacional,Alan Patrick,63,,normal,RSSSF
 2023-0092,Grêmio,Galdino,90,3,normal,RSSSF
@@ -5180,18 +5180,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0099,Botafogo,Luis Henrique,40,,normal,RSSSF
 2023-0100,Atlético-MG,Paulinho,66,,normal,RSSSF
 2023-0100,Atlético-MG,Paulinho,78,,normal,RSSSF
-2023-0101,Bahia,PK: 4-3 Cauly,69,,normal,RSSSF
+2023-0101,Bahia,Cauly,69,,normal,RSSSF
 2023-0101,Santos,Bruno Mezenga,90,4,normal,RSSSF
 2023-0102,Fortaleza,Lucero,72,,normal,RSSSF
 2023-0103,Grêmio,Villasanti,27,,normal,RSSSF
-2023-0104,Internacional,PK: 4-5 Nicolas Hernandez,19,,normal,RSSSF
+2023-0104,Internacional,Nicolas Hernandez,19,,normal,RSSSF
 2023-0104,Internacional,Igor Gomes,32,,normal,RSSSF
 2023-0104,Internacional,Pedro,45,2,normal,RSSSF
 2023-0104,América-MG,Juninho,76,,normal,RSSSF
-2023-0105,Botafogo,PK: 2-4 Tiquinho,16,,normal,RSSSF
-2023-0106,Corinthians,PK: 3-1 Matheus Bidu,32,,normal,RSSSF
+2023-0105,Botafogo,Tiquinho,16,,normal,RSSSF
+2023-0106,Corinthians,Matheus Bidu,32,,normal,RSSSF
 2023-0106,Corinthians,Roger Guedes,65,,normal,RSSSF
-2023-0107,São Paulo,PK: 5-3 Michel Araujo,26,,normal,RSSSF
+2023-0107,São Paulo,Michel Araujo,26,,normal,RSSSF
 2023-0107,Sport,Alisson Cassiano,44,,normal,RSSSF
 2023-0107,Sport,Sabino,51,,normal,RSSSF
 2023-0107,Sport,Sabino,90,4,normal,RSSSF
@@ -5204,14 +5204,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0112,Flamengo,Pedro,54,,normal,RSSSF
 2023-0112,Flamengo,Bruno Henrique,70,,normal,RSSSF
 2023-0112,Athletico-PR,Canobbio,6,,normal,RSSSF
-2023-0113,Grêmio,PK: 4-3 Villasanti,71,,normal,RSSSF
+2023-0113,Grêmio,Villasanti,71,,normal,RSSSF
 2023-0113,Bahia,Everaldo,45,4,normal,RSSSF
 2023-0114,Flamengo,Erick,45,,contra,RSSSF
 2023-0114,Flamengo,Gabriel Barbosa,90,2,normal,RSSSF
 2023-0115,Palmeiras,Joaquin Piquerez,33,,normal,RSSSF
 2023-0115,São Paulo,Caio Paulista,49,,normal,RSSSF
 2023-0115,São Paulo,David,88,,normal,RSSSF
-2023-0116,Corinthians,PK: 3-1 Renato Augusto,48,,normal,RSSSF
+2023-0116,Corinthians,Renato Augusto,48,,normal,RSSSF
 2023-0116,Corinthians,Yuri Alberto,65,,normal,RSSSF
 2023-0116,Corinthians,Roger Guedes,72,,normal,RSSSF
 2023-0116,América-MG,Martin Benitez,69,,normal,RSSSF

@@ -4493,3 +4493,29 @@ Confiança 11º), RJ 1973 (sem o Olaria x América: Bonsucesso 6º).
 as quartas de cada turno); PE 2010 (144: o torneio do interior); PR 1941 (2; 1 novo), 1981 (79), 1996 (158: o quadrangular de cada
 turno); RJ 1924 LMDT (98; 3 novos), 1971 (1), 1973 (14), 2 a menos; RN 1986 (48; 1 a menos, D-307); RS 2000 (112: a fase
 classificatória); SC 1951 (14), 1995 (175); SP 2014 (4) e A2 2014 (2). Teste de carga: OK nas 27.
+
+## Parecer da revisão de 02/01/2027 (2º, Brasil): reconferência do 518a58421 — 02/01/2027
+
+Nenhum campeão ou vice muda.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-570 | feito | os pacotes de bra-serie-c e bra-pi-1 entram no commit (a lista do commit anterior saiu do `git status` contra o HEAD local, antigo, e deixou de fora os arquivos iguais a ele); o "[og] Nome" vira gol contra com o nome limpo (`gols.py`; nenhum "og]" na Série C) |
+| RC5-638 (SE 2006), D-322 | feito | a classificação por rodada conta o W.O. e a vitória dada fora de campo como vitória sem gols e o empate de placar desconhecido como empate; o jogo sem resultado sai, sem zerar a fase: SE 2006 com as 180 linhas (Pirambu 38 pontos, como a página); de quebra, SE 1943, 1947, 1980, 2014 e 2022 ganham a classificação por rodada e a de 2008 fica completa |
+| RC5-635 | feito | caso a caso (JOGOS_ANULADOS): saem da conta PR 1981 Colorado 1-0 Toledo de 19/09 (6º Cascavel, 7º Operário, 8º Colorado, como a página); RJ 1909 os 3 do Bangu, 1926 Flamengo x São Cristóvão, 1929 América x Botafogo, 1931 SC Brasil x Flamengo de 22/11 (vale o W.O. de 27/12), 1932 SC Brasil x Vasco, 1935 FMD os 2 jogados de novo, 1963 Bonsucesso x Fluminense e Madureira x Vasco de 18/08; PI 1963 os 3 do Auto Esporte ("anulled"). Com os anulados fora, as tabelas da página de RJ 1909, 1926, 1932 e 1963 passam a fechar. As 6 datas corrigidas desses jogos (data/coleta/bra-rj-1/datas_corrigidas.csv) saem. Ficam: RJ 1935 FMD-0085 ("result stood") e SP 1988-0181 (é o jogo novo de 02/06; o cancelado de 18/05 não está no pacote; a nota conta a história) |
+| RC5-636, RC5-633 (RJ 1924 LMDT) | feito | os 3 jogos da Série B como vitória dada fora de campo aos adversários, sem gols, com o placar de campo e a nota na observação: São Paulo-Rio 19 pontos, 7º |
+| RC5-630 (AM 2022) | feito | o colchete da linha do jogo é dos autores (" \| " separa mandante e visitante): 218 dos 227 gols no gols.csv; ficam no texto 2022-0027 ("erica," na página) e 2022-0052 (os autores invertidos no placar) |
+| RC5-509 | feito | "[not played]" e "[date non available]" saem do texto dos autores (rótulo de baixo); "[cancelled]"/"[Cancelados]" caso a caso (NOTAS_D307 "fora"): GO 1982-0131, PB 1932-0015 e 0017, PB 1933-0043, PB 1983-0199, PR 1961-0208, PR 1962-0438; PE 1921-0028 com a nota na observação (o colchete sem "]" fecha) |
+| D-321 | feito | com isento, o empate nos pontos das fases comuns sai pelas vitórias e o saldo nessas fases (`desempate_d321`): SE 2013 Itabaiana à frente do Boca Júnior; RS 2001 Esportivo à frente do São José. **Mudam 4 terceiros** (todos com isento de verdade e empate nas fases comuns): AL 2002 Murici (CRB e CSA entram na 2ª fase; Murici e Corinthians-AL 2 pontos na fase final); RR 1983 Baré; RS 1939 Novo Hamburgo (perdeu a semifinal por W.O., sem gols, e o Gaúcho em campo, 1-2: o saldo 0 do W.O. o põe à frente; a conferir); SE 1997 Olímpico (como o site) |
+| RC5-631 | feito | a nota que continua à direita das linhas de baixo também quando a linha de baixo é uma data (`nota_em_coluna`, agora também no MT e no PR): RJ 2003-0060, MT 1977-0043, PR 2000-0038 inteiras (e o "[Apr 6]"/"[Mar 2]" volta a datar o jogo de baixo: PR 2000 Operário x Batel 06/04, MA 2021 IAPE x Moto Club 02/03); GO 1999-0003, MA 2021-0011 e PI 1989 (no Caiçara 1-0 4 de Julho de 07/06) pela página; MG 1958-0177 com a nota (depois da regra dos anulados); na observação da edição: GO 1985, PE 1986 e os 4 anulados da D-307 (MG 1920, 1933, 1955, RN 1986) |
+| RC5-632 | feito | CE 2002, MG 2004, PR 2005 e RJ 1953: o colchete de cima fechado na página, e o jogo de baixo é lido com os seus autores (Ceará 4-2 Boa Viagem, Social 1-2 Caldense, Rio Branco 0-2 Paraná, Botafogo 6-0 Bangu); PR 1941 o Neno no gols.csv |
+| RC5-634 | feito | CE 1923 sem o "Nov" (a data "[Nov ??]"); "Patric 'og", "Naldo og 7'" e "Arouca-og" como gol contra; Copa 2023 sem o "PK: x-y" no nome |
+| RC5-639 (SE 1953) | feito | os clubes que a tabela da Divisão Principal não traz seguem, entre si, a tabela do Interior: Passagem 10º, Propriá 11º, América 12º, ADM 13º, Itabaiana 14º |
+| RC5-640 | feito | PI 1961 e RO 1975: a correção da linha da tabela final na observação da edição |
+| RC5-641 (RJ 2002) | feito | a "COLOCAÇÃO FINAL" em português (`CLASSIFICACAO_PAGINA`): 5º Botafogo, 6º Flamengo, 7º Vasco, 8º Volta Redonda |
+| RC5-642 (PE 2002) | não feito | pede decisão: pela página e pelo saldo (D-263) o 4º é o Central; pela regra do RC5-480 (MA 1974: os pontos da última fase desempatam antes das vitórias) é o Intercontinental. Mudar a ordem da chave mexe em todas as edições |
+| RC5-583, RC5-482, RC5-483, RC5-490 | não feito | como antes (PA 2016; SE 1954, SE 1989; BA 1949, MG 1989, RS 1989, SE 1947) |
+
+Também: GO 1998, o "FIRST/SECOND STAGE" do quadrangular semifinal era a 1ª e a 2ª fase (o CRAC, eliminado nas quartas, virava isento e 3º pela D-321): agora "Semifinal"; Anápolis 3º, Atlético-GO 4º.
+
+**partida_id que mudam de jogo (contra 518a58421):** CE 2002 (3), GO 1998 (21), MA 2021 (2), MG 2004 (3), PI 1963 (14; 3 a menos), PR 1981 (34), 2000 (1), 2005 (2), 2024 (2; 1 a menos no total do PR), RJ 1909 (28), 1926 (21), 1929 (40), 1931 (22), 1932 (117), 1935 FMD (55), 1953 (1), 1963 (138; 11 a menos no RJ). Teste de carga: OK nas 27.

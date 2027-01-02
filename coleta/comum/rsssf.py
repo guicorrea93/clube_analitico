@@ -476,7 +476,9 @@ def nota_em_coluna(t: str) -> str:
     aberta = None   # índice (em saida) da linha de jogo com a nota aberta
     for l in t.split("\n"):
         if aberta is not None:
-            m = _JOGO_E_COLUNA.match(l)
+            # (ou a data do bloco de baixo à esquerda: "[Mar 5]      all players from Olaria were sent off, victory awarded",
+            # RJ 2003, MT 1977, PR 2000; RC5-631)
+            m = _JOGO_E_COLUNA.match(l) or re.match(r"^(?P<esq>[ \t]*\[[^\]\n]{3,20}\])[ \t]{3,}(?P<dir>[^\s\[].*?)[ \t]*$", l)
             if m and not re.match(r"\S.*?\s\d{1,2}\s*[-x]\s*\d{1,2}\s", m["dir"]):
                 saida[aberta] += " " + m["dir"]
                 saida.append(m["esq"])
@@ -1010,6 +1012,26 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             if (alvo.nota or "").strip() == m[1]:
                 alvo.nota = ""
             alvo.gols, j.gols = j.gols, ""
+    # os autores do jogo de baixo que a página colava no de cima ("... Ceará 4-2 Boa Viagem [Mota, ...]") vão para o jogo
+    # deles, quando ele está na página sem autores (o mesmo placar, o mando como na página ou trocado; RC5-632)
+    chave_nome = lambda n: re.sub(r"\W+", "", limpar_nome(n).casefold())
+    for j in jogos:
+        i = _corte_outro_jogo(j.gols.strip()) if j.gols else None
+        if i is None:
+            continue
+        for mo in re.finditer(r"([A-Za-zÀ-ÿ][^\[\]\d]*?)\s+(\d{1,2})\s*-\s*(\d{1,2})\s+([^\[\]\d]+?)\s*(\[[^\[\]]*\])",
+                              j.gols.strip()[i:]):
+            m, gm, gv, v, aut = mo[1], int(mo[2]), int(mo[3]), mo[4], mo[5]
+            m = re.sub(r"^.*?\d{4}\s+", "", m)   # ("24.10.1953 BOTAFOGO 6-0 BANGU": a data na frente)
+            for x in jogos:
+                if x is j or x.gols:
+                    continue
+                if ((chave_nome(x.mandante), chave_nome(x.visitante), x.gm, x.gv) == (chave_nome(m), chave_nome(v), gm, gv) or
+                        (chave_nome(x.mandante), chave_nome(x.visitante), x.gm, x.gv) == (chave_nome(v), chave_nome(m), gv, gm)):
+                    if chave_nome(x.mandante) != chave_nome(m):   # mando trocado: os lados dos autores também
+                        aut = "[" + "; ".join(reversed(aut.strip("[]").split(";"))).strip() + "]" if ";" in aut else aut
+                    x.gols = aut
+                    break
     for j in jogos:   # no texto dos autores, só os autores (RC5-509)
         if j.gols:
             j.gols, notas = separar_notas_dos_autores(j.gols)
@@ -1035,7 +1057,8 @@ _DATA_OUTRO = re.compile(r"\[\s*\d{2}[-/.]\d{2}(?:[-/.]\d{2,4})?\s*\]|\b\d{1,2}\
                          # (o mês inteiro ou abreviado: "[Junior 18'" e "[Marcelinho 40'" são autores)
                          r"(?i:\[\s*(?:jan(?:uary|eiro)?|feb(?:ruary)?|fev(?:ereiro)?|mar(?:ch|ço|co)?|apr(?:il)?|abr(?:il)?|"
                          r"may|mai(?:o)?|jun(?:e|ho)?|jul(?:y|ho)?|aug(?:ust)?|ago(?:sto)?|sep(?:t(?:ember)?)?|set(?:embro)?|"
-                         r"oct(?:ober)?|out(?:ubro)?|nov(?:ember|embro)?|dec(?:ember)?|dez(?:embro)?)\.?\s+\d{1,2}\b)")
+                         # (e o dia desconhecido: "[Nov ??]", CE 1923; RC5-634)
+                         r"oct(?:ober)?|out(?:ubro)?|nov(?:ember|embro)?|dec(?:ember)?|dez(?:embro)?)\.?\s+(?:\d{1,2}\b|\?+))")
 _RODAPE_LETRA = re.compile(r"\[[a-z]\]\s*\S")
 _PLACAR_OUTRO = re.compile(r"\b[A-ZÀ-Ý][\wÀ-ú.'-]*\s+\d{1,2}\s*-\s*\d{1,2}\s+[A-ZÀ-Ý]")
 _OUTRO_JOGO = re.compile(f"{_RODADA.pattern}|{_DATA_OUTRO.pattern}|{_PLACAR_OUTRO.pattern}")
@@ -1077,7 +1100,8 @@ def notas_d307(jogos: list, regras: list[tuple[str, str]]) -> None:
             if not m:
                 continue
             j.gols = re.sub(r"\s+", " ", j.gols[:m.start()] + " " + j.gols[m.end():]).strip()
-            if destino == "anulado":
+            # ("obs": a nota vai para a do jogo, que fica e conta; chamar depois da regra dos anulados, MG 1958, RC5-631)
+            if destino in ("anulado", "obs"):
                 j.nota = "; ".join(x for x in (j.nota, m[0].strip("[] ")) if x)
 
 
@@ -1090,7 +1114,14 @@ def separar_notas_dos_autores(texto: str) -> tuple[str, str]:
     ("[Fulano [og] 30']") ou sem o "]" fica como veio (RC5-570: 79 gols sumiam); e, sem nota a tirar, o texto volta
     intacto."""
     t = texto.strip()
+    # o rótulo do jogo ou do bloco de baixo, sozinho na linha ("[not played]", PB 1949; "[date non available]", SC 1955):
+    # não é autor nem nota deste jogo (RC5-509)
+    if re.fullmatch(r"(?i)\[\s*(?:not played|date non available|date unknown|unknown date)\s*\]", t):
+        return "", ""
     cortou = False
+    # a nota com o colchete sem fechar ("[Varzeano abandoned the championship", PE 1921): fecha (RC5-509)
+    if t.startswith("[") and t.count("[") == 1 and "]" not in t and _FRASE_NOTA.search(t):
+        t, cortou = t + "]", True
     if (i := _corte_outro_jogo(t)) is not None:
         t, cortou = _fechar_colchete(t[:i].rstrip()), True
     # o colchete dos autores aberto com a nota dentro ("[Mário de Castro (4), Orlando Vaz;  [This match has been started

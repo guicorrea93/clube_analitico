@@ -9,8 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 02/01/2027 (parecer de 02/01, a reconferência do 596e7d9d7; seção 6, "Parecer de 02/01/2027").
-Antes: 30/12/2026 (2º parecer de 30/12, parte 3). Antes: 30/12/2026 (2º parecer de 30/12, parte 2). Antes: 30/12/2026 (2º parecer de 30/12, parte 1). Antes: 30/12/2026 (parecer de 30/12, parte 3). Antes: 30/12/2026 (parecer de 30/12, parte 2). Antes: 30/12/2026 (parecer de 30/12, parte 1). Antes: 30/12/2026 (parte 3 do 2º parecer de 29/12, os baixos). Antes: 30/12/2026 (parte 2, os médios). Antes: 30/12/2026 (parte 1, D-263 e os altos). Antes: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C"). Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
+Última atualização: 02/01/2027 (2º parecer de 02/01, a reconferência do 518a58421; seção 6, "2º parecer de 02/01/2027").
+Antes: 02/01/2027 (parecer de 02/01, a reconferência do 596e7d9d7). Antes: 30/12/2026 (2º parecer de 30/12, parte 3). Antes: 30/12/2026 (2º parecer de 30/12, parte 2). Antes: 30/12/2026 (2º parecer de 30/12, parte 1). Antes: 30/12/2026 (parecer de 30/12, parte 3). Antes: 30/12/2026 (parecer de 30/12, parte 2). Antes: 30/12/2026 (parecer de 30/12, parte 1). Antes: 30/12/2026 (parte 3 do 2º parecer de 29/12, os baixos). Antes: 30/12/2026 (parte 2, os médios). Antes: 30/12/2026 (parte 1, D-263 e os altos). Antes: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C"). Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
 29/12/2026 (parte A do resto do recado de 26/12: datas, D-245, D-246; e RC5-360 e 367 do parecer de 29/12;
 seção 6, "Datas do recado de 26/12"). Antes: 29/12/2026 (recado da revisão de 26/12, 2º, D-254: RC5-269, 270, 273 e 241; seção 6, "Consertos que estão no
 ar"). Antes: 26/12/2026 (médios e baixos da revisão de 23/12, lote 4: AC, ES, TO e AP, com as D-179, D-190, D-191,
@@ -1467,6 +1467,17 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **Página em texto:** `CLASSIFICACAO_PAGINA` no SC (1951). **Comparações:** scratchpad p0201 (ordem_tudo.py, ids_rev.py,
   gols_cmp.py contra uma revisão; ver.py, jogos.py, pag.py, fases_clubes.py).
 - **Não feitos:** RC5-583 (PA 2016, separar os turnos); ES 1980 "Aor?" e RR 2006 "Le?s" (sem 2ª fonte).
+
+**2º parecer de 02/01/2027 (reconferência do 518a58421)**
+- **Lista do commit:** `git diff --name-only origin/main` (mais os novos), nunca o `git status` contra o HEAD local (antigo):
+  assim a Série C e o PI ficaram de fora do 518a58421.
+- **D-321:** `desempate_d321` na chave (com isento, vitórias e saldo nas fases comuns). **Anulados** caso a caso no
+  JOGOS_ANULADOS (RJ, PR, PI); a data corrigida de jogo que sai vai junto (datas_corrigidas.csv). **Rótulos** "[not played]",
+  "[date non available]" saem; "[cancelled]" por NOTAS_D307 "fora"; `notas_d307` tem também "obs" (chamar depois da regra).
+- **Leitor:** `nota_em_coluna` aceita a data à esquerda (e vale também no MT e no PR); a tabela final escolhida: os que ela
+  não traz seguem outra tabela final da página só entre si, nas vagas deles. `CLASSIFICACAO_PAGINA` também no RJ (2002).
+  `classificacao_rodada` do SE conta o W.O. **Gols:** "[og] Nome", "'og", "-og", "og 7'" = contra; "PK: x-y" sai (Copa).
+- **Pergunta aberta:** RC5-642 (PE 2002: D-263 x RC5-480).
 
 ## 7. Decisões do Guilherme já tomadas
 

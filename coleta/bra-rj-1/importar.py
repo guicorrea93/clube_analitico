@@ -197,6 +197,18 @@ OGOL_IGNORAR: dict[str, str] = {
 RSSSF_FORA: dict[tuple[int, str], str] = {}
 # jogos da RSSSF anulados: (ano, mandante, visitante, gols, gols) como na página -> motivo
 JOGOS_ANULADOS: dict[tuple, str] = {
+    # RC5-635 (como a D-307): os anulados ou cancelados de fato pela nota da página saem da conta; o jogado de novo fica
+    ("1909", "Bangu", "América", 0, 1): "anulado (\"match anulled\", a página)",
+    ("1909", "Bangu", "Fluminense", 0, 9): "anulado (\"match anulled\", a página)",
+    ("1909", "Bangu", "Riachuelo", 4, 2): "anulado (\"match anulled\", a página)",
+    ("1926", "Flamengo", "São Cristóvão", 3, 1): "01/08: \"match interrupted and cancelled\"",
+    ("1929", "América", "Botafogo", 1, 0): "11/08: \"match canceled\"",
+    ("1931", "SC Brasil", "Flamengo", 2, 3): "22/11: \"match annulled\"; vale o W.O. do Flamengo de 27/12",
+    ("1932", "SC Brasil", "Vasco", 1, 2): "08/05: \"match cancelled\"",
+    ("1935 FMD", "Botafogo", "Bangu", 2, 1): "11/08: \"match anulled and replayed in 24/Nov\"",
+    ("1935 FMD", "Vasco", "Botafogo", 1, 1): "15/09: \"match anulled and replayed in 06/Oct\"",
+    ("1963", "Bonsucesso", "Fluminense", 0, 3): "20/07: anulado pelo TJD (\"match cancelled\")",
+    ("1963", "Madureira", "Vasco", 1, 1): "18/08: anulado pelo TJD; jogado de novo em 25/09 (Madureira 1-2 Vasco)",
     ("1906", "F. ATHLETIC C", "RIACHUELO F. C", 5, 2): "jogo anotado depois da fonte, no fim da página (4/11/1906): o Riachuelo não "
                                                        "jogou o campeonato de 1906 (não está na tabela nem no ogol)",
     # 1928-1930: a página traz, no fim, a decisão da série de clubes de subúrbio (outra divisão), que não é do campeonato
@@ -1184,6 +1196,15 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         vb = (pv * cd[b3][1] + cd[b3][2], cd[b3][4] - cd[b3][5], pen[1])
         if va != vb:
             terceiro, quarto = (a3, b3) if va > vb else (b3, a3)
+    def desempate_d321(c):   # D-321: com isento, o empate nos pontos das fases comuns sai pelas vitórias e o saldo nelas
+        a = alcance[c]
+        if por_jogo(a) or rebaix_comum[a] or not isento[a] or not fases_comuns[a]:
+            return ()
+        k = frozenset(fases_comuns[a])
+        if k not in camp_fases:
+            camp_fases[k] = campanha([p for p in partidas if p.fase in k])
+        x = camp_fases[k].get(c) or [0] * 6
+        return (-x[1], -(x[4] - x[5]))
     def desempate_d247(c):   # D-247 A: depois dos pontos por jogo, saldo e gols pró por jogo da fase (ES 1977; RC5-491)
         if not por_jogo(alcance[c]):
             return ()
@@ -1193,7 +1214,7 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         x = camp[c]
         # (no empate de campanha, os pontos da última fase do clube desempatam antes das vitórias: MA 1974, o Sampaio, 3
         # pontos no Third Stage, à frente do Ferroviário, 2; RC5-480)
-        return (c != campeao, c not in co, c != vice, c != terceiro, c != quarto, -alcance[c], -ult(c), *desempate_d247(c),
+        return (c != campeao, c not in co, c != vice, c != terceiro, c != quarto, -alcance[c], -ult(c), *desempate_d321(c), *desempate_d247(c),
                 -pts_nivel(c), -pts(c), -pts_ultima(c), -x[1], -(x[4] - x[5]), -x[4], nome(c))
     ordem = sorted(camp, key=chave)
     # o vice calculado (o 2º da tabela) fica pela ordem sem os pontos por jogo (D-262: o vice vem das fontes)
@@ -1262,7 +1283,27 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
             meio = [c for c in linhas if c not in topo_c]
             teto = max((alcance[x] for x in meio), default=0)
             fora = [c for c in ordem if c not in topo_c and c not in linhas]
+            # (entre eles, a ordem de outra tabela final da página que os traga: a do Interior no SE 1953, RC5-639)
+            pos_outra: dict = {}
+            for tb2, l2, _ in tabs:
+                if tb2 is not tb and getattr(tb2, "classificacao_final", False) and not getattr(tb2, "soma", False):
+                    for k2, c2 in enumerate(l2):
+                        pos_outra.setdefault(c2, k2)
+            # (só entre os que a outra tabela traz, nas vagas que já eram deles: PB 1943, a tabela partida pelo "19 de Março")
+            vagas = [k for k, c in enumerate(fora) if c in pos_outra]
+            for k, c in zip(vagas, sorted((fora[k] for k in vagas), key=lambda c: pos_outra[c])):
+                fora[k] = c
             ordem = topo_c + [c for c in fora if alcance[c] > teto] + meio + [c for c in fora if alcance[c] <= teto]
+            fonte = "RSSSF (classificação final publicada, do 3º para baixo)"
+    # a classificação final que a página dá numa tabela que o leitor não lê (a "COLOCAÇÃO FINAL" em português de 2002): do
+    # 3º para baixo, pelos nomes do pacote (CLASSIFICACAO_PAGINA)
+    if str(ano) in CLASSIFICACAO_PAGINA:
+        pag = [next((c for c in ordem if nome(c) == n), None) for n in CLASSIFICACAO_PAGINA[str(ano)][0]]
+        if None in pag:
+            PARAR.append(f"{ano}: CLASSIFICACAO_PAGINA com nome que não é clube da edição")
+        else:
+            topo_c = [c for c in ordem if c == campeao or c in co or c == vice]
+            ordem = topo_c + [c for c in pag if c not in topo_c] + [c for c in ordem if c not in topo_c and c not in pag]
             fonte = "RSSSF (classificação final publicada, do 3º para baixo)"
     # clube com os jogos anulados pela federação depois do campeonato: vai para o fim da classificação (NO_FIM)
     fim = [c for c in ordem if nome(c) in NO_FIM.get(str(ano), {})]
@@ -1332,6 +1373,13 @@ VICES_MANUAIS: dict[str, tuple[str, str]] = {
 # clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
 # motivo}
 NO_FIM: dict[str, dict[str, str]] = {}
+# a classificação final da página numa tabela que o leitor não lê, do 3º para baixo: temporada -> (nomes do pacote, motivo)
+CLASSIFICACAO_PAGINA: dict[str, tuple[list[str], str]] = {
+    "2002": (["Bangu", "Friburguense", "Botafogo", "Flamengo", "Vasco", "Volta Redonda", "Madureira", "Olaria", "América-RJ",
+              "Entrerriense"],
+             "a \"COLOCAÇÃO FINAL\" da página (em português, com as colunas dos turnos, do octogonal, das semifinais e das "
+             "finais): \"Botafogo e Flamengo ficaram na frente do Vasco porque, no Octogonal, obtiveram mais pontos\" (RC5-641)"),
+}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {}
 

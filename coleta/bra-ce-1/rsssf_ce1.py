@@ -269,6 +269,9 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # Ceará 5-2 Fluminense de cima (RC5-506)
     ("ce1928.htm", [(r"(?m)^(?:---[ \t]*\?[ \t]*---|\[unknown\])[ \t]+(?=\S[^\n]*\d-\d)", "[unknown]\n",
                      "data desconhecida na linha do jogo")]),
+    # 2002: "[Litônio, Wisley, Maradona (2); Wilsinho)" fechado com ")": o Ceará 4-2 Boa Viagem de baixo entrava nos autores
+    # do Maranguape 4-1 Limoeiro e não era lido (os autores dele ficavam fora; RC5-632)
+    ("ce2002.htm", [(r"(Maradona \(2\); Wilsinho)\)", r"\1]", "colchete dos autores fechado com parêntese")]),
     # 2001: a nota do Juazeiro awd Guarany de 27/05 continua na linha da data de baixo ("[May 30]   favor of Juazeiro,
     # victory awarded to Juazeiro]"): a nota fica inteira no jogo e a data, sozinha na linha dela (o W.O. do Juazeiro,
     # RC5-577)

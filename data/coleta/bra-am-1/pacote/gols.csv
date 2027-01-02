@@ -2644,6 +2644,224 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0050,Manaus FC,Márcio Passos,90,7,normal,RSSSF
 2021-0050,São Raimundo,Rossini,9,,normal,RSSSF
 2021-0050,São Raimundo,Thiago Amazonense,45,,normal,RSSSF
+2022-0001,Manaus FC,Júnior Palmares,19,,normal,RSSSF
+2022-0002,Amazonas,Diogo Dolem,13,,normal,RSSSF
+2022-0002,Manauara EC,Patrick,10,,normal,RSSSF
+2022-0003,Operário-AM,Jerinha,25,,normal,RSSSF
+2022-0005,Nacional-AM,Pedro Augusto,19,,normal,RSSSF
+2022-0005,Nacional-AM,Caíque,41,,normal,RSSSF
+2022-0006,Cliper,Acassio,63,,normal,RSSSF
+2022-0006,Cliper,Raphinha,78,,normal,RSSSF
+2022-0006,Penarol-AM,Ezequiel,44,,normal,RSSSF
+2022-0008,Manaus FC,Silvano,27,,normal,RSSSF
+2022-0008,Manaus FC,Alvinho,50,,normal,RSSSF
+2022-0008,São Raimundo,Werlleson,45,2,normal,RSSSF
+2022-0009,Amazonas,Ibson,15,,normal,RSSSF
+2022-0010,Cliper,Binho,9,,normal,RSSSF
+2022-0010,Cliper,Felipe,63,,normal,RSSSF
+2022-0010,Cliper,Felipe,75,,normal,RSSSF
+2022-0010,Cliper,Felipe,91,,normal,RSSSF
+2022-0010,Cliper,Wendel,90,1,normal,RSSSF
+2022-0011,Iranduba,Diego,43,,normal,RSSSF
+2022-0012,Fast-AM,Radamés,41,,normal,RSSSF
+2022-0012,Penarol-AM,Pedro Igor,45,2,normal,RSSSF
+2022-0013,Penarol-AM,Erivelton,24,,normal,RSSSF
+2022-0013,Itacoatiara FC,Cristian,90,2,normal,RSSSF
+2022-0014,São Raimundo,Cléberson,3,,normal,RSSSF
+2022-0014,Fast-AM,Alex,35,,normal,RSSSF
+2022-0014,Fast-AM,Neto,90,4,normal,RSSSF
+2022-0015,Amazonas,Gabriel Davis,87,,normal,RSSSF
+2022-0015,Manaus FC,Alvinho,18,,normal,RSSSF
+2022-0016,Princesa,Eric,5,,normal,RSSSF
+2022-0016,Princesa,Jerferson Monte Alegre,39,,normal,RSSSF
+2022-0016,Princesa,Jerferson Monte Alegre,65,,normal,RSSSF
+2022-0017,Nacional-AM,Pedro Augusto,36,,normal,RSSSF
+2022-0017,Nacional-AM,Pingo,59,,normal,RSSSF
+2022-0018,Cliper,Binho,90,3,normal,RSSSF
+2022-0018,Iranduba,Naílton,45,3,normal,RSSSF
+2022-0019,Fast-AM,Rafael Tanque,53,,normal,RSSSF
+2022-0019,Fast-AM,George,59,,normal,RSSSF
+2022-0020,Manaus FC,Alvinho,29,,normal,RSSSF
+2022-0020,Manaus FC,Jackie Chan,77,,normal,RSSSF
+2022-0020,Princesa,Ivan,55,,normal,RSSSF
+2022-0020,Princesa,Max,90,5,normal,RSSSF
+2022-0021,Amazonas,Soares,59,,normal,RSSSF
+2022-0021,Amazonas,Dedeco,73,,normal,RSSSF
+2022-0022,Iranduba,Domingos,12,,normal,RSSSF
+2022-0022,Iranduba,Vitor Felix,23,,normal,RSSSF
+2022-0022,Iranduba,Fafa Hissendjy,49,,normal,RSSSF
+2022-0022,Iranduba,Fafa Hissendjy,68,,normal,RSSSF
+2022-0022,Iranduba,Cocote,90,3,normal,RSSSF
+2022-0023,Nacional-AM,Lopeu,46,,normal,RSSSF
+2022-0024,Manauara EC,Giovanni,33,,normal,RSSSF
+2022-0024,Manauara EC,Michel Potiguar,42,,normal,RSSSF
+2022-0024,Manauara EC,Matheus Sacramento,45,3,normal,RSSSF
+2022-0025,Manauara EC,Matheus Sacramento,25,,normal,RSSSF
+2022-0025,Manauara EC,Matheus Sacramento,43,,normal,RSSSF
+2022-0025,Manauara EC,Kamdem,56,,normal,RSSSF
+2022-0026,Amazonas,Igor Quadrado,42,,normal,RSSSF
+2022-0026,Fast-AM,Bruce,51,,normal,RSSSF
+2022-0028,Cliper,Raphinha,6,,normal,RSSSF
+2022-0028,Operário-AM,Juda,13,,normal,RSSSF
+2022-0028,Operário-AM,Pedro Vitor,90,,normal,RSSSF
+2022-0029,Itacoatiara FC,Josivaldo,33,,normal,RSSSF
+2022-0029,Itacoatiara FC,Breno,47,,normal,RSSSF
+2022-0029,Iranduba,Rafael,28,,normal,RSSSF
+2022-0029,Iranduba,José,75,,normal,RSSSF
+2022-0030,Nacional-AM,Matheus Padilha,34,,normal,RSSSF
+2022-0030,Nacional-AM,Lucas Lopeu,55,,normal,RSSSF
+2022-0030,Nacional-AM,Jô,90,,normal,RSSSF
+2022-0031,Operário-AM,Hemerson,45,2,normal,RSSSF
+2022-0031,Operário-AM,Hemerson,51,,normal,RSSSF
+2022-0031,Operário-AM,Hemerson,90,2,normal,RSSSF
+2022-0031,Operário-AM,Marcelo,64,,normal,RSSSF
+2022-0031,Penarol-AM,Pedro Igor,15,,normal,RSSSF
+2022-0032,Princesa,Miliano,45,2,normal,RSSSF
+2022-0033,Fast-AM,Rafael Tanque,90,2,penalti,RSSSF
+2022-0033,Iranduba,Douglas,30,,contra,RSSSF
+2022-0034,Manaus FC,Rafael Rosa,3,,normal,RSSSF
+2022-0034,Manaus FC,Jackie Chan,8,,normal,RSSSF
+2022-0034,Manaus FC,Jackie Chan,54,,normal,RSSSF
+2022-0034,Manaus FC,Vitinho,12,,normal,RSSSF
+2022-0034,Manaus FC,Gilson,38,,normal,RSSSF
+2022-0034,Manaus FC,Alvinho,61,,normal,RSSSF
+2022-0034,Cliper,Binho,81,,normal,RSSSF
+2022-0036,Manauara EC,Guilherme Moller,52,,normal,RSSSF
+2022-0037,Manaus FC,Jackie Chan,40,,normal,RSSSF
+2022-0037,Manaus FC,Júnior Palmares,72,,normal,RSSSF
+2022-0037,Manaus FC,Claudinho,85,,normal,RSSSF
+2022-0037,Manaus FC,Alvinho,87,,normal,RSSSF
+2022-0038,Princesa,Fabrico,90,1,normal,RSSSF
+2022-0038,Fast-AM,Bruce,90,3,normal,RSSSF
+2022-0039,Nacional-AM,Gonçalves,24,,normal,RSSSF
+2022-0039,Nacional-AM,Thiago Spice,60,,normal,RSSSF
+2022-0039,Amazonas,Biel Potiguar,72,,normal,RSSSF
+2022-0040,Cliper,Binho,22,,normal,RSSSF
+2022-0040,São Raimundo,Ramon Tanque,8,,normal,RSSSF
+2022-0040,São Raimundo,Ramon Tanque,13,,normal,RSSSF
+2022-0040,São Raimundo,Ramon Tanque,21,,normal,RSSSF
+2022-0040,São Raimundo,David Cruz,54,,normal,RSSSF
+2022-0040,São Raimundo,Diego Vitor,59,,normal,RSSSF
+2022-0040,São Raimundo,Leozinho,66,,normal,RSSSF
+2022-0041,Operário-AM,Pedro Guga,54,,normal,RSSSF
+2022-0041,Operário-AM,Marcelinho,83,,normal,RSSSF
+2022-0042,Iranduba,Lucas,83,,normal,RSSSF
+2022-0042,Iranduba,Danilson,87,,normal,RSSSF
+2022-0042,Manauara EC,Michel Potiguar,1,,normal,RSSSF
+2022-0043,São Raimundo,Diego Vitor,18,,normal,RSSSF
+2022-0043,São Raimundo,Diego Vitor,19,,normal,RSSSF
+2022-0043,São Raimundo,Rossini,26,,normal,RSSSF
+2022-0043,São Raimundo,Lucas Peteca,66,,normal,RSSSF
+2022-0043,São Raimundo,Negueba,86,,normal,RSSSF
+2022-0044,Amazonas,Soares,12,,normal,RSSSF
+2022-0044,Amazonas,Soares,79,,normal,RSSSF
+2022-0044,Cliper,Adrianinho,8,,normal,RSSSF
+2022-0048,Manaus FC,Alvinho,16,,normal,RSSSF
+2022-0048,Manaus FC,Thiaguinho,39,,normal,RSSSF
+2022-0048,Manaus FC,Júnior Palmares,43,,normal,RSSSF
+2022-0048,Manaus FC,Silvano,48,,normal,RSSSF
+2022-0048,Manaus FC,Rafael Rosa,61,,normal,RSSSF
+2022-0048,Manaus FC,Toninho,85,,normal,RSSSF
+2022-0050,Nacional-AM,Pingo,4,,normal,RSSSF
+2022-0050,Fast-AM,Felipe,53,,normal,RSSSF
+2022-0050,Fast-AM,Pedro,87,,normal,RSSSF
+2022-0051,Princesa,Miliano,18,,penalti,RSSSF
+2022-0051,Princesa,Toró,20,,normal,RSSSF
+2022-0051,Princesa,Toró,77,,normal,RSSSF
+2022-0051,Princesa,Max,39,,normal,RSSSF
+2022-0051,Princesa,Frank,81,,normal,RSSSF
+2022-0051,Princesa,Ivan,88,,normal,RSSSF
+2022-0051,Princesa,Jerferson Monte Alegre,90,,normal,RSSSF
+2022-0053,Iranduba,Elanardo,64,,normal,RSSSF
+2022-0053,Manaus FC,Claudinho,66,,normal,RSSSF
+2022-0054,São Raimundo,Fernando Júnior,3,,normal,RSSSF
+2022-0054,São Raimundo,David Cruz,20,,normal,RSSSF
+2022-0054,São Raimundo,Diego Vitor,40,,penalti,RSSSF
+2022-0054,São Raimundo,Diego Vitor,74,,normal,RSSSF
+2022-0054,São Raimundo,Jussimar,42,,penalti,RSSSF
+2022-0054,São Raimundo,Rodrigo Amorim,60,,normal,RSSSF
+2022-0054,São Raimundo,Ramon,86,,normal,RSSSF
+2022-0055,Fast-AM,Radamés,,,normal,RSSSF
+2022-0055,Fast-AM,Oswaldinho,,,normal,RSSSF
+2022-0056,Manaus FC,Moreira,10,,normal,RSSSF
+2022-0056,Manaus FC,Silvano,16,,normal,RSSSF
+2022-0056,Manaus FC,Alvinho,58,,normal,RSSSF
+2022-0056,Manaus FC,Mendonça,78,,contra,RSSSF
+2022-0057,São Raimundo,Ramon Tanque,78,,normal,RSSSF
+2022-0057,Iranduba,Fafa Hissendjy,36,,normal,RSSSF
+2022-0057,Iranduba,Davi Torres,58,,normal,RSSSF
+2022-0058,Princesa,Ivan,67,,normal,RSSSF
+2022-0059,Amazonas,Soares,2,,normal,RSSSF
+2022-0059,Amazonas,Soares,23,,normal,RSSSF
+2022-0059,Amazonas,Ibson,10,,normal,RSSSF
+2022-0059,Amazonas,Diogo Dolem,20,,normal,RSSSF
+2022-0059,Amazonas,Gabriel Davis,26,,normal,RSSSF
+2022-0059,Amazonas,Gabriel Davis,37,,normal,RSSSF
+2022-0059,Amazonas,Dedeco,,,normal,RSSSF
+2022-0060,Nacional-AM,Madson,9,,normal,RSSSF
+2022-0060,Nacional-AM,Pingo,21,,normal,RSSSF
+2022-0060,Nacional-AM,Pingo,32,,normal,RSSSF
+2022-0060,Nacional-AM,Thiago Spice,39,,normal,RSSSF
+2022-0060,Nacional-AM,Thiago Spice,81,,normal,RSSSF
+2022-0060,Nacional-AM,Digão,55,,normal,RSSSF
+2022-0060,Nacional-AM,Alison,77,,normal,RSSSF
+2022-0060,Nacional-AM,Erivan,83,,normal,RSSSF
+2022-0060,Nacional-AM,Yuri,89,,normal,RSSSF
+2022-0060,Cliper,Luiz Henrique,42,,normal,RSSSF
+2022-0061,Fast-AM,Radamés,1,,normal,RSSSF
+2022-0061,Fast-AM,Clécio,39,,normal,RSSSF
+2022-0061,Fast-AM,Maranhão,44,,normal,RSSSF
+2022-0061,Fast-AM,Maranhão,73,,normal,RSSSF
+2022-0061,Fast-AM,Digão,51,,normal,RSSSF
+2022-0061,Fast-AM,Alex,82,,normal,RSSSF
+2022-0063,Itacoatiara FC,Marcelo,26,,penalti,RSSSF
+2022-0063,Princesa,Max,16,,normal,RSSSF
+2022-0063,Princesa,Max,59,,normal,RSSSF
+2022-0063,Princesa,Miliano,35,,penalti,RSSSF
+2022-0063,Princesa,Miliano,50,,penalti,RSSSF
+2022-0063,Princesa,Frank,37,,normal,RSSSF
+2022-0063,Princesa,Jonas,62,,normal,RSSSF
+2022-0063,Princesa,Felipe Tiririca,63,,normal,RSSSF
+2022-0063,Princesa,Lucas Fabrício,79,,normal,RSSSF
+2022-0063,Princesa,Sidi,83,,normal,RSSSF
+2022-0064,Amazonas,Domingos,79,,contra,RSSSF
+2022-0065,Manauara EC,Matheus Sacramento,50,,normal,RSSSF
+2022-0065,Manauara EC,Danilo,63,,normal,RSSSF
+2022-0065,Manauara EC,Michel,72,,normal,RSSSF
+2022-0065,Manauara EC,Michel,85,,normal,RSSSF
+2022-0065,São Raimundo,Ramon Tanque,20,,normal,RSSSF
+2022-0067,Amazonas,Soares,47,,normal,RSSSF
+2022-0068,Operário-AM,Marcelinho,84,,falta,RSSSF
+2022-0068,Princesa,Max,31,,normal,RSSSF
+2022-0069,Manauara EC,Sacramento,3,,normal,RSSSF
+2022-0069,Manaus FC,Paranhos,8,,normal,RSSSF
+2022-0070,Iranduba,Dan,26,,normal,RSSSF
+2022-0070,Nacional-AM,Jô,45,,falta,RSSSF
+2022-0070,Nacional-AM,Thiago Spice,79,,normal,RSSSF
+2022-0071,Fast-AM,Cris Maranhense,46,,normal,RSSSF
+2022-0071,Fast-AM,China,86,,normal,RSSSF
+2022-0072,Nacional-AM,Caíque,7,,normal,RSSSF
+2022-0072,Nacional-AM,Madson,22,,normal,RSSSF
+2022-0073,Princesa,Felipe,90,3,normal,RSSSF
+2022-0073,Operário-AM,Marcelinho,83,,penalti,RSSSF
+2022-0074,Manaus FC,Rafael Ibiapino,90,5,normal,RSSSF
+2022-0074,Manauara EC,Sacramento,44,,normal,RSSSF
+2022-0075,Manaus FC,Gutierrez,28,,normal,RSSSF
+2022-0076,Fast-AM,Pedro Pires,74,,normal,RSSSF
+2022-0076,Fast-AM,Felipe Matheus,90,4,normal,RSSSF
+2022-0076,Princesa,Max,36,,normal,RSSSF
+2022-0077,Nacional-AM,Madson,68,,normal,RSSSF
+2022-0077,Nacional-AM,Thiago Spice,81,,normal,RSSSF
+2022-0077,Manaus FC,Júnior Palmares,30,,normal,RSSSF
+2022-0077,Manaus FC,Rafael Ibiapino,45,1,normal,RSSSF
+2022-0078,Princesa,Max,6,,penalti,RSSSF
+2022-0078,Princesa,Max,54,,penalti,RSSSF
+2022-0079,Manaus FC,Gílson,58,,normal,RSSSF
+2022-0079,Manaus FC,Moreira,82,,normal,RSSSF
+2022-0079,Princesa,Max,84,,normal,RSSSF
+2022-0080,Princesa,Jonas,66,,normal,RSSSF
+2022-0080,Manaus FC,Júnior Palmares,64,,normal,RSSSF
+2022-0080,Manaus FC,Rayne,89,,normal,RSSSF
 2023-0002,Iranduba,Alexandre,41,,normal,RSSSF
 2023-0002,Princesa,Ivanzinho,11,,normal,RSSSF
 2023-0002,Princesa,Felipe Eduardo,76,,normal,RSSSF

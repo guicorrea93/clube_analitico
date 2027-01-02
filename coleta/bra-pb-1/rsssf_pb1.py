@@ -643,7 +643,10 @@ ANULADO = re.compile(r"\bannul|\bcancel|\banulad", re.I)
 # "anulado" (anulado de fato: sai da conta, D-59) ou "fora" (a palavra é de outra linha da página: o jogo fica e conta)
 NOTAS_D307: dict[str, list[tuple[str, str]]] = {
     "1931": [(r"\[cancelled matches\]", "fora")],
-    "1932": [(r"\[cancelled match(?:es)?\]", "fora")],
+    "1932": [(r"\[cancelled(?: match(?:es)?)?\]", "fora")],
+    # "[cancelled]" é o rótulo do jogo de baixo, não jogado; o jogo onde ficou conta (RC5-509, como a D-307)
+    "1933": [(r"\[cancelled\]", "fora")],
+    "1983": [(r"\[cancelled\]", "fora")],
 }
 ANULADOS: dict[str, list] = {}
 

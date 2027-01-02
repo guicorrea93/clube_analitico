@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 113, de 1915 a 2026.
-- **Jogos:** 11513; **gols:** 31056; **gols com autor:** 24391 (79%); **cartões:** 0.
+- **Jogos:** 11513; **gols:** 31056; **gols com autor:** 24394 (79%); **cartões:** 0.
 - **Clubes:** 96; **artilheiros:** 111 temporadas com artilheiro (122 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 49 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2517 linhas.
-- **No banco (`db/futebol.db`):** sim (113 edições, 11516 jogos).
+- **No banco (`db/futebol.db`):** sim (113 edições, 11513 jogos).
 - **Observação da competição:** 1ª divisão de Minas Gerais, de 1915 a 2026 (até os anos 1940 com os clubes de Belo Horizonte e arredores). Em 1932 houve duas ligas, e a FMF reconhece os dois títulos: cada torneio é uma edição ("1932 LMDT" e "1932 AMEG"). 1956 teve título dividido (Atlético e Cruzeiro).
 
 ## 2. Fontes e regras
@@ -42,11 +42,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 1732 | 100% | 0% | 87% | 0% | 0% | 0% | 93% | 0.0 |
 | 1980s | 1996 | 100% | 1% | 62% | 0% | 0% | 0% | 66% | 0.0 |
 | 1990s | 1822 | 100% | 1% | 83% | 0% | 0% | 0% | 16% | 0.0 |
-| 2000s | 805 | 100% | 75% | 73% | 0% | 0% | 7% | 98% | 0.0 |
+| 2000s | 805 | 100% | 75% | 73% | 0% | 0% | 7% | 99% | 0.0 |
 | 2010s | 736 | 100% | 100% | 90% | 0% | 0% | 0% | 96% | 0.0 |
 | 2020s | 443 | 100% | 100% | 88% | 0% | 0% | 0% | 98% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 11499; ogol: 14.
+**Fonte de cada jogo:** RSSSF Brasil: 11500; ogol: 13.
 
 ## 5. Formato ao longo do tempo
 
@@ -189,9 +189,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições:**
 
+- 1920: o Yale 5-6 Sete de Setembro de 16/01/1921 foi cancelado pela LMDT e jogado de novo em 20/02: fica de fora (D-307)
 - 1925: campeonato de poucos jogos (4 na RSSSF), considerado inexistente pela liga em dezembro de 1925; a FMF homologou o título do América em 2012; sem vice
 - 1932 LMDT: torneio da LMDT (Liga Mineira de Desportos Terrestres); no mesmo ano a AMEG fez o seu ("1932 AMEG"), e a FMF reconhece os dois campeões
 - 1932 AMEG: torneio da AMEG (Associação Mineira de Esportes Gerais); no mesmo ano a LMDT fez o seu ("1932 LMDT"), e a FMF reconhece os dois campeões
+- 1933: o Tupynambás 2-2 Tupi de 05/11 foi anulado pelo tribunal em 04/01/1934, sem vencedor: fica de fora (D-307)
+- 1955: o Atlético 1-0 Villa Nova de 25/09 foi interrompido (21 expulsos) e anulado pelo tribunal, com novo jogo: fica de fora (D-307)
 - 1956: título dividido entre Atlético e Cruzeiro (D-07); sem vice
 - 2002: Atlético, Cruzeiro e América (os clubes mineiros da Copa Sul-Minas) não jogaram o campeonato
 
@@ -244,6 +247,9 @@ Registradas nos módulos de `coleta/bra-mg-1/`; cada uma também aparece no rela
 - **1925:** campeonato de poucos jogos (4 na RSSSF), considerado inexistente pela liga em dezembro de 1925; a FMF homologou o título do América em 2012; sem vice
 - **1956:** título dividido entre Atlético e Cruzeiro (D-07); sem vice
 - **2002:** Atlético, Cruzeiro e América (os clubes mineiros da Copa Sul-Minas) não jogaram o campeonato
+- **1920:** o Yale 5-6 Sete de Setembro de 16/01/1921 foi cancelado pela LMDT e jogado de novo em 20/02: fica de fora (D-307)
+- **1933:** o Tupynambás 2-2 Tupi de 05/11 foi anulado pelo tribunal em 04/01/1934, sem vencedor: fica de fora (D-307)
+- **1955:** o Atlético 1-0 Villa Nova de 25/09 foi interrompido (21 expulsos) e anulado pelo tribunal, com novo jogo: fica de fora (D-307)
 
 ### Clube trocado pelo ogol numa temporada (código -> código) (`importar.CORRIGE_OGOL`)
 
@@ -444,7 +450,7 @@ Registradas nos módulos de `coleta/bra-mg-1/`; cada uma também aparece no rela
 - **mg2001.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)
 - **mg2002.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)
 - **mg2003.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)
-- **mg2004.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)
+- **mg2004.htm:** colchete dos autores sem o "]"; letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)
 - **mg2005.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou); semifinal: a página escreve "URT 0-4 URT"; o adversário era o Ipatinga (ogol; volta Ipatinga 2-2 URT)
 - **mg2006.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)
 - **mg2007.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)

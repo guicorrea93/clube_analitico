@@ -88,7 +88,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1960 | RSSSF | 10 | 51 (0) | 242 | 0 | 3 / 0 | River-PI | RSSSF (classificação geral publicada) |
 | 1961 | RSSSF | 10 | 60 (0) | 179 | 0 | 1 / 2 | River-PI | RSSSF (classificação geral publicada) |
 | 1962 | RSSSF | 7 | 48 (0) | 152 | 0 | 3 / 0 | River-PI | RSSSF (classificação geral publicada) |
-| 1963 | RSSSF | 7 | 59 (0) | 177 | 3 | 0 / 3 | River-PI | RSSSF (classificação geral publicada) |
+| 1963 | RSSSF | 7 | 56 (0) | 162 | 3 | 1 / 2 | River-PI | RSSSF (classificação geral publicada) |
 | 1964 | RSSSF | 7 | 58 (0) | 169 | 0 | 5 / 1 | Flamengo-PI | RSSSF (classificação geral publicada) |
 | 1965 | RSSSF | 7 | 57 (0) | 169 | 0 | 3 / 2 | Flamengo-PI | RSSSF (classificação geral publicada) |
 | 1966 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -426,14 +426,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1963
 
 - tabela publicada x jogos — Primeira fase / -: Flamengo-PI tabela [12, 5, 2, 5, 15, 12] jogos [12, 5, 2, 5, 14, 11] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Comercial-PI tabela [12, 3, 3, 6, 18, 19] jogos [14, 4, 4, 6, 21, 21] — a tabela conta 12 jogos e as fontes trazem 14
-- tabela publicada x jogos — Primeira fase / -: Auto Esporte-PI tabela [12, 3, 3, 6, 13, 15] jogos [14, 3, 4, 7, 16, 19] — a tabela conta 12 jogos e as fontes trazem 14
-- tabela publicada x jogos — Segunda fase / -: River-PI tabela [4, 3, 1, 0, 15, 5] jogos [5, 3, 1, 1, 18, 9] — a tabela conta 4 jogos e as fontes trazem 5
-- tabela publicada x jogos — Segunda fase / -: Flamengo-PI tabela [4, 1, 2, 1, 6, 6] jogos [5, 2, 2, 1, 9, 7] — a tabela conta 4 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase final / -: River-PI tabela [19, 13, 5, 1, 49, 14] jogos [20, 13, 5, 2, 52, 18] — a tabela conta 19 jogos e as fontes trazem 20
-- tabela publicada x jogos — Fase final / -: Flamengo-PI tabela [16, 6, 4, 6, 21, 18] jogos [17, 7, 4, 6, 23, 18] — a tabela conta 16 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase final / -: Comercial-PI tabela [16, 4, 4, 8, 24, 30] jogos [17, 4, 5, 8, 25, 31] — a tabela conta 16 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase final / -: Auto Esporte-PI tabela [13, 3, 3, 7, 14, 17] jogos [16, 4, 4, 8, 21, 25] — a tabela conta 13 jogos e as fontes trazem 16
+- tabela publicada x jogos — Primeira fase / -: Comercial-PI tabela [12, 3, 3, 6, 18, 19] jogos [13, 4, 3, 6, 19, 19] — a tabela conta 12 jogos e as fontes trazem 13
+- tabela publicada x jogos — Primeira fase / -: Auto Esporte-PI tabela [12, 3, 3, 6, 13, 15] jogos [13, 3, 3, 7, 14, 17] — a tabela conta 12 jogos e as fontes trazem 13
+- tabela publicada x jogos — Fase final / -: Flamengo-PI tabela [16, 6, 4, 6, 21, 18] jogos [16, 6, 4, 6, 20, 17] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Comercial-PI tabela [16, 4, 4, 8, 24, 30] jogos [16, 4, 4, 8, 23, 29] — há jogo do clube sem conferência no ogol
+- jogo anulado fica de fora (1): Auto Esporte 2-2 Comercial — 17/12: anulado ("anulled", a página)
+- jogo anulado fica de fora (1): Ríver 3-4 Auto Esporte — 25/01/1964: anulado ("anulled", a página)
+- jogo anulado fica de fora (1): Flamengo 3-1 Auto Esporte — 02/02/1964: anulado ("anulled", a página)
 - jogo anulado ou cancelado fica de fora: Comercial 2-0 Ríver (1963-07-28) [cancelled]
 - jogo anulado ou cancelado fica de fora: Flamengo 2-0 Piauí (1963-07-29) [cancelled]
 

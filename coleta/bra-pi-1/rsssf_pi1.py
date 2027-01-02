@@ -394,10 +394,13 @@ _POR_PAGINA: list[tuple[str, list]] = [
                      "o 2º jogo da final do 2º turno, sem placar")]),
     # 1989: dois jogos sem placar (um interrompido pela chuva e terminado em 07/06, outro adiado para 17/06; os dois
     # estão mais abaixo na página): viram nota
-    ("pi1989.htm", [(r"(?m)^\[May 28\] Caiçara - 4 de Julho[ \t]+\[interrupted[^\n]*\n(\[May 30\] Ríver 0-0 Auto Esporte)[ \t]+"
-                     r"finished in 07/06\]",
-                     "(28/05: Caiçara - 4 de Julho, interrompido aos 55' pela chuva e terminado em 07/06)\n\\1",
+    # (o 4 de Julho já chega como "Quatro de Julho"; a nota vai para o jogo de 07/06, o mesmo jogo terminado: RC5-631)
+    ("pi1989.htm", [(r"(?m)^\[May 28\] Caiçara - (?:4|Quatro) de Julho[ \t]+\[interrupted[^\n]*\n(\[May 30\] Ríver 0-0 Auto "
+                     r"Esporte)[ \t]+finished in 07/06\]", r"\1",
                      "jogo interrompido, sem placar (o de 07/06 é o mesmo jogo)"),
+                    (r"(?m)^(\[Jun 7\] Caiçara 1-0 (?:4|Quatro) de Julho)[ \t]*$",
+                     r"\1  [interrupted at 55' due to rain on May 28; finished in 07/06]",
+                     "a nota do jogo interrompido em 28/05 e terminado em 07/06"),
                     (r"(?m)^\[Jun 4\] Paysandu - Caiçara[ \t]+\[postponed to 17/06\]", "(04/06: Paysandu - Caiçara, adiado para 17/06)",
                      "jogo adiado, sem placar (o de 17/06 é o mesmo jogo)")]),
     # 1997: a final do 1º turno decidida na prorrogação ("[Picos won 2-0 in extra time]"): os gols entram no placar

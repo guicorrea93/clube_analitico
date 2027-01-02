@@ -893,6 +893,12 @@ def ler(temporada: str):
     import edicoes
     if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
         rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
+    if temporada == "2022":
+        # os autores no colchete da linha do jogo ("Princesa 3-0 Operário [Eric 05, Jerferson Monte Alegre (2) 39, 65]",
+        # "[Felipe 90+3 | Marcelinho 83p]": " | " separa mandante e visitante), que o leitor guardava como nota (RC5-630)
+        for j in jogos:
+            if j.nota and not j.gols and j.gm is not None and re.search(r"\d", j.nota) and not rsssf._FRASE_NOTA.search(j.nota):
+                j.gols, j.nota = "[" + re.sub(r"\s*\|\s*", "; ", j.nota) + "]", ""
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase) and not JOGO_FORA.match(j.fase)]
     jogos = [j for j in jogos if not (FORA_DO_CAMPEONATO.search(j.mandante.strip()) or FORA_DO_CAMPEONATO.search(j.visitante.strip()))]

@@ -2,7 +2,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1906,31,30,1,0,141,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense)
 1907,12,12,1,0,38,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense / Botafogo)
 1908,30,30,1,0,103,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense)
-1909,33,30,0,1,171,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense); divergências explicadas no relatório
+1909,30,30,1,0,155,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense)
 1910,30,30,1,0,156,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: Botafogo)
 1911,12,12,0,0,50,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense)
 1912 AFRJ,27,30,1,2,138,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: -); divergências explicadas no relatório
@@ -18,21 +18,21 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1921,87,44,2,1,338,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
 1922,86,43,0,2,311,0,campeão América-RJ (RSSSF: América Football Club; Wikipédia: America); divergências explicadas no relatório
 1923,114,57,1,1,455,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco); divergências explicadas no relatório
-1924 LMDT,156,156,2,1,542,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: -); divergências explicadas no relatório
+1924 LMDT,156,156,2,1,535,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: -); divergências explicadas no relatório
 1924 AMEA,57,56,1,0,266,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: -)
 1925,91,90,1,0,395,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
-1926,91,90,0,1,478,0,campeão São Cristóvão (RSSSF: São Cristóvão Athletico Clube; Wikipédia: São Cristóvão); divergências explicadas no relatório
+1926,90,90,1,0,474,0,campeão São Cristóvão (RSSSF: São Cristóvão Athletico Clube; Wikipédia: São Cristóvão)
 1927,90,90,1,0,468,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
 1928,100,100,0,1,421,0,campeão América-RJ (RSSSF: América Football Club; Wikipédia: America); divergências explicadas no relatório
-1929,114,113,0,1,465,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco); divergências explicadas no relatório
+1929,113,113,0,1,464,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco); divergências explicadas no relatório
 1930,111,110,0,1,454,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: Botafogo); divergências explicadas no relatório
-1931,113,113,0,1,449,0,campeão América-RJ (RSSSF: América Football Club; Wikipédia: America); divergências explicadas no relatório
-1932,133,132,0,1,568,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: Botafogo); divergências explicadas no relatório
+1931,112,113,0,1,444,0,campeão América-RJ (RSSSF: América Football Club; Wikipédia: America); divergências explicadas no relatório
+1932,132,132,1,0,565,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: Botafogo)
 1933 AMEA,97,90,0,1,442,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: -); divergências explicadas no relatório
 1933 LCF,30,30,0,1,113,0,campeão Bangu (RSSSF: Bangu Atlético Clube; Wikipédia: -); divergências explicadas no relatório
 1934 AMEA,39,41,0,2,179,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: -); divergências explicadas no relatório
 1934 LCF,42,42,0,0,169,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: -)
-1935 FMD,91,84,0,1,405,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: -); divergências explicadas no relatório
+1935 FMD,89,84,0,1,400,0,campeão Botafogo (RSSSF: Botafogo Football Club; Wikipédia: -); divergências explicadas no relatório
 1935 LCF,45,45,0,1,219,0,campeão América-RJ (RSSSF: América Football Club; Wikipédia: -); divergências explicadas no relatório
 1936 FMD,46,46,2,1,188,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: -); divergências explicadas no relatório
 1936 LCF,48,48,1,0,210,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: -)
@@ -53,7 +53,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1950,110,110,1,0,474,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco)
 1951,112,112,1,0,399,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense)
 1952,110,110,1,0,456,154,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco)
-1953,147,147,1,1,504,208,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
+1953,147,147,2,0,504,208,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
 1954,147,147,2,0,558,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
 1955,150,150,1,1,560,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
 1956,132,132,1,0,455,0,campeão Vasco (RSSSF: Club de Regatas Vasco da Gama; Wikipédia: Vasco)
@@ -63,7 +63,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1960,132,132,1,0,391,0,campeão América-RJ (RSSSF: América Football Club; Wikipédia: America)
 1961,122,122,1,1,282,0,campeão Botafogo (RSSSF: Botafogo de Futebol e Regatas; Wikipédia: Botafogo); divergências explicadas no relatório
 1962,156,156,1,0,437,0,campeão Botafogo (RSSSF: Botafogo de Futebol e Regatas; Wikipédia: Botafogo)
-1963,158,156,0,1,429,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
+1963,156,156,1,0,424,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
 1964,158,158,1,0,423,0,campeão Fluminense (RSSSF: Fluminense Football Club; Wikipédia: Fluminense)
 1965,56,56,1,0,149,0,campeão Flamengo (RSSSF: Clube de Regatas do Flamengo; Wikipédia: Flamengo)
 1966,94,94,2,0,263,0,campeão Bangu (RSSSF: Bangu Atlético Clube; Wikipédia: Bangu)

@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 51; **artilheiros:** 79 temporadas com artilheiro (85 linhas, com empates).
 - **Classificação final:** 95 temporadas; **rodada a rodada:** 34 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1867 linhas.
-- **No banco (`db/futebol.db`):** sim (107 edições, 5739 jogos).
+- **No banco (`db/futebol.db`):** sim (107 edições, 5737 jogos).
 - **Observação da competição:** 1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Títulos divididos em 1920 (América e ABC), 1921 (Atlético Potiguar e ABC), 1925 (Alecrim e ABC) e 1926 (América e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras
@@ -216,6 +216,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1955: sem artilheiro: a lista da RSSSF dá Macau (ABC), 12 gols; o Futebol Nacional dá Saquinho (América), 14 (D-75, sem 3ª fonte)
 - 1956: vice: o ABC, 2º na tabela da página e na lista da RSSSF; o Futebol Nacional dá o vice dividido entre ABC e Riachuelo, e a Bola n@ Área e o Campeões do Futebol dão o Riachuelo (BRRN1-012)
 - 1978: sem artilheiro: a lista da RSSSF dá Oliveira (ABC), 16 gols; o Futebol Nacional dá Aluisio (América), 19 (D-75, sem 3ª fonte)
+- 1986: o América 0-0 ABC de 02/04 foi anulado em 22/05: o Alecrim ganhou os pontos de um jogo contra o Potiguar e foi à final no lugar do América (nota da página da RSSSF; fica de fora, D-307)
 - 1995: sem artilheiro: a lista da RSSSF dá Oliveira (ABC), 12 gols; o Futebol Nacional dá Cícero Ramalho (Potiguar), 15 (D-75, sem 3ª fonte)
 - 1998: vice: o América, 2º da fase decisiva (o ABC ganhou os dois turnos; D-181, D-56c); a lista da RSSSF e o Futebol Nacional dão o Baraúnas
 - 2000: vice: o São Gonçalo, 2º do quadrangular final do 2º turno (o ABC ganhou os dois turnos; D-181, D-56c); a lista da RSSSF e o Futebol Nacional dão o América
@@ -287,6 +288,7 @@ Registradas nos módulos de `coleta/bra-rn-1/`; cada uma também aparece no rela
 - **1929:** a Wikipédia diz que o campeonato não foi concluído; a RSSSF e o Futebol Nacional dão o ABC campeão
 - **1941:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página
 - **1945:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página
+- **1986:** o América 0-0 ABC de 02/04 foi anulado em 22/05: o Alecrim ganhou os pontos de um jogo contra o Potiguar e foi à final no lugar do América (nota da página da RSSSF; fica de fora, D-307)
 
 ### Jogos do ogol ignorados (`importar.OGOL_IGNORAR`)
 

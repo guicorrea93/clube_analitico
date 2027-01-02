@@ -73,7 +73,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1995 | RSSSF | 17 | 256 (0) | 616 | 0 | 0 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 12 | 167 (0) | 424 | 0 | 2 / 5 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 13 | 187 (0) | 505 | 0 | 3 / 2 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 12 | 156 (0) | 479 | 0 | 1 / 1 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 12 | 156 (0) | 479 | 0 | 2 / 0 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 12 | 132 (132) | 364 | 3 | 0 / 1 | Goiás | RSSSF (classificação geral publicada) |
 | 2000 | RSSSF | 14 | 210 (0) | 634 | 0 | 1 / 5 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 14 | 108 (108) | 327 | 325 | 2 / 1 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1387,10 +1387,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1998
 
-- tabela publicada x jogos — Segunda fase / -: Goiás tabela [6, 3, 2, 1, 12, 8] jogos [3, 1, 1, 1, 5, 6] — a tabela conta 6 jogos e as fontes trazem 3
-- tabela publicada x jogos — Segunda fase / -: Vila Nova-GO tabela [6, 2, 3, 1, 8, 8] jogos [3, 1, 1, 1, 5, 6] — a tabela conta 6 jogos e as fontes trazem 3
-- tabela publicada x jogos — Segunda fase / -: Anápolis tabela [6, 2, 2, 2, 14, 10] jogos [3, 2, 0, 1, 8, 3] — a tabela conta 6 jogos e as fontes trazem 3
-- tabela publicada x jogos — Segunda fase / -: Atlético-GO tabela [6, 0, 3, 3, 5, 13] jogos [3, 0, 2, 1, 3, 6] — a tabela conta 6 jogos e as fontes trazem 3
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anapolina
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anápolis
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bom Jesus

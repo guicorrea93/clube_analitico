@@ -309,8 +309,16 @@ def classificacao_rodada(temporada: str, fase: str, ps: list, e: dict, ultima: b
     todos os jogos da fase têm a rodada e nenhum clube joga duas vezes na mesma rodada (rodada do ogol fora de ordem nos
     anos antigos). Zona: "titulo" para o 1º só na última fase; "rebaixamento" para as últimas posições, tantas quantos
     foram os rebaixados, só na fase que reúne todos os clubes da edição; "meio" para o resto."""
-    if not ps or any(not p.rodada or p.gm is None for p in ps):
+    if not ps or any(not p.rodada for p in ps):
         return []
+    # o jogo sem placar: o W.O. e a vitória dada fora de campo contam como vitória sem gols, o empate de placar
+    # desconhecido como empate; o resto (não jogado) sai. Antes, um jogo sem placar zerava a fase (SE 2006, RC5-638)
+    def resultado(p):
+        if p.gm is not None:
+            return p.gm, p.gv
+        esp = (p.especial or "").lower()
+        return {"wo-m": (1, 0), "wo-v": (0, 1), "emp": (0, 0)}.get(esp)
+    ps_jogados = [p for p in ps if resultado(p) is not None]
     por_rodada = Counter((p.rodada, x) for p in ps for x in (p.mandante, p.visitante))
     if any(n > 1 for n in por_rodada.values()):
         return []
@@ -320,11 +328,15 @@ def classificacao_rodada(temporada: str, fase: str, ps: list, e: dict, ultima: b
     saida = []
     for r in range(1, max(p.rodada for p in ps) + 1):
         camp = {c: [0] * 6 for c in clubes}
-        for p in ps:
+        for p in ps_jogados:
             if p.rodada <= r:
-                for eu, a, b in ((p.mandante, p.gm, p.gv), (p.visitante, p.gv, p.gm)):
+                rm, rv = resultado(p)
+                sem_gols = p.gm is None   # (o W.O. não dá gols, D-15)
+                for eu, a, b in ((p.mandante, rm, rv), (p.visitante, rv, rm)):
                     x = camp[eu]
-                    x[0] += 1; x[4] += a; x[5] += b
+                    x[0] += 1
+                    if not sem_gols:
+                        x[4] += a; x[5] += b
                     x[1 if a > b else 2 if a == b else 3] += 1
         pts = {c: pv * x[1] + x[2] for c, x in camp.items()}
         ordem = sorted(clubes, key=lambda c: (-pts[c], -camp[c][1], -(camp[c][4] - camp[c][5]), -camp[c][4], nome(c)))

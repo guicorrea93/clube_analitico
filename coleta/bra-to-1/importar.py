@@ -1276,6 +1276,15 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         vb = (pv * cd[b3][1] + cd[b3][2], cd[b3][4] - cd[b3][5], pen[1])
         if va != vb:
             terceiro, quarto = (a3, b3) if va > vb else (b3, a3)
+    def desempate_d321(c):   # D-321: com isento, o empate nos pontos das fases comuns sai pelas vitórias e o saldo nelas
+        a = alcance[c]
+        if por_jogo(a) or rebaix_comum[a] or not isento[a] or not fases_comuns[a]:
+            return ()
+        k = frozenset(fases_comuns[a])
+        if k not in camp_fases:
+            camp_fases[k] = campanha([p for p in partidas if p.fase in k])
+        x = camp_fases[k].get(c) or [0] * 6
+        return (-x[1], -(x[4] - x[5]))
     def desempate_d247(c):   # D-247 A: depois dos pontos por jogo, saldo e gols pró por jogo da fase (ES 1977; RC5-491)
         if not por_jogo(alcance[c]):
             return ()
@@ -1285,7 +1294,7 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         x = camp[c]
         # (no empate de campanha, os pontos da última fase do clube desempatam antes das vitórias: MA 1974, o Sampaio, 3
         # pontos no Third Stage, à frente do Ferroviário, 2; RC5-480)
-        return (c != campeao, c not in co, c != vice, c != terceiro, c != quarto, -alcance[c], -ult(c), *desempate_d247(c),
+        return (c != campeao, c not in co, c != vice, c != terceiro, c != quarto, -alcance[c], -ult(c), *desempate_d321(c), *desempate_d247(c),
                 -pts_nivel(c), -pts(c), -pts_ultima(c), -x[1], -(x[4] - x[5]), -x[4], nome(c))
     ordem = sorted(camp, key=chave)
     # o vice calculado (o 2º da tabela) fica pela ordem sem os pontos por jogo (D-262: o vice vem das fontes)

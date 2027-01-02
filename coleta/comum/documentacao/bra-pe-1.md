@@ -195,6 +195,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1915: cinco jogos só com o vencedor (placar desconhecido); o empate América x Peres de 17/10, sem placar na RSSSF, entra com o 0-0 do ogol, que fecha com a tabela publicada
 - 1976: a página da RSSSF traz o turno e o returno lado a lado, com as datas misturadas; as datas vêm do ogol
+- 1986: o Paulistano x Íbis de 16/04 foi adiado por falta de policiamento e provavelmente cancelado (nota da página da RSSSF: "Match postponed due to lack of police officials in the stadium; rematch probably cancelled"; D-307)
 - 1990: jogos do Futebol Nacional (D-60): a página da RSSSF tem só 37 dos 139 jogos
 - 1991: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol só tem a final
 - 1992: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos
@@ -236,6 +237,7 @@ Registradas nos módulos de `coleta/bra-pe-1/`; cada uma também aparece no rela
 - **1991:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol só tem a final
 - **1992:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos
 - **1993:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- **1986:** o Paulistano x Íbis de 16/04 foi adiado por falta de policiamento e provavelmente cancelado (nota da página da RSSSF: "Match postponed due to lack of police officials in the stadium; rematch probably cancelled"; D-307)
 
 ### Fases da página renomeadas (por temporada) (`rsssf_pe1.FASE_ANO`)
 

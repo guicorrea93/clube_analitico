@@ -196,6 +196,10 @@ def trofeu(temporada: str) -> list:
 ANULADO = re.compile(r"\bannul|\bcancel", re.I)
 # 1957: "[Márcio; Aires (20, Jair, Venâncio]" (o "(2)," digitado "(20,"): os autores do jogo de baixo entravam no Sete de
 # Setembro 1-4 Cruzeiro (RC5-509)
+# 2004: "[Cafu, Pael, Ronis; " sem o "]" (a página não traz os autores do Uberaba): o Social 1-2 Caldense de baixo entrava
+# nos autores do Mamoré 3-4 Uberaba e não era lido (RC5-632)
+rsssf.CORRECOES.setdefault("mg2004.htm", []).insert(0, (r"(?m)(\[Cafu, Pael, Ronis;)[ \t]*$", r"\1]",
+                                                          "colchete dos autores sem o \"]\""))
 rsssf.CORRECOES.setdefault("mg1957.htm", []).insert(0, (r"Aires \(20, Jair", "Aires (2), Jair", "\"(2),\" digitado \"(20,\""))
 # D-307 (02/01/2027): a nota com "cancelled" / "annulled" que ficou no texto dos autores, caso a caso (rsssf.notas_d307):
 # "anulado" (anulado de fato: sai da conta, D-59) ou "fora" (a palavra é de outra linha da página: o jogo fica e conta)
@@ -203,7 +207,10 @@ NOTAS_D307: dict[str, list[tuple[str, str]]] = {
     "1920": [(r"\[Match cancelled by LMDT and rescheduled to Feb 20\]", "anulado")],   # jogado de novo em 20/02
     "1933": [(r"\[Match annuled by Court of Sports[^\]]*\]?", "anulado")],   # sem novo jogo
     "1955": [(r"\[Match interrupted after 21 players.*$", "anulado")],   # jogado de novo
-    "1958": [(r"\[match played originally in March 1st.*$", "fora")],   # o jogo refeito: fica e conta
+}
+# ... e a nota que vai para a observação do jogo que fica (depois da regra dos anulados, que a leria: RC5-631)
+NOTAS_D307_OBS: dict[str, list[tuple[str, str]]] = {
+    "1958": [(r"\[match played originally in March 1st.*$", "obs")],   # o jogo refeito: fica e conta, com a nota
 }
 ANULADOS: dict[str, list] = {}
 
@@ -296,6 +303,7 @@ def ler(temporada: str):
     rsssf.notas_d307(jogos, NOTAS_D307.get(temporada, []))   # D-307, antes da regra dos anulados
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase)]
+    rsssf.notas_d307(jogos, NOTAS_D307_OBS.get(temporada, []))
     tabelas = [tb for tb in tabelas if not A_PARTE.match(tb.fase)]
     for x in [*jogos, *tabelas]:
         x.fase = FASE_ANO.get(temporada, {}).get(x.fase.strip(" :"), x.fase)

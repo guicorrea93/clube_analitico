@@ -117,7 +117,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 2001 | RSSSF + ogol | 12 | 92 (92) | 243 | 232 | 2 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 8 | 56 (56) | 155 | 153 | 2 / 0 | Caldense | RSSSF (classificação geral publicada) |
 | 2003 | RSSSF + ogol | 13 | 78 (78) | 252 | 250 | 0 / 1 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 2004 | RSSSF + ogol | 14 | 97 (97) | 293 | 275 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 14 | 97 (97) | 293 | 278 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 12 | 72 (72) | 208 | 208 | 1 / 0 | Ipatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 72 (72) | 218 | 214 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 72 (72) | 201 | 201 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
@@ -1729,7 +1729,6 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 ### 2004
 
 - tabela publicada x jogos — Primeira fase / -: Cruzeiro tabela [13, 8, 2, 3, 37, 14] jogos [13, 8, 2, 3, 35, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- jogo só no ogol, incluído em First Phase: Social 1-2 Caldense (2004-01-25)
 
 ### 2005
 
