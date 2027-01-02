@@ -40,7 +40,7 @@ import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_bhu import CLUBES, clube  # noqa: E402
 from explicacoes import REBAIXAMENTO  # noqa: E402
-from explicacoes import ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import ARTILHEIRO, ARTILHEIRO_UMA_FONTE, CONSERTA_TEXTO, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
 from ler_rsssf import ARQUIVO, anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -112,7 +112,17 @@ TEXTO_TEMPORADA = {
 def tabela(jogos: list[dict], pv: int) -> dict[str, dict]:
     t = defaultdict(lambda: {"jogos": 0, "vitorias": 0, "empates": 0, "derrotas": 0, "gols_pro": 0, "gols_contra": 0, "pontos": 0})
     for j in jogos:
-        if j["fase"] != "Liga" or j["gm"] is None:
+        if j["fase"] != "Liga":
+            continue
+        if j["gm"] is None and (j.get("vencedor") or j.get("empate")):   # vitória ou empate sem placar: só o resultado
+            for c in (j["mandante"], j["visitante"]):
+                x = t[c]
+                x["jogos"] += 1
+                res = "empates" if j.get("empate") else "vitorias" if c == j["vencedor"] else "derrotas"
+                x[res] += 1
+                x["pontos"] += 1 if res == "empates" else pv if res == "vitorias" else 0
+            continue
+        if j["gm"] is None:
             continue
         for c, gp, gc in ((j["mandante"], j["gm"], j["gv"]), (j["visitante"], j["gv"], j["gm"])):
             x = t[c]
@@ -202,6 +212,17 @@ def edicao(of: dict) -> dict:
     if liga:
         r["fonte_jogos"] = "RSSSF"
     for x in F.rsssf_sem_placar(tp):
+        if x["tipo"] in ("bt", "lt", "drw"):
+            # regra comum (02/01/2027, RC5-084): "bt"/"lt" é vitória sem placar conhecido (vit_m/vit_v) e "drw" empate
+            # sem placar (emp), não W.O.; o jogo entra sem os gols e conta na tabela; o id vai para o fim da temporada
+            venc = {"bt": x["mandante"], "lt": x["visitante"]}.get(x["tipo"])
+            j = F._novo(x["mandante"], x["visitante"], None, None, x["data"], "RSSSF", F.ler_rsssf.ARQUIVO[tp][:-5],
+                        rodada=x["rodada"], secao=x["secao"], obs_fonte=x["obs"], vencedor=venc,
+                        empate=x["tipo"] == "drw", data_ordem="9999-12-31")
+            j["obs"].append((f"vitória do {venc} sem placar conhecido" if venc else "empate sem placar conhecido")
+                            + f" (RSSSF: \"{x['linha']}\")")
+            liga.append(j)
+            continue
         r["obs"].append(f"sem placar na RSSSF, fora dos jogos: {x['mandante']} \"{x['tipo']}\" {x['visitante']}"
                         + (f" ({x['data']})" if x["data"] else "") + (f" [{x['obs'].strip('[] ')}]" if x["obs"] else ""))
     completa = bool(tab) and all(x["jogos"] is not None and x["v"] is not None for x in tab)
@@ -384,6 +405,8 @@ def main() -> None:
     for r in res:
         r["obs"] += [f"correção na página da RSSSF: {motivo}" for (t, _), (_, _, motivo) in CONSERTA_TEXTO.items()
                      if t == r["tp"]]
+        if r["tp"] in ARTILHEIRO_UMA_FONTE:   # D-75: o artilheiro de uma fonte só fica na observação
+            r["obs"].append(ARTILHEIRO_UMA_FONTE[r["tp"]])
     for r in res:   # o rebaixamento que a tabela não marca ou que a página desfaz (explicacoes.REBAIXAMENTO)
         for c, (caiu, nota) in REBAIXAMENTO.get(r["tp"], {}).items():
             linha = next((x for x in r["clf"] if x["clube"] == c), None)
@@ -432,6 +455,10 @@ def main() -> None:
                 obs.append(f"{j['mandante'] if j['pm'] > j['pv'] else j['visitante']} venceu nos pênaltis por "
                            f"{max(j['pm'], j['pv'])}-{min(j['pm'], j['pv'])}")
             esp = ""
+            if j["gm"] is None and j.get("vencedor"):
+                esp = "vit_m" if j["vencedor"] == j["mandante"] else "vit_v"
+            elif j["gm"] is None and j.get("empate"):
+                esp = "emp"
             if j.get("awd"):
                 esp = "awd"
                 obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else ""))

@@ -116,7 +116,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019,7,High Quality United,18,6,1,11,50,40,19,,,RSSSF (com o campeão da lista em cima),
 2019,8,Druk Stars,18,5,2,11,37,45,17,,,RSSSF (com o campeão da lista em cima),
 2019,9,Paro United,18,2,1,15,28,137,7,,,RSSSF (com o campeão da lista em cima),
-2019,10,Phuentsholing United,18,0,0,18,21,151,0,,,RSSSF (com o campeão da lista em cima),
+2019,10,Phuentsholing United,18,0,0,18,21,151,0,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (Wikipédia en, 2019 Bhutan Premier League: ""REL"", ""Relegated to 2020 Bhutan Super League""); não jogou o qualificatório (Super League) de 2020 nem a liga de 2020 (RSSSF bhutan2020)"
 2020,1,Thimphu City,14,12,1,1,44,17,37,,campeao,RSSSF (com o campeão da lista em cima),
 2020,2,Ugyen Academy,14,11,1,2,28,15,34,,,RSSSF (com o campeão da lista em cima),
 2020,3,Paro FC,14,9,0,5,47,20,27,,,RSSSF (com o campeão da lista em cima),
@@ -132,8 +132,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2021,5,Druk Lhayul,18,10,3,5,34,19,33,,,RSSSF (com o campeão da lista em cima),
 2021,6,Ugyen Academy,18,8,1,9,27,27,25,,,RSSSF (com o campeão da lista em cima),
 2021,7,Tensung,18,6,1,11,18,43,19,,,RSSSF (com o campeão da lista em cima),
-2021,8,Gomo,18,2,1,15,20,59,7,,,RSSSF (com o campeão da lista em cima),
-2021,9,FC Gelephu,18,2,1,15,16,81,7,,,RSSSF (com o campeão da lista em cima),
+2021,8,Gomo,18,2,1,15,20,59,7,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: sem a vaga automática (RSSSF: ""bottom-5 not automatically qualified for 2022 season"") e fora do qualificatório de 2022 (RSSSF bhutan2022, ""Premier League Qualifiers 2022""); não está na liga de 2022"
+2021,9,FC Gelephu,18,2,1,15,16,81,7,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: sem a vaga automática (RSSSF: ""bottom-5 not automatically qualified for 2022 season"") e 7º no qualificatório de 2022 (RSSSF bhutan2022, ""Gel-Sar United FC""), abaixo das 6 vagas; não está na liga de 2022"
 2021,10,Paro Rinpung,18,2,1,15,25,97,7,,,RSSSF (com o campeão da lista em cima),
 2022,1,Paro FC,18,15,3,0,65,8,48,,campeao,RSSSF (com o campeão da lista em cima),
 2022,2,Thimphu City,18,13,4,1,48,12,43,,,RSSSF (com o campeão da lista em cima),
@@ -143,8 +143,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022,6,Ugyen Academy,18,7,4,7,33,31,25,,,RSSSF (com o campeão da lista em cima),
 2022,7,BFF Academy,18,5,2,11,29,42,17,,,RSSSF (com o campeão da lista em cima),
 2022,8,Tensung,18,4,2,12,17,44,14,,,RSSSF (com o campeão da lista em cima),
-2022,9,FC Takin,18,2,0,16,15,78,6,,,RSSSF (com o campeão da lista em cima),
-2022,10,Paro Rinpung,18,1,2,15,21,83,5,,,RSSSF (com o campeão da lista em cima),
+2022,9,FC Takin,18,2,0,16,15,78,6,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: sem a vaga automática (RSSSF: ""bottom-4 not automatically qualified for 2023 season"") e fora do qualificatório de 2023 (RSSSF bhutan2023, ""Premier League Qualifiers 2023""); não está na liga de 2023"
+2022,10,Paro Rinpung,18,1,2,15,21,83,5,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: sem a vaga automática (RSSSF: ""bottom-4 not automatically qualified for 2023 season"") e fora do qualificatório de 2023 (RSSSF bhutan2023, ""Premier League Qualifiers 2023""); não está na liga de 2023"
 2023,1,Paro FC,18,16,1,1,79,14,49,,campeao,RSSSF (com o campeão da lista em cima),
 2023,2,Thimphu City,18,13,3,2,65,25,42,,,RSSSF (com o campeão da lista em cima),
 2023,3,Transport United,18,12,1,5,68,29,37,,,RSSSF (com o campeão da lista em cima),

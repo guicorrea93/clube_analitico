@@ -59,6 +59,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0003,2003,Liga,,4,2003-06-10,,Druk United,Druk Stars,1,2,,,,,,,RSSSF,bhutan03,,
 2003-0004,2003,Liga,,5,2003-06-15,,Druk United,Dzongree,2,5,,,,,,,RSSSF,bhutan03,,
 2003-0005,2003,Liga,,6,2003-06-22,,Druk United,Rigzung,3,7,,,,,,,RSSSF,bhutan03,,
+2003-0006,2003,Liga,,2,2003-05-29,,Druk United,Tensung,,,,,vit_v,,,,RSSSF,bhutan03,,"vitória do Tensung sem placar conhecido (RSSSF: ""Druk United     lt      RBA"")"
 2005-0001,2005,Liga,,1,2005-06-20,,Yeedzin,Transport United,4,0,,,,,,,RSSSF,bhutan05,,
 2005-0002,2005,Liga,,4,2005-07-01,,Transport United,Druk Pol,1,0,,,,,,,RSSSF,bhutan05,,
 2005-0003,2005,Liga,,9,2005-07-23,,Transport United,Rigzung,5,0,,,,,,,RSSSF,bhutan05,,
@@ -79,6 +80,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0007,2007,Liga,,13,2007-07-30,,Transport United,Choden,4,0,,,,,,,RSSSF,bhutan07,,
 2007-0008,2007,Liga,,14,2007-07-31,,Tensung,Rigzung,6,0,,,,,,,RSSSF,bhutan07,,
 2007-0009,2007,Liga,,14,2007-08-03,,RIHS,Transport United,0,20,,,,,,,RSSSF,bhutan07,,
+2007-0010,2007,Liga,,12,2007-07-26,,Transport United,Druk Stars,,,,,vit_m,,,,RSSSF,bhutan07,,"vitória do Transport United sem placar conhecido (RSSSF: ""Transport United FC    bt  Drukstars FC"")"
 2008-0001,2008,Liga,,,2008-06-20,,Druk Pol,Druk Athletic,3,0,,,,,,,RSSSF,bhutan08,,
 2008-0002,2008,Liga,,,2008-07-06,,Yeedzin,Transport United,2,1,,,,,,,RSSSF,bhutan08,,
 2008-0003,2008,Liga,,,2008-07-14,,Yeedzin,Rigzung,20,0,,,,,,,RSSSF,bhutan08,,
@@ -89,6 +91,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0008,2008,Liga,,,2008-07-29,,Choden,Yeedzin,1,1,,,,,,,RSSSF,bhutan08,,
 2008-0009,2008,Liga,,,2008-08-01,,Druk Stars,Yeedzin,2,6,,,,,,,RSSSF,bhutan08,,
 2008-0010,2008,Liga,,,2008-08-05,,Transport United,Yeedzin,1,2,,,,,,,RSSSF,bhutan08,,
+2008-0011,2008,Liga,,,2008-06-21,,Druk Stars,Transport United,,,,,vit_v,,,,RSSSF,bhutan08,,"vitória do Transport United sem placar conhecido (RSSSF: ""Drukstars              lt  Transport United"")"
+2008-0012,2008,Liga,,,2008-06-21,,Tensung,Yeedzin,,,,,vit_v,,,,RSSSF,bhutan08,,"vitória do Yeedzin sem placar conhecido (RSSSF: ""Royal Bhutan Army      lt  Yeedzin"")"
+2008-0013,2008,Liga,,,2008-07-13,,Yeedzin,Druk Stars,,,,,vit_m,,,,RSSSF,bhutan08,,"vitória do Yeedzin sem placar conhecido (RSSSF: ""Yeedzin                bt  Drukstar"")"
+2008-0014,2008,Liga,,,2008-07-13,,Druk Pol,Rigzung,,,,,vit_m,,,,RSSSF,bhutan08,,"vitória do Druk Pol sem placar conhecido (RSSSF: ""Drukpol                bt  Rigzung"")"
+2008-0015,2008,Liga,,,2008-08-02,,Transport United,Druk Pol,,,,,vit_m,,,,RSSSF,bhutan08,,"vitória do Transport United sem placar conhecido (RSSSF: ""Transport United       bt  Druk Pol"")"
 2009-0001,2009,Liga,,1,2009-06-20,,Rigzung,Yeedzin,2,10,,,,,,,RSSSF,bhutan09,,
 2009-0002,2009,Liga,,1,2009-06-21,,Tensung,Druk Pol,0,2,,,,,,,RSSSF,bhutan09,,
 2009-0003,2009,Liga,,1,2009-06-21,,Druk Stars,Druk Athletic,5,0,,,,,,,RSSSF,bhutan09,,

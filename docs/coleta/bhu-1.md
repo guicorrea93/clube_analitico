@@ -54,12 +54,19 @@ Thimphu, e a lista põe o mesmo clube na frente nos dois jogos de vários pares)
 com o campeão em cima; em 2001, o mata-mata e depois a fase de grupos. Pontos por vitória: 2 em 1986, 3 depois.
 Artilheiro: o publicado (RSSSF em 2007 e 2016; o quadro do artigo da Wikipédia em 2015, 2017, 2019, 2021, 2022 e 2024).
 
+**Recado da revisão de 02/01/2027 (BHU1-001, 002 e o código comum):** os rebaixados de 2019 (Phuentsholing United),
+2021 (Gomo, FC Gelephu) e 2022 (FC Takin, Paro Rinpung), como os de 2023 a 2025: sem a vaga automática e fora da liga
+seguinte; o artilheiro só com duas fontes (D-75): fica 2016, e 2024 (Richard Gadze) sem o número (27 na Wikipédia, 23
+no transfermarkt); os de uma fonte só (2007, 2015, 2017, 2019, 2021, 2022) vão para a observação da edição; os jogos
+"bt"/"lt" da página (2003, 2007 e 2008, 7 jogos) entram sem placar como vitória ("vit_m"/"vit_v"), com os ids no fim da
+temporada, e contam na tabela.
+
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com os jogos inteiros); a
 tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (com o jogo de mando trocado à parte).
 
 **Edições sem jogos:** 8 (1996, 1997, 1998, 1999, 2000, 2002, 2004, 2011).
 
-**Resumo:** 1077 jogos, 31 gols com autor (2001 e um jogo de 2007); sem cartões (nenhuma fonte os tem).
+**Resumo:** 1084 jogos, 31 gols com autor (2001 e um jogo de 2007); sem cartões (nenhuma fonte os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -71,12 +78,12 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 | 2000 |  | 0 | 0 | 0 | nenhuma | Druk Pol | — |
 | 2001 | 6 | 10 | 28 | 11 | RSSSF | Druk Stars | Samtse FC (2001) |
 | 2002 |  | 0 | 0 | 0 | nenhuma | Druk Pol | — |
-| 2003 | 9 | 5 | 33 | 0 | RSSSF | Druk Pol | Dzongree |
+| 2003 | 9 | 6 | 33 | 0 | RSSSF | Druk Pol | Dzongree |
 | 2004 |  | 0 | 0 | 0 | nenhuma | Transport United | — |
 | 2005 | 7 | 5 | 17 | 0 | RSSSF | Transport United | Druk Pol |
 | 2006 |  | 6 | 22 | 0 | RSSSF | Transport United | — |
-| 2007 | 8 | 9 | 63 | 20 | RSSSF | Transport United | Druk Pol |
-| 2008 | 8 | 10 | 72 | 0 | RSSSF | Yeedzin | Transport United |
+| 2007 | 8 | 10 | 63 | 20 | RSSSF | Transport United | Druk Pol |
+| 2008 | 8 | 15 | 72 | 0 | RSSSF | Yeedzin | Transport United |
 | 2009 | 8 | 49 | 321 | 0 | RSSSF | Druk Stars | Yeedzin |
 | 2010 | 7 | 42 | 211 | 0 | RSSSF | Yeedzin | Druk Pol |
 | 2011 | 7 | 0 | 0 | 0 | nenhuma | Yeedzin | Thimphu City |
@@ -154,7 +161,6 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 - Formato: pontos corridos, 9 clubes (tabela sem os gols e parte dos jogos).
 - Jogos: RSSSF.
 - a RSSSF tem a tabela final só com os jogos, as vitórias, os empates, as derrotas e os pontos (sem os gols) e só os jogos do Druk United; ela anota "[or 2 4 2]" no Yeedzin e "[or 2 0 6]" no Ranjung United (outra campanha possível, com os mesmos pontos); a data da 1ª rodada é "[May 17 (May 22?)]".
-- sem placar na RSSSF, fora dos jogos: Druk United "lt" Tensung (2003-05-29).
 - sem placar na RSSSF, fora dos jogos: Druk United "-" Yeedzin (2003-07-06).
 - sem placar na RSSSF, fora dos jogos: Druk United "-" Druk Pol (2003-07-12).
 - Wikipédia: 9 linhas da tabela iguais às da RSSSF.
@@ -188,25 +194,19 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 - Jogos: RSSSF.
 - a RSSSF só tem as rodadas 11 a 14 e a tabela final com a ordem dos 8 clubes e os números do Transport United (14 jogos, 31 pontos), do Royal Bhutan Army (14 jogos, 22 pontos) e do Rigzung (14 jogos, 1-0-13, 3 pontos); RIHS e Rigzung foram à repescagem.
 - sem placar na RSSSF, fora dos jogos: Choden "-" Tensung (2007-07-23).
-- sem placar na RSSSF, fora dos jogos: Transport United "bt" Druk Stars (2007-07-26).
 - sem placar na RSSSF, fora dos jogos: Druk Pol "-" Choden (2007-08-01).
 - sem placar na RSSSF, fora dos jogos: Druk Stars "-" Yeedzin (2007-08-01).
+- artilheiro: a RSSSF dá Passang Tshering (Transport United), 28 gols (bhutan07: "Topscorer: Passang Tshering (Transport) 28 goals"); a tabela da Wikipédia cita a RSSSF (a mesma fonte); uma fonte só, fica de fora (D-75).
 - Wikipédia: 1 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Passang Tshering (Transport United), 28.
 
 ### 2008
 
 - Formato: pontos corridos, 8 clubes (só os 3 primeiros da tabela e parte dos jogos).
 - Jogos: RSSSF.
 - a RSSSF só tem os 3 primeiros da tabela final (e a tabela inteira depois de 7 rodadas) e 10 jogos com placar.
-- sem placar na RSSSF, fora dos jogos: Druk Stars "lt" Transport United (2008-06-21).
-- sem placar na RSSSF, fora dos jogos: Tensung "lt" Yeedzin (2008-06-21).
-- sem placar na RSSSF, fora dos jogos: Yeedzin "bt" Druk Stars (2008-07-13).
-- sem placar na RSSSF, fora dos jogos: Druk Pol "bt" Rigzung (2008-07-13).
 - sem placar na RSSSF, fora dos jogos: Tensung "-" Choden (2008-07-16).
 - sem placar na RSSSF, fora dos jogos: Druk Athletic "-" Choden (2008-07-23).
 - sem placar na RSSSF, fora dos jogos: Druk Stars "-" Druk Athletic (2008-07-31).
-- sem placar na RSSSF, fora dos jogos: Transport United "bt" Druk Pol (2008-08-02).
 - Wikipédia: 3 linhas da tabela iguais às da RSSSF.
 
 ### 2009
@@ -268,10 +268,10 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 - Formato: pontos corridos, 6 clubes.
 - Jogos: RSSSF.
 - a tabela da Wikipédia dá 26-11 ao Thimphu City e 11-37 ao Bhutan Clearing (a RSSSF 27-11 e 11-38, que os jogos da RSSSF e do ogol confirmam: os 30 placares são iguais); fica a RSSSF.
+- artilheiro: a Wikipédia dá Chencho Gyeltshen, 17 gols (2015 Bhutan National League, "top_goalscorer"); uma fonte só, fica de fora (D-75).
 - ogol: 30 jogos; 30 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Wikipédia: 4 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela RSSSF x Wikipédia, Thimphu City: (10, 6, 2, 2, 27, 11) x (10, 6, 2, 2, 26, 11); tabela RSSSF x Wikipédia, Bhutan Clearing: (10, 1, 1, 8, 11, 38) x (10, 1, 1, 8, 11, 37).
-- Artilheiro: Chencho Gyeltshen, 17.
 
 ### 2016
 
@@ -292,9 +292,9 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 - Formato: pontos corridos, 6 clubes.
 - Jogos: RSSSF.
 - o ogol só tem 20 dos 30 jogos, com datas diferentes em 13; o Soccerway tem os 30, com o placar, o mando e a data iguais aos da RSSSF.
+- artilheiro: a Wikipédia dá Chencho Gyeltshen, 22 gols (2017 Bhutan National League, "top_goalscorer"); uma fonte só, fica de fora (D-75).
 - ogol: 20 jogos; 20 placares iguais, 0 diferentes, 0 com o mando trocado, 10 jogos da RSSSF sem par no ogol; 13 datas diferentes.
 - Wikipédia: 6 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Chencho Gyeltshen, 22.
 
 ### 2018
 
@@ -312,9 +312,9 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 - BFF Academy x Phuentsholing United: o Soccerway dá a data 29/06/2019.
 - Thimphu City x Druk Stars: o Soccerway dá a data 11/09/2019.
 - High Quality United x Transport United: o Soccerway dá o mando trocado (Transport United 4-3 High Quality United).
+- artilheiro: a Wikipédia dá Ellon Maxwell, 39 gols (2019 Bhutan Premier League, "top_goalscorer"); uma fonte só, fica de fora (D-75).
 - ogol: 72 jogos; 72 placares iguais, 0 diferentes, 0 com o mando trocado, 18 jogos da RSSSF sem par no ogol; 55 datas diferentes.
 - Wikipédia: 10 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Ellon Maxwell, 39.
 
 ### 2020
 
@@ -328,9 +328,9 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - o ogol só tem 72 dos 90 jogos; o Soccerway tem os 90, com o placar, o mando e a data iguais aos da RSSSF (o FC Gelephu é "Gel-Sar United" no Soccerway).
+- artilheiro: a Wikipédia dá Yeshi Dorji, 24 gols (2021 Bhutan Premier League, "top_goalscorer", com a Kuensel); uma fonte só, fica de fora (D-75).
 - ogol: 72 jogos; 72 placares iguais, 0 diferentes, 0 com o mando trocado, 18 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Wikipédia: 10 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Yeshi Dorji, 24.
 
 ### 2022
 
@@ -338,10 +338,10 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 - Jogos: RSSSF.
 - a temporada "2022/23" da RSSSF, de agosto de 2022 a 6 de janeiro de 2023 (a "2022" da lista de campeões, da Wikipédia e do ogol); o High Quality United desistiu antes de começar ("apparently withdrew").
 - o ogol dá Royal Thimphu College 1-3 Ugyen Academy (03/11/2022; a RSSSF 1-2, que fecha a tabela) e os dois jogos do Ugyen Academy com o Paro Rinpung com o Ugyen em casa, o de 01/01/2023 como 6-7 (a RSSSF dá Paro Rinpung 6-7 Ugyen Academy, que fecha a tabela); fica a RSSSF.
+- artilheiro: a Wikipédia dá Kazuo Homma, 34 gols (2022 Bhutan Premier League, "top_goalscorer", seção sem fonte); uma fonte só, fica de fora (D-75).
 - ogol: 70 jogos; 68 placares iguais, 1 diferentes, 1 com o mando trocado, 20 jogos da RSSSF sem par no ogol; 4 datas diferentes.
 - Wikipédia: 10 linhas da tabela iguais às da RSSSF.
 - Diferenças: 2022-11-03 Royal Thimphu College 1-2 Ugyen Academy (ogol 1-3); 2023-01-01 Paro Rinpung 6-7 Ugyen Academy (ogol, com o mando trocado: Ugyen Academy 6-7 Paro Rinpung).
-- Artilheiro: Kazuo Homma, 34.
 
 ### 2023
 
@@ -358,7 +358,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 - ogol: 90 jogos; 88 placares iguais, 1 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 6 datas diferentes.
 - Wikipédia: 10 linhas da tabela iguais às da RSSSF.
 - Diferenças: 2024-10-09 Samtse FC 1-0 Phuentsholing Heroes (ogol 0-0).
-- Artilheiro: Richard Gadze, 27.
+- Artilheiro: Richard Gadze, .
 
 ### 2025
 

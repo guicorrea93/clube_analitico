@@ -77,30 +77,54 @@ TABELA_RSSSF: dict = {
     "2025": "o RTC x Paro de 15/09 foi interrompido aos 33 minutos, com 0-0, pela chuva, e os 57 minutos restantes foram "
             "jogados em 16/09 (RSSSF: \"2-0 [remaining 57']\"; o placar final, como o ogol)",
 }
+# D-75 (BHU1-002, revisão de 02/01/2027): o artilheiro só com duas fontes independentes que batem no nome e nos gols. Só
+# 2016 tem duas (a RSSSF e a Wikipédia). 2024: o transfermarkt (BH1L, torschuetzenliste saison_id 2023, a de 2024, com
+# os jogos incompletos) confirma o nome, com outro número: fica o nome sem os gols (como a prk-1 2021/22). Os de uma
+# fonte só saem, com a fonte na observação da edição (ARTILHEIRO_UMA_FONTE); o transfermarkt não tem a lista de 2019 a
+# 2023 (saison_id 2018 a 2022 sem dados, consulta de 02/01/2027)
 ARTILHEIRO: dict = {
-    "2007": [{"jogador": "Passang Tshering", "clube": "Transport United", "gols": 28,
-              "fonte": "RSSSF (bhutan07: \"Topscorer: Passang Tshering (Transport) 28 goals\")"}],
-    "2015": [{"jogador": "Chencho Gyeltshen", "clube": "", "gols": 17,
-              "fonte": "Wikipédia (2015 Bhutan National League, quadro: \"top_goalscorer\")"}],
     "2016": [{"jogador": "Chencho Gyeltshen", "clube": "Thimphu FC", "gols": 15,
               "fonte": "RSSSF (bhutan2016: \"15 Tochencho Gyeltshen (Thimphu FC)\"; a Wikipédia dá \"Chencho Gyeltshen\", 15)"}],
-    "2017": [{"jogador": "Chencho Gyeltshen", "clube": "", "gols": 22,
-              "fonte": "Wikipédia (2017 Bhutan National League, quadro: \"top_goalscorer\")"}],
-    "2019": [{"jogador": "Ellon Maxwell", "clube": "", "gols": 39,
-              "fonte": "Wikipédia (2019 Bhutan Premier League, quadro: \"top_goalscorer\")"}],
-    "2021": [{"jogador": "Yeshi Dorji", "clube": "", "gols": 24,
-              "fonte": "Wikipédia (2021 Bhutan Premier League, quadro: \"top_goalscorer\", com a Kuensel)"}],
-    "2022": [{"jogador": "Kazuo Homma", "clube": "", "gols": 34,
-              "fonte": "Wikipédia (2022 Bhutan Premier League, quadro: \"top_goalscorer\")"}],
-    "2024": [{"jogador": "Richard Gadze", "clube": "", "gols": 27,
-              "fonte": "Wikipédia (2024 Bhutan Premier League, quadro: \"top_goalscorer\")"}],
+    "2024": [{"jogador": "Richard Gadze", "clube": "", "gols": None,
+              "fonte": "Wikipédia (2024 Bhutan Premier League, quadro: \"top_goalscorer\", 27 gols) e transfermarkt (BH1L, "
+                       "torschuetzenliste saison_id 2023: 1º, 23 gols, com os jogos incompletos); sem o número de gols: as "
+                       "duas fontes divergem (D-75)"}],
+}
+_UMA = "; uma fonte só, fica de fora (D-75)"
+ARTILHEIRO_UMA_FONTE: dict = {
+    "2007": "artilheiro: a RSSSF dá Passang Tshering (Transport United), 28 gols (bhutan07: \"Topscorer: Passang Tshering "
+            "(Transport) 28 goals\"); a tabela da Wikipédia cita a RSSSF (a mesma fonte)" + _UMA,
+    "2015": "artilheiro: a Wikipédia dá Chencho Gyeltshen, 17 gols (2015 Bhutan National League, \"top_goalscorer\")" + _UMA,
+    "2017": "artilheiro: a Wikipédia dá Chencho Gyeltshen, 22 gols (2017 Bhutan National League, \"top_goalscorer\")" + _UMA,
+    "2019": "artilheiro: a Wikipédia dá Ellon Maxwell, 39 gols (2019 Bhutan Premier League, \"top_goalscorer\")" + _UMA,
+    "2021": "artilheiro: a Wikipédia dá Yeshi Dorji, 24 gols (2021 Bhutan Premier League, \"top_goalscorer\", com a "
+            "Kuensel)" + _UMA,
+    "2022": "artilheiro: a Wikipédia dá Kazuo Homma, 34 gols (2022 Bhutan Premier League, \"top_goalscorer\", seção sem "
+            "fonte)" + _UMA,
 }
 # REBAIXAMENTO (parecer da revisão de 30/12/2026): o rebaixado que a tabela não marca; temporada -> {clube: (rebaixado,
 # a prova)}. De 2019 em diante a RSSSF não diz "Relegated" na Premier League: os de baixo perdem a vaga automática
-# ("To Requalify", "not automatically qualified") e vão ao qualificatório da temporada seguinte; só entra o que tem a
-# palavra numa fonte (a Wikipédia en, ou a RSSSF no qualificatório) e o clube fora da liga seguinte. 2019 a 2022 ficam
-# sem a marca (a RSSSF só diz que não ficaram com a vaga automática, e a Wikipédia não dá o rebaixado).
+# ("To Requalify", "not automatically qualified") e vão ao qualificatório da temporada seguinte; entra o que perdeu a
+# vaga automática e não voltou pelo qualificatório (fora da liga seguinte). 2020 fica sem a marca (a Wikipédia:
+# "relegated = none"; a liga de 2021 veio das ligas distritais).
 REBAIXAMENTO: dict = {
+    # BHU1-001 (revisão de 02/01/2027): 2019, 2021 e 2022, o mesmo caso de 2023 a 2025, com a mesma prova: sem a vaga
+    # automática e fora da liga seguinte (fora do qualificatório ou abaixo das vagas dele). Os que requalificaram (2019
+    # High Quality United, Druk Stars, Paro United; 2021 Ugyen Academy, Tensung, Paro Rinpung; 2022 BFF Academy,
+    # Tensung) ganharam a vaga no qualificatório e ficam sem a marca (como quem ganha a repescagem)
+    "2019": {"Phuentsholing United": (True, "rebaixado (Wikipédia en, 2019 Bhutan Premier League: \"REL\", \"Relegated to "
+                                            "2020 Bhutan Super League\"); não jogou o qualificatório (Super League) de 2020 "
+                                            "nem a liga de 2020 (RSSSF bhutan2020)")},
+    "2021": {"Gomo": (True, "rebaixado: sem a vaga automática (RSSSF: \"bottom-5 not automatically qualified for 2022 "
+                            "season\") e fora do qualificatório de 2022 (RSSSF bhutan2022, \"Premier League Qualifiers "
+                            "2022\"); não está na liga de 2022"),
+             "FC Gelephu": (True, "rebaixado: sem a vaga automática (RSSSF: \"bottom-5 not automatically qualified for 2022 "
+                                  "season\") e 7º no qualificatório de 2022 (RSSSF bhutan2022, \"Gel-Sar United FC\"), abaixo "
+                                  "das 6 vagas; não está na liga de 2022")},
+    "2022": {c: (True, "rebaixado: sem a vaga automática (RSSSF: \"bottom-4 not automatically qualified for 2023 season\") "
+                       "e fora do qualificatório de 2023 (RSSSF bhutan2023, \"Premier League Qualifiers 2023\"); não está "
+                       "na liga de 2023")
+             for c in ("FC Takin", "Paro Rinpung")},
     "2007": {"RIHS": (True, "rebaixado na repescagem (RSSSF: \"Promotion/Relegation Playoff\", \"3.RIHS FC ... Relegated\"; "
                             "o Rigzhung, 2º, ficou)")},
     "2023": {c: (True, "rebaixado: sem a vaga automática (RSSSF: \"bottom-4 not automatically qualified for 2024 season\") e "
