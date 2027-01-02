@@ -60,6 +60,20 @@ Depois, nesta ordem:
 - **Pendência com fonte:** antes de passar de fase, feche as pendências da fase que tenham fonte acessível. As que
   dependem de jornal ou arquivo ficam anotadas como limite de fonte.
 
+### 1.4. Depois das fases 1 a 3: a ordem do inventário (decisão D-279, 30/12/2026)
+
+O inventário de competições (`docs/inventario/`) ficou pronto em 30/12/2026, conferido pela revisão. A partir dele:
+- **As fases 1 a 3 continuam como estão,** pelo ranking. Nelas, a lista do inventário traz as mesmas competições.
+- **Depois da fase 3, cada agente segue a ordem do inventário da sua confederação** (`docs/inventario/ordem-de-importancia.csv`,
+  coluna `pos_conf`), em lotes de 5. Ela substitui a fase 4 desta tabela.
+- **Cada lote de 5:** escopo antes (seção 1.3), coleta, recado de fim de coleta e revisão até fechar sem achado aberto. Só
+  então os 5 seguintes.
+- **O Brasil** segue a seção 1.2; o inventário serve para achar o `id` e o que já está em pacote.
+- **As continentais (camadas 1 e 2) e o MUNDO** são de um agente próprio, "continentais e mundo" (D-276 e D-297), quando o
+  Guilherme o criar. A camada 6 (internacionais de zona) é do agente de cada confederação.
+- **Comece só com a ordem do Guilherme.** Cada agente tem um recado em `docs/inventario/recado-coleta-<região>.md` e o
+  guia `docs/inventario/GUIA-PARA-COLETA.md`, que explica cada campo do inventário e como não fazer retrabalho.
+
 ## 2. O mesmo jeito de trabalhar
 
 ### 2.1. Fontes, nesta ordem de preferência
@@ -150,6 +164,9 @@ mudou.
 Logs e conferências vão para o scratchpad. Fale com o Guilherme em português, curto e por partes.
 
 ## 3. De onde cada agente recomeça
+
+Esta tabela é a foto de 25/11/2026. O estado de hoje está no COMECE-AQUI de cada agente e no recado do inventário de
+cada um (seção 1.4).
 
 | Agente | Pronto | Recomeça por |
 |---|---|---|

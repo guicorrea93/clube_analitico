@@ -22,7 +22,7 @@ Todos ficam em `docs/inventario/`.
 | `duvidas.md` | O que foi decidido em cada etapa e em cada revisão, com o motivo. | Só o agente do inventário. |
 | `*-decisoes.md` | As decisões de cada revisão, uma por linha e com fonte (`europa-bloco1-decisoes.md`, `afc-bloco3-decisoes.md`, `abertas-decisoes.md`...). | Só o agente do inventário. |
 | `inventario.html` e `inventario-<conf>.html` | As páginas para ler o inventário: por prioridade, por local, com filtros e busca. | Geradas. |
-| `recado-coleta-<região>.md` | O recado para o agente de coleta de cada região. | Agente do inventário. |
+| `recado-coleta-<região>.md` | O recado para o agente de coleta de cada região (`sulamerica`, `europa`, `oceania`, `concacaf`, `asia`, `africa`, `brasil`) e para o agente `continentais`: a lista, os números e o 1º lote. | Agente do inventário. |
 
 **Regra:** o agente de coleta só lê estes arquivos. Achou um erro, uma competição que falta ou uma que sobra? Não edite
 nada aqui. Escreva no seu recado de fim de coleta, num item "Para o inventário" (seção 8).
@@ -46,7 +46,11 @@ Ponto e vírgula, UTF-8. Uma linha por competição. **As partes não estão aqu
 
 **De que fase em diante a lista vale** (decisão D-279, 30/12/2026): depois das fases 1 a 3 do plano único de coleta (1ª
 divisão, copa nacional, 2ª divisão), cada agente segue a ordem do inventário da sua confederação. O Brasil segue a seção
-1.2 do plano. O Guilherme vai pôr isso no plano; até lá vale este guia.
+1.2 do plano. A regra está no plano, seção 1.4 (30/12/2026).
+
+**Agora** (30/12/2026): o inventário está pronto e conferido pela revisão. Cada agente tem um recado em
+`docs/inventario/recado-coleta-<região>.md`: `sulamerica`, `europa`, `oceania`, `concacaf`, `asia`, `africa`, `brasil` e
+`continentais`. Nele estão a lista dele, os números e o 1º lote. **Ninguém começa o 1º lote sem a ordem do Guilherme.**
 
 **Quem coleta as camadas 1 e 2 e o MUNDO** (D-276): um agente próprio, "continentais e mundo", quando o Guilherme mandar
 começar. O agente de cada confederação pula as camadas 1 e 2. A ordem desse agente vai em 4 passos (D-297, 30/12/2026):

@@ -4,6 +4,11 @@ Ordem do Guilherme (30/12/2026): a coleta da Oceania recomeça pelo inventário 
 em lotes de 5. Esta ordem substitui a fase 4 do plano, que estava parada. Ela vale até o Guilherme pedir outra (decisão
 D-279: depois das fases 1 a 3, cada agente segue a ordem do inventário da sua confederação).
 
+**Atualização de 30/12/2026, à noite:** o inventário foi conferido pela revisão em 5 rodadas e está pronto. O Guilherme
+parou a coleta da Oceania no mesmo dia: **não comece o 1º lote** até ele mandar. Até lá, faça só os ajustes que ele já
+liberou. A regra da D-279 agora está no plano de coleta (seção 1.4). O 1º lote abaixo continua valendo; os números foram
+conferidos de novo (210 competições, 115 para você).
+
 Este recado foi refeito depois da revisão a fundo do inventário de 30/12 (INVO-001, INVO-018 e INVO-032). O 1º lote mudou:
 a Central League e as outras ligas regionais da Nova Zelândia já estão em grande parte no nzl-2, e a KIFF Pro League ainda
 está na 1ª edição.

@@ -310,6 +310,19 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**Inventário fechado e entregue à coleta (30/12/2026):** a 5ª reconferência da revisão conferiu o 2cb4e9845 sem
+regressão. Para a revisão, o inventário está pronto para ser a base da coleta nas 6 confederações e no MUNDO. Ficam só o
+INVU1-014 (motivo aceito) e o INVR-012, que o Guilherme fechou ao autorizar a edição do plano.
+- **Plano de coleta** (`docs/coleta/plano-de-coleta.md`, com autorização do Guilherme): a seção 1.4 nova tem a D-279, o
+  agente "continentais e mundo" e a regra de esperar a ordem dele; a seção 3 avisa que a tabela é a foto de 25/11.
+- **Um recado por agente** (`recado-coleta-<região>.md`): `sulamerica`, `europa`, `oceania` (com o aviso de espera),
+  `concacaf`, `asia`, `africa`, `brasil` e `continentais`. Cada um tem a lista do agente, os números, o que vale para ele e o
+  1º lote. A ordem do Guilherme foi: ler e esperar a ordem dele para começar. O gerador fica em
+  `scratchpad/ferramentas/gerar_recados.py`.
+- **Guia (seção 2) e `ordem-de-importancia.md`:** apontam para os recados.
+- **Próximo passo:** nenhum, até chegar um "Para o inventário" de algum recado de fim de coleta. Nesse caso: corrigir o
+  bruto, ligar o slug, gerar de novo, conferir com o teste e commitar.
+
 **4ª reconferência do inventário (30/12/2026, feita):** a revisão conferiu o 75a286c18 (os 10 ids e os 2 consertos certos,
 nenhuma regressão) e deu o parecer: o inventário está pronto para ser a base da coleta nas 6 confederações e no MUNDO.
 Abriu 5 achados, nenhum alto. Feitos os 5:

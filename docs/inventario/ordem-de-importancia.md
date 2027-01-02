@@ -57,4 +57,13 @@ ranking da CBF), e ela vale acima desta.
 
 ## Recados aos agentes de coleta
 
-- Oceania (30/12/2026, refeito depois da revisão): `recado-coleta-oceania.md`, nesta pasta.
+Todos de 30/12/2026, nesta pasta. Cada um diz a lista do agente, os números e o 1º lote; ninguém começa sem a ordem do
+Guilherme.
+- América do Sul (sem o Brasil): `recado-coleta-sulamerica.md`.
+- Europa: `recado-coleta-europa.md`.
+- Oceania (refeito depois da revisão): `recado-coleta-oceania.md`.
+- CONCACAF: `recado-coleta-concacaf.md`.
+- Ásia: `recado-coleta-asia.md`.
+- África: `recado-coleta-africa.md`.
+- Brasil (agente 2, que segue a seção 1.2 do plano): `recado-coleta-brasil.md`.
+- Continentais e MUNDO (o agente das camadas 1 e 2, D-276 e D-297): `recado-coleta-continentais.md`.
