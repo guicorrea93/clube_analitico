@@ -206,7 +206,7 @@ vermelhos).
 
 - Formato: torneio em fases, 32 clubes (jogos em parte).
 - Jogos: zuqiuziliao.
-- torneios em Changchun, Changsha e Xangai e o grupo final em Pequim e Tianjin; a classificação é só a do grupo final (8 times).
+- torneios em Changchun, Changsha e Xangai e o grupo final em Pequim e Tianjin (9 times); a classificação é a do grupo final e, abaixo, os 19 dos torneios de cidade (D-310, D-263): primeiro os eliminados no grupo do título de cada torneio, depois os do grupo de consolação; dentro de cada torneio, a posição da página; entre os torneios, os pontos por jogo da campanha toda (os grupos têm tamanhos diferentes), depois o saldo e os gols pró por jogo (ordem calculada: a página dá só a posição dentro de cada torneio); não havia 2ª divisão (RSSSF chinahist: "Division 2: Not played"), sem rebaixados; o Beijing Sports Institute B (seleção B) e o Hunan (anfitrião) jogaram sem concorrer à colocação ("did not play for position") e o Locomotive e o Shandong desistiram: ficam fora da classificação.
 - 45 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 2 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1962

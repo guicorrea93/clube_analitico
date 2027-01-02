@@ -17,6 +17,8 @@
 - Bloco de regras comuns de 30/12/2026 (D-74, D-263): a classificação é a numeração da página; o time que a página
   numera na fase final sem a ter jogado (1973 Hubei 8º, 1977 Tianjin 6º, "did not participate") entra na posição da
   página, sem os números (COLOCADOS).
+- D-310 (02/01/2027): em 1961 os 19 clubes dos torneios de cidade entram abaixo dos 9 do grupo final, pela fase
+  alcançada e pela D-263, com os números da campanha toda (_torneios_1961); RC5-614: o texto da edição diz 9 times.
 - Tabelas publicadas: todas as do campeonato (grupos das cidades-sede, grupos finais e de colocação), com o título.
 - Revisão de 26/12/2026 (parecer 2): rebaixados (REBAIXADO, RC5-301; NOTA_LINHA), pódio e 2 placares de 1953 (PODIO e
   JOGO_CORRIGE, D-249), o jogo dado de 1993 (RC5-304), 1993 começando em 1992 (ANO_INICIO), pontos 3-2-1 em 1957 e
@@ -88,8 +90,15 @@ TEXTO = {
     "1955": "o Central Sports Institute e o Dalian Shipyards terminaram empatados e decidiram o título em jogo extra "
             "(1-1 e, na repetição, 2-0)",
     "1956": "dois grupos de 5 em Xi'an e jogos de colocação; a classificação é a \"Final Placings\" da RSSSF (só a ordem)",
-    "1961": "torneios em Changchun, Changsha e Xangai e o grupo final em Pequim e Tianjin; a classificação é só a do grupo "
-            "final (8 times)",
+    # D-310 (02/01/2027) e RC5-614 (o grupo final tem 9 times, não 8)
+    "1961": "torneios em Changchun, Changsha e Xangai e o grupo final em Pequim e Tianjin (9 times); a classificação é "
+            "a do grupo final e, abaixo, os 19 dos torneios de cidade (D-310, D-263): primeiro os eliminados no grupo do "
+            "título de cada torneio, depois os do grupo de consolação; dentro de cada torneio, a posição da página; entre "
+            "os torneios, os pontos por jogo da campanha toda (os grupos têm tamanhos diferentes), depois o saldo e os "
+            "gols pró por jogo (ordem calculada: a página dá só a posição dentro de cada torneio); não havia 2ª divisão "
+            "(RSSSF chinahist: \"Division 2: Not played\"), sem rebaixados; o Beijing Sports Institute B (seleção B) e o "
+            "Hunan (anfitrião) jogaram sem concorrer à colocação (\"did not play for position\") e o Locomotive e o "
+            "Shandong desistiram: ficam fora da classificação",
     "1966": "campeonato parado na primeira fase pela Revolução Cultural: a classificação é a tabela no momento da "
             "suspensão",
     "1976": "campeonato não terminado: só a primeira fase (quatro grupos), sem classificação",
@@ -205,7 +214,94 @@ NOTA_LINHA = {
                                     "1994 (D-18 d)",
     ("1991", "China Olympic XI"): "saiu da liga sem ser pelo rebaixamento: a seleção olímpica não jogou a Jia A de 1992 "
                                   "(RSSSF china91: \"China Olympic XI and Tianjin did not participate in 1992\")",
+    # D-310: dos 19 dos torneios de cidade de 1961, só o Tianjin B não está na liga de 1962
+    ("1961", "Tianjin B"): "não caiu: não havia 2ª divisão em 1961 (RSSSF chinahist: \"Division 2: Not played\"); não "
+                           "está na liga de 1962 (o motivo não está nas fontes)",
 }
+
+
+# D-310 (02/01/2027, AS22-D2): em 1961 os 19 clubes dos torneios de cidade (Changchun, Changsha e Xangai) que não foram
+# ao grupo final entram abaixo dos 9 dele, pela fase alcançada e pela D-263: primeiro os eliminados no grupo do título
+# de cada torneio, depois os do grupo de consolação; dentro de cada torneio fica a posição da página (D-74: "4.", "7."...);
+# entre os torneios, os pontos por jogo da campanha toda (D-02 A, D-295; os grupos têm tamanhos diferentes, D-247), depois
+# o saldo e os gols pró por jogo. A campanha é a 1ª fase mais o grupo do título (ou de consolação), com o resultado levado
+# de uma fase para a outra (o par que já se enfrentou não jogou de novo: zuqiuziliao 1961a, "在第一阶段已相遇的队不再比赛")
+# contado uma vez: os placares saem dos quadros do zuqiuziliao, que fecham time a time com as tabelas da RSSSF (sem os
+# jogos do Locomotive e do Shandong, que desistiram e que a RSSSF não conta). Os nomes do zuqiuziliao -> os da RSSSF:
+ZQ_1961 = {"八一": "August 1st", "陕西": "Shaanxi", "上海工人": "Shanghai Workers", "北京体师": "Beijing Sports T.",
+           "火车头": "Locomotive", "吉林": "Jilin", "河北青年": "Hebei Youth", "四川": "Sichuan",
+           "广州前卫": "Guangzhou Qianwei", "黑龙江": "Heilongjiang", "北京青年": "Beijing Youth",
+           "上海青年": "Shanghai Youth", "广东": "Guangdong", "一机": "1st Ministry M.Bdg.",
+           "北京体院二队": "Beijing Sp.Inst. B", "湖南": "Hunan", "辽宁": "Liaoning", "南京部队": "Nanjing Army Unit",
+           "上海杨浦": "Shanghai Yangpu", "天津二队": "Tianjin B", "八一青年": "August 1st Youth", "天津": "Tianjin",
+           "湖北": "Hubei", "化工": "Chemicals", "四川青年": "Sichuan Youth", "江苏": "Jiangsu", "山东": "Shandong",
+           "沈阳部队": "Shenyang Army Unit", "上海": "Shanghai", "辽宁青年": "Liaoning Youth",
+           "广东青年": "Guangdong Youth", "北京工人": "Beijing Workers"}
+TORNEIOS_1961 = [("Changchun", "Changchun"), ("Changsha", "Changsha"), ("Shanghai", "Xangai")]
+
+
+def _torneios_1961(p: dict, tp: str, primeira: int) -> list[dict]:
+    """As linhas dos 19 clubes dos torneios de cidade de 1961 (D-310), a partir da posição `primeira`."""
+    grupos: dict[str, dict] = {}
+    for x in p["tabelas"]:
+        if x["jogos"] is not None:
+            grupos.setdefault(x["grupo"], {})[x["nome"]] = x
+    fora = {x["nome"] for x in p["tabelas"] if x.get("desistiu")}
+    res: dict[str, dict] = {}   # grupo da RSSSF -> {(time, adversário): (gols pró, gols contra)}
+    for b in ler_zuqiuziliao.blocos(ler_zuqiuziliao.linhas(int(tp))):
+        nomes = [ZQ_1961[n] for n in b["nomes"]]
+        g = [k for k, v in grupos.items() if set(v) == set(nomes) - fora]
+        if len(g) != 1:
+            raise SystemExit(f"1961: quadro do zuqiuziliao sem tabela da RSSSF ({nomes})")
+        jg = {(a, c): b["celulas"][i][k][0] for i, a in enumerate(nomes) for k, c in enumerate(nomes)
+              if i != k and a not in fora and c not in fora}
+        for a, x in grupos[g[0]].items():   # o quadro fecha com a tabela da RSSSF, time a time
+            js = [v for (m, _), v in jg.items() if m == a]
+            t = (len(js), sum(u > w for u, w in js), sum(u == w for u, w in js), sum(u < w for u, w in js),
+                 sum(u for u, _ in js), sum(w for _, w in js))
+            if t != (x["jogos"], x["v"], x["e"], x["d"], x["gp"], x["gc"]):
+                raise SystemExit(f"1961: o quadro do zuqiuziliao não fecha com a RSSSF ({g[0]}, {a}: {t})")
+        res[g[0]] = jg
+    faixas = []
+    for fase, rotulo in (("Championship Group", "grupo do título"), ("Consolation Group", "grupo de consolação")):
+        listas = []
+        for cid, cid_pt in TORNEIOS_1961:
+            seg = f"{fase} ({cid})"
+            lista_ = []
+            for a, x in sorted(grupos[seg].items(), key=lambda kv: kv[1]["pos"] or 99):
+                if x["pos"] is None or a in grupos["Final Group"]:
+                    continue   # o que não concorria à colocação ("-.") e os que foram ao grupo final
+                g1 = next(g for g in (f"Group 1 ({cid})", f"Group 2 ({cid})") if a in grupos[g])
+                camp = {c: v for (m, c), v in res[g1].items() if m == a}
+                for (m, c), v in res[seg].items():
+                    if m == a:
+                        if c in camp and camp[c] != v:
+                            raise SystemExit(f"1961: resultado levado diferente ({a} x {c})")
+                        camp[c] = v
+                js = list(camp.values())
+                n, v_ = len(js), sum(u > w for u, w in js)
+                e_ = sum(u == w for u, w in js)
+                gp, gc = sum(u for u, _ in js), sum(w for _, w in js)
+                lista_.append({"clube": _c(a, tp), "jogos": n, "vitorias": v_, "empates": e_, "derrotas": n - v_ - e_,
+                               "gols_pro": gp, "gols_contra": gc, "pontos": 2 * v_ + e_,
+                               "chave": ((2 * v_ + e_) / n, (gp - gc) / n, gp / n),
+                               "nota": f"{rotulo} ({cid_pt}), {x['pos']}º do torneio de {cid_pt}; números da campanha "
+                                       f"toda: a 1ª fase ({g1.split(' (')[0].replace('Group', 'grupo')}) e o "
+                                       f"{rotulo}, com o resultado levado de "
+                                       "uma fase para a outra contado uma vez (D-310)",
+                               "fonte": f"RSSSF (chinahist: {g1.split(' (')[0]} e {seg}) e zuqiuziliao (1961a)"})
+            listas.append(lista_)
+        while any(listas):   # a posição da página dentro de cada torneio; entre os torneios, a campanha por jogo
+            k = max((i for i, l in enumerate(listas) if l), key=lambda i: listas[i][0]["chave"])
+            faixas.append(listas[k].pop(0))
+    linhas_ = []
+    for pos, x in enumerate(faixas, primeira):
+        linhas_.append({"posicao": pos, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["vitorias"],
+                        "empates": x["empates"], "derrotas": x["derrotas"], "gols_pro": x["gols_pro"],
+                        "gols_contra": x["gols_contra"], "pontos": x["pontos"], "ajuste_pontos": "", "situacao": "",
+                        "fonte": x["fonte"],
+                        "observacao": "; ".join(o for o in (x["nota"], NOTA_LINHA.get((tp, x["clube"]), "")) if o)})
+    return linhas_
 
 
 def _c(nome: str, tp: str) -> str:
@@ -297,6 +393,8 @@ def edicao_hist(of: dict) -> dict:
         r["clf"].append({"posicao": pos, "clube": _c(nome, tp), "situacao": "", "ajuste_pontos": "",
                          "fonte": COLOCADOS_FONTE.get(tp, f"RSSSF ({fonte_id})"), "observacao": nota})
     r["clf"].sort(key=lambda x: x["posicao"])
+    if tp == "1961":   # D-310: os 19 dos torneios de cidade, abaixo dos 9 do grupo final
+        r["clf"] += _torneios_1961(p, tp, len(r["clf"]) + 1)
     if not r["clf"] and tp == "1953":   # o pódio da Wikipédia
         for pos, c in enumerate((of["campeao"], of.get("vice"), of.get("terceiro")), 1):
             if c:
