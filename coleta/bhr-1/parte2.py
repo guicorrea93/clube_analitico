@@ -343,9 +343,10 @@ def _ordem_eliminados(tp: str, clubes: list[str], grupos_fase: list, campanha: d
     """Os eliminados na mesma fase (D-02, D-263, D-295): os grupos em sequência (FASES com "grupo"; nenhum no Bahrein: o
     grupo do rebaixamento de 1999/00 é uma fase à parte, "ordem_clf") contam como fases; num grupo só, a ordem da tabela
     (a do grupo do rebaixamento de 1999/00 é a que a RSSSF numera de 9 a 12, D-74); entre grupos em paralelo, os pontos
-    (por jogo, com o saldo e os gols pró por jogo, só quando os jogos são em número diferente, D-247), depois o saldo e os
+    (por jogo, com o saldo e os gols pró por jogo, só quando os grupos têm tamanhos diferentes, D-263), depois o saldo e os
     gols pró (no mesmo grupo e com os mesmos pontos, a ordem da tabela). Os números: com "campanha" (sem isento, D-295;
-    clube -> os números de todos os jogos da edição, _campanha), os da campanha toda; sem ela (com isento, D-268), os da
+    clube -> os números de todos os jogos da edição, _campanha), os da campanha toda, pontos, saldo e gols pró, também
+    no mesmo grupo (a ordem da tabela só desempata, RC5-674); sem ela (com isento, D-268), os da
     última fase de liga que todos jogaram. A posição no grupo antes dos pontos (opção C da D-247) foi recusada."""
     seq = {f["grupo"]: k for k, f in enumerate(FASES.get(tp, [])) if f.get("grupo")}
     for _, tabs in reversed(grupos_fase):
@@ -360,7 +361,8 @@ def _ordem_eliminados(tp: str, clubes: list[str], grupos_fase: list, campanha: d
         cs = [c for c in clubes if nivel(c) == nv]
         grupos = {linha[c][0] for c in cs}
         camp_ = campanha if campanha is not None and all(campanha.get(c) for c in cs) else None
-        por_jogo = len({camp_[c]["jogos"] for c in cs}) > 1 if camp_ else len({linha[c][2] for c in cs}) > 1
+        # por jogo só quando os grupos têm tamanhos diferentes (D-263, RC5-673), também com a campanha
+        por_jogo = len({linha[c][2] for c in cs}) > 1
 
         def val(c, k):
             x = camp_[c] if camp_ else linha[c][1]
@@ -368,6 +370,12 @@ def _ordem_eliminados(tp: str, clubes: list[str], grupos_fase: list, campanha: d
             return v / (x["jogos"] or 1) if por_jogo else v
 
         def cmp(a, b):
+            if camp_ and len(grupos) > 1:   # D-295 (RC5-674): a campanha toda (pontos, saldo, gols pró), também no mesmo
+                # grupo; a ordem da tabela só desempata (num grupo só, a tabela dele, D-02 A e D-74)
+                for k in ("p", "s", "g"):
+                    if val(a, k) != val(b, k):
+                        return -1 if val(a, k) > val(b, k) else 1
+                return (linha[a][1]["pos"] or 99) - (linha[b][1]["pos"] or 99)
             if len(grupos) > 1 and val(a, "p") != val(b, "p"):
                 return -1 if val(a, "p") > val(b, "p") else 1
             if len(grupos) > 1 and linha[a][0] != linha[b][0]:
