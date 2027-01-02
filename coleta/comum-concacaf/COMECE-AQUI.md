@@ -312,7 +312,8 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    ogol" na nota (`dia_de_fonte` nos 41 importar.py; D-245: hoje nenhum jogo); no `d02`, eliminados na mesma fase por
    pontos por jogo, saldo e gols pró por jogo (D-247: 131 posições em 55 edições de 11 ligas; nenhum campeão nem vice).
    Linha de jogo com "n/p"/"w-l"/"l-w" não vira nome de grupo da tabela (21 leitores; a cay-1 2007/08 pegava "Academy n/p
-   Cayman Athletics"). Recado no fim de `docs/coleta/pedidos-concacaf.md`.
+   Cayman Athletics"). Recado no fim de `docs/coleta/pedidos-concacaf.md`. No GitHub 430c1fe4 (26/12); espera a
+   reconferência.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
