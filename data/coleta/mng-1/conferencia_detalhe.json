@@ -344,7 +344,7 @@
 "difs": [],
 "obs": [
 "jogada em duas fases de grupos de 4 por causa da reforma do único campo de futebol do país; a MFF não conta o título (decisão do Guilherme de 23/12/2026: sem campeão)",
-"classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata)"
+"classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase de grupos pela campanha toda (D-295), pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -414,7 +414,7 @@
 "temporada": "2009",
 "difs": [],
 "obs": [
-"classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, 5º e 6º pela disputa do 5º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata)",
+"classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, 5º e 6º pela disputa do 5º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase de grupos pela campanha toda (D-295), pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata)",
 "correção na página da RSSSF: 1ª fase, 6ª rodada: a RSSSF dá ao Erchim x Khangarid a data de 1/8, mas os dois jogaram nesse dia pela 4ª rodada (Khangarid 2-5 Selenge Press e Erchim 2-5 Khasiin Khulguud) e os outros jogos da 6ª rodada são de 8 a 10/8: a data está errada (talvez 11/8) e o jogo fica sem a data"
 ],
 "conf": {},
@@ -426,7 +426,7 @@
 "difs": [],
 "obs": [
 "um jogo da 7ª rodada só com o vencedor (\"Ulaanbaatar DS   lt  Erchim\"; a tabela: \"missing goals rd 7\"): fica sem placar, e a tabela conta a vitória do Erchim sem os gols",
-"classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata)"
+"classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase de grupos pela campanha toda (D-295), pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -686,20 +686,21 @@
 "temporada": "2024/25",
 "difs": [
 "2024-08-18 Khoromkhon 2-0 Brera Ilch (ogol 0-2)",
-"2025-03-15 FC Ulaanbaatar 0-0 SP Falcons (ogol 0-1)",
-"2025-03-15 Brera Ilch 0-3 Khoromkhon (ogol 0-2)",
 "tabela RSSSF x Wikipédia, Khovdyn Khuleguud: 27 9-5-13 72-61 x 27 9-5-13 69-61"
 ],
 "obs": [
 "três turnos (27 jogos por clube); a liga parou depois da eleição da MFF de 28/4/2025 e voltou cinco semanas depois (RSSSF); o Tuv Azarganuud x Khangarid foi abandonado aos 10 minutos e dado 0-4",
 "jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"SP Falcons x FC Ulaanbaatar (2025-03-15): mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro)",
+"Khoromkhon x Brera Ilch (2025-03-15): mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro)",
+"Khovdyn Khuleguud x Khangarid (2025-03-16): mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro)",
 "a tabela do artigo da Wikipédia difere da da RSSSF em 1 clube(s) (quase sempre 1 ou 2 gols); a da RSSSF fecha com os jogos (RSSSF) e fica",
 "correção na página da RSSSF: a nota do jogo dado Tuv Azarganuud x Khangarid continua na coluna da direita das três linhas de baixo (a da data de 14/9 e as de dois jogos): a nota volta para o jogo dela"
 ],
 "conf": {
 "ogol": [
-118,
-3
+121,
+1
 ]
 },
 "fonte_jogos": "RSSSF",

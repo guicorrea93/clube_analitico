@@ -71,3 +71,29 @@ EXTRAS: dict = {
 # soma dos gols com autor (D-75): temporada -> (jogador como a soma o escreve, gols). 2003: a Wikipédia escreve "Davaagiin
 # Bayarzorig" e a lista da RSSSF (mong03, Topscorers) "Bayarzorig (Khangarid) 24"; os jogos da RSSSF, "Bajarzorig"
 ARTILHEIRO_WIKI: dict = {"2003": ("Bajarzorig", 24)}
+# o mando da lista da RSSSF trocado, quando duas outras fontes dão o outro (MNG1-002, revisão de 02/01/2027): chave
+# (temporada, data, mandante, visitante da lista) -> motivo. 2024/25, 10ª rodada: o ogol (jogos 10814377, 10814376 e
+# 10814378) e o Soccerway (int.soccerway.com/mongolia/premier-league-2024-2025/results/) dão o outro mando nos três; são
+# os únicos da temporada em que o Soccerway diverge da lista. Os outros mandos que só o ogol dá (2012, 2013, 2021-0074,
+# 202425-0001 e 0005) ficam como na lista: sem segunda fonte
+_M = "mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro)"
+MANDO: dict = {
+    ("2024/25", "2025-03-15", "FC Ulaanbaatar", "SP Falcons"): _M,
+    ("2024/25", "2025-03-15", "Brera Ilch", "Khoromkhon"): _M,
+    ("2024/25", "2025-03-16", "Khangarid", "Khovdyn Khuleguud"): _M,
+}
+# nota por jogo: chave (temporada, data, mandante, visitante) -> nota (MNG1-003: 2007, dois jogos do UB United no mesmo
+# dia, como a página dá; não há outra fonte com as datas de 2007)
+_UB = "a página dá dois jogos do UB United no mesmo dia (um dos dois deve ser de outro dia, que não se sabe)"
+NOTA_JOGO: dict = {
+    ("2007", "2007-07-28", "Ulaanbaataryn Unaganuud", "UB United"): _UB,
+    ("2007", "2007-07-28", "Khoromkhon", "UB United"): _UB,
+    ("2007", "2007-08-24", "UB United", "Ulaanbaataryn Unaganuud"): _UB,
+    ("2007", "2007-08-24", "UB United", "Khoromkhon"): _UB,
+}
+# grafias do mesmo jogador no mesmo clube e na mesma temporada com uma letra a mais ou trocada (regra comum de
+# 02/01/2027, D-313): chave (temporada, clube, grafia) -> a grafia mais usada. Lista de todos os pares parecidos do pacote
+# (só este na liga)
+GRAFIAS: dict = {
+    ("2003", "Ulaanbaataryn Mazaalaynuud", "Garmagnaj"): "Gardmagnaj",   # 2 gols como "Gardmagnaj", 1 como "Garmagnaj"
+}

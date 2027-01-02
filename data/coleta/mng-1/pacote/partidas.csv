@@ -156,9 +156,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0031,2007,Primeira fase,,,2007-07-25,,Khangarid,Cowboys,2,1,,,,,,,RSSSF,mong07,,
 2007-0032,2007,Primeira fase,,,2007-07-25,,Khasiin Khulguud,Erchim,1,3,,,,,,,RSSSF,mong07,,
 2007-0033,2007,Primeira fase,,,2007-07-28,,Khasiin Khulguud,Cowboys,0,0,,,,,,,RSSSF,mong07,,
-2007-0034,2007,Primeira fase,,,2007-07-28,,Ulaanbaataryn Unaganuud,UB United,6,1,,,,,,,RSSSF,mong07,,
+2007-0034,2007,Primeira fase,,,2007-07-28,,Ulaanbaataryn Unaganuud,UB United,6,1,,,,,,,RSSSF,mong07,,"a página dá dois jogos do UB United no mesmo dia (um dos dois deve ser de outro dia, que não se sabe)"
 2007-0035,2007,Primeira fase,,,2007-07-28,,Ulaanbaataryn Mazaalaynuud,Kharaatsai,0,0,,,,,,,RSSSF,mong07,,
-2007-0036,2007,Primeira fase,,,2007-07-28,,Khoromkhon,UB United,7,0,,,,,,,RSSSF,mong07,,
+2007-0036,2007,Primeira fase,,,2007-07-28,,Khoromkhon,UB United,7,0,,,,,,,RSSSF,mong07,,"a página dá dois jogos do UB United no mesmo dia (um dos dois deve ser de outro dia, que não se sabe)"
 2007-0037,2007,Primeira fase,,,2007-07-30,,Cowboys,Khoromkhon,2,1,,,,,,,RSSSF,mong07,,"mando trocado: a lista da RSSSF dá Khoromkhon 1-2 Cowboys, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá Cowboys 2-1 Khoromkhon"
 2007-0038,2007,Primeira fase,,,2007-07-30,,Erchim,Ulaanbaataryn Unaganuud,3,0,,,,,,,RSSSF,mong07,,"mando trocado: a lista da RSSSF dá Ulaanbaataryn Unaganuud 0-3 Erchim, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá Erchim 3-0 Ulaanbaataryn Unaganuud"
 2007-0039,2007,Primeira fase,,,2007-07-30,,Khasiin Khulguud,Ulaanbaataryn Mazaalaynuud,2,5,,,,,,,RSSSF,mong07,,"mando trocado: a lista da RSSSF dá Ulaanbaataryn Mazaalaynuud 5-2 Khasiin Khulguud, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá Khasiin Khulguud 2-5 Ulaanbaataryn Mazaalaynuud"
@@ -192,9 +192,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0067,2007,Primeira fase,,,2007-08-21,,Cowboys,Khangarid,2,1,,,,,,,RSSSF,mong07,,"mando trocado: a lista da RSSSF dá Khangarid 1-2 Cowboys, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá Cowboys 2-1 Khangarid"
 2007-0068,2007,Primeira fase,,,2007-08-21,,Erchim,Khasiin Khulguud,1,0,,,,,,,RSSSF,mong07,,"mando trocado: a lista da RSSSF dá Khasiin Khulguud 0-1 Erchim, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá Erchim 1-0 Khasiin Khulguud"
 2007-0069,2007,Primeira fase,,,2007-08-24,,Cowboys,Khasiin Khulguud,0,3,,,,,,,RSSSF,mong07,,"mando trocado: a lista da RSSSF dá Khasiin Khulguud 3-0 Cowboys, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá Cowboys 0-3 Khasiin Khulguud"
-2007-0070,2007,Primeira fase,,,2007-08-24,,UB United,Ulaanbaataryn Unaganuud,0,10,,,,,,,RSSSF,mong07,,"mando trocado: a lista da RSSSF dá Ulaanbaataryn Unaganuud 10-0 UB United, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá UB United 0-10 Ulaanbaataryn Unaganuud"
+2007-0070,2007,Primeira fase,,,2007-08-24,,UB United,Ulaanbaataryn Unaganuud,0,10,,,,,,,RSSSF,mong07,,"mando trocado: a lista da RSSSF dá Ulaanbaataryn Unaganuud 10-0 UB United, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá UB United 0-10 Ulaanbaataryn Unaganuud; a página dá dois jogos do UB United no mesmo dia (um dos dois deve ser de outro dia, que não se sabe)"
 2007-0071,2007,Primeira fase,,,2007-08-24,,Kharaatsai,Ulaanbaataryn Mazaalaynuud,2,4,,,,,,,RSSSF,mong07,,"mando trocado: a lista da RSSSF dá Ulaanbaataryn Mazaalaynuud 4-2 Kharaatsai, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá Kharaatsai 2-4 Ulaanbaataryn Mazaalaynuud"
-2007-0072,2007,Primeira fase,,,2007-08-24,,UB United,Khoromkhon,1,6,,,,,,,RSSSF,mong07,,"mando trocado: a lista da RSSSF dá Khoromkhon 6-1 UB United, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá UB United 1-6 Khoromkhon"
+2007-0072,2007,Primeira fase,,,2007-08-24,,UB United,Khoromkhon,1,6,,,,,,,RSSSF,mong07,,"mando trocado: a lista da RSSSF dá Khoromkhon 6-1 UB United, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá UB United 1-6 Khoromkhon; a página dá dois jogos do UB United no mesmo dia (um dos dois deve ser de outro dia, que não se sabe)"
 2007-0073,2007,Semifinais,,,2007-08-27,,Erchim,Khoromkhon,4,0,,,,,,,RSSSF,mong07,,
 2007-0074,2007,Semifinais,,,2007-08-27,,Khangarid,Cowboys,3,3,,,,,,,RSSSF,mong07,,
 2007-0075,2007,Semifinais,,,2007-08-29,,Cowboys,Khangarid,2,8,,,,,,,RSSSF,mong07,,
@@ -319,7 +319,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0017,2010,Primeira fase,,6,2010-08-20,,Khoromkhon,Ulaanbaataryn Unaganuud,0,2,,,,,,,RSSSF,mong2010,,
 2010-0018,2010,Primeira fase,,6,2010-08-23,,Erchim,Ulaanbaataryn Mazaalaynuud,1,3,,,,,,,RSSSF,mong2010,,
 2010-0019,2010,Primeira fase,,7,2010-08-24,,Khasiin Khulguud,Khoromkhon,2,3,,,,,,,RSSSF,mong2010,,
-2010-0020,2010,Primeira fase,,7,2010-08-25,,Ulaanbaataryn Unaganuud,Erchim,,,,,,,,,RSSSF,mong2010,,"placar não conhecido: vitória do Erchim (RSSSF: ""Ulaanbaatar DS   lt  Erchim""; a tabela conta o resultado sem os gols, ""missing goals"")"
+2010-0020,2010,Primeira fase,,7,2010-08-25,,Ulaanbaataryn Unaganuud,Erchim,,,,,vit_v,,,,RSSSF,mong2010,,"placar não conhecido: vitória do Erchim (RSSSF: ""Ulaanbaatar DS   lt  Erchim""; a tabela conta o resultado sem os gols, ""missing goals"")"
 2010-0021,2010,Primeira fase,,7,2010-08-26,,Ulaanbaataryn Mazaalaynuud,SP Falcons,5,4,,,,,,,RSSSF,mong2010,,
 2010-0022,2010,Segunda fase,Grupo A,1,2010-08-29,,Erchim,Ulaanbaataryn Unaganuud,1,0,,,,,,,RSSSF,mong2010,,
 2010-0023,2010,Segunda fase,Grupo A,2,2010-09-02,,Ulaanbaataryn Unaganuud,Khangarid,3,0,,,,,,,RSSSF,mong2010,,
@@ -1541,9 +1541,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202425-0044,2024/25,Liga,,9,2024-10-20,,Central Stallions,Brera Ilch,1,20,,,,,,,RSSSF,mong2025,,
 202425-0045,2024/25,Liga,,9,2025-03-09,,Deren,FC Ulaanbaatar,2,0,,,,,,,RSSSF,mong2025,,
 202425-0046,2024/25,Liga,,10,2025-03-14,,Central Stallions,Erchim,0,2,,,,,,,RSSSF,mong2025,,
-202425-0047,2024/25,Liga,,10,2025-03-15,,FC Ulaanbaatar,SP Falcons,0,0,,,,,,,RSSSF,mong2025,,
-202425-0048,2024/25,Liga,,10,2025-03-15,,Brera Ilch,Khoromkhon,0,3,,,,,,,RSSSF,mong2025,,
-202425-0049,2024/25,Liga,,10,2025-03-16,,Khangarid,Khovdyn Khuleguud,3,1,,,,,,,RSSSF,mong2025,,
+202425-0047,2024/25,Liga,,10,2025-03-15,,SP Falcons,FC Ulaanbaatar,0,0,,,,,,,RSSSF,mong2025,,mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro)
+202425-0048,2024/25,Liga,,10,2025-03-15,,Khoromkhon,Brera Ilch,3,0,,,,,,,RSSSF,mong2025,,mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro)
+202425-0049,2024/25,Liga,,10,2025-03-16,,Khovdyn Khuleguud,Khangarid,1,3,,,,,,,RSSSF,mong2025,,mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro)
 202425-0050,2024/25,Liga,,10,2025-03-16,,Deren,Hunters,2,0,,,,,,,RSSSF,mong2025,,
 202425-0051,2024/25,Liga,,11,2025-03-21,,Hunters,SP Falcons,1,1,,,,,,,RSSSF,mong2025,,
 202425-0052,2024/25,Liga,,11,2025-03-22,,Brera Ilch,Deren,0,3,,,,,,,RSSSF,mong2025,,

@@ -362,19 +362,57 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
                             "fonte": f"RSSSF ({L.ARQUIVO[tp][:-5]}: {f['fase']}{', ' + g if g else ''})"})
                 linha_de[x["clube"]].append((f, t, x))
     ordem = list(topo)
-    # os eliminados em cada fase, da última para a primeira (D-02: a fase alcançada primeiro). D-263/D-268 (30/12/2026):
-    # entre os eliminados na mesma fase, os pontos dessa fase (a última fase de liga que todos jogaram), depois o saldo e
-    # os gols pró; por jogo só quando vêm de grupos de tamanhos diferentes (D-247); a posição no grupo não vem antes dos
-    # pontos (a opção C, recusada). A fase de tabela única fica na ordem da tabela da RSSSF (o desempate oficial).
+    fases_grupo = {f["fase"] for f, _ in grupos_fase}
+    pv_camp = next((I.pontos_vitoria(t) for _, tabs in grupos_fase for t in tabs.values() if I.pontos_vitoria(t)), None) or 3
+
+    def campanha(xs: list[dict], fase_atual: str) -> tuple[dict, bool] | None:
+        """D-295 (RC5-597, 02/01/2027): sem isento, a campanha toda dos clubes comparados (as tabelas de todas as fases de
+        liga e de grupos que jogaram e os jogos dos mata-matas que todos eles jogaram); com isento (um deles sem uma fase
+        que outro jogou), só a fase em que saíram (D-268). Por jogo só com grupos de tamanhos diferentes (D-247). None
+        quando falta algum número."""
+        cs = [x["clube"] for x in xs]
+        fases_de = {c: [f["fase"] for f, _, _ in linha_de.get(c, [])] for c in cs}
+        isento = len({tuple(v) for v in fases_de.values()}) > 1
+        mm = set()
+        if not isento:
+            for fase in {j["fase"] for j in jogos} - fases_grupo:
+                lados = {c for j in jogos if j["fase"] == fase for c in (j["mandante"], j["visitante"])}
+                if all(c in lados for c in cs):
+                    mm.add(fase)
+        camp_, sig = {}, set()
+        for c in cs:
+            ls = [(t, x) for f, t, x in linha_de.get(c, []) if not isento or f["fase"] == fase_atual]
+            if not ls or any(x[k] is None for _, x in ls for k in ("jogos", "pontos", "gp", "gc")):
+                return None
+            jg, pt, gp, gc = (sum(x[k] for _, x in ls) for k in ("jogos", "pontos", "gp", "gc"))
+            for j in jogos:
+                if j["fase"] in mm and c in (j["mandante"], j["visitante"]) and j["gm"] is not None:
+                    a, b = (j["gm"], j["gv"]) if j["mandante"] == c else (j["gv"], j["gm"])
+                    jg, gp, gc, pt = jg + 1, gp + a, gc + b, pt + (pv_camp if a > b else 1 if a == b else 0)
+            camp_[c] = (jg, pt, gp - gc, gp)
+            sig.add(tuple(len(t) for t, _ in ls))
+        return camp_, len(sig) > 1
+
+    # os eliminados em cada fase, da última para a primeira (D-02: a fase alcançada primeiro). D-263/D-295 (02/01/2027):
+    # entre os eliminados na mesma fase, sem isento, a campanha toda (todas as fases de liga e de grupos e os mata-matas
+    # que todos jogaram), depois o saldo e os gols pró; com isento, a fase em que saíram (D-268); por jogo só quando vêm
+    # de grupos de tamanhos diferentes (D-247); a posição no grupo só desempata. A fase de tabela única fica na ordem da
+    # tabela da RSSSF (o desempate oficial; D-74).
     for f, tabs in reversed(grupos_fase):
         resto = [x for t in tabs.values() for x in t if x["clube"] not in ordem]
         if len(tabs) == 1:
             resto.sort(key=lambda x: x["pos"] or 99)
         else:
-            tam = {len(t) for t in tabs.values() if any(x in resto for x in t)}
-            q = (lambda v, x: v / x["jogos"] if x["jogos"] else v) if len(tam) > 1 else (lambda v, x: v)
-            resto.sort(key=lambda x: (-q(x["pontos"] or 0, x), -q((x["gp"] or 0) - (x["gc"] or 0), x), -q(x["gp"] or 0, x),
-                                      x["pos"] or 99))
+            cp = campanha(resto, f["fase"]) if resto else None
+            if cp:
+                v_, por_jogo = cp
+                q = (lambda c, i: v_[c][i] / v_[c][0] if v_[c][0] else -99) if por_jogo else (lambda c, i: v_[c][i])
+                resto.sort(key=lambda x: (-q(x["clube"], 1), -q(x["clube"], 2), -q(x["clube"], 3), x["pos"] or 99))
+            else:
+                tam = {len(t) for t in tabs.values() if any(x in resto for x in t)}
+                q = (lambda v, x: v / x["jogos"] if x["jogos"] else v) if len(tam) > 1 else (lambda v, x: v)
+                resto.sort(key=lambda x: (-q(x["pontos"] or 0, x), -q((x["gp"] or 0) - (x["gc"] or 0), x),
+                                          -q(x["gp"] or 0, x), x["pos"] or 99))
         for x in resto:
             ordem.append(x["clube"])
             g = next((g for g, t in tabs.items() if x in t), "")
@@ -411,8 +449,11 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
               ("5º e 6º pela disputa do 5º lugar, " if Q5 in fases_mm else "") + "depois cada fase"
     else:
         txt = "cada fase"
-    r["obs"].append(f"classificação: {txt}, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos "
-                    "dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela)" +
+    varios = any(len(t) > 1 for _, t in grupos_fase)
+    r["obs"].append(f"classificação: {txt}, da última para a primeira (a fase alcançada), e na mesma fase " +
+                    ("de grupos pela campanha toda (D-295), pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da "
+                     "tabela)" if varios else "pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem "
+                     "da tabela)") +
                     ("; os números somam as tabelas das fases de liga e de grupos (sem o mata-mata)" if grupos_fase else ""))
     return clf, pub
 

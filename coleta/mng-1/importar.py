@@ -39,6 +39,7 @@ from campeoes import lista  # noqa: E402
 from clubes_mng import CLUBES, clube  # noqa: E402
 from explicacoes import ARTILHEIRO_WIKI  # noqa: E402
 from explicacoes import AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, EXTRAS, JOGO_CORRIGE, TABELA_RSSSF, VICE  # noqa: E402
+from explicacoes import GRAFIAS, MANDO, NOTA_JOGO  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -83,6 +84,15 @@ TABELA_WIKI: set = set()
 SEM_JOGOS_RSSSF: set = set()
 # rebaixados que a tabela não marca: temporada -> {clube: motivo}
 REBAIXADOS: dict = {
+    # MNG1-001 (revisão de 02/01/2027): o 9º e último de 2015 não está na liga de 2016 (os 8 de cima de 2015 e os dois
+    # promovidos da 1st League de 2015) e a tabela da 1st League de 2016 da RSSSF o marca "[R]" (o que veio de cima)
+    "2015": {"Soyombiin Barsuud": "rebaixado: a tabela da 2ª divisão (1st League) de 2016 da RSSSF o marca \"[R]\" "
+                                  "(\"3.Soëmbyn Barsuud 17 10 1 6 47-27 31 [R]\"), e a liga de 2016 não o tem"},
+    # D-319 (02/01/2027): o último em campo, que ficou na 1ª divisão pela desistência ou exclusão de outro, fica com a
+    # marca de rebaixado e a nota
+    "2021/22": {"BCH Lions": "último em campo; ficou na 1ª divisão pela desistência ou exclusão do Athletic 220 (RSSSF: "
+                             "\"BCH Lions reprieved from relegation due to withdrawal or exclusion Athletic 220 FC\"); com a "
+                             "marca de rebaixado pela D-319"},
     "2021": {"Khoromkhon": "perdeu a repescagem contra o Tuv Buganuud (3-4 e 1-2; RSSSF: \"Tuv Buganuud promoted, "
                            "Khoromkhon relegated\"), que fica fora do pacote"},
     "2022/23": {"BCH Lions": "perdeu a repescagem contra o Bavarians (0-2 e 3-6; RSSSF: \"Bavarians promoted, BCH Lions "
@@ -370,6 +380,14 @@ def edicao(of: dict) -> dict:
             r["obs"].append(f"{viradas} jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)")
     if r["fonte_jogos"] == "RSSSF":
         mando_repetido(liga, og_conf, wr, r)
+    # o mando da lista da RSSSF contra duas outras fontes (explicacoes.MANDO; MNG1-002)
+    for j in liga:
+        motivo = MANDO.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if motivo:
+            j.update(mandante=j["visitante"], visitante=j["mandante"], gm=j["gv"], gv=j["gm"], pm=j["pv"], pv=j["pm"],
+                     lados_trocados=not j.get("lados_trocados"))
+            j["obs"].append(motivo)
+            r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): {motivo}")
     idx = casar(liga, rj)
     # onde a RSSSF e a matriz da Wikipédia dão o mesmo placar e o ogol outro, fica o das duas
     if r["fonte_jogos"] == "ogol" and rj and wr:
@@ -729,6 +747,8 @@ def juntar_grafias(res: list[dict]) -> None:
         for j in r["jogos"]:
             for g in j["gols"]:
                 g["jogador"] = canon.get((g["clube"], g["jogador"]), g["jogador"])
+                # a letra trocada no mesmo clube e temporada (regra comum de 02/01/2027, D-313; explicacoes.GRAFIAS)
+                g["jogador"] = GRAFIAS.get((r["tp"], g["clube"], g["jogador"]), g["jogador"])
 
 
 def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
@@ -793,12 +813,17 @@ def main() -> None:
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
+            if (tp, j["data"], j["mandante"], j["visitante"]) in NOTA_JOGO:
+                obs.append(NOTA_JOGO[(tp, j["data"], j["mandante"], j["visitante"])])
             if j["prorrogacao"]:
                 obs.append("com prorrogação")
             if j["pm"] is not None:
                 obs.append(f"{j['mandante'] if j['pm'] > j['pv'] else j['visitante']} venceu nos pênaltis por "
                            f"{max(j['pm'], j['pv'])}-{min(j['pm'], j['pv'])}")
             esp = ""
+            if j["gm"] is None and j.get("vencedor") and not j.get("awd"):
+                # "lt"/"bt": vitória sem placar conhecido, não W.O. (regra comum de 02/01/2027, RC5-084)
+                esp = "vit_m" if j["vencedor"] == j["mandante"] else "vit_v"
             if j.get("awd"):
                 esp = "awd"
                 if j.get("vencedor"):

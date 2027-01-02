@@ -84,8 +84,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006,4,Kharaatsai,6,4,0,2,19,14,12,,,RSSSF (fases de liga e de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
 2006,5,Zamchin,6,2,2,2,17,11,8,,,RSSSF (fases de liga e de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo e, 3º"
 2006,6,Darkhan,6,2,1,3,19,20,7,,,RSSSF (fases de liga e de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo d, 3º"
-2006,7,Ulaanbaataryn Mazaalaynuud,6,1,2,3,7,9,5,,,RSSSF (fases de liga e de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo d, 4º"
-2006,8,SP Falcons,6,1,2,3,12,12,5,,,RSSSF (fases de liga e de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo e, 4º"
+2006,7,SP Falcons,6,1,2,3,12,12,5,,,RSSSF (fases de liga e de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo e, 4º"
+2006,8,Ulaanbaataryn Mazaalaynuud,6,1,2,3,7,9,5,,,RSSSF (fases de liga e de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo d, 4º"
 2006,9,Baganuur,3,1,0,2,11,18,3,,,RSSSF (fases de liga e de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo c, 3º"
 2006,10,Ulaanbaataryn Unaganuud,3,0,1,2,4,12,1,,,RSSSF (fases de liga e de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo b, 4º"
 2006,11,Zamyn-Üüd,3,0,0,3,1,23,0,,,RSSSF (fases de liga e de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo c, 4º"
@@ -159,7 +159,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015,6,Ulaanbaataryn Unaganuud,16,8,2,6,49,30,26,,,RSSSF (com o campeão da lista em cima),
 2015,7,Deren,16,2,3,11,24,56,9,,,RSSSF (com o campeão da lista em cima),
 2015,8,Ulaanbaataryn Mazaalaynuud,16,2,2,12,20,60,8,,,RSSSF (com o campeão da lista em cima),
-2015,9,Soyombiin Barsuud,16,2,1,13,9,82,7,,,RSSSF (com o campeão da lista em cima),
+2015,9,Soyombiin Barsuud,16,2,1,13,9,82,7,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: a tabela da 2ª divisão (1st League) de 2016 da RSSSF o marca ""[R]"" (""3.Soëmbyn Barsuud 17 10 1 6 47-27 31 [R]""), e a liga de 2016 não o tem"
 2016,1,Erchim,18,17,0,1,70,12,51,,campeao,RSSSF (com o campeão da lista em cima),
 2016,2,Khangarid,18,14,1,3,54,23,43,,,RSSSF (com o campeão da lista em cima),
 2016,3,Khoromkhon,18,10,2,6,42,25,32,,,RSSSF (com o campeão da lista em cima),
@@ -229,7 +229,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2021/22,7,Athletic 220,18,3,5,10,18,31,14,,,RSSSF (com o campeão da lista em cima),
 2021/22,8,Khangarid,18,3,3,12,19,44,12,,,RSSSF (com o campeão da lista em cima),
 2021/22,9,Khovdyn Khuleguud,18,3,2,13,25,69,11,,,RSSSF (com o campeão da lista em cima),
-2021/22,10,BCH Lions,18,2,4,12,19,73,10,,,RSSSF (com o campeão da lista em cima),
+2021/22,10,BCH Lions,18,2,4,12,19,73,10,,rebaixado,RSSSF (com o campeão da lista em cima),"último em campo; ficou na 1ª divisão pela desistência ou exclusão do Athletic 220 (RSSSF: ""BCH Lions reprieved from relegation due to withdrawal or exclusion Athletic 220 FC""); com a marca de rebaixado pela D-319"
 2022/23,1,FC Ulaanbaatar,24,21,2,1,108,15,62,-3,campeao,RSSSF (com o campeão da lista em cima),
 2022/23,2,Deren,24,15,3,6,76,29,48,,,RSSSF (com o campeão da lista em cima),
 2022/23,3,SP Falcons,24,14,4,6,68,29,46,,,RSSSF (com o campeão da lista em cima),

@@ -63,6 +63,13 @@ tabela; os números somam as fases de liga e de grupos), ou as tabelas finais do
 rodada fica sem data, com "data entre ... (a página dá só o intervalo)" (D-228, 2010); nas edições só com o campeão ou o pódio, os clubes sem números. Pontos por vitória tirados da tabela (3 em
 todas as temporadas com tabela). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (2003).
 
+**Recado da revisão de 02/01/2027 (MNG1-001 a 003 e o código comum):** 2015, o Soyombiin Barsuud rebaixado (a 1st
+League de 2016 da RSSSF o marca "[R]"); 2021/22, o BCH Lions com a marca de rebaixado e a nota (D-319: ficou pela
+desistência ou exclusão do Athletic 220); 2024/25, rodada 10, o mando de 3 jogos pelo ogol e pelo Soccerway
+(`explicacoes.MANDO`); 2007, a nota dos dois jogos do UB United no mesmo dia (`explicacoes.NOTA_JOGO`); 2010, o "lt" da
+7ª rodada como vitória sem placar ("vit_v"); a ordem dos eliminados de grupos diferentes pela campanha toda (D-295; muda
+só 2006, 7º e 8º); a grafia de letra trocada de 2003 (`explicacoes.GRAFIAS`).
+
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (todas fecham, com as explicações de 1997 e 2008); a
 tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 
@@ -355,7 +362,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e
 - Formato: primeira fase (3 grupos: grupo a, 4, grupo b, 4, grupo c, 4), segunda fase (2 grupos: grupo d, 4, grupo e, 4), disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - jogada em duas fases de grupos de 4 por causa da reforma do único campo de futebol do país; a MFF não conta o título (decisão do Guilherme de 23/12/2026: sem campeão).
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase de grupos pela campanha toda (D-295), pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 
 ### 2007
 
@@ -413,7 +420,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e
 
 - Formato: primeira fase (8 clubes), segunda fase (2 grupos: grupo a, 3, grupo b, 3), semifinais, disputa do 5º lugar, disputa do 3º lugar, final.
 - Jogos: RSSSF.
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, 5º e 6º pela disputa do 5º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, 5º e 6º pela disputa do 5º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase de grupos pela campanha toda (D-295), pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 - correção na página da RSSSF: 1ª fase, 6ª rodada: a RSSSF dá ao Erchim x Khangarid a data de 1/8, mas os dois jogaram nesse dia pela 4ª rodada (Khangarid 2-5 Selenge Press e Erchim 2-5 Khasiin Khulguud) e os outros jogos da 6ª rodada são de 8 a 10/8: a data está errada (talvez 11/8) e o jogo fica sem a data.
 
 ### 2010
@@ -421,7 +428,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e
 - Formato: primeira fase (7 clubes), segunda fase (2 grupos: grupo a, 3, grupo b, 3), semifinais, disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - um jogo da 7ª rodada só com o vencedor ("Ulaanbaatar DS   lt  Erchim"; a tabela: "missing goals rd 7"): fica sem placar, e a tabela conta a vitória do Erchim sem os gols.
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase de grupos pela campanha toda (D-295), pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 
 ### 2011
 
@@ -544,10 +551,13 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e
 - Jogos: RSSSF.
 - três turnos (27 jogos por clube); a liga parou depois da eleição da MFF de 28/4/2025 e voltou cinco semanas depois (RSSSF); o Tuv Azarganuud x Khangarid foi abandonado aos 10 minutos e dado 0-4.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- SP Falcons x FC Ulaanbaatar (2025-03-15): mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro).
+- Khoromkhon x Brera Ilch (2025-03-15): mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro).
+- Khovdyn Khuleguud x Khangarid (2025-03-16): mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro).
 - a tabela do artigo da Wikipédia difere da da RSSSF em 1 clube(s) (quase sempre 1 ou 2 gols); a da RSSSF fecha com os jogos (RSSSF) e fica.
 - correção na página da RSSSF: a nota do jogo dado Tuv Azarganuud x Khangarid continua na coluna da direita das três linhas de baixo (a da data de 14/9 e as de dois jogos): a nota volta para o jogo dela.
-- ogol: 118 placares iguais, 3 diferentes.
-- Diferenças: 2024-08-18 Khoromkhon 2-0 Brera Ilch (ogol 0-2); 2025-03-15 FC Ulaanbaatar 0-0 SP Falcons (ogol 0-1); 2025-03-15 Brera Ilch 0-3 Khoromkhon (ogol 0-2); tabela RSSSF x Wikipédia, Khovdyn Khuleguud: 27 9-5-13 72-61 x 27 9-5-13 69-61.
+- ogol: 121 placares iguais, 1 diferentes.
+- Diferenças: 2024-08-18 Khoromkhon 2-0 Brera Ilch (ogol 0-2); tabela RSSSF x Wikipédia, Khovdyn Khuleguud: 27 9-5-13 72-61 x 27 9-5-13 69-61.
 
 ### 2025/26
 

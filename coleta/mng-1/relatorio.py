@@ -80,6 +80,13 @@ tabela; os números somam as fases de liga e de grupos), ou as tabelas finais do
 rodada fica sem data, com "data entre ... (a página dá só o intervalo)" (D-228, 2010); nas edições só com o campeão ou o pódio, os clubes sem números. Pontos por vitória tirados da tabela (3 em
 todas as temporadas com tabela). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (2003).
 
+**Recado da revisão de 02/01/2027 (MNG1-001 a 003 e o código comum):** 2015, o Soyombiin Barsuud rebaixado (a 1st
+League de 2016 da RSSSF o marca "[R]"); 2021/22, o BCH Lions com a marca de rebaixado e a nota (D-319: ficou pela
+desistência ou exclusão do Athletic 220); 2024/25, rodada 10, o mando de 3 jogos pelo ogol e pelo Soccerway
+(`explicacoes.MANDO`); 2007, a nota dos dois jogos do UB United no mesmo dia (`explicacoes.NOTA_JOGO`); 2010, o "lt" da
+7ª rodada como vitória sem placar ("vit_v"); a ordem dos eliminados de grupos diferentes pela campanha toda (D-295; muda
+só 2006, 7º e 8º); a grafia de letra trocada de 2003 (`explicacoes.GRAFIAS`).
+
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (todas fecham, com as explicações de 1997 e 2008); a
 tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 
