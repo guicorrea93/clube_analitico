@@ -67,7 +67,8 @@ ficam sem a data, com "data entre ... (a página dá só o intervalo)", D-228). 
 frente nos dois jogos do par). Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições em fases, a
 Super League e depois os outros pela primeira fase. Pontos por vitória: 3 em todas as edições com a tabela (a de 1981/82
 não diz). Artilheiro: o publicado (a lista "Topscorers" da RSSSF de 2000 a 2005/06; a lista de campeões da Wikipédia
-depois), só com duas fontes que se conferem (D-75); os empatados entram todos (2005/06, 2021/22). As grafias do mesmo
+depois), só com duas fontes que se conferem (D-75); em 2010 a soma dos autores da RSSSF (todos os gols) e a Wikipédia
+confirmam o Santosh Saukhala com 20 e 19: fica o da soma (D-253, D-324); os empatados entram todos (2005/06, 2021/22). As grafias do mesmo
 autor no mesmo clube e temporada ficam juntas (`explicacoes.NOME_JOGADOR`).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com jogos); a tabela da RSSSF

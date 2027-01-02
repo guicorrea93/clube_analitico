@@ -79,6 +79,13 @@ ARTILHEIRO: dict = {
                           "dois com 27)"},
                 {"jogador": "Rishi Rai", "clube": "Ranipokhari Corner Team", "gols": 27,
                  "fonte": "RSSSF (nepal05, empatado com o Obagbemiro; a Wikipédia também)"}],
+    # D-324 (caso 3, D-253), 02/01/2027: a soma dos autores da RSSSF (357 de 357 gols, os 132 jogos; a página não tem a
+    # lista de artilheiros) e a Wikipédia confirmam o jogador com números diferentes: fica o da soma
+    "2010": [{"jogador": "Santosh Saukhala", "clube": "Three Star Club", "gols": 20,
+              "fonte": "soma dos gols com autor (357 de 357; os autores da RSSSF, nepal2010, que não tem a lista de "
+                       "artilheiros): Santosh Saukhala, 20; a Wikipédia (quadro de campeões do artigo da liga e "
+                       "\"top_goalscorer\" do artigo da temporada) confirma o jogador (\"Santosh Sahukhala\") com 19; fica o "
+                       "número da soma, que cobre todos os gols (D-253, D-324)"}],
     "2013/14": [{"jogador": "Karna Limbu", "clube": "Machhindra FC", "gols": 11,
                  "fonte": "Wikipédia (lista de campeões do artigo da liga) e goalnepalfootball.blogspot.com (\"Red Bull "
                           "Division League 2070 BS Summary\", 03/2014: \"Karna Limbu, Machhindra FC, 11\")"}],
@@ -150,7 +157,6 @@ NOME_JOGADOR: dict = {
 SEM_ARTILHEIRO: dict = {
     "2000": "a RSSSF (nepal00, \"Topscorers (incomplete)\") dá o Niranjan Rayamajhi com 23 e a Wikipédia com 15",
     "2006/07": "a Wikipédia dá o Anil Gurung com 31 no quadro da liga e com 32 no artigo do jogador; nenhuma outra fonte",
-    "2010": "só a Wikipédia (Santosh Sahukhala, 19, no quadro da liga e no artigo da temporada)",
     "2011": "a Wikipédia dá o Ju Manu Rai com 21 no quadro da liga e com 20 no artigo da temporada; nenhuma outra fonte",
     "2012/13": "só a Wikipédia (Santosh Sahukhala, 17); o blog nepali-football (05/2013) o chama só de \"highest Nepali "
                "scorer\"",

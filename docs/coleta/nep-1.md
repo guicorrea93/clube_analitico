@@ -50,7 +50,8 @@ ficam sem a data, com "data entre ... (a página dá só o intervalo)", D-228). 
 frente nos dois jogos do par). Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições em fases, a
 Super League e depois os outros pela primeira fase. Pontos por vitória: 3 em todas as edições com a tabela (a de 1981/82
 não diz). Artilheiro: o publicado (a lista "Topscorers" da RSSSF de 2000 a 2005/06; a lista de campeões da Wikipédia
-depois), só com duas fontes que se conferem (D-75); os empatados entram todos (2005/06, 2021/22). As grafias do mesmo
+depois), só com duas fontes que se conferem (D-75); em 2010 a soma dos autores da RSSSF (todos os gols) e a Wikipédia
+confirmam o Santosh Saukhala com 20 e 19: fica o da soma (D-253, D-324); os empatados entram todos (2005/06, 2021/22). As grafias do mesmo
 autor no mesmo clube e temporada ficam juntas (`explicacoes.NOME_JOGADOR`).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com jogos); a tabela da RSSSF
@@ -366,8 +367,8 @@ Wikipédia (2021/22 e 2023).
 - Friends Club x New Road Team: corrigido: suspenso em 29/04/2010 e completado em 30/04/2010: o jogo foi interrompido aos 38', com 0-2, pelo mau tempo, e os 52 minutos restantes foram jogados em 30/04 (RSSSF: "[remaining 52']"); o 2-3 é o placar final, e os autores são os da linha de 30/04.
 - a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 27 pares: o mandante é só a designação da RSSSF (a liga é jogada no Dasharath, em Kathmandu: "all matches at Dasrath stadium", RSSSF 2004 e 2006/07).
 - correção na página da RSSSF: Tribhuvan Army 1-2 APF (rodada 20): o segundo ";" dos autores é vírgula; o 1-2 dá um gol ao Army e dois ao APF, e o Ganesh Lawati e o Top Bahadur Bista marcaram pelo APF em outros jogos da página (rodada 3: "Ganesh Lawati 87"; rodada 18: "Top Bahadur Bista 90").
-- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (Santosh Sahukhala, 19, no quadro da liga e no artigo da temporada).
 - Wikipédia: 12 linhas da tabela iguais às da RSSSF.
+- Artilheiro: Santosh Saukhala (Three Star Club), 20.
 
 ### 2011
 
