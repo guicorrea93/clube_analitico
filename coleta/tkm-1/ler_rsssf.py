@@ -386,6 +386,11 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
         if SEM_DATA.match(s):
             data = faixa = incerto = None
             continue
+        # "Rounds 20-22 missing." (1998/99, RC5-653): o jogo de baixo não é da rodada lida antes; a seção vira o intervalo
+        # (fontes.rsssf_sem_placar deixa a rodada vazia, com a nota "rodada entre 20 e 22")
+        if re.match(r"(?i)^rounds\s+\d+\s*-\s*\d+\s+missing\.?$", s):
+            secao, data, faixa, incerto = s.rstrip("."), None, None, None
+            continue
         if s.startswith("["):
             continue
         if (len(s) < 70 and not linha[:1].isspace() and not re.search(r"\d+\s*[-:]\s*\d+", s)

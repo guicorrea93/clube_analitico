@@ -186,6 +186,9 @@ def rsssf_sem_placar(tp: str) -> list[dict]:
         obs = [f"vitória do {venc} sem placar conhecido (RSSSF: \"{linha}\"; a página diz só quem venceu)" if venc else
                f"empate sem placar conhecido (RSSSF: \"{linha}\"; a página diz só que foi empate)"]
         rod = re.match(r"(?i)round\s+(\d+)", x["secao"])
+        faltam = re.match(r"(?i)rounds\s+(\d+)\s*-\s*(\d+)\s+missing", x["secao"])   # 1998/99 (RC5-653)
+        if faltam:
+            obs.append(f"rodada entre {faltam.group(1)} e {faltam.group(2)} (a página dá só o intervalo)")
         saida.append(_novo(m, v, None, None, x["data"], "RSSSF", fid, esp=esp, vencedor=venc, novo=True,
                            rodada=int(rod.group(1)) if rod else None, secao=x["secao"], bloco=x["bloco"],
                            entre=x.get("entre"), incerto=x.get("incerto"), obs=obs))

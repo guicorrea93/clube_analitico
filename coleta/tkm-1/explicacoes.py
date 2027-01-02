@@ -126,6 +126,14 @@ REBAIXADO: dict = {
                               "fora da 1ª divisão em 2015 (RSSSF)",
     ("2014", "Lebap"): "rebaixado (Wikipédia en, artigo de 2014: \"relegated = Talyp Sporty, Lebap\", status R) e fora da "
                        "1ª divisão em 2015 (RSSSF)",
+    # D-319 (RC5-650): o último caiu no campo e ficou pela saída de outro clube: com a marca e a nota (a cópia da
+    # Wikipédia ru de 2016 em data/coleta/tkm-1/wikipedia/temporadas_ru/2016.txt)
+    ("2015", "Turan Daşoguz"): "rebaixado (D-319): último, caiu no campo e ficou na 1ª divisão em 2016 pela dissolução do "
+                               "Hazyna (Wikipédia ru, artigo de 2016: «В межсезонье был расформирован футбольный клуб "
+                               "«Хазына», поэтому «Туран» сохранил место в элите»)",
+    ("2016", "Turan Daşoguz"): "rebaixado (D-319): último, caiu no campo e ficou na 1ª divisão em 2017 pela exclusão do "
+                               "Ýedigen (Wikipédia en, artigo de 2016: \"Yedigen were denied an entry for the 2017 season "
+                               "..., therefore Turan avoided relegation and were admitted to participate in the 2017 season\")",
 }
 TABELA_RSSSF: dict = {
     "1993": "na classificação, o 5º (Turan Daşoguz, 23 pontos nas duas fases) fica acima do 6º (Balkan Nebit-Dag, 30): o "

@@ -65,7 +65,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0064,1992,Liga,,,,,Büzmeýin,Lebap,1,1,,,,,,,RSSSF,turkm92,,
 1992-0065,1992,Liga,,,,,Büzmeýin,Kolhozçy Türkmengala,5,1,,,,,,,RSSSF,turkm92,,
 1992-0066,1992,Liga,,,,,Büzmeýin,Turan Daşoguz,2,0,,,,,,,RSSSF,turkm92,,
-1992-0067,1992,Liga,,,,,Büzmeýin,Bereket Tejen,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Büzmeýin (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0067,1992,Liga,,,,,Büzmeýin,Bereket Tejen,,,,,wo_m,,,,RSSSF,turkm92,,"W.O. para o Büzmeýin (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0068,1992,Liga,,,,,Büzmeýin,Jeýhun Seýdi,3,0,,,,,,,RSSSF,turkm92,,
 1992-0069,1992,Liga,,,,,Büzmeýin,Arkaç Gyzylarbat,3,0,,,,,,,RSSSF,turkm92,,
 1992-0070,1992,Liga,,,,,Büzmeýin,Umyt Baýramaly,1,0,,,,,,,RSSSF,turkm92,,
@@ -77,7 +77,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0076,1992,Liga,,,,,Khazar Türkmenbaşy,Balkan Nebit-Dag,1,1,,,,,,,RSSSF,turkm92,,
 1992-0077,1992,Liga,,,,,Khazar Türkmenbaşy,TSHT Aşgabat,0,2,,,,,,,RSSSF,turkm92,,
 1992-0078,1992,Liga,,,,,Khazar Türkmenbaşy,Lebap,1,1,,,,,,,RSSSF,turkm92,,
-1992-0079,1992,Liga,,,,,Khazar Türkmenbaşy,Kolhozçy Türkmengala,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Khazar Türkmenbaşy (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0079,1992,Liga,,,,,Khazar Türkmenbaşy,Kolhozçy Türkmengala,,,,,wo_m,,,,RSSSF,turkm92,,"W.O. para o Khazar Türkmenbaşy (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0080,1992,Liga,,,,,Khazar Türkmenbaşy,Turan Daşoguz,2,1,,,,,,,RSSSF,turkm92,,
 1992-0081,1992,Liga,,,,,Khazar Türkmenbaşy,Bereket Tejen,2,0,,,,,,,RSSSF,turkm92,,
 1992-0082,1992,Liga,,,,,Khazar Türkmenbaşy,Jeýhun Seýdi,1,0,,,,,,,RSSSF,turkm92,,
@@ -117,8 +117,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0116,1992,Liga,,,,,Lebap,Merw,1,2,,,,,,,RSSSF,turkm92,,
 1992-0117,1992,Liga,,,,,Lebap,Büzmeýin,0,2,,,,,,,RSSSF,turkm92,,
 1992-0118,1992,Liga,,,,,Lebap,Khazar Türkmenbaşy,0,3,,,,,,,RSSSF,turkm92,,
-1992-0119,1992,Liga,,,,,Lebap,Balkan Nebit-Dag,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Balkan Nebit-Dag (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
-1992-0120,1992,Liga,,,,,Lebap,TSHT Aşgabat,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Lebap (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0119,1992,Liga,,,,,Lebap,Balkan Nebit-Dag,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Balkan Nebit-Dag (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0120,1992,Liga,,,,,Lebap,TSHT Aşgabat,,,,,wo_m,,,,RSSSF,turkm92,,"W.O. para o Lebap (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0121,1992,Liga,,,,,Lebap,Kolhozçy Türkmengala,0,1,,,,,,,RSSSF,turkm92,,
 1992-0122,1992,Liga,,,,,Lebap,Turan Daşoguz,1,1,,,,,,,RSSSF,turkm92,,
 1992-0123,1992,Liga,,,,,Lebap,Bereket Tejen,1,2,,,,,,,RSSSF,turkm92,,
@@ -133,22 +133,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0132,1992,Liga,,,,,Kolhozçy Türkmengala,Khazar Türkmenbaşy,1,2,,,,,,,RSSSF,turkm92,,
 1992-0133,1992,Liga,,,,,Kolhozçy Türkmengala,Balkan Nebit-Dag,1,1,,,,,,,RSSSF,turkm92,,
 1992-0134,1992,Liga,,,,,Kolhozçy Türkmengala,TSHT Aşgabat,2,9,,,,,,,RSSSF,turkm92,,
-1992-0135,1992,Liga,,,,,Kolhozçy Türkmengala,Lebap,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Lebap (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0135,1992,Liga,,,,,Kolhozçy Türkmengala,Lebap,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Lebap (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0136,1992,Liga,,,,,Kolhozçy Türkmengala,Turan Daşoguz,4,1,,,,,,,RSSSF,turkm92,,
 1992-0137,1992,Liga,,,,,Kolhozçy Türkmengala,Bereket Tejen,0,0,,,,,,,RSSSF,turkm92,,
 1992-0138,1992,Liga,,,,,Kolhozçy Türkmengala,Jeýhun Seýdi,4,0,,,,,,,RSSSF,turkm92,,
 1992-0139,1992,Liga,,,,,Kolhozçy Türkmengala,Arkaç Gyzylarbat,3,1,,,,,,,RSSSF,turkm92,,
 1992-0140,1992,Liga,,,,,Kolhozçy Türkmengala,Umyt Baýramaly,1,0,,,,,,,RSSSF,turkm92,,
 1992-0141,1992,Liga,,,,,Turan Daşoguz,Köpetdag,1,10,,,,,,,RSSSF,turkm92,,
-1992-0142,1992,Liga,,,,,Turan Daşoguz,Nebitçi,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Nebitçi (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0142,1992,Liga,,,,,Turan Daşoguz,Nebitçi,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Nebitçi (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0143,1992,Liga,,,,,Turan Daşoguz,Ahal,0,6,,,,,,,RSSSF,turkm92,,
 1992-0144,1992,Liga,,,,,Turan Daşoguz,Merw,0,0,,,,,,,RSSSF,turkm92,,
 1992-0145,1992,Liga,,,,,Turan Daşoguz,Büzmeýin,0,5,,,,,,,RSSSF,turkm92,,
-1992-0146,1992,Liga,,,,,Turan Daşoguz,Khazar Türkmenbaşy,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Khazar Türkmenbaşy (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0146,1992,Liga,,,,,Turan Daşoguz,Khazar Türkmenbaşy,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Khazar Türkmenbaşy (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0147,1992,Liga,,,,,Turan Daşoguz,Balkan Nebit-Dag,0,3,,,,,,,RSSSF,turkm92,,
 1992-0148,1992,Liga,,,,,Turan Daşoguz,TSHT Aşgabat,1,2,,,,,,,RSSSF,turkm92,,
 1992-0149,1992,Liga,,,,,Turan Daşoguz,Lebap,0,1,,,,,,,RSSSF,turkm92,,
-1992-0150,1992,Liga,,,,,Turan Daşoguz,Kolhozçy Türkmengala,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Turan Daşoguz (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0150,1992,Liga,,,,,Turan Daşoguz,Kolhozçy Türkmengala,,,,,wo_m,,,,RSSSF,turkm92,,"W.O. para o Turan Daşoguz (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0151,1992,Liga,,,,,Turan Daşoguz,Bereket Tejen,1,2,,,,,,,RSSSF,turkm92,,
 1992-0152,1992,Liga,,,,,Turan Daşoguz,Jeýhun Seýdi,4,0,,,,,,,RSSSF,turkm92,,
 1992-0153,1992,Liga,,,,,Turan Daşoguz,Arkaç Gyzylarbat,1,0,,,,,,,RSSSF,turkm92,,
@@ -162,8 +162,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0161,1992,Liga,,,,,Bereket Tejen,Balkan Nebit-Dag,1,2,,,,,,,RSSSF,turkm92,,
 1992-0162,1992,Liga,,,,,Bereket Tejen,TSHT Aşgabat,0,1,,,,,,,RSSSF,turkm92,,
 1992-0163,1992,Liga,,,,,Bereket Tejen,Lebap,0,5,,,,,,,RSSSF,turkm92,,
-1992-0164,1992,Liga,,,,,Bereket Tejen,Kolhozçy Türkmengala,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Kolhozçy Türkmengala (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
-1992-0165,1992,Liga,,,,,Bereket Tejen,Turan Daşoguz,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Turan Daşoguz (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0164,1992,Liga,,,,,Bereket Tejen,Kolhozçy Türkmengala,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Kolhozçy Türkmengala (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0165,1992,Liga,,,,,Bereket Tejen,Turan Daşoguz,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Turan Daşoguz (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0166,1992,Liga,,,,,Bereket Tejen,Jeýhun Seýdi,4,0,,,,,,,RSSSF,turkm92,,
 1992-0167,1992,Liga,,,,,Bereket Tejen,Arkaç Gyzylarbat,0,1,,,,,,,RSSSF,turkm92,,
 1992-0168,1992,Liga,,,,,Bereket Tejen,Umyt Baýramaly,1,1,,,,,,,RSSSF,turkm92,,
@@ -176,7 +176,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0175,1992,Liga,,,,,Jeýhun Seýdi,Balkan Nebit-Dag,0,5,,,,,,,RSSSF,turkm92,,
 1992-0176,1992,Liga,,,,,Jeýhun Seýdi,TSHT Aşgabat,0,1,,,,,,,RSSSF,turkm92,,
 1992-0177,1992,Liga,,,,,Jeýhun Seýdi,Lebap,1,5,,,,,,,RSSSF,turkm92,,
-1992-0178,1992,Liga,,,,,Jeýhun Seýdi,Kolhozçy Türkmengala,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Jeýhun Seýdi (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0178,1992,Liga,,,,,Jeýhun Seýdi,Kolhozçy Türkmengala,,,,,wo_m,,,,RSSSF,turkm92,,"W.O. para o Jeýhun Seýdi (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0179,1992,Liga,,,,,Jeýhun Seýdi,Turan Daşoguz,3,1,,,,,,,RSSSF,turkm92,,
 1992-0180,1992,Liga,,,,,Jeýhun Seýdi,Bereket Tejen,4,2,,,,,,,RSSSF,turkm92,,
 1992-0181,1992,Liga,,,,,Jeýhun Seýdi,Arkaç Gyzylarbat,1,0,,,,,,,RSSSF,turkm92,,
@@ -188,7 +188,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0187,1992,Liga,,,,,Arkaç Gyzylarbat,Büzmeýin,0,4,,,,,,,RSSSF,turkm92,,
 1992-0188,1992,Liga,,,,,Arkaç Gyzylarbat,Khazar Türkmenbaşy,0,2,,,,,,,RSSSF,turkm92,,
 1992-0189,1992,Liga,,,,,Arkaç Gyzylarbat,Balkan Nebit-Dag,1,4,,,,,,,RSSSF,turkm92,,
-1992-0190,1992,Liga,,,,,Arkaç Gyzylarbat,TSHT Aşgabat,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o TSHT Aşgabat (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0190,1992,Liga,,,,,Arkaç Gyzylarbat,TSHT Aşgabat,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o TSHT Aşgabat (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0191,1992,Liga,,,,,Arkaç Gyzylarbat,Lebap,0,3,,,,,,,RSSSF,turkm92,,
 1992-0192,1992,Liga,,,,,Arkaç Gyzylarbat,Kolhozçy Türkmengala,1,8,,,,,,,RSSSF,turkm92,,
 1992-0193,1992,Liga,,,,,Arkaç Gyzylarbat,Turan Daşoguz,2,1,,,,,,,RSSSF,turkm92,,
@@ -196,19 +196,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0195,1992,Liga,,,,,Arkaç Gyzylarbat,Jeýhun Seýdi,1,0,,,,,,,RSSSF,turkm92,,
 1992-0196,1992,Liga,,,,,Arkaç Gyzylarbat,Umyt Baýramaly,2,1,,,,,,,RSSSF,turkm92,,
 1992-0197,1992,Liga,,,,,Umyt Baýramaly,Köpetdag,0,8,,,,,,,RSSSF,turkm92,,
-1992-0198,1992,Liga,,,,,Umyt Baýramaly,Nebitçi,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Nebitçi (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
-1992-0199,1992,Liga,,,,,Umyt Baýramaly,Ahal,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Ahal (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0198,1992,Liga,,,,,Umyt Baýramaly,Nebitçi,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Nebitçi (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0199,1992,Liga,,,,,Umyt Baýramaly,Ahal,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Ahal (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0200,1992,Liga,,,,,Umyt Baýramaly,Merw,0,3,,,,,,,RSSSF,turkm92,,
 1992-0201,1992,Liga,,,,,Umyt Baýramaly,Büzmeýin,0,1,,,,,,,RSSSF,turkm92,,
-1992-0202,1992,Liga,,,,,Umyt Baýramaly,Khazar Türkmenbaşy,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Khazar Türkmenbaşy (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
-1992-0203,1992,Liga,,,,,Umyt Baýramaly,Balkan Nebit-Dag,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Balkan Nebit-Dag (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
-1992-0204,1992,Liga,,,,,Umyt Baýramaly,TSHT Aşgabat,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o TSHT Aşgabat (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0202,1992,Liga,,,,,Umyt Baýramaly,Khazar Türkmenbaşy,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Khazar Türkmenbaşy (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0203,1992,Liga,,,,,Umyt Baýramaly,Balkan Nebit-Dag,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Balkan Nebit-Dag (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0204,1992,Liga,,,,,Umyt Baýramaly,TSHT Aşgabat,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o TSHT Aşgabat (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0205,1992,Liga,,,,,Umyt Baýramaly,Lebap,1,3,,,,,,,RSSSF,turkm92,,
-1992-0206,1992,Liga,,,,,Umyt Baýramaly,Kolhozçy Türkmengala,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Kolhozçy Türkmengala (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0206,1992,Liga,,,,,Umyt Baýramaly,Kolhozçy Türkmengala,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Kolhozçy Türkmengala (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0207,1992,Liga,,,,,Umyt Baýramaly,Turan Daşoguz,0,3,,,,,,,RSSSF,turkm92,,
-1992-0208,1992,Liga,,,,,Umyt Baýramaly,Bereket Tejen,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Bereket Tejen (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0208,1992,Liga,,,,,Umyt Baýramaly,Bereket Tejen,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Bereket Tejen (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1992-0209,1992,Liga,,,,,Umyt Baýramaly,Jeýhun Seýdi,3,4,,,,,,,RSSSF,turkm92,,
-1992-0210,1992,Liga,,,,,Umyt Baýramaly,Arkaç Gyzylarbat,,,,,awd,,,,RSSSF,turkm92,,"W.O. para o Arkaç Gyzylarbat (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1992-0210,1992,Liga,,,,,Umyt Baýramaly,Arkaç Gyzylarbat,,,,,wo_v,,,,RSSSF,turkm92,,"W.O. para o Arkaç Gyzylarbat (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1993-0001,1993,Primeira fase,,,,,Köpetdag,Büzmeýin,0,2,,,,,,,RSSSF,turkm93,,
 1993-0002,1993,Primeira fase,,,,,Köpetdag,Nebitçi,2,0,,,,,,,RSSSF,turkm93,,
 1993-0003,1993,Primeira fase,,,,,Köpetdag,Merw,6,0,,,,,,,RSSSF,turkm93,,
@@ -287,7 +287,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-0076,1993,Primeira fase,,,,,Kolhozçy Türkmengala,Merw,0,1,,,,,,,RSSSF,turkm93,,
 1993-0077,1993,Primeira fase,,,,,Kolhozçy Türkmengala,Turan Daşoguz,2,4,,,,,,,RSSSF,turkm93,,
 1993-0078,1993,Primeira fase,,,,,Kolhozçy Türkmengala,Balkan Nebit-Dag,0,3,,,,,,,RSSSF,turkm93,,
-1993-0079,1993,Primeira fase,,,,,Kolhozçy Türkmengala,Khazar Türkmenbaşy,,,,,awd,,,,RSSSF,turkm93,,"W.O. para o Khazar Türkmenbaşy (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1993-0079,1993,Primeira fase,,,,,Kolhozçy Türkmengala,Khazar Türkmenbaşy,,,,,wo_v,,,,RSSSF,turkm93,,"W.O. para o Khazar Türkmenbaşy (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1993-0080,1993,Primeira fase,,,,,Kolhozçy Türkmengala,Lebap,1,2,,,,,,,RSSSF,turkm93,,
 1993-0081,1993,Primeira fase,,,,,Kolhozçy Türkmengala,TSHT Aşgabat,3,1,,,,,,,RSSSF,turkm93,,
 1993-0082,1993,Primeira fase,,,,,TSHT Aşgabat,Köpetdag,0,6,,,,,,,RSSSF,turkm93,,
@@ -303,19 +303,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-0092,1993,Segunda fase,Grupo do rebaixamento,,,,Balkan Nebit-Dag,Lebap,6,1,,,,,,,RSSSF,turkm93,,
 1993-0093,1993,Segunda fase,Grupo do rebaixamento,,,,Balkan Nebit-Dag,Kolhozçy Türkmengala,5,0,,,,,,,RSSSF,turkm93,,
 1993-0094,1993,Segunda fase,Grupo do rebaixamento,,,,Balkan Nebit-Dag,TSHT Aşgabat,3,1,,,,,,,RSSSF,turkm93,,
-1993-0095,1993,Segunda fase,Grupo do rebaixamento,,,,Khazar Türkmenbaşy,Balkan Nebit-Dag,,,,,awd,,,,RSSSF,turkm93,,"W.O. para o Balkan Nebit-Dag (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1993-0095,1993,Segunda fase,Grupo do rebaixamento,,,,Khazar Türkmenbaşy,Balkan Nebit-Dag,,,,,wo_v,,,,RSSSF,turkm93,,"W.O. para o Balkan Nebit-Dag (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1993-0096,1993,Segunda fase,Grupo do rebaixamento,,,,Khazar Türkmenbaşy,Lebap,1,4,,,,,,,RSSSF,turkm93,,
-1993-0097,1993,Segunda fase,Grupo do rebaixamento,,,,Khazar Türkmenbaşy,Kolhozçy Türkmengala,,,,,awd,,,,RSSSF,turkm93,,"W.O. para o Khazar Türkmenbaşy (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1993-0097,1993,Segunda fase,Grupo do rebaixamento,,,,Khazar Türkmenbaşy,Kolhozçy Türkmengala,,,,,wo_m,,,,RSSSF,turkm93,,"W.O. para o Khazar Türkmenbaşy (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1993-0098,1993,Segunda fase,Grupo do rebaixamento,,,,Khazar Türkmenbaşy,TSHT Aşgabat,3,0,,,,,,,RSSSF,turkm93,,
-1993-0099,1993,Segunda fase,Grupo do rebaixamento,,,,Lebap,Balkan Nebit-Dag,,,,,awd,,,,RSSSF,turkm93,,"W.O. para o Balkan Nebit-Dag (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1993-0099,1993,Segunda fase,Grupo do rebaixamento,,,,Lebap,Balkan Nebit-Dag,,,,,wo_v,,,,RSSSF,turkm93,,"W.O. para o Balkan Nebit-Dag (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1993-0100,1993,Segunda fase,Grupo do rebaixamento,,,,Lebap,Khazar Türkmenbaşy,0,1,,,,,,,RSSSF,turkm93,,
-1993-0101,1993,Segunda fase,Grupo do rebaixamento,,,,Lebap,Kolhozçy Türkmengala,,,,,awd,,,,RSSSF,turkm93,,"W.O. para o Kolhozçy Türkmengala (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1993-0101,1993,Segunda fase,Grupo do rebaixamento,,,,Lebap,Kolhozçy Türkmengala,,,,,wo_v,,,,RSSSF,turkm93,,"W.O. para o Kolhozçy Türkmengala (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1993-0102,1993,Segunda fase,Grupo do rebaixamento,,,,Lebap,TSHT Aşgabat,3,0,,,,,,,RSSSF,turkm93,,
 1993-0103,1993,Segunda fase,Grupo do rebaixamento,,,,Kolhozçy Türkmengala,Balkan Nebit-Dag,1,2,,,,,,,RSSSF,turkm93,,
 1993-0104,1993,Segunda fase,Grupo do rebaixamento,,,,Kolhozçy Türkmengala,Khazar Türkmenbaşy,0,2,,,,,,,RSSSF,turkm93,,
-1993-0105,1993,Segunda fase,Grupo do rebaixamento,,,,Kolhozçy Türkmengala,Lebap,,,,,awd,,,,RSSSF,turkm93,,"W.O. para o Kolhozçy Türkmengala (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1993-0105,1993,Segunda fase,Grupo do rebaixamento,,,,Kolhozçy Türkmengala,Lebap,,,,,wo_m,,,,RSSSF,turkm93,,"W.O. para o Kolhozçy Türkmengala (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1993-0106,1993,Segunda fase,Grupo do rebaixamento,,,,Kolhozçy Türkmengala,TSHT Aşgabat,2,1,,,,,,,RSSSF,turkm93,,
-1993-0107,1993,Segunda fase,Grupo do rebaixamento,,,,TSHT Aşgabat,Balkan Nebit-Dag,,,,,awd,,,,RSSSF,turkm93,,"W.O. para o Balkan Nebit-Dag (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1993-0107,1993,Segunda fase,Grupo do rebaixamento,,,,TSHT Aşgabat,Balkan Nebit-Dag,,,,,wo_v,,,,RSSSF,turkm93,,"W.O. para o Balkan Nebit-Dag (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1993-0108,1993,Segunda fase,Grupo do rebaixamento,,,,TSHT Aşgabat,Khazar Türkmenbaşy,0,7,,,,,,,RSSSF,turkm93,,
 1993-0109,1993,Segunda fase,Grupo do rebaixamento,,,,TSHT Aşgabat,Lebap,1,4,,,,,,,RSSSF,turkm93,,
 1993-0110,1993,Segunda fase,Grupo do rebaixamento,,,,TSHT Aşgabat,Kolhozçy Türkmengala,5,1,,,,,,,RSSSF,turkm93,,
@@ -329,15 +329,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-0118,1993,Segunda fase,Grupo do título,,,,Büzmeýin,Turan Daşoguz,2,1,,,,,,,RSSSF,turkm93,,
 1993-0119,1993,Segunda fase,Grupo do título,,,,Nebitçi,Köpetdag,1,2,,,,,,,RSSSF,turkm93,,
 1993-0120,1993,Segunda fase,Grupo do título,,,,Nebitçi,Büzmeýin,1,0,,,,,,,RSSSF,turkm93,,
-1993-0121,1993,Segunda fase,Grupo do título,,,,Nebitçi,Merw,,,,,awd,,,,RSSSF,turkm93,,"W.O. para o Nebitçi (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1993-0121,1993,Segunda fase,Grupo do título,,,,Nebitçi,Merw,,,,,wo_m,,,,RSSSF,turkm93,,"W.O. para o Nebitçi (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1993-0122,1993,Segunda fase,Grupo do título,,,,Nebitçi,Turan Daşoguz,1,1,,,,,,,RSSSF,turkm93,,
 1993-0123,1993,Segunda fase,Grupo do título,,,,Merw,Köpetdag,0,1,,,,,,,RSSSF,turkm93,,
 1993-0124,1993,Segunda fase,Grupo do título,,,,Merw,Büzmeýin,2,6,,,,,,,RSSSF,turkm93,,
 1993-0125,1993,Segunda fase,Grupo do título,,,,Merw,Nebitçi,1,1,,,,,,,RSSSF,turkm93,,
 1993-0126,1993,Segunda fase,Grupo do título,,,,Merw,Turan Daşoguz,2,0,,,,,,,RSSSF,turkm93,,
 1993-0127,1993,Segunda fase,Grupo do título,,,,Turan Daşoguz,Köpetdag,0,3,,,,,,,RSSSF,turkm93,,
-1993-0128,1993,Segunda fase,Grupo do título,,,,Turan Daşoguz,Büzmeýin,,,,,awd,,,,RSSSF,turkm93,,"W.O. para o Büzmeýin (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
-1993-0129,1993,Segunda fase,Grupo do título,,,,Turan Daşoguz,Nebitçi,,,,,awd,,,,RSSSF,turkm93,,"W.O. para o Nebitçi (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1993-0128,1993,Segunda fase,Grupo do título,,,,Turan Daşoguz,Büzmeýin,,,,,wo_v,,,,RSSSF,turkm93,,"W.O. para o Büzmeýin (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1993-0129,1993,Segunda fase,Grupo do título,,,,Turan Daşoguz,Nebitçi,,,,,wo_v,,,,RSSSF,turkm93,,"W.O. para o Nebitçi (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1993-0130,1993,Segunda fase,Grupo do título,,,,Turan Daşoguz,Merw,0,2,,,,,,,RSSSF,turkm93,,
 1994-0001,1994,Liga,,,,,Köpetdag,Nisa,4,1,,,,,,,RSSSF,turkm94,,
 1994-0002,1994,Liga,,,,,Köpetdag,Merw,2,1,,,,,,,RSSSF,turkm94,,
@@ -560,7 +560,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199899-0050,1998/99,Liga,,32,,,Merw,Nebitçi,0,1,,,,,,,RSSSF,turkm99,,
 199899-0051,1998/99,Liga,,32,,,Şagadam,Nisa,1,2,,,,,,,RSSSF,turkm99,,
 199899-0052,1998/99,Liga,,32,,,Turan Daşoguz,Dagdan,3,2,,,,,,,RSSSF,turkm99,,
-199899-0053,1998/99,Liga,,19,,,Şagadam,Köpetdag,,,,,emp,,,,RSSSF,turkm99,,"empate sem placar conhecido (RSSSF: ""Shagadam drw Kopet-Dag""; a página diz só que foi empate)"
+199899-0053,1998/99,Liga,,,,,Şagadam,Köpetdag,,,,,emp,,,,RSSSF,turkm99,,"empate sem placar conhecido (RSSSF: ""Shagadam drw Kopet-Dag""; a página diz só que foi empate); rodada entre 20 e 22 (a página dá só o intervalo)"
 199899-0054,1998/99,Liga,,23,,,Turan Daşoguz,Dagdan,,,,,vit_v,,,,RSSSF,turkm99,,"vitória do Dagdan sem placar conhecido (RSSSF: ""Turan lst Dagdan""; a página diz só quem venceu)"
 199899-0055,1998/99,Liga,,24,,,Merw,Ahal,,,,,vit_m,,,,RSSSF,turkm99,,"vitória do Merw sem placar conhecido (RSSSF: ""Merv won Akhal""; a página diz só quem venceu)"
 199899-0056,1998/99,Liga,,24,,,Lebap,Şagadam,,,,,vit_m,,,,RSSSF,turkm99,,"vitória do Lebap sem placar conhecido (RSSSF: ""Jeykhun won Shagadam""; a página diz só quem venceu)"
@@ -1817,7 +1817,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0026,2012,Liga,,8,2012-05-18,,FK Aşgabat,Altyn Asyr,0,3,,,,,,,ogol,ogol:2218150,,data da RSSSF (o ogol dá 2012-05-17)
 2012-0027,2012,Liga,,8,2012-05-18,,Merw,Şagadam,1,0,,,,,,,ogol,ogol:2218151,,data da RSSSF (o ogol dá 2012-05-17)
 2012-0028,2012,Liga,,8,2012-05-19,,HTTU,Lebap,2,1,,,,,,,ogol,ogol:2218152,,data da RSSSF (o ogol dá 2012-05-18)
-2012-0029,2012,Liga,,8,2012-05-19,,Nebitçi,Ahal,,,,,awd,,,,ogol,ogol:2218153,,"o ogol dá 3-0; data da RSSSF (o ogol dá 2012-05-18); vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
+2012-0029,2012,Liga,,8,2012-05-19,,Nebitçi,Ahal,,,,,wo_m,,,,ogol,ogol:2218153,,"o ogol dá 3-0; data da RSSSF (o ogol dá 2012-05-18); vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
 2012-0030,2012,Liga,,9,2012-05-22,,Altyn Asyr,Merw,1,1,,,,,,,ogol,ogol:2218154,,data da RSSSF (o ogol dá 2012-05-21)
 2012-0031,2012,Liga,,9,2012-05-22,,Lebap,FK Aşgabat,3,2,,,,,,,ogol,ogol:2218155,,data da RSSSF (o ogol dá 2012-05-21)
 2012-0032,2012,Liga,,9,2012-05-23,,Ahal,HTTU,1,1,,,,,,,ogol,ogol:2218156,,data da RSSSF (o ogol dá 2012-05-22)
@@ -1843,8 +1843,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0052,2012,Liga,,14,2012-06-16,,Nebitçi,Şagadam,7,0,,,,,,,ogol,ogol:2218176,,data da RSSSF (o ogol dá 2012-06-15)
 2012-0053,2012,Liga,,14,2012-06-16,,HTTU,Merw,2,1,,,,,,,ogol,ogol:2218177,,data da RSSSF (o ogol dá 2012-06-15)
 2012-0054,2012,Liga,,15,2012-06-19,,Lebap,Talyp Sporty,2,3,,,,,,,ogol,ogol:2218178,,data da RSSSF (o ogol dá 2012-06-18)
-2012-0055,2012,Liga,,15,2012-06-19,,Altyn Asyr,Nebitçi,,,,,awd,,,,ogol,ogol:2218181,,"o ogol dá 0-3; data da RSSSF (o ogol dá 2012-06-18); vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
-2012-0056,2012,Liga,,16,2012-06-22,,Nebitçi,Lebap,,,,,awd,,,,ogol,ogol:2218182,,"o ogol dá 3-0; data da RSSSF (o ogol dá 2012-06-21); vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
+2012-0055,2012,Liga,,15,2012-06-19,,Altyn Asyr,Nebitçi,,,,,wo_v,,,,ogol,ogol:2218181,,"o ogol dá 0-3; data da RSSSF (o ogol dá 2012-06-18); vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
+2012-0056,2012,Liga,,16,2012-06-22,,Nebitçi,Lebap,,,,,wo_m,,,,ogol,ogol:2218182,,"o ogol dá 3-0; data da RSSSF (o ogol dá 2012-06-21); vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
 2012-0057,2012,Liga,,16,2012-06-22,,Talyp Sporty,Ahal,0,6,,,,,,,ogol,ogol:2218183,,data da RSSSF (o ogol dá 2012-06-21)
 2012-0058,2012,Liga,,17,2012-06-27,,Şagadam,Merw,1,1,,,,,,,ogol,ogol:2218187,,data da RSSSF (o ogol dá 2012-06-26)
 2012-0059,2012,Liga,,17,2012-06-28,,Ahal,Nebitçi,1,0,,,,,,,ogol,ogol:2218188,,data da RSSSF (o ogol dá 2012-06-27)
@@ -1917,22 +1917,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0126,2012,Liga,,32,2012-10-07,,HTTU,Merw,1,1,,,,,,,ogol,ogol:2521550,,
 2012-0127,2012,Liga,,33,2012-10-10,,Merw,FK Aşgabat,5,2,,,,,,,ogol,ogol:2521551,,
 2012-0128,2012,Liga,,33,2012-10-10,,Altyn Asyr,Nebitçi,0,4,,,,,,,ogol,ogol:2521552,,
-2012-0129,2012,Liga,,33,2012-10-10,,Lebap,Talyp Sporty,,,,,awd,,,,ogol,ogol:2521553,,"o ogol dá 3-0; vitória dada ao Lebap sem gols (RSSSF: ""awarded 0-0 win to Lebap""); fica sem placar"
+2012-0129,2012,Liga,,33,2012-10-10,,Lebap,Talyp Sporty,,,,,wo_m,,,,ogol,ogol:2521553,,"o ogol dá 3-0; vitória dada ao Lebap sem gols (RSSSF: ""awarded 0-0 win to Lebap""); fica sem placar"
 2012-0130,2012,Liga,,34,2012-10-13,,Talyp Sporty,Ahal,0,2,,,,,,,ogol,ogol:2521555,,
 2012-0131,2012,Liga,,34,2012-10-13,,FK Aşgabat,Şagadam,2,1,,,,,,,ogol,ogol:2521556,,
-2012-0132,2012,Liga,,34,2012-10-13,,Nebitçi,Lebap,,,,,awd,,,,ogol,ogol:2521557,,"o ogol dá 3-0; vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
+2012-0132,2012,Liga,,34,2012-10-13,,Nebitçi,Lebap,,,,,wo_m,,,,ogol,ogol:2521557,,"o ogol dá 3-0; vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
 2012-0133,2012,Liga,,34,2012-10-14,,HTTU,Altyn Asyr,4,1,,,,,,,ogol,ogol:2521558,,data da RSSSF (o ogol dá 2012-10-13)
-2012-0134,2012,Liga,,35,2012-10-17,,Lebap,HTTU,,,,,awd,,,,ogol,ogol:2521559,,"o ogol dá 0-3; vitória dada ao HTTU sem gols (RSSSF: ""awarded 0-0 win to HTTU""); fica sem placar"
+2012-0134,2012,Liga,,35,2012-10-17,,Lebap,HTTU,,,,,wo_v,,,,ogol,ogol:2521559,,"o ogol dá 0-3; vitória dada ao HTTU sem gols (RSSSF: ""awarded 0-0 win to HTTU""); fica sem placar"
 2012-0135,2012,Liga,,35,2012-10-17,,Şagadam,Merw,1,2,,,,,,,ogol,ogol:2521560,,
 2012-0136,2012,Liga,,35,2012-10-17,,Altyn Asyr,FK Aşgabat,2,0,,,,,,,ogol,ogol:2521561,,
 2012-0137,2012,Liga,,35,2012-10-18,,Ahal,Nebitçi,1,3,,,,,,,ogol,ogol:2521562,,data da RSSSF (o ogol dá 2012-10-17)
-2012-0138,2012,Liga,,27,2012-10-20,,Lebap,FK Aşgabat,,,,,awd,,,,ogol,ogol:2344140,,"o ogol dá 0-3; vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat""); fica sem placar"
+2012-0138,2012,Liga,,27,2012-10-20,,Lebap,FK Aşgabat,,,,,wo_v,,,,ogol,ogol:2344140,,"o ogol dá 0-3; vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat""); fica sem placar"
 2012-0139,2012,Liga,,29,2012-11-04,,HTTU,Nebitçi,0,1,,,,,,,ogol,ogol:2521538,,placar da RSSSF (0-1; o ogol dá 1-3): a tabela da RSSSF fecha com ele; data da RSSSF (o ogol dá 2012-11-03)
 2012-0140,2012,Liga,,33,2012-11-07,,Şagadam,HTTU,1,0,,,,,,,ogol,ogol:2521554,,
 2012-0141,2012,Liga,,36,2012-11-10,,HTTU,Ahal,4,0,,,,,,,ogol,ogol:2521563,,
 2012-0142,2012,Liga,,36,2012-11-10,,Nebitçi,Talyp Sporty,2,1,,,,,,,ogol,ogol:2521564,,
 2012-0143,2012,Liga,,36,2012-11-10,,Merw,Altyn Asyr,3,0,,,,,,,ogol,ogol:2521565,,
-2012-0144,2012,Liga,,36,2012-11-10,,FK Aşgabat,Lebap,,,,,awd,,,,ogol,ogol:2521566,,"o ogol dá 3-0; vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat""); fica sem placar"
+2012-0144,2012,Liga,,36,2012-11-10,,FK Aşgabat,Lebap,,,,,wo_m,,,,ogol,ogol:2521566,,"o ogol dá 3-0; vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat""); fica sem placar"
 2013-0001,2013,Liga,,1,2013-04-12,,Ahal,Talyp Sporty,4,0,,,,,,,RSSSF,turkm2013,,
 2013-0002,2013,Liga,,1,2013-04-13,,Nebitçi,Turan Daşoguz,1,1,,,,,,,RSSSF,turkm2013,,
 2013-0003,2013,Liga,,1,2013-04-13,,Merw,Lebap,1,0,,,,,,,RSSSF,turkm2013,,
@@ -2069,7 +2069,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0134,2013,Liga,,28,2013-10-01,,FK Aşgabat,HTTU,0,2,,,,,,,RSSSF,turkm2013,,
 2013-0135,2013,Liga,,28,2013-10-01,,Talyp Sporty,Ahal,2,2,,,,,,,RSSSF,turkm2013,,
 2013-0136,2013,Liga,,29,2013-10-04,,Ahal,FK Aşgabat,2,4,,,,,,,RSSSF,turkm2013,,
-2013-0137,2013,Liga,,29,2013-10-04,,Şagadam,Talyp Sporty,,,,,awd,,,,RSSSF,turkm2013,,"vitória dada ao Şagadam sem gols (RSSSF: ""awarded 0-0 win to Şagadam; abandoned in 87'""); fica sem placar"
+2013-0137,2013,Liga,,29,2013-10-04,,Şagadam,Talyp Sporty,,,,,wo_m,,,,RSSSF,turkm2013,,"vitória dada ao Şagadam sem gols (RSSSF: ""awarded 0-0 win to Şagadam; abandoned in 87'""); fica sem placar"
 2013-0138,2013,Liga,,29,2013-10-04,,Altyn Asyr,Turan Daşoguz,2,1,,,,,,,RSSSF,turkm2013,,
 2013-0139,2013,Liga,,29,2013-10-04,,HTTU,Lebap,2,0,,,,,,,RSSSF,turkm2013,,
 2013-0140,2013,Liga,,30,2013-10-11,,Talyp Sporty,Altyn Asyr,0,6,,,,,,,RSSSF,turkm2013,,
@@ -2108,7 +2108,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0173,2013,Liga,,35,2013-11-23,,Lebap,Turan Daşoguz,4,0,,,,,,,RSSSF,turkm2013,,
 2013-0174,2013,Liga,,35,2013-11-23,,FK Aşgabat,Nebitçi,1,4,,,,,,,RSSSF,turkm2013,,
 2013-0175,2013,Liga,,29,2013-11-26,,Merw,Nebitçi,0,1,,,,,,,RSSSF,turkm2013,,
-2013-0176,2013,Liga,,36,2013-11-30,,Nebitçi,Lebap,,,,,awd,,,,RSSSF,turkm2013,,"vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan, Lebap dns""); fica sem placar"
+2013-0176,2013,Liga,,36,2013-11-30,,Nebitçi,Lebap,,,,,wo_m,,,,RSSSF,turkm2013,,"vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan, Lebap dns""); fica sem placar"
 2013-0177,2013,Liga,,36,2013-11-30,,Merw,FK Aşgabat,1,3,,,,,,,RSSSF,turkm2013,,
 2013-0178,2013,Liga,,36,2013-11-30,,Ahal,Altyn Asyr,5,2,,,,,,,RSSSF,turkm2013,,
 2013-0179,2013,Liga,,36,2013-11-30,,Turan Daşoguz,Şagadam,0,1,,,,,,,RSSSF,turkm2013,,
@@ -2152,7 +2152,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0037,2014,Liga,,10,2014-04-15,,Ahal,Merw,4,0,,,,,,,RSSSF,turkm2014,,
 2014-0038,2014,Liga,,10,2014-04-16,,Şagadam,FK Aşgabat,3,1,,,,,,,RSSSF,turkm2014,,
 2014-0039,2014,Liga,,10,2014-04-16,,Talyp Sporty,HTTU,0,2,,,,,,,RSSSF,turkm2014,,
-2014-0040,2014,Liga,,10,2014-04-16,,Lebap,Altyn Asyr,,,,,awd,,,,RSSSF,turkm2014,,"vitória dada ao Altyn Asyr sem gols (RSSSF: ""awarded 0-0 win to Altyn Asyr, Lebap forfeited""); fica sem placar"
+2014-0040,2014,Liga,,10,2014-04-16,,Lebap,Altyn Asyr,,,,,wo_v,,,,RSSSF,turkm2014,,"vitória dada ao Altyn Asyr sem gols (RSSSF: ""awarded 0-0 win to Altyn Asyr, Lebap forfeited""); fica sem placar"
 2014-0041,2014,Liga,,11,2014-04-18,,Altyn Asyr,Turan Daşoguz,3,0,,,,,,,RSSSF,turkm2014,,
 2014-0042,2014,Liga,,11,2014-04-19,,Ahal,Talyp Sporty,5,0,,,,,,,RSSSF,turkm2014,,
 2014-0043,2014,Liga,,11,2014-04-19,,Nebitçi,HTTU,2,0,,,,,,,RSSSF,turkm2014,,
@@ -2207,7 +2207,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0092,2014,Liga,,19,2014-08-09,,FK Aşgabat,Şagadam,0,0,,,,,,,RSSSF,turkm2014,,
 2014-0093,2014,Liga,,19,2014-08-09,,Nebitçi,Turan Daşoguz,2,0,,,,,,,RSSSF,turkm2014,,
 2014-0094,2014,Liga,,19,2014-08-09,,Merw,Ahal,0,0,,,,,,,RSSSF,turkm2014,,
-2014-0095,2014,Liga,,19,2014-08-09,,Altyn Asyr,Lebap,,,,,awd,,,,RSSSF,turkm2014,,"vitória dada ao Altyn Asyr sem gols (RSSSF: ""awarded 0-0 win to Altyn Asyr, Lebap forfeited""); fica sem placar"
+2014-0095,2014,Liga,,19,2014-08-09,,Altyn Asyr,Lebap,,,,,wo_m,,,,RSSSF,turkm2014,,"vitória dada ao Altyn Asyr sem gols (RSSSF: ""awarded 0-0 win to Altyn Asyr, Lebap forfeited""); fica sem placar"
 2014-0096,2014,Liga,,20,2014-08-15,,Talyp Sporty,Ahal,0,1,,,,,,,RSSSF,turkm2014,,
 2014-0097,2014,Liga,,20,2014-08-16,,Turan Daşoguz,Altyn Asyr,1,4,,,,,,,RSSSF,turkm2014,,
 2014-0098,2014,Liga,,20,2014-08-16,,Şagadam,Merw,4,1,,,,,,,RSSSF,turkm2014,,
@@ -2263,7 +2263,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0148,2014,Liga,,31,2014-10-22,,Ahal,Lebap,9,0,,,,,,,RSSSF,turkm2014,,
 2014-0149,2014,Liga,,31,2014-10-22,,Şagadam,Talyp Sporty,5,0,,,,,,,RSSSF,turkm2014,,
 2014-0150,2014,Liga,,31,2014-10-22,,Merw,Turan Daşoguz,2,1,,,,,,,RSSSF,turkm2014,,
-2014-0151,2014,Liga,,31,2014-10-22,,Altyn Asyr,Nebitçi,,,,,awd,,,,RSSSF,turkm2014,,"vitória dada ao Altyn Asyr sem gols (RSSSF: ""awarded 0-0 win to Altyn Asyr; abandoned at 2-2""); fica sem placar"
+2014-0151,2014,Liga,,31,2014-10-22,,Altyn Asyr,Nebitçi,,,,,wo_m,,,,RSSSF,turkm2014,,"vitória dada ao Altyn Asyr sem gols (RSSSF: ""awarded 0-0 win to Altyn Asyr; abandoned at 2-2""); fica sem placar"
 2014-0152,2014,Liga,,32,2014-10-31,,Talyp Sporty,Altyn Asyr,1,1,,,,,,,RSSSF,turkm2014,,
 2014-0153,2014,Liga,,32,2014-11-01,,Nebitçi,FK Aşgabat,1,2,,,,,,,RSSSF,turkm2014,,
 2014-0154,2014,Liga,,32,2014-11-01,,HTTU,Merw,2,3,,,,,,,RSSSF,turkm2014,,
@@ -2280,18 +2280,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0165,2014,Liga,,34,2014-11-14,,Altyn Asyr,Merw,2,1,,,,,,,RSSSF,turkm2014,,
 2014-0166,2014,Liga,,34,2014-11-15,,Talyp Sporty,FK Aşgabat,1,5,,,,,,,RSSSF,turkm2014,,
 2014-0167,2014,Liga,,34,2014-11-15,,HTTU,Şagadam,1,2,,,,,,,RSSSF,turkm2014,,
-2014-0168,2014,Liga,,34,2014-11-15,,Nebitçi,Ahal,,,,,awd,,,,RSSSF,turkm2014,,"vitória dada ao Ahal sem gols (RSSSF: ""awarded 0-0 win to Ahal, Balkan forfeited""); fica sem placar"
-2014-0169,2014,Liga,,34,2014-11-15,,Turan Daşoguz,Lebap,,,,,awd,,,,RSSSF,turkm2014,,"vitória dada ao Turan Daşoguz sem gols (RSSSF: ""awarded 0-0 win to Daşoguz, Lebap forfeited""); fica sem placar"
+2014-0168,2014,Liga,,34,2014-11-15,,Nebitçi,Ahal,,,,,wo_v,,,,RSSSF,turkm2014,,"vitória dada ao Ahal sem gols (RSSSF: ""awarded 0-0 win to Ahal, Balkan forfeited""); fica sem placar"
+2014-0169,2014,Liga,,34,2014-11-15,,Turan Daşoguz,Lebap,,,,,wo_m,,,,RSSSF,turkm2014,,"vitória dada ao Turan Daşoguz sem gols (RSSSF: ""awarded 0-0 win to Daşoguz, Lebap forfeited""); fica sem placar"
 2014-0170,2014,Liga,,26,2014-11-18,,HTTU,Lebap,7,0,,,,,,,RSSSF,turkm2014,,
 2014-0171,2014,Liga,,35,2014-11-22,,Turan Daşoguz,Talyp Sporty,1,0,,,,,,,RSSSF,turkm2014,,
 2014-0172,2014,Liga,,35,2014-11-22,,Lebap,HTTU,2,2,,,,,,,RSSSF,turkm2014,,
-2014-0173,2014,Liga,,35,2014-11-22,,Şagadam,Nebitçi,,,,,awd,,,,RSSSF,turkm2014,,"vitória dada ao Şagadam sem gols (RSSSF: ""awarded 0-0 win to Şagadam, Balkan forfeited""); fica sem placar"
+2014-0173,2014,Liga,,35,2014-11-22,,Şagadam,Nebitçi,,,,,wo_m,,,,RSSSF,turkm2014,,"vitória dada ao Şagadam sem gols (RSSSF: ""awarded 0-0 win to Şagadam, Balkan forfeited""); fica sem placar"
 2014-0174,2014,Liga,,35,2014-11-22,,Ahal,Altyn Asyr,0,0,,,,,,,RSSSF,turkm2014,,
 2014-0175,2014,Liga,,35,2014-11-22,,Merw,FK Aşgabat,1,0,,,,,,,RSSSF,turkm2014,,
 2014-0176,2014,Liga,,36,2014-11-29,,Talyp Sporty,Merw,1,3,,,,,,,RSSSF,turkm2014,,
-2014-0177,2014,Liga,,36,2014-11-29,,FK Aşgabat,Ahal,,,,,awd,,,,RSSSF,turkm2014,,"vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat, Ahal forfeited""); fica sem placar"
+2014-0177,2014,Liga,,36,2014-11-29,,FK Aşgabat,Ahal,,,,,wo_m,,,,RSSSF,turkm2014,,"vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat, Ahal forfeited""); fica sem placar"
 2014-0178,2014,Liga,,36,2014-11-29,,Altyn Asyr,Şagadam,3,4,,,,,,,RSSSF,turkm2014,,
-2014-0179,2014,Liga,,36,2014-11-29,,Nebitçi,Lebap,,,,,awd,,,,RSSSF,turkm2014,,"vitória dada ao Lebap sem gols (RSSSF: ""awarded 0-0 win to Lebap, Balkan forfeited""); fica sem placar"
+2014-0179,2014,Liga,,36,2014-11-29,,Nebitçi,Lebap,,,,,wo_v,,,,RSSSF,turkm2014,,"vitória dada ao Lebap sem gols (RSSSF: ""awarded 0-0 win to Lebap, Balkan forfeited""); fica sem placar"
 2014-0180,2014,Liga,,36,2014-11-29,,HTTU,Turan Daşoguz,6,1,,,,,,,RSSSF,turkm2014,,
 2015-0001,2015,Liga,,1,2015-03-05,,HTTU,Nebitçi,1,0,,,,,,,ogol,ogol:4840876,,data da RSSSF (o ogol dá 2015-03-04)
 2015-0002,2015,Liga,,1,2015-03-06,,Ahal,Energetik Mary,6,0,,,,,,,ogol,ogol:4840877,,data da RSSSF (o ogol dá 2015-03-05)
@@ -2349,7 +2349,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0054,2015,Liga,,12,2015-05-19,,Energetik Mary,Merw,0,0,,,,,,,ogol,ogol:4840931,,data da RSSSF (o ogol dá 2015-05-18)
 2015-0055,2015,Liga,,12,2015-05-19,,Turan Daşoguz,HTTU,0,3,,,,,,,ogol,ogol:4840932,,data da RSSSF (o ogol dá 2015-05-18)
 2015-0056,2015,Liga,,12,2015-05-19,,FK Aşgabat,Nebitçi,2,0,,,,,,,ogol,ogol:4840933,,data da RSSSF (o ogol dá 2015-05-18)
-2015-0057,2015,Liga,,12,2015-05-20,,Hazyna,Ahal,,,,,awd,,,,ogol,ogol:4840934,,"o ogol dá 0-0; data da RSSSF (o ogol dá 2015-05-19); vitória dada ao Ahal sem gols (RSSSF: ""awarded 0-0 win to Ahal""); fica sem placar"
+2015-0057,2015,Liga,,12,2015-05-20,,Hazyna,Ahal,,,,,wo_v,,,,ogol,ogol:4840934,,"o ogol dá 0-0; data da RSSSF (o ogol dá 2015-05-19); vitória dada ao Ahal sem gols (RSSSF: ""awarded 0-0 win to Ahal""); fica sem placar"
 2015-0058,2015,Liga,,12,2015-05-20,,Altyn Asyr,Şagadam,1,2,,,,,,,ogol,ogol:4840935,,data da RSSSF (o ogol dá 2015-05-19)
 2015-0059,2015,Liga,,13,2015-05-22,,HTTU,Energetik Mary,0,0,,,,,,,ogol,ogol:4840936,,data da RSSSF (o ogol dá 2015-05-21)
 2015-0060,2015,Liga,,13,2015-05-23,,FK Aşgabat,Hazyna,0,1,,,,,,,ogol,ogol:4840937,,data da RSSSF (o ogol dá 2015-05-22)
@@ -2454,7 +2454,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0159,2015,Liga,,31,2015-12-05,,Energetik Mary,HTTU,2,1,,,,,,,ogol,ogol:4841026,,data da RSSSF (o ogol dá 2015-12-04)
 2015-0160,2015,Liga,,31,2015-12-05,,FK Aşgabat,Hazyna,1,1,,,,,,,ogol,ogol:4841027,,data da RSSSF (o ogol dá 2015-12-04)
 2015-0161,2015,Liga,,31,2015-12-05,,Şagadam,Ahal,2,0,,,,,,,ogol,ogol:4841028,,data da RSSSF (o ogol dá 2015-12-04)
-2015-0162,2015,Liga,,31,2015-12-05,,Nebitçi,Turan Daşoguz,,,,,awd,,,,ogol,ogol:4841029,,"o ogol dá 0-0; data da RSSSF (o ogol dá 2015-12-04); vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan, Daşoguz forfeited""); fica sem placar"
+2015-0162,2015,Liga,,31,2015-12-05,,Nebitçi,Turan Daşoguz,,,,,wo_m,,,,ogol,ogol:4841029,,"o ogol dá 0-0; data da RSSSF (o ogol dá 2015-12-04); vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan, Daşoguz forfeited""); fica sem placar"
 2015-0163,2015,Liga,,31,2015-12-05,,Merw,Altyn Asyr,0,2,,,,,,,ogol,ogol:4841030,,data da RSSSF (o ogol dá 2015-12-04)
 2015-0164,2015,Liga,,32,2015-12-08,,Hazyna,Şagadam,0,0,,,,,,,ogol,ogol:4841031,,data da RSSSF (o ogol dá 2015-12-07)
 2015-0165,2015,Liga,,32,2015-12-08,,Energetik Mary,Nebitçi,0,2,,,,,,,ogol,ogol:4841032,,data da RSSSF (o ogol dá 2015-12-07)
@@ -2465,7 +2465,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0170,2015,Liga,,34,2015-12-15,,Energetik Mary,Turan Daşoguz,2,1,,,,,,,ogol,ogol:4841045,,data da RSSSF (o ogol dá 2015-12-14)
 2015-0171,2015,Liga,,35,2015-12-18,,Nebitçi,Şagadam,1,2,,,,,,,ogol,ogol:4841048,,
 2015-0172,2015,Liga,,35,2015-12-19,,Energetik Mary,Hazyna,2,0,,,,,,,ogol,ogol:4841046,,data da RSSSF (o ogol dá 2015-12-18)
-2015-0173,2015,Liga,,35,2015-12-19,,FK Aşgabat,Ahal,,,,,awd,,,,ogol,ogol:4841047,,"o ogol dá 3-0; data da RSSSF (o ogol dá 2015-12-18); vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat; match abandoned at 2-1 Balkan        1-2 Şagadam        in 75' as Ahal walked off""); fica sem placar"
+2015-0173,2015,Liga,,35,2015-12-19,,FK Aşgabat,Ahal,,,,,wo_m,,,,ogol,ogol:4841047,,"o ogol dá 3-0; data da RSSSF (o ogol dá 2015-12-18); vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat; match abandoned at 2-1 Balkan        1-2 Şagadam        in 75' as Ahal walked off""); fica sem placar"
 2015-0174,2015,Liga,,35,2015-12-19,,Turan Daşoguz,Altyn Asyr,0,5,,,,,,,ogol,ogol:4841049,,data da RSSSF (o ogol dá 2015-12-18)
 2015-0175,2015,Liga,,35,2015-12-19,,HTTU,Merw,2,1,,,,,,,ogol,ogol:4841050,,data da RSSSF (o ogol dá 2015-12-18)
 2015-0176,2015,Liga,,36,2015-12-22,,Ahal,Turan Daşoguz,5,2,,,,,,,ogol,ogol:4841051,,data da RSSSF (o ogol dá 2015-12-21)
@@ -2507,7 +2507,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0032,2016,Liga,,8,2016-04-23,,Köpetdag,Turan Daşoguz,4,1,,,,,,,RSSSF,turkm2016,,
 2016-0033,2016,Liga,,8,2016-04-23,,Nebitçi,Merw,0,0,,,,,,,RSSSF,turkm2016,,
 2016-0034,2016,Liga,,8,2016-04-23,,Şagadam,Ahal,2,1,,,,,,,RSSSF,turkm2016,,
-2016-0035,2016,Liga,,8,2016-04-24,,FK Aşgabat,HTTU,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat; Ýedigen dns""); fica sem placar"
+2016-0035,2016,Liga,,8,2016-04-24,,FK Aşgabat,HTTU,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat; Ýedigen dns""); fica sem placar"
 2016-0036,2016,Liga,,9,2016-04-29,,Ahal,Köpetdag,3,0,,,,,,,RSSSF,turkm2016,,
 2016-0037,2016,Liga,,9,2016-04-29,,Merw,FK Aşgabat,0,2,,,,,,,RSSSF,turkm2016,,
 2016-0038,2016,Liga,,9,2016-04-30,,Turan Daşoguz,Altyn Asyr,0,4,,,,,,,RSSSF,turkm2016,,
@@ -2565,25 +2565,25 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0090,2016,Liga,,10,2016-07-17,,Köpetdag,Altyn Asyr,1,1,,,,,,,RSSSF,turkm2016,,
 2016-0091,2016,Liga,,19,2016-08-02,,FK Aşgabat,Energetik Mary,0,0,,,,,,,RSSSF,turkm2016,,
 2016-0092,2016,Liga,,19,2016-08-02,,Şagadam,Merw,0,1,,,,,,,RSSSF,turkm2016,,
-2016-0093,2016,Liga,,19,2016-08-02,,Nebitçi,Turan Daşoguz,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
-2016-0094,2016,Liga,,19,2016-08-03,,Ahal,HTTU,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Ahal sem gols (RSSSF: ""awarded 0-0 win to Ahal""); fica sem placar"
+2016-0093,2016,Liga,,19,2016-08-02,,Nebitçi,Turan Daşoguz,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
+2016-0094,2016,Liga,,19,2016-08-03,,Ahal,HTTU,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao Ahal sem gols (RSSSF: ""awarded 0-0 win to Ahal""); fica sem placar"
 2016-0095,2016,Liga,,20,2016-08-12,,Ahal,Merw,2,2,,,,,,,RSSSF,turkm2016,,
 2016-0096,2016,Liga,,20,2016-08-12,,Altyn Asyr,Nebitçi,5,0,,,,,,,RSSSF,turkm2016,,
 2016-0097,2016,Liga,,20,2016-08-12,,Energetik Mary,Şagadam,1,0,,,,,,,RSSSF,turkm2016,,
-2016-0098,2016,Liga,,20,2016-08-13,,Köpetdag,HTTU,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Köpetdag sem gols (RSSSF: ""awarded 0-0 win to Köpetdag""); fica sem placar"
-2016-0099,2016,Liga,,20,2016-08-13,,Turan Daşoguz,FK Aşgabat,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat""); fica sem placar"
+2016-0098,2016,Liga,,20,2016-08-13,,Köpetdag,HTTU,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao Köpetdag sem gols (RSSSF: ""awarded 0-0 win to Köpetdag""); fica sem placar"
+2016-0099,2016,Liga,,20,2016-08-13,,Turan Daşoguz,FK Aşgabat,,,,,wo_v,,,,RSSSF,turkm2016,,"vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat""); fica sem placar"
 2016-0100,2016,Liga,,21,2016-08-19,,Ahal,Energetik Mary,4,0,,,,,,,RSSSF,turkm2016,,
-2016-0101,2016,Liga,,21,2016-08-19,,Şagadam,Turan Daşoguz,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Şagadam sem gols (RSSSF: ""awarded 0-0 win to Şagadam""); fica sem placar"
+2016-0101,2016,Liga,,21,2016-08-19,,Şagadam,Turan Daşoguz,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao Şagadam sem gols (RSSSF: ""awarded 0-0 win to Şagadam""); fica sem placar"
 2016-0102,2016,Liga,,21,2016-08-20,,FK Aşgabat,Altyn Asyr,1,1,,,,,,,RSSSF,turkm2016,,
 2016-0103,2016,Liga,,21,2016-08-20,,Nebitçi,Köpetdag,3,2,,,,,,,RSSSF,turkm2016,,
-2016-0104,2016,Liga,,21,2016-08-20,,Merw,HTTU,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Merw sem gols (RSSSF: ""awarded 0-0 win to Merw""); fica sem placar"
+2016-0104,2016,Liga,,21,2016-08-20,,Merw,HTTU,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao Merw sem gols (RSSSF: ""awarded 0-0 win to Merw""); fica sem placar"
 2016-0105,2016,Liga,,22,2016-08-29,,Altyn Asyr,Şagadam,2,0,,,,,,,RSSSF,turkm2016,,
 2016-0106,2016,Liga,,22,2016-08-29,,Nebitçi,FK Aşgabat,1,0,,,,,,,RSSSF,turkm2016,,
 2016-0107,2016,Liga,,22,2016-08-30,,Köpetdag,Merw,0,1,,,,,,,RSSSF,turkm2016,,
-2016-0108,2016,Liga,,22,2016-08-30,,Energetik Mary,HTTU,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Energetik Mary sem gols (RSSSF: ""awarded 0-0 win to Energetik""); fica sem placar"
+2016-0108,2016,Liga,,22,2016-08-30,,Energetik Mary,HTTU,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao Energetik Mary sem gols (RSSSF: ""awarded 0-0 win to Energetik""); fica sem placar"
 2016-0109,2016,Liga,,22,2016-09-03,,Turan Daşoguz,Ahal,0,4,,,,,,,RSSSF,turkm2016,,
 2016-0110,2016,Liga,,23,2016-09-09,,FK Aşgabat,Köpetdag,2,1,,,,,,,RSSSF,turkm2016,,
-2016-0111,2016,Liga,,23,2016-09-09,,HTTU,Turan Daşoguz,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Turan Daşoguz sem gols (RSSSF: ""awarded 0-0 win to Turan""); fica sem placar"
+2016-0111,2016,Liga,,23,2016-09-09,,HTTU,Turan Daşoguz,,,,,wo_v,,,,RSSSF,turkm2016,,"vitória dada ao Turan Daşoguz sem gols (RSSSF: ""awarded 0-0 win to Turan""); fica sem placar"
 2016-0112,2016,Liga,,23,2016-09-10,,Şagadam,Nebitçi,1,2,,,,,,,RSSSF,turkm2016,,
 2016-0113,2016,Liga,,23,2016-09-10,,Ahal,Altyn Asyr,0,4,,,,,,,RSSSF,turkm2016,,
 2016-0114,2016,Liga,,23,2016-09-10,,Merw,Energetik Mary,0,1,,,,,,,RSSSF,turkm2016,,
@@ -2591,33 +2591,33 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0116,2016,Liga,,24,2016-09-17,,Energetik Mary,Köpetdag,5,0,,,,,,,RSSSF,turkm2016,,
 2016-0117,2016,Liga,,24,2016-09-17,,Turan Daşoguz,Merw,1,3,,,,,,,RSSSF,turkm2016,,
 2016-0118,2016,Liga,,24,2016-09-17,,Nebitçi,Ahal,1,0,,,,,,,RSSSF,turkm2016,,
-2016-0119,2016,Liga,,24,2016-09-17,,Altyn Asyr,HTTU,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Altyn Asyr sem gols (RSSSF: ""awarded 0-0 win to Altyn Asyr""); fica sem placar"
-2016-0120,2016,Liga,,25,2016-09-23,,HTTU,Nebitçi,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
+2016-0119,2016,Liga,,24,2016-09-17,,Altyn Asyr,HTTU,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao Altyn Asyr sem gols (RSSSF: ""awarded 0-0 win to Altyn Asyr""); fica sem placar"
+2016-0120,2016,Liga,,25,2016-09-23,,HTTU,Nebitçi,,,,,wo_v,,,,RSSSF,turkm2016,,"vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
 2016-0121,2016,Liga,,25,2016-09-24,,Merw,Altyn Asyr,1,2,,,,,,,RSSSF,turkm2016,,
 2016-0122,2016,Liga,,25,2016-09-24,,Turan Daşoguz,Energetik Mary,2,2,,,,,,,RSSSF,turkm2016,,
 2016-0123,2016,Liga,,25,2016-09-24,,Ahal,FK Aşgabat,2,2,,,,,,,RSSSF,turkm2016,,
 2016-0124,2016,Liga,,25,2016-09-24,,Şagadam,Köpetdag,0,1,,,,,,,RSSSF,turkm2016,,
 2016-0125,2016,Liga,,26,2016-09-27,,Energetik Mary,Altyn Asyr,0,4,,,,,,,RSSSF,turkm2016,,
-2016-0126,2016,Liga,,26,2016-09-27,,FK Aşgabat,HTTU,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat""); fica sem placar"
+2016-0126,2016,Liga,,26,2016-09-27,,FK Aşgabat,HTTU,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat""); fica sem placar"
 2016-0127,2016,Liga,,26,2016-09-27,,Şagadam,Ahal,0,0,,,,,,,RSSSF,turkm2016,,
 2016-0128,2016,Liga,,26,2016-09-27,,Köpetdag,Turan Daşoguz,2,0,,,,,,,RSSSF,turkm2016,,
-2016-0129,2016,Liga,,26,2016-09-27,,Nebitçi,Merw,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
+2016-0129,2016,Liga,,26,2016-09-27,,Nebitçi,Merw,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
 2016-0130,2016,Liga,,27,2016-09-30,,Ahal,Köpetdag,5,2,,,,,,,RSSSF,turkm2016,,
 2016-0131,2016,Liga,,27,2016-09-30,,Merw,FK Aşgabat,2,0,,,,,,,RSSSF,turkm2016,,
 2016-0132,2016,Liga,,27,2016-09-30,,Nebitçi,Energetik Mary,1,0,,,,,,,RSSSF,turkm2016,,
 2016-0133,2016,Liga,,27,2016-09-30,,Turan Daşoguz,Altyn Asyr,0,7,,,,,,,RSSSF,turkm2016,,
-2016-0134,2016,Liga,,27,2016-09-30,,HTTU,Şagadam,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Şagadam sem gols (RSSSF: ""awarded 0-0 win to Şagadam""); fica sem placar"
+2016-0134,2016,Liga,,27,2016-09-30,,HTTU,Şagadam,,,,,wo_v,,,,RSSSF,turkm2016,,"vitória dada ao Şagadam sem gols (RSSSF: ""awarded 0-0 win to Şagadam""); fica sem placar"
 2016-0135,2016,Liga,,28,2016-10-14,,Turan Daşoguz,Nebitçi,0,1,,,,,,,RSSSF,turkm2016,,
 2016-0136,2016,Liga,,28,2016-10-15,,Köpetdag,Altyn Asyr,0,4,,,,,,,RSSSF,turkm2016,,
 2016-0137,2016,Liga,,28,2016-10-15,,Merw,Şagadam,0,1,,,,,,,RSSSF,turkm2016,,
-2016-0138,2016,Liga,,28,2016-10-15,,HTTU,Ahal,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Ahal sem gols (RSSSF: ""awarded 0-0 win to Ahal""); fica sem placar"
+2016-0138,2016,Liga,,28,2016-10-15,,HTTU,Ahal,,,,,wo_v,,,,RSSSF,turkm2016,,"vitória dada ao Ahal sem gols (RSSSF: ""awarded 0-0 win to Ahal""); fica sem placar"
 2016-0139,2016,Liga,,28,2016-10-16,,Energetik Mary,FK Aşgabat,2,2,,,,,,,RSSSF,turkm2016,,
 2016-0140,2016,Liga,,29,2016-10-18,,Merw,Ahal,3,1,,,,,,,RSSSF,turkm2016,,
-2016-0141,2016,Liga,,29,2016-10-18,,HTTU,Köpetdag,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Köpetdag sem gols (RSSSF: ""awarded 0-0 win to Köpetdag""); fica sem placar"
+2016-0141,2016,Liga,,29,2016-10-18,,HTTU,Köpetdag,,,,,wo_v,,,,RSSSF,turkm2016,,"vitória dada ao Köpetdag sem gols (RSSSF: ""awarded 0-0 win to Köpetdag""); fica sem placar"
 2016-0142,2016,Liga,,29,2016-10-19,,Nebitçi,Altyn Asyr,0,3,,,,,,,RSSSF,turkm2016,,
 2016-0143,2016,Liga,,29,2016-10-19,,Şagadam,Energetik Mary,0,2,,,,,,,RSSSF,turkm2016,,
 2016-0144,2016,Liga,,29,2016-10-19,,FK Aşgabat,Turan Daşoguz,2,0,,,,,,,RSSSF,turkm2016,,
-2016-0145,2016,Liga,,30,2016-10-21,,HTTU,Merw,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Merw sem gols (RSSSF: ""awarded 0-0 win to Merw""); fica sem placar"
+2016-0145,2016,Liga,,30,2016-10-21,,HTTU,Merw,,,,,wo_v,,,,RSSSF,turkm2016,,"vitória dada ao Merw sem gols (RSSSF: ""awarded 0-0 win to Merw""); fica sem placar"
 2016-0146,2016,Liga,,30,2016-10-22,,Altyn Asyr,FK Aşgabat,2,1,,,,,,,RSSSF,turkm2016,,
 2016-0147,2016,Liga,,30,2016-10-22,,Köpetdag,Nebitçi,1,2,,,,,,,RSSSF,turkm2016,,
 2016-0148,2016,Liga,,30,2016-10-22,,Turan Daşoguz,Şagadam,0,0,,,,,,,RSSSF,turkm2016,,
@@ -2626,31 +2626,31 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0151,2016,Liga,,31,2016-11-01,,FK Aşgabat,Nebitçi,2,2,,,,,,,RSSSF,turkm2016,,
 2016-0152,2016,Liga,,31,2016-11-01,,Ahal,Turan Daşoguz,3,0,,,,,,,RSSSF,turkm2016,,
 2016-0153,2016,Liga,,31,2016-11-01,,Merw,Köpetdag,1,3,,,,,,,RSSSF,turkm2016,,
-2016-0154,2016,Liga,,31,2016-11-02,,HTTU,Energetik Mary,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Energetik Mary sem gols (RSSSF: ""awarded 0-0 win to Energetik""); fica sem placar"
+2016-0154,2016,Liga,,31,2016-11-02,,HTTU,Energetik Mary,,,,,wo_v,,,,RSSSF,turkm2016,,"vitória dada ao Energetik Mary sem gols (RSSSF: ""awarded 0-0 win to Energetik""); fica sem placar"
 2016-0155,2016,Liga,,31,2016-11-02,,Şagadam,Altyn Asyr,1,2,,,,,,,RSSSF,turkm2016,,
 2016-0156,2016,Liga,,32,2016-11-04,,Köpetdag,FK Aşgabat,0,2,,,,,,,RSSSF,turkm2016,,
 2016-0157,2016,Liga,,32,2016-11-05,,Energetik Mary,Merw,2,0,,,,,,,RSSSF,turkm2016,,
 2016-0158,2016,Liga,,32,2016-11-05,,Nebitçi,Şagadam,1,0,,,,,,,RSSSF,turkm2016,,
 2016-0159,2016,Liga,,32,2016-11-05,,Altyn Asyr,Ahal,2,1,,,,,,,RSSSF,turkm2016,,
-2016-0160,2016,Liga,,32,2016-11-05,,Turan Daşoguz,HTTU,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Turan Daşoguz sem gols (RSSSF: ""awarded 0-0 win to Turan""); fica sem placar"
+2016-0160,2016,Liga,,32,2016-11-05,,Turan Daşoguz,HTTU,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao Turan Daşoguz sem gols (RSSSF: ""awarded 0-0 win to Turan""); fica sem placar"
 2016-0161,2016,Liga,,33,2016-11-13,,Köpetdag,Energetik Mary,2,0,,,,,,,RSSSF,turkm2016,,
 2016-0162,2016,Liga,,33,2016-11-13,,Merw,Turan Daşoguz,3,0,,,,,,,RSSSF,turkm2016,,
 2016-0163,2016,Liga,,33,2016-11-13,,Ahal,Nebitçi,3,0,,,,,,,RSSSF,turkm2016,,
 2016-0164,2016,Liga,,33,2016-11-13,,Şagadam,FK Aşgabat,2,1,,,,,,,RSSSF,turkm2016,,
-2016-0165,2016,Liga,,33,2016-11-13,,HTTU,Altyn Asyr,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Altyn Asyr sem gols (RSSSF: ""awarded 0-0 win to Altyn Asyr""); fica sem placar"
+2016-0165,2016,Liga,,33,2016-11-13,,HTTU,Altyn Asyr,,,,,wo_v,,,,RSSSF,turkm2016,,"vitória dada ao Altyn Asyr sem gols (RSSSF: ""awarded 0-0 win to Altyn Asyr""); fica sem placar"
 2016-0166,2016,Liga,,34,2016-11-18,,Altyn Asyr,Merw,0,1,,,,,,,RSSSF,turkm2016,,
 2016-0167,2016,Liga,,34,2016-11-19,,Köpetdag,Şagadam,0,0,,,,,,,RSSSF,turkm2016,,
 2016-0168,2016,Liga,,34,2016-11-19,,FK Aşgabat,Ahal,0,1,,,,,,,RSSSF,turkm2016,,
-2016-0169,2016,Liga,,34,2016-11-19,,Nebitçi,HTTU,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
+2016-0169,2016,Liga,,34,2016-11-19,,Nebitçi,HTTU,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan""); fica sem placar"
 2016-0170,2016,Liga,,34,2016-11-19,,Energetik Mary,Turan Daşoguz,5,0,,,,,,,RSSSF,turkm2016,,
 2016-0171,2016,Liga,,35,2016-11-26,,Merw,Nebitçi,1,0,,,,,,,RSSSF,turkm2016,,
 2016-0172,2016,Liga,,35,2016-11-26,,Ahal,Şagadam,1,0,,,,,,,RSSSF,turkm2016,,
 2016-0173,2016,Liga,,35,2016-11-26,,Turan Daşoguz,Köpetdag,0,2,,,,,,,RSSSF,turkm2016,,
 2016-0174,2016,Liga,,35,2016-11-26,,Altyn Asyr,Energetik Mary,2,0,,,,,,,RSSSF,turkm2016,,
-2016-0175,2016,Liga,,35,2016-11-26,,HTTU,FK Aşgabat,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat""); fica sem placar"
+2016-0175,2016,Liga,,35,2016-11-26,,HTTU,FK Aşgabat,,,,,wo_v,,,,RSSSF,turkm2016,,"vitória dada ao FK Aşgabat sem gols (RSSSF: ""awarded 0-0 win to Aşgabat""); fica sem placar"
 2016-0176,2016,Liga,,36,2016-11-30,,FK Aşgabat,Merw,2,2,,,,,,,RSSSF,turkm2016,,
 2016-0177,2016,Liga,,36,2016-11-30,,Köpetdag,Ahal,2,3,,,,,,,RSSSF,turkm2016,,
-2016-0178,2016,Liga,,36,2016-11-30,,Şagadam,HTTU,,,,,awd,,,,RSSSF,turkm2016,,"vitória dada ao Şagadam sem gols (RSSSF: ""awarded 0-0 win to Şagadam""); fica sem placar"
+2016-0178,2016,Liga,,36,2016-11-30,,Şagadam,HTTU,,,,,wo_m,,,,RSSSF,turkm2016,,"vitória dada ao Şagadam sem gols (RSSSF: ""awarded 0-0 win to Şagadam""); fica sem placar"
 2016-0179,2016,Liga,,36,2016-11-30,,Energetik Mary,Nebitçi,3,1,,,,,,,RSSSF,turkm2016,,
 2016-0180,2016,Liga,,36,2016-11-30,,Altyn Asyr,Turan Daşoguz,10,2,,,,,,,RSSSF,turkm2016,,
 2017-0001,2017,Liga,,1,2017-03-03,,Nebitçi,Turan Daşoguz,4,0,,,,,,,RSSSF,turkm2017,,
@@ -2728,7 +2728,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0073,2017,Liga,,19,2017-08-05,,FK Aşgabat,Merw,1,2,,,,,,,RSSSF,turkm2017,,
 2017-0074,2017,Liga,,19,2017-08-05,,Ahal,Köpetdag,1,0,,,,,,,RSSSF,turkm2017,,
 2017-0075,2017,Liga,,19,2017-08-05,,Energetik Mary,Şagadam,1,2,,,,,,,RSSSF,turkm2017,,
-2017-0076,2017,Liga,,19,2017-08-05,,Nebitçi,Turan Daşoguz,,,,,awd,,,,RSSSF,turkm2017,,"vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan, Turan forfeited""); fica sem placar"
+2017-0076,2017,Liga,,19,2017-08-05,,Nebitçi,Turan Daşoguz,,,,,wo_m,,,,RSSSF,turkm2017,,"vitória dada ao Nebitçi sem gols (RSSSF: ""awarded 0-0 win to Balkan, Turan forfeited""); fica sem placar"
 2017-0077,2017,Liga,,20,2017-08-12,,Merw,Köpetdag,0,0,,,,,,,RSSSF,turkm2017,,
 2017-0078,2017,Liga,,20,2017-08-12,,Şagadam,Ahal,1,1,,,,,,,RSSSF,turkm2017,,
 2017-0079,2017,Liga,,20,2017-08-12,,Turan Daşoguz,Energetik Mary,2,1,,,,,,,RSSSF,turkm2017,,

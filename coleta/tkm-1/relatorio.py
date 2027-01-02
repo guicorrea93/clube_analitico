@@ -48,10 +48,12 @@ Arlan = Shazada (1992, 1993 e o "Balkan" de 1997/98; decisão do Guilherme de 24
 nota nos dois), Dagdan e Köpetdag-2 (times B do Köpetdag), Balkan Nebit-Dag ≠ Nebitçi, Jeýhun Seýdi ≠ Lebap.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; de 2012 em diante a RSSSF dá os jogos dados sem gols
-("awarded 0-0 win to X"), e a tabela conta a vitória sem os gols: o jogo fica sem placar, com o vencedor na observação;
-os W.O. da tabela de confrontos de 1992 e 1993 ("+:-") também; a derrota dada aos dois (2011) fica sem placar; o resultado sem placar ("bt"/"won", "lt"/"lst", "drw": 17 jogos de 2006 e
+("awarded 0-0 win to X", "X forfeited"), e a tabela conta a vitória sem os gols: o jogo fica W.O. (`wo_m`/`wo_v`), sem
+placar, com o vencedor na observação; os W.O. da tabela de confrontos de 1992 e 1993 ("+:-") também (75 jogos; código
+comum a, D-229; RC5-651); `awd` sem gols só na derrota dada aos dois (2011); o resultado sem placar ("bt"/"won", "lt"/"lst", "drw": 17 jogos de 2006 e
 5 de 1998/99) fica vit_m, vit_v ou emp, sem gols (código comum a; a tabela da RSSSF depois da 20ª rodada de 2006 fecha
-com eles). Jogos: a
+com eles; o "drw" de 1998/99 abaixo de "Rounds 20-22 missing." fica sem rodada, com a nota, RC5-653). Último que caiu no
+campo e ficou pela saída de outro: com a marca e a nota (D-319; 2015 e 2016 Turan Daşoguz, RC5-650). Jogos: a
 RSSSF quando tem todos; o ogol em 2012 e 2015 (a RSSSF tem 143 e 179 dos jogos), com o placar e o mando da RSSSF onde
 ela fecha a tabela; a matriz da Wikipédia em 2011. Correções com prova em `coleta/tkm-1/explicacoes.py`. Classificação:
 a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a fase alcançada; 1997/98, a tabela final de

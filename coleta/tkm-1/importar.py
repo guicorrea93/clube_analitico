@@ -29,6 +29,11 @@ coleta/vie-1/importar.py.
 - 2º recado de 02/01/2027, código comum a: o resultado sem placar da RSSSF ("bt"/"won" -> vit_m, "lt"/"lst" -> vit_v,
   "drw" -> emp; gols vazios) entra na liga (ler_rsssf.SEM_PLACAR, fontes.rsssf_sem_placar): 17 jogos de 2006 e 5 de
   1998/99, com os ids novos no fim da temporada; a tabela da RSSSF depois da 20ª rodada de 2006 fecha com eles.
+- 3º recado de 02/01/2027: o jogo dado sem gols com vencedor ("+:-", "awarded 0-0 win to X", "X forfeited") é W.O.
+  (wo_m/wo_v; 75 jogos de 1992 a 2017; RC5-651); "awd" sem gols só na derrota dada aos dois (2011-0089). O "drw" de
+  1998/99 abaixo de "Rounds 20-22 missing." fica sem rodada, com a nota (ler_rsssf; RC5-653). 2015 e 2016 Turan Daşoguz
+  rebaixado com a nota (D-319; explicacoes.REBAIXADO; RC5-650). Grafias: também v/w (Vitaliy/Witaliý Alikperow,
+  David/Dawid Aýrumýan, Rovsan/Rowsan Meredow; RC5-654).
 
 Uso: python coleta/tkm-1/importar.py [temporada ...]   (ex.: 2003 2011)
 """
@@ -707,7 +712,7 @@ def nome_oficial(tp: str, titulos: dict[str, str]) -> str:
 
 
 # D-313 (02/01/2027; RC5-595): as grafias do mesmo jogador (acento e letras turcomenas, hífen, apóstrofo, ponto, espaço,
-# maiúscula, transliteração i/y) viram uma só no mesmo clube e na mesma temporada e, entre temporadas, só no mesmo clube
+# maiúscula, transliteração i/y e v/w) viram uma só no mesmo clube e na mesma temporada e, entre temporadas, só no mesmo clube
 # em temporadas seguidas; a que fica: a com mais letras turcomenas (com diacrítico), depois a mais usada, depois a mais
 # longa
 _TR_GRAFIA = str.maketrans({"ý": "y", "Ý": "Y", "ı": "i", "ñ": "n", "ň": "n", "Ň": "N"})
@@ -715,7 +720,8 @@ _TR_GRAFIA = str.maketrans({"ý": "y", "Ý": "Y", "ı": "i", "ñ": "n", "ň": "n
 
 def _chave_grafia(nome: str) -> str:
     s = unicodedata.normalize("NFKD", nome.translate(_TR_GRAFIA)).encode("ascii", "ignore").decode().lower()
-    return re.sub(r"[\s.\-'’`]+", "", s).replace("i", "y").replace("j", "y")
+    # v/w: a transliteração russa e a turcomena (2004 "Vitaliy Alikperow" x 2005 "Witaliý Alikperow", Nebitçi; RC5-654)
+    return re.sub(r"[\s.\-'’`]+", "", s).replace("i", "y").replace("j", "y").replace("v", "w")
 
 
 def grafias_jogadores(res: list[dict]) -> dict[tuple, str]:
@@ -809,6 +815,12 @@ def main() -> None:
                 if not j.get("vencedor") and not j.get("derrota_dupla"):
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
+                # código comum (a), D-229 (RC5-651): jogo dado sem gols COM vencedor ("+:-", "-:+", "awarded 0-0 win to X",
+                # "X forfeited") é W.O. (wo_m/wo_v); "awd" sem gols fica só para a derrota dada aos dois (2011)
+                if j.get("vencedor") and j["gm"] is None:
+                    if j["vencedor"] not in (j["mandante"], j["visitante"]):
+                        raise SystemExit(f"{tp}: vencedor {j['vencedor']!r} fora do jogo {j['mandante']} x {j['visitante']}")
+                    esp = "wo_m" if j["vencedor"] == j["mandante"] else "wo_v"
             if j.get("esp"):   # resultado sem placar: vit_m, vit_v ou emp (código comum a)
                 esp = j["esp"]
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
