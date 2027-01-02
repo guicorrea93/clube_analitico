@@ -157,9 +157,9 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: Wikipédia e RSSSF.
 - Thể Công-Viettel: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Hải Quan: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Công An TP Hồ Chí Minh (1979): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Sở Công nghiệp TP Hồ Chí Minh: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Nam Định: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- Công An TP Hồ Chí Minh (1979): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Đà Nẵng: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Phòng Không: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Công An Hà Nội (1956): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
@@ -167,7 +167,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Khánh Hòa (1976): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Quân Khu Thủ Đô: -4 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Lương Thực Thực Phẩm: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - primeira fase, Grupo A: 0 dos 42 jogos.
 - primeira fase, Grupo B: 0 dos 42 jogos.
 - primeira fase, Grupo C: 0 dos 30 jogos.
@@ -187,8 +187,8 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Khánh Hòa (1976): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Thành phố Hồ Chí Minh: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Lâm Đồng: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- Bình Định: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Công An Hà Nội (1956): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Bình Định: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Hải Phòng: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Dệt Nam Định: -4 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Tiền Giang: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
@@ -200,7 +200,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Quân Khu 3: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Long An: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Phòng Không: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - primeira fase, Grupo A: 0 dos 72 jogos.
 - primeira fase, Grupo B: 72 dos 72 jogos.
 - primeira fase, Grupo C: 0 dos 72 jogos.
@@ -213,7 +213,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: primeira fase (3 grupos), segunda fase (3 grupos), semifinais, disputa do 3º lugar, final.
 - Jogos: Wikipédia e VFF.
 - primeira fase, Grupo B: os jogos pelo PDF da federação (VFF), que fecham a tabela do grupo da Wikipédia.
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - primeira fase, Grupo A: 0 dos 55 jogos.
 - primeira fase, Grupo B: 45 dos 45 jogos.
 - primeira fase, Grupo C: 0 dos 55 jogos.
@@ -225,7 +225,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: primeira fase (3 grupos), segunda fase (2 grupos), semifinais, final.
 - Jogos: Wikipédia.
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); sem os números da fase (primeira fase, segunda fase): pela posição no grupo; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); sem os números da fase (primeira fase, segunda fase): pela posição no grupo; os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 1991
 
@@ -241,7 +241,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Đồng Tháp: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Than Quảng Ninh (1956): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Sông Lam Nghệ An: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - primeira fase, Grupo A: 0 dos 30 jogos.
 - primeira fase, Grupo B: 0 dos 42 jogos.
 - primeira fase, Grupo C: 0 dos 30 jogos.
@@ -251,7 +251,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: semifinais, final.
 - Jogos: Wikipédia.
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 1993/94
 
@@ -261,7 +261,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - primeira fase, Grupo B: a Wikipédia só lista os clubes, sem a ordem.
 - segunda fase, Grupo 1: a Wikipédia só lista os clubes, sem a ordem.
 - segunda fase, Grupo 2: a Wikipédia só lista os clubes, sem a ordem.
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); sem os números da fase (primeira fase, segunda fase): pela posição no grupo; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); sem os números da fase (primeira fase, segunda fase): pela posição no grupo; os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 1995
 
@@ -273,7 +273,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: primeira fase, fase final (2 grupos), disputa do 3º lugar, final.
 - Jogos: Wikipédia.
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - primeira fase: 0 dos 132 jogos.
 - fase final, Grupo A: 0 dos 6 jogos.
 - fase final, Grupo B: 0 dos 6 jogos.

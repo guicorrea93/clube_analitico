@@ -77,6 +77,20 @@ REBAIXADO_NOTA: dict = {
     ("2025/26", "PVF-CAND"): "rebaixado: perdeu a repescagem para o Bắc Ninh, 1-1 e 4-5 nos pênaltis (12/06/2026; RSSSF "
                              "viet2026: \"NB: Bắc Ninh promoted, PVF-Công An Nhân Dân relegated\"; a Wikipédia vi igual)",
 }
+# D-269 (RC5-598, 02/01/2027): o rebaixado no campo que jogou a 1ª divisão do ano seguinte fica com a marca e a nota de
+# como ficou
+REBAIXADO_FICOU: dict = {
+    ("2003", "Hà Nội (1956)"): "caiu no campo (RSSSF viet03: \"Relegated\"; Wikipédia vi: \"xuống hạng\") e ficou na 1ª "
+                               "divisão em 2004: comprou a vaga do Hàng không Việt Nam, numa fusão com troca de nomes "
+                               "(RSSSF viet04: \"LG-ACB (officially relegated last season) bought up the place of Hang "
+                               "khong Viet Nam\") (D-269)",
+    ("2009", "Thanh Hóa"): "caiu no campo (RSSSF viet09: \"Relegated\") e ficou na 1ª divisão em 2010: o Lam Sơn Thanh Hóa "
+                           "comprou a vaga do Thể Công (RSSSF viet2010: \"Lam Sơn Thanh Hóa bought the place of Thể Công "
+                           "(Hà Nội)\"; viet09: \"The Cong were renamed Lam Son Thanh Hoa before the 2010 season\") (D-269)",
+    ("2011", "Hà Nội (1956)"): "caiu no campo (RSSSF viet2011: \"Relegated\") e ficou na 1ª divisão em 2012: assumiu o Hòa "
+                               "Phát e jogou na vaga dele (Wikipédia vi \"Câu lạc bộ bóng đá Hà Nội (1956)\": \"tiếp "
+                               "quản\"; a RSSSF viet2012 o chama de \"Hòa Phát (Hà Nội)\") (D-269)",
+}
 # a data de um jogo da RSSSF que está sob o cabeçalho do dia anterior (VIE1-006, 30/12/2026): (temporada, data na
 # RSSSF, mandante, visitante) -> (data, motivo)
 DATA_CORRIGE: dict = {

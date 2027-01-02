@@ -19,6 +19,10 @@
   placar (outras_fontes); o mando de 1 jogo de 1999/00 pela Wikipédia vi (explicacoes.MANDO_CORRIGE). D-228 (jogo com
   intervalo de datas fica sem data): procurada nas páginas da RSSSF da liga, nenhum caso (os cabeçalhos de vários dias
   são da copa, da repescagem e da A2).
+- Recado da revisão de 02/01/2027: a ordem dos eliminados na mesma fase pela campanha toda (D-295, RC5-597;
+  parte2._ordem_eliminados); o rebaixado no campo que jogou a 1ª divisão seguinte fica com a marca e a nota de como
+  ficou (D-269, RC5-598: 2003, 2009, 2011; explicacoes.REBAIXADO_FICOU); o ano dos nomes de fonte é o da temporada, sem
+  o ANO_INICIO (RC5-599: os de 2012 voltam a 2012).
 
 Uso: python coleta/vie-1/importar.py [temporada ...]   (ex.: 2003 2011)
 """
@@ -41,8 +45,8 @@ import wiki_fases  # noqa: E402
 import wiki_vi  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_vie import CLUBES, clube  # noqa: E402
-from explicacoes import (AWD, AWD_SEM_GOLS, JOGO_CORRIGE, MANDO_CORRIGE, REBAIXADO_NOTA, TABELA_RSSSF,  # noqa: E402
-                         VFF_CANCELADOS, VFF_CORRIGE, VICE)
+from explicacoes import (AWD, AWD_SEM_GOLS, JOGO_CORRIGE, MANDO_CORRIGE, REBAIXADO_FICOU, REBAIXADO_NOTA,  # noqa: E402
+                         TABELA_RSSSF, VFF_CANCELADOS, VFF_CORRIGE, VICE)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -778,6 +782,8 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             caiu = True
             obs_linha[x["clube"]] = "; ".join(o for o in (obs_linha.get(x["clube"]), REBAIXADO_NOTA[(tp, x["clube"])]) if o)
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
+        if sit == "rebaixado" and (tp, x["clube"]) in REBAIXADO_FICOU:   # D-269: caiu no campo e ficou (RC5-598)
+            obs_linha[x["clube"]] = "; ".join(o for o in (obs_linha.get(x["clube"]), REBAIXADO_FICOU[(tp, x["clube"])]) if o)
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
                     "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão da lista em cima)" if camp else ""),
@@ -852,6 +858,7 @@ def main() -> None:
     for r in res:
         of, tp = r["of"], r["tp"]
         ini, fim = anos(tp)
+        ano_nome = ini   # o ano dos nomes de fonte: o da temporada, sem o ANO_INICIO (RC5-599: 2012 não vira 2011)
         if tp in ANO_INICIO:   # a temporada que começou no fim do ano anterior (VIE1-007)
             ini = ANO_INICIO[tp][0]
             r["obs"].append(ANO_INICIO[tp][1])
@@ -906,7 +913,7 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "vff" if p["fonte"].startswith("PDF da VFF")
-                                    else "wikipedia"].add((p["nome_fonte"], ini))
+                                    else "wikipedia"].add((p["nome_fonte"], ano_nome))
         so_rsssf = all(g["fonte"] == "RSSSF" for j in jogos for g in j["gols"])
         if tp in ARTILHEIRO_FONTE:
             for jogador, clube_, gols_ in ARTILHEIRO_FONTE[tp][0]:

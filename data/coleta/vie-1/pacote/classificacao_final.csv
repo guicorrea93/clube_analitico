@@ -89,9 +89,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1986,1,Thành phố Hồ Chí Minh,15,10,3,2,29,12,23,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),segunda fase
 1986,2,Thể Công-Viettel,17,11,4,2,19,10,25,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),segunda fase
 1986,3,Hải Quan,17,10,4,3,27,14,23,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),segunda fase
-1986,4,Sở Công nghiệp TP Hồ Chí Minh,17,6,5,6,21,23,15,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),segunda fase
-1986,5,Nam Định,17,6,4,7,29,27,15,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),segunda fase
-1986,6,Công An TP Hồ Chí Minh (1979),15,6,4,5,24,22,15,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),segunda fase
+1986,4,Công An TP Hồ Chí Minh (1979),15,6,4,5,24,22,15,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),segunda fase
+1986,5,Sở Công nghiệp TP Hồ Chí Minh,17,6,5,6,21,23,15,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),segunda fase
+1986,6,Nam Định,17,6,4,7,29,27,15,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),segunda fase
 1986,7,Đà Nẵng,10,4,5,1,11,5,11,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
 1986,8,Than Quảng Ninh (1956),12,5,3,4,15,13,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
 1986,9,Phòng Không,12,4,6,2,15,10,11,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 3º no grupo"
@@ -111,13 +111,13 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1987,3,An Giang,19,10,5,4,28,17,24,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
 1987,4,Khánh Hòa (1976),19,9,5,5,24,16,22,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
 1987,5,Sở Công nghiệp TP Hồ Chí Minh,19,13,4,2,29,16,30,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
-1987,6,Thành phố Hồ Chí Minh,19,11,6,2,33,16,26,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
-1987,7,Hải Quan,19,13,2,4,38,20,28,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
+1987,6,Hải Quan,19,13,2,4,38,20,28,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
+1987,7,Thành phố Hồ Chí Minh,19,11,6,2,33,16,26,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
 1987,8,Lâm Đồng,19,8,7,4,35,25,20,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
-1987,9,Bình Định,19,7,7,5,25,20,18,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
-1987,10,Công An Hà Nội (1956),19,8,6,5,31,23,20,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
-1987,11,Hải Phòng,19,6,7,6,18,23,16,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
-1987,12,Công An TP Hồ Chí Minh (1979),19,6,4,9,17,17,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
+1987,9,Công An Hà Nội (1956),19,8,6,5,31,23,20,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
+1987,10,Bình Định,19,7,7,5,25,20,18,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
+1987,11,Công An TP Hồ Chí Minh (1979),19,6,4,9,17,17,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
+1987,12,Hải Phòng,19,6,7,6,18,23,16,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
 1987,13,Công Nhân Xây Dựng Hà Nội,16,6,4,6,10,10,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
 1987,14,Dệt Nam Định,16,5,8,3,19,17,14,-4,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
 1987,15,Tiền Giang,16,5,5,6,21,23,14,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
@@ -141,17 +141,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1989,6,Dệt Nam Định,15,9,3,3,22,17,21,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º no grupo"
 1989,7,Long An,15,7,6,2,19,18,20,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º no grupo"
 1989,8,An Giang,15,6,7,2,23,18,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
-1989,9,Tiền Giang,15,5,8,2,15,15,18,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
-1989,10,Hải Phòng,14,5,5,4,19,17,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 5º no grupo"
-1989,11,Công An Thanh Hóa,16,7,3,6,20,21,17,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
-1989,12,Hải Quan,16,7,6,3,18,13,20,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
-1989,13,Hà Nội (1956),16,6,6,4,18,15,18,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 5º no grupo"
-1989,14,Công Nhân Xây Dựng Hà Nội,16,8,3,5,21,22,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 6º no grupo"
-1989,15,Bình Định,14,5,5,4,17,18,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
+1989,9,Hải Quan,16,7,6,3,18,13,20,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
+1989,10,Tiền Giang,15,5,8,2,15,15,18,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
+1989,11,Công Nhân Xây Dựng Hà Nội,16,8,3,5,21,22,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 6º no grupo"
+1989,12,Hà Nội (1956),16,6,6,4,18,15,18,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 5º no grupo"
+1989,13,Hải Phòng,14,5,5,4,19,17,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 5º no grupo"
+1989,14,Bình Định,14,5,5,4,17,18,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
+1989,15,Công An Thanh Hóa,16,7,3,6,20,21,17,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
 1989,16,Đồng Nai,15,5,4,6,16,15,14,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 6º no grupo"
 1989,17,Lâm Đồng,15,3,8,4,16,18,14,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 5º no grupo"
-1989,18,Công An TP Hồ Chí Minh (1979),15,4,4,7,17,18,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 7º no grupo"
-1989,19,Khánh Hòa (1976),15,4,5,6,16,16,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 6º no grupo"
+1989,18,Khánh Hòa (1976),15,4,5,6,16,16,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 6º no grupo"
+1989,19,Công An TP Hồ Chí Minh (1979),15,4,4,7,17,18,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 7º no grupo"
 1989,20,Đà Nẵng,9,3,6,0,12,7,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 7º no grupo; jogou 0 dos 5 jogos da fase (saiu no meio): abaixo dos que jogaram a fase toda"
 1989,21,Sông Lam Nghệ An,9,4,3,2,15,12,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 2º no grupo"
 1989,22,Than Quảng Ninh (1956),9,3,4,2,7,6,10,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
@@ -187,8 +187,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1991,2,Đà Nẵng,10,5,3,2,12,4,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
 1991,3,Thành phố Hồ Chí Minh,12,8,3,1,21,9,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
 1991,4,Hải Phòng,10,4,5,1,9,5,11,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
-1991,5,Công An TP Hồ Chí Minh (1979),10,4,3,3,14,11,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
-1991,6,An Giang,10,4,5,1,5,2,11,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
+1991,5,An Giang,10,4,5,1,5,2,11,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
+1991,6,Công An TP Hồ Chí Minh (1979),10,4,3,3,14,11,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
 1991,7,Tiền Giang,12,5,2,5,11,10,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
 1991,8,Điện Hải Phòng,12,4,5,3,9,6,11,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
 1991,9,Bình Định,10,3,4,3,6,6,10,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 4º no grupo"
@@ -318,7 +318,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,9,Công An TP Hồ Chí Minh (1979),22,7,7,8,22,24,28,,,RSSSF (com o campeão da lista em cima),
 2003,10,Đà Nẵng,22,8,3,11,24,29,27,,,RSSSF (com o campeão da lista em cima),
 2003,11,Thành phố Hồ Chí Minh,22,4,7,11,26,41,19,,rebaixado,RSSSF (com o campeão da lista em cima),
-2003,12,Hà Nội (1956),22,2,5,15,22,49,11,,rebaixado,RSSSF (com o campeão da lista em cima),
+2003,12,Hà Nội (1956),22,2,5,15,22,49,11,,rebaixado,RSSSF (com o campeão da lista em cima),"caiu no campo (RSSSF viet03: ""Relegated""; Wikipédia vi: ""xuống hạng"") e ficou na 1ª divisão em 2004: comprou a vaga do Hàng không Việt Nam, numa fusão com troca de nomes (RSSSF viet04: ""LG-ACB (officially relegated last season) bought up the place of Hang khong Viet Nam"") (D-269)"
 2004,1,Hoàng Anh Gia Lai,22,14,4,4,40,15,46,,campeao,RSSSF (com o campeão da lista em cima),
 2004,2,Nam Định,22,13,5,4,30,23,44,,,RSSSF (com o campeão da lista em cima),
 2004,3,Long An,22,12,2,8,41,33,38,,,RSSSF (com o campeão da lista em cima),
@@ -397,7 +397,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009,11,Quân Khu 4,26,10,3,13,35,44,33,,,RSSSF (com o campeão da lista em cima),
 2009,12,Nam Định,26,8,7,11,32,36,31,,,RSSSF (com o campeão da lista em cima),
 2009,13,Thành phố Hồ Chí Minh,26,8,5,13,34,44,29,,rebaixado,RSSSF (com o campeão da lista em cima),
-2009,14,Thanh Hóa,26,5,4,17,32,68,19,,rebaixado,RSSSF (com o campeão da lista em cima),
+2009,14,Thanh Hóa,26,5,4,17,32,68,19,,rebaixado,RSSSF (com o campeão da lista em cima),"caiu no campo (RSSSF viet09: ""Relegated"") e ficou na 1ª divisão em 2010: o Lam Sơn Thanh Hóa comprou a vaga do Thể Công (RSSSF viet2010: ""Lam Sơn Thanh Hóa bought the place of Thể Công (Hà Nội)""; viet09: ""The Cong were renamed Lam Son Thanh Hoa before the 2010 season"") (D-269)"
 2010,1,Hà Nội,26,14,4,8,35,25,46,,campeao,RSSSF (com o campeão da lista em cima),
 2010,2,Hải Phòng,26,14,3,9,41,34,45,,,RSSSF (com o campeão da lista em cima),
 2010,3,Đồng Tháp,26,13,5,8,43,34,44,,,RSSSF (com o campeão da lista em cima),
@@ -425,7 +425,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2011,11,Khánh Hòa (1976),26,9,5,12,28,34,32,,,RSSSF (com o campeão da lista em cima),
 2011,12,Hải Phòng,26,7,9,10,28,40,30,,,RSSSF (com o campeão da lista em cima),
 2011,13,Long An,26,8,6,12,31,44,30,,rebaixado,RSSSF (com o campeão da lista em cima),
-2011,14,Hà Nội (1956),26,8,2,16,36,58,26,,rebaixado,RSSSF (com o campeão da lista em cima),
+2011,14,Hà Nội (1956),26,8,2,16,36,58,26,,rebaixado,RSSSF (com o campeão da lista em cima),"caiu no campo (RSSSF viet2011: ""Relegated"") e ficou na 1ª divisão em 2012: assumiu o Hòa Phát e jogou na vaga dele (Wikipédia vi ""Câu lạc bộ bóng đá Hà Nội (1956)"": ""tiếp quản""; a RSSSF viet2012 o chama de ""Hòa Phát (Hà Nội)"") (D-269)"
 2012,1,Đà Nẵng,26,14,6,6,47,31,48,,campeao,RSSSF (com o campeão da lista em cima),
 2012,2,Hà Nội,26,13,8,5,43,35,47,,,RSSSF (com o campeão da lista em cima),
 2012,3,Xuân Thành Sài Gòn,26,12,10,4,43,23,46,,,RSSSF (com o campeão da lista em cima),
