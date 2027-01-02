@@ -68,7 +68,8 @@ países); as seleções de divisão com "Division". Identidade pela regra D-29 a
   Division;
 - separados: o Baloch Nushki (de 2009 em diante) e o Baloch Quetta (2004 e 2014/15).
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; os jogos anulados (2018/19, o Ashraf Sugar) e o
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; a vitória dada sem o placar (2000, "awarded to HBL") com
+`wo_v`, e o "bt" sem placar (2005) com `vit_m` (código comum (a), 02/01/2027); os jogos anulados (2018/19, o Ashraf Sugar) e o
 abandonado de 2021/22 ficam fora. Na liga, os jogos são da RSSSF (2011: do Soccerway); o ogol e a matriz da Wikipédia conferem; o mando é o da
 lista da RSSSF (no par com os dois jogos no mesmo mando, a matriz da Wikipédia decide quando bate com os placares e o ogol
 não confirma a lista). No campeonato nacional, a fase sai do título da seção do artigo; no mata-mata com jogo de

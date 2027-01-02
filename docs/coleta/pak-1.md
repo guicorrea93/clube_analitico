@@ -37,7 +37,7 @@ calendário, e conferem os placares; as outras edições do ogol só têm o camp
 da RSSSF clube a clube, e os 25 do KRL até 29/11 batem com a página da RSSSF da série invicta do KRL); Dawn (8/9/2004: o
 dia de 2 jogos de 2004 da matriz da Wikipédia).
 
-**Clubes:** 73 (6 de Bangladesh). Nome atual, sem "FC", na grafia do artigo da Wikipédia; "Pakistan" na frente dos
+**Clubes:** 74 (6 de Bangladesh). Nome atual, sem "FC", na grafia do artigo da Wikipédia; "Pakistan" na frente dos
 times das Forças Armadas, das ferrovias e da polícia (Army, Navy, Air Force, Railways e Police já existem em outros
 países); as seleções de divisão com "Division". Identidade pela regra D-29 a (motivos no `coleta/pak-1/clubes_pak.py`):
 - as cores das seleções juntas como na RSSSF (Punjab Blue, Red e A = Punjab; Karachi Red, Yellow, Blue e White = Karachi;
@@ -51,7 +51,8 @@ países); as seleções de divisão com "Division". Identidade pela regra D-29 a
   Division;
 - separados: o Baloch Nushki (de 2009 em diante) e o Baloch Quetta (2004 e 2014/15).
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; os jogos anulados (2018/19, o Ashraf Sugar) e o
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; a vitória dada sem o placar (2000, "awarded to HBL") com
+`wo_v`, e o "bt" sem placar (2005) com `vit_m` (código comum (a), 02/01/2027); os jogos anulados (2018/19, o Ashraf Sugar) e o
 abandonado de 2021/22 ficam fora. Na liga, os jogos são da RSSSF (2011: do Soccerway); o ogol e a matriz da Wikipédia conferem; o mando é o da
 lista da RSSSF (no par com os dois jogos no mesmo mando, a matriz da Wikipédia decide quando bate com os placares e o ogol
 não confirma a lista). No campeonato nacional, a fase sai do título da seção do artigo; no mata-mata com jogo de
@@ -193,7 +194,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Jogos: Wikipédia.
 - 8ª edição, em Dacca, de 27/10 a 10/11 (lista de campeões da RSSSF).
 - 12 clubes, em mata-mata com jogo de desempate no empate; o Pakistan Railways, o Punjab, o Sindh e o Balochistan entraram direto na segunda fase ("received bye"); o NWFP x Bahawalpur Division da primeira fase tem três jogos na Wikipédia (1-0 em 27/10, 1-1 em 29/10 e 3-0 em 31/10, os dois últimos como "Replay" e "Second replay"), e a semifinal East Pakistan x Balochistan, dois (2-3 em 3/11, o jogo da briga da torcida com o árbitro, e 2-1 no desempate de 5/11): vale o último jogo de cada par, como na Wikipédia.
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha por jogo, fases comuns (isento, D-292)].
 
 ### 1958
 
@@ -214,7 +215,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - 11ª edição, em Karachi, de 6/11 a 27/11 (lista de campeões da RSSSF).
 - a fase eliminatória com jogo de desempate no empate, dois grupos de 4 e o mata-mata (com desempate na semifinal); depois do título o campeão jogou uma partida de exibição que não entra.
 - grupo 1: a tabela da Wikipédia dá ao Punjab 2 vitórias, 0 empate e 1 derrota, 10-8; as fichas do grupo dão 1-1-1 e 10-9 (Punjab 5-1 NWFP, Karachi 5-2 Punjab e Punjab 3-3 Balochistan), e as linhas dos outros três clubes fecham com as fichas: a linha do Punjab da tabela está errada (os 3-3 com o Balochistan viram 3-2 na linha dele, mas não na do Balochistan); ficam as fichas.
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas dos grupos (sem o mata-mata).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha por jogo, última fase de grupos comum (isento, D-268)]; os números somam as tabelas dos grupos (sem o mata-mata).
 - Diferenças: tabela, Fase de grupos Grupo 1, Punjab: Wikipédia {'jogos': 3, 'vitorias': 2, 'empates': 0, 'derrotas': 1, 'gols_pro': 10, 'gols_contra': 8}, jogos {'jogos': 3, 'vitorias': 1, 'empates': 1, 'derrotas': 1, 'gols_pro': 10, 'gols_contra': 9}.
 
 ### 1961/62
@@ -223,7 +224,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Jogos: Wikipédia.
 - 12ª edição, em Karachi, de 31/12 a 12/1 (lista de campeões da RSSSF).
 - a primeira edição com as seleções de divisão no lugar das de província; mata-mata com jogo de desempate no empate; a Wikipédia põe parte dos jogos da segunda fase sob o título "Second replay".
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha, fases comuns (isento, D-292), fases comuns (isento, D-292) por jogo].
 
 ### 1962
 
@@ -296,7 +297,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Formato: 2 clubes conhecidos, final.
 - Jogos: RSSSF.
 - 24ª edição, em Quetta, de 17/8 a 5/9 (lista de campeões da RSSSF).
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268).
 
 ### 1976
 
@@ -328,7 +329,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Jogos: Wikipédia.
 - 29ª edição, em Peshawar, de 10/4 a 4/5 (lista de campeões da RSSSF).
 - a Wikipédia e a RSSSF só têm as semifinais e a final; a fase de grupos (dois grupos) fica sem os jogos.
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha].
 
 ### 1982
 
@@ -344,7 +345,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - um jogo de cada grupo sem placar na Wikipédia ("N/A"); a classificação dos grupos é a da tabela da Wikipédia.
 - fase final, Grupo A: PIA x Sibi Division sem placar na Wikipédia ("N/A"): não entra.
 - fase final, Grupo B: Quetta Division x National Bank of Pakistan sem placar na Wikipédia ("N/A"): não entra.
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas dos grupos (sem o mata-mata).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha por jogo]; os números somam as tabelas dos grupos (sem o mata-mata).
 
 ### 1984
 
@@ -356,7 +357,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - fase classificatória: Karachi x Quetta Division sem placar na Wikipédia ("N/A"): não entra.
 - fase final, grupo a: Karachi B x Malakand Division fora: a ficha Karachi Greens 3-1 Malakand Division aparece duas vezes, no grupo A e no grupo B; os dois são do grupo B (a tabela da RSSSF e a da Wikipédia): fica só a do grupo B.
 - final, WAPDA x Pakistan Railways: a ficha da Wikipédia dá 0-2 na final; a página da RSSSF ("WAPDA  0-1 Pakistan Railways") e a lista de campeões ("Railways  1-0 W.A.P.D.A.") dão 1-0 para o Railways: fica o placar da RSSSF, sem os autores da ficha.
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas dos grupos (sem o mata-mata).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: última fase de grupos comum (isento, D-268)]; os números somam as tabelas dos grupos (sem o mata-mata).
 - RSSSF: 3 iguais, 0 diferentes.
 
 ### 1985
@@ -367,7 +368,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - dois grupos de 4 e o mata-mata, em Quetta; a Wikipédia e a RSSSF só têm a tabela dos grupos, sem os jogos.
 - fase de grupos, grupo a: só a tabela (sem os 6 jogos).
 - fase de grupos, grupo b: só a tabela (sem os 6 jogos).
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas dos grupos (sem o mata-mata).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha]; os números somam as tabelas dos grupos (sem o mata-mata).
 - RSSSF: 4 iguais, 0 diferentes.
 
 ### 1986
@@ -408,7 +409,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - 39ª edição, em Lahore, de 16/5 a 31/5 (lista de campeões da RSSSF).
 - a Wikipédia só tem as semifinais, a disputa do 3º lugar (sem placar) e a final.
 - disputa do 3º lugar: Punjab x PIA sem placar na Wikipédia ("N/A"): não entra.
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha].
 
 ### 1992/93
 
@@ -436,7 +437,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - a PFF não reconhece esta edição (RSSSF: "the PFF hierarchy do not recognise 4 editions in 1989, 1992, 1993 and 1994 ... denoting them as national leagues initiated by Haafiz Salman Butt and not as national championships"); fica oficial, como na lista e na contagem da RSSSF e da Wikipédia (decisão do Guilherme de 23/12/2026).
 - a fase de liga (8 clubes em turno único, em Peshawar) e a final entre os dois primeiros (em Faisalabad, 15/5/1994).
 - fase de liga: só a tabela (sem os 28 jogos).
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas dos grupos (sem o mata-mata).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha]; os números somam as tabelas dos grupos (sem o mata-mata).
 
 ### 1995
 
@@ -450,7 +451,8 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Jogos: RSSSF.
 - 44ª edição, em Sahiwal, de 30/3 a 13/4 (lista de campeões da RSSSF).
 - 24 clubes em 8 grupos de 3 e o mata-mata, em Sahiwal; da fase de grupos a RSSSF só tem um resultado ("Known data of league stage: 24 matches, 3 drawn, 92 goals scored").
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha, fases comuns (isento, D-292)].
+- sem artilheiro (D-75: só com duas fontes que se conferem no nome e nos gols): a RSSSF dá "Topscorer: Zahid Niaz (PIA) 7" (paki97); a Wikipédia não tem o artigo da edição.
 
 ### 1997-2
 
@@ -458,7 +460,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Jogos: RSSSF.
 - 45ª edição, em Faisalabad, de 4/12 a 21/12 (lista de campeões da RSSSF).
 - 24 clubes em 8 grupos de 3 e o mata-mata, em Faisalabad (a página paki98 da RSSSF); da fase de grupos não há os jogos; a final foi decidida nos pênaltis sem prorrogação ("no extra time").
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha].
 
 ### 1999
 
@@ -468,7 +470,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - 24 clubes em 8 grupos de 3, depois o mata-mata de 16; nenhum jogo tem a data (nem a RSSSF nem a Wikipédia a dão).
 - fase de grupos, grupo f: a ordem do grupo é a da RSSSF (NWFP, WAPDA, Pakistan Automobile Corporation); a tabela da Wikipédia dá WAPDA, NWFP, Pakistan Automobile Corporation.
 - fase de grupos, grupo g: a ordem do grupo é a da RSSSF (Habib Bank, Balochistan B, Pakistan Police); a tabela da Wikipédia dá Habib Bank, Pakistan Police, Balochistan B.
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas dos grupos (sem o mata-mata).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha]; os números somam as tabelas dos grupos (sem o mata-mata).
 - RSSSF: 39 iguais, 0 diferentes.
 
 ### 2000
@@ -480,7 +482,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - grupo A: a tabela da RSSSF (e a da Wikipédia, que a copia) dá 3-4 de gols ao Police e 3-9 ao Punjab Reds; os três jogos do grupo (ABL 6-1 Police, ABL 2-0 Punjab Reds, Police 3-2 Punjab Reds) dão 4-8 e 2-5, e a linha do ABL (8-1) fecha com eles: ficam os jogos.
 - semifinais: Pakistan Navy x Habib Bank sem placar na Wikipédia ("awd"): não entra.
 - fase de grupos, grupo d: a ordem do grupo é a da RSSSF (PTCL, PIA, NWFP B); a tabela da Wikipédia dá PIA, PTCL, NWFP B.
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas dos grupos (sem o mata-mata).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha]; os números somam as tabelas dos grupos (sem o mata-mata).
 - RSSSF: 38 iguais, 0 diferentes.
 - Diferenças: tabela, Fase de grupos Grupo A, Pakistan Police: Wikipédia {'jogos': 2, 'vitorias': 1, 'empates': 0, 'derrotas': 1, 'gols_pro': 3, 'gols_contra': 4}, jogos {'jogos': 2, 'vitorias': 1, 'empates': 0, 'derrotas': 1, 'gols_pro': 4, 'gols_contra': 8}; tabela, Fase de grupos Grupo A, Punjab: Wikipédia {'jogos': 2, 'vitorias': 0, 'empates': 0, 'derrotas': 2, 'gols_pro': 3, 'gols_contra': 9}, jogos {'jogos': 2, 'vitorias': 0, 'empates': 0, 'derrotas': 2, 'gols_pro': 2, 'gols_contra': 5}.
 - Artilheiro: Gohar Zaman (Allied Bank), 7.
@@ -493,7 +495,8 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - 24 clubes em 8 grupos de 3 (o KMC desistiu: o grupo F ficou com 2), depois o mata-mata de 16; os jogos de exibição antes da fase de grupos ("demonstration matches?") não entram.
 - fase de grupos, grupo f: Karachi Metropolitan Corporation desistiu e não jogou (a linha zerada da tabela fica fora).
 - fase de grupos, grupo c: a ordem do grupo é a da RSSSF (Punjab, National Bank of Pakistan, Pakistan Navy); a tabela da Wikipédia dá Pakistan Navy, National Bank of Pakistan, Punjab.
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas dos grupos (sem o mata-mata).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha, campanha por jogo]; os números somam as tabelas dos grupos (sem o mata-mata).
+- sem artilheiro (D-75: só com duas fontes que se conferem no nome e nos gols): a Wikipédia dá Allah Nawaz (KRL) e Gohar Zaman (Allied Bank), 6 cada; a RSSSF não tem a lista, e os autores dela (31 dos 37 jogos) dão 2 ao Gohar Zaman.
 - RSSSF: 37 iguais, 0 diferentes.
 
 ### 2003
@@ -502,7 +505,8 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Jogos: Wikipédia.
 - 49ª edição, em Bannu, de 25/4 a 18/5 (lista de campeões da RSSSF).
 - 25 clubes em 8 grupos (o grupo E com 4: Army, Punjab Red, FATA e CDGK; os outros com 3), depois o mata-mata de 16, em Bannu; o CDGK (o antigo KMC) anunciou a desistência mas jogou.
-- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas dos grupos (sem o mata-mata).
+- classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); a disputa do 3º lugar decide o 3º; entre os eliminados na mesma fase, pela campanha toda (as tabelas dos grupos e os jogos do mata-mata até a fase deles; por jogo quando o número de jogos difere; D-295), depois o saldo e os gols pró (com os mesmos pontos no mesmo grupo, a ordem da tabela do grupo); com isento, pela última fase de grupos que todos jogaram (D-268) [critério usado: campanha, campanha por jogo]; os números somam as tabelas dos grupos (sem o mata-mata).
+- 2 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Khuda Bukhsh -> Khuda Bakhsh).
 - RSSSF: 42 iguais, 0 diferentes.
 - Artilheiro: Imran Hussain (Pakistan Army), 7.
 
@@ -523,6 +527,8 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - WAPDA x PTCL (2004-10-10): mando trocado (a matriz de resultados da Wikipédia dá WAPDA 1-0 PTCL; na lista da RSSSF os dois jogos têm o PTCL na frente).
 - 51 jogo(s) que a RSSSF não tem, pela matriz de resultados da Wikipédia (sem a data).
 - Karachi Port Trust: -1 ponto(s) na tabela (RSSSF; punição ou bônus).
+- sem artilheiro (D-75: só com duas fontes que se conferem no nome e nos gols): a Wikipédia dá Arif Mehmood (WAPDA), 20 gols; a RSSSF só dá "Eventual topscorer: Arif Mehmood (WAPDA)", sem o número (a lista dela é do começo de setembro: "Topscorers (early Sep)", Imran Hussain 20).
+- 18 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Aamir Khan -> Amir Khan; Arif Mahmood -> Arif Mehmood; Khuda Bakpsh -> Khuda Bakhsh; Khuda Bukhsh -> Khuda Bakhsh; Khuda Buksh -> Khuda Bakhsh; Lal Buksh -> Lal Bukhsh).
 - 6 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
 - Wikipédia: 235 iguais, 3 diferentes.
 - tabela da Wikipédia: 16 iguais, 0 diferentes.
@@ -534,6 +540,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Jogos: RSSSF.
 - a RSSSF tem os 132 jogos (o segundo PTCL x WAPDA, de 13/10, entrou em 30/12/2026: a sigla "wAPDA" em minúscula impedia a leitura; com ele a tabela da RSSSF fecha com os jogos); o Afghan Club x Panther Club ("bt", "missing goals of 1 match") entra só com o vencedor; a tabela da Wikipédia dá 24-26 de gols ao Habib Bank (a RSSSF 24-36).
 - correção na página da RSSSF: o WAPDA 1-2 PTCL de 13/10/2005 vem com a sigla em minúscula ("wAPDA") e não era lido: é o segundo PTCL x WAPDA, que faltava (com ele a lista tem os 132 jogos e a tabela da RSSSF fecha nas linhas dos dois clubes); o mando é o da lista (os dois jogos do par com o WAPDA na frente; nenhuma outra fonte tem o jogo).
+- 13 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Abdul Qayyam -> Abdul Qayyum; Arif Mahmood -> Arif Mehmood; Basjir Ahmed -> Bashir Ahmed; Khuda Bukhsh -> Khuda Bakhsh; Khuda Buksh -> Khuda Bakhsh; Mohammad Amin -> Muhammad Amin; Mohammad Ashraf -> Muhammad Ashraf; Mohammad Essa -> Muhammad Essa; Mohammad Ijaz -> Muhammad Ejaz; Mohammad Jan -> Muhammad Jan; Muhammad Ijaz -> Muhammad Ejaz; Qurvan Ali -> Qurban Ali).
 - tabela da Wikipédia: 11 iguais, 1 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Habib Bank: 22 7-5-10 24-36 x 22 7-5-10 24-26.
 - Artilheiro: Imran Hussain (Pakistan Army), 21.
@@ -542,6 +549,8 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 
 - Formato: pontos corridos, 11 clubes, turno e returno.
 - Jogos: RSSSF.
+- sem artilheiro (D-75: só com duas fontes que se conferem no nome e nos gols): só a Wikipédia (Arif Mehmood, WAPDA, 14 gols); a RSSSF não tem a lista.
+- 1 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Sitraj Uddin -> Siraj Uddin).
 - tabela da Wikipédia: 11 iguais, 0 diferentes.
 
 ### 2007/08
@@ -550,6 +559,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Jogos: RSSSF.
 - a tabela da Wikipédia dá ao Pakistan Railways 4-7-15, 22-51 (a RSSSF 5-6-15, 23-49, que fecha com os jogos).
 - correção na página da RSSSF: o fim da nota do Afghan x NBP de 28/1/2008 ("not played due to heavy snowfall; awarded 0-0") vem na coluna da direita da linha de baixo, a do WAPDA 2-1 Army: a nota volta para o jogo dela.
+- 12 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Haroon Yousuf -> Haroon Yousof; Jaded Khan -> Jadeed Khan; Mahmood Khan -> Mehmood Khan; Michael Nasih -> Michael Masih; Naimatullah -> Naimat Ullah; Naseer Ahmad -> Naseer Ahmed; Nasr ullah Khan -> Nasr Ullah Khan; Nasrullah Khan -> Nasr Ullah Khan; Nomi Martin Gil -> Nomi Martin Gill; Qader Ahmed -> Qadeer Ahmed; Sajjad Ahmad -> Sajjad Ahmed; Sana ullah -> Sana Ullah).
 - tabela da Wikipédia: 13 iguais, 1 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Pakistan Railways: 26 5-6-15 23-49 x 26 4-7-15 22-51.
 - Artilheiro: Arif Mehmood (WAPDA), 21.
@@ -558,6 +568,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 
 - Formato: pontos corridos, 14 clubes, turno e returno.
 - Jogos: RSSSF.
+- 23 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Amer Hamza -> Amir Hamza; Asmat ullah -> Asmat Ullah; Haji Ahmad Shah -> Haji Ahmed Shah; Haroon Yousuf -> Haroon Yousof; Haroon Yusuf -> Haroon Yousof; Hayat ullah -> Hayat Ullah; Hayatuallah -> Hayat Ullah; Khayyal Muhammad -> Khayal Muhammad; Mahmood Khan -> Mehmood Khan; Mohammad Akmal -> Muhammad Akmal; Mohammad Bakhsh -> Muhammad Bakhsh; Mohammad Essa -> Muhammad Essa; Muhammad Shazad -> Muhammad Shahzad; Muhammasd Ishtiaq -> Muhammad Ishtiaq; Muneer Ahmad -> Muneer Ahmed; Muzammal Hussain -> Muzammil Hussain; Shakir Laskari -> Shakir Lashari; Tanveer Ul Hassnain -> Tanveerul Hassnain; Tanveer ul Hassnain -> Tanveerul Hassnain; Tanveer-ul Hassnain -> Tanveerul Hassnain).
 - tabela da Wikipédia: 14 iguais, 0 diferentes.
 - Artilheiro: Muhammad Rasool (KRL), 22.
 
@@ -566,6 +577,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Formato: pontos corridos, 14 clubes, turno e returno.
 - Jogos: RSSSF.
 - a matriz de resultados da Wikipédia difere da RSSSF em 5 placares; em três deles dá 0-3 (Baloch Nushki x Habib Bank, Baloch Nushki x Pak Elektron, Afghan x PMC Athletico), onde a RSSSF dá o placar de campo (0-0, 1-0 e 2-1); a tabela da RSSSF fecha com os jogos da RSSSF, que ficam.
+- 12 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Akhter Mamil -> Akhtar Mamil; Ansar Abbass -> Ansar Abbas; Asif Mahmood -> Asif Mehmood; Asmatullah -> Asmat Ullah; Haroon Yousuf -> Haroon Yousof; Mohammad Essa -> Muhammad Essa; Muhammad Aadil -> Muhammad Adil; Muhammad bin Younos -> Muhammad bin Younus; Nasr ullah Khan -> Nasr Ullah Khan; Shirjeel Vicky -> Sharjeel Vicky).
 - Wikipédia: 157 iguais, 5 diferentes.
 - tabela da Wikipédia: 14 iguais, 0 diferentes.
 - Diferenças: 2009-10-14 Baloch Nushki 0-0 Habib Bank (Wikipédia 0-3); 2009-10-15 K-Electric 0-1 Karachi Port Trust (Wikipédia 1-2); 2009-11-23 PIA 3-0 Pak Elektron (Wikipédia 3-3); 2009-12-07 Baloch Nushki 1-0 Pak Elektron (Wikipédia 0-3); 2009-12-07 Afghan Chaman 2-1 PMC Athletico (Wikipédia 0-3).
@@ -587,6 +599,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Jogos: Soccerway.
 - a RSSSF só tem a tabela final; os 240 jogos são do Soccerway (pendência de fonte, 30/12/2026), com a data, e fecham a tabela da RSSSF clube a clube; os 25 jogos do KRL de 6/7 a 29/11 batem no dia, no mando e no placar com a página da RSSSF da série invicta do KRL ("KRL's series of 32 matches unbeaten in the Pakistani League", miscellaneous/unb-krl-32.html).
 - a RSSSF só tem a tabela; a da Wikipédia difere em 6 clubes por 1 ou 2 gols (KRL 56-10 x 54-9, WAPDA 41-25 x 40-23...); fica a da RSSSF.
+- sem artilheiro (D-75: só com duas fontes que se conferem no nome e nos gols): só a Wikipédia (Jadeed Khan, Afghan Chaman, 22 gols); a RSSSF só tem a tabela final.
 - tabela da Wikipédia: 10 iguais, 6 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, KRL: 30 24-5-1 54-9 x 30 24-5-1 56-10; tabela RSSSF x Wikipédia, WAPDA: 30 15-7-8 40-23 x 30 15-7-8 41-25; tabela RSSSF x Wikipédia, PIA: 30 14-7-9 49-33 x 30 14-7-9 50-33; tabela RSSSF x Wikipédia, Habib Bank: 30 10-10-10 34-31 x 30 10-10-10 34-29; tabela RSSSF x Wikipédia, Karachi Port Trust: 30 9-5-16 40-58 x 30 9-5-16 38-58; tabela RSSSF x Wikipédia, Pakistan Police: 30 7-3-20 28-62 x 30 7-3-20 28-63.
 
@@ -605,6 +618,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Formato: pontos corridos, 16 clubes, turno e returno.
 - Jogos: RSSSF.
 - a tabela da Wikipédia difere da RSSSF em 11 clubes (1 a 3 gols ou um resultado); a da RSSSF fecha com os 240 jogos da RSSSF e fica.
+- sem artilheiro (D-75: só com duas fontes que se conferem no nome e nos gols): só a Wikipédia (Muhammad Bin Younus, Karachi Port Trust, 27 gols); a RSSSF não tem a lista.
 - tabela da Wikipédia: 5 iguais, 11 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, KRL: 30 21-6-3 53-9 x 30 20-6-4 52-10; tabela RSSSF x Wikipédia, WAPDA: 30 17-12-1 42-14 x 30 17-12-1 43-14; tabela RSSSF x Wikipédia, Pakistan Air Force: 30 15-8-7 44-26 x 30 14-8-8 41-29; tabela RSSSF x Wikipédia, Pakistan Army: 30 13-10-7 36-23 x 30 13-9-8 35-23; tabela RSSSF x Wikipédia, Muslim FC: 30 12-8-10 34-32 x 30 12-8-10 33-32; tabela RSSSF x Wikipédia, Karachi Port Trust: 30 10-8-12 63-51 x 30 11-7-12 63-50; tabela RSSSF x Wikipédia, Afghan Chaman: 30 9-9-12 37-38 x 30 9-9-12 35-36; tabela RSSSF x Wikipédia, Pakistan Navy: 30 9-8-13 28-36 x 30 9-8-13 28-37; tabela RSSSF x Wikipédia, Pak Afghan Clearing: 30 4-12-14 24-47 x 30 4-12-14 22-45; tabela RSSSF x Wikipédia, Lyallpur FC: 30 5-8-17 24-48 x 30 6-8-16 27-45; tabela RSSSF x Wikipédia, Baloch Nushki: 30 5-5-20 20-60 x 30 5-5-20 21-58.
 
@@ -613,6 +627,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Formato: pontos corridos, 12 clubes, turno e returno.
 - Jogos: RSSSF.
 - a matriz de resultados da Wikipédia difere da RSSSF em 12 placares e a tabela da Wikipédia dá 29-28 ao KPT e 13-25 ao Pakistan Railways (a RSSSF 29-38 e 13-45); a tabela da RSSSF fecha com os 132 jogos da RSSSF, que ficam.
+- sem artilheiro (D-75: só com duas fontes que se conferem no nome e nos gols): só a Wikipédia (Muhammad Rasool, 22 gols); a RSSSF não tem a lista.
 - Wikipédia: 120 iguais, 12 diferentes.
 - tabela da Wikipédia: 10 iguais, 2 diferentes.
 - Diferenças: 2014-09-21 Baloch Quetta 0-3 Muslim FC (Wikipédia 2-2); 2014-09-21 PIA 0-2 Karachi Port Trust (Wikipédia 2-0); 2014-09-23 WAPDA 1-1 Pakistan Air Force (Wikipédia 4-0); 2014-09-26 WAPDA 0-0 Pakistan Railways (Wikipédia 0-2); 2014-10-16 WAPDA 0-2 National Bank of Pakistan (Wikipédia 1-2); 2014-10-17 Pakistan Railways 1-1 Karachi Port Trust (Wikipédia 2-0); 2014-10-19 WAPDA 0-0 Karachi Port Trust (Wikipédia 2-0); 2014-10-20 Pakistan Railways 0-0 National Bank of Pakistan (Wikipédia 1-2); 2014-11-15 Muslim FC 0-3 Pakistan Army (Wikipédia 0-1); 2014-11-22 WAPDA 4-0 PIA (Wikipédia 0-1); 2014-12-19 Afghan Chaman 2-2 PIA (Wikipédia 3-0); 2015-01-20 National Bank of Pakistan 0-1 Pakistan Army (Wikipédia 0-3); tabela RSSSF x Wikipédia, Karachi Port Trust: 22 9-2-11 29-38 x 22 9-2-11 29-28; tabela RSSSF x Wikipédia, Pakistan Railways: 22 1-7-14 13-45 x 22 1-7-14 13-25.
@@ -624,6 +639,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - a liga foi organizada pela PFF de Faisal Saleh Hayat, numa época de duas federações rivais; a RSSSF e a Wikipédia dão o título ao KRL (51 pontos, saldo +28; o PAF também fez 51, com +27), e a FIFA e a AFC teriam deixado de reconhecê-la; fica oficial (decisão do Guilherme de 23/12/2026).
 - o Ashraf Sugar Mills desistiu depois de 10 jogos e todos os resultados dele foram anulados (RSSSF: "withdrew; all results annulled"): fica fora da tabela e dos jogos; o PIA desistiu antes do começo (os jogos dele, "n/p", não entram); título no saldo de gols (KRL 51 pontos e +28, PAF 51 e +27).
 - a matriz de resultados da Wikipédia difere da RSSSF em 6 placares: em três pares (KRL x Navy, NBP x Afghan e Army x Baloch Nushki, em 16/11/2018 e em 1 e 2/1/2019) a RSSSF e o ogol dão os dois jogos com o mesmo mandante, e a matriz põe um deles no outro mando; nos outros três a matriz erra (a tabela da RSSSF e o ogol fecham com a RSSSF).
+- sem artilheiro (D-75: só com duas fontes que se conferem no nome e nos gols): só a Wikipédia (Ansar Abbas, 15 gols, com a tabela "updated 13 January 2019"); a RSSSF não tem a lista.
 - ogol: 182 iguais, 0 diferentes.
 - Wikipédia: 176 iguais, 6 diferentes.
 - tabela da Wikipédia: 14 iguais, 0 diferentes.

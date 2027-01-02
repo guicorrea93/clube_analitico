@@ -24,6 +24,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -35,7 +36,7 @@ import parte2  # noqa: E402
 import soccerway as SW  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_pak import CLUBES, clube  # noqa: E402
-from explicacoes import (ARTILHEIROS, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, CORRIGE_RSSSF, EXTRAS, JOGO_CORRIGE,  # noqa: E402
+from explicacoes import (ARTILHEIRO_FORA, ARTILHEIROS, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, CORRIGE_RSSSF, EXTRAS, JOGO_CORRIGE,  # noqa: E402
                          TABELA_RSSSF, VICE)
 from ler_rsssf import anos  # noqa: E402
 
@@ -74,18 +75,31 @@ REBAIXADOS: dict = {
     "2004": {c: "rebaixado: a liga caiu para 12 clubes em 2005 (RSSSF: \"6 teams to be relegated and 2 promoted as league "
                 "reduced to 12 teams for 2005; Panther Club escaped relegation thanks to the withdrawal of ABL\"; abaixo da "
                 "linha de corte da tabela; a Wikipédia também o dá como rebaixado); não está na liga de 2005"
-             for c in ("Young Eleven", "Mauripur Baloch", "Baloch Quetta", "Naka Muhammadan", "Mardan FC")},
+             for c in ("Young Eleven", "Mauripur Baloch", "Baloch Quetta", "Naka Muhammadan", "Mardan FC")} | {
+        # D-319 (02/01/2027, regra comum): quem caiu em campo e ficou pela desistência de outro fica com a marca e a nota
+        "Panther Club": "rebaixado em campo (o 11º; 6 rebaixados, RSSSF: \"6 teams to be relegated\"), mas ficou na liga "
+                        "de 2005 com a vaga do Allied Bank, que desistiu (RSSSF: \"Panther Club escaped relegation thanks "
+                        "to the withdrawal of ABL\"; Wikipédia); a marca fica pela D-319"},
     "2011": {c: "rebaixado: abaixo da linha de corte da tabela da RSSSF; a Wikipédia (\"Both Pakistan Police F.C. and PEL "
                 "F.C. were relegated\", status R) e a temporada seguinte (Wohaib e ZTBL no lugar dele em 2012/13) confirmam"
              for c in ("Pakistan Police", "Pak Elektron")},
+}
+# rebaixados fora da tabela (desistiram ou tiveram os resultados anulados; a RSSSF os dá "Relegated"): a linha entra no
+# fim, sem números, com a marca e a nota (código comum (e), 02/01/2027): temporada -> {clube: nota}
+REBAIXADOS_FORA: dict = {
+    "2018/19": {
+        "Ashraf Sugar Mills": "desistiu depois de 10 jogos e teve todos os resultados anulados (fora da tabela e dos "
+                              "jogos); rebaixado (RSSSF: \"withdrew; all results annulled; record at withdrawal 10 1 0 9 "
+                              "4-23 3 ... Relegated\"); não joga a liga de 2021/22; linha sem números",
+        "PIA": "desistiu antes do começo (RSSSF: \"withdrew before start season ... Relegated\"); os jogos dele não "
+               "entram (\"n/p\"); não joga a liga de 2021/22; linha sem números"},
 }
 # nota na linha de quem não fica rebaixado embora uma fonte o dê (temporada -> {clube: nota})
 NAO_REBAIXADOS: dict = {
     "2004": {"Allied Bank": "não rebaixado: a Wikipédia o põe entre os rebaixados, mas o Allied Bank terminou no meio da "
                             "tabela e saiu da liga de 2005 por desistência (RSSSF: \"Panther Club escaped relegation thanks "
                             "to the withdrawal of ABL from the 2005 league\")",
-             "Panther Club": "não rebaixado: o 11º caía (6 rebaixados), mas ficou com a vaga do Allied Bank, que desistiu "
-                             "da liga de 2005 (RSSSF e Wikipédia)"},
+},
     "2006/07": {"Habib Bank": "não rebaixado: abaixo da linha de corte da RSSSF e rebaixado na Wikipédia (status R), mas "
                               "readmitido para 2007/08, quando a liga passou a 14 clubes (RSSSF 2007/08: \"NB: HBL and PIA "
                               "readmitted\"; Wikipédia 2007-08: \"had been granted permission to field its team\")"},
@@ -437,6 +451,10 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
                     "ajuste_pontos": ajuste, "situacao": sit,
                     "fonte": r["fonte_tabela"] + (" (com o campeão da lista em cima)" if camp else ""),
                     "observacao": obs_linha.get(x["clube"], "")})
+    for c, nota_f in REBAIXADOS_FORA.get(tp, {}).items():
+        clf.append({"posicao": len(clf) + 1, "clube": c, "jogos": None, "vitorias": None, "empates": None, "derrotas": None,
+                    "gols_pro": None, "gols_contra": None, "pontos": None, "ajuste_pontos": "", "situacao": "rebaixado",
+                    "fonte": "RSSSF (fora da tabela: desistiu)", "observacao": nota_f})
     if camp and clf and tab and tab[0]["clube"] != camp:
         r["obs"].append(f"o 1º da tabela da RSSSF é o {tab[0]['clube']}; a lista dá o título ao {camp}, que fica em cima")
     return clf, pub
@@ -540,6 +558,99 @@ def sede(of: dict) -> str:
     return f"em {m.group(1)}, de {d1}/{m1} a {d2}/{m2} (lista de campeões da RSSSF)"
 
 
+# código comum (d), 02/01/2027 (D-313): pares de grafias de uma letra que NÃO se juntam (nomes diferentes)
+GRAFIA_SEPARADA: set = {frozenset(("abdulkhalid", "abdulkhaliq")), frozenset(("adeelahmed", "aqeelahmed")),
+                        frozenset(("jamalawlaki", "jamilawlaki"))}
+
+
+def _chave_grafia(nome: str) -> str:
+    """A chave da grafia: sem acento, apóstrofo, hífen, espaço, ponto e o artigo "al-"/"el-", em minúsculas."""
+    s = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"(^|[\s\-])(al|el)[\s\-]", r"\1", s)
+    return re.sub(r"[\s'`´\-.]", "", s)
+
+
+def _uma_letra(a: str, b: str) -> bool:
+    """As chaves diferem numa letra (trocada, a mais ou a menos), com 8 letras ou mais (nome curto fica separado)."""
+    if min(len(a), len(b)) < 8 or abs(len(a) - len(b)) > 1 or frozenset((a, b)) in GRAFIA_SEPARADA:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    if len(a) > len(b):
+        a, b = b, a
+    return any(b[:i] + b[i + 1:] == a for i in range(len(b)))
+
+
+def juntar_grafias(res: list[dict]) -> None:
+    """Código comum (d) (02/01/2027; D-313): as grafias do mesmo jogador no mesmo clube viram uma só no gols.csv: a mesma
+    chave (acento, apóstrofo, hífen, "al-", espaço, maiúscula) na mesma temporada e nas temporadas seguidas da lista em
+    que ele marcou pelo clube; a letra trocada (uma letra, 8 ou mais, fora de GRAFIA_SEPARADA) só na mesma temporada. A
+    que fica é a mais usada (no clube; no empate, a ordem alfabética). Temporadas não seguidas e nomes curtos ficam
+    separados (na dúvida, separados)."""
+    pos = {r["tp"]: i for i, r in enumerate(res)}
+    uso = defaultdict(lambda: defaultdict(Counter))   # clube -> temporada -> grafia -> gols
+    for r in res:
+        for j in r["jogos"]:
+            for g in j.get("gols", []):
+                if g.get("jogador"):
+                    uso[g["clube"]][r["tp"]][g["jogador"]] += 1
+    troca_: dict = {}
+    for cl, por in uso.items():
+        no_clube = sum(por.values(), Counter())
+        # grupos: a mesma chave em temporadas seguidas; a letra trocada na mesma temporada
+        pai: dict = {}
+
+        def raiz(x):
+            while pai.get(x, x) != x:
+                x = pai[x]
+            return x
+
+        def une(a, b):
+            ra, rb = raiz(a), raiz(b)
+            if ra != rb:
+                pai[rb] = ra
+        nos = [(t, n) for t, c in por.items() for n in c]
+        for t, n in nos:
+            pai.setdefault((t, n), (t, n))
+        por_chave = defaultdict(list)
+        for t, n in nos:
+            por_chave[_chave_grafia(n)].append((t, n))
+        for k, lst in por_chave.items():
+            for (t1, n1) in lst:
+                for (t2, n2) in lst:
+                    if (t1, n1) < (t2, n2) and abs(pos[t1] - pos[t2]) <= 1:
+                        une((t1, n1), (t2, n2))
+        for t, c in por.items():
+            ns = sorted(c)
+            for i, a in enumerate(ns):
+                for b in ns[i + 1:]:
+                    if _uma_letra(_chave_grafia(a), _chave_grafia(b)):
+                        une((t, a), (t, b))
+        grupos = defaultdict(list)
+        for x in nos:
+            grupos[raiz(x)].append(x)
+        for g in grupos.values():
+            nomes = {n for _, n in g}
+            if len(nomes) < 2:
+                continue
+            fica = min(nomes, key=lambda n: (-no_clube[n], n))
+            for t, n in g:
+                if n != fica:
+                    troca_[(t, cl, n)] = fica
+    for r in res:
+        n = 0
+        for j in r["jogos"]:
+            for g in j.get("gols", []):
+                novo = troca_.get((r["tp"], g["clube"], g.get("jogador")))
+                if novo:
+                    g["jogador"] = novo
+                    n += 1
+        if n:
+            ex = sorted({f"{a} -> {b}" for (t, _, a), b in troca_.items() if t == r["tp"]})
+            r["obs"].append(f"{n} gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): "
+                            f"{'; '.join(ex)})")
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -569,6 +680,10 @@ def main() -> None:
             r["obs"].insert(0, f"{of['edicao']}ª edição, " + sede(of))
         r["obs"] += [f"correção na página da RSSSF: {motivo}" for (t, _), (_, _, motivo) in CONSERTA_TEXTO.items()
                      if t == r["tp"]]
+        if r["tp"] in ARTILHEIRO_FORA:
+            r["obs"].append("sem artilheiro (D-75: só com duas fontes que se conferem no nome e nos gols): "
+                            + ARTILHEIRO_FORA[r["tp"]])
+    juntar_grafias(res)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -602,7 +717,15 @@ def main() -> None:
                 obs.append(f"{j['mandante'] if j['pm'] > j['pv'] else j['visitante']} venceu nos pênaltis por "
                            f"{max(j['pm'], j['pv'])}-{min(j['pm'], j['pv'])}")
             esp = ""
-            if j.get("awd"):
+            if j.get("awd") and j["gm"] is None and j.get("vencedor"):
+                # vitória dada sem o placar dado (PAK1-002, 02/01/2027): "wo_m"/"wo_v" com o vencedor, como a nmi-1
+                # 2011-0001 ("awd" com os gols vazios é a derrota dos dois, no plano de coleta)
+                esp = "wo_m" if j["vencedor"] == j["mandante"] else "wo_v"
+                obs.append(f"vitória dada ao {j['vencedor']} sem placar (RSSSF: \"{j['obs_fonte']}\")")
+            elif j.get("vencedor") and j["gm"] is None:
+                # resultado sem placar ("bt"/"lt": só o vencedor; PAK1-001, código comum (a), 02/01/2027)
+                esp = "vit_m" if j["vencedor"] == j["mandante"] else "vit_v"
+            elif j.get("awd"):
                 esp = "awd"
                 if j.get("vencedor"):
                     obs.append(f"vitória dada ao {j['vencedor']} sem placar (RSSSF: \"{j['obs_fonte']}\")")

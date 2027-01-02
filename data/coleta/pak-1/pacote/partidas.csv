@@ -195,7 +195,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0034,2000,Quartas de final,,,2000-08-08,,Pakistan Navy,WAPDA,2,1,,,,,,,Wikipédia,wikipedia:2000,,
 2000-0035,2000,Quartas de final,,,2000-08-09,,Sindh,Pakistan Army,2,1,,,,,,,Wikipédia,wikipedia:2000,,
 2000-0036,2000,Quartas de final,,,2000-08-09,,Allied Bank,PIA,1,0,,,,,,,Wikipédia,wikipedia:2000,,
-2000-0037,2000,Semifinais,,,2000-08-10,,Pakistan Navy,Habib Bank,,,,,awd,,,,RSSSF,paki00,,"só na RSSSF (a Wikipédia não tem o jogo); vitória dada ao Habib Bank sem placar (RSSSF: ""abandoned at 0-0 in 53' after Navy refused to continue following a red card; awarded to HBL"")"
+2000-0037,2000,Semifinais,,,2000-08-10,,Pakistan Navy,Habib Bank,,,,,wo_v,,,,RSSSF,paki00,,"só na RSSSF (a Wikipédia não tem o jogo); vitória dada ao Habib Bank sem placar (RSSSF: ""abandoned at 0-0 in 53' after Navy refused to continue following a red card; awarded to HBL"")"
 2000-0038,2000,Semifinais,,,2000-08-11,,Allied Bank,Sindh,2,0,,,,,,,Wikipédia,wikipedia:2000,,
 2000-0039,2000,Final,,,2000-08-13,,Allied Bank,Habib Bank,1,0,,,,,,,Wikipédia,wikipedia:2000,,
 2001-0001,2001,Fase de grupos,Grupo A,,,,Allied Bank,Pakistan Railways,0,1,,,,,,,Wikipédia,wikipedia:2001,,
@@ -517,7 +517,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0238,2004,Liga,,,2004-10-11,,Allied Bank,Pakistan Army,0,3,,,,,,,RSSSF,paki04,,
 2004-0239,2004,Liga,,,2004-10-13,,WAPDA,Pakistan Army,2,2,,,,,,,RSSSF,paki04,"Talib Hussain, Khuda Bukhsh; ?, ?",
 2004-0240,2004,Liga,,,2004-10-13,,Allied Bank,PTCL,0,5,,,,,,,RSSSF,paki04,,"mando trocado: a lista da RSSSF dá PTCL 5-0 Allied Bank, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá Allied Bank 0-5 PTCL"
-2005-0001,2005,Liga,,,,,Afghan Chaman,Panther Club,,,,,,,,,RSSSF,paki05,,"placar não conhecido: vitória do Afghan Chaman (RSSSF: ""Afghan Club             bt  Panther Club"")"
+2005-0001,2005,Liga,,,,,Afghan Chaman,Panther Club,,,,,vit_m,,,,RSSSF,paki05,,"placar não conhecido: vitória do Afghan Chaman (RSSSF: ""Afghan Club             bt  Panther Club"")"
 2005-0002,2005,Liga,,,2005-07-31,,Afghan Chaman,Pakistan Public Works Department,3,0,,,,,,,RSSSF,paki05,,
 2005-0003,2005,Liga,,,2005-08-02,,Afghan Chaman,Habib Bank,3,1,,,,,,,RSSSF,paki05,,
 2005-0004,2005,Liga,,,2005-08-06,,Afghan Chaman,Pakistan Navy,0,1,,,,,,,RSSSF,paki05,,

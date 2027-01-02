@@ -120,3 +120,17 @@ ARTILHEIROS: dict = {
     "2010": [("Arif Mehmood", "WAPDA", 21, "RSSSF (paki2010: \"Topscorers\") e Wikipédia (\"Top goalscorers\")")],
     "2012/13": [("Kaleemullah", "KRL", 35, "RSSSF (paki2012: \"Topscorer\") e Wikipédia (\"Top scorers\")")],
 }
+# artilheiro de uma fonte só, fora (D-75, código comum (c) de 02/01/2027): a nota vai na observação da edição, com as
+# fontes: temporada -> texto
+ARTILHEIRO_FORA: dict = {
+    "1997-1": "a RSSSF dá \"Topscorer: Zahid Niaz (PIA) 7\" (paki97); a Wikipédia não tem o artigo da edição",
+    "2001": "a Wikipédia dá Allah Nawaz (KRL) e Gohar Zaman (Allied Bank), 6 cada; a RSSSF não tem a lista, e os autores "
+            "dela (31 dos 37 jogos) dão 2 ao Gohar Zaman",
+    "2004": "a Wikipédia dá Arif Mehmood (WAPDA), 20 gols; a RSSSF só dá \"Eventual topscorer: Arif Mehmood (WAPDA)\", "
+            "sem o número (a lista dela é do começo de setembro: \"Topscorers (early Sep)\", Imran Hussain 20)",
+    "2006/07": "só a Wikipédia (Arif Mehmood, WAPDA, 14 gols); a RSSSF não tem a lista",
+    "2011": "só a Wikipédia (Jadeed Khan, Afghan Chaman, 22 gols); a RSSSF só tem a tabela final",
+    "2013/14": "só a Wikipédia (Muhammad Bin Younus, Karachi Port Trust, 27 gols); a RSSSF não tem a lista",
+    "2014/15": "só a Wikipédia (Muhammad Rasool, 22 gols); a RSSSF não tem a lista",
+    "2018/19": "só a Wikipédia (Ansar Abbas, 15 gols, com a tabela \"updated 13 January 2019\"); a RSSSF não tem a lista",
+}

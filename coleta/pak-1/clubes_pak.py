@@ -13,6 +13,11 @@ PTCL). Os nomes que já existem no banco ou em outros pacotes levam "Pakistan" n
 "Police" e "Railways" existem em Gana, na Tailândia, na Nova Zelândia e em outros países). As seleções de divisão levam
 "Division" (Quetta Division, Peshawar Division...), como nos artigos da Wikipédia; a de Karachi fica "Karachi" (o artigo
 "Karachi football team"). Nenhum nome se repete no banco nem nos outros pacotes (conferido em 23/12/2026).
+Karachi (o time do Federal Capital Territory, até 1960) e Karachi Division (desde 1961) são um clube só, "Karachi" (D-317,
+02/01/2027, PAK1-D1/PAK1-004: a separação vem de uma fonte só, a Wikipédia en, com os artigos "Karachi football team",
+"effectively dissolved" em 1961, e "Karachi Division football team", "founded 1961"; a RSSSF chama os dois de "Karachi";
+a mesma cidade, a mesma associação de base e os mesmos jogadores, como Turab Ali, Ismail Roshu e Mirdad, nos Karachi
+Whites de 1960 e no Karachi Division de 1964/65: D-29 a, troca de nome).
 
 Identidade (regra D-29 a: troca de nome na mesma cidade é o mesmo clube; a compra ou a transferência da vaga e a
 refundação geram outro clube; a fusão só continua um clube quando o novo fica com a história dele). Do agente, pelas

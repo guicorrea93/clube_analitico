@@ -491,17 +491,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0037,FATA,Samee,,,normal,RSSSF
 2003-0037,KRL,Qadeer Ahmed,,,normal,RSSSF
 2003-0037,KRL,Allah Nawaz (golden goal),,,normal,RSSSF
-2003-0038,WAPDA,Khuda Bukhsh,5,,normal,Wikipédia
+2003-0038,WAPDA,Khuda Bakhsh,5,,normal,Wikipédia
 2003-0039,Habib Bank,Abdul Waheed,,,normal,Wikipédia
 2003-0039,Pakistan Navy,Iqbal,,,normal,Wikipédia
 2003-0040,Pakistan Army,Imran Hussain,,,normal,Wikipédia
-2003-0041,WAPDA,Khuda Bukhsh,20,,normal,Wikipédia
+2003-0041,WAPDA,Khuda Bakhsh,20,,normal,Wikipédia
 2003-0041,WAPDA,Arif Mehmood,54,,normal,Wikipédia
 2003-0041,WAPDA,Muhammad Niaz,73,,normal,Wikipédia
 2003-0041,WAPDA,Muhammad Fakhar,85,,normal,Wikipédia
 2003-0041,Habib Bank,Muhammad Zahir,78,,normal,Wikipédia
-2004-0067,WAPDA,Khuda Bukhsh,35,,normal,RSSSF
-2004-0067,WAPDA,Khuda Bukhsh,70,,normal,RSSSF
+2004-0067,WAPDA,Khuda Bakhsh,35,,normal,RSSSF
+2004-0067,WAPDA,Khuda Bakhsh,70,,normal,RSSSF
 2004-0068,Karachi Port Trust,Akhtar,61,,penalti,RSSSF
 2004-0068,Karachi Port Trust,Lal Bukhsh,72,,normal,RSSSF
 2004-0068,Habib Bank,Muhammad Ayub,23,,normal,RSSSF
@@ -517,7 +517,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0073,Allied Bank,Asadullah,53,,normal,RSSSF
 2004-0073,Allied Bank,Asadullah,59,,normal,RSSSF
 2004-0073,Wohaib,Muhammad Ilyas,89,,normal,RSSSF
-2004-0075,WAPDA,Khuda Bukhsh,,,normal,RSSSF
+2004-0075,WAPDA,Khuda Bakhsh,,,normal,RSSSF
 2004-0075,Panther Club,Muhammad Usman,,,normal,RSSSF
 2004-0076,Young Eleven,Muhammad Iqbal,,,normal,RSSSF
 2004-0076,Pakistan Navy,Afzal,,,normal,RSSSF
@@ -528,14 +528,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0077,PTCL,Sibghat Ullah,70,,normal,RSSSF
 2004-0077,PTCL,Akber,72,,normal,RSSSF
 2004-0078,Wohaib,Mahzar Hussain,20,,normal,RSSSF
-2004-0079,WAPDA,Khuda Bukhsh,,,normal,RSSSF
-2004-0079,WAPDA,Khuda Bukhsh,,,normal,RSSSF
+2004-0079,WAPDA,Khuda Bakhsh,,,normal,RSSSF
+2004-0079,WAPDA,Khuda Bakhsh,,,normal,RSSSF
 2004-0079,WAPDA,Zulfiqar Ali Shah,,,normal,RSSSF
-2004-0079,WAPDA,Arif Mahmood,,,normal,RSSSF
+2004-0079,WAPDA,Arif Mehmood,,,normal,RSSSF
 2004-0082,Wohaib,Muhammad Imtiaz,58,,normal,RSSSF
 2004-0086,Habib Bank,Muhammad Ayub,48,,normal,RSSSF
 2004-0086,Habib Bank,Muhammad Ayub,78,,normal,RSSSF
-2004-0093,WAPDA,Khuda Buksh,,,normal,RSSSF
+2004-0093,WAPDA,Khuda Bakhsh,,,normal,RSSSF
 2004-0093,WAPDA,Arif,,,normal,RSSSF
 2004-0093,WAPDA,Niaz,,,normal,RSSSF
 2004-0093,WAPDA,Zulfiqar Shah,,,normal,RSSSF
@@ -601,7 +601,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0125,Habib Bank,Pervez Ahmed,76,,normal,RSSSF
 2004-0126,PTCL,Nauman Khan,,,normal,RSSSF
 2004-0126,PTCL,Yasir Sabir,,,normal,RSSSF
-2004-0127,Allied Bank,Aamir Khan,32,,penalti,RSSSF
+2004-0127,Allied Bank,Amir Khan,32,,penalti,RSSSF
 2004-0128,Karachi Port Trust,Shakir Taj,26,,normal,RSSSF
 2004-0129,KRL,Qadeer,,,normal,RSSSF
 2004-0129,KRL,Qadeer,,,normal,RSSSF
@@ -750,9 +750,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0184,Mauripur Baloch,Farhan Ahmed,62,,normal,RSSSF
 2004-0184,KRL,Hayatullah,28,,penalti,RSSSF
 2004-0184,KRL,Sajjad Hussain,59,,normal,RSSSF
-2004-0186,Karachi Port Trust,Lal Buksh,50,,normal,RSSSF
+2004-0186,Karachi Port Trust,Lal Bukhsh,50,,normal,RSSSF
 2004-0186,Pakistan Navy,Muhammad Saleem Junior,9,,normal,RSSSF
-2004-0188,WAPDA,Khuda Buksh,63,,normal,RSSSF
+2004-0188,WAPDA,Khuda Bakhsh,63,,normal,RSSSF
 2004-0189,Mauripur Baloch,Ahmed Qasim,16,,normal,RSSSF
 2004-0189,Pakistan Army,Muhammad Zahid,1,,normal,RSSSF
 2004-0189,Pakistan Army,Imran Hussain,9,,penalti,RSSSF
@@ -766,7 +766,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0194,Karachi Port Trust,Ghulam Farooq,13,,normal,RSSSF
 2004-0194,WAPDA,Jamshed Anwer,59,,normal,RSSSF
 2004-0194,WAPDA,Zulfiqar Ali Shah,82,,normal,RSSSF
-2004-0194,WAPDA,Khuda Buksh,90,,normal,RSSSF
+2004-0194,WAPDA,Khuda Bakhsh,90,,normal,RSSSF
 2004-0195,Naka Muhammadan,Muhammad Asif,37,,normal,RSSSF
 2004-0195,Afghan Chaman,Inayetullah,14,,normal,RSSSF
 2004-0195,Afghan Chaman,Inayetullah,55,,normal,RSSSF
@@ -795,9 +795,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0202,PTCL,Shahid Ahmed,80,,normal,RSSSF
 2004-0202,PTCL,Essa Khan,90,,normal,RSSSF
 2004-0203,WAPDA,Altaf Hussain,26,,normal,RSSSF
-2004-0203,WAPDA,Arif Mahmood,73,,normal,RSSSF
-2004-0203,WAPDA,Arif Mahmood,75,,normal,RSSSF
-2004-0203,WAPDA,Arif Mahmood,77,,normal,RSSSF
+2004-0203,WAPDA,Arif Mehmood,73,,normal,RSSSF
+2004-0203,WAPDA,Arif Mehmood,75,,normal,RSSSF
+2004-0203,WAPDA,Arif Mehmood,77,,normal,RSSSF
 2004-0203,WAPDA,Zulfiqar Ali Shah,90,,normal,RSSSF
 2004-0205,Karachi Port Trust,Fareed Majeed,27,,normal,RSSSF
 2004-0205,Baloch Quetta,Muhammad Naeem,32,,normal,RSSSF
@@ -818,12 +818,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0219,WAPDA,Zulfiqar Shah,26,,normal,RSSSF
 2004-0219,WAPDA,Zulfiqar Shah,85,,normal,RSSSF
 2004-0219,WAPDA,Zulfiqar Shah,88,,normal,RSSSF
-2004-0219,WAPDA,Arif Mahmood,36,,normal,RSSSF
+2004-0219,WAPDA,Arif Mehmood,36,,normal,RSSSF
 2004-0219,WAPDA,Muhammad Nisar,56,,normal,RSSSF
 2004-0219,WAPDA,Khuda Bakhsh,61,,normal,RSSSF
-2004-0222,WAPDA,Khuda Bakpsh,,,normal,RSSSF
-2004-0222,WAPDA,Khuda Bakpsh,,,normal,RSSSF
-2004-0222,WAPDA,Khuda Bakpsh,,,normal,RSSSF
+2004-0222,WAPDA,Khuda Bakhsh,,,normal,RSSSF
+2004-0222,WAPDA,Khuda Bakhsh,,,normal,RSSSF
+2004-0222,WAPDA,Khuda Bakhsh,,,normal,RSSSF
 2004-0222,WAPDA,Arif,,,normal,RSSSF
 2004-0222,WAPDA,Arif,,,normal,RSSSF
 2004-0222,WAPDA,Arif,,,normal,RSSSF
@@ -907,14 +907,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0023,Panther Club,Muhammad Amin,89,,normal,RSSSF
 2005-0023,Panther Club,Qurban Ali,47,,normal,RSSSF
 2005-0024,Pakistan Public Works Department,Ramzan,12,,penalti,RSSSF
-2005-0024,WAPDA,Arif Mahmood,10,,normal,RSSSF
+2005-0024,WAPDA,Arif Mehmood,10,,normal,RSSSF
 2005-0024,WAPDA,Niaz Ahmed,45,,normal,RSSSF
 2005-0025,Afghan Chaman,Wali Muhammad,64,,normal,RSSSF
 2005-0025,Afghan Chaman,Muhammad Essa,82,,normal,RSSSF
 2005-0025,Wohaib,Imran,78,,normal,RSSSF
 2005-0026,Habib Bank,Muhammad Ali,90,,normal,RSSSF
 2005-0026,PTCL,Abdul Khaliq,71,,normal,RSSSF
-2005-0026,PTCL,Muhammad Ijaz,80,,normal,RSSSF
+2005-0026,PTCL,Muhammad Ejaz,80,,normal,RSSSF
 2005-0026,PTCL,Aqeel Ahmed,84,,normal,RSSSF
 2005-0028,Pakistan Public Works Department,Abdul Karim,66,,normal,RSSSF
 2005-0028,KRL,A.Qadeer,13,,normal,RSSSF
@@ -931,14 +931,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0036,Karachi Port Trust,Abdul Khaliq,85,,normal,RSSSF
 2005-0037,Pakistan Public Works Department,Farooq,84,,normal,RSSSF
 2005-0037,PTCL,Adeel Ahmed,29,,normal,RSSSF
-2005-0037,PTCL,Mohammad Ijaz,51,,normal,RSSSF
+2005-0037,PTCL,Muhammad Ejaz,51,,normal,RSSSF
 2005-0038,Habib Bank,Nazeer Ahmed,57,,normal,RSSSF
 2005-0038,Habib Bank,Shahid Ismail,77,,normal,RSSSF
 2005-0038,WAPDA,Zulfiqar Ali Shah,37,,normal,RSSSF
-2005-0038,WAPDA,Khuda Buksh,71,,normal,RSSSF
+2005-0038,WAPDA,Khuda Bakhsh,71,,normal,RSSSF
 2005-0039,KRL,Qadeer,46,,normal,RSSSF
 2005-0039,KRL,Mudassar,62,,normal,RSSSF
-2005-0040,Afghan Chaman,Mohammad Essa,52,,penalti,RSSSF
+2005-0040,Afghan Chaman,Muhammad Essa,52,,penalti,RSSSF
 2005-0041,Pakistan Army,Imran Hussain,7,,normal,RSSSF
 2005-0041,Pakistan Army,Abid Gul,12,,normal,RSSSF
 2005-0042,National Bank of Pakistan,Muhammad Ashraf,64,,normal,RSSSF
@@ -952,10 +952,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0046,WAPDA,Zulfiqar,16,,normal,RSSSF
 2005-0046,WAPDA,Muhammad Niaz,70,,normal,RSSSF
 2005-0046,Wohaib,Fahad,79,,normal,RSSSF
-2005-0047,Habib Bank,Abdul Qayyam,90,3,penalti,RSSSF
+2005-0047,Habib Bank,Abdul Qayyum,90,3,penalti,RSSSF
 2005-0047,National Bank of Pakistan,Sattar Mansoori,8,,normal,RSSSF
 2005-0047,National Bank of Pakistan,Farooq Shah,12,,normal,RSSSF
-2005-0047,National Bank of Pakistan,Mohammad Ashraf,38,,normal,RSSSF
+2005-0047,National Bank of Pakistan,Muhammad Ashraf,38,,normal,RSSSF
 2005-0047,National Bank of Pakistan,Akhtar Rasool,53,,normal,RSSSF
 2005-0047,National Bank of Pakistan,Akhtar Rasool,90,,normal,RSSSF
 2005-0049,WAPDA,Zulfiqar Ali Shah,16,,normal,RSSSF
@@ -966,15 +966,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0050,Karachi Port Trust,Akhtar,61,,penalti,RSSSF
 2005-0050,Karachi Port Trust,Akhtar,69,,penalti,RSSSF
 2005-0051,KRL,Usman,20,,normal,RSSSF
-2005-0054,PTCL,Basjir Ahmed,55,,normal,RSSSF
+2005-0054,PTCL,Bashir Ahmed,55,,normal,RSSSF
 2005-0055,National Bank of Pakistan,Jameel Ahmed,17,,normal,RSSSF
 2005-0055,National Bank of Pakistan,Sattar Mansuri,60,,normal,RSSSF
-2005-0055,Pakistan Public Works Department,Mohammad Jan,68,,normal,RSSSF
+2005-0055,Pakistan Public Works Department,Muhammad Jan,68,,normal,RSSSF
 2005-0056,Karachi Port Trust,Akhtar,52,,penalti,RSSSF
 2005-0056,Karachi Port Trust,Abdul Rauf,73,,normal,RSSSF
 2005-0056,Habib Bank,Abdul Salam,47,,normal,RSSSF
 2005-0056,Habib Bank,Nazeer,49,,normal,RSSSF
-2005-0057,WAPDA,Khuda Bukhsh,87,,normal,RSSSF
+2005-0057,WAPDA,Khuda Bakhsh,87,,normal,RSSSF
 2005-0058,Pakistan Public Works Department,Ramzan,88,,penalti,RSSSF
 2005-0058,National Bank of Pakistan,Farooq Shah,4,,normal,RSSSF
 2005-0058,National Bank of Pakistan,Mehmood Ahmed,20,,normal,RSSSF
@@ -984,8 +984,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0059,Pakistan Navy,Yasir Iqbal,58,,normal,RSSSF
 2005-0060,Habib Bank,Amjad Yousuof,25,,normal,RSSSF
 2005-0060,Habib Bank,Gul Mohammad,30,,normal,RSSSF
-2005-0060,Karachi Port Trust,Mohammad Amin,73,,normal,RSSSF
-2005-0062,PTCL,Muhammad Ijaz,90,,normal,RSSSF
+2005-0060,Karachi Port Trust,Muhammad Amin,73,,normal,RSSSF
+2005-0062,PTCL,Muhammad Ejaz,90,,normal,RSSSF
 2005-0062,Pakistan Army,Adnan Bari,33,,normal,RSSSF
 2005-0062,Pakistan Army,Adnan Bari,35,,normal,RSSSF
 2005-0062,Pakistan Army,Adnan Bari,53,,normal,RSSSF
@@ -1115,7 +1115,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0126,WAPDA,Imran Niazi,31,,normal,RSSSF
 2005-0126,WAPDA,Arif Mehmood,51,,normal,RSSSF
 2005-0126,WAPDA,Zahid,88,,normal,RSSSF
-2005-0126,Panther Club,Qurvan Ali,11,,normal,RSSSF
+2005-0126,Panther Club,Qurban Ali,11,,normal,RSSSF
 2005-0127,Panther Club,Asif Nawaz,40,,normal,RSSSF
 2005-0128,Pakistan Army,Mubassar,54,,normal,RSSSF
 2005-0128,Pakistan Army,Jaffar Hussain,70,,normal,RSSSF
@@ -1129,7 +1129,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0132,PTCL,Muhammad Ejaz,14,,normal,RSSSF
 2005-0132,PTCL,Muhammad Ejaz,36,,normal,RSSSF
 200607-0001,Wohaib,Nabeel,70,,normal,RSSSF
-200607-0001,Afghan Chaman,Sitraj Uddin,,,normal,RSSSF
+200607-0001,Afghan Chaman,Siraj Uddin,,,normal,RSSSF
 200607-0002,KRL,Muhammad Essa,90,,normal,RSSSF
 200607-0003,Pakistan Railways,Asif Hameed,,,normal,RSSSF
 200607-0003,National Bank of Pakistan,Farooq Shah,,,normal,RSSSF
@@ -1301,7 +1301,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0005,WAPDA,Khuda Bakhsh,72,,normal,RSSSF
 200708-0005,WAPDA,Khuda Bakhsh,80,,normal,RSSSF
 200708-0006,Pakistan Navy,Basharat Ali,44,,normal,RSSSF
-200708-0006,Pakistan Navy,Nomi Martin Gil,87,,normal,RSSSF
+200708-0006,Pakistan Navy,Nomi Martin Gill,87,,normal,RSSSF
 200708-0006,Pakistan Railways,Asif Ahmed,35,,normal,RSSSF
 200708-0006,Pakistan Railways,Zaheer Abbas,64,,normal,RSSSF
 200708-0007,Habib Bank,Zakir Lashari,22,,normal,RSSSF
@@ -1312,7 +1312,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0010,Karachi Port Trust,Abdul Rehman,90,,normal,RSSSF
 200708-0010,Afghan Chaman,Haji Muhammad,43,,normal,RSSSF
 200708-0011,Pakistan Television,Asmat Ullah,45,,normal,RSSSF
-200708-0011,Pakistan Television,Naimatullah,90,1,normal,RSSSF
+200708-0011,Pakistan Television,Naimat Ullah,90,1,normal,RSSSF
 200708-0011,Pakistan Railways,Kalim Ullah,75,,normal,RSSSF
 200708-0012,Pakistan Navy,Asif Mehmood,15,,normal,RSSSF
 200708-0012,Pakistan Navy,Asif Mehmood,41,,normal,RSSSF
@@ -1322,7 +1322,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0013,National Bank of Pakistan,Atiq Ullah,9,,normal,RSSSF
 200708-0013,National Bank of Pakistan,Abdul Aziz,50,,normal,RSSSF
 200708-0013,K-Electric,Zahid,56,,normal,RSSSF
-200708-0014,PIA,Nasrullah Khan,71,,normal,RSSSF
+200708-0014,PIA,Nasr Ullah Khan,71,,normal,RSSSF
 200708-0014,Afghan Chaman,Ahmed Shah,65,,normal,RSSSF
 200708-0015,Pakistan Army,Imran Hussain,71,,normal,RSSSF
 200708-0015,Pakistan Army,Michael Masih,83,,normal,RSSSF
@@ -1337,7 +1337,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0018,Pakistan Navy,Sajjad,80,,normal,RSSSF
 200708-0019,K-Electric,Moosa,51,,normal,RSSSF
 200708-0019,K-Electric,Abdul Ghafoor,71,,normal,RSSSF
-200708-0019,Afghan Chaman,Jaded Khan,19,,normal,RSSSF
+200708-0019,Afghan Chaman,Jadeed Khan,19,,normal,RSSSF
 200708-0020,Karachi Port Trust,Abdul Rehman,45,,normal,RSSSF
 200708-0022,KRL,Adeel Ahmed,5,,normal,RSSSF
 200708-0025,Pakistan Navy,Asif Mehmood,49,,normal,RSSSF
@@ -1389,7 +1389,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0047,PIA,Shakir Lashari,80,,normal,RSSSF
 200708-0048,KRL,Muhammad Qasim,23,,normal,RSSSF
 200708-0048,KRL,Muhammad Essa,35,,normal,RSSSF
-200708-0048,KRL,Qader Ahmed,67,,normal,RSSSF
+200708-0048,KRL,Qadeer Ahmed,67,,normal,RSSSF
 200708-0048,Pakistan Army,Abid Ali,82,,normal,RSSSF
 200708-0048,Pakistan Army,Imran Hussain,90,,normal,RSSSF
 200708-0049,Pakistan Navy,Ramzan,27,,penalti,RSSSF
@@ -1558,7 +1558,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0117,KRL,Muhammad Rasool,80,,normal,RSSSF
 200708-0118,National Bank of Pakistan,Abbas Ali,15,,normal,RSSSF
 200708-0119,Pakistan Television,Ishaq,81,,normal,RSSSF
-200708-0119,Pakistan Television,Sana ullah,88,,normal,RSSSF
+200708-0119,Pakistan Television,Sana Ullah,88,,normal,RSSSF
 200708-0119,K-Electric,Akber Ali,36,,penalti,RSSSF
 200708-0121,Pakistan Railways,Zaheer Abbas,13,,normal,RSSSF
 200708-0121,Pakistan Railways,Kalim Ullah,58,,normal,RSSSF
@@ -1617,20 +1617,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0142,Wohaib,Faisal Amir Khan,8,,normal,RSSSF
 200708-0142,Wohaib,Faisal Amir Khan,30,,penalti,RSSSF
 200708-0143,Pakistan Navy,Muhammad Shahzad,20,,penalti,RSSSF
-200708-0143,Pakistan Navy,Sajjad Ahmad,62,,normal,RSSSF
+200708-0143,Pakistan Navy,Sajjad Ahmed,62,,normal,RSSSF
 200708-0143,Afghan Chaman,Jadeed Khan Pathan,26,,normal,RSSSF
 200708-0143,Afghan Chaman,Mehmood Khan,60,,normal,RSSSF
 200708-0144,PMC Athletico,Muhammad Afzal,30,,normal,RSSSF
 200708-0144,PIA,Nazir Ahmad,40,,normal,RSSSF
 200708-0148,Pakistan Railways,Muhammad Ajmal,15,,normal,RSSSF
 200708-0148,Pakistan Railways,Zaheer Abbas,35,,normal,RSSSF
-200708-0149,PIA,Nasr ullah Khan,62,,normal,RSSSF
+200708-0149,PIA,Nasr Ullah Khan,62,,normal,RSSSF
 200708-0149,PIA,Liaquat Ali,68,,normal,RSSSF
 200708-0151,Habib Bank,Ishtiaq Ahmed,12,,normal,RSSSF
 200708-0152,Karachi Port Trust,Muhammad Saleem,53,,contra,RSSSF
 200708-0153,Wohaib,Faisal Amir Khan,43,,normal,RSSSF
 200708-0153,National Bank of Pakistan,Abdul Aziz,85,,normal,RSSSF
-200708-0154,PMC Athletico,Haroon Yousuf,28,,normal,RSSSF
+200708-0154,PMC Athletico,Haroon Yousof,28,,normal,RSSSF
 200708-0154,PMC Athletico,Tanveer,86,,normal,RSSSF
 200708-0154,National Bank of Pakistan,Mehmood Khan,4,,normal,RSSSF
 200708-0154,National Bank of Pakistan,Abbas Ali,14,,normal,RSSSF
@@ -1647,7 +1647,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0157,PIA,Adeem Shahzad,13,,normal,RSSSF
 200708-0158,Karachi Port Trust,Muhammad Ismail,21,,normal,RSSSF
 200708-0158,Karachi Port Trust,Muhammad Zahid,80,,normal,RSSSF
-200708-0158,Karachi Port Trust,Naseer Ahmad,90,,normal,RSSSF
+200708-0158,Karachi Port Trust,Naseer Ahmed,90,,normal,RSSSF
 200708-0159,WAPDA,Dilshad Ali,33,,normal,RSSSF
 200708-0159,PIA,Imran Hashmi,71,,normal,RSSSF
 200708-0160,Pakistan Railways,Zaheer Abbas,48,,normal,RSSSF
@@ -1657,7 +1657,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0163,Pakistan Television,Naimat Ullah,10,,normal,RSSSF
 200708-0163,Pakistan Television,Muhammad Gulfam,38,,normal,RSSSF
 200708-0166,Afghan Chaman,Jadeed Khan,29,,normal,RSSSF
-200708-0166,Afghan Chaman,Mahmood Khan,37,,normal,RSSSF
+200708-0166,Afghan Chaman,Mehmood Khan,37,,normal,RSSSF
 200708-0167,WAPDA,Yasir Iqbal,53,,normal,RSSSF
 200708-0167,WAPDA,Zulfiqar Ali Shah,72,,normal,RSSSF
 200708-0167,Pakistan Navy,Muhammad Ramzan,86,,normal,RSSSF
@@ -1672,7 +1672,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0171,Habib Bank,Wali Khan,42,,normal,RSSSF
 200708-0172,Pakistan Army,Imran Hussain,2,,normal,RSSSF
 200708-0172,Pakistan Army,Imran Hussain,41,,normal,RSSSF
-200708-0172,Pakistan Army,Michael Nasih,21,,normal,RSSSF
+200708-0172,Pakistan Army,Michael Masih,21,,normal,RSSSF
 200708-0173,PMC Athletico,Muneer Ahmed,16,,normal,RSSSF
 200708-0173,PMC Athletico,Muhammad Afzal,80,,normal,RSSSF
 200708-0173,Pakistan Television,Muhammad Ishaq,51,,normal,RSSSF
@@ -1692,8 +1692,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0181,WAPDA,Arif Mehmood,80,,normal,RSSSF
 200708-0181,Pakistan Army,Michael Gill,88,,normal,RSSSF
 200708-0182,Karachi Port Trust,Muhammad Zahid,87,,normal,RSSSF
-2008-0001,Afghan Chaman,Haji Ahmad Shah,81,,normal,RSSSF
-2008-0001,PMC Athletico,Muneer Ahmad,44,,normal,RSSSF
+2008-0001,Afghan Chaman,Haji Ahmed Shah,81,,normal,RSSSF
+2008-0001,PMC Athletico,Muneer Ahmed,44,,normal,RSSSF
 2008-0001,PMC Athletico,Ghulam Abbas,49,,normal,RSSSF
 2008-0002,Karachi Port Trust,Abdul Rehman,32,,normal,RSSSF
 2008-0003,National Bank of Pakistan,Abbas Ali,36,,normal,RSSSF
@@ -1702,27 +1702,27 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0004,Habib Bank,Khayal Muhammad,9,,normal,RSSSF
 2008-0004,Habib Bank,Abdul Waheed,78,,normal,RSSSF
 2008-0004,Pakistan Steel,Muhammad Akram,1,,normal,RSSSF
-2008-0005,Afghan Chaman,Mahmood Khan,11,,normal,RSSSF
-2008-0006,PMC Athletico,Tanveer-ul Hassnain,55,,normal,RSSSF
+2008-0005,Afghan Chaman,Mehmood Khan,11,,normal,RSSSF
+2008-0006,PMC Athletico,Tanveerul Hassnain,55,,normal,RSSSF
 2008-0008,Pakistan Steel,Muhammad Akmal,90,,normal,RSSSF
 2008-0008,Karachi Port Trust,Zahid Ahmed,5,,normal,RSSSF
 2008-0008,Karachi Port Trust,Zahid Ahmed,65,,normal,RSSSF
 2008-0008,Karachi Port Trust,Naseer Ahmed,39,,normal,RSSSF
 2008-0008,Karachi Port Trust,Abdul Rehman,48,,normal,RSSSF
-2008-0009,Afghan Chaman,Hayat ullah,90,,normal,RSSSF
+2008-0009,Afghan Chaman,Hayat Ullah,90,,normal,RSSSF
 2008-0009,WAPDA,Arif Mehmood,38,,normal,RSSSF
 2008-0010,National Bank of Pakistan,Farooq Shah,20,,normal,RSSSF
 2008-0010,National Bank of Pakistan,Muhammad Ashfaq,30,,normal,RSSSF
 2008-0010,National Bank of Pakistan,Muhammad Ashfaq,44,,normal,RSSSF
-2008-0010,PMC Athletico,Tanveer-ul Hassnain,61,,normal,RSSSF
-2008-0011,Habib Bank,Khayyal Muhammad,16,,normal,RSSSF
+2008-0010,PMC Athletico,Tanveerul Hassnain,61,,normal,RSSSF
+2008-0011,Habib Bank,Khayal Muhammad,16,,normal,RSSSF
 2008-0011,Pak Elektron,Muneer Ahmed,42,,normal,RSSSF
 2008-0012,PIA,Nasrullah,,,normal,RSSSF
 2008-0012,PIA,Nazeer Ahmad,54,,normal,RSSSF
 2008-0012,PIA,Zeeshan Ali,64,,normal,RSSSF
 2008-0012,PIA,Zeeshan Ali,66,,normal,RSSSF
-2008-0012,Pakistan Steel,Mohammad Akmal,3,,normal,RSSSF
-2008-0012,Pakistan Steel,Mohammad Bakhsh,,,normal,RSSSF
+2008-0012,Pakistan Steel,Muhammad Akmal,3,,normal,RSSSF
+2008-0012,Pakistan Steel,Muhammad Bakhsh,,,normal,RSSSF
 2008-0013,K-Electric,Aurangzeb,13,,normal,RSSSF
 2008-0013,K-Electric,Lal Muhammad,36,,normal,RSSSF
 2008-0013,K-Electric,Sohail Nawaz,59,,normal,RSSSF
@@ -1750,7 +1750,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0026,Pakistan Army,Imran Hussain,48,,normal,RSSSF
 2008-0027,K-Electric,Javed Hamza,18,,normal,RSSSF
 2008-0027,K-Electric,Lal Muhammad,90,,normal,RSSSF
-2008-0027,PMC Athletico,Haroon Yusuf,63,,normal,RSSSF
+2008-0027,PMC Athletico,Haroon Yousof,63,,normal,RSSSF
 2008-0028,WAPDA,Arif Mehmood,29,,normal,RSSSF
 2008-0028,WAPDA,Arif Mehmood,42,,normal,RSSSF
 2008-0028,WAPDA,Arif Mehmood,75,,normal,RSSSF
@@ -1765,7 +1765,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0031,PIA,Shakir Lashari,82,,normal,RSSSF
 2008-0032,Pakistan Steel,Fazal Hussain,53,,normal,RSSSF
 2008-0032,Pakistan Steel,Muhammad Akram,80,,normal,RSSSF
-2008-0032,Pakistan Television,Muhammad Shazad,83,,normal,RSSSF
+2008-0032,Pakistan Television,Muhammad Shahzad,83,,normal,RSSSF
 2008-0033,K-Electric,Abdul Ghafoor,41,,normal,RSSSF
 2008-0033,Pakistan Army,Shakil Yousof,9,,normal,RSSSF
 2008-0033,Pakistan Army,Shakil Yousof,45,,normal,RSSSF
@@ -1791,7 +1791,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0041,Karachi Port Trust,Shahid Salim,9,,normal,RSSSF
 2008-0041,WAPDA,Dilshad Ali,18,,normal,RSSSF
 2008-0042,Habib Bank,Zakir Lashari,58,,normal,RSSSF
-2008-0042,Habib Bank,Muhammasd Ishtiaq,66,,normal,RSSSF
+2008-0042,Habib Bank,Muhammad Ishtiaq,66,,normal,RSSSF
 2008-0043,PIA,Shakir Lashari,21,,normal,RSSSF
 2008-0043,PIA,Shakir Lashari,36,,normal,RSSSF
 2008-0043,PIA,Shakir Lashari,75,,normal,RSSSF
@@ -1801,7 +1801,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0045,KRL,Muhammad Essa,62,,normal,RSSSF
 2008-0046,Pakistan Steel,Muhammad Akmal,35,,normal,RSSSF
 2008-0046,WAPDA,Khuda Bakhsh,83,,normal,RSSSF
-2008-0047,PMC Athletico,Muzammal Hussain,59,,normal,RSSSF
+2008-0047,PMC Athletico,Muzammil Hussain,59,,normal,RSSSF
 2008-0047,Pak Elektron,Asmat Ullah Khan,24,,normal,RSSSF
 2008-0047,Pak Elektron,Rizwan Asif,34,,normal,RSSSF
 2008-0050,KRL,Muhammad Rasool,11,,normal,RSSSF
@@ -1817,7 +1817,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0053,Pakistan Television,Muhammad Jamil,90,,normal,RSSSF
 2008-0054,PIA,Haji Muhammad,50,,normal,RSSSF
 2008-0054,Pakistan Army,Imran Hussain,23,,normal,RSSSF
-2008-0055,Pak Elektron,Asmat ullah,29,,normal,RSSSF
+2008-0055,Pak Elektron,Asmat Ullah,29,,normal,RSSSF
 2008-0056,Pakistan Steel,Muhammad Akmal,37,,penalti,RSSSF
 2008-0058,K-Electric,Aurangzeb Shahmir,7,,normal,RSSSF
 2008-0058,K-Electric,Lal Muhammad,12,,normal,RSSSF
@@ -1836,7 +1836,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0063,Pakistan Navy,Muhammad Basharat,45,,normal,RSSSF
 2008-0064,K-Electric,Aurangzeb Shahmir,58,,normal,RSSSF
 2008-0065,Karachi Port Trust,Abdul Rehman,88,,normal,RSSSF
-2008-0066,Afghan Chaman,Hayatuallah,45,,normal,RSSSF
+2008-0066,Afghan Chaman,Hayat Ullah,45,,normal,RSSSF
 2008-0066,Afghan Chaman,Jadid Khan Pathan,90,,normal,RSSSF
 2008-0067,Pak Elektron,Asmat Ullah,7,,normal,RSSSF
 2008-0067,Pak Elektron,Asmat Ullah,12,,normal,RSSSF
@@ -1867,8 +1867,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0077,WAPDA,Abbas Ali,55,,normal,RSSSF
 2008-0077,WAPDA,Imran Niazi,63,,normal,RSSSF
 2008-0078,Pakistan Navy,Nomi Martin Gill,90,,penalti,RSSSF
-2008-0079,PMC Athletico,Haroon Yousuf,90,,normal,RSSSF
-2008-0079,KRL,Mohammad Essa,54,,normal,RSSSF
+2008-0079,PMC Athletico,Haroon Yousof,90,,normal,RSSSF
+2008-0079,KRL,Muhammad Essa,54,,normal,RSSSF
 2008-0081,Karachi Port Trust,Naseer Ahmed,62,,normal,RSSSF
 2008-0081,Karachi Port Trust,Zafar Majeed,86,,normal,RSSSF
 2008-0081,K-Electric,Sohail Nawaz,33,,normal,RSSSF
@@ -1879,7 +1879,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0082,National Bank of Pakistan,Muhammad Ashraf,45,,normal,RSSSF
 2008-0082,National Bank of Pakistan,Abdul Aziz,,,penalti,RSSSF
 2008-0082,PIA,Waseem,2,,normal,RSSSF
-2008-0082,PIA,Shakir Laskari,18,,normal,RSSSF
+2008-0082,PIA,Shakir Lashari,18,,normal,RSSSF
 2008-0082,PIA,Muhammad Hanif,57,,normal,RSSSF
 2008-0082,PIA,Abdul Ghaffar,86,,normal,RSSSF
 2008-0083,Habib Bank,Zakir Lashari,41,,normal,RSSSF
@@ -1986,8 +1986,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0125,Habib Bank,Bilal Ahmed,45,,normal,RSSSF
 2008-0126,Pak Elektron,Muhammad Rashid,32,,penalti,RSSSF
 2008-0126,K-Electric,Javed Hamza,40,,normal,RSSSF
-2008-0127,PMC Athletico,Tanveer Ul Hassnain,7,,normal,RSSSF
-2008-0127,PMC Athletico,Tanveer Ul Hassnain,34,,normal,RSSSF
+2008-0127,PMC Athletico,Tanveerul Hassnain,7,,normal,RSSSF
+2008-0127,PMC Athletico,Tanveerul Hassnain,34,,normal,RSSSF
 2008-0127,PMC Athletico,Muhammad Asif,15,,normal,RSSSF
 2008-0127,PMC Athletico,Muzammil Hussain,90,,normal,RSSSF
 2008-0127,Karachi Port Trust,Naseer Ahmed,21,,normal,RSSSF
@@ -2034,7 +2034,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0149,Pakistan Navy,Umar Farooq,67,,contra,RSSSF
 2008-0149,Pakistan Navy,Muhammad Basharat,70,,normal,RSSSF
 2008-0150,Pak Elektron,Muzaffar Ali,67,,normal,RSSSF
-2008-0150,Pak Elektron,Amer Hamza,88,,normal,RSSSF
+2008-0150,Pak Elektron,Amir Hamza,88,,normal,RSSSF
 2008-0150,National Bank of Pakistan,Abdul Aziz,28,,penalti,RSSSF
 2008-0152,PMC Athletico,Munir Ahmed,18,,normal,RSSSF
 2008-0152,PMC Athletico,Haroon Yousof,40,,normal,RSSSF
@@ -2065,7 +2065,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0163,WAPDA,Zahid Hameed,50,,normal,RSSSF
 2008-0163,PIA,Liaquat Ali,20,,normal,RSSSF
 2008-0164,PMC Athletico,Bashir Ahmed,14,,normal,RSSSF
-2008-0164,PMC Athletico,Muzammal Hussain,29,,normal,RSSSF
+2008-0164,PMC Athletico,Muzammil Hussain,29,,normal,RSSSF
 2008-0164,National Bank of Pakistan,Muhammad Asif,45,,normal,RSSSF
 2008-0166,PIA,Zeeshan Ali,21,,normal,RSSSF
 2008-0167,Pakistan Army,Imran Hussain,12,,normal,RSSSF
@@ -2096,7 +2096,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0176,KRL,Abid Ghazi Khan,71,,normal,RSSSF
 2008-0176,KRL,Zia Us Salam,72,,normal,RSSSF
 2008-0176,PMC Athletico,Ghulam Abbas,19,,normal,RSSSF
-2008-0176,PMC Athletico,Tanveer ul Hassnain,21,,normal,RSSSF
+2008-0176,PMC Athletico,Tanveerul Hassnain,21,,normal,RSSSF
 2008-0176,PMC Athletico,Haroon Yousof,85,,normal,RSSSF
 2008-0177,Pakistan Television,Ali Shair,11,,normal,RSSSF
 2008-0177,Pakistan Television,Muhammad Shahzad,66,,normal,RSSSF
@@ -2204,7 +2204,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0043,Pakistan Navy,Nomi Martin Gill,80,,normal,RSSSF
 2009-0044,Pakistan Air Force,Irfan Ali,24,,normal,RSSSF
 2009-0045,PIA,Zubair Moazzam,15,,normal,RSSSF
-2009-0046,K-Electric,Mohammad Essa,27,,penalti,RSSSF
+2009-0046,K-Electric,Muhammad Essa,27,,penalti,RSSSF
 2009-0047,Karachi Port Trust,Muhammad Waseem,85,,normal,RSSSF
 2009-0048,Pakistan Navy,Nasir Hussain,24,,normal,RSSSF
 2009-0048,Pakistan Navy,Sajjad Ahmed,59,,normal,RSSSF
@@ -2250,7 +2250,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0061,Afghan Chaman,Jadeed Khan,35,,normal,RSSSF
 2009-0062,Karachi Port Trust,Shahid Saleem,75,,normal,RSSSF
 2009-0062,Karachi Port Trust,Ismail Baba,90,3,normal,RSSSF
-2009-0063,Pakistan Army,Ansar Abbass,27,,normal,RSSSF
+2009-0063,Pakistan Army,Ansar Abbas,27,,normal,RSSSF
 2009-0063,Pakistan Army,Sharjeel Vicky,,,normal,RSSSF
 2009-0065,WAPDA,Arif Mehmood,18,,normal,RSSSF
 2009-0065,WAPDA,Arif Mehmood,56,,normal,RSSSF
@@ -2274,10 +2274,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0072,Karachi Port Trust,Zahid Ahmed,72,,normal,RSSSF
 2009-0073,PIA,Shakir Lashari,7,,normal,RSSSF
 2009-0073,PIA,Shakir Lashari,71,,normal,RSSSF
-2009-0073,PIA,Nasr ullah Khan,13,,normal,RSSSF
-2009-0073,PIA,Nasr ullah Khan,52,,normal,RSSSF
+2009-0073,PIA,Nasr Ullah Khan,13,,normal,RSSSF
+2009-0073,PIA,Nasr Ullah Khan,52,,normal,RSSSF
 2009-0073,PIA,Imran Khan Hashmi,29,,normal,RSSSF
-2009-0074,Pakistan Navy,Asif Mahmood,19,,normal,RSSSF
+2009-0074,Pakistan Navy,Asif Mehmood,19,,normal,RSSSF
 2009-0075,Pakistan Air Force,Saleh Khan,19,,normal,RSSSF
 2009-0075,Pak Elektron,Safi Ullah Khan,42,,normal,RSSSF
 2009-0075,Pak Elektron,Asmat Ullah,68,,normal,RSSSF
@@ -2286,7 +2286,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0078,PIA,Shakir Lashari,86,,normal,RSSSF
 2009-0079,Pakistan Air Force,Muhammad Iqbal,54,,normal,RSSSF
 2009-0079,PMC Athletico,Haroon Yousof,51,,penalti,RSSSF
-2009-0080,Pakistan Army,Shirjeel Vicky,45,,normal,RSSSF
+2009-0080,Pakistan Army,Sharjeel Vicky,45,,normal,RSSSF
 2009-0080,Pakistan Army,Jaffar Khan,87,,normal,RSSSF
 2009-0080,Pak Elektron,Sagheer Ahmed,16,,normal,RSSSF
 2009-0081,KRL,Muhammad Qasim,4,,normal,RSSSF
@@ -2361,11 +2361,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0108,K-Electric,Aurangzeb,36,,normal,RSSSF
 2009-0108,K-Electric,Aurangzeb,62,,normal,RSSSF
 2009-0109,Karachi Port Trust,Muhammad,35,,normal,RSSSF
-2009-0110,PMC Athletico,Haroon Yousuf,85,,penalti,RSSSF
+2009-0110,PMC Athletico,Haroon Yousof,85,,penalti,RSSSF
 2009-0110,Pakistan Navy,Nomi Martin,39,,normal,RSSSF
 2009-0110,Pakistan Navy,Bilal Ahmad,75,,normal,RSSSF
-2009-0111,Pak Elektron,Asmatullah,43,,normal,RSSSF
-2009-0111,Pak Elektron,Muhammad Aadil,90,2,normal,RSSSF
+2009-0111,Pak Elektron,Asmat Ullah,43,,normal,RSSSF
+2009-0111,Pak Elektron,Muhammad Adil,90,2,normal,RSSSF
 2009-0113,K-Electric,Muhammad Rasool,83,,normal,RSSSF
 2009-0113,PIA,Zeeshan Ali,60,,normal,RSSSF
 2009-0114,Habib Bank,Muhammad Ishtiaq,17,,normal,RSSSF
@@ -2448,7 +2448,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0144,PMC Athletico,Muhammad Asif,79,,normal,RSSSF
 2009-0144,PMC Athletico,Naeem Ullah,90,,normal,RSSSF
 2009-0147,Pak Elektron,Kamran Ishaq,14,,normal,RSSSF
-2009-0147,Pak Elektron,Asmatullah,47,,normal,RSSSF
+2009-0147,Pak Elektron,Asmat Ullah,47,,normal,RSSSF
 2009-0148,PIA,Waseemullah,9,,normal,RSSSF
 2009-0148,PIA,Waseemullah,71,,normal,RSSSF
 2009-0148,PMC Athletico,Rehan Aslam,60,,normal,RSSSF
@@ -2458,8 +2458,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0156,PIA,Shakir Lashari,31,,normal,RSSSF
 2009-0156,PIA,Abdul Ghaffar,61,,normal,RSSSF
 2009-0159,Karachi Port Trust,Naveed Ahmed,15,,normal,RSSSF
-2009-0159,Karachi Port Trust,Akhter Mamil,22,,penalti,RSSSF
-2009-0159,Karachi Port Trust,Muhammad bin Younos,50,,normal,RSSSF
+2009-0159,Karachi Port Trust,Akhtar Mamil,22,,penalti,RSSSF
+2009-0159,Karachi Port Trust,Muhammad bin Younus,50,,normal,RSSSF
 2009-0159,Karachi Port Trust,Muhammad Waseem,55,,normal,RSSSF
 2009-0159,PMC Athletico,Muneer Ahmed,18,,normal,RSSSF
 2009-0159,PMC Athletico,Muhammad Asif,82,,normal,RSSSF
