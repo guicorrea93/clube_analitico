@@ -24,6 +24,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -47,6 +48,32 @@ ORDEM_FASE = {"Liga": 0, "Desempate do 2º lugar": 1, "Desempate do título": 2,
 PONTOS_VITORIA: dict[str, int] = {}
 # as temporadas em fases pela RSSSF (parte2.py)
 PARTE_2 = {"1990/91", "1999/00", "2019/20", "2021", "2023/24"}
+# resultados sem placar da RSSSF ("bt": vitória do 1º; "lt": do 2º; "drw": empate), código comum (a) de 02/01/2027:
+# entram com o resultado_especial vit_m / vit_v / emp e os gols vazios, no fim da temporada (os ids de antes não mudam):
+# temporada -> [(mandante, visitante, código, rodada, a linha da RSSSF)]. Só 1997/98 tem na liga (yemen98, 19ª rodada); os
+# outros "bt"/"drw" das páginas são das copas e das ligas de baixo, fora
+SEM_PLACAR: dict = {
+    "1997/98": [("Al-Wahda de Sanaa", "Al-Zohra", "vit_m", 19, "Al-Wahda            bt  Al-Zohra"),
+                ("Al-Ahli de Sanaa", "Al-Sha'ab Hadramaut", "emp", 19, "Al-Ahli             drw Al-Shaab Hadramaut")],
+}
+# rebaixados fora da tabela (os excluídos, sem números): a linha entra no fim, com a marca e a nota, sem número inventado
+# (código comum (e), 02/01/2027): temporada -> {clube: a prova}. Os três clubes de Áden de 2021 ("excluded after two
+# no-shows") não entram: saíram para formar a liga de Áden ("all Aden clubs withdrew from the official championship to
+# form an independent league", RSSSF yemen2022), não foram para a 2ª divisão
+_EXCL_1011 = ("excluído (RSSSF yemen2011: \"excluded\", sem números); a liga de 2011/12 tem os 10 que ficaram e os 4 que "
+              "subiram (\"Promoted: Al-Wahda (Aden), Shula (Aden), Najim Sabaa (Damar) and Taliya (Taizz)\"): a vaga dele "
+              "foi para a 2ª divisão, com o Al-Wahda de Sanaa (\"Relegated\")")
+REBAIXADOS_FORA: dict = {
+    "2010/11": {"Al-Rasheed de Taiz": _EXCL_1011 + "; jogou a 2ª divisão de 2011/12 e voltou a subir (\"Promoted: ... "
+                                                   "Al-Rasheed (Taizz)\", RSSSF yemen2012)",
+                "Al-Saqr": _EXCL_1011 + "; jogou a 2ª divisão de 2011/12 e voltou a subir (\"Promoted: ... Al-Saqr "
+                                        "(Taizz)\", RSSSF yemen2012)",
+                "Hassan Abyan": _EXCL_1011 + "; não joga a 1ª divisão de 2011/12 nem a de 2013"},
+    "2023/24": {c: "excluído depois de faltar a dois jogos (RSSSF yemen2024: \"excluded after two no-shows\"; os jogos dele "
+                   "foram anulados); a liga seguinte (2025/26, suspensa e fora do pacote pela D-320; RSSSF yemen2026) tem "
+                   "os 10 que ficaram e os 4 que subiram (\"[P]\"): a vaga dele foi para a 2ª divisão, com o Al-Sha'ab de "
+                   "Ibb e o Al-Samoon (\"Relegated\")" for c in ("Al-Saqr", "Al-Taliya de Taiz")},
+}
 # rebaixados que a tabela não marca (a repescagem, "Relegation Playoff", fora do pacote): temporada -> {clube: a prova}
 REBAIXADOS: dict = {
     "2005": {"Al-Wahda de Sanaa": "perdeu a repescagem (\"Relegation Playoff [Aug 19]: Yarmuk 3-1 Wahda S\", RSSSF yemen05) "
@@ -79,8 +106,9 @@ TEXTO_TEMPORADA = {
                "(\"introduction of 3 points/win\"); de 13/04/1995 a 30/09/1995",
     "1996/97": "a RSSSF só tem a tabela final e dois jogos da última rodada (\"Final Round\"); de 05/09/1996 a 14/03/1997; "
                "não houve liga em 1995/96 (só a copa)",
-    "1997/98": "a RSSSF só tem a tabela final e 7 jogos (a abertura, um jogo de fevereiro e os 5 da 18ª rodada); os da 19ª rodada "
-               "vêm só com o vencedor (\"bt\", \"drw\"), sem o placar, e ficam de fora",
+    "1997/98": "a RSSSF só tem a tabela final e 9 jogos (a abertura, um jogo de fevereiro, os 5 da 18ª rodada e 2 da 19ª); "
+               "os da 19ª vêm só com o resultado (\"bt\", \"drw\"), sem o placar: entram como vitória ou empate sem "
+               "placar (código comum (a), 02/01/2027)",
     "1998/99": "a RSSSF tem todas as rodadas, mas 31 jogos vêm sem o resultado (\"-\" e \"ppd\", da 14ª rodada em diante); "
                "a maior parte das rodadas só com o intervalo dos dias (\"[Dec 4,5]\"), sem a data de cada jogo",
     "2000/01": "a RSSSF tem as rodadas 1 a 15 (com jogos adiados, \"ppd\") e jogos soltos das rodadas 16 a 18 e 24: 119 dos "
@@ -92,7 +120,8 @@ TEXTO_TEMPORADA = {
             "x Shabab Al-Jeel tinha sido dado como 1-3 (\"earlier reported 1-3\")",
     "2007": "o 10º e o 11º (Al-Tilal e Al-Wahda de Sanaa) jogaram a repescagem (\"Relegation Playoff\", 04/08/2007: 1-1 "
             "e 1-3 nos pênaltis para o Al-Wahda de Sanaa), que fica de fora; o Al-Tilal caiu (\"NB: Al-Tilal relegated\")",
-    "2010/11": "o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos (\"excluded\") e saem da tabela (não "
+    "2010/11": "o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos (\"excluded\"): ficam no fim da "
+               "classificação, sem números, como rebaixados (não "
                "jogaram a 1ª divisão de 2011/12: o Al-Saqr e o Al-Rasheed de Taiz voltaram a subir da 2ª divisão no fim "
                "dela, \"Promoted\" na RSSSF yemen2012); a RSSSF só tem a tabela final, sem os jogos",
     "2011/12": "a RSSSF só tem a tabela final e o desempate do título entre o Al-Sha'ab de Ibb e o Al-Ittihad de Ibb (48 "
@@ -113,7 +142,8 @@ TEXTO_TEMPORADA = {
             "nos pênaltis (0-0, 4-2) sobre o Al-Wahda de Sanaa; a página da RSSSF se chama 2021/22 e o ogol, 2020/21",
     "2023/24": "dois grupos (jogos em Sanaa e em Seiyun) de outubro de 2023 a janeiro de 2024; o Al-Saqr (grupo 1) e o "
                "Al-Taliya de Taiz (grupo 2) foram excluídos depois de faltar a dois jogos (\"excluded after two "
-               "no-shows\"): os jogos deles (\"n/p\", anulados) ficam de fora (decisão do Guilherme); o \"Golden "
+               "no-shows\"): os jogos deles (\"n/p\", anulados) ficam de fora (decisão do Guilherme), e eles ficam no "
+               "fim da classificação, sem números, como rebaixados; o \"Golden "
                "Square\" (Al-Murabae al-Dhahabi) dos 2 primeiros de cada grupo, em Mukalla e Sanaa, de 27/01 a "
                "11/02/2024",
     "2014/15": "a liga parou em janeiro de 2015 pela guerra civil (\"league interrupted in Jan 2015 due to civil unrest and "
@@ -724,6 +754,99 @@ def nome_oficial(tp: str, titulos: dict[str, str]) -> str:
     return f"Yemeni League {tp}"
 
 
+# código comum (d), 02/01/2027 (D-313): pares de grafias de uma letra que NÃO se juntam (nomes diferentes)
+GRAFIA_SEPARADA: set = {frozenset(("abdulkhalid", "abdulkhaliq")), frozenset(("adeelahmed", "aqeelahmed")),
+                        frozenset(("jamalawlaki", "jamilawlaki"))}
+
+
+def _chave_grafia(nome: str) -> str:
+    """A chave da grafia: sem acento, apóstrofo, hífen, espaço, ponto e o artigo "al-"/"el-", em minúsculas."""
+    s = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"(^|[\s\-])(al|el)[\s\-]", r"\1", s)
+    return re.sub(r"[\s'`´\-.]", "", s)
+
+
+def _uma_letra(a: str, b: str) -> bool:
+    """As chaves diferem numa letra (trocada, a mais ou a menos), com 8 letras ou mais (nome curto fica separado)."""
+    if min(len(a), len(b)) < 8 or abs(len(a) - len(b)) > 1 or frozenset((a, b)) in GRAFIA_SEPARADA:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    if len(a) > len(b):
+        a, b = b, a
+    return any(b[:i] + b[i + 1:] == a for i in range(len(b)))
+
+
+def juntar_grafias(res: list[dict]) -> None:
+    """Código comum (d) (02/01/2027; D-313): as grafias do mesmo jogador no mesmo clube viram uma só no gols.csv: a mesma
+    chave (acento, apóstrofo, hífen, "al-", espaço, maiúscula) na mesma temporada e nas temporadas seguidas da lista em
+    que ele marcou pelo clube; a letra trocada (uma letra, 8 ou mais, fora de GRAFIA_SEPARADA) só na mesma temporada. A
+    que fica é a mais usada (no clube; no empate, a ordem alfabética). Temporadas não seguidas e nomes curtos ficam
+    separados (na dúvida, separados)."""
+    pos = {r["tp"]: i for i, r in enumerate(res)}
+    uso = defaultdict(lambda: defaultdict(Counter))   # clube -> temporada -> grafia -> gols
+    for r in res:
+        for j in r["jogos"]:
+            for g in j.get("gols", []):
+                if g.get("jogador"):
+                    uso[g["clube"]][r["tp"]][g["jogador"]] += 1
+    troca_: dict = {}
+    for cl, por in uso.items():
+        no_clube = sum(por.values(), Counter())
+        # grupos: a mesma chave em temporadas seguidas; a letra trocada na mesma temporada
+        pai: dict = {}
+
+        def raiz(x):
+            while pai.get(x, x) != x:
+                x = pai[x]
+            return x
+
+        def une(a, b):
+            ra, rb = raiz(a), raiz(b)
+            if ra != rb:
+                pai[rb] = ra
+        nos = [(t, n) for t, c in por.items() for n in c]
+        for t, n in nos:
+            pai.setdefault((t, n), (t, n))
+        por_chave = defaultdict(list)
+        for t, n in nos:
+            por_chave[_chave_grafia(n)].append((t, n))
+        for k, lst in por_chave.items():
+            for (t1, n1) in lst:
+                for (t2, n2) in lst:
+                    if (t1, n1) < (t2, n2) and abs(pos[t1] - pos[t2]) <= 1:
+                        une((t1, n1), (t2, n2))
+        for t, c in por.items():
+            ns = sorted(c)
+            for i, a in enumerate(ns):
+                for b in ns[i + 1:]:
+                    if _uma_letra(_chave_grafia(a), _chave_grafia(b)):
+                        une((t, a), (t, b))
+        grupos = defaultdict(list)
+        for x in nos:
+            grupos[raiz(x)].append(x)
+        for g in grupos.values():
+            nomes = {n for _, n in g}
+            if len(nomes) < 2:
+                continue
+            fica = min(nomes, key=lambda n: (-no_clube[n], n))
+            for t, n in g:
+                if n != fica:
+                    troca_[(t, cl, n)] = fica
+    for r in res:
+        n = 0
+        for j in r["jogos"]:
+            for g in j.get("gols", []):
+                novo = troca_.get((r["tp"], g["clube"], g.get("jogador")))
+                if novo:
+                    g["jogador"] = novo
+                    n += 1
+        if n:
+            ex = sorted({f"{a} -> {b}" for (t, _, a), b in troca_.items() if t == r["tp"]})
+            r["obs"].append(f"{n} gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): "
+                            f"{'; '.join(ex)})")
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -761,6 +884,7 @@ def main() -> None:
             for j in r["jogos"]:
                 if (j["mandante"], j["visitante"]) == (m2, v2) and j["fonte"] == "Wikipédia":
                     j["obs"].append(f"a matriz da Wikipédia põe o jogo como {m} x {v} (explicacoes.WIKI_CORRIGE)")
+    juntar_grafias(res)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -783,7 +907,14 @@ def main() -> None:
                          "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "", j.get("rodada") or 0))
+        for m_, v_, esp_, rod_, lin_ in SEM_PLACAR.get(tp, []):   # no fim da temporada (_fim), sem mudar os ids de antes
+            txt_ = (f"empate sem placar conhecido (a RSSSF diz só \"drw\": \"{lin_}\")" if esp_ == "emp" else
+                    f"vitória do {m_ if esp_ == 'vit_m' else v_} sem placar conhecido (a RSSSF diz só "
+                    f"\"{'bt' if esp_ == 'vit_m' else 'lt'}\": \"{lin_}\")")
+            r["jogos"].append(F._novo(m_, v_, None, None, None, "RSSSF", F.ler_rsssf.ARQUIVO[tp][:-5], rodada=rod_,
+                                      esp=esp_, _fim=1, obs=[txt_, "sem a data (a RSSSF não dá a data do jogo)"]))
+        jogos = sorted(r["jogos"], key=lambda j: (j.get("_fim", 0), ordem_fase[j["fase"]], j["grupo"], j["data"] or "",
+                                                   j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -792,7 +923,7 @@ def main() -> None:
             if j["pm"] is not None:
                 obs.append(f"{j['mandante'] if j['pm'] > j['pv'] else j['visitante']} venceu nos pênaltis por "
                            f"{max(j['pm'], j['pv'])}-{min(j['pm'], j['pv'])}")
-            esp = ""
+            esp = j.get("esp", "")
             if j.get("awd"):
                 esp = "awd"
                 if j.get("vencedor"):
@@ -813,6 +944,11 @@ def main() -> None:
             for g in j["gols"]:
                 go_l.append(dict(g, partida_id=pid))
                 autores_ed += 1
+        for c_, nota_ in REBAIXADOS_FORA.get(tp, {}).items():   # código comum (e): o excluído, no fim, sem números
+            assert all(x["clube"] != c_ for x in r["clf"]), (tp, c_)
+            r["clf"].append({"posicao": len(r["clf"]) + 1, "clube": c_, "jogos": None, "vitorias": None, "empates": None,
+                             "derrotas": None, "gols_pro": None, "gols_contra": None, "pontos": None, "ajuste_pontos": "",
+                             "situacao": "rebaixado", "fonte": "RSSSF (fora da tabela: excluído)", "observacao": nota_})
         for c in r["clf"]:
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])

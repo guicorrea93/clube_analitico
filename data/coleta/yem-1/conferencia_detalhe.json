@@ -76,7 +76,7 @@
 "tabela RSSSF x Wikipédia, Al-Ahli de Hodeida: 22 3-7-12 16-32 x 22 3-7-12 15-31"
 ],
 "obs": [
-"a RSSSF só tem a tabela final e 7 jogos (a abertura, um jogo de fevereiro e os 5 da 18ª rodada); os da 19ª rodada vêm só com o vencedor (\"bt\", \"drw\"), sem o placar, e ficam de fora",
+"a RSSSF só tem a tabela final e 9 jogos (a abertura, um jogo de fevereiro, os 5 da 18ª rodada e 2 da 19ª); os da 19ª vêm só com o resultado (\"bt\", \"drw\"), sem o placar: entram como vitória ou empate sem placar (código comum (a), 02/01/2027)",
 "a tabela da Wikipédia difere em 10 das 12 linhas (outra versão da tabela final, que põe o Al-Shula em 3º, como a lista de campeões dela; a RSSSF põe o Al-Sha'ab de Ibb): fica a da RSSSF, a fonte das tabelas de todas as temporadas; a RSSSF não tem os jogos para decidir",
 "a lista de campeões da Wikipédia põe o Al-Shula como 3º; a tabela da RSSSF dá o Al-Sha'ab de Ibb (3º)",
 "correção na página da RSSSF: 1ª rodada, Al-Ahli de Sanaa 1-1 Al-Sha'ab de Ibb: a nota da disputa de pênaltis (sem valor na tabela) vem na linha de baixo, entre colchetes, no lugar dos autores; passa para a observação do jogo"
@@ -156,7 +156,8 @@
 "obs": [
 "a tabela da RSSSF do Al-Ahli de Sanaa (7-8-7, 22-20) e do Al-Ahli de Hodeida (5-9-8, 22-29) fecha com os jogos se o Al-Ahli de Hodeida x Al-Ahli de Sanaa da 15ª rodada for 1-0; a lista da rodada dá 0-1 (o placar invertido) e não há outra fonte com o jogo: fica o placar da lista",
 "28 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)",
-"correção na página da RSSSF: o nome do autor com \"_\" no lugar do hífen (erro de digitação)"
+"correção na página da RSSSF: o nome do autor com \"_\" no lugar do hífen (erro de digitação)",
+"4 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Ahmed al-Zary -> Ahmad al-Zary; Ashraf Muhsim -> Ashraf Muhsin; Khalid bin Braik -> Khalid Bin Brik; Muhsin Abdul Raqeeb -> Muhsim Abdul Raqeeb)"
 ],
 "conf": {
 "tabela da Wikipédia": [
@@ -171,7 +172,8 @@
 "temporada": "2003/04",
 "difs": [],
 "obs": [
-"3 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)"
+"3 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)",
+"10 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Ahmad S. Amwas -> Ahmad Amwas; Fikri al-Habish -> Fikri al-Habishi; Ihad al-Nazili -> Ihab al-Nazili; Jamal al-Aulaki -> Jamal al-Awlaki; Jamal al-Ulaki -> Jamal al-Awlaki; Mahda al-Taweel -> Mahdi al-Taweel; Saeed A. al-Hamikani -> Saeed al-Hamikani; Salih bin Rabiya -> Salih Bin Rabia)"
 ],
 "conf": {
 "tabela da Wikipédia": [
@@ -189,7 +191,8 @@
 "o 10º e o 11º (Al-Wahda de Sanaa e Al-Yarmuk Al-Rawda) jogaram a repescagem (\"Relegation Playoff\", 19/08/2005: Al-Yarmuk Al-Rawda 3-1 Al-Wahda de Sanaa), que fica de fora; o Al-Wahda de Sanaa caiu",
 "1 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista)",
 "a Wikipédia chama a temporada de 2004–05",
-"correção na página da RSSSF: 17ª rodada: \"Shabab H\" é o Al-Sha'ab Hadramaut (\"Sha'ab H\" nas outras rodadas); com o \"Shabab\", o Shabab Al-Jeel ficaria com 27 jogos e o Al-Sha'ab Hadramaut com 25, e com o Al-Sha'ab Hadramaut as duas linhas da tabela da RSSSF fecham (26 jogos cada)"
+"correção na página da RSSSF: 17ª rodada: \"Shabab H\" é o Al-Sha'ab Hadramaut (\"Sha'ab H\" nas outras rodadas); com o \"Shabab\", o Shabab Al-Jeel ficaria com 27 jogos e o Al-Sha'ab Hadramaut com 25, e com o Al-Sha'ab Hadramaut as duas linhas da tabela da RSSSF fecham (26 jogos cada)",
+"18 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Abdul al-Idrisi -> Abdu al-Idrisi; Aziz al-Zuraki -> Aziz al-Zuraiki; Fuwad Ankad -> Fuad Ankad; Haitham al-Asbah -> Haitham al-Asbahi; Himiar al-Masri -> Hamiar al-Masri; Ihad al-Nazili -> Ihab al-Nazili; Jamil al-Surahi -> Jamil al-Suraihi; Mazin Abul Raqib -> Mazin Abdul Raqib; Muhammad Ramada -> Muhammad Ramadan; Nuhanad Rajih -> Muhanad Rajih; Sami Jaim -> Sami Juaim; Talal Muhmmad -> Talal Muhammad; Tarik Fauz -> Tarik Fawz; Walid Sawaid -> Walid Swaid)"
 ],
 "conf": {
 "tabela da Wikipédia": [
@@ -293,7 +296,7 @@
 "tabela RSSSF x Wikipédia, Al-Sha'ab de Ibb: 20 6-6-8 15-23 x 20 6-6-8 15-22"
 ],
 "obs": [
-"o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos (\"excluded\") e saem da tabela (não jogaram a 1ª divisão de 2011/12: o Al-Saqr e o Al-Rasheed de Taiz voltaram a subir da 2ª divisão no fim dela, \"Promoted\" na RSSSF yemen2012); a RSSSF só tem a tabela final, sem os jogos",
+"o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos (\"excluded\"): ficam no fim da classificação, sem números, como rebaixados (não jogaram a 1ª divisão de 2011/12: o Al-Saqr e o Al-Rasheed de Taiz voltaram a subir da 2ª divisão no fim dela, \"Promoted\" na RSSSF yemen2012); a RSSSF só tem a tabela final, sem os jogos",
 "a tabela da Wikipédia difere em 1 gol em 2 linhas (o Al-Ahli de Sanaa e o Al-Sha'ab de Ibb): fica a da RSSSF (sem jogos para decidir)",
 "fora da tabela: Al-Rasheed de Taiz (RSSSF: \"excluded\"; os jogos dele foram anulados)",
 "fora da tabela: Al-Saqr (RSSSF: \"excluded\"; os jogos dele foram anulados)",
@@ -427,7 +430,7 @@
 "2024-02-07 Al-Wahda de Sanaa 1-1 Al-Tadamun Hadramaut (ogol 0-0)"
 ],
 "obs": [
-"dois grupos (jogos em Sanaa e em Seiyun) de outubro de 2023 a janeiro de 2024; o Al-Saqr (grupo 1) e o Al-Taliya de Taiz (grupo 2) foram excluídos depois de faltar a dois jogos (\"excluded after two no-shows\"): os jogos deles (\"n/p\", anulados) ficam de fora (decisão do Guilherme); o \"Golden Square\" (Al-Murabae al-Dhahabi) dos 2 primeiros de cada grupo, em Mukalla e Sanaa, de 27/01 a 11/02/2024",
+"dois grupos (jogos em Sanaa e em Seiyun) de outubro de 2023 a janeiro de 2024; o Al-Saqr (grupo 1) e o Al-Taliya de Taiz (grupo 2) foram excluídos depois de faltar a dois jogos (\"excluded after two no-shows\"): os jogos deles (\"n/p\", anulados) ficam de fora (decisão do Guilherme), e eles ficam no fim da classificação, sem números, como rebaixados; o \"Golden Square\" (Al-Murabae al-Dhahabi) dos 2 primeiros de cada grupo, em Mukalla e Sanaa, de 27/01 a 11/02/2024",
 "o ogol dá 0-0 em quatro jogos que a RSSSF tem com outro placar (três da 12ª rodada, em 01/01/2024, e a volta da semifinal Al-Wahda de Sanaa x Al-Tadamun Hadramaut, 1-1 e pênaltis): fica a RSSSF, cujos placares fecham as tabelas dos dois grupos (o 0-0 do ogol parece o registro sem placar do jogo)",
 "Primeira fase: Al-Saqr fora da tabela (RSSSF: \"excluded after two no-shows\"; os jogos dele foram anulados)",
 "Primeira fase: Al-Taliya de Taiz fora da tabela (RSSSF: \"excluded after two no-shows\"; os jogos dele foram anulados)",

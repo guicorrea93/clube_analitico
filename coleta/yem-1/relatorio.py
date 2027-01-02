@@ -55,7 +55,8 @@ O que há em cada período:
 **Fora do pacote:** as copas (President Cup, Unity Cup, September 26 Cup, Super Cup, Naseem, Tourism, Ali Mohsen
 Al-Muraisi Cup...), a 2ª divisão, a repescagem ("Relegation Playoff" de 1999/2000, 2005, 2007 e 2021), as ligas
 regionais (Aden Premier League, Sanaa League, Queen Belquis League, os torneios de 2020) e as ligas do Norte, do Sul e
-de Áden colonial; os jogos sem placar ("-", "ppd", "bt", "drw", "n/p" anulado, "bye").
+de Áden colonial; os jogos sem resultado ("-", "ppd", "n/p" anulado, "bye"). Os dois resultados sem placar da liga
+(1997/98, 19ª rodada: "bt" e "drw") entram com `vit_m` e `emp`, os gols vazios (código comum (a), 02/01/2027).
 
 **Fontes:** RSSSF (`data/coleta/yem-1/rsssf/`, pasta `tablesy/`: a lista de campeões e as 26 páginas de temporada, de
 `yemen91.html` a `yemen2024.html`; a `yemen2022.html` é a liga de 2021); ogol (competição "campeonato-do-iemen", id
@@ -77,7 +78,8 @@ Al-Yarmuk Al-Rawda = Al-Yarmouk (Sanaa); Al-Shula = Al-Shoala = Shula; 22 May = 
 em quatro temporadas, um erro: os dois estão na tabela de 2000/01), Al-Mukalla ≠ Al-Sha'ab Hadramaut.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados e de clubes excluídos ficam de fora, e o
-excluído sai da tabela. Jogos: a RSSSF; o ogol só confere. O mando é o da lista da RSSSF; quando ela põe o mesmo clube
+excluído fica no fim da classificação, sem números, como rebaixado quando a vaga dele foi para a 2ª divisão (2010/11 e
+2023/24; código comum (e), 02/01/2027; os de Áden de 2021, que saíram para a liga de Áden, não). Jogos: a RSSSF; o ogol só confere. O mando é o da lista da RSSSF; quando ela põe o mesmo clube
 em casa nos dois jogos do par, fica a lista, com a nota (não há matriz de resultados). Correções com prova em
 `coleta/yem-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases,
 a final, o 3º lugar, os semifinalistas e depois cada fase (os números somam as tabelas das fases de grupos). Pontos por

@@ -20,6 +20,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199798-0005,1997/98,Liga,,18,,,Al-Taliya de Taiz,Al-Ahli de Hodeida,0,0,,,,,,,RSSSF,yemen98,,
 199798-0006,1997/98,Liga,,1,1997-10-23,,Al-Ahli de Sanaa,Al-Sha'ab de Ibb,1,1,,,,,,,RSSSF,yemen98,,"a RSSSF registra uma disputa de pênaltis depois do empate, sem valor na tabela (""5-4 pen; NB: referee ordered penalty shoot-out 'in order to avoid trouble between fans'"")"
 199798-0007,1997/98,Liga,,,1998-02-12,,Al-Shula,Al-Wahda de Sanaa,1,0,,,,,,,RSSSF,yemen98,,
+199798-0008,1997/98,Liga,,19,,,Al-Wahda de Sanaa,Al-Zohra,,,,,vit_m,,,,RSSSF,yemen98,,"vitória do Al-Wahda de Sanaa sem placar conhecido (a RSSSF diz só ""bt"": ""Al-Wahda            bt  Al-Zohra""); sem a data (a RSSSF não dá a data do jogo)"
+199798-0009,1997/98,Liga,,19,,,Al-Ahli de Sanaa,Al-Sha'ab Hadramaut,,,,,emp,,,,RSSSF,yemen98,,"empate sem placar conhecido (a RSSSF diz só ""drw"": ""Al-Ahli             drw Al-Shaab Hadramaut""); sem a data (a RSSSF não dá a data do jogo)"
 199899-0001,1998/99,Liga,,2,,,Al-Wahda de Áden,Al-Ahli de Sanaa,0,2,,,,,,,RSSSF,yemen99,,data entre 4 e 5/12 (a página dá só o intervalo)
 199899-0002,1998/99,Liga,,2,,,Al-Taliya de Taiz,Al-Shula,1,0,,,,,,,RSSSF,yemen99,,data entre 4 e 5/12 (a página dá só o intervalo)
 199899-0003,1998/99,Liga,,2,,,Al-Zohra,Al-Sha'ab de Ibb,0,3,,,,,,,RSSSF,yemen99,,data entre 4 e 5/12 (a página dá só o intervalo)

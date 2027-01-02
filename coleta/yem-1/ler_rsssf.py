@@ -15,7 +15,8 @@ formatos:
 - rodadas com os jogos ("Round 1 [Nov 30]", "Sha'ab I   3-0 Wahda A"), com os nomes abreviados e a cidade numa letra
   ("Wahda S", "Wahda A", "al-Sha'ab (I)"); a data do jogo fora da data da rodada no fim da linha. A rodada às vezes só
   tem o intervalo dos dias ("Round 2 [Dec 4,5]", "[Mar 28-Apr 1]"): o jogo fica sem a data e com o intervalo em
-  "intervalo". Jogos sem resultado ("-", "ppd", "n/p" anulado, "bt", "drw", "bye") ficam de fora;
+  "intervalo". Jogos sem resultado ("-", "ppd", "n/p" anulado, "bt", "drw", "bye") ficam de fora (os dois "bt"/"drw" da
+  liga, 1997/98, entram pelo importar.SEM_PLACAR, código comum (a));
 - resultados soltos ("Known Result", "Final Round") nas temporadas só com a tabela.
 O ano da data sem ano sai da janela da temporada (datas_rsssf.ano_na_temporada: setembro a dezembro no ano de início,
 janeiro a junho no de fim, julho e agosto conforme a página já tenha passado por janeiro a junho); nas temporadas que

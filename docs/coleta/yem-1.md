@@ -37,7 +37,8 @@ O que há em cada período:
 **Fora do pacote:** as copas (President Cup, Unity Cup, September 26 Cup, Super Cup, Naseem, Tourism, Ali Mohsen
 Al-Muraisi Cup...), a 2ª divisão, a repescagem ("Relegation Playoff" de 1999/2000, 2005, 2007 e 2021), as ligas
 regionais (Aden Premier League, Sanaa League, Queen Belquis League, os torneios de 2020) e as ligas do Norte, do Sul e
-de Áden colonial; os jogos sem placar ("-", "ppd", "bt", "drw", "n/p" anulado, "bye").
+de Áden colonial; os jogos sem resultado ("-", "ppd", "n/p" anulado, "bye"). Os dois resultados sem placar da liga
+(1997/98, 19ª rodada: "bt" e "drw") entram com `vit_m` e `emp`, os gols vazios (código comum (a), 02/01/2027).
 
 **Fontes:** RSSSF (`data/coleta/yem-1/rsssf/`, pasta `tablesy/`: a lista de campeões e as 26 páginas de temporada, de
 `yemen91.html` a `yemen2024.html`; a `yemen2022.html` é a liga de 2021); ogol (competição "campeonato-do-iemen", id
@@ -59,7 +60,8 @@ Al-Yarmuk Al-Rawda = Al-Yarmouk (Sanaa); Al-Shula = Al-Shoala = Shula; 22 May = 
 em quatro temporadas, um erro: os dois estão na tabela de 2000/01), Al-Mukalla ≠ Al-Sha'ab Hadramaut.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados e de clubes excluídos ficam de fora, e o
-excluído sai da tabela. Jogos: a RSSSF; o ogol só confere. O mando é o da lista da RSSSF; quando ela põe o mesmo clube
+excluído fica no fim da classificação, sem números, como rebaixado quando a vaga dele foi para a 2ª divisão (2010/11 e
+2023/24; código comum (e), 02/01/2027; os de Áden de 2021, que saíram para a liga de Áden, não). Jogos: a RSSSF; o ogol só confere. O mando é o da lista da RSSSF; quando ela põe o mesmo clube
 em casa nos dois jogos do par, fica a lista, com a nota (não há matriz de resultados). Correções com prova em
 `coleta/yem-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases,
 a final, o 3º lugar, os semifinalistas e depois cada fase (os números somam as tabelas das fases de grupos). Pontos por
@@ -75,7 +77,7 @@ da RSSSF contra os do ogol.
 
 **Edições sem jogos:** 1 (2010/11).
 
-**Resumo:** 2524 jogos, 862 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 2526 jogos, 862 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -84,7 +86,7 @@ da RSSSF contra os do ogol.
 | 1993/94 | 14 | 1 | 7 | 0 | RSSSF | Al-Ahli de Sanaa | Hassan Abyan |
 | 1994/95 | 12 | 2 | 8 | 0 | RSSSF | Al-Wahda de Sanaa | Al-Ahli de Sanaa |
 | 1996/97 | 12 | 2 | 4 | 0 | RSSSF | Al-Wahda de Sanaa | Al-Tilal |
-| 1997/98 | 12 | 7 | 15 | 0 | RSSSF | Al-Wahda de Sanaa | Al-Ahli de Sanaa |
+| 1997/98 | 12 | 9 | 15 | 0 | RSSSF | Al-Wahda de Sanaa | Al-Ahli de Sanaa |
 | 1998/99 | 14 | 139 | 368 | 0 | RSSSF | Al-Ahli de Sanaa | Al-Wahda de Sanaa |
 | 1999/00 | 16 | 120 | 295 | 0 | RSSSF | Al-Ahli de Sanaa | Al-Taliya de Taiz |
 | 2000/01 | 16 | 119 | 275 | 0 | RSSSF | Al-Ahli de Sanaa | Al-Sha'ab de Ibb |
@@ -150,7 +152,7 @@ da RSSSF contra os do ogol.
 
 - Formato: pontos corridos, 12 clubes (7 dos 132 jogos).
 - Jogos: RSSSF.
-- a RSSSF só tem a tabela final e 7 jogos (a abertura, um jogo de fevereiro e os 5 da 18ª rodada); os da 19ª rodada vêm só com o vencedor ("bt", "drw"), sem o placar, e ficam de fora.
+- a RSSSF só tem a tabela final e 9 jogos (a abertura, um jogo de fevereiro, os 5 da 18ª rodada e 2 da 19ª); os da 19ª vêm só com o resultado ("bt", "drw"), sem o placar: entram como vitória ou empate sem placar (código comum (a), 02/01/2027).
 - a tabela da Wikipédia difere em 10 das 12 linhas (outra versão da tabela final, que põe o Al-Shula em 3º, como a lista de campeões dela; a RSSSF põe o Al-Sha'ab de Ibb): fica a da RSSSF, a fonte das tabelas de todas as temporadas; a RSSSF não tem os jogos para decidir.
 - a lista de campeões da Wikipédia põe o Al-Shula como 3º; a tabela da RSSSF dá o Al-Sha'ab de Ibb (3º).
 - correção na página da RSSSF: 1ª rodada, Al-Ahli de Sanaa 1-1 Al-Sha'ab de Ibb: a nota da disputa de pênaltis (sem valor na tabela) vem na linha de baixo, entre colchetes, no lugar dos autores; passa para a observação do jogo.
@@ -206,6 +208,7 @@ da RSSSF contra os do ogol.
 - a tabela da RSSSF do Al-Ahli de Sanaa (7-8-7, 22-20) e do Al-Ahli de Hodeida (5-9-8, 22-29) fecha com os jogos se o Al-Ahli de Hodeida x Al-Ahli de Sanaa da 15ª rodada for 1-0; a lista da rodada dá 0-1 (o placar invertido) e não há outra fonte com o jogo: fica o placar da lista.
 - 28 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista).
 - correção na página da RSSSF: o nome do autor com "_" no lugar do hífen (erro de digitação).
+- 4 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Ahmed al-Zary -> Ahmad al-Zary; Ashraf Muhsim -> Ashraf Muhsin; Khalid bin Braik -> Khalid Bin Brik; Muhsin Abdul Raqeeb -> Muhsim Abdul Raqeeb).
 - tabela da Wikipédia: 12 linhas iguais à tabela da RSSSF, 0 diferentes.
 - Diferenças: tabela, Al-Ahli de Sanaa: RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 8, 'derrotas': 7, 'gols_pro': 22, 'gols_contra': 20}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 8, 'derrotas': 6, 'gols_pro': 23, 'gols_contra': 19}; tabela, Al-Ahli de Hodeida: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 9, 'derrotas': 8, 'gols_pro': 22, 'gols_contra': 29}, jogos {'jogos': 22, 'vitorias': 4, 'empates': 9, 'derrotas': 9, 'gols_pro': 21, 'gols_contra': 30}.
 - Artilheiro: Fekri Al-Hubaishi (Al-Sha'ab de Ibb), 13.
@@ -215,6 +218,7 @@ da RSSSF contra os do ogol.
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
 - 3 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista).
+- 10 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Ahmad S. Amwas -> Ahmad Amwas; Fikri al-Habish -> Fikri al-Habishi; Ihad al-Nazili -> Ihab al-Nazili; Jamal al-Aulaki -> Jamal al-Awlaki; Jamal al-Ulaki -> Jamal al-Awlaki; Mahda al-Taweel -> Mahdi al-Taweel; Saeed A. al-Hamikani -> Saeed al-Hamikani; Salih bin Rabiya -> Salih Bin Rabia).
 - tabela da Wikipédia: 12 linhas iguais à tabela da RSSSF, 0 diferentes.
 - Artilheiro: Yordanos Abay (Al-Saqr), 15.
 
@@ -226,6 +230,7 @@ da RSSSF contra os do ogol.
 - 1 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista).
 - a Wikipédia chama a temporada de 2004–05.
 - correção na página da RSSSF: 17ª rodada: "Shabab H" é o Al-Sha'ab Hadramaut ("Sha'ab H" nas outras rodadas); com o "Shabab", o Shabab Al-Jeel ficaria com 27 jogos e o Al-Sha'ab Hadramaut com 25, e com o Al-Sha'ab Hadramaut as duas linhas da tabela da RSSSF fecham (26 jogos cada).
+- 18 gol(s) com a grafia do jogador unificada no clube (D-313, código comum (d): Abdul al-Idrisi -> Abdu al-Idrisi; Aziz al-Zuraki -> Aziz al-Zuraiki; Fuwad Ankad -> Fuad Ankad; Haitham al-Asbah -> Haitham al-Asbahi; Himiar al-Masri -> Hamiar al-Masri; Ihad al-Nazili -> Ihab al-Nazili; Jamil al-Surahi -> Jamil al-Suraihi; Mazin Abul Raqib -> Mazin Abdul Raqib; Muhammad Ramada -> Muhammad Ramadan; Nuhanad Rajih -> Muhanad Rajih; Sami Jaim -> Sami Juaim; Talal Muhmmad -> Talal Muhammad; Tarik Fauz -> Tarik Fawz; Walid Sawaid -> Walid Swaid).
 - tabela da Wikipédia: 14 linhas iguais à tabela da RSSSF, 0 diferentes.
 - Artilheiro: Yordanos Abay (Al-Saqr), 16.
 
@@ -276,7 +281,7 @@ da RSSSF contra os do ogol.
 
 - Formato: pontos corridos, 11 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
-- o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos ("excluded") e saem da tabela (não jogaram a 1ª divisão de 2011/12: o Al-Saqr e o Al-Rasheed de Taiz voltaram a subir da 2ª divisão no fim dela, "Promoted" na RSSSF yemen2012); a RSSSF só tem a tabela final, sem os jogos.
+- o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos ("excluded"): ficam no fim da classificação, sem números, como rebaixados (não jogaram a 1ª divisão de 2011/12: o Al-Saqr e o Al-Rasheed de Taiz voltaram a subir da 2ª divisão no fim dela, "Promoted" na RSSSF yemen2012); a RSSSF só tem a tabela final, sem os jogos.
 - a tabela da Wikipédia difere em 1 gol em 2 linhas (o Al-Ahli de Sanaa e o Al-Sha'ab de Ibb): fica a da RSSSF (sem jogos para decidir).
 - fora da tabela: Al-Rasheed de Taiz (RSSSF: "excluded"; os jogos dele foram anulados).
 - fora da tabela: Al-Saqr (RSSSF: "excluded"; os jogos dele foram anulados).
@@ -343,7 +348,7 @@ da RSSSF contra os do ogol.
 
 - Formato: dois grupos de 7 (um excluído em cada) em turno e returno e o "Golden Square" dos 2 primeiros de cada grupo: as semifinais em ida e volta, a disputa do 3º lugar e a final.
 - Jogos: RSSSF.
-- dois grupos (jogos em Sanaa e em Seiyun) de outubro de 2023 a janeiro de 2024; o Al-Saqr (grupo 1) e o Al-Taliya de Taiz (grupo 2) foram excluídos depois de faltar a dois jogos ("excluded after two no-shows"): os jogos deles ("n/p", anulados) ficam de fora (decisão do Guilherme); o "Golden Square" (Al-Murabae al-Dhahabi) dos 2 primeiros de cada grupo, em Mukalla e Sanaa, de 27/01 a 11/02/2024.
+- dois grupos (jogos em Sanaa e em Seiyun) de outubro de 2023 a janeiro de 2024; o Al-Saqr (grupo 1) e o Al-Taliya de Taiz (grupo 2) foram excluídos depois de faltar a dois jogos ("excluded after two no-shows"): os jogos deles ("n/p", anulados) ficam de fora (decisão do Guilherme), e eles ficam no fim da classificação, sem números, como rebaixados; o "Golden Square" (Al-Murabae al-Dhahabi) dos 2 primeiros de cada grupo, em Mukalla e Sanaa, de 27/01 a 11/02/2024.
 - o ogol dá 0-0 em quatro jogos que a RSSSF tem com outro placar (três da 12ª rodada, em 01/01/2024, e a volta da semifinal Al-Wahda de Sanaa x Al-Tadamun Hadramaut, 1-1 e pênaltis): fica a RSSSF, cujos placares fecham as tabelas dos dois grupos (o 0-0 do ogol parece o registro sem placar do jogo).
 - Primeira fase: Al-Saqr fora da tabela (RSSSF: "excluded after two no-shows"; os jogos dele foram anulados).
 - Primeira fase: Al-Taliya de Taiz fora da tabela (RSSSF: "excluded after two no-shows"; os jogos dele foram anulados).

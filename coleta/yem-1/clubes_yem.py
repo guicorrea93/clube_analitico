@@ -32,6 +32,13 @@ pelos números:
     called Al-Tilal)");
   - Al-Shula = Al-Shoala = Al-Sho'ola = Shula (Áden; o artigo "Al-Shula", fundado em 1968, distinto do Al-Shouleh da
     Síria); Al-Zohra = Al-Zuhra (Sanaa); 22 May = May 22 (Sanaa); Najm Saba = Najim Sabaa (Dhamar);
+  - Al-Zohra (Sanaa, 1990/91 a 2000/01) e 22 May (Sanaa, de 2002/03 em diante) ficam dois clubes, por falta de prova
+    (D-266, YEM1-001, 02/01/2027). Os indícios de que são o mesmo: a Wikipédia ar (lista de campeões do Norte, 1979/80)
+    liga o "الزهراء اليمني" ao artigo "نادي 22 مايو"; o 22 May é "fundado em 2001" (artigos ar e en), o ano depois da
+    última temporada do Al-Zohra; o Muhammad al-Azazy, artilheiro de 1993/94 pelo Al-Zohra, marca pelo 22 May de
+    2002/03 em diante. Nenhuma fonte diz troca de nome ou refundação: o artigo ar do 22 May (consulta de 02/01/2027) não
+    dá nome anterior nem história; a página do kooora (team=1761) não abre (404); a busca na imprensa iemenita (althawra-
+    news.net) só acha o "22 مايو" entre os clubes de 2014. Reabre com fonte nova;
   - Al-Tadamun Hadramaut = Al-Tadamon (Mukalla) (1990/91, 1991/92) = Tadamun Mukalla (2023/24): a mesma cidade; a
     Wikipédia de 2023-24 liga ao artigo "Al-Tadamun Hadramaut" (fundado em 1959, em Mukalla);
   - Al-Samoon = Al-Samoun (Shihr) (1990/91, 1991/92) = Samoon (2023/24): o mesmo nome, de Hadramaut (a confirmar: a
