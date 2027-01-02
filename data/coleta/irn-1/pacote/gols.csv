@@ -169,8 +169,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0005,Zob Ahan,Reza Sahebi,76,,normal,RSSSF
 2001-0005,Zob Ahan,Reza Sahebi,90,,normal,RSSSF
 2001-0005,Zob Ahan,Saeed Ramezani,55,,normal,RSSSF
-2001-0005,Esteghlal Rasht,A.H.Salamibakhsh,42,,normal,RSSSF
-2001-0005,Esteghlal Rasht,A.H.Salamibakhsh,80,,normal,RSSSF
+2001-0005,Esteghlal Rasht,Amir-Hosseyn Salamibakhsh,42,,normal,RSSSF
+2001-0005,Esteghlal Rasht,Amir-Hosseyn Salamibakhsh,80,,normal,RSSSF
 2001-0006,Foolad,Kurosh Barmak,72,,normal,RSSSF
 2001-0006,Sepahan,Davood Dehghani,52,,normal,RSSSF
 2001-0006,Sepahan,Amin Musavi,63,,normal,RSSSF
@@ -191,7 +191,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0013,Esteghlal,Ahmad Momenzadeh,61,,normal,RSSSF
 2001-0013,Esteghlal,Ahmad Momenzadeh,84,,normal,RSSSF
 2001-0013,Esteghlal,Ali Samereh,75,,normal,RSSSF
-2001-0013,Esteghlal Rasht,Sa'eed Bayat,30,,normal,RSSSF
+2001-0013,Esteghlal Rasht,Saeed Bayat,30,,normal,RSSSF
 2001-0014,Pas Tehran,Majeed Noroozi,19,,normal,RSSSF
 2001-0014,Bargh Shiraz,Mehdi Shiri,68,,normal,RSSSF
 2001-0015,Persepolis,Behrooz Rahbarifard,30,,penalti,RSSSF
@@ -209,7 +209,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0019,Foolad,Rashid Hoveyzeh,59,,normal,RSSSF
 2001-0019,Foolad,Na'im Sa'davi,34,,penalti,RSSSF
 2001-0019,Foolad,Kazem Jenami,88,,normal,RSSSF
-2001-0021,Esteghlal Rasht,Sa'eed Bayat,13,,normal,RSSSF
+2001-0021,Esteghlal Rasht,Saeed Bayat,13,,normal,RSSSF
 2001-0021,Esteghlal Rasht,Peyman Sahebjam'ei,82,,penalti,RSSSF
 2001-0021,Tractor,Hadi Abdullahzadeh,15,,normal,RSSSF
 2001-0022,Sepahan,Leon Stepanian,49,,normal,RSSSF
@@ -219,7 +219,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0024,Saipa,Hosseyn Kazemi,81,,normal,RSSSF
 2001-0025,Tractor,Assadullah Tavakkoli,71,,normal,RSSSF
 2001-0025,Tractor,Assadullah Tavakkoli,88,,normal,RSSSF
-2001-0026,Esteghlal Rasht,Amir-Hoseyn Salamibakhsh,48,,normal,RSSSF
+2001-0026,Esteghlal Rasht,Amir-Hosseyn Salamibakhsh,48,,normal,RSSSF
 2001-0026,Paykan,Aliasghar Modirroosta,61,,normal,RSSSF
 2001-0026,Paykan,Majid Saleh,88,,normal,RSSSF
 2001-0028,Saipa,Farhad Khangoli,6,,normal,RSSSF
@@ -318,7 +318,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0090,Saipa,Farhad Khangoli,79,,normal,RSSSF
 2001-0090,Pas Tehran,Javad Nekoonam,55,,normal,RSSSF
 2001-0090,Pas Tehran,Ali Latifi,67,,normal,RSSSF
-2001-0092,Paykan,Ali-Asghar Modir-Roosta,78,,normal,RSSSF
+2001-0092,Paykan,Aliasghar Modirroosta,78,,normal,RSSSF
 2001-0093,Esteghlal,Sattar Hamedani,29,,normal,RSSSF
 2001-0093,Esteghlal,Sattar Hamedani,41,,normal,RSSSF
 2001-0094,Esteghlal,Farzad Majidi,19,,normal,RSSSF
@@ -328,7 +328,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0095,Bargh Shiraz,Mohammad Mansoori,9,,penalti,RSSSF
 2001-0096,Fajr Sepasi,Faraz Fatemi,2,,normal,RSSSF
 2001-0096,Fajr Sepasi,Reza Rezaei-Kamal,90,,penalti,RSSSF
-2001-0096,Paykan,Ali-Asghar Modir-Roosta,39,,penalti,RSSSF
+2001-0096,Paykan,Aliasghar Modirroosta,39,,penalti,RSSSF
 2001-0097,Tractor,Hosseyn Khatibi,75,,normal,RSSSF
 2001-0097,Tractor,Hosseyn Khatibi,86,,normal,RSSSF
 2001-0100,Esteghlal,Ali Samereh,5,,normal,RSSSF
@@ -404,7 +404,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0129,Fajr Sepasi,Amir Vaziri,6,,normal,RSSSF
 2001-0130,Zob Ahan,Samson Petrossian,85,,normal,RSSSF
 2001-0130,Zob Ahan,Reza Sahebi,90,,normal,RSSSF
-2001-0132,Foolad,Iman Mobali,84,,normal,RSSSF
+2001-0132,Foolad,Iman Mob'ali,84,,normal,RSSSF
 2002-0002,Paykan,Aliasghar Modirroosta,20,,penalti,RSSSF
 2002-0002,Paykan,Aliasghar Modirroosta,47,,normal,RSSSF
 2002-0002,Paykan,Saeed Lotfi,44,,normal,RSSSF
@@ -441,7 +441,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0018,Bargh Shiraz,Alireza Abbasfard,70,,normal,RSSSF
 2002-0018,Bargh Shiraz,Mohammad Mansoori,73,,normal,RSSSF
 2002-0019,Malavan,Bijan Hosseyni,5,,normal,RSSSF
-2002-0019,Saipa,Mohammad Mo'meni,83,,normal,RSSSF
+2002-0019,Saipa,Mohammad Momeni,83,,normal,RSSSF
 2002-0021,Esteghlal,Mohammad Navazi,55,,penalti,RSSSF
 2002-0021,Esteghlal,Sirous Dinmohammadi,68,,normal,RSSSF
 2002-0021,Esteghlal,Yadollah Akbari,85,,normal,RSSSF
@@ -473,8 +473,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0033,Pas Tehran,Abbas Aghaei,70,,normal,RSSSF
 2002-0033,Pas Tehran,Abbas Aghaei,77,,normal,RSSSF
 2002-0033,Saipa,Javad Kazemian,20,,normal,RSSSF
-2002-0033,Saipa,Mohammad Mo'meni,75,,normal,RSSSF
-2002-0033,Saipa,Mohammad Mo'meni,85,,normal,RSSSF
+2002-0033,Saipa,Mohammad Momeni,75,,normal,RSSSF
+2002-0033,Saipa,Mohammad Momeni,85,,normal,RSSSF
 2002-0034,Esteghlal,Farzad Majidi,9,,normal,RSSSF
 2002-0034,Esteghlal,Reza Nadernejad,30,,contra,RSSSF
 2002-0034,Esteghlal,Davud Seyyedabbasi,51,,normal,RSSSF
@@ -900,7 +900,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0022,Paykan,Tahmasebi,45,,normal,RSSSF
 2004-0022,Persepolis,Bagheri,62,,normal,RSSSF
 2004-0023,Damash Gilan,Nori,34,,normal,RSSSF
-2004-0023,Damash Gilan,Salami Bakhsh,46,,normal,RSSSF
+2004-0023,Damash Gilan,Salamibakhsh,46,,normal,RSSSF
 2004-0023,Damash Gilan,Khojoeian,85,,normal,RSSSF
 2004-0023,Bargh Shiraz,Gh.Abaasfard,45,,normal,RSSSF
 2004-0023,Bargh Shiraz,Amiri,79,,normal,RSSSF
@@ -919,8 +919,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0030,Esteghlal,Navazi,60,,normal,RSSSF
 2004-0031,Foolad,Mobali,54,,normal,RSSSF
 2004-0031,Foolad,Mobali,87,,normal,RSSSF
-2004-0031,Esteghlal Ahvaz,Khalifeh Asl,45,,normal,RSSSF
-2004-0031,Esteghlal Ahvaz,Khalifeh Asl,74,,normal,RSSSF
+2004-0031,Esteghlal Ahvaz,Khalifehasl,45,,normal,RSSSF
+2004-0031,Esteghlal Ahvaz,Khalifehasl,74,,normal,RSSSF
 2004-0033,Saipa,Yousefi,49,,normal,RSSSF
 2004-0033,Pas Tehran,Bayatinia,4,,normal,RSSSF
 2004-0033,Pas Tehran,Bayatinia,80,,normal,RSSSF
@@ -967,7 +967,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0050,Esteghlal,Samereh,31,,normal,RSSSF
 2004-0050,Esteghlal,Samereh,72,,normal,RSSSF
 2004-0050,Esteghlal,Enayati,90,,normal,RSSSF
-2004-0050,Aboomoslem,Razaghi Rad,10,,normal,RSSSF
+2004-0050,Aboomoslem,Razaghirad,10,,normal,RSSSF
 2004-0050,Aboomoslem,Fazli,50,,normal,RSSSF
 2004-0050,Aboomoslem,Fazli,65,,normal,RSSSF
 2004-0052,Esteghlal Ahvaz,Eidizadeh,27,,normal,RSSSF
@@ -2144,7 +2144,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0182,Esteghlal,Reza Enayati,67,,normal,RSSSF
 2006-0183,Persepolis,Javad Kazemian,5,,normal,RSSSF
 2006-0183,Persepolis,Javad Kazemian,47,,normal,RSSSF
-2006-0183,Bargh Shiraz,Anis Mešanovic,18,,normal,RSSSF
+2006-0183,Bargh Shiraz,Enes Mešanović,18,,normal,RSSSF
 2006-0184,Malavan,Hanif Omranzadeh,51,,normal,RSSSF
 2006-0184,Malavan,Mohamad Gholamin,61,,normal,RSSSF
 2006-0186,Sepahan,Jalal Akbari,79,,normal,RSSSF
@@ -2218,7 +2218,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0211,Fajr Sepasi,Gholamreza Rezaei,68,,normal,RSSSF
 2006-0212,Zob Ahan,Faraz Fatemi,77,,normal,RSSSF
 2006-0212,Zob Ahan,Esmaeil Farhadi,89,,normal,RSSSF
-2006-0212,Bargh Shiraz,Anis Mešanovic,31,,normal,RSSSF
+2006-0212,Bargh Shiraz,Enes Mešanović,31,,normal,RSSSF
 2006-0213,Esteghlal Ahvaz,Gholamreza Eidizadeh,40,,normal,RSSSF
 2006-0213,Saipa,Amir Vaziri,32,,penalti,RSSSF
 2006-0213,Saipa,Ali Ebrahimian,83,,normal,RSSSF

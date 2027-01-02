@@ -36,8 +36,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1971/72,11,Pas Kermanshah,2,1,0,1,3,5,2,,,RSSSF (com o campeão e o vice oficiais em cima),"fase regional, Região B: 3º da região; números da fase de grupos regional"
 1971/72,12,Esteghlal Ahvaz,2,1,0,1,1,6,2,,,RSSSF (com o campeão e o vice oficiais em cima),"fase regional, Região C: 3º da região; números da fase de grupos regional"
 1971/72,13,Taj Gonbad,3,2,1,0,7,2,5,,,RSSSF (com o campeão e o vice oficiais em cima),"fase regional, Região A: 4º da região; números da fase de grupos regional"
-1971/72,14,Arya Mashhad,2,1,1,0,2,1,3,,,RSSSF (com o campeão e o vice oficiais em cima),"fase regional, Região B: 4º da região; números da fase de grupos regional"
-1971/72,15,Tractor,2,1,1,0,2,1,3,,,RSSSF (com o campeão e o vice oficiais em cima),"fase regional, Região C: 4º da região; números da fase de grupos regional"
+1971/72,14,Tractor,2,1,1,0,2,1,3,,,RSSSF (com o campeão e o vice oficiais em cima),"fase regional, Região C: 4º da região; números da fase de grupos regional"
+1971/72,15,Arya Mashhad,2,1,1,0,2,1,3,,,RSSSF (com o campeão e o vice oficiais em cima),"fase regional, Região B: 4º da região; números da fase de grupos regional"
 1971/72,16,Taj Kohgiluyeh,3,0,3,0,2,2,3,,,RSSSF (com o campeão e o vice oficiais em cima),"fase regional, Região D: 4º da região; números da fase de grupos regional"
 1971/72,17,Giv Bandar Pahlavi,3,1,1,1,5,7,3,,,RSSSF (com o campeão e o vice oficiais em cima),"fase regional, Região D: eliminado nos grupos; números da fase de grupos regional"
 1971/72,18,Khane Javanan Isfahan,3,1,1,1,2,6,3,,,RSSSF (com o campeão e o vice oficiais em cima),"fase regional, Região A: eliminado nos grupos; números da fase de grupos regional"
@@ -88,8 +88,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1975/76,12,Ararat,30,8,10,12,23,31,26,,,RSSSF (com o campeão e o vice oficiais em cima),
 1975/76,13,Niru Ahvaz,30,7,11,12,28,32,25,,,RSSSF (com o campeão e o vice oficiais em cima),
 1975/76,14,Bargh Shiraz,30,4,16,10,20,29,24,,,RSSSF (com o campeão e o vice oficiais em cima),
-1975/76,15,Rah Ahan,30,5,14,11,19,29,24,,,RSSSF (com o campeão e o vice oficiais em cima),
-1975/76,16,Tractor,30,4,11,15,21,41,19,,,RSSSF (com o campeão e o vice oficiais em cima),
+1975/76,15,Rah Ahan,30,5,14,11,19,29,24,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado (Wikipédia en: ""relegated = Rah Ahan, Tractor Sazi""; Wikipédia fa; os 2 últimos, fora da 1976/77)"
+1975/76,16,Tractor,30,4,11,15,21,41,19,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado (Wikipédia en: ""relegated = Rah Ahan, Tractor Sazi""; Wikipédia fa; os 2 últimos, fora da 1976/77)"
 1976/77,1,Pas Tehran,30,13,13,4,34,14,39,,campeao,RSSSF (com o campeão e o vice oficiais em cima),
 1976/77,2,Persepolis,30,10,17,3,25,18,37,,,RSSSF (com o campeão e o vice oficiais em cima),
 1976/77,3,Shahbaz,30,13,10,7,36,24,36,,,RSSSF (com o campeão e o vice oficiais em cima),
@@ -165,12 +165,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1991/92,3,Persepolis,22,13,5,4,30,12,31,,,RSSSF (com o campeão e o vice oficiais em cima),
 1991/92,4,Malavan,22,9,8,5,21,11,26,,,RSSSF (com o campeão e o vice oficiais em cima),
 1991/92,5,Jonoob Ahvaz,22,7,8,7,25,26,22,,,RSSSF (com o campeão e o vice oficiais em cima),
-1991/92,6,Sepahan,22,9,4,9,20,30,22,,,RSSSF (com o campeão e o vice oficiais em cima),
+1991/92,6,Sepahan,22,9,4,9,20,30,22,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado (RSSSF iran91: ""Sepahan and Esteghlal Rasht were relegated; in the case of Sepahan presumably as a punishment""; Wikipédias en e fa)"
 1991/92,7,Nassaji Mazandaran,22,6,8,8,16,22,20,,,RSSSF (com o campeão e o vice oficiais em cima),
 1991/92,8,Esteghlal Ahvaz,22,6,7,9,25,23,19,,,RSSSF (com o campeão e o vice oficiais em cima),
 1991/92,9,Koma Shiraz,22,4,9,9,9,21,17,,,RSSSF (com o campeão e o vice oficiais em cima),
 1991/92,10,Tractor,22,5,6,11,25,32,16,,,RSSSF (com o campeão e o vice oficiais em cima),
-1991/92,11,Esteghlal Rasht,22,4,7,11,13,21,15,,,RSSSF (com o campeão e o vice oficiais em cima),
+1991/92,11,Esteghlal Rasht,22,4,7,11,13,21,15,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado (RSSSF iran91: ""Sepahan and Esteghlal Rasht were relegated; in the case of Sepahan presumably as a punishment""; Wikipédias en e fa)"
 1991/92,12,Aboomoslem,22,3,4,15,14,36,10,,,RSSSF (com o campeão e o vice oficiais em cima),
 1992/93,1,Pas Tehran,14,5,7,2,20,14,17,,campeao,RSSSF (com o campeão e o vice oficiais em cima),campeão
 1992/93,2,Persepolis,14,6,6,2,23,11,18,,,RSSSF (com o campeão e o vice oficiais em cima),vice
@@ -184,10 +184,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992/93,10,Esteghlal Ahvaz,14,4,6,4,17,17,14,,,RSSSF (com o campeão e o vice oficiais em cima),
 1992/93,11,Bargh Shiraz,14,4,6,4,9,16,14,,,RSSSF (com o campeão e o vice oficiais em cima),
 1992/93,12,Nassaji Mazandaran,14,3,5,6,15,17,11,,,RSSSF (com o campeão e o vice oficiais em cima),
-1992/93,13,Koma Shiraz,14,2,6,6,14,8,10,,,RSSSF (com o campeão e o vice oficiais em cima),
-1992/93,14,Vahdat Sari,14,3,2,9,16,22,9,1,,RSSSF (com o campeão e o vice oficiais em cima),
-1992/93,15,Aboomoslem,14,1,7,6,10,21,7,-2,,RSSSF (com o campeão e o vice oficiais em cima),
-1992/93,16,Sepidrood,14,2,3,9,9,21,7,,,RSSSF (com o campeão e o vice oficiais em cima),
+1992/93,13,Koma Shiraz,14,2,6,6,14,8,10,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado (Wikipédia en: ""Relegated teams to 2nd Division: Koma Shiraz, Aboumoslem, Sepidrood, Vahdat Sari""; Wikipédia fa; os 2 últimos de cada grupo, fora da 1993/94)"
+1992/93,14,Vahdat Sari,14,3,2,9,16,22,9,1,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado (Wikipédia en: ""Relegated teams to 2nd Division: Koma Shiraz, Aboumoslem, Sepidrood, Vahdat Sari""; Wikipédia fa; os 2 últimos de cada grupo, fora da 1993/94)"
+1992/93,15,Aboomoslem,14,1,7,6,10,21,7,-2,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado (Wikipédia en: ""Relegated teams to 2nd Division: Koma Shiraz, Aboumoslem, Sepidrood, Vahdat Sari""; Wikipédia fa; os 2 últimos de cada grupo, fora da 1993/94)"
+1992/93,16,Sepidrood,14,2,3,9,9,21,7,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado (Wikipédia en: ""Relegated teams to 2nd Division: Koma Shiraz, Aboumoslem, Sepidrood, Vahdat Sari""; Wikipédia fa; os 2 últimos de cada grupo, fora da 1993/94)"
 1993/94,1,Saipa,26,10,14,2,41,22,34,,campeao,RSSSF (com o campeão e o vice oficiais em cima),
 1993/94,2,Persepolis,26,10,11,5,40,25,31,,,RSSSF (com o campeão e o vice oficiais em cima),
 1993/94,3,Jonoob Ahvaz,26,13,5,8,33,21,31,,,RSSSF (com o campeão e o vice oficiais em cima),
@@ -238,10 +238,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1995/96,10,Polyacryl,30,10,8,12,33,39,38,,,RSSSF (com o campeão e o vice oficiais em cima),
 1995/96,11,Shamoushak,30,10,8,12,28,38,38,,,RSSSF (com o campeão e o vice oficiais em cima),
 1995/96,12,Malavan,30,9,10,11,21,25,37,,,RSSSF (com o campeão e o vice oficiais em cima),
-1995/96,13,Jonoob Ahvaz,30,9,9,12,26,39,36,,,RSSSF (com o campeão e o vice oficiais em cima),
-1995/96,14,Ararat,30,8,7,15,27,39,31,,,RSSSF (com o campeão e o vice oficiais em cima),
-1995/96,15,Shahrdari Tabriz,30,6,10,14,24,34,28,,,RSSSF (com o campeão e o vice oficiais em cima),
-1995/96,16,Saipa,30,5,13,12,31,42,28,,,RSSSF (com o campeão e o vice oficiais em cima),
+1995/96,13,Jonoob Ahvaz,30,9,9,12,26,39,36,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado (Wikipédias en e fa; RSSSF iran97: ""Promoted: Fajr Sepasi, Saypa (Tehran), Foulad (Ahvaz; formerly Jonoob), Shahrdari (Tabriz)""; os 4 últimos)"
+1995/96,14,Ararat,30,8,7,15,27,39,31,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado (Wikipédias en e fa; RSSSF iran97: ""Promoted: Fajr Sepasi, Saypa (Tehran), Foulad (Ahvaz; formerly Jonoob), Shahrdari (Tabriz)""; os 4 últimos)"
+1995/96,15,Shahrdari Tabriz,30,6,10,14,24,34,28,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado (Wikipédias en e fa; RSSSF iran97: ""Promoted: Fajr Sepasi, Saypa (Tehran), Foulad (Ahvaz; formerly Jonoob), Shahrdari (Tabriz)""; os 4 últimos)"
+1995/96,16,Saipa,30,5,13,12,31,42,28,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado (Wikipédias en e fa; RSSSF iran97: ""Promoted: Fajr Sepasi, Saypa (Tehran), Foulad (Ahvaz; formerly Jonoob), Shahrdari (Tabriz)""; os 4 últimos)"
 1996/97,1,Persepolis,30,17,8,5,52,24,59,,campeao,RSSSF (com o campeão e o vice oficiais em cima),
 1996/97,2,Bahman,30,15,8,7,49,32,53,,,RSSSF (com o campeão e o vice oficiais em cima),
 1996/97,3,Sepahan,30,14,8,8,37,29,50,,,RSSSF (com o campeão e o vice oficiais em cima),
@@ -403,7 +403,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006/07,12,Bargh Shiraz,30,8,9,13,35,45,33,,,RSSSF (com o campeão e o vice oficiais em cima),
 2006/07,13,Saba Battery,30,7,11,12,28,31,32,,,RSSSF (com o campeão e o vice oficiais em cima),
 2006/07,14,Malavan,30,7,11,12,21,30,32,,,RSSSF (com o campeão e o vice oficiais em cima),
-2006/07,15,Foolad,30,5,13,12,24,33,28,,,RSSSF (com o campeão e o vice oficiais em cima),
+2006/07,15,Foolad,30,5,13,12,24,33,28,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado: perdeu a final da repescagem para o Rah Ahan, 0-1 na prorrogação (RSSSF iran07; Wikipédia en)"
 2006/07,16,Rah Ahan,30,2,14,14,30,45,20,,,RSSSF (com o campeão e o vice oficiais em cima),
 2007/08,1,Persepolis,34,18,11,5,55,34,59,-6,campeao,RSSSF (com o campeão e o vice oficiais em cima),
 2007/08,2,Sepahan,34,17,10,7,53,38,58,-3,,RSSSF (com o campeão e o vice oficiais em cima),
@@ -526,7 +526,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013/14,11,Rah Ahan,30,7,10,13,25,34,31,,,RSSSF (com o campeão e o vice oficiais em cima),
 2013/14,12,Esteghlal Khuzestan,30,6,11,13,26,37,29,,,RSSSF (com o campeão e o vice oficiais em cima),
 2013/14,13,Zob Ahan,30,6,11,13,24,36,29,,,RSSSF (com o campeão e o vice oficiais em cima),
-2013/14,14,Fajr Sepasi,30,6,11,13,20,34,29,,,RSSSF (com o campeão e o vice oficiais em cima),
+2013/14,14,Fajr Sepasi,30,6,11,13,20,34,29,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),"rebaixado: perdeu a repescagem para o Paykan (RSSSF iran2014: ""Peykan (Tehran) promoted, Fajr-Sepasi (Shiraz) relegated""; Wikipédia en)"
 2013/14,15,Damash Gilan,30,5,12,13,30,40,26,-1,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),
 2013/14,16,Mes Kerman,30,1,19,10,21,36,22,,rebaixado,RSSSF (com o campeão e o vice oficiais em cima),
 2014/15,1,Sepahan,30,17,8,5,46,27,59,,campeao,RSSSF (com o campeão e o vice oficiais em cima),
@@ -720,4 +720,4 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2025/26,13,Shams Azar,23,3,13,7,15,19,22,,,RSSSF,
 2025/26,14,Aluminium Arak,22,5,7,10,14,21,22,,,RSSSF,
 2025/26,15,Zob Ahan,21,3,10,8,12,19,19,,,RSSSF,
-2025/26,16,Mes Rafsanjan,22,3,6,13,13,29,15,,,RSSSF,
+2025/26,16,Mes Rafsanjan,22,3,6,13,13,29,15,,rebaixado,RSSSF,"rebaixado: perdeu a repescagem para o Sanat Naft, 0-3 em 22/07/2026 (RSSSF iran2026: ""Sanat-Naft (Abadan) promoted, Mes (Rafsanjan) relegated""; Wikipédia en)"

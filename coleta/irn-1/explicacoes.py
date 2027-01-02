@@ -231,4 +231,46 @@ GRAFIA_RSSSF = {
     (2001, "Saipa", "Behnam Abolghasempur"): "Behnam Abolghasempour",
     (2004, "Bargh Shiraz", "mansouri"): "Mansouri",
     (2004, "Pas Tehran", "bayatinia"): "Bayatinia",
+    # RC5-610 (revisão de 02/01/2027, D-313): grafias do mesmo autor no mesmo clube e temporada que só diferem por
+    # apóstrofo, hífen, espaço ou transliteração (revisao/RC6/AS22/grafias.txt); fica a grafia da lista "Topscorers" da
+    # página quando ela traz o jogador, senão a do mesmo clube na temporada vizinha (D-313), senão a mais usada
+    (2001, "Esteghlal Rasht", "Sa'eed Bayat"): "Saeed Bayat",   # 2001/02, Esteghlal Rasht: "Saeed Bayat"
+    (2001, "Foolad", "Iman Mobali"): "Iman Mob'ali",   # 2001/02, Foolad: "Iman Mob'ali" (3 gols)
+    (2001, "Paykan", "Ali-Asghar Modir-Roosta"): "Aliasghar Modirroosta",   # Topscorers de iran02 (Peykan)
+    (2001, "Esteghlal Rasht", "A.H.Salamibakhsh"): "Amir-Hosseyn Salamibakhsh",   # Topscorers de iran01 (Esteghlal R)
+    (2001, "Esteghlal Rasht", "Amir-Hoseyn Salamibakhsh"): "Amir-Hosseyn Salamibakhsh",
+    (2002, "Saipa", "Mohammad Mo'meni"): "Mohammad Momeni",   # Topscorers de iran01 (Saipa, a temporada anterior)
+    (2004, "Damash Gilan", "Salami Bakhsh"): "Salamibakhsh",   # 3 x 1
+    (2004, "Esteghlal Ahvaz", "Khalifeh Asl"): "Khalifehasl",   # 5 x 2
+    (2004, "Aboomoslem", "Razaghi Rad"): "Razaghirad",   # 6 x 1
+    # RC5-607: o bósnio do Bargh Shiraz é Enes Mešanović (Wikipédia en "Enes Mešanović": Tuzla, 1975; Bargh Shiraz);
+    # "Anis" é a transliteração da RSSSF (iran06). Valor (grafia, nota no jogo)
+    (2006, "Bargh Shiraz", "Anis Mešanovic"): ("Enes Mešanović", "autor: Enes Mešanović (a RSSSF escreve \"Anis Mešanovic\"; "
+                                                "Wikipédia en Enes Mešanović)"),
+}
+
+# RC5-603 (revisão de 02/01/2027): rebaixados que a tabela da RSSSF não marca, conferidos edição a edição (RSSSF, Wikipédia
+# en e fa da temporada, a temporada seguinte do pacote): (ano em que a temporada termina) -> {clube: prova}. Ficam sem a
+# marca, por falta de 2ª fonte: 1976/77 Ararat e Aboomoslem e 1977/78 Sepahan e Rah Ahan (só as Wikipédias en e fa; a
+# RSSSF não diz e eles não estão na linha de corte), 1992/93 Polyacryl (8º) e Esteghlal (5º) (idem: "Relegated to 3rd
+# Division"); 2003/04 Saipa e Shamoushak (a en põe no infobox, mas a RSSSF iran04 dá a repescagem vencida e os 2 estão na
+# 2004/05); 2006/07 Rah Ahan (venceu a repescagem: "Rah-Ahan play at top level 2007/08", RSSSF iran07); 2014/15 Esteghlal
+# Khuzestan (venceu a repescagem contra o Mes Kerman, Wikipédia en; o "Esteghlal (Ahvaz) relegated" da iran2015 é o outro
+# clube, o Esteghlal Ahvaz da 2ª divisão)
+REBAIXADOS = {
+    1976: dict.fromkeys(("Rah Ahan", "Tractor"), "rebaixado (Wikipédia en: \"relegated = Rah Ahan, Tractor Sazi\"; Wikipédia fa; "
+                                                 "os 2 últimos, fora da 1976/77)"),
+    1992: dict.fromkeys(("Sepahan", "Esteghlal Rasht"), "rebaixado (RSSSF iran91: \"Sepahan and Esteghlal Rasht were relegated; "
+                                                        "in the case of Sepahan presumably as a punishment\"; Wikipédias en e fa)"),
+    1993: dict.fromkeys(("Koma Shiraz", "Vahdat Sari", "Aboomoslem", "Sepidrood"),
+                        "rebaixado (Wikipédia en: \"Relegated teams to 2nd Division: Koma Shiraz, Aboumoslem, Sepidrood, Vahdat "
+                        "Sari\"; Wikipédia fa; os 2 últimos de cada grupo, fora da 1993/94)"),
+    1996: dict.fromkeys(("Jonoob Ahvaz", "Ararat", "Shahrdari Tabriz", "Saipa"),
+                        "rebaixado (Wikipédias en e fa; RSSSF iran97: \"Promoted: Fajr Sepasi, Saypa (Tehran), Foulad (Ahvaz; "
+                        "formerly Jonoob), Shahrdari (Tabriz)\"; os 4 últimos)"),
+    2007: {"Foolad": "rebaixado: perdeu a final da repescagem para o Rah Ahan, 0-1 na prorrogação (RSSSF iran07; Wikipédia en)"},
+    2014: {"Fajr Sepasi": "rebaixado: perdeu a repescagem para o Paykan (RSSSF iran2014: \"Peykan (Tehran) promoted, Fajr-Sepasi "
+                          "(Shiraz) relegated\"; Wikipédia en)"},
+    2026: {"Mes Rafsanjan": "rebaixado: perdeu a repescagem para o Sanat Naft, 0-3 em 22/07/2026 (RSSSF iran2026: \"Sanat-Naft "
+                            "(Abadan) promoted, Mes (Rafsanjan) relegated\"; Wikipédia en)"},
 }
