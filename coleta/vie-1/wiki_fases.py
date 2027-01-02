@@ -38,14 +38,17 @@ FASE = {"first phase": "Primeira fase", "second phase": P.SF2, "final round": "F
         "relegation play-offs": P.RP}
 # temporadas desta parte (a RSSSF quase sem dados)
 TEMPORADAS = {"1986", "1987", "1989", "1990", "1991", "1992", "1993/94", "1995", "1996"}
-# jogos da RSSSF que a Wikipédia não tem: (temporada) -> [(fase, grupo, mandante, visitante, gm, gv, pm, pv, obs)]
+# jogos da RSSSF que a Wikipédia não tem: (temporada) -> [(fase, grupo, mandante, visitante, gm, gv, pm, pv, obs)]; o
+# empate sem placar ("drw", código comum a, 02/01/2027) vem com gm e gv None e fica "emp" (RESULTADO_SEM_PLACAR)
 JOGOS_RSSSF: dict = {
     # 1986: a RSSSF tem os 5 jogos do Cảng Sài Gòn na segunda fase ("Results Saigon Port", fonte: o próprio clube); a
     # tabela da Wikipédia (VFF) fecha com eles no Cảng Sài Gòn
     # (os nomes em inglês da página, já com o clube: Saigon Port, Army Club, Ha Nam Ninh Industry, HCM City Industrial
     # Department, HCM City Custom, HCM City Police)
     "1986": [(P.SF2, "", "Thành phố Hồ Chí Minh", "Thể Công-Viettel", 2, 0, None, None, ""),
-             (P.SF2, "", "Thành phố Hồ Chí Minh", "Nam Định", 0, 0, 4, 1, "empate decidido nos pênaltis (4-1)"),
+             (P.SF2, "", "Thành phố Hồ Chí Minh", "Nam Định", None, None, 4, 1,
+              "empate sem placar conhecido (RSSSF: \"Saigon Port drw Ha Nam Ninh Industry [4-1 pen]\"; a página diz só "
+              "que foi empate), decidido nos pênaltis (4-1)"),
              (P.SF2, "", "Thành phố Hồ Chí Minh", "Sở Công nghiệp TP Hồ Chí Minh", 2, 1, None, None, ""),
              (P.SF2, "", "Thành phố Hồ Chí Minh", "Hải Quan", 4, 1, None, None, ""),
              (P.SF2, "", "Thành phố Hồ Chí Minh", "Công An TP Hồ Chí Minh (1979)", 1, 0, None, None, "")],
@@ -237,6 +240,8 @@ def edicao(of: dict, I) -> dict:
     for fase, grupo, m, v, gm, gv, pm, pv, obs in JOGOS_RSSSF.get(tp, []):
         j = F._novo(m, v, gm, gv, None, "RSSSF", F.ler_rsssf.ARQUIVO[tp][:-5], fase=fase, grupo=grupo,
                     pm=pm, pv=pv, prorrogacao=pm is not None, obs=[obs] if obs else [])
+        if gm is None:   # "drw": empate sem placar (código comum a)
+            j["esp"] = "emp"
         r["jogos"].append(j)
         r["fonte_jogos"] = "Wikipédia e RSSSF"
     if not r["jogos"]:

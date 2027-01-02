@@ -51,7 +51,9 @@ agregada da RSSSF (1980 a 1985), as tabelas finais dos dois grupos da segunda fa
 cada fase, pela posição no grupo (1986 a 1996; 1995, a ordem do artigo; o grupo B de 1987 pela tabela impressa no PDF
 da VFF, D-287). Pontos por vitória tirados da tabela.
 Rebaixado: o marcado na tabela e, com a nota da prova, o que perdeu a repescagem ("NB: X relegated") ou ficou abaixo da
-linha de corte (explicacoes.REBAIXADO_NOTA, 30/12/2026). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (com os
+linha de corte (explicacoes.REBAIXADO_NOTA, 30/12/2026); o que caiu no campo e ficou pela vaga de outro fica com a
+marca e a nota (D-269 e D-319: 2003, 2009, 2011 e 2012; explicacoes.REBAIXADO_FICOU). O "drw" de 1986 (empate sem
+placar, decidido nos pênaltis) fica "emp" sem gols (código comum a). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (com os
 autores do transfermarkt e da Wikipédia vi, só quando a soma dá a lista da Wikipédia en); em 1997 e 1998, o do PDF da
 VFF. Autores dos gols: a RSSSF; nos jogos sem autor, o transfermarkt e a Wikipédia vi, só quando os gols com autor somam
 o placar do jogo, lado a lado (o placar do pacote não muda; as diferenças ficam na conferência). Datas (regra D-228,

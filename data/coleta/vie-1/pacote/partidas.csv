@@ -644,7 +644,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0135,1985,Repescagem do rebaixamento,,5,,,Than Quảng Ninh (1956),Đà Nẵng,2,1,,,,,,,RSSSF,viet85,,
 1985-0136,1985,Repescagem do rebaixamento,,5,,,Khánh Hòa (1976),Hà Nội (1956),5,1,,,,,,,RSSSF,viet85,,
 1986-0001,1986,Segunda fase,,,,,Thành phố Hồ Chí Minh,Thể Công-Viettel,2,0,,,,,,,RSSSF,viet86,,
-1986-0002,1986,Segunda fase,,,,,Thành phố Hồ Chí Minh,Nam Định,0,0,4,1,,,,,RSSSF,viet86,,empate decidido nos pênaltis (4-1); com prorrogação; Thành phố Hồ Chí Minh venceu nos pênaltis por 4-1
+1986-0002,1986,Segunda fase,,,,,Thành phố Hồ Chí Minh,Nam Định,,,4,1,emp,,,,RSSSF,viet86,,"empate sem placar conhecido (RSSSF: ""Saigon Port drw Ha Nam Ninh Industry [4-1 pen]""; a página diz só que foi empate), decidido nos pênaltis (4-1); com prorrogação; Thành phố Hồ Chí Minh venceu nos pênaltis por 4-1"
 1986-0003,1986,Segunda fase,,,,,Thành phố Hồ Chí Minh,Sở Công nghiệp TP Hồ Chí Minh,2,1,,,,,,,RSSSF,viet86,,
 1986-0004,1986,Segunda fase,,,,,Thành phố Hồ Chí Minh,Hải Quan,4,1,,,,,,,RSSSF,viet86,,
 1986-0005,1986,Segunda fase,,,,,Thành phố Hồ Chí Minh,Công An TP Hồ Chí Minh (1979),1,0,,,,,,,RSSSF,viet86,,

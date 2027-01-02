@@ -22,7 +22,9 @@
 - Recado da revisão de 02/01/2027: a ordem dos eliminados na mesma fase pela campanha toda (D-295, RC5-597;
   parte2._ordem_eliminados); o rebaixado no campo que jogou a 1ª divisão seguinte fica com a marca e a nota de como
   ficou (D-269, RC5-598: 2003, 2009, 2011; explicacoes.REBAIXADO_FICOU); o ano dos nomes de fonte é o da temporada, sem
-  o ANO_INICIO (RC5-599: os de 2012 voltam a 2012).
+  o ANO_INICIO (RC5-599: os de 2012 voltam a 2012). 2º recado de 02/01/2027: D-319 (o que caiu no campo e ficou pela
+  vaga de outro fica com a marca também quando a linha da tabela não a dá: 2012 Hải Phòng, explicacoes.REBAIXADO_FICOU);
+  código comum a (o "drw" de 1986, Cảng Sài Gòn x Nam Định, fica "emp" sem gols, com os pênaltis; wiki_fases.JOGOS_RSSSF).
 
 Uso: python coleta/vie-1/importar.py [temporada ...]   (ex.: 2003 2011)
 """
@@ -781,6 +783,8 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
         if (tp, x["clube"]) in REBAIXADO_NOTA:   # o rebaixado que a linha da tabela não marca (VIE1-004)
             caiu = True
             obs_linha[x["clube"]] = "; ".join(o for o in (obs_linha.get(x["clube"]), REBAIXADO_NOTA[(tp, x["clube"])]) if o)
+        if (tp, x["clube"]) in REBAIXADO_FICOU:   # D-319: caiu no campo (a linha de corte) e ficou pela vaga de outro
+            caiu = True
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         if sit == "rebaixado" and (tp, x["clube"]) in REBAIXADO_FICOU:   # D-269: caiu no campo e ficou (RC5-598)
             obs_linha[x["clube"]] = "; ".join(o for o in (obs_linha.get(x["clube"]), REBAIXADO_FICOU[(tp, x["clube"])]) if o)
@@ -895,6 +899,8 @@ def main() -> None:
                 if not j.get("vencedor"):
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
+            if j.get("esp"):   # resultado sem placar: "bt"/"lt" -> vit_m/vit_v, "drw" -> emp (código comum a, 02/01/2027)
+                esp = j["esp"]
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
