@@ -40,7 +40,7 @@ from clubes_lib import CLUBES, clube  # noqa: E402
 from explicacoes import (ARTILHEIRO_RSSSF, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, SUSPENSO,  # noqa: E402
                          TABELA_RSSSF, VICE)
 from explicacoes import NAO_REBAIXADO, REBAIXADO, SEGUNDA_FONTE_ART  # noqa: E402
-from explicacoes import DATA_JOGO, MESMO_JOGADOR, NOME_EPOCA  # noqa: E402
+from explicacoes import DATA_JOGO, GRAFIA_UMA_LETRA, MESMO_JOGADOR, NOME_EPOCA  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -844,9 +844,15 @@ def main() -> None:
                     g["jogador"] = novo
         n1, _ = grafias(r["jogos"])
         n1 += sum(1 for (t, _, _) in MESMO_JOGADOR if t == tp)
-        if n1:
-            r["obs"].append(f"autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): {n1} que só mudam "
-                            "por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada)")
+        for j in r["jogos"]:   # RC5-669: as grafias a uma letra do mesmo jogador (explicacoes.GRAFIA_UMA_LETRA)
+            for g in j.get("gols") or []:
+                g["jogador"] = GRAFIA_UMA_LETRA.get((tp, g["clube"], g.get("jogador")), g.get("jogador"))
+        n_d1 = sum(1 for (t, _, _) in GRAFIA_UMA_LETRA if t == tp)
+        if n1 or n_d1:
+            r["obs"].append("autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): " + "; ".join(
+                t for t in (f"{n1} que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais "
+                            "usada)" if n1 else "", f"{n_d1} a uma letra, a letra trocada (fica a mais usada)" if n_d1 else "")
+                if t))
             ed_l[-1]["observacao"] = "; ".join(r["obs"])
         jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem", j["data"]) or "",
                                                   j.get("rodada") or 0))

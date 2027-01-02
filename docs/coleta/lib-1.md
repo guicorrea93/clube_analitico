@@ -361,7 +361,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - Al-Bourj: -6 ponto(s) na tabela (RSSSF; punição ou bônus).
 - correção na página da RSSSF: a tabela final da RSSSF dá ao Al-Ahli de Saida 5 vitórias, 6 empates e 10 derrotas (21, para 22 jogos); os 22 jogos da página dão 5-7-10, que fecham os 22 pontos (5x3+7), e a tabela da Wikipédia também dá 5-7-10.
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 4 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 4 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada); 9 a uma letra, a letra trocada (fica a mais usada).
 - Artilheiro: Haytham Zein (Al-Tadamon de Tiro), 15.
 
 ### 1999/00
@@ -371,7 +371,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - correção na página da RSSSF: autores com aspas duplas no lugar do apóstrofo do minuto ("(47\")"): o 47º minuto.
 - correção na página da RSSSF: autores com o parêntese dos minutos sem fechar ("(56'; 68' -"): os dois gols do Didier Tanboura.
 - correção na página da RSSSF: 5ª rodada: a linha dos autores de Salam 1-2 Ansar não fecha o colchete, e a leitura engolia o jogo seguinte (Akha'a Al-Ahli 0-1 Tadamon); com o colchete a temporada tem os 132 jogos e a tabela fecha.
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada); 6 a uma letra, a letra trocada (fica a mais usada).
 - Artilheiro: Saheb Abbas (Salam Zgharta), 14; Toninho Santos (Al-Ansar de Beirute), 14.
 
 ### 2000/01
@@ -380,13 +380,14 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - os jogos da temporada inteira e a tabela "revogada" da RSSSF ("Revoked Final Table"); os 6 jogos manipulados ficaram com a derrota por 0-2 dada aos dois clubes; a federação primeiro anulou os jogos dos 7 clubes envolvidos (a tabela oficial provisória, só com Ansar, Nejmeh, Sagesse, Racing e Homenetmen, deu o título ao Ansar) e em outubro de 2001 cancelou o campeonato: sem campeão, sem rebaixamento, e dois clubes subiram (Bourj e Ahed).
 - sem campeão: temporada anulada pelo escândalo de manipulação de resultados (RSSSF: "withheld", "Season annulled"; Wikipédia: "Abandoned"): o título foi dado primeiro ao Tadamon, depois ao Nejmeh e ao Ansar, e em outubro de 2001 a federação cancelou o campeonato (sem campeão, sem rebaixamento); a classificação é a tabela revogada da RSSSF (a de todos os jogos).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 3 a uma letra, a letra trocada (fica a mais usada).
 - Artilheiro: Erol McPharlane (Nejmeh), 21.
 
 ### 2001/02
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada); 7 a uma letra, a letra trocada (fica a mais usada).
 - Artilheiro: Mahmoud Majid (Shabab Al-Sahel), 24.
 
 ### 2002/03
@@ -403,7 +404,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
 - correção na página da RSSSF: 1ª rodada: a linha dos autores de Homenetmen 1-1 Safa não fecha o colchete, e a leitura engolia a data seguinte ([Oct 26]): os jogos de 26/10 ficavam com a data de 25/10.
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada); 15 a uma letra, a letra trocada (fica a mais usada).
 - Diferenças: tabela RSSSF x Wikipédia, Homenmen de Beirute: 22 6-3-13 16-37 x 22 4-4-14 31-54; tabela RSSSF x Wikipédia, Homenetmen de Beirute: 22 4-4-14 31-54 x 22 6-3-13 16-37.
 - Artilheiro: Mohamed Qassas (Nejmeh), 21.
 
@@ -412,13 +413,14 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Formato: pontos corridos, 11 clubes.
 - Jogos: RSSSF.
 - Al-Akha'a Al-Ahli: -6 ponto(s) na tabela (RSSSF; punição ou bônus).
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 4 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 4 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada); 7 a uma letra, a letra trocada (fica a mais usada).
 - Artilheiro: Mohamed Qassas (Nejmeh), 19.
 
 ### 2005/06
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 3 a uma letra, a letra trocada (fica a mais usada).
 - Diferenças: tabela RSSSF x Wikipédia, Nejmeh: 18 13-2-3 45-16 x 18 14-2-2 46-14; tabela RSSSF x Wikipédia, Al-Ahed: 18 8-3-7 37-19 x 18 8-3-7 39-17; tabela RSSSF x Wikipédia, Salam Zgharta: 18 6-5-7 19-29 x 18 5-5-8 17-30.
 - Artilheiro: Ali Nassereddine (Nejmeh), 17.
 
@@ -427,6 +429,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
 - Salam Zgharta: -6 ponto(s) na tabela (RSSSF; punição ou bônus).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 a uma letra, a letra trocada (fica a mais usada).
 - Artilheiro: Mohammad Ghaddar (Nejmeh), 15.
 
 ### 2007/08

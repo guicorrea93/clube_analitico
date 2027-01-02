@@ -250,3 +250,65 @@ SEGUNDA_FONTE_ART: dict = {
     "2006/07": _LISTA_WIKI + "): o mesmo, 15",
     "2007/08": _LISTA_WIKI + "): o mesmo, 22",
 }
+
+# RC5-669 (recado 3 da revisão de 02/01/2027; D-313, regra comum d): as grafias a uma letra do mesmo jogador no mesmo
+# clube e temporada (letra trocada, dobrada ou a menos; Ahmad/Ahmed, Haidar/Haydar, Chahoud/Shahoud: o mesmo nome em
+# transliterações diferentes), aplicadas depois da junção automática (importar.grafias). Fica a grafia mais usada; no
+# empate, a da temporada vizinha no mesmo clube ou a sem erro de digitação. Ficam separados: "Al-Hawila"/"Ali Hawila"
+# (Al-Tadamon 1999/00: o nome curto, com o artigo, sem prova), e os prenomes diferentes: "Florian"/"Florin
+# Nistoroschi" (Sagesse 1999/00), "Bassem"/"Qassem Daher" (Al-Tadamon 2004/05), "Salah"/"Saleh Sadir" (Al-Ansar
+# 2005/06). (temporada, clube, grafia) -> grafia que fica
+GRAFIA_UMA_LETRA: dict = {
+    ("1998/99", "Al-Ahed", "Ahmad Itani"): "Ahmed Itani",   # (1999/00 a 2004/05, o mesmo clube: "Ahmed Itani")
+    ("1998/99", "Al-Ahed", "Ma'moun Diop"): "Ma'amoun Diop",
+    ("1998/99", "Al-Ahed", "Moussa Bedyan"): "Moussa Bedian",
+    ("1998/99", "Al-Akha'a Al-Ahli", "Zaher al-Andari"): "Zaher al-Indari",
+    ("1998/99", "Al-Ansar de Beirute", "Ahmad Saqsouq"): "Ahmed Saqsouq",
+    ("1998/99", "Al-Ansar de Beirute", "Leith Hussein"): "Laith Hussein",
+    ("1998/99", "Al-Tadamon de Tiro", "Haidar Najm"): "Haydar Najm",
+    ("1998/99", "Homenmen de Beirute", "Vatché Bagdasarian"): "Vatché Bagdsarian",
+    ("1998/99", "Shabab Al-Sahel", "Hassan Nashabeh"): "Hassan Nashabé",
+    ("1999/00", "Al-Ahed", "Abou Al-Ainain Al-Ashmawi"): "Abou Al-Aynain Al-Ashmawi",
+    ("1999/00", "Al-Tadamon de Tiro", "Nabiouh Torai"): "Nabiou Torai",
+    ("1999/00", "Al-Tadamon de Tiro", "Rida Antar"): "Ridha Antar",
+    ("1999/00", "Homenetmen de Beirute", "Didier Tandoura"): "Didier Tanboura",
+    ("1999/00", "Homenetmen de Beirute", "Mhair Barbarian"): "Mheir Barbarian",   # (2000/01: "Mheir")
+    ("1999/00", "Salam Zgharta", "Rahih Othman"): "Rabih Othman",
+    ("2000/01", "Al-Ansar de Beirute", "Fadi Ghosson"): "Fadi Ghoson",
+    ("2000/01", "Salam Zgharta", "Sha'bane Hamade"): "Sha'abane Hamade",
+    ("2000/01", "Shabab Al-Sahel", "Ghassan Showeikh"): "Ghassan Showaikh",
+    ("2001/02", "Al-Ahed", "Yooussouf Al-Jawhari"): "Youssouf Al-Jawhari",
+    ("2001/02", "Al-Bourj", "Darlington Chigodze"): "Darlington Chigoze",
+    ("2001/02", "Al-Bourj", "Kalil Watfa"): "Khalil Watfa",
+    ("2001/02", "Nejmeh", "Abbas Atawi"): "Abbas Atwi",
+    ("2001/02", "Nejmeh", "Moussa Jojeij"): "Moussa Hojeij",
+    ("2001/02", "Safa", "Marius Pienick"): "Marius Pietnick",
+    ("2001/02", "Salam Zgharta", "Moussa Boubakar"): "Moussa Boubacar",
+    ("2003/04", "Al-Ahed", "Ahmad Itani"): "Ahmed Itani",
+    ("2003/04", "Al-Ahed", "Ahmad Trad"): "Ahmed Trad",   # (2002/03 e 2004/05, o mesmo clube: "Ahmed Trad")
+    ("2003/04", "Al-Ahed", "Mahmoud Chahoud"): "Mahmoud Shahoud",
+    ("2003/04", "Al-Ansar de Beirute", "Fadi Ghoson"): "Fadi Ghosson",
+    ("2003/04", "Al-Ansar de Beirute", "Fadi Ghossen"): "Fadi Ghosson",
+    ("2003/04", "Al-Mabarra", "Ali Ahmad"): "Ali Ahmed",
+    ("2003/04", "Al-Tadamon de Tiro", "Kassem Daher"): "Qassem Daher",   # (2004/05, o mesmo clube: "Qassem Daher")
+    ("2003/04", "Homenetmen de Beirute", "Artur Kkosherian"): "Artur Kosherian",
+    ("2003/04", "Homenmen de Beirute", "Daniel al Ahwar"): "Daniel Al-A'awar",
+    ("2003/04", "Homenmen de Beirute", "Kaghik Simonian"): "Gaghik Simonian",   # (1999/00 e 2001/02: "Gaghik")
+    ("2003/04", "Nejmeh", "Ali Nasereddine"): "Ali Nassereddine",
+    ("2003/04", "Nejmeh", "Ali Naserreddine"): "Ali Nassereddine",
+    ("2003/04", "Sagesse", "Paul Roustom"): "Paul Rustom",
+    ("2003/04", "Shabab Al-Sahel", "Hussein Baallout"): "Hussein Ballout",
+    ("2003/04", "Tripoli SC", "Pierre Eissa"): "Pierre Issa",
+    ("2004/05", "Al-Ahed", "Oussama Haydar"): "Ousama Haydar",
+    ("2004/05", "Al-Rayyan de Sarafand", "Issam Qosaybani"): "Issam Qossaybani",
+    ("2004/05", "Nejmeh", "Abbas Awi"): "Abbas Atwi",
+    ("2004/05", "Nejmeh", "Ali Wasser Mohamed"): "Ali Wassef Mohamed",
+    ("2004/05", "Safa", "Gassan Showaikh"): "Ghassan Showaikh",
+    ("2004/05", "Safa", "Salomaro Salha"): "Salomao Salha",
+    ("2004/05", "Shabab Al-Sahel", "Abdulrhman Bella"): "Abdulrahman Bella",
+    ("2005/06", "Al-Ansar de Beirute", "Hawwar Mohamad"): "Hawwar Mohammad",
+    ("2005/06", "Al-Ansar de Beirute", "Mahmoud Chahoud"): "Mahmoud Shahoud",
+    ("2005/06", "Nejmeh", "Ali Nassreddine"): "Ali Nassereddine",   # (com ele a soma dá 17, o artilheiro da RSSSF)
+    ("2006/07", "Safa", "Ramez Dyoub"): "Ramez Dayoub",
+    ("2006/07", "Tripoli SC", "Mohammad Tahhan"): "Mohammad Tahan",   # (2007/08, o mesmo clube: "Mohammad Tahan")
+}
