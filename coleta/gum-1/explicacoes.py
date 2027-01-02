@@ -69,12 +69,16 @@ ARTILHEIRO: dict = {
                  "fonte": "RSSSF (guam09: \"35 Min Sung Choi (Paintco Strykers)\"; a Wikipédia também)"}],
     "2009/10": [{"jogador": "Min Sung Choi", "clube": "Strykers FC", "gols": 28,
                  "fonte": "RSSSF (guam2010: \"28 Min Sung Choi (Paintco Stryers)\", empatado; a Wikipédia também)"},
-                {"jogador": "Matthew Welton", "clube": "Quality Distributors", "gols": 28, "fonte": "RSSSF (guam2010, idem)"}],
+                {"jogador": "Matthew Welton", "clube": "Quality Distributors", "gols": 28,
+                 "fonte": "RSSSF (guam2010: \"Matthew Welton (Quality Distributors)\" na linha dos 28, empatado com o Min "
+                          "Sung Choi; a Wikipédia também: \"Matthew Welton\", Quality Distributors, 28)"}],
     "2010/11": [{"jogador": "Elias Merfalen", "clube": "Cars Plus FC", "gols": 15,
                  "fonte": "RSSSF (guam2011: \"15 Elias Merfalen (Cars Plus)\"; a Wikipédia também)"}],
     "2011/12": [{"jogador": "Jason Cunliffe", "clube": "Guam Shipyard", "gols": 32,
                  "fonte": "RSSSF (guam2012: \"32 Jason Cunliffe (Guam Shipyard)\", empatado; a Wikipédia também)"},
-                {"jogador": "Scott Spindel", "clube": "Quality Distributors", "gols": 32, "fonte": "RSSSF (guam2012, idem)"}],
+                {"jogador": "Scott Spindel", "clube": "Quality Distributors", "gols": 32,
+                 "fonte": "RSSSF (guam2012: \"32 Scott Spindel (Quality Distributors)\", empatado com o Jason Cunliffe; "
+                          "a Wikipédia também: \"Scott Spindel\", Quality Distributors, 32)"}],
     "2015/16": [{"jogador": "Min Sung Choi", "clube": "Guam Shipyard", "gols": 41,
                  "fonte": "RSSSF (guam2016: \"41 Min Sung Choi (Guam Shipyard)\"; a Wikipédia e a GFA também: \"41 "
                           "goals in 20 matches\", guamfa.com/rovers-win-di-title-look-ahead-to-gfa-cup-tourney/)"}],
