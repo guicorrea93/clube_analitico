@@ -1,0 +1,860 @@
+ref=2b63eff0c LIBERADAS=239 seletor=241 so_LIBERADAS=[] so_seletor=['bra-serie-a', 'bra-serie-b'] dados_5e06f2ecc=221 dados_ref=241 sairam=[] entraram=['afg-1', 'bru-1', 'gum-1', 'hkg-1', 'ind-1', 'lao-1', 'lib-1', 'mac-1', 'mya-1', 'nep-1', 'nmi-1', 'pak-1', 'phi-1', 'ple-1', 'prk-1', 'syr-1', 'tjk-1', 'tls-1', 'tpe-1', 'yem-1'] escudos_novos=394 fora_LIB=77
+index.html	igual-tirando-CRLF	38b8ec9561884d27	
+VERSAO	9cc09d92ac		
+afg-1.js	igual-tirando-CRLF	4fb0be278bfd8784	4fb0be278bfd8784	LIB SEL
+aia-1.js	igual-tirando-CRLF	99df5cdafb230a38	99df5cdafb230a38	LIB SEL ANT
+alg-1.js	igual-tirando-CRLF	734616235cbf04c4	734616235cbf04c4	LIB SEL ANT
+ang-1.js	igual	14c7f54aa93ed10c	14c7f54aa93ed10c	LIB SEL ANT
+arg-1.js	igual	64da3434037a4c1e	64da3434037a4c1e	LIB SEL ANT
+arg-2.js	igual-tirando-CRLF	26fff198eb8147c9	26fff198eb8147c9	LIB SEL ANT
+arg-3.js	igual	26ebbd5efcffdd3e	26ebbd5efcffdd3e	LIB SEL ANT
+arg-copa.js	igual	f85db736f2ab755e	f85db736f2ab755e	LIB SEL ANT
+arg-copa-campeonato.js	igual	fd43b5af620dcd14	fd43b5af620dcd14	LIB SEL ANT
+arg-copa-liga.js	igual	abac1ddb1e45210b	abac1ddb1e45210b	LIB SEL ANT
+arg-copa-superliga.js	igual	33ec714e05ac6e05	33ec714e05ac6e05	LIB SEL ANT
+arg-supercopa.js	igual	12b893d765500023	12b893d765500023	LIB SEL ANT
+arg-supercopa-internacional.js	igual	2f32fa84478f0717	2f32fa84478f0717	LIB SEL ANT
+arg-trofeo-campeones.js	igual	16266b57337a5647	16266b57337a5647	LIB SEL ANT
+aru-1.js	igual	b31a2b365cc16171	b31a2b365cc16171	LIB SEL ANT
+asa-1.js	igual-tirando-CRLF	287eda83c19212c6	287eda83c19212c6	LIB SEL ANT
+asa-2.js	igual-tirando-CRLF	230968c3210f85bc	230968c3210f85bc	LIB SEL ANT
+asa-copa.js	igual-tirando-CRLF	f21ccaca95651249	f21ccaca95651249	LIB SEL ANT
+atg-1.js	igual	ea0a549f671f16cf	ea0a549f671f16cf	LIB SEL ANT
+aus-1.js	igual	2716bf4d5d360449	2716bf4d5d360449	LIB SEL ANT
+aut-1.js	igual-tirando-CRLF	32735d409100d4d3	32735d409100d4d3	LIB SEL ANT
+bah-1.js	igual-tirando-CRLF	5ac55fef15664379	5ac55fef15664379	LIB SEL ANT
+bel-1.js	igual-tirando-CRLF	bf12afaf34b5987f	bf12afaf34b5987f	LIB SEL ANT
+ber-1.js	igual	6e5ff7f621c8c3cc	6e5ff7f621c8c3cc	LIB SEL ANT
+bhr-1.js	igual	a98fbd1ad7a155eb	a98fbd1ad7a155eb	LIB SEL ANT
+blz-1.js	igual-tirando-CRLF	faf520caf1e2590e	faf520caf1e2590e	LIB SEL ANT
+bol-1.js	igual	0b1abedc9f5fdc2f	0b1abedc9f5fdc2f	LIB SEL ANT
+bol-2.js	igual-tirando-CRLF	38dd93008c571a92	38dd93008c571a92	LIB SEL ANT
+bol-3.js	igual	a28490641ce89c92	a28490641ce89c92	LIB SEL ANT
+bol-copa-liga.js	igual	83d07eb5227c40c1	83d07eb5227c40c1	LIB SEL ANT
+bol-torneo-play-off.js	igual	03685fb19e15f1a9	03685fb19e15f1a9	LIB SEL ANT
+bon-1.js	igual-tirando-CRLF	dab9983033764905	dab9983033764905	LIB SEL ANT
+bot-1.js	igual-tirando-CRLF	770c75f7267195d7	770c75f7267195d7	LIB SEL ANT
+bra-ac-1.js	igual	3d572d431df22f0d	3d572d431df22f0d	LIB SEL ANT
+bra-al-1.js	igual	9ebdfc3fee4afc8b	9ebdfc3fee4afc8b	LIB SEL ANT
+bra-am-1.js	igual	fb5a732ac27a059a	fb5a732ac27a059a	LIB SEL ANT
+bra-ap-1.js	igual	eba2b377d5890a0d	eba2b377d5890a0d	LIB SEL ANT
+bra-ba-1.js	igual	85a5604c4c247535	85a5604c4c247535	LIB SEL ANT
+bra-ce-1.js	igual	533b782e52911bda	533b782e52911bda	LIB SEL ANT
+bra-copa-do-brasil.js	igual	326b8deab40e6836	326b8deab40e6836	LIB SEL ANT
+bra-df-1.js	igual	37c547bac7b2ac55	37c547bac7b2ac55	LIB SEL ANT
+bra-es-1.js	igual	cec46b4f7e9e3bf5	cec46b4f7e9e3bf5	LIB SEL ANT
+bra-go-1.js	igual	ff38435895974039	ff38435895974039	LIB SEL ANT
+bra-ma-1.js	igual	0243f9c04d2798db	0243f9c04d2798db	LIB SEL ANT
+bra-mg-1.js	igual	7fff23ca915bec2d	7fff23ca915bec2d	LIB SEL ANT
+bra-ms-1.js	igual	d0112b258a73f505	d0112b258a73f505	LIB SEL ANT
+bra-mt-1.js	igual	f6c8f6b777e77647	f6c8f6b777e77647	LIB SEL ANT
+bra-pa-1.js	igual	e80ee15c9041c8ca	e80ee15c9041c8ca	LIB SEL ANT
+bra-pb-1.js	igual	b505cb050506e082	b505cb050506e082	LIB SEL ANT
+bra-pe-1.js	igual	b70eac01a25c37c1	b70eac01a25c37c1	LIB SEL ANT
+bra-pi-1.js	igual	f0b2196be0f092f3	f0b2196be0f092f3	LIB SEL ANT
+bra-pr-1.js	igual	09e3248d7b01aa16	09e3248d7b01aa16	LIB SEL ANT
+bra-rj-1.js	igual	28dada0319fbc910	28dada0319fbc910	LIB SEL ANT
+bra-rn-1.js	igual	a013f941064e5ed3	a013f941064e5ed3	LIB SEL ANT
+bra-ro-1.js	igual	62c4931676914382	62c4931676914382	LIB SEL ANT
+bra-rr-1.js	igual-tirando-CRLF	7b123c512f4c7990	7b123c512f4c7990	LIB SEL ANT
+bra-rs-1.js	igual	89ac3d0ae7a5827a	89ac3d0ae7a5827a	LIB SEL ANT
+bra-sc-1.js	igual	25e99e9cdc5998da	25e99e9cdc5998da	LIB SEL ANT
+bra-se-1.js	igual	d2ef52395b0d6be3	d2ef52395b0d6be3	LIB SEL ANT
+bra-serie-a.js	igual	d9dfe2b816ec5c7b	d9dfe2b816ec5c7b	 SEL ANT
+bra-serie-b.js	igual	98f7bb7b3fa8b9e7	98f7bb7b3fa8b9e7	 SEL ANT
+bra-serie-c.js	igual	51d0732960552e37	51d0732960552e37	LIB SEL ANT
+bra-serie-d.js	igual	514ee26a1001945e	514ee26a1001945e	LIB SEL ANT
+bra-sp-1.js	igual	9a60bf0c632712cd	9a60bf0c632712cd	LIB SEL ANT
+bra-sp-2.js	igual	bf0e892e298eac88	bf0e892e298eac88	LIB SEL ANT
+bra-to-1.js	igual	cad9d452e70e0676	cad9d452e70e0676	LIB SEL ANT
+brb-1.js	igual-tirando-CRLF	af4e8ae7cf199950	af4e8ae7cf199950	LIB SEL ANT
+bru-1.js	igual-tirando-CRLF	46ef404214dcb7ab	46ef404214dcb7ab	LIB SEL
+cam-1.js	igual	23734ea8d408d2ca	23734ea8d408d2ca	LIB SEL ANT
+can-1.js	igual-tirando-CRLF	60bbbae056e5e4cd	60bbbae056e5e4cd	LIB SEL ANT
+cay-1.js	igual-tirando-CRLF	f4579d2f9a2f2fc0	f4579d2f9a2f2fc0	LIB SEL ANT
+cgo-1.js	igual-tirando-CRLF	cc3b100589d48fd9	cc3b100589d48fd9	LIB SEL ANT
+chi-1.js	igual-tirando-CRLF	b800869939ea8fc8	b800869939ea8fc8	LIB SEL ANT
+chi-2.js	igual-tirando-CRLF	86e24a4fb1ee0006	86e24a4fb1ee0006	LIB SEL ANT
+chi-3.js	igual	73c0efbf97d044df	73c0efbf97d044df	LIB SEL ANT
+chi-copa.js	igual	5ded3cfeca2eaddb	5ded3cfeca2eaddb	LIB SEL ANT
+chi-copa-liga.js	igual	69fb42a30b31a7c8	69fb42a30b31a7c8	LIB SEL ANT
+chi-supercopa.js	igual	a9d23000b8d014aa	a9d23000b8d014aa	LIB SEL ANT
+chn-1.js	igual	c388a217e3938d3a	c388a217e3938d3a	LIB SEL ANT
+civ-1.js	igual-tirando-CRLF	c205d4d1669627be	c205d4d1669627be	LIB SEL ANT
+cmr-1.js	igual	ec3f9caa9ff8a97f	ec3f9caa9ff8a97f	LIB SEL ANT
+cod-1.js	igual-tirando-CRLF	f504810088568ed9	f504810088568ed9	LIB SEL ANT
+cok-1.js	igual-tirando-CRLF	18b8eb53f060bd53	18b8eb53f060bd53	LIB SEL ANT
+cok-copa.js	igual-tirando-CRLF	f907ce41519bf64f	f907ce41519bf64f	LIB SEL ANT
+col-1.js	igual	92afaa8f260bdda3	92afaa8f260bdda3	LIB SEL ANT
+col-2.js	igual	e1f1bd756b14b9e9	e1f1bd756b14b9e9	LIB SEL ANT
+col-3.js	igual	8cd6bee5851c0ee9	8cd6bee5851c0ee9	LIB SEL ANT
+col-copa.js	igual	012c73d16a36ff6c	012c73d16a36ff6c	LIB SEL ANT
+col-supercopa.js	igual	f70de266a5a1df65	f70de266a5a1df65	LIB SEL ANT
+crc-1.js	igual	5f24a327379dbb07	5f24a327379dbb07	LIB SEL ANT
+cro-1.js	igual-tirando-CRLF	922b6d21d5e29726	922b6d21d5e29726	LIB SEL ANT
+cub-1.js	igual-tirando-CRLF	8b6376b91635f61c	8b6376b91635f61c	LIB SEL ANT
+cuw-1.js	igual-tirando-CRLF	40297e86de8ce059	40297e86de8ce059	LIB SEL ANT
+cyp-1.js	igual-tirando-CRLF	3d3fb8fffe4e3fa9	3d3fb8fffe4e3fa9	LIB SEL ANT
+cze-1.js	igual-tirando-CRLF	aba999eeaa90e049	aba999eeaa90e049	LIB SEL ANT
+den-1.js	igual-tirando-CRLF	cffe00c23cee467c	cffe00c23cee467c	LIB SEL ANT
+dma-1.js	igual	fb0d44835220abf4	fb0d44835220abf4	LIB SEL ANT
+dom-1.js	igual-tirando-CRLF	578799bdbe3a1373	578799bdbe3a1373	LIB SEL ANT
+ecu-1.js	igual	91ecd0f10a79985c	91ecd0f10a79985c	LIB SEL ANT
+ecu-2.js	igual	32a661d0bd1ce333	32a661d0bd1ce333	LIB SEL ANT
+ecu-3.js	igual-tirando-CRLF	ce58af15fd42ab78	ce58af15fd42ab78	LIB SEL ANT
+ecu-copa.js	igual	ff0b86d20f06d6bf	ff0b86d20f06d6bf	LIB SEL ANT
+ecu-supercopa.js	igual	3a1e9085b7b7a0b6	3a1e9085b7b7a0b6	LIB SEL ANT
+egy-1.js	igual-tirando-CRLF	e95874e09b371fe1	e95874e09b371fe1	LIB SEL ANT
+eng-1.js	igual-tirando-CRLF	0181f9c7879e8595	0181f9c7879e8595	LIB SEL ANT
+esp-1.js	igual-tirando-CRLF	4a4c6a69b8bebc79	4a4c6a69b8bebc79	LIB SEL ANT
+fij-1.js	igual	c32d31ca6aa92ff7	c32d31ca6aa92ff7	LIB SEL ANT
+fij-2.js	igual	bfc6d3ef5b340b58	bfc6d3ef5b340b58	LIB SEL ANT
+fij-copa.js	igual-tirando-CRLF	1162430084a9df53	1162430084a9df53	LIB SEL ANT
+fra-1.js	igual-tirando-CRLF	3de2a97925a80a27	3de2a97925a80a27	LIB SEL ANT
+gdr-1.js	igual-tirando-CRLF	0e3402ab52254ad3	0e3402ab52254ad3	LIB SEL ANT
+ger-1.js	igual	c73c11a940ab4d42	c73c11a940ab4d42	LIB SEL ANT
+gha-1.js	igual	7c5faca9e02cefc2	7c5faca9e02cefc2	LIB SEL ANT
+glp-1.js	igual-tirando-CRLF	fd9a8fa734edf811	fd9a8fa734edf811	LIB SEL ANT
+gre-1.js	igual-tirando-CRLF	88445628f380246f	88445628f380246f	LIB SEL ANT
+grn-1.js	igual	ba87b491841e6908	ba87b491841e6908	LIB SEL ANT
+gua-1.js	igual-tirando-CRLF	1a48f2b6960f6c3d	1a48f2b6960f6c3d	LIB SEL ANT
+guf-1.js	igual-tirando-CRLF	ada41d1a3a3591ee	ada41d1a3a3591ee	LIB SEL ANT
+gui-1.js	igual-tirando-CRLF	be948a473c7f5407	be948a473c7f5407	LIB SEL ANT
+gum-1.js	igual-tirando-CRLF	056103d0c2ae3323	056103d0c2ae3323	LIB SEL
+guy-1.js	igual-tirando-CRLF	5190074ed3530c5f	5190074ed3530c5f	LIB SEL ANT
+hai-1.js	igual-tirando-CRLF	0fc92990822ed767	0fc92990822ed767	LIB SEL ANT
+hkg-1.js	igual-tirando-CRLF	21bfab6deac045b7	21bfab6deac045b7	LIB SEL
+hon-1.js	igual-tirando-CRLF	15cf423e3a32e693	15cf423e3a32e693	LIB SEL ANT
+hun-1.js	igual-tirando-CRLF	e993d9e61b78dbd8	e993d9e61b78dbd8	LIB SEL ANT
+ind-1.js	igual-tirando-CRLF	2b94914934f4bf75	2b94914934f4bf75	LIB SEL
+irn-1.js	igual	4ad5a5942b44a0c5	4ad5a5942b44a0c5	LIB SEL ANT
+irq-1.js	igual	71a6ed574eac7aa1	71a6ed574eac7aa1	LIB SEL ANT
+ita-1.js	igual-tirando-CRLF	dc309d59d00f4c7a	dc309d59d00f4c7a	LIB SEL ANT
+jam-1.js	igual-tirando-CRLF	73e35de708c00a98	73e35de708c00a98	LIB SEL ANT
+jor-1.js	igual	b423a6ad936feeca	b423a6ad936feeca	LIB SEL ANT
+jpn-1.js	igual-tirando-CRLF	8fe741b62e97c968	8fe741b62e97c968	LIB SEL ANT
+kir-1.js	igual-tirando-CRLF	7e4c180a910cdcfa	7e4c180a910cdcfa	LIB SEL ANT
+kor-1.js	igual	e12d2de18c341083	e12d2de18c341083	LIB SEL ANT
+ksa-1.js	igual	aeea9b6c4132b272	aeea9b6c4132b272	LIB SEL ANT
+kuw-1.js	igual	c6a862006f19af35	c6a862006f19af35	LIB SEL ANT
+lao-1.js	igual-tirando-CRLF	113efffba7904077	113efffba7904077	LIB SEL
+lby-1.js	igual-tirando-CRLF	a4ef2c1e509536df	a4ef2c1e509536df	LIB SEL ANT
+lca-1.js	igual-tirando-CRLF	4e28b0cb641f350f	4e28b0cb641f350f	LIB SEL ANT
+lib-1.js	igual-tirando-CRLF	ad0f0640e748a330	ad0f0640e748a330	LIB SEL
+mac-1.js	igual-tirando-CRLF	0eac4c0744db5b4a	0eac4c0744db5b4a	LIB SEL
+mar-1.js	igual-tirando-CRLF	71f5261dbc51e7b5	71f5261dbc51e7b5	LIB SEL ANT
+mas-1.js	igual	53c7bd571a8f3e7f	53c7bd571a8f3e7f	LIB SEL ANT
+mex-1.js	igual-tirando-CRLF	734d0757ed36911d	734d0757ed36911d	LIB SEL ANT
+mli-1.js	igual-tirando-CRLF	4a4cf4035d8173a5	4a4cf4035d8173a5	LIB SEL ANT
+msr-1.js	igual-tirando-CRLF	98c121c772116aa5	98c121c772116aa5	LIB SEL ANT
+mtn-1.js	igual-tirando-CRLF	b1156c2bba6ec295	b1156c2bba6ec295	LIB SEL ANT
+mtq-1.js	igual-tirando-CRLF	ab01b4d846b2c58a	ab01b4d846b2c58a	LIB SEL ANT
+mya-1.js	igual-tirando-CRLF	6aa3f707f77793d8	6aa3f707f77793d8	LIB SEL
+nca-1.js	igual-tirando-CRLF	5fa448243674faa2	5fa448243674faa2	LIB SEL ANT
+ncl-1.js	igual-tirando-CRLF	49a0448410793c08	49a0448410793c08	LIB SEL ANT
+ncl-copa.js	igual-tirando-CRLF	800e4f4125ad6266	800e4f4125ad6266	LIB SEL ANT
+ned-1.js	igual-tirando-CRLF	6e73b257b33139bc	6e73b257b33139bc	LIB SEL ANT
+nep-1.js	igual-tirando-CRLF	b22fde86c7de628a	b22fde86c7de628a	LIB SEL
+nga-1.js	igual-tirando-CRLF	c5731be995101761	c5731be995101761	LIB SEL ANT
+nmi-1.js	igual-tirando-CRLF	a4abdcf648c5d588	a4abdcf648c5d588	LIB SEL
+nor-1.js	igual-tirando-CRLF	3491c38be08bad97	3491c38be08bad97	LIB SEL ANT
+nzl-1.js	igual	b2f1b27ff843747f	b2f1b27ff843747f	LIB SEL ANT
+nzl-2.js	igual	2a051c7860c14834	2a051c7860c14834	LIB SEL ANT
+nzl-copa.js	igual	b4f164244d54efd8	b4f164244d54efd8	LIB SEL ANT
+oma-1.js	igual	525b27b3860f548a	525b27b3860f548a	LIB SEL ANT
+pak-1.js	igual-tirando-CRLF	35d3650ff151922c	35d3650ff151922c	LIB SEL
+pan-1.js	igual	1f6f1fcfe1dbe19c	1f6f1fcfe1dbe19c	LIB SEL ANT
+par-1.js	igual	da2600f064a7e7bc	da2600f064a7e7bc	LIB SEL ANT
+par-2.js	igual	68528ba74abc7f81	68528ba74abc7f81	LIB SEL ANT
+par-3.js	igual	c90847940e62867f	c90847940e62867f	LIB SEL ANT
+par-copa.js	igual-tirando-CRLF	35e3bd3c5c7929f9	35e3bd3c5c7929f9	LIB SEL ANT
+par-supercopa.js	igual-tirando-CRLF	4d3a51eb768a90ee	4d3a51eb768a90ee	LIB SEL ANT
+per-1.js	igual-tirando-CRLF	59319c90f448243c	59319c90f448243c	LIB SEL ANT
+per-2.js	igual	98337c1e060c07ec	98337c1e060c07ec	LIB SEL ANT
+per-3.js	igual-tirando-CRLF	561420868ba20e6d	561420868ba20e6d	LIB SEL ANT
+per-copa-bicentenario.js	igual	0e0b7d68603836e6	0e0b7d68603836e6	LIB SEL ANT
+per-copa-liga.js	igual	c23c99d833083882	c23c99d833083882	LIB SEL ANT
+per-supercopa.js	igual	e92b9c7c5879e5d6	e92b9c7c5879e5d6	LIB SEL ANT
+per-torneo-inca.js	igual	f81306e3c769ac00	f81306e3c769ac00	LIB SEL ANT
+phi-1.js	igual-tirando-CRLF	09d8546e98c790b2	09d8546e98c790b2	LIB SEL
+ple-1.js	igual-tirando-CRLF	c4a33003f46ede6b	c4a33003f46ede6b	LIB SEL
+png-1.js	igual-tirando-CRLF	577d05cbc5384ff8	577d05cbc5384ff8	LIB SEL ANT
+pol-1.js	igual-tirando-CRLF	770917926fbe30ac	770917926fbe30ac	LIB SEL ANT
+por-1.js	igual	3c6a62c98041b027	3c6a62c98041b027	LIB SEL ANT
+prk-1.js	igual-tirando-CRLF	0cf5f6f1bf0458d6	0cf5f6f1bf0458d6	LIB SEL
+pur-1.js	igual-tirando-CRLF	9b2f62f1bcfda052	9b2f62f1bcfda052	LIB SEL ANT
+qat-1.js	igual	ed1231350a5ce483	ed1231350a5ce483	LIB SEL ANT
+rsa-1.js	igual-tirando-CRLF	87ff1b1716b4d8c2	87ff1b1716b4d8c2	LIB SEL ANT
+sam-1.js	igual-tirando-CRLF	8e0b0150e0421605	8e0b0150e0421605	LIB SEL ANT
+sam-2.js	igual-tirando-CRLF	8ea6132f25fe8ef3	8ea6132f25fe8ef3	LIB SEL ANT
+sam-copa.js	igual-tirando-CRLF	614cf6ae6428c0ae	614cf6ae6428c0ae	LIB SEL ANT
+sco-1.js	igual-tirando-CRLF	147f1462e3ee6a02	147f1462e3ee6a02	LIB SEL ANT
+sdn-1.js	igual-tirando-CRLF	72e734b3381a9ea9	72e734b3381a9ea9	LIB SEL ANT
+sen-1.js	igual-tirando-CRLF	4c8661d0b088f94b	4c8661d0b088f94b	LIB SEL ANT
+sgp-1.js	igual	6b11870f3a9d9b4e	6b11870f3a9d9b4e	LIB SEL ANT
+skn-1.js	igual-tirando-CRLF	1a2426364424b6ea	1a2426364424b6ea	LIB SEL ANT
+slv-1.js	igual	1132f5789417aaa6	1132f5789417aaa6	LIB SEL ANT
+smn-1.js	igual-tirando-CRLF	b1592aac3aca42ef	b1592aac3aca42ef	LIB SEL ANT
+sol-1.js	igual-tirando-CRLF	bc0325314251b5f6	bc0325314251b5f6	LIB SEL ANT
+sol-copa.js	igual-tirando-CRLF	e76acbcefc13b6ae	e76acbcefc13b6ae	LIB SEL ANT
+sui-1.js	igual	3e6c7dbe4e433443	3e6c7dbe4e433443	LIB SEL ANT
+sur-1.js	igual-tirando-CRLF	ba5a3eeff9c654f1	ba5a3eeff9c654f1	LIB SEL ANT
+swe-1.js	igual-tirando-CRLF	d59a4e368573b14a	d59a4e368573b14a	LIB SEL ANT
+sxm-1.js	igual-tirando-CRLF	b045a4f5a4d133cf	b045a4f5a4d133cf	LIB SEL ANT
+syr-1.js	igual-tirando-CRLF	38a0407e819e421a	38a0407e819e421a	LIB SEL
+tah-1.js	igual	84507ac57d76292d	84507ac57d76292d	LIB SEL ANT
+tah-2.js	igual	dcdb572ed499bb7e	dcdb572ed499bb7e	LIB SEL ANT
+tah-copa.js	igual	f4f54f2218434fc2	f4f54f2218434fc2	LIB SEL ANT
+tan-1.js	igual-tirando-CRLF	6a2ebbd884227d6e	6a2ebbd884227d6e	LIB SEL ANT
+tca-1.js	igual-tirando-CRLF	f7d2aa00bcc53c40	f7d2aa00bcc53c40	LIB SEL ANT
+tch-1.js	igual-tirando-CRLF	86f6575b57af5f24	86f6575b57af5f24	LIB SEL ANT
+tga-1.js	igual-tirando-CRLF	cfd8547265d4f051	cfd8547265d4f051	LIB SEL ANT
+tga-2.js	igual-tirando-CRLF	e37c89a15858a7c5	e37c89a15858a7c5	LIB SEL ANT
+tga-copa.js	igual-tirando-CRLF	c92731b71e1d00b1	c92731b71e1d00b1	LIB SEL ANT
+tha-1.js	igual	6777744e5307126e	6777744e5307126e	LIB SEL ANT
+tjk-1.js	igual-tirando-CRLF	8be8e098a678434f	8be8e098a678434f	LIB SEL
+tkm-1.js	igual	ed296629ec98e889	ed296629ec98e889	LIB SEL ANT
+tls-1.js	igual-tirando-CRLF	178597002b0ab46d	178597002b0ab46d	LIB SEL
+tpe-1.js	igual-tirando-CRLF	ad0f23f552783b02	ad0f23f552783b02	LIB SEL
+tri-1.js	igual-tirando-CRLF	822a2cdefcf2be8b	822a2cdefcf2be8b	LIB SEL ANT
+tun-1.js	igual-tirando-CRLF	4d518fcba53c5365	4d518fcba53c5365	LIB SEL ANT
+tur-1.js	igual-tirando-CRLF	1ad60b0b0f179453	1ad60b0b0f179453	LIB SEL ANT
+tuv-1.js	igual-tirando-CRLF	7c26f87e9cf98549	7c26f87e9cf98549	LIB SEL ANT
+tuv-copa.js	igual-tirando-CRLF	7ba2ee93341b4891	7ba2ee93341b4891	LIB SEL ANT
+uae-1.js	igual	9bdb341657aebe66	9bdb341657aebe66	LIB SEL ANT
+uru-1.js	igual-tirando-CRLF	d04f25cc0a7cdba3	d04f25cc0a7cdba3	LIB SEL ANT
+uru-2.js	igual	0a2caa3c6ca9aa81	0a2caa3c6ca9aa81	LIB SEL ANT
+uru-3.js	igual	67478a0c8459fda8	67478a0c8459fda8	LIB SEL ANT
+uru-copa.js	igual	0ccf933a72a37ca6	0ccf933a72a37ca6	LIB SEL ANT
+uru-supercopa.js	igual	2dcb041935701320	2dcb041935701320	LIB SEL ANT
+usa-1.js	igual-tirando-CRLF	a7cec297e92c5d79	a7cec297e92c5d79	LIB SEL ANT
+uzb-1.js	igual	122029901a182f9f	122029901a182f9f	LIB SEL ANT
+van-1.js	igual-tirando-CRLF	aa19c70075dc8e74	aa19c70075dc8e74	LIB SEL ANT
+van-2.js	igual-tirando-CRLF	732bad94bb232782	732bad94bb232782	LIB SEL ANT
+ven-1.js	igual	b81b2951586841f2	b81b2951586841f2	LIB SEL ANT
+ven-2.js	igual	ea31baff13180196	ea31baff13180196	LIB SEL ANT
+ven-3.js	igual	a7595982b7c45d02	a7595982b7c45d02	LIB SEL ANT
+ven-copa.js	igual	789268ecfaa6457d	789268ecfaa6457d	LIB SEL ANT
+ven-supercopa.js	igual-tirando-CRLF	e27b988ef9529ee6	e27b988ef9529ee6	LIB SEL ANT
+vgb-1.js	igual-tirando-CRLF	3cf546252889ba1a	3cf546252889ba1a	LIB SEL ANT
+vie-1.js	igual	685c868211d4b914	685c868211d4b914	LIB SEL ANT
+vin-1.js	igual	8ed7e611d53b84fa	8ed7e611d53b84fa	LIB SEL ANT
+vir-1.js	igual-tirando-CRLF	05a1fdc4ab94999c	05a1fdc4ab94999c	LIB SEL ANT
+yem-1.js	igual-tirando-CRLF	c4739b2f202669d9	c4739b2f202669d9	LIB SEL
+zam-1.js	igual	a48216028ddcf0e2	a48216028ddcf0e2	LIB SEL ANT
+bandeiras/ae.png	igual	112e445f0f71ab49	
+bandeiras/af.png	igual	6475865f1a81940b	
+bandeiras/ag.png	igual	322f71d8b82a9d9f	
+bandeiras/ai.png	igual	49d3f349aa0d3056	
+bandeiras/ao.png	igual	2838742f98bd1af9	
+bandeiras/ar.png	igual	d681993e80a5e8ab	
+bandeiras/as.png	igual	c428f02630b30865	
+bandeiras/at.png	igual	39de956026ef23e6	
+bandeiras/au.png	igual	9747b755b6c131b5	
+bandeiras/aw.png	igual	f2b6c7201abcac8e	
+bandeiras/bb.png	igual	cb33565482ceba47	
+bandeiras/be.png	igual	2dd6b1a664db3041	
+bandeiras/bh.png	igual	8e88cae9ee8e77c9	
+bandeiras/bm.png	igual	6fc4c8e7bcc8f642	
+bandeiras/bn.png	igual	50443b6ea10914b5	
+bandeiras/bo.png	igual	160a60e7f7f501a7	
+bandeiras/bq.png	igual	779b4015f3c9440d	
+bandeiras/br.png	igual	7e2cfee6e99b25e5	
+bandeiras/bs.png	igual	34181aaf5c8ce7b6	
+bandeiras/bw.png	igual	b51ddd0145de28bb	
+bandeiras/bz.png	igual	d1397caa6279077c	
+bandeiras/ca.png	igual	45b2b017c42f8923	
+bandeiras/cd.png	igual	cc4509cb068ebfb7	
+bandeiras/cg.png	igual	5dc589a0f7509339	
+bandeiras/ch.png	igual	d37399689f86c4f5	
+bandeiras/ci.png	igual	e477b5f5471dc1fa	
+bandeiras/ck.png	igual	20d1ba8ee31bf261	
+bandeiras/cl.png	igual	6d284d53a38402e3	
+bandeiras/cm.png	igual	167b16043c714827	
+bandeiras/cn.png	igual	1eab7ddb8c897946	
+bandeiras/co.png	igual	8b636c777e4920ba	
+bandeiras/cr.png	igual	ea322b2f6f8f9fae	
+bandeiras/cu.png	igual	75a6db80875a54f5	
+bandeiras/cw.png	igual	08b5c7ac6e5eb07d	
+bandeiras/cy.png	igual	afa1764a20650947	
+bandeiras/cz.png	igual	9c061227962a7974	
+bandeiras/dd.png	igual	24c2da587591fd4a	
+bandeiras/de.png	igual	3ace4edd4a7519e2	
+bandeiras/dk.png	igual	20ecfc9534b39e8e	
+bandeiras/dm.png	igual	73eb5e486e3462a1	
+bandeiras/do.png	igual	11bca9c20b960039	
+bandeiras/dz.png	igual	979f642fd2887d1e	
+bandeiras/ec.png	igual	82c704e99c99dc99	
+bandeiras/eg.png	igual	3fb44db77773075c	
+bandeiras/es.png	igual	6b30b0c14146c256	
+bandeiras/fj.png	igual	62f696c2a7213df4	
+bandeiras/fr.png	igual	22d3e4fcc4f98320	
+bandeiras/gb-eng.png	igual	3f1ec18398bcb48a	
+bandeiras/gb-sct.png	igual	dcdb47c58600f3ab	
+bandeiras/gd.png	igual	250ca04d595d7497	
+bandeiras/gf.png	igual	0e417fe25fa80c9c	
+bandeiras/gh.png	igual	9a8c8c889a9174c0	
+bandeiras/gn.png	igual	fbe3cee105168137	
+bandeiras/gp.png	igual	9c7a6c1cbd573f4a	
+bandeiras/gr.png	igual	46b935085dcf85e8	
+bandeiras/gt.png	igual	56a8d5dea00d040d	
+bandeiras/gu.png	igual	922f9342b674b30f	
+bandeiras/gy.png	igual	51be8d091e15f5e9	
+bandeiras/hk.png	igual	742d53812a5e14bb	
+bandeiras/hn.png	igual	c8b47a6c19267574	
+bandeiras/hr.png	igual	47b6ce1b94ec3fd2	
+bandeiras/ht.png	igual	1a7bece948542d82	
+bandeiras/hu.png	igual	6495b000ef043689	
+bandeiras/in.png	igual	1d2994922246aac6	
+bandeiras/iq.png	igual	52e7f25e9a494d0a	
+bandeiras/ir.png	igual	c594b47220dfaeed	
+bandeiras/it.png	igual	294c8ed6f325bfe9	
+bandeiras/jm.png	igual	ef821f7835953a1b	
+bandeiras/jo.png	igual	432656b96edebc99	
+bandeiras/jp.png	igual	f60d1867a4de531b	
+bandeiras/kh.png	igual	4f6d2dc42a0321d2	
+bandeiras/ki.png	igual	64734f347b86f581	
+bandeiras/kn.png	igual	51fb0d11c38d7fe4	
+bandeiras/kp.png	igual	6c0500bd755742ad	
+bandeiras/kr.png	igual	c8b9299ed1bd30f2	
+bandeiras/kw.png	igual	12e1190ca96acd4f	
+bandeiras/ky.png	igual	4d568a0246fa8a95	
+bandeiras/la.png	igual	e8e82f0eb1565bd3	
+bandeiras/lb.png	igual	f2511587be9dbe2f	
+bandeiras/lc.png	igual	93e1049a7f1a96ed	
+bandeiras/ly.png	igual	63782a349d937f81	
+bandeiras/ma.png	igual	4eee245038608e8d	
+bandeiras/ml.png	igual	4c0964ead5eb259b	
+bandeiras/mm.png	igual	9b524a07cb665947	
+bandeiras/mo.png	igual	17c9eb94e67f8a37	
+bandeiras/mp.png	igual	b6fbb5c0c2c19140	
+bandeiras/mq.png	igual	1c87ac7e18ce03eb	
+bandeiras/mr.png	igual	cdc70fd59431425e	
+bandeiras/ms.png	igual	6573961aaab5e9e1	
+bandeiras/mx.png	igual	b9a844d09cb2ceaf	
+bandeiras/my.png	igual	291603141598ae0e	
+bandeiras/nc.png	igual	094979972f6f9cdf	
+bandeiras/ng.png	igual	376335623b423026	
+bandeiras/ni.png	igual	37bc3bdfe94b3618	
+bandeiras/nl.png	igual	1e398bf2ff04035a	
+bandeiras/no.png	igual	8c596e391be822fa	
+bandeiras/np.png	igual	7bbd80e01fa3bd28	
+bandeiras/nz.png	igual	dbcdd3546163f1a4	
+bandeiras/om.png	igual	8e83b53d7997ed59	
+bandeiras/pa.png	igual	0e913a07e2ffce36	
+bandeiras/pe.png	igual	6f2b8d7181c83b0e	
+bandeiras/pf.png	igual	a4da851a5f114c3f	
+bandeiras/pg.png	igual	5c0e6ba1ee70034f	
+bandeiras/ph.png	igual	f7988a856b1f965d	
+bandeiras/pk.png	igual	5b495b708bc25143	
+bandeiras/pl.png	igual	92741249f79790af	
+bandeiras/pr.png	igual	bbb097a2bf727dd7	
+bandeiras/ps.png	igual	6e47c073cc21c691	
+bandeiras/pt.png	igual	d7c5c0cf10a88e1d	
+bandeiras/py.png	igual	781ca0ccebc01b0c	
+bandeiras/qa.png	igual	acf201918495f406	
+bandeiras/sa.png	igual	3e7fd0039f3485a0	
+bandeiras/sb.png	igual	6fd7818f8b1377cd	
+bandeiras/sd.png	igual	33440586f6008c98	
+bandeiras/se.png	igual	ea7a0bbf42c99510	
+bandeiras/sg.png	igual	c6c4e200abffd4a6	
+bandeiras/sn.png	igual	291b4d4fb81d125c	
+bandeiras/sr.png	igual	97299901f9a4f8f3	
+bandeiras/sv.png	igual	37d3982d102ad37b	
+bandeiras/sx.png	igual	08a90fc3a8c25219	
+bandeiras/sy.png	igual	f97e7820939864da	
+bandeiras/tc.png	igual	a52b23ab0f716a7f	
+bandeiras/th.png	igual	44f5af8366975fde	
+bandeiras/tj.png	igual	805ab994cd044072	
+bandeiras/tl.png	igual	a4133483b87ec88b	
+bandeiras/tm.png	igual	df246c9e7c4151be	
+bandeiras/tn.png	igual	74ef045541e607b2	
+bandeiras/to.png	igual	b876c6413210e971	
+bandeiras/tr.png	igual	194cf06e444feea8	
+bandeiras/tt.png	igual	d08be9717e9efec3	
+bandeiras/tv.png	igual	3a7b516ce960a7dc	
+bandeiras/tz.png	igual	1df605867c9f9b43	
+bandeiras/us.png	igual	1c03b89fd6286276	
+bandeiras/uy.png	igual	0a3f33b97de2ecfe	
+bandeiras/uz.png	igual	87925eaeeb239c34	
+bandeiras/vc.png	igual	fb2e4f33483110d8	
+bandeiras/ve.png	igual	ed101650c7b120b1	
+bandeiras/vg.png	igual	9a9a30e3c83ea369	
+bandeiras/vi.png	igual	a8ba41e3c353b506	
+bandeiras/vn.png	igual	d15f6ebff09b3edb	
+bandeiras/vu.png	igual	be76a80c4c86ac19	
+bandeiras/ws.png	igual	86221484bd9c1741	
+bandeiras/ye.png	igual	db5a9a3093929b2a	
+bandeiras/za.png	igual	055a38bc48b953e6	
+bandeiras/zm.png	igual	d6371f0c8f10ccf6	
+escudos/abu-muslim.webp	igual	0bf1ecdc99f08512	
+escudos/ac-taipei.webp	igual	8b4b0b8b274ea308	
+escudos/academica-de-dili.webp	igual	082e2a1c9b75b215	
+escudos/afghan-chaman.webp	igual	cb1ea24c8c3eecec	
+escudos/afrin.webp	igual	c9bcfa3e468ac00b	
+escudos/aguilas-umak.webp	igual	d5f9926f2bcf4a2a	
+escudos/ahli-al-khalil.webp	igual	300742b31e86ca19	
+escudos/ahli-qalqilya.webp	igual	5c466cbc86112720	
+escudos/aino-mina.webp	igual	9e0816fcccd637d1	
+escudos/air-india.webp	igual	4b05d17d7a10f2e0	
+escudos/aitana.webp	igual	e8e96e485fb13116	
+escudos/akse-bersatu.webp	igual	2d54ff451f630e33	
+escudos/al-ahed.webp	igual	1ae30b28ff05d9ec	
+escudos/al-ahli-de-damasco.webp	igual	42572017f5e1539c	
+escudos/al-ahli-de-nabatieh.webp	igual	9f4dc4e9d9b60349	
+escudos/al-ahli-de-saida.webp	igual	a87419b5a488e0cb	
+escudos/al-ahli-de-sanaa.webp	igual	6523cccdac08bf93	
+escudos/al-akha-a-al-ahli.webp	igual	24b1f72adb48c83c	
+escudos/al-ansar-de-beirute.webp	igual	dfcbf1777d0cc3b8	
+escudos/al-bourj.webp	igual	a25a0272d51d34e2	
+escudos/al-foutoua.webp	igual	48f90c5b2b9928aa	
+escudos/al-herafyeen.webp	igual	cdce7176270e283b	
+escudos/al-hilal-de-hodeida.webp	igual	b4782701ebb4f4fb	
+escudos/al-horriya.webp	igual	47004960b6e6c7d7	
+escudos/al-ijtimai.webp	igual	c15776152cbaf5cf	
+escudos/al-ittihad-de-alepo.webp	igual	41040aaba923b797	
+escudos/al-ittihad-de-ibb.webp	igual	f919a4b12a8bc29b	
+escudos/al-jaish-de-damasco.webp	igual	f79dbd5eb3376eb0	
+escudos/al-jazira-de-hasaka.webp	igual	d7fd136e8c793fd4	
+escudos/al-jihad.webp	igual	0cf4e9189bd9e429	
+escudos/al-karama.webp	igual	ec30531a98c62b68	
+escudos/al-mabarra.webp	igual	a236dc00d5073dc4	
+escudos/al-mouhafaza.webp	igual	5fe7fa1d75ef4b74	
+escudos/al-nawair.webp	igual	d5f0a3945b9f4235	
+escudos/al-quwaat-al-falistinia.webp	igual	db0d5aeba6e8a67b	
+escudos/al-sahel-de-tartus.webp	igual	764df8c6b0a6892a	
+escudos/al-salam-de-al-garfa.webp	igual	75f522dd4294f4bf	
+escudos/al-samoon.webp	igual	0e9081d6b14dfa58	
+escudos/al-saqr.webp	igual	029527e91231db1b	
+escudos/al-sha-ab-de-ibb.webp	igual	cdfd18b9c4a9d832	
+escudos/al-sha-ab-hadramaut.webp	igual	ce1969012e868b23	
+escudos/al-shabab-al-arabi-de-beirute.webp	igual	bcfa398b5c72873c	
+escudos/al-shorta-de-damasco.webp	igual	41999e297218b426	
+escudos/al-shoulah.webp	igual	4c4c62dd9a5de712	
+escudos/al-tadamon-de-tiro.webp	igual	6cad97b36e85515c	
+escudos/al-tadamun-hadramaut.webp	igual	788a9de2c62b556a	
+escudos/al-taliya-de-taiz.webp	igual	3f4ff16098501e33	
+escudos/al-taliya.webp	igual	c7b811ad9e827f1b	
+escudos/al-urooba-de-zabid.webp	igual	772c67e03cb659ca	
+escudos/al-wahda-de-aden.webp	igual	14f3a33799f3f981	
+escudos/al-wahda-de-damasco.webp	igual	fb9e8c37c331cb1b	
+escudos/al-wahda-de-sanaa.webp	igual	4a69a1bfed7eb047	
+escudos/al-yarmuk-al-rawda.webp	igual	76f9f0eabb39717c	
+escudos/anderson-bombers.webp	igual	5ebc44eec1b5d684	
+escudos/apf-fc.webp	igual	da3c01960fd1ecbc	
+escudos/artilheiros.webp	igual	2f18c123aa953e93	
+escudos/as-marca.webp	igual	5793f0db7efd4841	
+escudos/assalam.webp	igual	4e2cc1f5543e2b60	
+escudos/atalan.webp	igual	6f006ba52ef9def3	
+escudos/attack-energy.webp	igual	a5c154efbe92bbd5	
+escudos/ayeyawady-united.webp	igual	6af3c2f9e6602ba1	
+escudos/azadi.webp	igual	361a077a1a71ed50	
+escudos/azkals-development-team.webp	igual	b58d00555b8bffdc	
+escudos/bakes.webp	igual	a0edc281d10df604	
+escudos/baloch-nushki.webp	igual	ee1148e047ad66d8	
+escudos/barkchi-hisor.webp	igual	a094befb905e58c2	
+escudos/beercelona.webp	igual	1a092b7a5003f403	
+escudos/benfica-de-macau.webp	igual	a0ce89772620d9db	
+escudos/benfica-laulara.webp	igual	becd44583c3143f2	
+escudos/bengaluru-fc.webp	igual	1fdcd1263594dc3a	
+escudos/boavista-timor-leste.webp	igual	29c7e96df198cb46	
+escudos/bobcat-rovers.webp	igual	7e23c749038d5535	
+escudos/brigade-boys-club.webp	igual	1429894047fe5d81	
+escudos/bsrc.webp	igual	c860f508641400e9	
+escudos/cacusan.webp	igual	b5dddfc320ca5850	
+escudos/carpet-masters.webp	igual	2aeb666d3d0eda78	
+escudos/cars-plus-fc.webp	igual	98cdf3d9b84f8cc0	
+escudos/casa-de-portugal.webp	igual	902d1f814f898eea	
+escudos/cebu-fc.webp	igual	c5b26cc50498818f	
+escudos/champasak-avenir.webp	igual	79025bedad4d6f2a	
+escudos/chennaiyin-fc.webp	igual	b25af4d801cdfd9b	
+escudos/chiayi-county.webp	igual	b4c623a0b2ea3244	
+escudos/chiba.webp	igual	dc6440c900fab0c8	
+escudos/chin-united.webp	igual	3642b9739e69ced2	
+escudos/ching-fung.webp	igual	0eb9a1f75fc4ca5a	
+escudos/chinland.webp	igual	1a30529ba7855b0b	
+escudos/chuac-lun.webp	igual	fdec89088e587de9	
+escudos/church-boys-united.webp	igual	8ba85b707d46b0d8	
+escudos/churchill-brothers.webp	igual	f0732d87a4d9596b	
+escudos/chyasal-youth-club.webp	igual	ab9f744d6f999bd1	
+escudos/citizen--hong-kong.webp	igual	804f5459ba4c712b	
+escudos/city-yangon.webp	igual	abdb66f052caebe0	
+escudos/civil-aviation-authority.webp	igual	fbbcbcff897e3707	
+escudos/coracao.webp	igual	a7ceeab7016796a4	
+escudos/crushers-fc.webp	igual	5b8dfc49373b43f2	
+escudos/cska-pamir-dushanbe.webp	igual	853d35fa282d087c	
+escudos/dagon-port.webp	igual	a13c7b8fd68b3904	
+escudos/dagon-star-united.webp	igual	de8071d67bfc175e	
+escudos/daleron-uroteppa.webp	igual	d7a07c20eb9e0479	
+escudos/de-abasin-sape.webp	igual	2dc8d8ac5f7eee7e	
+escudos/de-maiwand-atalan.webp	igual	b1d1a0548b702d04	
+escudos/de-spin-ghar-bazan.webp	igual	0f1796ed5bc49d52	
+escudos/dededo-sc.webp	igual	aa580daf8f1dfca6	
+escudos/dempo.webp	igual	b5a4331df1e78366	
+escudos/dit.webp	igual	657f91281b59f170	
+escudos/dk-fc.webp	igual	1c01e80890a401ba	
+escudos/don-bosco-garelli-united.webp	igual	e6a3c13c749b2159	
+escudos/doosan-fc.webp	igual	35bd7a0a35c43ff5	
+escudos/dreams--hong-kong.webp	igual	b4ba7a8d899046d3	
+escudos/dushanbe-83.webp	igual	13d5674e45c52842	
+escudos/duwwara.webp	igual	108d48dc09139455	
+escudos/east-bengal.webp	igual	a90820bfd63ecfd9	
+escudos/eastern--hong-kong.webp	igual	49fc1d68dd14c324	
+escudos/eastern-district.webp	igual	6ec62301b453e3a9	
+escudos/eastern-star--laos.webp	igual	a2f311ca19624a90	
+escudos/edl.webp	igual	19880dbfbd8f8999	
+escudos/emmanuel.webp	igual	d07787ca04d84381	
+escudos/eskhata-khujand.webp	igual	5b9c78f0d26f07af	
+escudos/eurocar.webp	igual	00757c533609e361	
+escudos/evo-united.webp	igual	eaf693d992ca26fb	
+escudos/ezra.webp	igual	15a29000ae635c27	
+escudos/fahman.webp	igual	6fb185d3c7e0c35d	
+escudos/fayzkand-hulbuk.webp	igual	986a75210762d203	
+escudos/fc-chanthabouly.webp	igual	495a9c0677de78d5	
+escudos/fc-goa.webp	igual	d0875feab728f497	
+escudos/fc-khumaltar.webp	igual	901868499a22afed	
+escudos/fc-porto-de-macau.webp	igual	a6db51359b6c5347	
+escudos/fk-khujand.webp	igual	a4e88cf652082b85	
+escudos/fourway-rangers.webp	igual	60a7a9c9e6f83fc6	
+escudos/friends-club.webp	igual	d1299a3985d0cf01	
+escudos/g--universe.webp	igual	31c6a12b728a1baf	
+escudos/gala.webp	igual	74a9212f2b665e8a	
+escudos/global-cebu.webp	igual	e49758bdb78ad11f	
+escudos/green-archers-united.webp	igual	537339abf7a7bf0e	
+escudos/guam-shipyard.webp	igual	91474d09ab1756a0	
+escudos/guardia-dushanbe.webp	igual	9b1a96f8f497852f	
+escudos/hang-sai.webp	igual	8063b2fe90c1da6c	
+escudos/hang-yuan.webp	igual	705be0528dff026d	
+escudos/hantharwady-united.webp	igual	dcdf9d3b28abca08	
+escudos/happy-valley.webp	igual	92dded0caa616154	
+escudos/harjaleh.webp	igual	c76fd6db72d83128	
+escudos/hawa.webp	igual	a6457b0ef0684b7d	
+escudos/hilal-al-quds.webp	igual	bf92f2693d2d103f	
+escudos/himalayan-sherpa-club.webp	igual	448e9517518cd4bb	
+escudos/hindustan-aeronautics.webp	igual	80fbcc5184c095c3	
+escudos/hoang-anh-attapeu.webp	igual	5b7c1aa8af0926fe	
+escudos/hoi-fan.webp	igual	06ae6a3fb9eea304	
+escudos/hoi-king.webp	igual	ef90870556f108fd	
+escudos/homs-al-fidaa.webp	igual	afead9c519f6d47d	
+escudos/hong-kong-fc.webp	igual	b94dae0f129bb346	
+escudos/hong-kong-pegasus.webp	igual	5fd3f66a77a2b72f	
+escudos/hong-kong-sapling.webp	igual	b4ba7a8d899046d3	
+escudos/hong-kong-u-23.webp	igual	01ccead3b0be6fe5	
+escudos/hong-lok.webp	igual	f9a63dfa9a6d18a2	
+escudos/hong-ngai.webp	igual	a12649e0a76b6aac	
+escudos/hosilot-farkhor.webp	igual	996b743c67e95026	
+escudos/hottin.webp	igual	3cf85ea177cb3a09	
+escudos/hualien-county.webp	igual	3f3767304982d550	
+escudos/hulbuk--2005.webp	igual	af7ac5cc21095168	
+escudos/huma-fc.webp	igual	428b71d027e6abc5	
+escudos/i-shou-university.webp	igual	80d2998767afd8de	
+escudos/ikls-mb5.webp	igual	065df0a8f6932f42	
+escudos/indera.webp	igual	0445d7df6ca7ee58	
+escudos/indian-arrows.webp	igual	00840cac55fad501	
+escudos/inter-kashi.webp	igual	7b42866e0a68a727	
+escudos/isla-de-ladrones.webp	igual	66553c1c678f6c88	
+escudos/islah-burj-al-shamali.webp	igual	cc8a63acf8f7417d	
+escudos/islami-qalqilya.webp	igual	90a7606e999a758b	
+escudos/islanders-fc--guam.webp	igual	9c5fe03a601edb8e	
+escudos/ispe.webp	igual	26d7ee2c798927bb	
+escudos/istaravshan--2017.webp	igual	d7a07c20eb9e0479	
+escudos/istaravshan.webp	igual	d7a07c20eb9e0479	
+escudos/istiqlal.webp	igual	011ee5b0414ac9e2	
+escudos/istiqlol.webp	igual	e088c8717dd1cf3c	
+escudos/jabal-al-mukaber.webp	igual	c51c4209318829db	
+escudos/jabala.webp	igual	754b518f1735480c	
+escudos/jamshedpur-fc.webp	igual	5b7edf63f1436114	
+escudos/jawalakhel-youth-club.webp	igual	7d37a4ccc929ea1c	
+escudos/jct.webp	igual	e2252f9891aca516	
+escudos/jerudong.webp	igual	99a6acc388b64b94	
+escudos/jpv-marikina.webp	igual	ccc55fd0c18cf2be	
+escudos/jwaya.webp	igual	e0b58c92a0cd1f86	
+escudos/k-electric.webp	igual	cfc7b4dbc10ff94f	
+escudos/ka-i.webp	igual	06ae6a3fb9eea304	
+escudos/kachin-united.webp	igual	b7e9836d615f8b0f	
+escudos/kaohsiung-city.webp	igual	3f65e1e959d0d844	
+escudos/karachi-port-trust.webp	igual	646053c2f0f7e1b2	
+escudos/karachi-united.webp	igual	1ccf098bcc4ed876	
+escudos/karketu-dili.webp	igual	e014fac8052efcc3	
+escudos/kasuka.webp	igual	1eb371e4da73a460	
+escudos/kaya-iloilo.webp	igual	acb466db99d15209	
+escudos/kei-lun.webp	igual	07b82b0669669979	
+escudos/kerala-blasters.webp	igual	c8a0074a936b00d7	
+escudos/khadim.webp	igual	a08c2a9b868d1f68	
+escudos/khayr-vahdat.webp	igual	878412ded36fa67f	
+escudos/khurasan.webp	igual	bf764dba95795f7e	
+escudos/kilanas.webp	igual	45d19d30652cdae2	
+escudos/kitchee.webp	igual	2a8a26af4a36b014	
+escudos/kota-ranger.webp	igual	329ddb8082fdfdff	
+escudos/kowloon-city.webp	igual	1cb00bc62218d23f	
+escudos/krl.webp	igual	58b3b34c23d3862f	
+escudos/kuala-belait-fc.webp	igual	c3a37247d33d31ad	
+escudos/kuan-tai.webp	igual	978934dd08b17f69	
+escudos/kuktosh-rudaki.webp	igual	3f707c27ed2911d3	
+escudos/lai-chi.webp	igual	32918f61efecb8cc	
+escudos/lalenok-united.webp	igual	937a879d1fa84ce7	
+escudos/lam-ieng.webp	igual	77de401a2ecc1d00	
+escudos/lam-pak.webp	igual	6ec341b424780e47	
+escudos/lanexang-united.webp	igual	ecc07c7afad6f6cb	
+escudos/lao-army.webp	igual	c633c47799a20120	
+escudos/lao-police.webp	igual	161c8f886ce970ef	
+escudos/lee-man.webp	igual	a47f70d9935a3849	
+escudos/llrc.webp	igual	29e1a0d46654dd09	
+escudos/lokomotiv-pamir.webp	igual	eb0ecae335866ce8	
+escudos/loyola--filipinas.webp	igual	c351d22c4bbb5a07	
+escudos/luang-prabang-fc.webp	igual	785fcb4330eef40a	
+escudos/luang-prabang-united.webp	igual	785fcb4330eef40a	
+escudos/lun-bawang.webp	igual	4110608bea684d15	
+escudos/lun-lok.webp	igual	7ba22b78cf274c6b	
+escudos/lyallpur-fc.webp	igual	ca5a7c4d5ae0027d	
+escudos/machhindra-fc.webp	igual	ef73c8e2feb06dcd	
+escudos/magwe.webp	igual	70bd63153198b7eb	
+escudos/maharlika.webp	igual	cb2892fce5c92c48	
+escudos/maiwand-de-helmand.webp	igual	b1d1a0548b702d04	
+escudos/manang-marshyangdi-club.webp	igual	4b1c88146deab8dc	
+escudos/manaw-myay.webp	igual	5240798503637206	
+escudos/manila-digger.webp	igual	9983f00d98617a02	
+escudos/manila-montet.webp	igual	6d018819c3d7ec90	
+escudos/markaz-balata.webp	igual	3b0d14a7d66faa19	
+escudos/markaz-shabab-al-am-ari.webp	igual	b49cc2de1eb3b6de	
+escudos/markaz-tulkarm.webp	igual	961bea07eb62fa5a	
+escudos/master-7.webp	igual	061e1bcc983cf4c8	
+escudos/mawj-sahel.webp	igual	952e15eb6e6e0d27	
+escudos/mawjhai-amu.webp	igual	b6e3742fae00ebae	
+escudos/mawyawadi.webp	igual	ab6862160c55c22c	
+escudos/mendiola-1991.webp	igual	31beb5cfc5d6248d	
+escudos/menglait.webp	igual	810dfd6ff59ef074	
+escudos/metro-gallery.webp	igual	60a7a9c9e6f83fc6	
+escudos/mfa-development.webp	igual	c0cc4c754185674e	
+escudos/ming-chuan-university.webp	igual	eaf7fd172298f99c	
+escudos/mohammedan-de-calcuta.webp	igual	4623c612523b4e97	
+escudos/mohun-bagan.webp	igual	e0e833c947f04dc2	
+escudos/monte-carlo.webp	igual	ea839685db975c8d	
+escudos/mosaset-al-bireh.webp	igual	16f21e7798464d4b	
+escudos/ms-abdb.webp	igual	c29e685c9c11281b	
+escudos/ms-ppdb.webp	igual	b25f8c2472887de1	
+escudos/mumbai-city.webp	igual	e8a4a4a26e905212	
+escudos/mumbai-fc.webp	igual	b359c3c6b638b0be	
+escudos/muslim-fc.webp	igual	3b4ed427027efce1	
+escudos/must-ipo.webp	igual	72778de338a768c6	
+escudos/myawady.webp	igual	9436d44d5ab156ad	
+escudos/najip-i-team.webp	igual	3a8a5b899f7732d6	
+escudos/namtha-united.webp	igual	8ed4b29f65b9528a	
+escudos/national-bank-of-pakistan.webp	igual	38b06d762d172c36	
+escudos/national-sports-training-center.webp	igual	de50a55f23a81865	
+escudos/national-taiwan-university-of-sport.webp	igual	0b9789bf6d9d6982	
+escudos/national-university-of-laos.webp	igual	75449ae310f04639	
+escudos/nay-pyi-taw.webp	igual	42b0be2a53e40502	
+escudos/nejmeh.webp	igual	644900b3b6cf4a6f	
+escudos/nepal-police-club.webp	igual	d233529cae949c51	
+escudos/new-road-team.webp	igual	f96c1eddb228cb61	
+escudos/north-district.webp	igual	db64f1c5518fc736	
+escudos/northeast-united.webp	igual	6649d984f992aebb	
+escudos/odisha-fc.webp	igual	3e591914cb207104	
+escudos/one-taguig.webp	igual	8104dacbf2938e73	
+escudos/ongc.webp	igual	fbf74ae00f7c39e8	
+escudos/oqaban-hindukush.webp	igual	287a2a94ced88499	
+escudos/pakistan-air-force.webp	igual	e21c6d15a92d8874	
+escudos/pakistan-army.webp	igual	a32eb17f4241b6c7	
+escudos/pakistan-navy.webp	igual	03175f65d53375ff	
+escudos/panchor-murai.webp	igual	1a283223f12079ad	
+escudos/panjsher-balkh.webp	igual	7151c87060ceacaa	
+escudos/parvoz-bobojon-ghafurov.webp	igual	045a173b4321ed6f	
+escudos/pheuanphatthana.webp	igual	bc8308e43988afa3	
+escudos/philippine-air-force.webp	igual	bafec9920cf175b2	
+escudos/philippine-army.webp	igual	c50893210dcd3600	
+escudos/philippine-youth-national-team.webp	igual	380dbbd16eeeaf59	
+escudos/policia-de-seguranca-publica.webp	igual	f2d77adf6b3fce46	
+escudos/ponta-leste.webp	igual	bd775c530158b850	
+escudos/porto-taibesse.webp	igual	8c7cffbfbdbf89a6	
+escudos/pune-fc.webp	igual	cf921c806d92eefc	
+escudos/punjab-fc.webp	igual	f9eff18b67d073a2	
+escudos/qaf.webp	igual	8de1b8b2a4d1d6b4	
+escudos/quality-distributors.webp	igual	a518f72d4d4616f9	
+escudos/r-f--hong-kong.webp	igual	6c1016818e89660d	
+escudos/racing-beirut.webp	igual	2cc6d3f89cb0d340	
+escudos/rakhine-united.webp	igual	165c775a5b4090af	
+escudos/rangers--hong-kong.webp	igual	dd92dd3aaa5e3fb4	
+escudos/ravshan-kulob.webp	igual	8e31c24affb77fde	
+escudos/regar-tadaz.webp	igual	3dfb53872484a8f2	
+escudos/resources-capital.webp	igual	7cba94dc0559e521	
+escudos/rimba-star.webp	igual	d8f57b59270e9c95	
+escudos/riyadi-al-abbassieh.webp	igual	9e8f2a3d4524aaf9	
+escudos/rovers-fc--guam.webp	igual	d969ca62ad7a3927	
+escudos/royal-blues.webp	igual	be31e46f3724def6	
+escudos/safa.webp	igual	4f05b8296ecfe64e	
+escudos/sagaing-united.webp	igual	b832603782ffc447	
+escudos/sagesse.webp	igual	312bb47fee941123	
+escudos/salam-zgharta.webp	igual	2f76fcb01ad047e8	
+escudos/salgaocar.webp	igual	76d8e2580f0358c1	
+escudos/sankata-club.webp	igual	7f78f797c8085c09	
+escudos/santa-cruz-de-dili.webp	igual	8db46687b4f85235	
+escudos/saraswati-youth-club.webp	igual	07a0121e87ff8eb0	
+escudos/sardor-tursunzoda.webp	igual	235742eb6c877da2	
+escudos/satdobato-youth-club.webp	igual	567b3f38de533bc4	
+escudos/savan-united.webp	igual	58f95437b86d8bfe	
+escudos/servicos-de-alfandega.webp	igual	f44dbbfbc1b58a52	
+escudos/setia-perdana.webp	igual	33b0fed41e0d0e85	
+escudos/sha-tin.webp	igual	6a598fbca3b15e24	
+escudos/shabab-al-bourj.webp	igual	4b28d988cdded8df	
+escudos/shabab-al-dhahiriya.webp	igual	e76478bae4b87e4f	
+escudos/shabab-al-ghazieh.webp	igual	1c84fd8459103b83	
+escudos/shabab-al-khadr.webp	igual	5354bb9fcc66318f	
+escudos/shabab-al-khalil.webp	igual	a6fe3f9980d23339	
+escudos/shabab-al-sahel.webp	igual	d3222ad891cc135f	
+escudos/shabab-al-samu.webp	igual	b87f8b1ed0b9b3e2	
+escudos/shabab-baalbek.webp	igual	baa52c4e69564c06	
+escudos/shabab-yatta.webp	igual	a488b9b09605d094	
+escudos/shaheen-asmayee.webp	igual	7c67bcd560529141	
+escudos/sham-shui-po.webp	igual	f6dbaca34819e729	
+escudos/shan-united.webp	igual	02b9dd20bacf56a6	
+escudos/shao-jiang.webp	igual	f91b49ad6e69aa0e	
+escudos/shb-vientiane.webp	igual	922451071c6e73c5	
+escudos/shillong-lajong.webp	igual	f5e683432f7bdb02	
+escudos/shodmon-hisor.webp	igual	e19542b215fb17d1	
+escudos/sidekick-sc.webp	igual	8fec47a79092475e	
+escudos/simorgh-alborz.webp	igual	aae58f9ba2254c0f	
+escudos/sorkh-poshan.webp	igual	2eff9f697d113cf0	
+escudos/south-china.webp	igual	1028da31c04ef683	
+escudos/southern-cobras.webp	igual	8e25426eec2461e5	
+escudos/southern-district.webp	igual	460f0dabb1ce86dc	
+escudos/southern-heat-omega.webp	igual	44aad6b084a9b23b	
+escudos/southern-myanmar.webp	igual	1d1671467294c9b0	
+escudos/sporting-club-beirut.webp	igual	bef0aa7a1a77a508	
+escudos/sporting-club-delhi.webp	igual	ce37decfd9e76ad5	
+escudos/sporting-clube-de-goa.webp	igual	54fff7d64b789847	
+escudos/sporting-de-macau.webp	igual	25f7e8fbe24c0db9	
+escudos/stallion-laguna.webp	igual	aee27259b74a6328	
+escudos/strykers-b.webp	igual	a6c5bedab26b0c6e	
+escudos/strykers-fc.webp	igual	a6c5bedab26b0c6e	
+escudos/sui-northern-gas.webp	igual	c5a2fc2f469e9fe7	
+escudos/sui-southern-gas.webp	igual	3e41b685d5a11bd4	
+escudos/sun-hei.webp	igual	c261f81cd50a259a	
+escudos/tabuan-muda.webp	igual	7187a4732ed382a2	
+escudos/tai-po.webp	igual	9579712c49c6db2f	
+escudos/taichung-futuro.webp	igual	fe6498be3cde8cef	
+escudos/taichung-rock.webp	igual	fc4bed0fc84881ab	
+escudos/tainan-city.webp	igual	a8755e14ea0be929	
+escudos/taipei-elite.webp	igual	131f6dc803c9e341	
+escudos/taipei-red-lions.webp	igual	bc6259349e5a2584	
+escudos/taipei-vikings.webp	igual	0ddb4160ec61595a	
+escudos/taipower.webp	igual	2f5103843a737fe5	
+escudos/taraji-wadi-al-nes.webp	igual	8d71da754f11831c	
+escudos/tatung.webp	igual	f9336bacbd3eae45	
+escudos/teshrin.webp	igual	b234b26ad43e5074	
+escudos/thaqafi-tulkarm.webp	igual	b5ba11c941d7959a	
+escudos/thitsar-arman.webp	igual	9758e44267b961f2	
+escudos/three-star-club.webp	igual	c1e771ecd395bd04	
+escudos/tigers-fc--guam.webp	igual	e6549e83e446f7f3	
+escudos/tim-iec.webp	igual	5f3c206b92412dfa	
+escudos/tip-savan.webp	igual	58f95437b86d8bfe	
+escudos/toofan-harirod.webp	igual	b45c4f43f694f92f	
+escudos/tribhuvan-army-club.webp	igual	c953154bc4e51277	
+escudos/tripoli-sc.webp	igual	e47cfc6c9ff96ee2	
+escudos/tubas.webp	igual	d08e276eb0606289	
+escudos/tuen-mun.webp	igual	d7be28f3abb9fe95	
+escudos/tuloy.webp	igual	be640856a33cd6b8	
+escudos/umayya.webp	igual	9e9165845491874d	
+escudos/united-city.webp	igual	8526e53932ceaecf	
+escudos/united-sc.webp	igual	3770dea659c49c99	
+escudos/universidade-de-macau.webp	igual	86532d98f10cc07c	
+escudos/university-of-guam.webp	igual	005b3e326632021a	
+escudos/va-luen.webp	igual	584f121ea6220066	
+escudos/vakhsh-bokhtar.webp	igual	0a5bde5a6bcfc939	
+escudos/viengchanh.webp	igual	6be9c0b1adbfb5a5	
+escudos/vientiane-ft.webp	igual	a952645ac9b46644	
+escudos/vientiane-united.webp	igual	a952645ac9b46644	
+escudos/viva-kerala.webp	igual	72ae9cb223821ff2	
+escudos/vong-chiu.webp	igual	85c54e2067472aed	
+escudos/wahidy.webp	igual	26fbab453eff5520	
+escudos/wapda.webp	igual	d150351bf04ad2fd	
+escudos/wijaya.webp	igual	46cdba58d737a085	
+escudos/wings-fc.webp	igual	7138d6c7affff856	
+escudos/wong-tai-sin.webp	igual	6868063b9b80ab3e	
+escudos/yadanarbon.webp	igual	e6c6b5cc5fd46867	
+escudos/yangon-united.webp	igual	65e44270269c3d89	
+escudos/yarmanya-united.webp	igual	dd0e81000388d24b	
+escudos/yotha.webp	igual	45bfb28c59a44b04	
+escudos/young-elephant.webp	igual	9017d1b2ff81d503	
+escudos/yuen-long.webp	igual	cf188475a05af2ab	
+escudos/zarafshon-panjakent.webp	igual	9d8d242fd87de4fe	
+escudos/zebra-baucau.webp	igual	f150760c5bef2c96	
+escudos/zeyar-shwe-myay.webp	igual	de10b3afe516b25e	
+escudos/zwekapin-united.webp	igual	f729323cdfe6e211	
+fora-LIB/alb-1.js	fora-do-site http=200		
+fora-LIB/and-1.js	fora-do-site http=200		
+fora-LIB/arm-1.js	fora-do-site http=200		
+fora-LIB/aze-1.js	fora-do-site http=200		
+fora-LIB/ban-1.js	fora-do-site http=200		
+fora-LIB/bdi-1.js	fora-do-site http=200		
+fora-LIB/ben-1.js	fora-do-site http=200		
+fora-LIB/bfa-1.js	fora-do-site http=200		
+fora-LIB/bhu-1.js	fora-do-site http=200		
+fora-LIB/bih-1.js	fora-do-site http=200		
+fora-LIB/blr-1.js	fora-do-site http=200		
+fora-LIB/bra-serie-a-artilheiros.js	fora-do-site http=200		
+fora-LIB/bul-1.js	fora-do-site http=200		
+fora-LIB/cha-1.js	fora-do-site http=200		
+fora-LIB/com-1.js	fora-do-site http=200		
+fora-LIB/cpv-1.js	fora-do-site http=200		
+fora-LIB/cta-1.js	fora-do-site http=200		
+fora-LIB/dji-1.js	fora-do-site http=200		
+fora-LIB/eqg-1.js	fora-do-site http=200		
+fora-LIB/eri-1.js	fora-do-site http=200		
+fora-LIB/est-1.js	fora-do-site http=200		
+fora-LIB/eth-1.js	fora-do-site http=200		
+fora-LIB/fin-1.js	fora-do-site http=200		
+fora-LIB/fro-1.js	fora-do-site http=200		
+fora-LIB/gab-1.js	fora-do-site http=200		
+fora-LIB/gam-1.js	fora-do-site http=200		
+fora-LIB/geo-1.js	fora-do-site http=200		
+fora-LIB/gib-1.js	fora-do-site http=200		
+fora-LIB/gnb-1.js	fora-do-site http=200		
+fora-LIB/idn-1.js	fora-do-site http=200		
+fora-LIB/irl-1.js	fora-do-site http=200		
+fora-LIB/isl-1.js	fora-do-site http=200		
+fora-LIB/isr-1.js	fora-do-site http=200		
+fora-LIB/kaz-1.js	fora-do-site http=200		
+fora-LIB/ken-1.js	fora-do-site http=200		
+fora-LIB/kgz-1.js	fora-do-site http=200		
+fora-LIB/kvx-1.js	fora-do-site http=200		
+fora-LIB/lbr-1.js	fora-do-site http=200		
+fora-LIB/les-1.js	fora-do-site http=200		
+fora-LIB/ltu-1.js	fora-do-site http=200		
+fora-LIB/lux-1.js	fora-do-site http=200		
+fora-LIB/lva-1.js	fora-do-site http=200		
+fora-LIB/mad-1.js	fora-do-site http=200		
+fora-LIB/mda-1.js	fora-do-site http=200		
+fora-LIB/mdv-1.js	fora-do-site http=200		
+fora-LIB/mkd-1.js	fora-do-site http=200		
+fora-LIB/mlt-1.js	fora-do-site http=200		
+fora-LIB/mne-1.js	fora-do-site http=200		
+fora-LIB/mng-1.js	fora-do-site http=200		
+fora-LIB/moz-1.js	fora-do-site http=200		
+fora-LIB/mri-1.js	fora-do-site http=200		
+fora-LIB/mwi-1.js	fora-do-site http=200		
+fora-LIB/nam-1.js	fora-do-site http=200		
+fora-LIB/ncl-2.js	fora-do-site http=200		
+fora-LIB/nig-1.js	fora-do-site http=200		
+fora-LIB/nir-1.js	fora-do-site http=200		
+fora-LIB/rou-1.js	fora-do-site http=200		
+fora-LIB/rus-1.js	fora-do-site http=200		
+fora-LIB/rwa-1.js	fora-do-site http=200		
+fora-LIB/sey-1.js	fora-do-site http=200		
+fora-LIB/sle-1.js	fora-do-site http=200		
+fora-LIB/smr-1.js	fora-do-site http=200		
+fora-LIB/som-1.js	fora-do-site http=200		
+fora-LIB/srb-1.js	fora-do-site http=200		
+fora-LIB/sri-1.js	fora-do-site http=200		
+fora-LIB/ssd-1.js	fora-do-site http=200		
+fora-LIB/stp-1.js	fora-do-site http=200		
+fora-LIB/svk-1.js	fora-do-site http=200		
+fora-LIB/svn-1.js	fora-do-site http=200		
+fora-LIB/swz-1.js	fora-do-site http=200		
+fora-LIB/tog-1.js	fora-do-site http=200		
+fora-LIB/uga-1.js	fora-do-site http=200		
+fora-LIB/ukr-1.js	fora-do-site http=200		
+fora-LIB/urs-1.js	fora-do-site http=200		
+fora-LIB/wal-1.js	fora-do-site http=200		
+fora-LIB/yug-1.js	fora-do-site http=200		
+fora-LIB/zim-1.js	fora-do-site http=200		

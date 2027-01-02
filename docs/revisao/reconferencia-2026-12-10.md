@@ -917,3 +917,13 @@ Abertos por dono: coleta-europa 141, coleta-asia 122, banco-painel 74, coleta-br
 
 `achados.csv` em 02/01 (9): 4025 achados: 453 abertos (33 altos, 150 médios, 270 baixos), 2977 corrigidos, 588 `nao-e-erro`, 7 `sem-prova`.
 Abertos por dono: coleta-europa 141, coleta-asia 122, banco-painel 74, coleta-brasil 70, coleta-africa 20, coleta-sulamerica 19, coleta-concacaf 6, inventario 1.
+
+## 57. Agente 1: 5e06f2ec, 2b63eff0 e d312a28a (T21), 02/01/2027
+
+- Os três conferidos: site = GitHub (241), banco = pacote, painel = banco; nenhum clube de verdade perdeu escudo com a regra nova
+  do ESC/COR; RC5-617 fechado; RC5-616 aberto (chn-1 1966 e 1976 perderam a citação da RSSSF). Novos RC5-625 a 629 (baixos).
+  Recado ao agente 1 (20º), com a chi-1 pelo 5916145f. Roteiro: `revisao/RC6/brutos/brief-t21-02-01.md`.
+- Em curso: Brasil 518a58421 (BR32 a BR34) e Ásia, as 47 (AS28 a AS32, `brief-as-02-01-b.md`).
+
+`achados.csv` em 02/01 (10): 4030 achados: 457 abertos (33 altos, 150 médios, 274 baixos), 2978 corrigidos, 588 `nao-e-erro`, 7 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 123, banco-painel 77, coleta-brasil 70, coleta-africa 20, coleta-sulamerica 19, coleta-concacaf 6, inventario 1.

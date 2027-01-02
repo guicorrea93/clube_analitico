@@ -623,3 +623,8 @@ RC5-621,SA20-N04,arg-1,baixa,coleta-sulamerica
 RC5-622,SA20-N05,chi-1,baixa,coleta-sulamerica
 RC5-623,SA21-N01,chi-1,baixa,coleta-sulamerica
 RC5-624,SA22-N01,chi-1,baixa,coleta-sulamerica
+RC5-625,T21-N01,tah-2,baixa,banco-painel
+RC5-626,T21-N02,nep-1,baixa,banco-painel
+RC5-627,T21-N03,gum-1; hkg-1; tjk-1; lao-1; afg-1; mac-1,baixa,banco-painel
+RC5-628,T21-N04,mac-1; pak-1,baixa,coleta-asia
+RC5-629,T21-N05,ind-1; tjk-1; gum-1,baixa,banco-painel

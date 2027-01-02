@@ -1,0 +1,30 @@
+afg-1	só em B
+arg-2	ESC +0 -0 ~0 (antes 97, depois 97; clubes 206)	resto:{'EDS/*/jogos/*/*': 439, 'EDS/*/tab/*/*': 75, 'EDS/*/mv/*/*': 8, 'PART/*/*/*': 13}
+bol-2	ESC +0 -0 ~0 (antes 25, depois 25; clubes 223)	resto:{'EDS/*/obl': 1, 'EDS/*/pun': 1, 'EDS/*/tab/*/*': 1}
+bru-1	só em B
+chi-1	ESC +0 -0 ~0 (antes 47, depois 47; clubes 53)	resto:{'EDS/*/jogos/*/*': 1984, 'EDS/*/tab/*/*': 12, 'PART/*/*/*': 2}
+chi-2	ESC +0 -0 ~0 (antes 45, depois 45; clubes 83)	resto:{'CUR/clubes/lanterna/n': 1, 'EDS/*/jogos/*/*': 96, 'EDS/*/tab/*/*': 18, 'EDS/*/mv/*/*': 2, 'PART/*/*/*': 4}
+gum-1	só em B
+hkg-1	só em B
+ind-1	só em B
+lao-1	só em B
+lib-1	só em B
+mac-1	só em B
+mya-1	só em B
+nep-1	só em B
+nmi-1	só em B
+pak-1	só em B
+per-1	ESC +0 -0 ~0 (antes 40, depois 40; clubes 159)	resto:{'EDS/*/tab/*/*': 20, 'EDS/*/obl': 1, 'EDS/*/pun': 1, 'EDS/*/obl/Ciclista Lima': 1, 'EDS/*/obl/Sporting Tabaco': 1, 'EDS/*/obl/Universitario': 1}
+per-3	ESC +0 -0 ~0 (antes 24, depois 24; clubes 258)	resto:{'EDS/*/disputa/*/*': 24, 'EDS/*/grupos/*': 4, 'EDS/*/jogos/*/*': 547}
+phi-1	só em B
+ple-1	só em B
+prk-1	só em B
+syr-1	só em B
+tjk-1	só em B
+tls-1	só em B
+tpe-1	só em B
+uru-1	ESC +0 -0 ~0 (antes 34, depois 34; clubes 84)	resto:{'EDS/*/jogos/*/*': 36, 'EDS/*/tab/*/*': 12, 'PART/*/*/*': 2}
+yem-1	só em B
+
+caminhos (nº de competições): {'EDS/*/jogos/*/*': 5, 'EDS/*/tab/*/*': 6, 'EDS/*/mv/*/*': 2, 'PART/*/*/*': 4, 'EDS/*/obl': 2, 'EDS/*/pun': 2, 'CUR/clubes/lanterna/n': 1, 'EDS/*/obl/Ciclista Lima': 1, 'EDS/*/obl/Sporting Tabaco': 1, 'EDS/*/obl/Universitario': 1, 'EDS/*/disputa/*/*': 1, 'EDS/*/grupos/*': 1}
+ESC: +0 -0 ~0 em 0 competições
