@@ -65,22 +65,42 @@ OBS_LINHA = {
 # artilheiro só onde duas fontes se conferem (D-75; conferência de 30/12/2026): a tabela "Top scorers" da Wikipédia e a
 # linha "Topscorer" da RSSSF ou o artigo da temporada na Wikipédia de (TOPS_RSSSF) ou a soma dos autores da RSSSF (temporada com 90% ou mais dos gols com autor).
 # Ficam de fora, por serem só da Wikipédia en (o artigo da liga e o da temporada copiam um ao outro; a fonte citada é uma
-# postagem da LFA no Facebook, que não abre; a de dá o Wanggai em 2016, mas sem o número de gols): 2016 Patrich Wanggai 10, 2019 Daniel Adade 12, 2023 Edit
-# Savio 7, 2025 José Santos 7 e 2026 Ítalo Pimentel (8 no artigo da liga, 7 no da temporada); e 2021 Hasan Costa (5 na
-# Wikipédia; os autores da RSSSF dão 4 a ele e 1 a um "Husen Costa" do mesmo clube, nome que não se junta sem prova).
+# postagem da LFA no Facebook, que não abre; a de dá o Wanggai em 2016, mas sem o número de gols): 2016 Patrich Wanggai 10,
+# 2019 Daniel Adade 12, 2023 Edit Savio 7 e 2025 José Santos 7 (a nota vai na observação da edição: ARTILHEIRO_FORA).
+# Entraram em 02/01/2027: 2026 Ítalo Pimentel 8 (a Rafa FM, SEGUNDA_FONTE; TLS1-002) e 2021 Hasan Costa 5 (com o "Husen
+# Costa" juntado, a soma dos autores da RSSSF dá 5; TLS1-003). 2017: a Wikipédia en e a de batem (13) e divergem nas
+# outras temporadas (a de sem artilheiro em 2019, 2021, 2023 e 2025): duas fontes pela D-312.
 # Procurados em 30/12/2026, sem achar: ogol (jogos sem eventos), bola.com, Tatoli, globalsportsarchive, Wikipédia de e fr
 # (wikipedia/outras_linguas/: o artilheiro vazio em 2019, 2021, 2023 e 2025).
 TOPS_RSSSF = {"2018": ("Fábio Christian", 17),   # "Topscorer: 17 Fabio Cristian (Atlético Ultramar)"
               "2017": ("Tingga", 13)}            # não é da RSSSF: a Wikipédia de (ARTILHEIRO_NOTA de 2017)
 # grafias do mesmo jogador nos autores da RSSSF (só com prova; conferência de 30/12/2026): nome na página -> nome que fica.
 # "Jose Almeida" (DIT 1-3 Assalam, 28/11/2021) e "José Almeida" (DIT 1-1 Lalenok, 17/12/2021): só o acento muda, o mesmo
-# clube e a mesma temporada. Não se juntam, por falta de prova: "Augustu da Costa" x "Augusto da Costa" (Assalam, 2021) e
-# "Husen Costa" x "Hasan Costa" (Assalam, 2021; Husen e Hasan são nomes diferentes).
-GRAFIA = {"Jose Almeida": "José Almeida"}
+# clube e a mesma temporada. "Augustu da Costa" x "Augusto da Costa" e "Husen Costa" x "Hasan Costa" (Assalam, 2021)
+# passaram a se juntar pelo código comum (d) de 02/01/2027 (TLS1-003: uma letra, o mesmo clube e a mesma temporada).
+GRAFIA = {"Jose Almeida": "José Almeida",
+          # código comum (d) (02/01/2027, TLS1-003): o mesmo clube e a mesma temporada, uma letra; com o "Husen", o Hasan
+          # Costa soma 5, como a Wikipédia en (Top scorers de 2021), e a soma dos autores (52 de 52) confere com ela
+          "Husen Costa": "Hasan Costa", "Augustu da Costa": "Augusto da Costa"}
+# a segunda fonte do artilheiro fora da RSSSF (D-75): temporada -> (jogador, gols, nota da fonte)
+SEGUNDA_FONTE = {
+    "2026": ("Ítalo Pimentel", 8, "; a Rafa FM (imprensa de Timor, 23/07/2026, rafa.tl/italo-soares-pimental-sai-mellor-"
+             "markador-ho-golu-ualu/) dá o mesmo: \"Italo Soares Pimental sai hanesan mellór markador ho golu ualu\" (8 "
+             "gols, jogo a jogo: 1 Porto Taibesse, 2 DIT, 2 Karketu Dili, 1 Emmanuel, 1 Coração, 1 Aitana), pelo AD SLB "
+             "Laulara; o artigo da temporada na Wikipédia en dá 7 (TLS1-002)"),
+}
+# a nota do artilheiro fora (só a Wikipédia en): temporada -> o que as outras fontes dizem
+ARTILHEIRO_FORA = {
+    "2016": "a Wikipédia de dá o Patrich Wanggai sem o número de gols, e a RSSSF não tem a lista",
+    "2019": "a Wikipédia de e a fr não dão o artilheiro, e a RSSSF não tem a lista",
+    "2023": "a Wikipédia de não dá o artilheiro, e a RSSSF não tem a lista",
+    "2025": "a Wikipédia de e a fr não dão o artilheiro, e a RSSSF não tem a lista",
+}
 # nota do artilheiro: temporada ou (temporada, jogador) -> texto (com o "; " na frente)
 ARTILHEIRO_NOTA = {
     "2017": "; a Wikipédia de dá o mesmo (\"Henrique Conceição (Karketu Dili; 13 Tore)\", com a postagem da LFA de "
-            "16/09/2017: \"Henrique Conceição Melhor Marcador Ho 13 Golus\")",
+            "16/09/2017: \"Henrique Conceição Melhor Marcador Ho 13 Golus\"); a en e a de batem em 2017 e divergem nas "
+            "outras temporadas: duas fontes (D-312)",
     "2018": "; a RSSSF dá o mesmo (\"Topscorer: 17 Fabio Cristian (Atlético Ultramar)\"), e a Wikipédia de também (17); a "
             "fr dá \"Fabio Cristian (13)\"",
     ("2021", "Francyatma Kefi"): "; a RSSSF escreve \"Francyatma Ima Kefi\"",
@@ -440,6 +460,20 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" if int(tp) <= 2023 else
                          "pontos, confronto direto, saldo de gols, gols pró"})
         gols_ed = autores_ed = 0
+        # a hora (TLS1-007, 02/01/2027): só onde a Wikipédia pt e o transfermarkt dão a mesma (fontes.horas, D-251)
+        h_ok, h_dif = F.horas(tp)
+        if h_ok or h_dif:
+            n_h = 0
+            for j in r["jogos"]:
+                h = h_ok.get((j["data"], frozenset((j["mandante"], j["visitante"]))))
+                if h:
+                    j["hora"], n_h = h, n_h + 1
+            ed_l[-1]["observacao"] += (f"; a hora de {n_h} jogos (na hora de Timor-Leste, UTC+9) onde a Wikipédia pt e o "
+                                       "transfermarkt dão a mesma (como a D-251); sem hora nos outros "
+                                       f"{len(r['jogos']) - n_h} (as duas divergem ou falta uma; TLS1-007)")
+        elif tp == "2025":
+            ed_l[-1]["observacao"] += ("; sem a hora: a Wikipédia pt dá a hora dos jogos, mas o transfermarkt não tem a "
+                                       "temporada, e a hora de uma fonte só não entra (como a D-251; TLS1-007)")
         jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["grupo"],
                                                    (j["data_ordem"] if "data_ordem" in j else j["data"]) or "",
                                                    j.get("rodada") or 0))
@@ -496,7 +530,15 @@ def main() -> None:
                         nota += f"; o clube vem dos autores da RSSSF (a coluna da Wikipédia só dá o de {art_w[0][0]})"
                     nota += f"; os autores da RSSSF ({autores_ed} de {gols_ed} gols) dão {sum(soma.values())}"
                     confere = confere or sum(soma.values()) == gols   # ou a soma dos autores da RSSSF (D-75)
-            if not confere:   # só a Wikipédia: fica de fora (D-75, 30/12/2026)
+            if SEGUNDA_FONTE.get(tp, (None, None))[:2] == (jog, gols):   # a imprensa de Timor (TLS1-002)
+                confere = True
+                nota += SEGUNDA_FONTE[tp][2]
+            if not confere:   # só a Wikipédia: fica de fora (D-75, 30/12/2026), com a nota na observação da edição
+                fora = (f"sem artilheiro (D-75: só com duas fontes que se conferem no nome e nos gols): a Wikipédia en "
+                        f"(artigo da Primeira Divisão, \"Top scorers\") dá {jog}" + (f" ({c})" if c else "")
+                        + f" com {gols} gols; {ARTILHEIRO_FORA.get(tp, 'nenhuma outra fonte dá o artilheiro')}")
+                if fora not in ed_l[-1]["observacao"]:
+                    ed_l[-1]["observacao"] += ("; " if ed_l[-1]["observacao"] else "") + fora
                 continue
             ar_l.append({"temporada": tp, "jogador": jog, "clube": c, "gols": gols,
                          "fonte": "Wikipédia (artigo da Primeira Divisão, \"Top scorers\")" + nota})

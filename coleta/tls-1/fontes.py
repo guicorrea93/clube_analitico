@@ -136,3 +136,68 @@ def wiki_tabelas(tp: str) -> list[list[dict]]:
 
 def wiki_resultados(tp: str) -> dict[tuple[str, str], list[tuple[int, int]]]:
     return wiki.resultados(tp)
+
+
+# TLS1-007 (02/01/2027): a hora de 2026 só onde a Wikipédia pt (o "footballbox" de cada jogo, na hora de Timor, UTC+9,
+# com o relatório da LFTL no Facebook) e o transfermarkt (TLE1, "gesamtspielplan", saison 2025, baixado em 02/01/2027
+# para data/coleta/tls-1/transfermarkt/2025.html; a hora vem na da Europa Central de verão, UTC+2: +7 horas) dão a mesma
+# hora, como a D-251. 2025: o transfermarkt não tem a temporada (o saison 2024 dele já é a de 2026/27), e fica sem hora.
+_MES_PT = {"janeiro": 1, "fevereiro": 2, "março": 3, "abril": 4, "maio": 5, "junho": 6, "julho": 7, "agosto": 8,
+           "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12}
+HORA_FONTES = {"2026": ("pt_campeonato_2026.txt", "2025.html", 7)}
+# as grafias da Wikipédia pt que o clubes_tls não tem (só para a hora)
+PT_NOME = {"SL Benfica": "Benfica Laulara"}
+
+
+def _sem_link(s: str) -> str:
+    s = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", s)
+    return re.sub(r"\s*\((?:C|R|P)\)$", "", s).strip()   # "(C)": a marca de campeão da pt
+
+
+def horas(tp: str) -> tuple[dict, dict]:
+    """{(data, {os dois clubes}): hora} onde a Wikipédia pt e o transfermarkt batem no dia e na hora (o mando às vezes
+    vem trocado numa delas), e {chave: (pt, tm)} onde não batem."""
+    import html as _html
+    if tp not in HORA_FONTES:
+        return {}, {}
+    arq_pt, arq_tm, desloc = HORA_FONTES[tp]
+    pt = {}
+    t = (DADOS / "wikipedia" / "outras_linguas" / arq_pt).read_text(encoding="utf-8")
+    for b in re.findall(r"\{\{footballbox \(sem detalhes\)(.*?)\n\}\}", t, re.S):
+        campo = dict((k.strip(), v.strip()) for k, v in re.findall(r"\n\|(\w+)\s*=([^\n]*)", b))
+        m = re.match(r"(\d+) de (\w+)", campo.get("data", ""))
+        h = re.match(r"(\d{1,2}):(\d\d)$", campo.get("hora", ""))
+        if not m or not h:
+            continue
+        d = f"{tp}-{_MES_PT[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
+        m_, v_ = (clube(_sem_link(campo[k]), tp) or PT_NOME.get(_sem_link(campo[k])) for k in ("time1", "time2"))
+        if not m_ or not v_:
+            raise SystemExit(f"clube sem regra na Wikipédia pt: {campo['time1']!r} x {campo['time2']!r} ({tp})")
+        pt[(d, frozenset((m_, v_)))] = f"{int(h.group(1)):02d}:{h.group(2)}"
+    tm = {}
+    t = (DADOS / "transfermarkt" / arq_tm).read_text(encoding="utf-8")
+    data = hora = None
+    for linha in re.findall(r"<tr[^>]*>(.*?)</tr>", t, re.S):
+        cel = [re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", c))).strip()
+               for c in re.findall(r"<td[^>]*>(.*?)</td>", linha, re.S)]
+        if len(cel) < 5:
+            continue
+        txt = " | ".join(cel)
+        m = re.search(r"(\d\d)/(\d\d)/(\d\d)", txt)
+        if m:
+            data = f"20{m.group(3)}-{m.group(2)}-{m.group(1)}"
+        h = re.search(r"(\d{1,2}):(\d\d) ([AP]M)", txt)
+        if h:
+            hh = int(h.group(1)) % 12 + (12 if h.group(3) == "PM" else 0)
+            hora = f"{(hh + desloc) % 24:02d}:{h.group(2)}"
+        cs = [c for c in cel if c and not re.search(r"[AP]M|\d\d/\d\d/\d\d", c)]
+        k = next((i for i, c in enumerate(cs) if re.fullmatch(r"\d+:\d+", c)), None)
+        if k is None or k == 0 or k + 1 >= len(cs) or not data or not hora:
+            continue
+        nome = lambda s: re.sub(r"^\(\d+\.\)\s*|\s*\(\d+\.\)$", "", s).strip()
+        m_, v_ = clube(nome(cs[k - 1]), tp), clube(nome(cs[k + 1]), tp)
+        if m_ and v_:
+            tm[(data, frozenset((m_, v_)))] = hora
+    iguais = {k: v for k, v in pt.items() if tm.get(k) == v}
+    difs = {k: (v, tm.get(k)) for k, v in pt.items() if tm.get(k) != v}
+    return iguais, difs

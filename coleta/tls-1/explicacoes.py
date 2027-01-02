@@ -33,8 +33,10 @@ DIVERGENCIA: dict = {
         "Carsae em 01/07 (Maliana), citando a postagem da LFA, e a fr (matriz) dá Carsae 3-2 Cacusan e Cacusan 1-1 "
         "Carsae; as fontes não fecham; fica a RSSSF (a confirmar)",
     ("2026", "2026-06-27", "Emmanuel", "Aitana"):
-        "divergência: o ogol dá o mando ao Aitana (Aitana 1-1 Emmanuel, em 27/06); a RSSSF dá o mando ao Emmanuel, e o "
-        "artigo da temporada na Wikipédia não tem a matriz de resultados; fica a RSSSF (a confirmar)",
+        "divergência: o ogol e o transfermarkt dão o mando ao Aitana (Aitana 1-1 Emmanuel, em 27/06); a RSSSF e a "
+        "Wikipédia pt (o \"footballbox\" do jogo, com o relatório da LFTL no Facebook) dão o mando ao Emmanuel; o "
+        "artigo da temporada na Wikipédia en não tem a matriz de resultados; fica a RSSSF (a confirmar; procurado de novo "
+        "em 02/01/2027)",
 }
 TABELA_RSSSF: dict = {
     "2016": "a tabela da Wikipédia dá a Académica de Dili com 18-17 nos gols e o Ponta Leste com 16-18; os jogos da RSSSF, "
