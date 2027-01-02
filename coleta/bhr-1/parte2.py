@@ -12,10 +12,10 @@ Cada temporada tem em FASES as suas fases, na ordem: o nome, o tipo ("grupos", "
 página (do título "ini" até o título "fim", sem contar as linhas de índice com "|"). O trecho é lido com
 ler_rsssf.pagina(tp, trecho). Classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada
 fase, da última para a primeira ("ordem_clf" põe o grupo do rebaixamento entre a segunda fase e a primeira; D-02, D-263):
-entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (D-268), por jogo só quando vêm
-de grupos de tamanhos diferentes (D-247), depois o saldo e os gols pró; num grupo só, a ordem da tabela (a posição no
-grupo antes dos pontos, opção C da D-247, foi recusada); os números somam as tabelas das fases de grupos (sem o
-mata-mata).
+entre os eliminados na mesma fase, pelos pontos da campanha toda (D-295, RC5-597: todos os jogos da edição; com isento,
+a última fase de liga que todos jogaram, D-268), por jogo só quando vêm de grupos de tamanhos diferentes (D-247), depois
+o saldo e os gols pró; num grupo só, a ordem da tabela (a posição no grupo antes dos pontos, opção C da D-247, foi
+recusada); os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 Uso: chamado pelo importar.py (edicao(of, I), com I o módulo do importar).
 """
@@ -339,13 +339,14 @@ def _vencedor_serie(js: list[dict], I) -> tuple[str, str] | None:
     return None
 
 
-def _ordem_eliminados(tp: str, clubes: list[str], grupos_fase: list) -> list[str]:
-    """Os eliminados na mesma fase (D-02, D-263), pela última fase de liga que todos eles jogaram (D-268): os grupos em
-    sequência (FASES com "grupo"; nenhum no Bahrein: o grupo do rebaixamento de 1999/00 é uma fase à parte, "ordem_clf")
-    contam como fases; num grupo só,
-    a ordem da tabela; entre grupos em paralelo, os pontos (por jogo, com o saldo e os gols pró por jogo, só quando os
-    grupos têm tamanhos diferentes, D-247), depois o saldo e os gols pró (no mesmo grupo e com os mesmos pontos, a ordem
-    da tabela). A posição no grupo antes dos pontos (opção C da D-247) foi recusada."""
+def _ordem_eliminados(tp: str, clubes: list[str], grupos_fase: list, campanha: dict | None = None) -> list[str]:
+    """Os eliminados na mesma fase (D-02, D-263, D-295): os grupos em sequência (FASES com "grupo"; nenhum no Bahrein: o
+    grupo do rebaixamento de 1999/00 é uma fase à parte, "ordem_clf") contam como fases; num grupo só, a ordem da tabela
+    (a do grupo do rebaixamento de 1999/00 é a que a RSSSF numera de 9 a 12, D-74); entre grupos em paralelo, os pontos
+    (por jogo, com o saldo e os gols pró por jogo, só quando os jogos são em número diferente, D-247), depois o saldo e os
+    gols pró (no mesmo grupo e com os mesmos pontos, a ordem da tabela). Os números: com "campanha" (sem isento, D-295;
+    clube -> os números de todos os jogos da edição, _campanha), os da campanha toda; sem ela (com isento, D-268), os da
+    última fase de liga que todos jogaram. A posição no grupo antes dos pontos (opção C da D-247) foi recusada."""
     seq = {f["grupo"]: k for k, f in enumerate(FASES.get(tp, [])) if f.get("grupo")}
     for _, tabs in reversed(grupos_fase):
         linha = {x["clube"]: (g, x, len(t)) for g, t in tabs.items() for x in t}
@@ -358,10 +359,11 @@ def _ordem_eliminados(tp: str, clubes: list[str], grupos_fase: list) -> list[str
     for nv in sorted({nivel(c) for c in clubes}):
         cs = [c for c in clubes if nivel(c) == nv]
         grupos = {linha[c][0] for c in cs}
-        por_jogo = len({linha[c][2] for c in cs}) > 1
+        camp_ = campanha if campanha is not None and all(campanha.get(c) for c in cs) else None
+        por_jogo = len({camp_[c]["jogos"] for c in cs}) > 1 if camp_ else len({linha[c][2] for c in cs}) > 1
 
         def val(c, k):
-            x = linha[c][1]
+            x = camp_[c] if camp_ else linha[c][1]
             v = (x["pontos"] or 0) if k == "p" else ((x["gp"] or 0) - (x["gc"] or 0)) if k == "s" else (x["gp"] or 0)
             return v / (x["jogos"] or 1) if por_jogo else v
 
@@ -378,10 +380,48 @@ def _ordem_eliminados(tp: str, clubes: list[str], grupos_fase: list) -> list[str
     return saida
 
 
+def _campanha(grupos_fase: list, jogos: list[dict], pv: int) -> tuple[dict, dict]:
+    """D-295 (D-02 A): os números da campanha toda de cada clube (as tabelas das fases de grupos somadas e os jogos do
+    mata-mata: a vitória vale pv, o empate 1, a decisão nos pênaltis fica empate) e as fases que ele jogou (para ver o
+    isento, D-268). Sem os números de alguma fase, o clube fica sem campanha (None)."""
+    camp: dict = {}
+    fases_de: dict = defaultdict(set)
+    nomes_grupos = {f["fase"] for f, _ in grupos_fase}
+    for f, tabs in grupos_fase:
+        for t in tabs.values():
+            for x in t:
+                fases_de[x["clube"]].add(f["fase"])
+                if any(x[k] is None for k in ("jogos", "pontos", "gp", "gc")) or x["clube"] in camp and camp[x["clube"]] is None:
+                    camp[x["clube"]] = None
+                    continue
+                c = camp.setdefault(x["clube"], {"jogos": 0, "pontos": 0, "gp": 0, "gc": 0})
+                for k in ("jogos", "pontos", "gp", "gc"):
+                    c[k] += x[k]
+    for j in jogos:
+        if j["fase"] in nomes_grupos or j["gm"] is None or j["gv"] is None:
+            continue
+        for c, gp, gc in ((j["mandante"], j["gm"], j["gv"]), (j["visitante"], j["gv"], j["gm"])):
+            fases_de[c].add(j["fase"])
+            if c in camp and camp[c] is None:
+                continue
+            x = camp.setdefault(c, {"jogos": 0, "pontos": 0, "gp": 0, "gc": 0})
+            x["jogos"] += 1
+            x["gp"] += gp
+            x["gc"] += gc
+            x["pontos"] += pv if gp > gc else 1 if gp == gc else 0
+    return camp, fases_de
+
+
 def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: dict, I) -> tuple[list, list]:
     camp = of["campeao"]
     jogos = r["jogos"]
     topo, notas = [], {}
+    # a campanha toda (D-295): sem isento (os clubes comparados jogaram as mesmas fases), os números dela; com isento, os
+    # da última fase de liga que todos jogaram (D-268)
+    pv_c = next((I.pontos_vitoria(t) for _, tabs in reversed(grupos_fase) for t in tabs.values() if I.pontos_vitoria(t)),
+                None) or 2
+    campanha, fases_de = _campanha(grupos_fase, jogos, pv_c)
+    sem_isento = lambda cs: campanha if len({frozenset(fases_de.get(c, ())) for c in cs}) <= 1 else None
 
     def series(fase: str) -> list[list[dict]]:
         por = defaultdict(list)
@@ -399,9 +439,9 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
                         topo.append(c)
                         notas[c] = nome
     for fase, nome in ((SF, "semifinalista"), ("Quartas de final", "quartas de final")):   # as quartas: wiki_fases
-        # os perdedores (sem a disputa do 3º lugar), pela última fase de liga que todos jogaram (D-268)
+        # os perdedores (sem a disputa do 3º lugar), pela campanha toda (D-295; com isento, D-268)
         fora_ = [res[1] for s in series(fase) if (res := _vencedor_serie(s, I)) and res[1] not in topo]
-        for c in _ordem_eliminados(tp, fora_, grupos_fase):
+        for c in _ordem_eliminados(tp, fora_, grupos_fase, sem_isento(fora_)):
             topo.append(c)
             notas[c] = nome
     if camp and topo and topo[0] != camp:
@@ -420,7 +460,7 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
     for f, tabs in [ft for _, ft in sorted(ordem_fases, key=lambda kft: kft[1][0].get("ordem_clf", kft[0]))]:
         resto = [x for t in tabs.values() for x in t if x["clube"] not in ordem]
         lin = {x["clube"]: x for x in resto}
-        for x in [lin[c] for c in _ordem_eliminados(tp, list(lin), [(f, tabs)])]:
+        for x in [lin[c] for c in _ordem_eliminados(tp, list(lin), [(f, tabs)], sem_isento(list(lin)))]:
             ordem.append(x["clube"])
             notas.setdefault(x["clube"], f"{f['fase'].lower()}" + (f", {x['pos']}º no grupo" if x["pos"] and f["tipo"] == "grupos" else ""))
     for g, nomes in sem_numeros.items():
@@ -456,8 +496,8 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
     else:
         txt = "cada fase"
     r["obs"].append(f"classificação: {txt}, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da "
-                    "última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e "
-                    "os gols pró (num grupo só, a ordem da tabela)" +
+                    "campanha toda (D-295: todos os jogos da edição; por jogo só quando vêm de grupos de tamanhos "
+                    "diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela)" +
                     ("; os números somam as tabelas das fases de grupos (sem o mata-mata)" if len(grupos_fase) > 1 or FI in fases_mm
                      else ""))
     return clf, pub

@@ -6,7 +6,8 @@
 - com --clubes, os artigos dos clubes citados nas tabelas das temporadas (clubes/; os links dos "name_XXX="), mais os
   dos campeões antigos sem link nas tabelas (CLUBES_EXTRA: o Al-Arabi de 1974/75, o Al-Nasr de 1958/59) e, da Wikipédia
   em árabe, os artigos de clube de CLUBES_AR (clubes_ar/; o do Al-Najma tem a linhagem Al-Arabi > Al-Wehda > Al-Hilal >
-  Al-Najma). Redirecionamento é seguido.
+  Al-Najma); o artigo da liga em árabe (PAGINAS_AR: "ar_الدوري_البحريني_الممتاز.txt", com a lista dos artilheiros).
+  Redirecionamento é seguido.
 
 Uso: python coleta/bhr-1/baixar_wikipedia.py [--clubes]
 """
@@ -23,6 +24,8 @@ from baixar import pegar  # noqa: E402
 
 PASTA = AQUI.parent.parent / "data" / "coleta" / "bhr-1" / "wikipedia"
 PAGINAS = {"en_bahraini_premier_league": "Bahraini Premier League"}
+# da Wikipédia em árabe: o artigo da liga, com a lista dos artilheiros ("الهدافين"; D-312, BHR1-005)
+PAGINAS_AR = {"ar_الدوري_البحريني_الممتاز": "الدوري البحريني الممتاز"}
 # artigos de temporada que o artigo da liga não liga (preenchido depois de ver o artigo, se faltar algum)
 TEMPORADAS_EXTRA: dict[str, str] = {}
 CLUBES_EXTRA = ["Al-Arabi (Bahraini football club)", "Al-Nasr SC (Bahrain)", "Jidhafs", "Football in Bahrain"]
@@ -72,6 +75,9 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     for nome, titulo in PAGINAS.items():
         n = baixar(titulo, PASTA / f"{nome}.txt")
+        print(nome, "404" if n is None else f"{n} bytes", flush=True)
+    for nome, titulo in PAGINAS_AR.items():
+        n = baixar(titulo, PASTA / f"{nome}.txt", lingua="ar")
         print(nome, "404" if n is None else f"{n} bytes", flush=True)
     (PASTA / "temporadas").mkdir(exist_ok=True)
     for tp, titulo in temporadas().items():

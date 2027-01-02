@@ -341,7 +341,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: quadrangular final, 4 clubes em turno único (só a fase final, sem os jogos; a primeira fase não é conhecida).
 - Jogos: RSSSF.
 - a RSSSF e a Wikipédia só têm o quadrangular final ("Championship Playoff", 4 clubes, sem os jogos); a primeira fase não é conhecida.
-- classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela).
+- classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da campanha toda (D-295: todos os jogos da edição; por jogo só quando vêm de grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela).
 
 ### 1996/97
 
@@ -366,7 +366,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - depois da 1ª fase a RSSSF diz que o Al-Hilal não caiu e o Qalali também subiu: 12 clubes em dois grupos.
 - a tabela da 1ª fase da RSSSF dá 11 pontos ao Qalali com 2 vitórias, 4 empates e 4 derrotas (seriam 10; os jogos fecham com as vitórias, os empates e os gols); a Wikipédia copia com "1 bonus point?"; fica o número da RSSSF, sem explicação.
 - Qalali: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da campanha toda (D-295: todos os jogos da edição; por jogo só quando vêm de grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - correção na página da RSSSF: Championship Playoff, grupo A, 6ª rodada: o jogo abandonado aos 77 minutos com 0-2 conta na tabela da RSSSF com esse placar (Muharraq 6 jogos, 4-2-0, 15-8; East Riffa 6 jogos, 3-1-2, 11-8; sem ele os dois ficam com 5 jogos e 2 gols a menos): o resultado foi mantido.
 
 ### 2000/01
@@ -406,6 +406,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
+- Artilheiro: Rico (Al-Muharraq), 25.
 
 ### 2007/08
 
@@ -511,6 +512,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - ogol: 43 placares iguais, 1 diferentes.
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - Diferenças: 2020-02-29 Al-Muharraq 4-0 Manama Club (ogol 1-0).
+- Artilheiro: Kamil Al-Aswad (Al-Riffa), 14.
 
 ### 2020/21
 
@@ -518,6 +520,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 67 placares iguais, 0 diferentes.
+- Artilheiro: Mahdi Abduljabbar (Manama Club), 12.
 
 ### 2021/22
 
@@ -526,6 +529,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 74 placares iguais, 1 diferentes.
 - Diferenças: 2022-01-08 Al-Hala 1-2 Al-Muharraq (ogol 0-2).
+- Artilheiro: Mahdi Abduljabbar (Manama Club), 17.
 
 ### 2022/23
 

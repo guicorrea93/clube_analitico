@@ -20,6 +20,9 @@
   (BHR1-004).
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
+- Recado da revisão de 02/01/2027: a ordem dos eliminados na mesma fase pela campanha toda (D-295, RC5-597; 1999/00:
+  Busaiteen 7º, Isa Town 8º); os artilheiros de 2006/07, 2019/20, 2020/21 e 2021/22 pelas duas Wikipédias, en e ar
+  (D-312, BHR1-005; explicacoes.ARTILHEIRO_FONTE).
 
 Uso: python coleta/bhr-1/importar.py [temporada ...]   (ex.: 1998/99 2011/12)
 """
@@ -40,8 +43,8 @@ import parte2  # noqa: E402
 import soccerway as SW  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_bhr import CLUBES, clube  # noqa: E402
-from explicacoes import (AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, KOOORA_JOGOS, MANDO_SW, NOTA_LINHA,  # noqa: E402
-                         READMITIDO, REBAIXADO, SW_FORA, SW_PLACAR, TABELA_RSSSF, VICE)
+from explicacoes import (ARTILHEIRO_FONTE, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, KOOORA_JOGOS,  # noqa: E402
+                         MANDO_SW, NOTA_LINHA, READMITIDO, REBAIXADO, SW_FORA, SW_PLACAR, TABELA_RSSSF, VICE)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -833,7 +836,11 @@ def main() -> None:
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
         n_liga_ed = sum(1 for j in jogos if j["fase"] == "Liga")
-        if gols_ed and autores_ed >= 0.95 * gols_ed and r["esperados"] and n_liga_ed >= r["esperados"]:   # temporada completa
+        if tp in ARTILHEIRO_FONTE:   # D-312: as duas Wikipédias (BHR1-005)
+            jogador, clube_, gols_, fonte_ = ARTILHEIRO_FONTE[tp]
+            assert clube_ in {c["clube"] for c in r["clf"]}, (tp, clube_)
+            ar_l.append({"temporada": tp, "jogador": jogador, "clube": clube_, "gols": gols_, "fonte": fonte_})
+        elif gols_ed and autores_ed >= 0.95 * gols_ed and r["esperados"] and n_liga_ed >= r["esperados"]:   # temporada completa
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:

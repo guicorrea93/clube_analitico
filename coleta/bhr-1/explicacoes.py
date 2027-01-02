@@ -133,3 +133,19 @@ MANDO_SW: dict = {
     ("2022/23", "2023-04-27", "Al-Ahli de Manama", "Al-Shabab de Manama"): _SW.format("Al-Shabab de Manama", "Al-Ahli de Manama"),
     ("2022/23", "2023-04-19", "Bahrain Club", "Al-Muharraq"): _SW.format("Al-Muharraq", "Bahrain Club"),
 }
+# D-312 (BHR1-005, 02/01/2027): o artilheiro pelas duas Wikipédias (en e ar), que contam como duas fontes (D-75) nas
+# temporadas em que batem no jogador e nos gols; elas divergem em 2015/16, 2022/23 e 2023/24 (prova de que uma não copia
+# a outra), e essas ficam sem artilheiro. O clube, onde as duas divergem, pelo artigo do jogador na Wikipédia en (cópias
+# em data/coleta/bhr-1/wikipedia/: ar_الدوري_البحريني_الممتاز.txt, en_bahraini_premier_league.txt, temporadas/,
+# jogadores/). temporada -> (jogador, clube, gols, fonte)
+_D312 = ("Wikipédia en (artigo da temporada e lista \"Top scorers\" do artigo da liga) e Wikipédia ar (lista "
+         "\"الهدافين\" do artigo da liga) batem nesta temporada e divergem em outras (2015/16, 2022/23, 2023/24): duas "
+         "fontes (D-312, D-75)")
+ARTILHEIRO_FONTE: dict = {
+    "2006/07": ("Rico", "Al-Muharraq", 25, _D312 + "; o clube: a ar dá o Al-Muharraq e a lista da en o Al-Riffa; fica o "
+                "Al-Muharraq pelo artigo do jogador na en (\"Rico (footballer)\": Al-Muharraq de 2005 a 2010)"),
+    "2019/20": ("Kamil Al-Aswad", "Al-Riffa", 14, _D312 + "; o clube: a en dá o Al-Riffa (artigo da temporada e da liga) e a "
+                "ar o Manama; fica o Al-Riffa pelo artigo do jogador na en (\"Kamil Al Aswad\": Al-Riffa de 2013 a 2024)"),
+    "2020/21": ("Mahdi Abduljabbar", "Manama Club", 12, _D312),
+    "2021/22": ("Mahdi Abduljabbar", "Manama Club", 17, _D312),
+}
