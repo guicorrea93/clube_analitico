@@ -23,8 +23,10 @@
   e 2018/19); D-246 (o dia com "?" fica, 2018/19); a ordem de 2012 pelos pontos por jogo (D-263, D-247; parte2.py).
 - Pendências de fonte e rebaixamento (30/12/2026): os dois jogos de 2014 que a KCNA prova serem da liga (JOGOS_KCNA),
   os números do campeão de 2015 pela KCNA (NUMEROS_CAMPEAO) e o rebaixado de 2018/19 (REBAIXADO; a RSSSF não marca
-  rebaixados nas tabelas com os clubes todos, e a de 2013, com só a Wikipédia, fica sem a marca); artilheiros só com
-  duas fontes (D-75: fica o de 2021/22; ARTILHEIRO_FORA).
+  rebaixados nas tabelas com os clubes todos); artilheiros só com duas fontes (D-75: fica o de 2021/22; ARTILHEIRO_FORA).
+- Revisão de 02/01/2027: o Myohyangsan de 2013 rebaixado pela Wikipédia, como o Kalmaegi (PRK1-001); os rebaixados das
+  edições só com o campeão ou o pódio (2009, 2014, 2015, 2021/22 a 2024/25) numa linha sem posição e sem números, com
+  a nota (REBAIXADO_FORA, regra comum (e); PRK1-002).
 
 Uso: python coleta/prk-1/importar.py
 """
@@ -43,7 +45,8 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista, wiki_lista  # noqa: E402
 from clubes_prk import CLUBES  # noqa: E402
-from explicacoes import ARTILHEIRO, ARTILHEIRO_FORA, JOGO_FORA, JOGOS_KCNA, NOTAS, NUMEROS_CAMPEAO, PODIO_PAGINA, REBAIXADO, TABELA_RSSSF  # noqa: E402
+from explicacoes import (ARTILHEIRO, ARTILHEIRO_FORA, JOGO_FORA, JOGOS_KCNA, NOTAS, NUMEROS_CAMPEAO, PODIO_PAGINA,  # noqa: E402
+                         REBAIXADO, REBAIXADO_FORA, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -343,6 +346,11 @@ def edicao(of: dict) -> dict:
         if (tp, c["clube"]) in REBAIXADO:
             c["situacao"] = "rebaixado"
             c["observacao"] = "; ".join(x for x in (c["observacao"], REBAIXADO[(tp, c["clube"])]) if x)
+    for c, nome, fonte_n, nota in REBAIXADO_FORA.get(tp, []):   # regra comum (e): sem posição e sem números
+        assert c not in {x["clube"] for x in r["clf"]}, (tp, c)
+        r["clf"].append(dict(_linha_clf(None, c, None, None, ("RSSSF" if fonte_n == "rsssf" else "Wikipédia")
+                                        + " (rebaixado fora da classificação parcial)", "posição desconhecida; " + nota),
+                             situacao="rebaixado", nome_fonte=(fonte_n, nome)))
     if tp in ARTILHEIRO_FORA:
         r["obs"].append(ARTILHEIRO_FORA[tp])
     if tp in TABELA_RSSSF:
@@ -394,7 +402,8 @@ def main() -> None:
         ini, fim = anos(tp)
         if of["campeao"]:
             usados.add(of["campeao"])
-        vice = "" if of.get("sem_campeao") else of.get("vice") or (r["clf"][1]["clube"] if len(r["clf"]) > 1 else "")
+        com_pos = [c for c in r["clf"] if c["posicao"] is not None]
+        vice = "" if of.get("sem_campeao") else of.get("vice") or (com_pos[1]["clube"] if len(com_pos) > 1 else "")
         if vice:
             usados.add(vice)
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp),
@@ -428,6 +437,8 @@ def main() -> None:
         for c in r["clf"]:
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])
+            if c.get("nome_fonte"):
+                nomes_fonte[c["clube"]][c["nome_fonte"][0]].add((c["nome_fonte"][1], ini))
         for p in r["pub"]:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])

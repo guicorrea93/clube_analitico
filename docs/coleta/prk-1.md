@@ -37,7 +37,7 @@ lista de campeões e os artilheiros; artigos das temporadas: tabelas em 1995, 20
 clubes, em `data/coleta/prk-1/wikipedia/clubes/`); ogol (competição "campeonato-da-coreia-do-norte", id 3037: só os
 campeões, nenhuma edição tem jogos; `data/coleta/prk-1/ogol/` e `data/cache/ogol-prk-1/`).
 
-**Clubes:** 23, todos da Coreia do Norte (país novo no banco: PRK). Nome na romanização da RSSSF e da Wikipédia,
+**Clubes:** 26, todos da Coreia do Norte (país novo no banco: PRK). Nome na romanização da RSSSF e da Wikipédia,
 sem "Sports Club" e sem os sinais do McCune-Reischauer. Identidade pela regra D-29 a (motivos no
 `coleta/prk-1/clubes_prk.py`): April 25 = Central Sports Training School SC (o time do Exército); Pyongyang City =
 Pyongyang Club (1991) = Pyongyang Municipal = Pyongyang SC; Kyonggongopsong = Kyonggongop = Ministry of Light Industry;
@@ -265,7 +265,7 @@ contra a matriz da Wikipédia (2017/18) e as caixas de jogo (2013); o campeão d
 
 - Formato: formato não conhecido (só o campeão).
 - Jogos: nenhuma.
-- a página da RSSSF de 2009 só tem as copas; a Wikipédia diz que o Chadongcha e o Wolmido caíram.
+- a página da RSSSF de 2009 só tem as copas; o Chadongcha e o Wolmido caíram (Wikipédia; as linhas deles ficam sem posição e sem números, regra comum (e)).
 - campeão (Wikipédia, ogol): 2 iguais, 0 diferentes.
 
 ### 2010

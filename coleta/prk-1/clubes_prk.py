@@ -59,6 +59,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Chadongcha": ("Chongjin", "Hamgyong do Norte", "PRK"),
     "Hwaebul": ("Pochon", "Ryanggang", "PRK"),
     "Hwangryongsan": ("", "", "PRK"),
+    "Chobyong": ("", "", "PRK"),
     "Jebi": ("Pyongyang", "Pyongyang", "PRK"),
     "Kalmaegi": ("", "", "PRK"),
     "Kigwancha": ("Sinuiju", "Pyongan do Norte", "PRK"),
@@ -67,9 +68,11 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Mangyongbong": ("Pyongyang", "Pyongyang", "PRK"),
     "Myohyangsan": ("", "", "PRK"),
     "Ponghwasan": ("", "", "PRK"),
+    "Paekkumsan": ("Tanchon", "Hamgyong do Sul", "PRK"),
     "Pyongyang City": ("Pyongyang", "Pyongyang", "PRK"),
     "Rimyongsu": ("Sariwon", "Hwanghae do Norte", "PRK"),
     "Ryomyong": ("Pyongyang", "Pyongyang", "PRK"),
+    "Ryongaksan": ("", "", "PRK"),
     "Ryongnamsan": ("Pyongyang", "Pyongyang", "PRK"),
     "Sobaeksu": ("Pyongyang", "Pyongyang", "PRK"),
     "Sonbong": ("Rason", "Rason", "PRK"),
@@ -104,6 +107,9 @@ REGRAS: list[tuple[str, str]] = [
     (r"^hwangryongsan$", "Hwangryongsan"),
     (r"^(chadongcha|jadongcha|chandongcha|chandongja)$", "Chadongcha"),
     (r"^sports u(niversity)?$", "Sports University"),
+    (r"^ryong ?aksan$", "Ryongaksan"),
+    (r"^chobyong$", "Chobyong"),
+    (r"^paekkumsan$", "Paekkumsan"),
 ]
 
 

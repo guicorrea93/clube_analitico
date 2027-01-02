@@ -13,6 +13,8 @@
   temporada -> lista de (mandante, visitante, gm, gv, data, linha da página da RSSSF, nota).
 - NUMEROS_CAMPEAO: os números do campeão que só a KCNA dá: temporada -> (jogos, v, e, d, nota).
 - REBAIXADO: quem caiu, com a prova (conferência do rebaixamento, 30/12/2026): (temporada, clube) -> nota.
+- REBAIXADO_FORA: os rebaixados conhecidos das edições sem a tabela (só o campeão ou o pódio), sem posição e sem
+  números (regra comum (e), 02/01/2027).
 
 Fonte nova das pendências de fonte (30/12/2026): o blog "Chollima Football Fans" (calciocorea.altervista.org), que
 reproduz os boletins da KCNA de 2010 a meados de 2016 (as páginas "Results of Premier Soccer Matches in DPRK" de
@@ -98,7 +100,8 @@ NOTAS: dict = {
             "final do \"technical innovation contest of the A class teams\", de fevereiro a março: Pyongyang 2-0 "
             "Amnokgang). A página da RSSSF de 2007 traz também uma fase final de 19 de maio, com 6 clubes, e diz "
             "\"Champions: Amnokgang Sports Group\"",
-    "2009": "a página da RSSSF de 2009 só tem as copas; a Wikipédia diz que o Chadongcha e o Wolmido caíram",
+    "2009": "a página da RSSSF de 2009 só tem as copas; o Chadongcha e o Wolmido caíram (Wikipédia; as linhas deles "
+            "ficam sem posição e sem números, regra comum (e))",
     "2010": "a liga teve seis \"rounds\" (torneios) ao longo do ano; a lista da RSSSF dá o pódio do 4º (April 25, "
             "Sobaeksu, Amnokgang; junho e julho). Os 20 resultados conhecidos do 3º (maio, parte do Pochonbo Torch "
             "Prize) ficam de fora",
@@ -184,4 +187,34 @@ REBAIXADO: dict = {
         "2019/20: \"Kalmaegi were relegated from the previous season\"); a RSSSF de 2019/20 confirma que o Kalmaegi "
         "não joga (\"Kalmaegi do not enter this season; the reasons for this are not known\"), e o Kyonggongopsong, "
         "último, joga",
+    ("2013", "Myohyangsan"):
+        "rebaixado pela Wikipédia (infobox do artigo da temporada, 2013 DPR Korea Football League: \"relegated = "
+        "Myohyangsan\"), a mesma prova, de uma fonte só, do Kalmaegi de 2018/19 (PRK1-001); a RSSSF não marca "
+        "rebaixados nas tabelas desta liga; o Myohyangsan não está entre os 12 da Wikipédia de 2014 e volta em 2015 (os 12 "
+        "do artigo de 2015)",
+}
+
+# rebaixados conhecidos das edições só com o campeão ou o pódio (regra comum (e), PRK1-002): a linha sem posição e
+# sem números, com a marca e a nota: temporada -> [(clube, nome na fonte, fonte "Wikipédia"/"RSSSF", nota)]
+_WIKI = "rebaixado: Wikipédia (infobox do artigo da temporada, \"relegated = {n}\"{x})"
+REBAIXADO_FORA: dict = {
+    "2009": [("Chadongcha", "Chadongch'a", "wikipedia",
+              _WIKI.format(n="Chadongch'a, Wŏlmido", x="; o texto: \"Chadongch'a and Wŏlmido were relegated to the 2nd "
+                                                        "level\"")),
+             ("Wolmido", "Wŏlmido", "wikipedia",
+              _WIKI.format(n="Chadongch'a, Wŏlmido", x="; o texto: \"Chadongch'a and Wŏlmido were relegated to the 2nd "
+                                                        "level\""))],
+    "2014": [("Ryongaksan", "Ryong'aksan", "wikipedia", _WIKI.format(n="Ryong'aksan", x=""))],
+    "2015": [("Chobyong", "Chobyŏng", "wikipedia", _WIKI.format(n="Chobyŏng", x=""))],
+    "2021/22": [("Jebi", "Jebi", "rsssf",
+                 "rebaixado: RSSSF (nkor2022: \"NB: Jebi were apparently relegated and Ponghwasan promoted\"); o Jebi "
+                 "volta em 2023/24 (nkor2023: \"Ponghwasan were apparently relegated and Jebi promoted\")")],
+    "2022/23": [("Ponghwasan", "Ponghwasan", "rsssf",
+                 "rebaixado: RSSSF (nkor2023: \"NB: Ponghwasan were apparently relegated and Jebi promoted\")")],
+    "2023/24": [("Kyonggongopsong", "Kyonggongopsong", "wikipedia",
+                 _WIKI.format(n="Kyonggongopsong", x="; o artigo de 2024-25: \"In the previous 2023–24 edition, "
+                                                     "Kyonggongopsong was relegated\"; volta em 2025/26"))],
+    "2024/25": [("Paekkumsan", "Paekkumsan", "wikipedia",
+                 _WIKI.format(n="Paekkumsan", x="; o artigo de 2025-26: \"In the previous 2024–25 edition, Paekkumsan "
+                                                "was relegated\""))],
 }
