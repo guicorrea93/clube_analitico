@@ -90,6 +90,10 @@ _GB = "a tabela \"Golden Boot\" do artigo da liga na Wikipédia en (\"Taiwan Foo
 ARTILHEIRO_CONFERE: dict = {
     "2020": f"confere com {_GB}: \"Ange Kouamé\", Tatung, 20; os gols com autor são os das súmulas do transfermarkt",
     "2021": f"confere com {_GB}: \"Marc Fenelus\", Tainan City, 11; os gols com autor são os das súmulas do transfermarkt",
+    # 2022 (D-324, 02/01/2027): a soma (súmulas do transfermarkt, 200 de 200 gols, os 63 jogos) e a tabela do artigo da
+    # temporada na Wikipédia en dão o mesmo número (caso 2); a Golden Boot do artigo da liga dá 20, na fonte
+    "2022": "confere com o artigo da temporada na Wikipédia en (\"2022 Taiwan Football Premier League\": \"top_goalscorer = "
+            "Marco Fenelus (19 goals)\" e a tabela \"Top scorers\", 19); " + _GB + " dá 20; os gols com autor são os das súmulas do transfermarkt (D-324)",
     "2023": f"confere com {_GB}: \"Huang Wei-chieh\", AC Taipei, 13 (o mesmo nome na ordem chinesa); os gols com autor são "
             "os das súmulas do transfermarkt",
     "2024": f"confere com {_GB}: \"Maurício Cortés\", Tainan City, 13; os gols com autor são os das súmulas do "
@@ -97,8 +101,7 @@ ARTILHEIRO_CONFERE: dict = {
     "2025/26": "confere com a Wikipédia (\"top_goalscorer = Kang Tae-won (12 goals)\" e a tabela \"Top goalscorers\"); "
                "os gols com autor são os das súmulas do transfermarkt",
 }
-# (2022 fica sem artilheiro: a soma das súmulas do transfermarkt dá Marc Fenelus com 19 e o "Golden Boot", 20; de 2017 a
-# 2019 só a Wikipédia, o transfermarkt não tem os gols; D-75)
+# (de 2017 a 2019 só a Wikipédia, o transfermarkt não tem os gols; D-75)
 # TPE1-003 (revisão de 02/01/2027): os autores de gol e de cartão de 2005 que as caixas de jogo da Wikipédia dão só em
 # caracteres chineses, romanizados em Wade-Giles sem os apóstrofos e sem o trema, como os outros nomes de Taiwan do pacote
 # ("Chen Chi-feng", "Wang Cheng-ming" e "Chang Wu-yeh" já estão assim em 2007; o 郭俊億 do NSTC de 2005 é o "Kuo

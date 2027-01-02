@@ -58,8 +58,8 @@ nomes que o artigo dá só em caracteres chineses, em 2005, romanizados em Wade-
 jogo: `explicacoes.ROMANIZA`), e, de 2020 em diante,
 os das súmulas do transfermarkt, com os cartões (`fontes.sumulas_tm`; casadas pelo par e pelo placar; as súmulas de 2017
 a 2019 vêm sem os lances); artilheiro só quando ao menos 95% dos gols têm autor e uma segunda fonte confere (D-75;
-`explicacoes.ARTILHEIRO_CONFERE`: de 2020 a 2024 a tabela "Golden Boot" do artigo da liga na Wikipédia, menos 2022, em
-que ela dá 20 e a soma, 19). De 2017 em diante, o calendário do transfermarkt confere os placares e o mando
+`explicacoes.ARTILHEIRO_CONFERE`: de 2020 a 2024 a tabela "Golden Boot" do artigo da liga na Wikipédia; em 2022, em
+que ela dá 20, a tabela do artigo da temporada dá os 19 da soma, D-324). De 2017 em diante, o calendário do transfermarkt confere os placares e o mando
 (`fontes.transfermarkt`).
 
 **Regras comuns da Ásia (recado da revisão de 30/12/2026):** o jogo abandonado e completado depois (2020, Tainan City x
@@ -459,6 +459,7 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - transfermarkt: 63 iguais, 0 diferentes.
 - Wikipédia (matriz): 60 iguais, 2 diferentes.
 - Diferenças: 2022-08-21 Tainan City 2-2 AC Taipei (matriz da Wikipédia 0-0); 2022-08-21 Taichung Futuro 0-0 Taipower (matriz da Wikipédia 2-2).
+- Artilheiro: Marc Fenelus (Tainan City), 19.
 
 ### 2023
 
