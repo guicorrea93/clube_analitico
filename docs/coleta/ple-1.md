@@ -72,9 +72,9 @@ dá, sem números (só os pontos de 1976/77). Pontos por vitória: 3 em todas as
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecham todas, inclusive as parciais de 2005/06 e
 2023/24); a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol.
 
-**Edições sem jogos:** 11 (1976/77, 1979, 1980, 1981/82, 1984, 1985/86, 1986/87, 1997, 2006/07, 2010/11, 2011/12).
+**Edições sem jogos:** 9 (1976/77, 1979, 1980, 1981/82, 1984, 1985/86, 1986/87, 1997, 2006/07).
 
-**Resumo:** 1902 jogos, 0 gols com autor (nenhuma fonte tem os autores); sem cartões.
+**Resumo:** 2097 jogos, 0 gols com autor (nenhuma fonte tem os autores); sem cartões.
 
 | Temporada | Clubes | Jogos | Gols | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|
@@ -90,8 +90,8 @@ dá, sem números (só os pontos de 1976/77). Pontos por vitória: 3 em todas as
 | 2006/07 |  | 0 | 0 | nenhuma | Taraji Wadi Al-Nes | — |
 | 2008/09 | 22 | 232 | 712 | RSSSF | Taraji Wadi Al-Nes | Markaz Shabab Al-Am'ari |
 | 2009/10 | 12 | 132 | 395 | RSSSF | Jabal Al-Mukaber | Hilal Al-Quds |
-| 2010/11 | 12 | 0 | 0 | nenhuma | Markaz Shabab Al-Am'ari | Hilal Al-Quds |
-| 2011/12 | 10 | 0 | 0 | nenhuma | Hilal Al-Quds | Shabab Al-Khalil |
+| 2010/11 | 12 | 105 | 272 | Soccerway | Markaz Shabab Al-Am'ari | Hilal Al-Quds |
+| 2011/12 | 10 | 90 | 260 | Soccerway | Hilal Al-Quds | Shabab Al-Khalil |
 | 2012/13 | 12 | 132 | 380 | RSSSF | Shabab Al-Dhahiriya | Hilal Al-Quds |
 | 2013/14 | 12 | 132 | 345 | RSSSF | Taraji Wadi Al-Nes | Shabab Al-Dhahiriya |
 | 2014/15 | 12 | 132 | 359 | RSSSF | Shabab Al-Dhahiriya | Markaz Balata |
@@ -192,17 +192,21 @@ dá, sem números (só os pontos de 1976/77). Pontos por vitória: 3 em todas as
 
 ### 2010/11
 
-- Formato: pontos corridos, 12 clubes, dois turnos (sem jogos: só a tabela final).
-- Jogos: nenhuma.
-- a primeira temporada da liga profissional; a RSSSF só tem a tabela final (sem os jogos; o ogol e a Wikipédia também não têm); sem acesso da 2ª divisão: a 1ª caiu para 10 clubes.
+- Formato: pontos corridos, 12 clubes, dois turnos (jogos incompletos).
+- Jogos: Soccerway.
+- a primeira temporada da liga profissional; a RSSSF só tem a tabela final (o ogol e a Wikipédia não têm os jogos); os jogos são os 105 do Soccerway (a página mostra só os últimos, da 5ª rodada em diante; faltam 27 das rodadas 1 a 5); sem acesso da 2ª divisão: a 1ª caiu para 10 clubes.
+- jogos pelo Soccerway (105, com a data; a RSSSF, o ogol e a Wikipédia não têm os jogos), conferidos com a tabela da RSSSF.
+- 105 dos 132 jogos da tabela (o Soccerway só mostra estes).
 - Wikipédia (tabela): 12 iguais, 0 diferentes.
 
 ### 2011/12
 
-- Formato: pontos corridos, 10 clubes, dois turnos (sem jogos: só a tabela final).
-- Jogos: nenhuma.
-- 10 clubes; a RSSSF só tem a tabela final (sem os jogos; o ogol e a Wikipédia também não têm).
-- sem os jogos: a tabela do artigo da Wikipédia troca um resultado entre o Jabal Al-Mukaber e o Thaqafi Tulkarm (Jabal Al-Mukaber 5-4-9 e 17-30, Thaqafi Tulkarm 4-3-11 e 20-37; a RSSSF, 6-4-8 e 18-29, 3-3-12 e 19-38): fica a da RSSSF, que é a fonte da lista de campeões (não muda o rebaixamento: o Thaqafi Tulkarm cai nas duas).
+- Formato: pontos corridos, 10 clubes, dois turnos.
+- Jogos: Soccerway.
+- 10 clubes; a RSSSF só tem a tabela final (o ogol e a Wikipédia não têm os jogos); os 90 jogos do Soccerway, com a data, fecham a tabela da RSSSF clube a clube.
+- a tabela do artigo da Wikipédia troca um resultado entre o Jabal Al-Mukaber e o Thaqafi Tulkarm (Jabal Al-Mukaber 5-4-9 e 17-30, Thaqafi Tulkarm 4-3-11 e 20-37; a RSSSF, 6-4-8 e 18-29, 3-3-12 e 19-38): fica a da RSSSF, que os 90 jogos do Soccerway fecham clube a clube (o Soccerway confirma a tabela da RSSSF).
+- jogos pelo Soccerway (90, com a data; a RSSSF, o ogol e a Wikipédia não têm os jogos), conferidos com a tabela da RSSSF.
+- a tabela do artigo da Wikipédia difere da da RSSSF em 2 clube(s); a da RSSSF fecha com os jogos e fica.
 - Wikipédia (tabela): 8 iguais, 2 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Jabal Al-Mukaber: 18 6-4-8 18-29 x 18 5-4-9 17-30; tabela RSSSF x Wikipédia, Thaqafi Tulkarm: 18 3-3-12 19-38 x 18 4-3-11 20-37.
 
@@ -284,6 +288,7 @@ dá, sem números (só os pontos de 1976/77). Pontos por vitória: 3 em todas as
 
 - Formato: pontos corridos, 12 clubes, dois turnos.
 - Jogos: RSSSF.
+- 3 jogos com a data corrigida: a 12ª rodada de 2021/22 em 28/01/2022, não em 28/02 (erro de digitação do mês na página da RSSSF; o ogol e o Soccerway dão 28/01).
 - jogos pela RSSSF; o ogol confere os placares.
 - ogol: 132 iguais, 0 diferentes.
 - Wikipédia (tabela): 12 iguais, 0 diferentes.

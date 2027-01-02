@@ -75,15 +75,39 @@ TABELA_RSSSF: dict = {
                "e caíam em cima das rodadas de agosto de 2009 da temporada seguinte)",
     "2009/10": "a tabela do artigo da Wikipédia dá ao Thaqafi Tulkarm 11 vitórias, 2 empates e 6 derrotas (19 jogos, e não "
                "22): erro do artigo; a RSSSF fecha com os jogos",
-    "2011/12": "sem os jogos: a tabela do artigo da Wikipédia troca um resultado entre o Jabal Al-Mukaber e o Thaqafi "
-               "Tulkarm (Jabal Al-Mukaber 5-4-9 e 17-30, Thaqafi Tulkarm 4-3-11 e 20-37; a RSSSF, 6-4-8 e 18-29, 3-3-12 e "
-               "19-38): fica a da RSSSF, que é a fonte da lista de campeões (não muda o rebaixamento: o Thaqafi Tulkarm cai "
-               "nas duas)",
+    "2011/12": "a tabela do artigo da Wikipédia troca um resultado entre o Jabal Al-Mukaber e o Thaqafi Tulkarm (Jabal "
+               "Al-Mukaber 5-4-9 e 17-30, Thaqafi Tulkarm 4-3-11 e 20-37; a RSSSF, 6-4-8 e 18-29, 3-3-12 e 19-38): fica a "
+               "da RSSSF, que os 90 jogos do Soccerway fecham clube a clube (o Soccerway confirma a tabela da RSSSF)",
     "2017/18": "a tabela do artigo da Wikipédia dá ao Ahli Al-Khalil 12-9-1 e 51-20 e ao Mosaset Al-Bireh 9-5-8 e 28-29 (a "
                "RSSSF, 11-10-1 e 48-19, 9-6-7 e 27-26): é o Ahli Al-Khalil 2-2 Mosaset Al-Bireh da 11ª rodada dado como 5-3; o "
                "ogol dá 2-2, como a RSSSF, e os jogos da RSSSF fecham com a tabela dela",
 }
 EXTRAS: dict = {}
+
+# datas da RSSSF erradas, com a prova: (temporada, data, mandante, visitante) -> (data certa, motivo); o id fica na ordem
+# da data antiga (data_ordem)
+_FEB28 = ("a página dá \"Round 12 [Feb 28]\" e logo abaixo \"[Jan 29]\" para os outros 3 jogos da rodada: erro de "
+          "digitação do mês (o ogol e o Soccerway dão 28/01/2022; 28/02 cai depois da 16ª rodada, de 25 e 26/02)")
+DATA_CORRIGE: dict = {
+    ("2021/22", "2022-02-28", "Hilal Al-Quds", "Shabab Al-Khalil"): ("2022-01-28", _FEB28),
+    ("2021/22", "2022-02-28", "Thaqafi Tulkarm", "Islami Qalqilya"): ("2022-01-28", _FEB28),
+    ("2021/22", "2022-02-28", "Markaz Balata", "Mosaset Al-Bireh"): ("2022-01-28", _FEB28),
+}
+
+# o Soccerway (int.soccerway.com/palestine/west-bank-league-AAAA-AAAA/results/, lido pela revisão em 02/01/2027; cópia em
+# data/coleta/ple-1/soccerway/) como fonte dos jogos das temporadas em que a RSSSF só tem a tabela (PLE1-002):
+# temporada -> arquivo. 2011/12 com os 90 jogos; 2010/11 com 105 dos 132 (a página mostra só os últimos: da 5ª rodada
+# em diante, com 3 jogos da 5ª)
+SOCCERWAY: dict = {"2010/11": "2010-2011.html", "2011/12": "2011-2012.html"}
+# os nomes do Soccerway que as regras de clubes_ple não leem: nome -> (clube, prova). Conferidos com a tabela da RSSSF
+# de 2011/12, que os 90 jogos fecham clube a clube
+SOCCERWAY_NOME: dict = {
+    "Al Amari": ("Markaz Shabab Al-Am'ari", "o único Am'ari das duas temporadas na tabela da RSSSF"),
+    "Al Quds": ("Hilal Al-Quds", "o único clube de Jerusalém (Al-Quds) das duas temporadas"),
+    "Albirah": ("Mosaset Al-Bireh", "o único clube de Al-Bireh das duas temporadas"),
+    "Merkaz": ("Markaz Balata", "o endereço do clube no Soccerway: \"merkaz-balata\""),
+    "Al Khaleel": ("Shabab Al-Khalil", "o endereço do clube no Soccerway: \"shabab-al-khaleel\""),
+}
 
 _DIV_B = ("rebaixado: a nova 1ª divisão (Division A) ficou com os 10 primeiros (o 10º pelo desempate); RSSSF: \"top-10 "
           "qualify for Division A, teams 11-20 for Division B, bottom-2 clubs relegated to 3rd level (Class 1)\"; não "

@@ -10,7 +10,9 @@ AFC), em data/coleta/ple-1/pacote/.
   - 2005/06: as 7 rodadas que a RSSSF tem (turno único de 22 clubes, campo neutro) e a tabela parcial delas.
   - 2008/09 e 2009/10, de 2012/13 a 2022/23: todos os jogos e a tabela final; 2008/09 com o desempate pelo 10º lugar
     (a vaga na nova 1ª divisão de 12 clubes) em fase própria.
-  - 2010/11 e 2011/12: só a tabela final (a RSSSF não tem os jogos; o ogol e a Wikipédia também não).
+  - 2010/11 e 2011/12: a tabela final da RSSSF e os jogos do Soccerway (revisão de 02/01/2027, PLE1-002: 2011/12 com os
+    90, que fecham a tabela; 2010/11 com 105 dos 132, os que a página mostra; a RSSSF, o ogol e a Wikipédia não têm os
+    jogos).
   - 2023/24: as 4 rodadas e a tabela na hora do abandono.
   - Ficam fora: a liga de Gaza (pode virar competição à parte), o "Palestine Championship" de 1996 a 2002, o campeonato
     do Mandato (1938, 1944/45 a 1946/47), as copas, a 2ª divisão e a temporada 2026/27, em andamento.
@@ -24,6 +26,8 @@ AFC), em data/coleta/ple-1/pacote/.
 - Conferência de 30/12/2026: os rebaixados de 2008/09 pela nota da página (explicacoes.REBAIXADO_POS); as rodadas de
   agosto de 2008 (1 e 2) estavam em 2009 (o desempate de janeiro vem antes das rodadas na página; ler_rsssf.py), com o id
   na ordem de antes (data_ordem).
+- Revisão de 02/01/2027: a 12ª rodada de 2021/22 em 28/01 (explicacoes.DATA_CORRIGE, PLE1-001; o id na ordem de antes);
+  os jogos de 2010/11 e 2011/12 pelo Soccerway (fontes.soccerway, PLE1-002).
 
 Uso: python coleta/ple-1/importar.py [temporada ...]   (ex.: 2008/09 2018/19)
 """
@@ -42,13 +46,16 @@ sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_ple import CLUBES, clube  # noqa: E402
-from explicacoes import AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, OGOL_DIVERGE, REBAIXADO_POS, TABELA_RSSSF, VICE  # noqa: E402
+from explicacoes import (AWD_SEM_GOLS, CONSERTA_TEXTO, DATA_CORRIGE, JOGO_CORRIGE, OGOL_DIVERGE, REBAIXADO_POS,  # noqa: E402
+                         TABELA_RSSSF, VICE)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "ple-1"
 PACOTE = DADOS / "pacote"
 ORDEM_FASE = {"Liga": 0, "Desempate do 10º lugar": 1}
+_FEB28_OBS = ("a 12ª rodada de 2021/22 em 28/01/2022, não em 28/02 (erro de digitação do mês na página da RSSSF; o ogol e "
+              "o Soccerway dão 28/01)")
 # as temporadas antigas só com o que a página da RSSSF da temporada tem: temporada -> {"clubes": [(nome na página,
 # pontos ou None, nota)], "n": número de clubes que a página dá (ou None), "secao": o título da lista na página}
 PARCIAL: dict[str, dict] = {
@@ -116,9 +123,11 @@ TEXTO_TEMPORADA = {
     "2009/10": "12 clubes (a \"Division A\", os 10 primeiros de 2008/09 e os 2 que subiram); na lista da RSSSF o Jabal "
                "Al-Mukaber x Hilal Al-Quds tem o mesmo mandante nos dois turnos (2-1 na 6ª rodada e 1-1 na 17ª); não há "
                "outra fonte com o mando (o ogol não tem os jogos e o artigo da Wikipédia não tem a matriz): fica o da lista",
-    "2010/11": "a primeira temporada da liga profissional; a RSSSF só tem a tabela final (sem os jogos; o ogol e a Wikipédia "
-               "também não têm); sem acesso da 2ª divisão: a 1ª caiu para 10 clubes",
-    "2011/12": "10 clubes; a RSSSF só tem a tabela final (sem os jogos; o ogol e a Wikipédia também não têm)",
+    "2010/11": "a primeira temporada da liga profissional; a RSSSF só tem a tabela final (o ogol e a Wikipédia não têm os "
+               "jogos); os jogos são os 105 do Soccerway (a página mostra só os últimos, da 5ª rodada em diante; faltam 27 "
+               "das rodadas 1 a 5); sem acesso da 2ª divisão: a 1ª caiu para 10 clubes",
+    "2011/12": "10 clubes; a RSSSF só tem a tabela final (o ogol e a Wikipédia não têm os jogos); os 90 jogos do Soccerway, "
+               "com a data, fecham a tabela da RSSSF clube a clube",
     "2018/19": "o Markaz Balata x Thaqafi Tulkarm (2-1 em campo, abandonado aos 80 minutos quando o Markaz Balata saiu de "
                "campo) foi dado 0-3; com isso o Hilal Al-Quds foi campeão com 45 pontos, um à frente do Shabab Al-Khalil e "
                "dois do Markaz Balata. O ogol traz o 2-1 de campo e dá o título ao Markaz Balata",
@@ -187,6 +196,19 @@ def edicao(of: dict) -> dict:
     rj = F.rsssf_jogos(tp)
     extra = [j for j in rj if j["fase"] != "Liga"]
     rj = [j for j in rj if j["fase"] == "Liga"]
+    for j in rj:   # a data da RSSSF errada, com a prova (explicacoes.DATA_CORRIGE); o id na ordem da data antiga
+        c = DATA_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if c:
+            j["obs"].append(f"data corrigida (a RSSSF dá {j['data']}): {c[1]}")
+            j.update(data_ordem=j["data"], data=c[0])
+    if any(k[0] == tp for k in DATA_CORRIGE):
+        r["obs"].append(f"{sum(k[0] == tp for k in DATA_CORRIGE)} jogos com a data corrigida: {_FEB28_OBS}")
+    sw = F.soccerway(tp) if not rj else []
+    if sw:   # a RSSSF só tem a tabela: os jogos do Soccerway (PLE1-002), conferidos com a tabela da RSSSF
+        rj = sw
+        r["fonte_jogos_sw"] = True
+        r["obs"].append(f"jogos pelo Soccerway ({len(sw)}, com a data; a RSSSF, o ogol e a Wikipédia não têm os jogos), "
+                        "conferidos com a tabela da RSSSF")
     og = F.ogol(tp)
     # correções com prova (explicacoes.py) nos jogos do ogol
     for j in og:
@@ -201,7 +223,7 @@ def edicao(of: dict) -> dict:
     esperados = r["esperados"]
     liga = list(rj)
     if rj:
-        r["fonte_jogos"] = "RSSSF"
+        r["fonte_jogos"] = "Soccerway" if r.get("fonte_jogos_sw") else "RSSSF"
         if og:
             r["obs"].append("jogos pela RSSSF; o ogol confere os placares")
     tab0 = {x["clube"]: x for x in tab if x.get("v") is not None and x.get("gp") is not None and x["jogos"]}
@@ -281,7 +303,8 @@ def edicao(of: dict) -> dict:
             if not cc or any(cc[k] != v for k, v in pub.items()):
                 r["difs"].append(f"tabela, {c}: {r['fonte_tabela']} {pub}, jogos { {k: (cc or {}).get(k) for k in pub} }")
     elif esperados and n_liga < esperados and rj:
-        r["obs"].append(f"{n_liga} dos {esperados} jogos da tabela (a RSSSF não tem os outros)")
+        r["obs"].append(f"{n_liga} dos {esperados} jogos da tabela (" + ("o Soccerway só mostra estes"
+                        if r.get("fonte_jogos_sw") else "a RSSSF não tem os outros") + ")")
     # tabela da RSSSF x tabela da Wikipédia
     wt = {x["clube"]: x for x in F.wiki_tabela(tp)}
     n_wiki = 0
@@ -531,6 +554,9 @@ def main() -> None:
                     nomes_fonte[clube(nm, tp)]["ogol"].add((nm, ini))
         for w in F.wiki_tabela(tp):
             nomes_fonte[w["clube"]]["wikipedia"].add((w["nome"], ini))
+        for j in F.soccerway(tp):
+            for c, nm in zip((j["mandante"], j["visitante"]), j["nomes"]):
+                nomes_fonte[c]["soccerway"].add((nm, ini))
     cl_l = []
     for c in sorted(usados):
         cidade, provincia, pais = CLUBES[c]

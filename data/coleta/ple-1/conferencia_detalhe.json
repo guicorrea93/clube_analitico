@@ -144,7 +144,9 @@
 "temporada": "2010/11",
 "difs": [],
 "obs": [
-"a primeira temporada da liga profissional; a RSSSF só tem a tabela final (sem os jogos; o ogol e a Wikipédia também não têm); sem acesso da 2ª divisão: a 1ª caiu para 10 clubes"
+"a primeira temporada da liga profissional; a RSSSF só tem a tabela final (o ogol e a Wikipédia não têm os jogos); os jogos são os 105 do Soccerway (a página mostra só os últimos, da 5ª rodada em diante; faltam 27 das rodadas 1 a 5); sem acesso da 2ª divisão: a 1ª caiu para 10 clubes",
+"jogos pelo Soccerway (105, com a data; a RSSSF, o ogol e a Wikipédia não têm os jogos), conferidos com a tabela da RSSSF",
+"105 dos 132 jogos da tabela (o Soccerway só mostra estes)"
 ],
 "conf": {
 "Wikipédia (tabela)": [
@@ -152,8 +154,8 @@
 0
 ]
 },
-"fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 12 clubes, dois turnos (sem jogos: só a tabela final)"
+"fonte_jogos": "Soccerway",
+"formato": "pontos corridos, 12 clubes, dois turnos (jogos incompletos)"
 },
 {
 "temporada": "2011/12",
@@ -162,8 +164,10 @@
 "tabela RSSSF x Wikipédia, Thaqafi Tulkarm: 18 3-3-12 19-38 x 18 4-3-11 20-37"
 ],
 "obs": [
-"10 clubes; a RSSSF só tem a tabela final (sem os jogos; o ogol e a Wikipédia também não têm)",
-"sem os jogos: a tabela do artigo da Wikipédia troca um resultado entre o Jabal Al-Mukaber e o Thaqafi Tulkarm (Jabal Al-Mukaber 5-4-9 e 17-30, Thaqafi Tulkarm 4-3-11 e 20-37; a RSSSF, 6-4-8 e 18-29, 3-3-12 e 19-38): fica a da RSSSF, que é a fonte da lista de campeões (não muda o rebaixamento: o Thaqafi Tulkarm cai nas duas)"
+"10 clubes; a RSSSF só tem a tabela final (o ogol e a Wikipédia não têm os jogos); os 90 jogos do Soccerway, com a data, fecham a tabela da RSSSF clube a clube",
+"a tabela do artigo da Wikipédia troca um resultado entre o Jabal Al-Mukaber e o Thaqafi Tulkarm (Jabal Al-Mukaber 5-4-9 e 17-30, Thaqafi Tulkarm 4-3-11 e 20-37; a RSSSF, 6-4-8 e 18-29, 3-3-12 e 19-38): fica a da RSSSF, que os 90 jogos do Soccerway fecham clube a clube (o Soccerway confirma a tabela da RSSSF)",
+"jogos pelo Soccerway (90, com a data; a RSSSF, o ogol e a Wikipédia não têm os jogos), conferidos com a tabela da RSSSF",
+"a tabela do artigo da Wikipédia difere da da RSSSF em 2 clube(s); a da RSSSF fecha com os jogos e fica"
 ],
 "conf": {
 "Wikipédia (tabela)": [
@@ -171,8 +175,8 @@
 2
 ]
 },
-"fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 10 clubes, dois turnos (sem jogos: só a tabela final)"
+"fonte_jogos": "Soccerway",
+"formato": "pontos corridos, 10 clubes, dois turnos"
 },
 {
 "temporada": "2012/13",
@@ -337,6 +341,7 @@
 "temporada": "2021/22",
 "difs": [],
 "obs": [
+"3 jogos com a data corrigida: a 12ª rodada de 2021/22 em 28/01/2022, não em 28/02 (erro de digitação do mês na página da RSSSF; o ogol e o Soccerway dão 28/01)",
 "jogos pela RSSSF; o ogol confere os placares"
 ],
 "conf": {

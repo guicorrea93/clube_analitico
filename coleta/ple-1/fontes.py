@@ -16,6 +16,7 @@
 """
 from __future__ import annotations
 
+import datetime
 import json
 import re
 import sys
@@ -26,7 +27,7 @@ sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_ple import clube  # noqa: E402
-from explicacoes import OGOL_CORRIGE, SEM_DATA_RODADA  # noqa: E402
+from explicacoes import OGOL_CORRIGE, SEM_DATA_RODADA, SOCCERWAY, SOCCERWAY_NOME  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "ple-1"
 # clubes que desistiram e tiveram todos os jogos anulados (nenhum na Cisjordânia)
@@ -158,6 +159,30 @@ def ogol_sem_placar(tp: str) -> list[dict]:
     """Jogos do calendário do ogol sem placar (ADI adiado, DA decisão administrativa, SUSP suspenso, ANU anulado)."""
     return [dict(o, mandante=_c(o["mandante"], tp), visitante=_c(o["visitante"], tp)) for o in _ogol_bruto(tp)
             if FASE_OGOL.match(o.get("fase") or "") and o.get("gols_mandante") is None]
+
+
+def soccerway(tp: str) -> list[dict]:
+    """Os jogos da página de resultados do Soccerway (o formato do flashscore embutido: registros "~AA÷id", AD = a hora
+    unix, AE/AF = mandante/visitante, AG/AH = os gols, ER = a rodada), com o dia na hora da Palestina (UTC+2; os jogos
+    são às 14h UTC, o dia não muda com o horário de verão). Cada jogo uma vez (a página repete o feed)."""
+    arq = DADOS / "soccerway" / SOCCERWAY.get(tp, "-")
+    if not arq.exists():
+        return []
+    t = arq.read_text(encoding="utf-8", errors="replace")
+    vistos, saida = set(), []
+    for rec in t.split("~AA÷")[1:]:
+        sid = rec.split("¬", 1)[0]
+        d = dict(x.split("÷", 1) for x in rec.split("¬") if "÷" in x)
+        if sid in vistos or not all(k in d for k in ("AD", "AE", "AF")) or d.get("AG", "") == "":
+            continue
+        vistos.add(sid)
+        m, v = (SOCCERWAY_NOME.get(n, (None,))[0] or _c(n, tp) for n in (d["AE"], d["AF"]))
+        dia = (datetime.datetime.fromtimestamp(int(d["AD"]), datetime.timezone.utc) + datetime.timedelta(hours=2)).date()
+        rod = re.match(r"(?i)round\s+(\d+)", d.get("ER", ""))
+        saida.append(_novo(m, v, int(d["AG"]), int(d["AH"]), dia.isoformat(), "Soccerway", f"soccerway:{sid}",
+                           rodada=int(rod.group(1)) if rod else None, secao=d.get("ER", ""), nomes=(d["AE"], d["AF"]),
+                           ts=int(d["AD"])))
+    return sorted(saida, key=lambda j: (j["ts"], j["rodada"] or 0, j["mandante"]))
 
 
 def wiki_tabela(tp: str) -> list[dict]:
