@@ -6,7 +6,9 @@ Cada temporada tem em FASES as suas fases, na ordem: o nome, o tipo ("grupos" ou
 "ini" até o título "fim"). O trecho é lido com ler_rsssf.pagina(tp, trecho). Classificação: a última fase pela posição,
 depois as outras, da última para a primeira (regra da D-263, de 30/12/2026: entre os eliminados na mesma fase, pelos
 pontos dela, por jogo quando vêm de grupos de tamanhos diferentes, D-247, o saldo e os gols pró; no mesmo grupo, a ordem
-da tabela: _ordem_eliminados, cópia do coleta/vie-1/parte2.py); os números somam as tabelas das fases.
+da tabela: _ordem_eliminados, cópia do coleta/vie-1/parte2.py); os números somam as tabelas das fases. D-295 (RC5-597,
+02/01/2027): sem isento vale a campanha toda, que em 1985/86 é a própria primeira fase (os eliminados nela só a jogaram;
+ninguém foi isento): a ordem não muda.
 
 Uso: chamado pelo importar.py (edicao(of, I), com I o módulo do importar).
 """
