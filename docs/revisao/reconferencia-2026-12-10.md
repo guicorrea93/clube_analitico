@@ -974,3 +974,12 @@ Abertos por dono: coleta-europa 141, banco-painel 77, coleta-brasil 65, coleta-a
 
 `achados.csv` em 02/01 (14): 4124 achados: 407 abertos (31 altos, 149 médios, 227 baixos), 3116 corrigidos, 589 `nao-e-erro`, 12 `sem-prova`.
 Abertos por dono: coleta-europa 141, banco-painel 77, coleta-brasil 65, coleta-concacaf 48, coleta-asia 37, coleta-africa 20, coleta-sulamerica 18, inventario 1.
+
+## 62. Agente 1: 19c20a34 (T22), 02/01/2027
+
+- chi-1 pelo 2564bd5c e as 28 do Brasil pelo 518a58421 conferidas (46 terceiros, exatamente a lista); RC5-616, 625, 626, 627, 629
+  fechados. D-330 (escudo de clube antigo de fusão: sem escudo). Novos RC5-724 a 728 (baixos). Roteiro:
+  `revisao/RC6/brutos/brief-t22-02-01.md`. Recado: agente 1 (24º). Em curso: Brasil dfaa0825b (BR35, BR36).
+
+`achados.csv` em 02/01 (15): 4129 achados: 407 abertos (31 altos, 149 médios, 227 baixos), 3121 corrigidos, 589 `nao-e-erro`, 12 `sem-prova`.
+Abertos por dono: coleta-europa 141, banco-painel 76, coleta-brasil 66, coleta-concacaf 48, coleta-asia 37, coleta-africa 20, coleta-sulamerica 18, inventario 1.

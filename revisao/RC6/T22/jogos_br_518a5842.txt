@@ -1,0 +1,125 @@
+bra-ac-1 (f0a64d701): 1764 -> 1764 (+0); só mudou 0; saiu 0; entrou 0
+bra-al-1 (f0a64d701): 3928 -> 3928 (+0); só mudou 0; saiu 0; entrou 0
+bra-am-1 (6121ddd97): 3755 -> 3755 (+0); só mudou 14; saiu 0; entrou 0
+   MUDOU  ('2007', 'Princesa', 'Rio Negro-AM', '2007-05-10', '1', '0', 'awd') => ('2007-05-10', '', '', 'awd') | W.O.: vitória do Princesa; resultado 1-0 dado no tribunal (o jogo terminou 0-1)
+   MUDOU  ('2020', 'Amazonas', 'Nacional-AM', '2020-02-15', '2', '1', '') => ('2021-02-15', '2', '1', '') | 
+   MUDOU  ('2020', 'Fast-AM', 'Iranduba', '2020-02-17', '3', '0', '') => ('2021-02-17', '3', '0', '') | 
+   MUDOU  ('2020', 'Iranduba', 'São Raimundo', '2020-02-21', '2', '4', '') => ('2021-02-21', '2', '4', '') | 
+   MUDOU  ('2020', 'Manaus FC', 'Amazonas', '2020-02-21', '1', '0', '') => ('2021-02-21', '1', '0', '') | 
+   MUDOU  ('2020', 'Manaus FC', 'Fast-AM', '2020-02-27', '2', '0', '') => ('2021-02-27', '2', '0', '') | 
+   MUDOU  ('2020', 'Manaus FC', 'Penarol-AM', '2020-02-25', '2', '0', '') => ('2021-02-25', '2', '0', '') | 
+   MUDOU  ('2020', 'Manaus FC', 'Penarol-AM', '2020-03-01', '1', '1', '') => ('2021-03-01', '1', '1', '') | 
+   MUDOU  ('2020', 'Nacional-AM', 'Manaus FC', '2020-02-23', '0', '1', '') => ('2021-02-23', '0', '1', '') | 
+   MUDOU  ('2020', 'Penarol-AM', 'Amazonas', '2020-02-23', '3', '0', '') => ('2021-02-23', '3', '0', '') | 
+   MUDOU  ('2020', 'Penarol-AM', 'Nacional-AM', '2020-02-19', '0', '0', '') => ('2021-02-19', '0', '0', '') | 
+   MUDOU  ('2020', 'São Raimundo', 'Fast-AM', '2020-02-24', '1', '0', '') => ('2021-02-24', '1', '0', '') | 
+   MUDOU  ('2020', 'São Raimundo', 'Fast-AM', '2020-03-01', '0', '1', '') => ('2021-03-01', '0', '1', '') | 
+   MUDOU  ('2020', 'São Raimundo', 'Penarol-AM', '2020-02-27', '0', '1', '') => ('2021-02-27', '0', '1', '') | 
+bra-ap-1 (f0a64d701): 1377 -> 1377 (+0); só mudou 0; saiu 0; entrou 0
+bra-ba-1 (6121ddd97): 8635 -> 8638 (+3); só mudou 6; saiu 0; entrou 3
+   ENTROU ('1953', 'Ypiranga-BA', 'Guarany-BA', '1953-09-26', '', '', 'awd') | W.O.: vitória do Ypiranga-BA
+   ENTROU ('1960', 'Bahia', 'Fluminense-BA', '1960-10-23', '', '', 'awd') | W.O.: vitória do Bahia
+   ENTROU ('1960', 'Botafogo-BA', 'Fluminense-BA', '1960-11-20', '', '', 'awd') | W.O.: vitória do Botafogo-BA
+   MUDOU  ('1997', 'Bahia', 'Juazeiro', '1997-05-31', '4', '2', '') => ('1997-06-01', '4', '2', '') | 
+   MUDOU  ('1997', 'Juazeiro', 'Bahia', '1997-05-28', '1', '1', '') => ('1997-05-29', '1', '1', '') | 
+   MUDOU  ('1997', 'Poções', 'Vitória', '1997-05-28', '0', '4', '') => ('1997-05-29', '0', '4', '') | 
+   MUDOU  ('1997', 'Vitória', 'Poções', '1997-05-31', '2', '1', '') => ('1997-06-02', '2', '1', '') | 
+   MUDOU  ('1999', 'Bahia', 'Camaçari', '1999-03-15', '1', '1', '') => ('1999-05-15', '1', '1', '') | 
+   MUDOU  ('1999', 'Vitória', 'Poções', '1999-03-15', '1', '0', '') => ('1999-05-16', '1', '0', '') | 
+bra-ce-1 (f0a64d701): 8603 -> 8604 (+1); só mudou 1; saiu 0; entrou 1
+   ENTROU ('1928', 'Fortaleza', 'Fluminense-CE', '', '6', '0', '') | 
+   MUDOU  ('2001', 'Juazeiro-CE', 'Guarany', '2001-05-27', '1', '1', 'awd') => ('2001-05-27', '', '', 'awd') | W.O.: vitória do Juazeiro-CE; abandoned at 75' at 1-1, when Guarany players refused to lef happen a penalty execution in favor of Juazeiro,
+bra-df-1 (f0a64d701): 4103 -> 4103 (+0); só mudou 0; saiu 0; entrou 0
+bra-es-1 (f0a64d701): 5527 -> 5527 (+0); só mudou 0; saiu 0; entrou 0
+bra-go-1 (f0a64d701): 8759 -> 8759 (+0); só mudou 0; saiu 0; entrou 0
+bra-ma-1 (6121ddd97): 4602 -> 4601 (-1); só mudou 0; saiu 1; entrou 0
+   SAIU   ('2008', 'Chapadinha', 'Imperatriz', '2008-09-28', '1', '1', '') | 
+bra-mg-1 (6121ddd97): 11516 -> 11513 (-3); só mudou 2; saiu 3; entrou 0
+   SAIU   ('1920', 'Yale-MG', 'Sete de Setembro-MG', '1921-01-16', '5', '6', '') | 
+   SAIU   ('1933', 'Tupynambás', 'Tupi', '1933-11-05', '2', '2', '') | 
+   SAIU   ('1955', 'Atlético-MG', 'Villa Nova-MG', '1955-09-25', '1', '0', '') | 
+   MUDOU  ('1933', 'América-MG', 'Retiro', '1933-12-10', '4', '1', '') => ('1934-01-21', '4', '1', '') | 
+   MUDOU  ('1957', 'Siderúrgica', 'Metalusina', '1957-07-13', '5', '0', '') => ('1957-07-14', '5', '0', '') | 
+bra-ms-1 (f0a64d701): 3520 -> 3520 (+0); só mudou 0; saiu 0; entrou 0
+bra-mt-1 (f0a64d701): 4034 -> 4034 (+0); só mudou 0; saiu 0; entrou 0
+bra-pa-1 (6121ddd97): 4664 -> 4664 (+0); só mudou 1; saiu 0; entrou 0
+   MUDOU  ('2006', 'Castanhal', 'Tiradentes-PA', '2005-12-14', '1', '0', 'awd') => ('2005-12-14', '', '', 'awd') | W.O.: vitória do Castanhal; resultado 1-0 dado no tribunal (o jogo terminou 2-2)
+bra-pb-1 (f0a64d701): 7846 -> 7846 (+0); só mudou 0; saiu 0; entrou 0
+bra-pe-1 (f0a64d701): 9329 -> 9329 (+0); só mudou 0; saiu 0; entrou 0
+bra-pr-1 (f0a64d701): 14570 -> 14571 (+1); só mudou 0; saiu 0; entrou 1
+   ENTROU ('1941', 'Coritiba', 'Athletico-PR', '1941-10-26', '1', '0', '') | Neno
+bra-rj-1 (f0a64d701): 14087 -> 14088 (+1); só mudou 0; saiu 2; entrou 3
+   SAIU   ('1971', 'Bangu', 'América-RJ', '1971-06-27', '0', '0', '') | 
+   SAIU   ('1973', 'Olaria', 'América-RJ', '1973-08-15', '0', '0', '') | 
+   ENTROU ('1924 LMDT', 'Carioca FC', 'Villa Isabel', '1924-11-02', '', '', 'awd') | W.O.: vitória do Carioca FC
+   ENTROU ('1924 LMDT', 'Confiança-RJ', 'Americano FC Rio', '1924-10-26', '', '', 'awd') | W.O.: vitória do Confiança-RJ
+   ENTROU ('1924 LMDT', 'Progresso-RJ', 'São Paulo-Rio', '1924-11-02', '', '', 'awd') | W.O.: vitória do São Paulo-Rio
+bra-rn-1 (dfd9b513): 5739 -> 5737 (-2); só mudou 34; saiu 5; entrou 3
+   SAIU   ('1986', 'América-RN', 'ABC', '1986-04-02', '0', '0', '') | 
+   SAIU   ('2006', 'América-RN', 'Alecrim', '2006-02-25', '2', '1', '') | 
+   SAIU   ('2006', 'Baraúnas', 'Potiguar', '2006-02-19', '2', '1', '') | 
+   SAIU   ('2006', 'Macau', 'ASSU', '2006-03-08', '1', '2', '') | 
+   SAIU   ('2012', 'América-RN', 'ABC', '2012-04-15', '1', '2', '') | 
+   ENTROU ('1943', 'Alecrim', 'ABC', '1943-08-29', '', '', 'awd') | W.O.: vitória do ABC; placar de campo 2-8; o jogo não valeu e não foi refeito: o Alecrim foi expulso da liga; a tabela da página conta a vitória do ABC
+   ENTROU ('1972', 'Força e Luz-RN', 'Alecrim', '1972-06-25', '2', '3', '') | 
+   ENTROU ('2012', 'ABC', 'América-RN', '2012-04-15', '1', '2', '') | mando e placar do ogol e da Bola n@ Área; a página dá América 1-2 ABC
+   MUDOU  ('1943', 'ABC', 'Santa Cruz Esporte e Cultura', '1943-08-23', '0', '0', '') => ('1943-08-23', '', '', 'awd') | W.O.: vitória do Santa Cruz Esporte e Cultura; pontos dados fora de campo; placar de campo 0-0; Santa Cruz won the points because ABC fielded irregular players
+   MUDOU  ('1943', 'Alecrim', 'América-RN', '1943-12-19', '5', '2', '') => ('1943-12-19', '', '', 'awd') | W.O.: vitória do América-RN; pontos dados fora de campo; placar de campo 5-2; América won the points because Alecrim fielded irregular players
+   MUDOU  ('1943', 'Alecrim', 'Baependi-RN', '1943-11-21', '0', '0', '') => ('1943-11-21', '', '', 'awd') | W.O.: vitória do Alecrim; pontos dados fora de campo; placar de campo 0-0; Baependi lost all points due to fielding untransfered players
+   MUDOU  ('1943', 'América-RN', 'ABC', '1943-12-05', '1', '5', '') => ('1943-12-05', '', '', 'awd') | W.O.: vitória do América-RN; pontos dados fora de campo; placar de campo 1-5; América won the points because ABC fielded irregular players
+   MUDOU  ('1943', 'Atlético Potiguar', 'Santa Cruz Esporte e Cultura', '1943-07-11', '7', '2', '') => ('1943-07-11', '', '', 'awd') | W.O.: vitória do Santa Cruz Esporte e Cultura; pontos dados fora de campo; placar de campo 7-2; Santa Cruz won the points because Atlético fielded irregular pla
+   MUDOU  ('1943', 'Baependi-RN', 'Alecrim', '1943-05-29', '3', '0', '') => ('1943-05-29', '', '', 'awd') | W.O.: vitória do Alecrim; pontos dados fora de campo; placar de campo 3-0; Baependi lost all points due to fielding untransfered players
+   MUDOU  ('1943', 'Baependi-RN', 'Atlético Potiguar', '1943-06-27', '4', '4', '') => ('1943-06-27', '', '', 'awd') | W.O.: vitória do Atlético Potiguar; pontos dados fora de campo; placar de campo 4-4; Baependi lost all points due to fielding untransfered players
+   MUDOU  ('1943', 'Santa Cruz Esporte e Cultura', 'ABC', '1943-11-21', '8', '2', '') => ('1943-11-21', '', '', 'awd') | W.O.: vitória do ABC; pontos dados fora de campo; placar de campo 8-2; ABC won the points because Santa Cruz fielded irregular players
+   MUDOU  ('1943', 'Santa Cruz Esporte e Cultura', 'Atlético Potiguar', '1943-12-12', '2', '5', '') => ('1943-12-12', '', '', 'awd') | W.O.: vitória do Santa Cruz Esporte e Cultura; pontos dados fora de campo; placar de campo 2-5; Santa Cruz won the points because Atlético fielded irregular pla
+   MUDOU  ('1943', 'Santa Cruz Esporte e Cultura', 'Baependi-RN', '1943-06-13', '3', '3', '') => ('1943-06-13', '', '', 'awd') | W.O.: vitória do Santa Cruz Esporte e Cultura; pontos dados fora de campo; placar de campo 3-3; Baependi lost all points due to fielding untransfered players
+   MUDOU  ('1944', 'América-RN', 'Alecrim', '1944-08-06', '2', '0', '') => ('1944-08-06', '', '', 'awd') | W.O.: vitória do Alecrim; pontos dados fora de campo; placar de campo 2-0; pontos dados ao Alecrim: o América escalou um jogador irregular
+   MUDOU  ('1947', 'América-RN', 'Alecrim', '1947-09-28', '1', '0', '') => ('1947-09-28', '', '', 'awd') | W.O.: vitória do América-RN; pontos dados fora de campo; placar de campo 1-0; Original score: 1-2. América won the points because Alecrim fielded an irregular p
+   MUDOU  ('1951', 'ABC', 'Potiguar de Parnamirim', '1951-08-23', '3', '3', '') => ('1951-08-23', '', '', 'awd') | W.O.: vitória do ABC; pontos dados fora de campo; placar de campo 3-3; ABC won the points
+   MUDOU  ('1963', 'Atlético Potiguar', 'Santa Cruz Esporte e Cultura', '1963-08-04', '2', '0', '') => ('1963-08-04', '', '', 'awd') | W.O.: vitória do Santa Cruz Esporte e Cultura; pontos dados fora de campo; placar de campo 2-0; Atlético lost the points for fielding an ineligible player
+   MUDOU  ('1972', 'Força e Luz-RN', 'ABC', '1972-05-21', '0', '0', '') => ('1972-05-21', '', '', 'abd') | interrupted at halftime due to power outage. Match replayed the next day.
+   MUDOU  ('1973', 'Alecrim', 'Atlético Potiguar', '1973-04-25', '3', '4', '') => ('1973-04-25', '', '', 'awd') | W.O.: vitória do Alecrim; pontos dados fora de campo; placar de campo 3-4; Atlético lost the points due to have fielded an inelegible player
+   MUDOU  ('1973', 'Força e Luz-RN', 'Ferroviário-RN', '1973-04-15', '2', '1', '') => ('1973-04-15', '', '', 'awd') | W.O.: vitória do Ferroviário-RN; pontos dados fora de campo; placar de campo 2-1; Força e Luz lost the points due to have fielded an inelegible player
+   MUDOU  ('1982', 'Potyguar Seridoense', 'Baraúnas', '1982-11-14', '0', '1', 'awd') => ('1982-11-14', '', '', 'awd') | W.O.: vitória do Baraúnas; Originally 5-0, awarded 0-1 because Potyguar/CN fielded irregular players
+   MUDOU  ('1984', 'América-RN', 'Riachuelo-RN', '1984-09-16', '1', '0', 'awd') => ('1984-09-16', '', '', 'awd') | W.O.: vitória do América-RN; originally 0-0, awarded 1-0 because Riachuelo fielded irregular players
+   MUDOU  ('1986', 'Potiguar', 'Alecrim', '1986-03-09', '0', '1', 'awd') => ('1986-03-09', '', '', 'awd') | W.O.: vitória do Alecrim; originally 2-1, awarded 0-1 in May 22 because Potiguar fielded irregular players
+   MUDOU  ('1997', 'América-RN', 'ABC', '1997-06-29', '2', '0', '') => ('1997-07-01', '2', '0', '') | 
+   MUDOU  ('1997', 'América-RN', 'Fluminense-RN', '1997-03-30', '2', '1', '') => ('1997-03-26', '2', '1', '') | 
+   MUDOU  ('1999', 'ABC', 'São Paulo-RN', '1999-05-23', '1', '0', '') => ('1999-05-30', '1', '0', '') | 
+   MUDOU  ('1999', 'América-RN', 'ABC', '1999-05-16', '3', '1', '') => ('1999-05-19', '3', '1', '') | 
+   MUDOU  ('1999', 'Baraúnas', 'América-RN', '1999-05-23', '1', '2', '') => ('1999-05-30', '1', '2', '') | 
+   MUDOU  ('1999', 'São Paulo-RN', 'Alecrim', '1999-05-02', '2', '4', '') => ('1999-05-05', '2', '4', '') | 
+   MUDOU  ('2002', 'São Gonçalo-RN', 'Coríntians-RN', '2002-06-05', '0', '1', '') => ('2002-06-05', '1', '1', '') | placar corrigido: 0-1 na página da RSSSF; ogol e Bola n@ Área (os dois dão 1-1; BRRN1-009)
+   MUDOU  ('2006', 'ASSU', 'América-RN', '2006-03-12', '0', '0', '') => ('', '0', '0', '') | 
+   MUDOU  ('2006', 'Macau', 'Coríntians-RN', '2006-03-12', '0', '0', '') => ('', '0', '0', '') | 
+   MUDOU  ('2006', 'Potiguar', 'Potiguar de Parnamirim', '2006-03-12', '2', '0', '') => ('', '2', '0', '') | 
+   MUDOU  ('2006', 'Potyguar Seridoense', 'Baraúnas', '2006-03-12', '0', '4', '') => ('', '0', '4', '') | 
+   MUDOU  ('2006', 'Santa Cruz-RN', 'ABC', '2006-03-10', '0', '3', '') => ('', '0', '3', '') | 
+   MUDOU  ('2008', 'Potyguar Seridoense', 'Alecrim', '2008-02-21', '2', '0', '') => ('2008-02-21', '2', '1', '') | placar corrigido: 2-0 na página da RSSSF; ogol e Bola n@ Área (os dois dão 2-1; BRRN1-009)
+   MUDOU  ('2018', 'Santa Cruz de Natal', 'América-RN', '2018-03-18', '3', '0', '') => ('2018-02-09', '3', '0', '') | 
+bra-ro-1 (f0a64d701): 2106 -> 2107 (+1); só mudou 1; saiu 0; entrou 1
+   ENTROU ('2005', 'Pimentense', 'Ji-Paraná', '2005-06-04', '1', '1', '') | 
+   MUDOU  ('2005', 'Pimentense', 'Cruzeiro-RO', '2005-05-26', '', '', 'n/p') => ('2005-05-26', '', '', 'awd') | W.O.: vitória do Cruzeiro-RO; due to lack of ambulance
+bra-rr-1 (f0a64d701): 1011 -> 1011 (+0); só mudou 0; saiu 0; entrou 0
+bra-rs-1 (6121ddd97): 12887 -> 12887 (+0); só mudou 12; saiu 0; entrou 0
+   MUDOU  ('1979', 'Avenida', 'Guarany de Bagé', '1979-04-01', '2', '1', '') => ('1979-04-05', '2', '1', '') | 
+   MUDOU  ('1979', 'Brasil de Pelotas', 'Bagé', '1979-04-01', '1', '0', '') => ('1979-04-04', '1', '0', '') | 
+   MUDOU  ('1979', 'Cachoeira', 'Riograndense', '1979-04-01', '0', '0', '') => ('1979-04-05', '0', '0', '') | 
+   MUDOU  ('1979', 'Caxias', 'Esportivo-RS', '1979-04-01', '1', '1', '') => ('1979-04-04', '1', '1', '') | 
+   MUDOU  ('1979', 'Estrela-RS', 'Gaúcho', '1979-04-01', '1', '1', '') => ('1979-04-04', '1', '1', '') | 
+   MUDOU  ('1979', 'Grêmio', 'Farroupilha', '1979-04-01', '3', '1', '') => ('1979-04-05', '3', '1', '') | 
+   MUDOU  ('1979', 'Inter de Santa Maria', 'Juventude', '1979-04-01', '0', '0', '') => ('1979-04-05', '0', '0', '') | 
+   MUDOU  ('1979', 'Novo Hamburgo', '14 de Julho-PF', '1979-04-01', '1', '0', '') => ('1979-04-05', '1', '0', '') | 
+   MUDOU  ('1979', 'SE São Borja', 'São Paulo-RS', '1979-04-01', '0', '0', '') => ('1979-04-05', '0', '0', '') | 
+   MUDOU  ('1995', 'Ypiranga-RS', 'Internacional', '1995-04-12', '1', '0', '') => ('1995-07-19', '1', '0', '') | 
+   MUDOU  ('2003', 'Palmeirense', 'Esportivo-RS', '2003-05-18', '0', '1', 'awd') => ('2003-05-18', '', '', 'awd') | W.O.: vitória do Esportivo-RS; awarded 0-1, orginally 2-2
+   MUDOU  ('2003', 'Palmeirense', 'São Gabriel', '2003-04-27', '1', '0', 'awd') => ('2003-04-27', '', '', 'awd') | W.O.: vitória do Palmeirense; resultado 1-0 dado no tribunal (o jogo terminou 1-1)
+bra-sc-1 (6121ddd97): 10376 -> 10376 (+0); só mudou 3; saiu 0; entrou 0
+   MUDOU  ('1951', 'Criciúma', 'Hercílio Luz', '1952-04-27', '0', '1', 'awd') => ('1952-04-27', '', '', 'awd') | W.O.: vitória do Hercílio Luz; resultado 0-1 dado no tribunal; TJD: Comerciário 3-1 Hercílio Luz no campo
+   MUDOU  ('2000', 'Marcílio Dias', 'Fraiburgo', '2000-03-19', '1', '0', 'awd') => ('2000-03-19', '', '', 'awd') | W.O.: vitória do Marcílio Dias; resultado 1-0 dado no tribunal (o jogo terminou 1-2)
+   MUDOU  ('2008', 'Hermann Aichinger', 'Avaí', '2008-03-16', '0', '3', 'awd') => ('2008-03-16', '', '', 'awd') | W.O.: vitória do Avaí; resultado 0-3 dado no tribunal (o jogo terminou 0-2)
+bra-sp-1 (f0a64d701): 21849 -> 21849 (+0); só mudou 0; saiu 0; entrou 0
+bra-to-1 (f0a64d701): 1874 -> 1874 (+0); só mudou 0; saiu 0; entrou 0
+bra-sp-2 (f0a64d701): 9214 -> 9214 (+0); só mudou 0; saiu 0; entrou 0
+bra-serie-d (f0a64d701): 6032 -> 6032 (+0); só mudou 0; saiu 0; entrou 0
+bra-copa-do-brasil (f0a64d701): 4165 -> 4165 (+0); só mudou 0; saiu 0; entrou 0

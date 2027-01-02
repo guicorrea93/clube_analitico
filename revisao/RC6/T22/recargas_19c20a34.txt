@@ -1,0 +1,412 @@
+== chi-1: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: []
+   só números: []
+   outras chaves de EDS: {'jogos': ['1967', '1970']}
+== bra-ac-1: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: []
+   só números: []
+   outras chaves de EDS: {}
+== bra-al-1: pódio/ED mudou 1 | rb/ac 0
+   ED (2007, None) terceiro CRB ASA
+   posições mudaram: ['1986', '2007']
+      1986 [(5, 'Capelense-AL'), (6, 'Penedense')] -> [(5, 'Penedense'), (6, 'Capelense-AL')]
+      2007 [(3, 'CRB'), (4, 'Penedense'), (5, 'ASA'), (6, 'Murici')] -> [(3, 'ASA'), (4, 'CRB'), (5, 'Murici'), (6, 'Penedense')]
+   só números: []
+   outras chaves de EDS: {'jogos': ['1986', '2007'], 'mv': ['2007'], 'cob': ['2016'], 'art': ['2016']}
+== bra-am-1: pódio/ED mudou 1 | rb/ac 0
+   ED (2006, None) terceiro Rio Negro-AM Nacional-AM
+   posições mudaram: ['1963', '1988', '1996', '1998', '1999', '2003', '2006', '2025']
+      1963 [(5, 'Auto Esporte-AM'), (6, 'São Raimundo'), (7, 'Labor'), (8, 'Sul América')] -> [(5, 'São Raimundo'), (6, 'Auto Esporte-AM'), (7, 'Sul América'), (8, 'Labor')]
+      1988 [(4, 'Penarol-AM'), (5, 'Nacional-AM')] -> [(4, 'Nacional-AM'), (5, 'Penarol-AM')]
+      1996 [(5, 'Sul América'), (7, 'Fast-AM'), (8, 'Libermorro'), (9, 'América-AM')] -> [(5, 'Fast-AM'), (7, 'Sul América'), (8, 'América-AM'), (9, 'Libermorro')]
+      1998 [(5, 'Libermorro'), (6, 'Princesa'), (7, 'América-AM')] -> [(5, 'Princesa'), (6, 'América-AM'), (7, 'Libermorro')]
+      1999 [(6, 'Sul América'), (7, 'Cliper')] -> [(6, 'Cliper'), (7, 'Sul América')]
+      2003 [(5, 'América-AM'), (6, 'Cliper')] -> [(5, 'Cliper'), (6, 'América-AM')]
+      2006 [(3, 'Rio Negro-AM'), (4, 'Nacional-AM')] -> [(3, 'Nacional-AM'), (4, 'Rio Negro-AM')]
+      2025 [(4, 'Manauara EC'), (5, 'Parintins FC'), (6, 'São Raimundo'), (7, 'Princesa')] -> [(4, 'Parintins FC'), (5, 'Manauara EC'), (6, 'Princesa'), (7, 'São Raimundo')]
+   só números: ['2007']
+      2007 [[["Princesa", 3, 12, 7, 3, 2, 32, 14, 0], ["Princesa", 3, 12, 7, 3, 2, 31, 14, 0]], [["Rio Negro-AM", 5, 11, 6, 0, 5, 26, 25, 0], ["Rio Negro-AM", 5, 11, 6, 0, 5, 26, 24, 0]]]
+   outras chaves de EDS: {'mv': ['1963', '1996', '1998'], 'jogos': ['1963', '1988', '1996', '1998', '1999', '2003', '2006', '2007', '2025'], 'g': ['2007'], 'j': ['2007'], 'disputa': ['2007'], 'sp': ['2007'], 'cob': ['2022', '2023'], 'art': ['2022', '2023']}
+== bra-ap-1: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: []
+   só números: []
+   outras chaves de EDS: {}
+== bra-ba-1: pódio/ED mudou 3 | rb/ac 1
+   ED (1948, None) terceiro Ypiranga-BA Vitória
+   ED (2000, None) terceiro Camaçari Juazeiro
+   ED (2001, None) terceiro Colo Colo-BA Vitória
+   RB 2022 rb ['UNIRB'] ['UNIRB', 'Vitória da Conquista']
+   posições mudaram: ['1923', '1948', '1968', '1983', '1997', '1999', '2000', '2001', '2004', '2006', '2010']
+      1923 [(4, 'Vitória'), (5, 'Bahiano de Tênis'), (6, 'Ypiranga-BA'), (7, 'Auto Bahia'), (8, 'Democrata'), (9, 'São Bento-BA'), (10, 'Fluminense de Salvador'), (11, 'Internacional de Cricket')] -> [(4, 'Democrata'), (5, 'Vitória'), (6, 'Bahiano de Tênis'), (7, 'Ypiranga-BA'), (8, 'Auto Bahia'), (9, 'Fluminense de Salvador'), (10, 'Internacional de Cricket'), (11, 'São Bento-BA')]
+      1948 [(3, 'Ypiranga-BA'), (4, 'Vitória')] -> [(3, 'Vitória'), (4, 'Ypiranga-BA')]
+      1968 [(11, 'Ypiranga-BA'), (12, 'Flamengo-BA'), (13, 'Colo Colo-BA')] -> [(11, 'Flamengo-BA'), (12, 'Colo Colo-BA'), (13, 'Ypiranga-BA')]
+      1983 [(10, 'Atlético-BA'), (11, 'Botafogo-BA')] -> [(10, 'Botafogo-BA'), (11, 'Atlético-BA')]
+      1997 [(4, 'São Francisco 1996'), (5, 'Poções')] -> [(4, 'Poções'), (5, 'São Francisco 1996')]
+      1999 [(5, 'Camaçari'), (6, 'Poções'), (7, 'Cruzeiro-BA'), (8, 'Atlético-BA')] -> [(5, 'Poções'), (6, 'Camaçari'), (7, 'Atlético-BA'), (8, 'Cruzeiro-BA')]
+      2000 [(3, 'Camaçari'), (4, 'Cruzeiro-BA'), (5, 'Juazeiro'), (7, 'Colo Colo-BA'), (8, 'Fluminense-BA')] -> [(3, 'Juazeiro'), (4, 'Camaçari'), (5, 'Cruzeiro-BA'), (7, 'Fluminense-BA'), (8, 'Colo Colo-BA')]
+      2001 [(3, 'Colo Colo-BA'), (4, 'Vitória'), (5, 'Camaçari'), (6, 'Poções'), (7, 'Barreiras'), (8, 'Fluminense-BA')] -> [(3, 'Vitória'), (4, 'Colo Colo-BA'), (5, 'Poções'), (6, 'Camaçari'), (7, 'Fluminense-BA'), (8, 'Barreiras')]
+      2004 [(11, 'Atlético-BA'), (12, 'Juazeiro')] -> [(11, 'Juazeiro'), (12, 'Atlético-BA')]
+      2006 [(6, 'Juazeiro'), (7, 'Catuense'), (8, 'Fluminense-BA'), (9, 'Camaçari')] -> [(6, 'Fluminense-BA'), (7, 'Camaçari'), (8, 'Catuense'), (9, 'Juazeiro')]
+      2010 [(6, 'Feirense'), (8, 'Atlético-BA'), (9, 'Madre de Deus'), (10, 'Ipitanga'), (11, 'Colo Colo-BA')] -> [(6, 'Atlético-BA'), (8, 'Feirense'), (9, 'Ipitanga'), (10, 'Colo Colo-BA'), (11, 'Madre de Deus')]
+   só números: ['1951', '1953', '1960']
+      1951 [[["Guarany-BA", 6, 18, 4, 4, 10, 28, 44, 0], ["Guarany-BA", 6, 18, 4, 4, 10, 28, 44, -2]]]
+      1953 [[["Ypiranga-BA", 4, 17, 8, 4, 5, 30, 24, 0], ["Ypiranga-BA", 4, 18, 9, 4, 5, 30, 24, 0]], [["Guarany-BA", 7, 17, 0, 5, 12, 15, 44, 0], ["Guarany-BA", 7, 18, 0, 5, 13, 15, 44, 0]]]
+      1960 [[["Bahia", 1, 18, 15, 1, 2, 57, 17, 0], ["Bahia", 1, 19, 16, 1, 2, 57, 17, 0]], [["Fluminense-BA", 4, 14, 6, 6, 2, 26, 22, 0], ["Fluminense-BA", 4, 16, 6, 6, 4, 26, 22, 0]], [["Botafogo-BA", 7, 15, 4, 4, 7, 21, 29, 0], ["Botafogo-BA", 7, 16, 5, 4, 7, 21, 29, 0]]]
+   outras chaves de EDS: {'mv': ['1923', '1983', '2001', '2010'], 'jogos': ['1923', '1948', '1968', '1983', '1997', '1999', '2000', '2001', '2004', '2006', '2010'], 'pun': ['1951'], 'sp': ['1953', '1960'], 'cob': ['1959', '2009'], 'art': ['1959', '2003', '2004', '2009'], 'nota': ['2022']}
+== bra-ce-1: pódio/ED mudou 4 | rb/ac 0
+   ED (1948, None) terceiro Fortaleza Ferroviário-CE
+   ED (1994, None) terceiro Fortaleza Guarany
+   ED (2014, None) terceiro Icasa Guarany
+   ED (2022, None) terceiro Iguatu Ferroviário-CE
+   posições mudaram: ['1948', '1982', '1994', '2014', '2016', '2022', '2024']
+      1948 [(3, 'Fortaleza'), (4, 'Ferroviário-CE')] -> [(3, 'Ferroviário-CE'), (4, 'Fortaleza')]
+      1982 [(5, 'Guarani de Juazeiro'), (6, 'Tiradentes-CE')] -> [(5, 'Tiradentes-CE'), (6, 'Guarani de Juazeiro')]
+      1994 [(3, 'Fortaleza'), (4, 'Guarany'), (7, 'Guarani de Juazeiro'), (8, 'Icasa'), (9, 'Quixadá')] -> [(3, 'Guarany'), (4, 'Fortaleza'), (7, 'Icasa'), (8, 'Quixadá'), (9, 'Guarani de Juazeiro')]
+      2014 [(3, 'Icasa'), (4, 'Guarany')] -> [(3, 'Guarany'), (4, 'Icasa')]
+      2016 [(9, 'Icasa'), (10, 'Quixadá')] -> [(9, 'Quixadá'), (10, 'Icasa')]
+      2022 [(3, 'Iguatu'), (4, 'Ferroviário-CE'), (5, 'Pacajus'), (6, 'Ceará')] -> [(3, 'Ferroviário-CE'), (4, 'Iguatu'), (5, 'Ceará'), (6, 'Pacajus')]
+      2024 [(8, 'Caucaia'), (9, 'Barbalha'), (10, 'Atlético Cearense')] -> [(8, 'Barbalha'), (9, 'Atlético Cearense'), (10, 'Caucaia')]
+   só números: ['1928', '2001']
+      1928 [[["Fortaleza", 1, 7, 6, 1, 0, 30, 8, 0], ["Fortaleza", 1, 8, 7, 1, 0, 36, 8, 0]], [["Fluminense-CE", 5, 7, 0, 1, 6, 7, 25, 0], ["Fluminense-CE", 5, 8, 0, 1, 7, 7, 31, 0]]]
+      2001 [[["Guarany", 5, 20, 6, 8, 6, 32, 29, 0], ["Guarany", 5, 20, 6, 7, 7, 31, 28, 0]], [["Juazeiro-CE", 9, 18, 4, 6, 8, 18, 29, 0], ["Juazeiro-CE", 9, 18, 5, 5, 8, 17, 28, 0]]]
+   outras chaves de EDS: {'g': ['1928', '2001'], 'j': ['1928', '2001'], 'disputa': ['1928', '2001'], 'jogos': ['1928', '1948', '1982', '1994', '2001', '2014', '2016', '2022', '2024'], 'mv': ['1994', '2022', '2024'], 'cob': ['2000', '2002'], 'art': ['2000'], 'sp': ['2001']}
+== bra-df-1: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: ['1976', '1996']
+      1976 [(5, 'Canarinho'), (6, 'Gama'), (7, 'Flamengo (Cruzeiro)')] -> [(5, 'Gama'), (6, 'Flamengo (Cruzeiro)'), (7, 'Canarinho')]
+      1996 [(10, 'Tiradentes-DF'), (11, 'Taguatinga'), (12, 'Samambaia'), (13, 'Bandeirante-DF')] -> [(10, 'Samambaia'), (11, 'Tiradentes-DF'), (12, 'Bandeirante-DF'), (13, 'Taguatinga')]
+   só números: []
+   outras chaves de EDS: {'mv': ['1976', '1996'], 'jogos': ['1976', '1996']}
+== bra-es-1: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: ['1977', '1995', '1996', '2004']
+      1977 [(5, 'Santos de Barra de São Francisco'), (7, 'Vitória-ES'), (8, 'Santo Antônio-ES'), (9, 'Leão de São Marcos'), (10, 'São Mateus'), (11, 'Caxias-ES'), (12, 'III de Maio'), (13, 'Veneciano')] -> [(5, 'Vitória-ES'), (7, 'Santo Antônio-ES'), (8, 'São Mateus'), (9, 'Veneciano'), (10, 'Santos de Barra de São Francisco'), (11, 'Leão de São Marcos'), (12, 'Caxias-ES'), (13, 'III de Maio')]
+      1995 [(9, 'Alfredo Chaves'), (11, 'Colatina')] -> [(9, 'Colatina'), (11, 'Alfredo Chaves')]
+      1996 [(6, 'Colatina'), (7, 'Rio Branco-ES'), (9, 'Comercial de Alegre'), (10, 'São Mateus')] -> [(6, 'Rio Branco-ES'), (7, 'Colatina'), (9, 'São Mateus'), (10, 'Comercial de Alegre')]
+      2004 [(6, 'Vilavelhense'), (7, 'CTE Colatina')] -> [(6, 'CTE Colatina'), (7, 'Vilavelhense')]
+   só números: []
+   outras chaves de EDS: {'grupos': ['1977'], 'mv': ['1977', '1996', '2004'], 'disputa': ['1977'], 'jogos': ['1977', '1995', '1996', '2004'], 'cob': ['2014', '2019']}
+== bra-go-1: pódio/ED mudou 1 | rb/ac 0
+   ED (1959, None) terceiro Campineira Goiás
+   posições mudaram: ['1959', '1977', '1994', '1995', '1998']
+      1959 [(3, 'Campineira'), (4, 'Goiás'), (5, 'Vila Nova-GO'), (6, 'Ipiranga-GO'), (7, 'Ceres'), (8, 'Goianás'), (9, 'Ferroviário-GO'), (10, 'Botafogo de Goiânia'), (11, 'Santa Rita-GO'), (12, 'América-GO')] -> [(3, 'Goiás'), (4, 'Vila Nova-GO'), (5, 'Campineira'), (6, 'Goianás'), (7, 'Ferroviário-GO'), (8, 'Botafogo de Goiânia'), (9, 'Santa Rita-GO'), (10, 'América-GO'), (11, 'Ipiranga-GO'), (12, 'Ceres')]
+      1977 [(9, 'Goiatuba EC'), (10, 'Mineiros')] -> [(9, 'Mineiros'), (10, 'Goiatuba EC')]
+      1994 [(12, 'Inhumas'), (13, 'CRAC'), (16, 'Quirinópolis'), (17, 'Piracanjuba')] -> [(12, 'CRAC'), (13, 'Inhumas'), (16, 'Piracanjuba'), (17, 'Quirinópolis')]
+      1995 [(12, 'Caldas'), (13, 'América-GO'), (14, 'Itapuranga'), (15, 'Luziânia')] -> [(12, 'Itapuranga'), (13, 'Luziânia'), (14, 'América-GO'), (15, 'Caldas')]
+      1998 [(5, 'Atlético-GO'), (6, 'Jataiense')] -> [(5, 'Jataiense'), (6, 'Atlético-GO')]
+   só números: []
+   outras chaves de EDS: {'mv': ['1959', '1977', '1994', '1995'], 'jogos': ['1959', '1977', '1994', '1995', '1998'], 'cob': ['2021', '2024']}
+== bra-ma-1: pódio/ED mudou 3 | rb/ac 0
+   ED (1985, None) terceiro Maranhão Imperatriz
+   ED (1986, None) terceiro Tupan Imperatriz
+   ED (2022, None) terceiro IAPE Moto Club
+   posições mudaram: ['1985', '1986', '1998', '2001', '2004', '2008', '2009', '2012', '2013', '2022']
+      1985 [(3, 'Maranhão'), (4, 'Imperatriz')] -> [(3, 'Imperatriz'), (4, 'Maranhão')]
+      1986 [(3, 'Tupan'), (4, 'Imperatriz')] -> [(3, 'Imperatriz'), (4, 'Tupan')]
+      1998 [(4, 'Bacabal'), (5, 'Moto Club')] -> [(4, 'Moto Club'), (5, 'Bacabal')]
+      2001 [(8, 'Bacabal'), (9, 'Lago Verde'), (10, 'Tocantins-MA'), (11, 'Imperatriz'), (12, 'Expressinho')] -> [(8, 'Lago Verde'), (9, 'Bacabal'), (10, 'Imperatriz'), (11, 'Expressinho'), (12, 'Tocantins-MA')]
+      2004 [(4, 'Santa Inês'), (5, 'Maranhão'), (6, 'Chapadinha')] -> [(4, 'Chapadinha'), (5, 'Santa Inês'), (6, 'Maranhão')]
+      2008 [(7, 'Itinga'), (8, 'Luminense'), (9, 'Chapadinha'), (10, 'Maranhão')] -> [(7, 'Maranhão'), (8, 'Itinga'), (9, 'Luminense'), (10, 'Chapadinha')]
+      2009 [(6, 'Imperatriz'), (7, 'Maranhão')] -> [(6, 'Maranhão'), (7, 'Imperatriz')]
+      2012 [(7, 'Moto Club'), (8, 'Bacabal'), (9, 'Imperatriz')] -> [(7, 'Bacabal'), (8, 'Imperatriz'), (9, 'Moto Club')]
+      2013 [(7, 'São José-MA'), (8, 'Luminense')] -> [(7, 'Luminense'), (8, 'São José-MA')]
+      2022 [(3, 'IAPE'), (4, 'São José-MA'), (5, 'Pinheiro-MA'), (6, 'Moto Club')] -> [(3, 'Moto Club'), (4, 'IAPE'), (5, 'São José-MA'), (6, 'Pinheiro-MA')]
+   só números: []
+   outras chaves de EDS: {'sp': ['1921', '1988', '1996', '1998', '2001', '2010'], 'jogos': ['1985', '1986', '1996', '1998', '2001', '2004', '2008', '2009', '2012', '2013', '2022'], 'mv': ['2001', '2008', '2012'], 'art': ['2001', '2002', '2004'], 'cob': ['2004'], 'g': ['2008'], 'j': ['2008'], 'disputa': ['2008'], 'pun': ['2008']}
+== bra-mg-1: pódio/ED mudou 6 | rb/ac 1
+   ED (1941, None) terceiro América-MG Cruzeiro
+   ED (1952, None) terceiro Villa Nova-MG Siderúrgica
+   ED (1956, None) terceiro Democrata-SL Siderúrgica
+   ED (1985, None) terceiro Valeriodoce América-MG
+   ED (1987, None) terceiro Tupi Uberlândia
+   ED (1988, None) terceiro Esportivo-MG Fabril
+   RB 1987 rb ['Atlético-MG', 'Democrata-GV'] ['Atlético Três Corações', 'Democrata-GV']
+   posições mudaram: ['1941', '1952', '1953', '1954', '1956', '1957', '1958', '1961', '1971', '1972', '1973', '1974', '1975', '1977', '1978', '1979', '1982', '1985', '1986', '1987', '1988', '1990', '1993', '1996', '2001']
+      1941 [(3, 'América-MG'), (4, 'Cruzeiro')] -> [(3, 'Cruzeiro'), (4, 'América-MG')]
+      1952 [(3, 'Villa Nova-MG'), (4, 'Siderúrgica'), (8, 'Sete de Setembro-MG'), (9, 'Asas')] -> [(3, 'Siderúrgica'), (4, 'Villa Nova-MG'), (8, 'Asas'), (9, 'Sete de Setembro-MG')]
+      1953 [(4, 'Cruzeiro'), (5, 'Asas'), (6, 'Sete de Setembro-MG'), (7, 'Democrata-SL'), (8, 'Metalusina'), (9, 'América-MG'), (10, 'Meridional')] -> [(4, 'Sete de Setembro-MG'), (5, 'Cruzeiro'), (6, 'Asas'), (7, 'América-MG'), (8, 'Meridional'), (9, 'Metalusina'), (10, 'Democrata-SL')]
+      1954 [(4, 'Asas'), (5, 'Siderúrgica')] -> [(4, 'Siderúrgica'), (5, 'Asas')]
+      1956 [(3, 'Democrata-SL'), (4, 'América-MG'), (5, 'Sete de Setembro-MG'), (6, 'Siderúrgica'), (7, 'Villa Nova-MG'), (8, 'Asas')] -> [(3, 'Siderúrgica'), (4, 'Democrata-SL'), (5, 'América-MG'), (6, 'Sete de Setembro-MG'), (7, 'Asas'), (8, 'Villa Nova-MG')]
+      1957 [(7, 'Asas'), (8, 'Meridional'), (9, 'Sete de Setembro-MG'), (10, 'Metalusina')] -> [(7, 'Meridional'), (8, 'Asas'), (9, 'Metalusina'), (10, 'Sete de Setembro-MG')]
+      1958 [(5, 'Uberaba'), (6, 'Democrata-SL')] -> [(5, 'Democrata-SL'), (6, 'Uberaba')]
+      1961 [(8, 'Renascença'), (9, 'Pedro Leopoldo FC'), (10, 'Villa Nova-MG'), (11, 'Bela Vista-MG'), (12, 'Valeriodoce'), (13, 'Meridional'), (14, 'Sete de Setembro-MG')] -> [(8, 'Pedro Leopoldo FC'), (9, 'Villa Nova-MG'), (10, 'Valeriodoce'), (11, 'Renascença'), (12, 'Bela Vista-MG'), (13, 'Sete de Setembro-MG'), (14, 'Meridional')]
+      1971 [(13, 'Araguari'), (14, 'Democrata-SL'), (17, 'Nacional Uberaba'), (18, 'Caldense'), (19, 'Democrata-GV'), (20, 'Araxá'), (21, 'Olympic-MG')] -> [(13, 'Democrata-SL'), (14, 'Araguari'), (17, 'Caldense'), (18, 'Democrata-GV'), (19, 'Olympic-MG'), (20, 'Nacional Uberaba'), (21, 'Araxá')]
+      1972 [(13, 'Uberaba'), (14, 'Nacional de Muriaé'), (15, 'Araguari'), (16, 'Cassimiro de Abreu'), (17, 'Flamengo FC-MG')] -> [(13, 'Nacional de Muriaé'), (14, 'Uberaba'), (15, 'Cassimiro de Abreu'), (16, 'Flamengo FC-MG'), (17, 'Araguari')]
+      1973 [(5, 'Atlético Três Corações'), (6, 'Villa Nova-MG')] -> [(5, 'Villa Nova-MG'), (6, 'Atlético Três Corações')]
+      1974 [(10, 'Sete de Setembro-MG'), (11, 'União Tijucana'), (13, 'Atlético Três Corações')] -> [(10, 'Atlético Três Corações'), (11, 'Sete de Setembro-MG'), (13, 'União Tijucana')]
+      1975 [(6, 'Villa Nova-MG'), (7, 'União Tijucana'), (8, 'ESAB')] -> [(6, 'ESAB'), (7, 'Villa Nova-MG'), (8, 'União Tijucana')]
+      1977 [(4, 'Caldense'), (5, 'Valeriodoce'), (6, 'Uberaba'), (7, 'Villa Nova-MG'), (8, 'Uberlândia'), (9, 'Guarani-MG')] -> [(4, 'Villa Nova-MG'), (5, 'Caldense'), (6, 'Valeriodoce'), (7, 'Uberaba'), (8, 'Guarani-MG'), (9, 'Uberlândia')]
+      1978 [(5, 'Uberaba'), (6, 'Villa Nova-MG'), (7, 'Nacional de Muriaé'), (8, 'Caldense'), (10, 'Guarani-MG'), (11, 'Uberlândia')] -> [(5, 'Caldense'), (6, 'Uberaba'), (7, 'Villa Nova-MG'), (8, 'Nacional de Muriaé'), (10, 'Uberlândia'), (11, 'Guarani-MG')]
+      1979 [(10, 'Caldense'), (11, 'Araxá'), (12, 'Nacional Uberaba'), (13, 'Esportiva Guaxupé')] -> [(10, 'Esportiva Guaxupé'), (11, 'Caldense'), (12, 'Araxá'), (13, 'Nacional Uberaba')]
+      1982 [(10, 'Caldense'), (11, 'Tupi'), (12, 'Valeriodoce')] -> [(10, 'Valeriodoce'), (11, 'Caldense'), (12, 'Tupi')]
+      1985 [(3, 'Valeriodoce'), (5, 'América-MG'), (6, 'Uberlândia'), (7, 'Uberaba')] -> [(3, 'América-MG'), (5, 'Valeriodoce'), (6, 'Uberaba'), (7, 'Uberlândia')]
+      1986 [(8, 'Uberaba'), (9, 'Caldense'), (10, 'Tupi'), (11, 'Democrata-GV'), (12, 'Nacional Uberaba'), (13, 'Democrata-SL')] -> [(8, 'Caldense'), (9, 'Tupi'), (10, 'Uberaba'), (11, 'Nacional Uberaba'), (12, 'Democrata-SL'), (13, 'Democrata-GV')]
+      1987 [(3, 'Tupi'), (4, 'Uberlândia'), (6, 'Uberaba'), (7, 'Esportivo-MG'), (10, 'Villa Nova-MG'), (11, 'Fabril')] -> [(3, 'Uberlândia'), (4, 'Tupi'), (6, 'Esportivo-MG'), (7, 'Uberaba'), (10, 'Fabril'), (11, 'Villa Nova-MG')]
+      1988 [(3, 'Esportivo-MG'), (5, 'América-MG'), (6, 'Democrata-SL'), (7, 'Fabril'), (8, 'Uberlândia'), (9, 'Rio Branco-MG'), (10, 'Caldense'), (11, 'Villa Nova-MG'), (12, 'Sport-MG'), (13, 'Minas EC'), (14, 'Tupi'), (15, 'Nacional Uberaba'), (16, 'Uberaba')] -> [(3, 'Fabril'), (5, 'Uberlândia'), (6, 'Esportivo-MG'), (7, 'América-MG'), (8, 'Democrata-SL'), (9, 'Caldense'), (10, 'Uberaba'), (11, 'Tupi'), (12, 'Villa Nova-MG'), (13, 'Nacional Uberaba'), (14, 'Rio Branco-MG'), (15, 'Sport-MG'), (16, 'Minas EC')]
+      1990 [(5, 'Esportivo-MG'), (6, 'Pouso Alegre'), (10, 'Villa Nova-MG'), (11, 'Uberaba'), (12, 'Democrata-SL'), (13, 'Caldense'), (14, 'Juventus de Divinópolis'), (15, 'Tupi'), (16, 'Valeriodoce'), (17, 'Nacional Uberaba'), (18, 'Flamengo-MG')] -> [(5, 'Pouso Alegre'), (6, 'Esportivo-MG'), (10, 'Democrata-SL'), (11, 'Caldense'), (12, 'Valeriodoce'), (13, 'Villa Nova-MG'), (14, 'Uberaba'), (15, 'Juventus de Divinópolis'), (16, 'Tupi'), (17, 'Flamengo-MG'), (18, 'Nacional Uberaba')]
+      1993 [(14, 'Mamoré'), (15, 'Atlético Três Corações'), (22, 'Nacional Uberaba'), (23, 'Alfenense')] -> [(14, 'Atlético Três Corações'), (15, 'Mamoré'), (22, 'Alfenense'), (23, 'Nacional Uberaba')]
+      1996 [(7, 'Guarani-MG'), (8, 'Democrata-GV'), (9, 'Valeriodoce'), (10, 'Mamoré'), (11, 'Rio Branco-MG')] -> [(7, 'Democrata-GV'), (8, 'Mamoré'), (9, 'Rio Branco-MG'), (10, 'Guarani-MG'), (11, 'Valeriodoce')]
+      2001 [(4, 'Villa Nova-MG'), (5, 'Mamoré')] -> [(4, 'Mamoré'), (5, 'Villa Nova-MG')]
+   só números: ['1920', '1933', '1955']
+      1920 [[["Sete de Setembro-MG", 2, 12, 7, 1, 4, 40, 33, 0], ["Sete de Setembro-MG", 2, 11, 6, 1, 4, 34, 28, 0]], [["Yale-MG", 3, 12, 4, 3, 5, 33, 24, 0], ["Yale-MG", 3, 11, 4, 3, 4, 28, 18, 0]]]
+      1933 [[["Tupi", 2, 15, 7, 4, 4, 38, 30, 0], ["Tupi", 2, 14, 7, 3, 4, 36, 28, 0]], [["Tupynambás", 5, 15, 6, 4, 5, 37, 30, 0], ["Tupynambás", 5, 14, 6, 3, 5, 35, 28, 0]]]
+      1955 [[["Atlético-MG", 1, 28, 17, 7, 4, 55, 31, 0], ["Atlético-MG", 1, 27, 16, 7, 4, 54, 31, 0]], [["Villa Nova-MG", 3, 28, 9, 7, 12, 49, 53, 0], ["Villa Nova-MG", 3, 27, 9, 7, 11, 49, 52, 0]]]
+   outras chaves de EDS: {'sp': ['1915', '1916', '1917', '1919', '1922', '1945'], 'g': ['1920', '1933', '1955'], 'j': ['1920', '1933', '1955'], 'disputa': ['1920', '1933', '1955', '1956'], 'jogos': ['1920', '1933', '1941', '1952', '1953', '1954', '1955', '1956', '1957', '1958', '1961', '1971'], 'cob': ['1920', '1933', '1934', '1940', '1942', '1949', '1957', '1969', '1987', '2002', '2022'], 'art': ['1920', '1933', '1940', '1942', '1949', '1957', '1958', '1965', '1969', '1970', '1988', '2002'], 'mv': ['1952', '1953', '1958', '1971', '1974', '1979', '1982', '1986', '1988', '1990', '1993', '1996'], 'grupos': ['1956']}
+== bra-ms-1: pódio/ED mudou 0 | rb/ac 1
+   RB 2003 rb ['Ivinhema AC', 'Maracaju', 'Moreninhas'] ['Ivinhema AC', 'Maracaju', 'Moreninhas', 'Paranaibense']
+   posições mudaram: ['1995', '1998', '2003', '2007']
+      1995 [(10, 'Operário de Dourados'), (11, 'Paranaibense')] -> [(10, 'Paranaibense'), (11, 'Operário de Dourados')]
+      1998 [(5, 'Comercial-MS'), (6, 'Cassilandense'), (10, 'Ponta Porã'), (11, 'Marítimos')] -> [(5, 'Cassilandense'), (6, 'Comercial-MS'), (10, 'Marítimos'), (11, 'Ponta Porã')]
+      2003 [(7, 'Águia Negra'), (8, 'Pantanal'), (9, 'Moreninhas'), (10, 'União-MS'), (11, 'Paranaibense'), (14, 'Mundo Novo EC')] -> [(7, 'União-MS'), (8, 'Águia Negra'), (9, 'Mundo Novo EC'), (10, 'Pantanal'), (11, 'Moreninhas'), (14, 'Paranaibense')]
+      2007 [(5, 'Coxim'), (6, 'Corumbaense')] -> [(5, 'Corumbaense'), (6, 'Coxim')]
+   só números: []
+   outras chaves de EDS: {'mv': ['1995', '1998', '2007'], 'jogos': ['1995', '1998', '2003', '2007'], 'nota': ['2003']}
+== bra-mt-1: pódio/ED mudou 2 | rb/ac 0
+   ED (1979, None) terceiro União-MT Dom Bosco-MT
+   ED (2020, None) terceiro Dom Bosco-MT Luverdense
+   posições mudaram: ['1979', '2004', '2009', '2020']
+      1979 [(3, 'União-MT'), (4, 'Dom Bosco-MT')] -> [(3, 'Dom Bosco-MT'), (4, 'União-MT')]
+      2004 [(11, 'Barra do Garças'), (12, 'Atlético Sorriso'), (13, 'Tangará'), (14, 'Dom Bosco-MT'), (15, 'Parecis')] -> [(11, 'Atlético Sorriso'), (12, 'Barra do Garças'), (13, 'Parecis'), (14, 'Tangará'), (15, 'Dom Bosco-MT')]
+      2009 [(11, 'Sinop'), (12, 'Rondonópolis'), (13, 'Cáceres'), (15, 'Grêmio Jaciara'), (16, 'Cacerense')] -> [(11, 'Rondonópolis'), (12, 'Cáceres'), (13, 'Sinop'), (15, 'Cacerense'), (16, 'Grêmio Jaciara')]
+      2020 [(3, 'Dom Bosco-MT'), (4, 'Luverdense')] -> [(3, 'Luverdense'), (4, 'Dom Bosco-MT')]
+   só números: []
+   outras chaves de EDS: {'jogos': ['1979', '2004', '2009', '2020'], 'sp': ['2001'], 'mv': ['2004', '2009']}
+== bra-pa-1: pódio/ED mudou 6 | rb/ac 0
+   ED (1981, None) terceiro Izabelense Tuna Luso
+   ED (1998, None) terceiro Tuna Luso Bragantino-PA
+   ED (2002, None) terceiro Ananindeua Remo
+   ED (2007, None) terceiro Abaeté Ananindeua
+   ED (2008, None) terceiro Castanhal Paysandu
+   ED (2016, None) terceiro Remo São Raimundo-PA
+   posições mudaram: ['1923', '1974', '1981', '1982', '1989', '1993', '1998', '2001', '2002', '2005', '2007', '2008', '2016']
+      1923 [(4, 'Remo'), (5, 'Panther'), (6, 'Guarany-PA')] -> [(4, 'Panther'), (5, 'Guarany-PA'), (6, 'Remo')]
+      1974 [(4, 'Sport Belém'), (5, 'Sporting-PA'), (6, 'Liberato de Castro')] -> [(4, 'Sporting-PA'), (5, 'Liberato de Castro'), (6, 'Sport Belém')]
+      1981 [(3, 'Izabelense'), (4, 'Tuna Luso'), (5, 'Sport Belém'), (6, 'Pinheirense')] -> [(3, 'Tuna Luso'), (4, 'Izabelense'), (5, 'Pinheirense'), (6, 'Sport Belém')]
+      1982 [(4, 'Sport Belém'), (5, 'Tuna Luso')] -> [(4, 'Tuna Luso'), (5, 'Sport Belém')]
+      1989 [(5, 'Sport Belém'), (6, 'Izabelense'), (7, 'Pinheirense')] -> [(5, 'Izabelense'), (6, 'Pinheirense'), (7, 'Sport Belém')]
+      1993 [(9, 'Independente Tucuruí'), (10, 'Tiradentes-PA')] -> [(9, 'Tiradentes-PA'), (10, 'Independente Tucuruí')]
+      1998 [(3, 'Tuna Luso'), (4, 'Bragantino-PA'), (7, 'Santa Rosa'), (8, 'São Francisco-PA')] -> [(3, 'Bragantino-PA'), (4, 'Tuna Luso'), (7, 'São Francisco-PA'), (8, 'Santa Rosa')]
+      2001 [(4, 'Carajás'), (5, 'Águia'), (8, 'Pedreira-PA')] -> [(4, 'Pedreira-PA'), (5, 'Carajás'), (8, 'Águia')]
+      2002 [(3, 'Ananindeua'), (4, 'Remo')] -> [(3, 'Remo'), (4, 'Ananindeua')]
+      2005 [(5, 'Castanhal'), (6, 'Águia'), (7, 'Ananindeua'), (8, 'Pedreira-PA')] -> [(5, 'Águia'), (6, 'Pedreira-PA'), (7, 'Castanhal'), (8, 'Ananindeua')]
+      2007 [(3, 'Abaeté'), (4, 'Ananindeua'), (5, 'Águia'), (6, 'Paysandu'), (7, 'Bragantino-PA'), (9, 'Castanhal')] -> [(3, 'Ananindeua'), (4, 'Paysandu'), (5, 'Abaeté'), (6, 'Águia'), (7, 'Castanhal'), (9, 'Bragantino-PA')]
+      2008 [(3, 'Castanhal'), (4, 'Vila Rica'), (5, 'Paysandu'), (6, 'Ananindeua'), (9, 'Pedreira-PA'), (10, 'Tuna Luso')] -> [(3, 'Paysandu'), (4, 'Ananindeua'), (5, 'Castanhal'), (6, 'Vila Rica'), (9, 'Tuna Luso'), (10, 'Pedreira-PA')]
+      2016 [(3, 'Remo'), (4, 'Águia'), (5, 'Parauapebas'), (6, 'São Raimundo-PA'), (7, 'Paragominas'), (8, 'Cametá')] -> [(3, 'São Raimundo-PA'), (4, 'Remo'), (5, 'Paragominas'), (6, 'Águia'), (7, 'Cametá'), (8, 'Parauapebas')]
+   só números: ['2006']
+      2006 [[["Castanhal", 4, 24, 13, 7, 4, 49, 31, 0], ["Castanhal", 4, 24, 13, 7, 4, 48, 31, 0]], [["Tiradentes-PA", 13, 9, 0, 3, 6, 5, 18, 0], ["Tiradentes-PA", 13, 9, 0, 3, 6, 5, 17, 0]]]
+   outras chaves de EDS: {'mv': ['1923', '1981', '1993', '1998', '2001', '2002', '2007', '2016'], 'jogos': ['1923', '1974', '1981', '1982', '1989', '1993', '1998', '2001', '2002', '2005', '2006', '2007'], 'sp': ['1982', '2006'], 'cob': ['2003', '2006'], 'g': ['2006'], 'j': ['2006'], 'disputa': ['2006']}
+== bra-pb-1: pódio/ED mudou 2 | rb/ac 0
+   ED (2013, None) terceiro CSP Campinense
+   ED (2018, None) terceiro Serrano-PB Treze
+   posições mudaram: ['1935', '1974', '1996', '1999', '2002', '2013', '2014', '2018']
+      1935 [(4, 'Internacional (João Pessoa)'), (5, 'Pitaguares'), (6, 'Felipeia')] -> [(4, 'Felipeia'), (5, 'Internacional (João Pessoa)'), (6, 'Pitaguares')]
+      1974 [(4, 'Nacional-PB'), (5, 'Auto Esporte')] -> [(4, 'Auto Esporte'), (5, 'Nacional-PB')]
+      1996 [(6, 'Vila Branca'), (7, 'Conceição')] -> [(6, 'Conceição'), (7, 'Vila Branca')]
+      1999 [(7, 'Sociedade'), (8, 'Serrano-PB'), (9, 'Vila Branca'), (10, 'Atlético-PB')] -> [(7, 'Vila Branca'), (8, 'Atlético-PB'), (9, 'Sociedade'), (10, 'Serrano-PB')]
+      2002 [(13, 'Perilima'), (14, 'Nacional-PB')] -> [(13, 'Nacional-PB'), (14, 'Perilima')]
+      2013 [(3, 'CSP'), (4, 'Atlético-PB'), (5, 'Auto Esporte'), (6, 'Campinense'), (7, 'Nacional-PB'), (8, 'Sousa')] -> [(3, 'Campinense'), (4, 'CSP'), (5, 'Atlético-PB'), (6, 'Auto Esporte'), (7, 'Sousa'), (8, 'Nacional-PB')]
+      2014 [(6, 'Atlético-PB'), (7, 'Treze')] -> [(6, 'Treze'), (7, 'Atlético-PB')]
+      2018 [(3, 'Serrano-PB'), (4, 'Treze')] -> [(3, 'Treze'), (4, 'Serrano-PB')]
+   só números: []
+   outras chaves de EDS: {'mv': ['1935', '1996', '1999', '2002', '2013'], 'jogos': ['1935', '1974', '1996', '1997', '1999', '2002', '2013', '2014', '2018'], 'sp': ['1935', '1941', '1946', '1956', '1960', '1992', '1996'], 'grupos': ['1997', '1999'], 'disputa': ['1997', '1999']}
+== bra-pe-1: pódio/ED mudou 3 | rb/ac 0
+   ED (2015, None) terceiro Central Sport
+   ED (2019, None) terceiro Salgueiro Afogados da Ingazeira
+   ED (2024, None) terceiro Santa Cruz Retrô FC
+   posições mudaram: ['1933', '1977', '1996', '1998', '1999', '2001', '2002', '2004', '2010', '2014', '2015', '2017', '2019', '2020', '2024']
+      1933 [(8, 'Flamengo Recife'), (9, 'Encruzilhada'), (10, 'América-PE')] -> [(8, 'América-PE'), (9, 'Flamengo Recife'), (10, 'Encruzilhada')]
+      1977 [(4, 'Central'), (5, 'América-PE'), (6, 'Caruaru')] -> [(4, 'Caruaru'), (5, 'Central'), (6, 'América-PE')]
+      1996 [(4, 'Vitória-PE'), (6, 'Cabense')] -> [(4, 'Cabense'), (6, 'Vitória-PE')]
+      1998 [(4, 'Santa Cruz'), (5, 'Ferroviário Serra Talhada'), (6, 'Santo Amaro-PE'), (7, 'Central'), (8, 'Vitória-PE')] -> [(4, 'Santo Amaro-PE'), (5, 'Santa Cruz'), (6, 'Ferroviário Serra Talhada'), (7, 'Vitória-PE'), (8, 'Central')]
+      1999 [(9, 'Flamengo-PE'), (10, 'Surubim')] -> [(9, 'Surubim'), (10, 'Flamengo-PE')]
+      2001 [(9, 'Centro Limoeirense'), (10, 'Vitória das Tabocas')] -> [(9, 'Vitória das Tabocas'), (10, 'Centro Limoeirense')]
+      2002 [(4, 'Central'), (6, 'Intercontinental')] -> [(4, 'Intercontinental'), (6, 'Central')]
+      2004 [(6, 'Porto-PE'), (7, 'Santo Amaro-PE'), (8, 'Petrolina')] -> [(6, 'Santo Amaro-PE'), (7, 'Petrolina'), (8, 'Porto-PE')]
+      2010 [(4, 'Cabense'), (5, 'Central'), (6, 'Salgueiro'), (8, 'Porto-PE')] -> [(4, 'Central'), (5, 'Cabense'), (6, 'Porto-PE'), (8, 'Salgueiro')]
+      2014 [(10, 'Porto-PE'), (11, 'América-PE')] -> [(10, 'América-PE'), (11, 'Porto-PE')]
+      2015 [(3, 'Central'), (4, 'Sport'), (7, 'Vera Cruz-PE'), (8, 'Serra Talhada'), (9, 'Atlético Pernambucano'), (10, 'América-PE'), (11, 'Ypiranga-PE'), (12, 'Náutico')] -> [(3, 'Sport'), (4, 'Central'), (7, 'Atlético Pernambucano'), (8, 'América-PE'), (9, 'Vera Cruz-PE'), (10, 'Serra Talhada'), (11, 'Náutico'), (12, 'Ypiranga-PE')]
+      2017 [(8, 'América-PE'), (9, 'Afogados da Ingazeira')] -> [(8, 'Afogados da Ingazeira'), (9, 'América-PE')]
+      2019 [(3, 'Salgueiro'), (4, 'Afogados da Ingazeira')] -> [(3, 'Afogados da Ingazeira'), (4, 'Salgueiro')]
+      2020 [(5, 'Sport'), (6, 'Retrô FC'), (7, 'Central'), (8, 'Petrolina'), (9, 'Vitória das Tabocas')] -> [(5, 'Retrô FC'), (6, 'Central'), (7, 'Sport'), (8, 'Vitória das Tabocas'), (9, 'Petrolina')]
+      2024 [(3, 'Santa Cruz'), (4, 'Retrô FC')] -> [(3, 'Retrô FC'), (4, 'Santa Cruz')]
+   só números: []
+   outras chaves de EDS: {'sp': ['1917', '1920', '1924'], 'jogos': ['1933', '1977', '1996', '1998', '1999', '2001', '2002', '2004', '2010', '2014', '2015', '2017'], 'mv': ['1977', '1996', '1998', '1999', '2001', '2002', '2004', '2014', '2015', '2017', '2020'], 'grupos': ['2010', '2014', '2015', '2017', '2018', '2019', '2020'], 'disputa': ['2010', '2014', '2015', '2017', '2018', '2019', '2020']}
+== bra-pr-1: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: ['1937', '1941', '1974', '1976', '1978', '1981', '1984', '1992', '1993', '1995', '1996', '1997', '1998', '2004', '2008', '2014']
+      1937 [(8, 'Britânia'), (9, 'Palestra Itália')] -> [(8, 'Palestra Itália'), (9, 'Britânia')]
+      1941 [(5, 'Palestra Itália'), (6, 'Ferroviário-PR')] -> [(5, 'Ferroviário-PR'), (6, 'Palestra Itália')]
+      1974 [(8, 'Operário-PR'), (9, 'Umuarama')] -> [(8, 'Umuarama'), (9, 'Operário-PR')]
+      1976 [(5, 'União Bandeirante'), (6, 'Grêmio Maringá')] -> [(5, 'Grêmio Maringá'), (6, 'União Bandeirante')]
+      1978 [(10, 'Matsubara'), (11, 'Rio Branco-PR')] -> [(10, 'Rio Branco-PR'), (11, 'Matsubara')]
+      1981 [(6, 'Operário-PR'), (7, 'Colorado-PR'), (8, 'Cascavel')] -> [(6, 'Colorado-PR'), (7, 'Cascavel'), (8, 'Operário-PR')]
+      1984 [(8, 'Cascavel'), (9, 'Pato Branco')] -> [(8, 'Pato Branco'), (9, 'Cascavel')]
+      1992 [(18, 'Pato Branco'), (19, 'Foz do Iguaçu EC'), (20, 'Comercial-PR')] -> [(18, 'Foz do Iguaçu EC'), (19, 'Comercial-PR'), (20, 'Pato Branco')]
+      1993 [(13, 'Operário-PR'), (14, 'Grêmio Maringá')] -> [(13, 'Grêmio Maringá'), (14, 'Operário-PR')]
+      1995 [(9, 'Ponta Grossa'), (10, 'Francisco Beltrão'), (11, 'Foz do Iguaçu EC'), (12, 'Jandaia'), (13, 'Paranavaí'), (14, 'Cascavel'), (15, 'Grêmio Maringá'), (16, 'União Bandeirante'), (17, 'Coronel Vivida'), (19, 'Comercial-PR')] -> [(9, 'Francisco Beltrão'), (10, 'União Bandeirante'), (11, 'Ponta Grossa'), (12, 'Coronel Vivida'), (13, 'Foz do Iguaçu EC'), (14, 'Jandaia'), (15, 'Comercial-PR'), (16, 'Cascavel'), (17, 'Grêmio Maringá'), (19, 'Paranavaí')]
+      1996 [(9, 'Londrina'), (10, 'Cascavel')] -> [(9, 'Cascavel'), (10, 'Londrina')]
+      1997 [(15, 'Londrina'), (16, 'Toledo FC'), (17, 'Batel'), (18, 'Paranavaí')] -> [(15, 'Toledo FC'), (16, 'Londrina'), (17, 'Paranavaí'), (18, 'Batel')]
+      1998 [(6, 'Rio Branco-PR'), (7, 'Francisco Beltrão'), (8, 'União Bandeirante')] -> [(6, 'Francisco Beltrão'), (7, 'União Bandeirante'), (8, 'Rio Branco-PR')]
+      2004 [(13, 'Nacional-PR'), (14, 'Paraná')] -> [(13, 'Paraná'), (14, 'Nacional-PR')]
+      2008 [(5, 'Iraty'), (6, 'J.Malucelli')] -> [(5, 'J.Malucelli'), (6, 'Iraty')]
+      2014 [(9, 'Cianorte'), (10, 'Operário-PR'), (11, 'Arapongas'), (12, 'Toledo')] -> [(9, 'Operário-PR'), (10, 'Arapongas'), (11, 'Toledo'), (12, 'Cianorte')]
+   só números: ['1979']
+      1979 [[["Matsubara", 5, 42, 18, 15, 9, 56, 35, 2], ["Matsubara", 5, 42, 18, 15, 9, 56, 35, 0]]]
+   outras chaves de EDS: {'jogos': ['1937', '1941', '1965', '1974', '1976', '1978', '1981', '1984', '1992', '1993', '1995', '1996'], 'g': ['1941'], 'j': ['1941'], 'disputa': ['1941', '1965', '1981', '1996'], 'grupos': ['1965', '1981', '1996'], 'xj': ['1965', '1981'], 'mv': ['1974', '1992', '1995', '1997', '2004', '2014'], 'pun': ['1979'], 'art': ['1992']}
+== bra-rj-1: pódio/ED mudou 1 | rb/ac 1
+   ED (2012, None) terceiro Vasco Flamengo
+   RB 2018 rb None ['América-RJ', 'Bonsucesso']
+   posições mudaram: ['1924 LMDT', '1934 AMEA', '1973', '2006', '2012', '2017', '2018', '2019', '2022']
+      1924 LMDT [(11, 'River-RJ'), (12, 'Confiança-RJ'), (13, 'Campo Grande-RJ'), (14, 'Carioca FC')] -> [(11, 'Confiança-RJ'), (12, 'River-RJ'), (13, 'Carioca FC'), (14, 'Campo Grande-RJ')]
+      1934 AMEA [(5, 'Cocotá'), (6, 'Engenho de Dentro'), (7, 'Portuguesa-RJ')] -> [(5, 'Portuguesa-RJ'), (6, 'Cocotá'), (7, 'Engenho de Dentro')]
+      1973 [(6, 'Olaria'), (7, 'Bonsucesso')] -> [(6, 'Bonsucesso'), (7, 'Olaria')]
+      2006 [(4, 'Americano-RJ'), (5, 'Cabofriense')] -> [(4, 'Cabofriense'), (5, 'Americano-RJ')]
+      2012 [(3, 'Vasco'), (4, 'Flamengo')] -> [(3, 'Flamengo'), (4, 'Vasco')]
+      2017 [(14, 'Carapebus'), (15, 'Bonsucesso')] -> [(14, 'Bonsucesso'), (15, 'Carapebus')]
+      2018 [(14, 'Bonsucesso'), (15, 'América-RJ'), (16, 'Resende')] -> [(14, 'Resende'), (15, 'Bonsucesso'), (16, 'América-RJ')]
+      2019 [(14, 'América-RJ'), (15, 'Macaé')] -> [(14, 'Macaé'), (15, 'América-RJ')]
+      2022 [(8, 'Boavista-RJ'), (9, 'Audax Rio'), (10, 'Madureira'), (11, 'Bangu')] -> [(8, 'Audax Rio'), (9, 'Madureira'), (10, 'Bangu'), (11, 'Boavista-RJ')]
+   só números: ['1971']
+      1971 [[["América-RJ", 5, 20, 5, 10, 5, 19, 18, 0], ["América-RJ", 5, 19, 5, 9, 5, 19, 18, 0]], [["Bangu", 6, 20, 5, 5, 10, 23, 28, 0], ["Bangu", 6, 19, 5, 4, 10, 23, 28, 0]]]
+   outras chaves de EDS: {'mv': ['1924 LMDT', '1934 AMEA', '2017', '2018', '2022'], 'jogos': ['1924 LMDT', '1934 AMEA', '1971', '1973', '2006', '2012', '2017', '2018', '2019', '2022'], 'art': ['1924 LMDT', '1925', '1993'], 'sp': ['1924 LMDT'], 'cob': ['1925'], 'j': ['1971', '1973'], 'disputa': ['1971', '1973'], 'nota': ['2018']}
+== bra-rn-1: pódio/ED mudou 5 | rb/ac 1
+   ED (1943, None) terceiro Atlético Potiguar ABC
+   ED (1966, None) terceiro Riachuelo-RN América-RN
+   ED (1970, None) terceiro Ferroviário-RN Alecrim
+   ED (1972, None) terceiro Força e Luz-RN América-RN
+   ED (2017, None) terceiro Potiguar América-RN
+   RB 2026 rb ['Globo FC'] ['Globo FC', 'Potyguar Seridoense']
+   posições mudaram: ['1943', '1963', '1964', '1966', '1970', '1972', '1973', '1979', '1989', '1997', '1999', '2001', '2003', '2012', '2017', '2021']
+      1943 [(3, 'Atlético Potiguar'), (4, 'ABC')] -> [(3, 'ABC'), (4, 'Atlético Potiguar')]
+      1963 [(7, 'Potiguar de Parnamirim'), (8, 'Santa Cruz Esporte e Cultura')] -> [(7, 'Santa Cruz Esporte e Cultura'), (8, 'Potiguar de Parnamirim')]
+      1964 [(4, 'Atlético Potiguar'), (5, 'Globo SC'), (6, 'Potiguar de Parnamirim')] -> [(4, 'Globo SC'), (5, 'Potiguar de Parnamirim'), (6, 'Atlético Potiguar')]
+      1966 [(3, 'Riachuelo-RN'), (4, 'Atlético Potiguar'), (5, 'América-RN')] -> [(3, 'América-RN'), (4, 'Riachuelo-RN'), (5, 'Atlético Potiguar')]
+      1970 [(3, 'Ferroviário-RN'), (4, 'Riachuelo-RN'), (5, 'Alecrim')] -> [(3, 'Alecrim'), (4, 'Ferroviário-RN'), (5, 'Riachuelo-RN')]
+      1972 [(3, 'Força e Luz-RN'), (4, 'América-RN')] -> [(3, 'América-RN'), (4, 'Força e Luz-RN')]
+      1973 [(6, 'Atlético Potiguar'), (7, 'Alecrim')] -> [(6, 'Alecrim'), (7, 'Atlético Potiguar')]
+      1979 [(5, 'Força e Luz-RN'), (6, 'Alecrim')] -> [(5, 'Alecrim'), (6, 'Força e Luz-RN')]
+      1989 [(4, 'Potiguar'), (5, 'Baraúnas')] -> [(4, 'Baraúnas'), (5, 'Potiguar')]
+      1997 [(8, 'Força e Luz-RN'), (9, 'Fluminense-RN')] -> [(8, 'Fluminense-RN'), (9, 'Força e Luz-RN')]
+      1999 [(7, 'Atlético Piranhas'), (8, 'São Paulo-RN')] -> [(7, 'São Paulo-RN'), (8, 'Atlético Piranhas')]
+      2001 [(8, 'Alecrim'), (9, 'Parnamirim SC')] -> [(8, 'Parnamirim SC'), (9, 'Alecrim')]
+      2003 [(7, 'Potengi'), (8, 'Potiguar de Parnamirim'), (9, 'Alecrim'), (10, 'Potyguar Seridoense')] -> [(7, 'Potyguar Seridoense'), (8, 'Potengi'), (9, 'Potiguar de Parnamirim'), (10, 'Alecrim')]
+      2012 [(5, 'Coríntians-RN'), (6, 'ASSU')] -> [(5, 'ASSU'), (6, 'Coríntians-RN')]
+      2017 [(3, 'Potiguar'), (4, 'ASSU'), (5, 'América-RN'), (6, 'Santa Cruz de Natal'), (7, 'Baraúnas')] -> [(3, 'América-RN'), (4, 'Potiguar'), (5, 'ASSU'), (6, 'Baraúnas'), (7, 'Santa Cruz de Natal')]
+      2021 [(7, 'Palmeira do Potengi'), (8, 'ASSU')] -> [(7, 'ASSU'), (8, 'Palmeira do Potengi')]
+   só números: ['1944', '1947', '1951', '1982', '1984', '1986', '1990', '2002', '2006', '2008']
+      1944 [[["América-RN", 2, 7, 3, 0, 4, 14, 22, 0], ["América-RN", 2, 7, 2, 0, 5, 12, 22, 0]], [["Alecrim", 5, 8, 0, 2, 6, 14, 32, 2], ["Alecrim", 5, 8, 1, 2, 5, 14, 30, 0]]]
+      1947 [[["América-RN", 3, 12, 8, 2, 2, 35, 14, 0], ["América-RN", 3, 12, 8, 2, 2, 34, 14, 0]], [["Alecrim", 5, 12, 3, 3, 6, 14, 8, 0], ["Alecrim", 5, 12, 3, 3, 6, 14, 7, 0]]]
+      1951 [[["ABC", 2, 12, 7, 3, 2, 43, 13, 0], ["ABC", 2, 12, 8, 2, 2, 40, 10, 0]], [["Potiguar de Parnamirim", 7, 6, 0, 1, 5, 5, 18, 0], ["Potiguar de Parnamirim", 7, 6, 0, 0, 6, 2, 15, 0]]]
+      1982 [[["Baraúnas", 4, 21, 5, 7, 9, 19, 23, 0], ["Baraúnas", 4, 21, 5, 7, 9, 18, 23, 0]], [["Potyguar Seridoense", 6, 21, 4, 8, 9, 17, 28, 0], ["Potyguar Seridoense", 6, 21, 4, 8, 9, 17, 27, 0]]]
+      1984 [[["América-RN", 2, 41, 18, 14, 9, 51, 25, 0], ["América-RN", 2, 41, 18, 14, 9, 50, 25, 0]], [["Riachuelo-RN", 6, 27, 8, 7, 12, 19, 30, 0], ["Riachuelo-RN", 6, 27, 8, 7, 12, 19, 29, 0]]]
+      1986 [[["Alecrim", 1, 31, 18, 9, 4, 47, 18, 0], ["Alecrim", 1, 31, 18, 9, 4, 46, 18, 0]], [["ABC", 2, 33, 12, 13, 8, 28, 18, 0], ["ABC", 2, 32, 12, 12, 8, 28, 18, 0]], [["América-RN", 3, 28, 12, 7, 9, 31, 25, 0], ["América-RN", 3, 27, 12, 6, 9, 31, 25, 0]]]
+      1990 [[["ABC", 1, 20, 10, 9, 1, 28, 12, -1], ["ABC", 1, 20, 10, 9, 1, 28, 12, 0]]]
+      2002 [[["Coríntians-RN", 2, 30, 21, 5, 4, 67, 30, 3], ["Coríntians-RN", 2, 30, 20, 6, 4, 67, 31, 3]], [["São Gonçalo-RN", 3, 28, 15, 8, 5, 54, 26, 2], ["São Gonçalo-RN", 3, 28, 15, 9, 4, 55, 26, 2]]]
+      2006 [[["Baraúnas", 1, 18, 9, 8, 1, 36, 16, 0], ["Baraúnas", 1, 17, 8, 8, 1, 34, 15, 0]], [["Potiguar", 2, 18, 7, 6, 5, 34, 20, 0], ["Potiguar", 2, 17, 7, 6, 4, 33, 18, 0]], [["América-RN", 3, 16, 8, 5, 3, 18, 11, 0], ["América-RN", 3, 15, 7, 5, 3, 16, 10, 0]]]
+      2008 [[["Potyguar Seridoense", 5, 13, 7, 1, 5, 22, 18, 0], ["Potyguar Seridoense", 5, 13, 7, 1, 5, 22, 19, 0]], [["Alecrim", 6, 13, 6, 2, 5, 17, 17, 0], ["Alecrim", 6, 13, 6, 2, 5, 18, 17, 0]]]
+   outras chaves de EDS: {'g': ['1943', '1944', '1947', '1951', '1963', '1972', '1973', '1982', '1984', '1986', '2002', '2006'], 'j': ['1943', '1944', '1947', '1951', '1963', '1973', '1982', '1984', '1986', '2006'], 'artof': ['1943', '1952', '1955', '1978', '1995', '2013'], 'disputa': ['1943', '1944', '1947', '1951', '1963', '1970', '1973', '1982', '1984', '1986', '1988', '1990'], 'jogos': ['1943', '1944', '1947', '1951', '1963', '1964', '1966', '1970', '1972', '1973', '1979', '1982'], 'sp': ['1943', '1944', '1947', '1951', '1963', '1972', '1973', '1982', '1984', '1986', '1990'], 'pun': ['1944', '1990', '2021'], 'nota': ['1950'], 'mv': ['1964', '1966', '1979', '2001', '2003', '2017', '2021'], 'grupos': ['1970', '1988', '1990', '1991', '1993', '1996', '1999', '2001', '2003', '2008', '2010', '2011'], 'xj': ['1970'], 'art': ['1983', '2004'], 'cob': ['2006']}
+== bra-ro-1: pódio/ED mudou 1 | rb/ac 0
+   ED (1975, None) terceiro Ypiranga-RO Cruzeiro-RO
+   posições mudaram: ['1975', '1999', '2017']
+      1975 [(3, 'Ypiranga-RO'), (4, 'Cruzeiro-RO')] -> [(3, 'Cruzeiro-RO'), (4, 'Ypiranga-RO')]
+      1999 [(6, 'União Cacoalense'), (7, 'Guajará')] -> [(6, 'Guajará'), (7, 'União Cacoalense')]
+      2017 [(5, 'Rondoniense'), (6, 'Ariquemes')] -> [(5, 'Ariquemes'), (6, 'Rondoniense')]
+   só números: ['2005']
+      2005 [[["Ji-Paraná", 2, 15, 10, 2, 3, 42, 15, 0], ["Ji-Paraná", 2, 16, 10, 3, 3, 43, 16, 0]], [["Pimentense", 6, 10, 2, 1, 7, 8, 22, 0], ["Pimentense", 6, 12, 2, 2, 8, 9, 23, 0]], [["Cruzeiro-RO", 7, 11, 1, 1, 9, 6, 45, 0], ["Cruzeiro-RO", 7, 12, 2, 1, 9, 6, 45, 0]]]
+   outras chaves de EDS: {'jogos': ['1975', '1999', '2005', '2017'], 'mv': ['1999', '2017'], 'g': ['2005'], 'j': ['2005'], 'disputa': ['2005'], 'cob': ['2005'], 'art': ['2005'], 'sp': ['2005']}
+== bra-rr-1: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: []
+   só números: []
+   outras chaves de EDS: {}
+== bra-rs-1: pódio/ED mudou 2 | rb/ac 1
+   ED (1936, None) terceiro Novo Hamburgo FC Riograndense
+   ED (1974, None) terceiro Caxias Atlético-RS
+   RB 1997 rb ['14 de Julho', 'Esportivo-RS', 'Grêmio', 'SE São Borja'] ['14 de Julho', 'Esportivo-RS', 'Grêmio Santanense', 'SE São Borja']
+   posições mudaram: ['1928', '1936', '1972', '1974', '1975', '1976', '1977', '1979', '1986', '1987', '1991', '1993', '1995', '1996', '1997', '1998', '1999', '2002', '2003', '2005', '2006', '2012']
+      1928 [(4, 'Nacional (São Leopoldo)'), (5, 'Guarany (Rosário do Sul)')] -> [(4, 'Guarany (Rosário do Sul)'), (5, 'Nacional (São Leopoldo)')]
+      1936 [(3, 'Novo Hamburgo'), (4, 'FC Riograndense')] -> [(3, 'FC Riograndense'), (4, 'Novo Hamburgo')]
+      1972 [(4, 'Caxias'), (5, 'Novo Hamburgo'), (6, 'Gaúcho'), (7, 'Esportivo-RS'), (8, 'Cruzeiro-RS'), (9, 'Aimoré'), (10, 'Santa Cruz-RS'), (12, 'Bagé'), (14, 'Pelotas'), (15, 'Inter de Santa Maria'), (16, 'São Paulo-RS'), (17, 'Tamoio'), (18, 'Sá Viana'), (20, 'Ypiranga-RS')] -> [(4, 'Gaúcho'), (5, 'Esportivo-RS'), (6, 'Caxias'), (7, 'Novo Hamburgo'), (8, 'Bagé'), (9, 'Santa Cruz-RS'), (10, 'Cruzeiro-RS'), (12, 'Aimoré'), (14, 'Tamoio'), (15, 'Pelotas'), (16, 'Inter de Santa Maria'), (17, 'São Paulo-RS'), (18, 'Ypiranga-RS'), (20, 'Sá Viana')]
+      1974 [(3, 'Caxias'), (4, 'Atlético-RS')] -> [(3, 'Atlético-RS'), (4, 'Caxias')]
+      1975 [(12, 'São José-RS'), (13, 'AE Santo Ângelo'), (14, 'Internacional (São Borja)'), (15, 'Rio Grande'), (16, 'Cachoeira'), (17, 'Lajeado')] -> [(12, 'Cachoeira'), (13, 'São José-RS'), (14, 'AE Santo Ângelo'), (15, 'Lajeado'), (16, 'Internacional (São Borja)'), (17, 'Rio Grande')]
+      1976 [(6, 'Atlético-RS'), (7, 'Internacional (São Borja)'), (10, 'Juventude'), (11, 'Ypiranga-RS'), (12, 'Bagé'), (13, 'Gaúcho'), (14, 'Santa Cruz-RS'), (15, 'Guarany de Bagé'), (16, 'Cruzeiro-RS'), (17, 'São Luiz')] -> [(6, 'Internacional (São Borja)'), (7, 'Juventude'), (10, 'Bagé'), (11, 'Guarany de Bagé'), (12, 'Atlético-RS'), (13, 'Ypiranga-RS'), (14, 'Gaúcho'), (15, 'Santa Cruz-RS'), (16, 'São Luiz'), (17, 'Cruzeiro-RS')]
+      1977 [(7, 'Cruzeiro-RS'), (9, 'Pelotas'), (10, 'Brasil de Pelotas')] -> [(7, 'Pelotas'), (9, 'Brasil de Pelotas'), (10, 'Cruzeiro-RS')]
+      1979 [(9, 'Gaúcho'), (10, 'Inter de Santa Maria'), (11, '14 de Julho-PF'), (12, 'Pelotas'), (13, 'Farroupilha'), (14, 'SE São Borja'), (15, 'Bagé'), (17, 'Guarany de Bagé'), (18, 'Riograndense'), (20, 'Cachoeira')] -> [(9, 'Pelotas'), (10, 'SE São Borja'), (11, 'Gaúcho'), (12, 'Bagé'), (13, 'Riograndense'), (14, 'Inter de Santa Maria'), (15, 'Farroupilha'), (17, 'Cachoeira'), (18, 'Guarany de Bagé'), (20, '14 de Julho-PF')]
+      1986 [(5, 'Brasil de Pelotas'), (6, 'São Paulo-RS'), (7, 'Caxias'), (8, 'SE São Borja'), (9, 'Santa Cruz-RS'), (10, 'Pelotas'), (11, 'Inter de Santa Maria'), (12, 'Aimoré'), (13, 'Esportivo-RS')] -> [(5, 'Caxias'), (6, 'Santa Cruz-RS'), (7, 'Inter de Santa Maria'), (8, 'Brasil de Pelotas'), (9, 'São Paulo-RS'), (10, 'SE São Borja'), (11, 'Esportivo-RS'), (12, 'Pelotas'), (13, 'Aimoré')]
+      1987 [(4, 'Juventude'), (5, 'Caxias'), (8, 'Passo Fundo'), (9, 'Santa Cruz-RS'), (10, 'São Paulo-RS'), (11, 'Novo Hamburgo'), (12, 'Pelotas'), (13, 'Lajeadense')] -> [(4, 'Caxias'), (5, 'Juventude'), (8, 'Santa Cruz-RS'), (9, 'São Paulo-RS'), (10, 'Passo Fundo'), (11, 'Pelotas'), (12, 'Lajeadense'), (13, 'Novo Hamburgo')]
+      1991 [(5, 'Glória'), (6, 'Brasil de Pelotas'), (7, 'São Luiz'), (8, 'Guarani V. Aires')] -> [(5, 'Guarani V. Aires'), (6, 'Glória'), (7, 'Brasil de Pelotas'), (8, 'São Luiz')]
+      1993 [(11, 'Esportivo-RS'), (12, 'Glória')] -> [(11, 'Glória'), (12, 'Esportivo-RS')]
+      1995 [(11, 'Veranópolis'), (12, 'Pelotas'), (13, 'Grêmio Santanense'), (14, 'Caxias')] -> [(11, 'Caxias'), (12, 'Grêmio Santanense'), (13, 'Veranópolis'), (14, 'Pelotas')]
+      1996 [(26, 'Pelotas'), (27, 'Veranópolis')] -> [(26, 'Veranópolis'), (27, 'Pelotas')]
+      1997 [(7, 'Inter de Santa Maria'), (8, 'Taquariense'), (9, 'São Paulo-RS'), (11, '15 de Novembro'), (16, 'Brasil de Farroupilha'), (17, 'Glória'), (18, 'Ypiranga-RS'), (19, 'São José-RS'), (21, 'GA Guarany'), (22, 'Palmeirense')] -> [(7, 'Taquariense'), (8, '15 de Novembro'), (9, 'Inter de Santa Maria'), (11, 'São Paulo-RS'), (16, 'São José-RS'), (17, 'Ypiranga-RS'), (18, 'Glória'), (19, 'GA Guarany'), (21, 'Palmeirense'), (22, 'Brasil de Farroupilha')]
+      1998 [(5, 'São Luiz'), (6, 'Santa Cruz-RS'), (7, 'Glória'), (8, 'Grêmio'), (11, 'Lajeadense'), (12, 'Ypiranga-RS'), (13, 'Santo Ângelo'), (14, 'Inter de Santa Maria'), (15, 'Grêmio Santanense'), (17, 'Novo Hamburgo'), (18, '15 de Novembro'), (20, 'São Paulo-RS'), (21, 'Pelotas'), (22, 'Caxias'), (23, 'Guarani V. Aires')] -> [(5, 'Grêmio'), (6, 'São Luiz'), (7, 'Santa Cruz-RS'), (8, 'Glória'), (11, 'Inter de Santa Maria'), (12, 'Grêmio Santanense'), (13, 'Lajeadense'), (14, 'Ypiranga-RS'), (15, 'Santo Ângelo'), (17, '15 de Novembro'), (18, 'Novo Hamburgo'), (20, 'Pelotas'), (21, 'Caxias'), (22, 'Guarani V. Aires'), (23, 'São Paulo-RS')]
+      1999 [(9, 'Santo Ângelo'), (10, 'Guarani V. Aires'), (11, 'Inter de Santa Maria'), (12, 'São Luiz')] -> [(9, 'Inter de Santa Maria'), (10, 'Santo Ângelo'), (11, 'São Luiz'), (12, 'Guarani V. Aires')]
+      2002 [(11, 'São José-RS'), (12, 'Passo Fundo'), (13, 'São Luiz'), (14, 'Veranópolis'), (15, 'Palmeirense'), (16, 'Santa Cruz-RS')] -> [(11, 'São Luiz'), (12, 'São José-RS'), (13, 'Passo Fundo'), (14, 'Santa Cruz-RS'), (15, 'Veranópolis'), (16, 'Palmeirense')]
+      2003 [(5, 'Santa Cruz-RS'), (6, 'Glória'), (12, 'Pelotas'), (13, 'Passo Fundo'), (14, 'Veranópolis'), (15, 'Palmeirense'), (16, 'São Luiz'), (17, 'Caxias')] -> [(5, 'Glória'), (6, 'Santa Cruz-RS'), (12, 'Caxias'), (13, 'Pelotas'), (14, 'Passo Fundo'), (15, 'Veranópolis'), (16, 'Palmeirense'), (17, 'São Luiz')]
+      2005 [(4, 'Grêmio'), (5, 'Caxias'), (6, 'Juventude'), (7, 'Brasil de Pelotas')] -> [(4, 'Caxias'), (5, 'Grêmio'), (6, 'Brasil de Pelotas'), (7, 'Juventude')]
+      2006 [(5, 'Veranópolis'), (6, 'São José-RS')] -> [(5, 'São José-RS'), (6, 'Veranópolis')]
+      2012 [(9, 'Cruzeiro-RS'), (10, 'Lajeadense'), (11, 'Cerâmica'), (12, 'Canoas'), (13, 'São Luiz')] -> [(9, 'Lajeadense'), (10, 'Cerâmica'), (11, 'Canoas'), (12, 'São Luiz'), (13, 'Cruzeiro-RS')]
+   só números: ['1989']
+      1989 [[["Esportivo-RS", 5, 27, 10, 10, 7, 26, 17, 0], ["Esportivo-RS", 5, 27, 10, 10, 7, 26, 17, 1]], [["Aimoré", 9, 30, 7, 14, 9, 15, 23, 0], ["Aimoré", 9, 30, 7, 14, 9, 15, 23, 2]], [["Inter de Santa Maria", 13, 27, 6, 8, 13, 22, 33, 0], ["Inter de Santa Maria", 13, 27, 6, 8, 13, 22, 33, -5]]]
+   outras chaves de EDS: {'jogos': ['1928', '1936', '1972', '1974', '1975', '1976', '1977', '1979', '1986', '1987', '1991', '1993'], 'mv': ['1972', '1975', '1976', '1977', '1979', '1986', '1987', '1991', '1997', '1998', '2002', '2003'], 'pun': ['1989', '1996'], 'grupos': ['2000', '2001'], 'disputa': ['2000', '2001', '2003'], 'g': ['2003'], 'j': ['2003'], 'sp': ['2003']}
+== bra-sc-1: pódio/ED mudou 5 | rb/ac 2
+   ED (1995, None) terceiro Joaçaba EC Figueirense
+   ED (2007, None) terceiro Avaí Hermann Aichinger
+   ED (2013, None) terceiro Avaí Figueirense
+   ED (2016, None) terceiro Figueirense Criciúma
+   ED (2022, None) terceiro Figueirense Concórdia
+   RB 2015 rb None ['Guarani-SC', 'Marcílio Dias']
+   RB 2016 rb ['Camboriú'] ['Camboriú', 'Guarani-SC']
+   posições mudaram: ['1951', '1953', '1954', '1974', '1976', '1977', '1978', '1979', '1980', '1990', '1993', '1994', '1995', '1996', '1997', '1999', '2000', '2005', '2006', '2007', '2008', '2009', '2013', '2014', '2015', '2016', '2021', '2022', '2026']
+      1951 [(4, 'Cruzeiro-SC'), (5, 'Hercílio Luz')] -> [(4, 'Hercílio Luz'), (5, 'Cruzeiro-SC')]
+      1953 [(5, 'Cruzeiro-SC'), (6, 'Grêmio-SC'), (7, 'Hercílio Luz'), (8, 'Estivadores')] -> [(5, 'Grêmio-SC'), (6, 'Hercílio Luz'), (7, 'Estivadores'), (8, 'Cruzeiro-SC')]
+      1954 [(4, 'Carlos Renaux'), (5, 'Lages'), (6, 'Figueirense')] -> [(4, 'Lages'), (5, 'Figueirense'), (6, 'Carlos Renaux')]
+      1974 [(6, 'Marcílio Dias'), (7, 'Caxias-SC'), (8, 'Blumenau')] -> [(6, 'Caxias-SC'), (7, 'Blumenau'), (8, 'Marcílio Dias')]
+      1976 [(5, 'Marcílio Dias'), (6, 'Blumenau'), (7, 'Carlos Renaux')] -> [(5, 'Blumenau'), (6, 'Carlos Renaux'), (7, 'Marcílio Dias')]
+      1977 [(7, 'Blumenau'), (8, 'Xanxerense'), (9, 'Juventus Jaraguá'), (11, 'Internacional-SC'), (12, 'Carlos Renaux'), (13, 'Marcílio Dias'), (14, 'Figueirense'), (15, 'Palmitos')] -> [(7, 'Xanxerense'), (8, 'Juventus Jaraguá'), (9, 'Blumenau'), (11, 'Carlos Renaux'), (12, 'Marcílio Dias'), (13, 'Internacional-SC'), (14, 'Palmitos'), (15, 'Figueirense')]
+      1978 [(7, 'Figueirense'), (8, 'Blumenau'), (9, 'Caçadorense'), (10, 'Marcílio Dias'), (11, 'Operário-SC'), (12, 'Carlos Renaux'), (13, 'Juventus de Rio do Sul'), (14, 'Juventus Jaraguá')] -> [(7, 'Carlos Renaux'), (8, 'Figueirense'), (9, 'Juventus de Rio do Sul'), (10, 'Blumenau'), (11, 'Juventus Jaraguá'), (12, 'Caçadorense'), (13, 'Marcílio Dias'), (14, 'Operário-SC')]
+      1979 [(7, 'Rio do Sul'), (9, 'Internacional-SC'), (10, 'Marcílio Dias'), (12, 'Paysandu-SC'), (13, 'Avaí'), (14, 'Carlos Renaux')] -> [(7, 'Internacional-SC'), (9, 'Rio do Sul'), (10, 'Paysandu-SC'), (12, 'Marcílio Dias'), (13, 'Carlos Renaux'), (14, 'Avaí')]
+      1980 [(11, 'Caçadorense'), (12, 'Rio do Sul')] -> [(11, 'Rio do Sul'), (12, 'Caçadorense')]
+      1990 [(8, 'Brusque'), (9, 'Hercílio Luz'), (10, 'Marcílio Dias'), (11, 'Avaí')] -> [(8, 'Marcílio Dias'), (9, 'Avaí'), (10, 'Brusque'), (11, 'Hercílio Luz')]
+      1993 [(8, 'Concórdia'), (9, 'Internacional-SC'), (10, 'Brusque'), (11, 'Avaí'), (12, 'Juventus Jaraguá'), (13, 'Tubarão FC')] -> [(8, 'Internacional-SC'), (9, 'Concórdia'), (10, 'Juventus Jaraguá'), (11, 'Tubarão FC'), (12, 'Brusque'), (13, 'Avaí')]
+      1994 [(5, 'Internacional-SC'), (6, 'Tubarão FC'), (7, 'Blumenau'), (9, 'Joinville'), (11, 'Araranguá'), (12, 'Concórdia'), (13, 'Caçadorense')] -> [(5, 'Blumenau'), (6, 'Internacional-SC'), (7, 'Tubarão FC'), (9, 'Caçadorense'), (11, 'Concórdia'), (12, 'Araranguá'), (13, 'Joinville')]
+      1995 [(3, 'Joaçaba EC'), (4, 'Imbituba'), (5, 'Sombrio'), (6, 'Tupy-SC'), (7, 'Figueirense'), (9, 'Atlético Alto Vale'), (11, 'Marcílio Dias'), (12, 'Tubarão FC'), (13, 'Concórdia'), (14, 'Araranguá'), (15, 'Avaí'), (16, 'Hercílio Luz'), (18, 'Internacional-SC'), (19, 'Caçadorense'), (20, 'Juventus Jaraguá')] -> [(3, 'Figueirense'), (4, 'Joaçaba EC'), (5, 'Marcílio Dias'), (6, 'Tubarão FC'), (7, 'Concórdia'), (9, 'Araranguá'), (11, 'Avaí'), (12, 'Hercílio Luz'), (13, 'Atlético Alto Vale'), (14, 'Internacional-SC'), (15, 'Caçadorense'), (16, 'Juventus Jaraguá'), (18, 'Imbituba'), (19, 'Tupy-SC'), (20, 'Sombrio')]
+      1996 [(4, 'Figueirense'), (5, 'Criciúma'), (6, 'Jaraguá-SC'), (7, 'Avaí'), (8, 'Blumenau')] -> [(4, 'Criciúma'), (5, 'Jaraguá-SC'), (6, 'Figueirense'), (7, 'Blumenau'), (8, 'Avaí')]
+      1997 [(8, 'Criciúma'), (9, 'Marcílio Dias')] -> [(8, 'Marcílio Dias'), (9, 'Criciúma')]
+      1999 [(5, 'Tubarão FC'), (6, 'Chapecoense'), (7, 'Atlético Alto Vale'), (8, 'Fraiburgo'), (9, 'Avaí/Kindermann')] -> [(5, 'Chapecoense'), (6, 'Tubarão FC'), (7, 'Fraiburgo'), (8, 'Avaí/Kindermann'), (9, 'Atlético Alto Vale')]
+      2000 [(5, 'Fraiburgo'), (7, 'Avaí')] -> [(5, 'Avaí'), (7, 'Fraiburgo')]
+      2005 [(5, 'Guarani-SC'), (6, 'Figueirense')] -> [(5, 'Figueirense'), (6, 'Guarani-SC')]
+      2006 [(5, 'Metropolitano'), (6, 'Marcílio Dias'), (7, 'Brusque')] -> [(5, 'Brusque'), (6, 'Metropolitano'), (7, 'Marcílio Dias')]
+      2007 [(3, 'Avaí'), (4, 'Figueirense'), (5, 'Hermann Aichinger'), (6, 'Guarani-SC'), (7, 'Metropolitano'), (8, 'Brusque'), (9, 'Marcílio Dias'), (10, 'Joinville'), (11, 'Juventus Jaraguá')] -> [(3, 'Hermann Aichinger'), (4, 'Avaí'), (5, 'Figueirense'), (6, 'Juventus Jaraguá'), (7, 'Guarani-SC'), (8, 'Metropolitano'), (9, 'Brusque'), (10, 'Marcílio Dias'), (11, 'Joinville')]
+      2008 [(4, 'Atlético Tubarão'), (5, 'Metropolitano'), (6, 'Marcílio Dias'), (7, 'Joinville'), (8, 'Hermann Aichinger'), (9, 'Chapecoense'), (10, 'Juventus Jaraguá'), (11, 'Brusque'), (12, 'Guarani-SC')] -> [(4, 'Metropolitano'), (5, 'Marcílio Dias'), (6, 'Joinville'), (7, 'Hermann Aichinger'), (8, 'Chapecoense'), (9, 'Atlético Tubarão'), (10, 'Guarani-SC'), (11, 'Juventus Jaraguá'), (12, 'Brusque')]
+      2009 [(5, 'Metropolitano'), (6, 'Figueirense'), (8, 'Hermann Aichinger')] -> [(5, 'Figueirense'), (6, 'Hermann Aichinger'), (8, 'Metropolitano')]
+      2013 [(3, 'Avaí'), (4, 'Figueirense'), (5, 'Hermann Aichinger'), (6, 'Metropolitano'), (7, 'Guarani-SC'), (8, 'Joinville'), (9, 'Juventus Jaraguá')] -> [(3, 'Figueirense'), (4, 'Avaí'), (5, 'Metropolitano'), (6, 'Hermann Aichinger'), (7, 'Joinville'), (8, 'Juventus Jaraguá'), (9, 'Guarani-SC')]
+      2014 [(6, 'Brusque'), (8, 'Avaí')] -> [(6, 'Avaí'), (8, 'Brusque')]
+      2015 [(5, 'Hermann Aichinger'), (6, 'Avaí'), (7, 'Guarani-SC'), (8, 'Marcílio Dias'), (9, 'Metropolitano'), (10, 'Criciúma')] -> [(5, 'Metropolitano'), (6, 'Criciúma'), (7, 'Hermann Aichinger'), (8, 'Avaí'), (9, 'Guarani-SC'), (10, 'Marcílio Dias')]
+      2016 [(3, 'Figueirense'), (4, 'Criciúma'), (5, 'Metropolitano'), (6, 'Guarani-SC'), (7, 'Brusque'), (8, 'Internacional-SC'), (9, 'Camboriú'), (10, 'Avaí')] -> [(3, 'Criciúma'), (4, 'Figueirense'), (5, 'Brusque'), (6, 'Internacional-SC'), (7, 'Metropolitano'), (8, 'Avaí'), (9, 'Guarani-SC'), (10, 'Camboriú')]
+      2021 [(5, 'Figueirense'), (6, 'Joinville'), (7, 'Juventus Jaraguá')] -> [(5, 'Juventus Jaraguá'), (6, 'Figueirense'), (7, 'Joinville')]
+      2022 [(3, 'Figueirense'), (4, 'Concórdia'), (5, 'Chapecoense'), (6, 'Avaí'), (7, 'Hercílio Luz'), (8, 'Marcílio Dias')] -> [(3, 'Concórdia'), (4, 'Figueirense'), (5, 'Hercílio Luz'), (6, 'Chapecoense'), (7, 'Marcílio Dias'), (8, 'Avaí')]
+      2026 [(5, 'Brusque'), (6, 'Avaí'), (10, 'Concórdia'), (11, 'Joinville'), (12, 'Santa Catarina')] -> [(5, 'Avaí'), (6, 'Brusque'), (10, 'Santa Catarina'), (11, 'Concórdia'), (12, 'Joinville')]
+   só números: []
+   outras chaves de EDS: {'grupos': ['1951', '1995', '2015', '2022'], 'g': ['1951', '2000', '2008'], 'j': ['1951', '2000', '2008'], 'mv': ['1951', '1953', '1954', '1974', '1977', '1978', '1979', '1993', '1994', '1995', '1996', '1999'], 'disputa': ['1951', '1995', '2000', '2008', '2015', '2022'], 'jogos': ['1951', '1953', '1954', '1974', '1976', '1977', '1978', '1979', '1980', '1990', '1993', '1994'], 'mata': ['1951'], 'sp': ['1951', '2000', '2008'], 'cob': ['2003', '2021', '2022'], 'art': ['2003'], 'nota': ['2015']}
+== bra-sp-1: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: []
+   só números: []
+   outras chaves de EDS: {'jogos': ['2014', '2018'], 'cob': ['2014'], 'art': ['2014']}
+== bra-to-1: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: ['2003']
+      2003 [(6, 'Interporto'), (7, 'Tocantins-TO')] -> [(6, 'Tocantins-TO'), (7, 'Interporto')]
+   só números: []
+   outras chaves de EDS: {'jogos': ['2003']}
+== bra-sp-2: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: []
+   só números: []
+   outras chaves de EDS: {'jogos': ['2014'], 'art': ['2014']}
+== bra-serie-d: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: []
+   só números: []
+   outras chaves de EDS: {}
+== bra-copa-do-brasil: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: []
+   só números: []
+   outras chaves de EDS: {}
+== bra-pi-1: pódio/ED mudou 0 | rb/ac 0
+   posições mudaram: []
+   só números: []
+   outras chaves de EDS: {'nota': ['1918 LSP', '1925 LPST']}

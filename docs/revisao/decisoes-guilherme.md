@@ -262,6 +262,7 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-327 (CONCACAF, glp-1, 02/01/2027):** Recarregar pelo 430c1fe4 com a D-280 ainda aberta: o erro já está no ar igual (como as D-293 e D-314). Ids: CC20-D1 (Q2).
 - **D-328 (CONCACAF, D-259, 02/01/2027):** Aplicar a D-259 agora aos ~75 jogos já coletados em 22 ligas (um jogo só, com a data do início e a nota; os 3 duplicados da usa-1 viram um), como a Oceania fez na D-261. Ids: CC21-D1.
 - **D-329 (regra comum, rebaixado que fica por outro meio, 02/01/2027):** O rebaixado que ficou na 1ª divisão comprando a vaga, pagando a multa ou ganhando um torneio de acesso fica COM a marca e a nota (a D-319 ao pé da letra): gua-1 1972 USAC, mex-1 2018 Lobos BUAP e 2019 Veracruz, atg-1 1999/00 Bassa. Ids: CC21-D2.
+- **D-330 (painel, escudo de clube antigo que se fundiu, 02/01/2027):** o clube antigo de uma fusão fica SEM escudo (o escudo é do clube que nasceu da fusão), até achar o próprio: SO Montpellier, Alkmaar '54, Rapid JC Heerlen; o mesmo para clubes antigos e refundados. Ids: T22-N03.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4250,6 +4251,14 @@ Respondidas em 02/01 pela recomendação. Provas: revisao/RC6/brutos/decisoes_CC
 | D-327 | CONCACAF, glp-1 | recarregar pelo 430c1fe4 com a D-280 ainda aberta: o erro já está no ar igual (como as D-293 e D-314) |
 | D-328 | CONCACAF, D-259 | aplicar a D-259 agora aos ~75 jogos já coletados em 22 ligas (um jogo só, com a data do início e a nota; os 3 duplicados da usa-1 viram um), como a Oc... |
 | D-329 | regra comum, rebaixado que fica por outro meio | o rebaixado que ficou na 1ª divisão comprando a vaga, pagando a multa ou ganhando um torneio de acesso fica COM a marca e a nota (a D-319 ao pé da let... |
+
+## Decisões novas (02/01/2027, painel: escudos)
+
+Respondida em 02/01 pela recomendação.
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-330 | painel, escudo de fusão | O clube antigo de uma fusão fica sem escudo (o escudo é do clube novo), até achar o próprio |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 
