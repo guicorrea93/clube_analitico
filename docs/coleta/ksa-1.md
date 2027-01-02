@@ -292,13 +292,13 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Majed Abdullah (Al-Nassr), 14 (soma dos gols com autor (216 de 218)).
+- Artilheiro: Majed Abdullah (Al-Nassr), 14 (soma dos gols com autor (216 de 218) e Wikipédia en (Top scorers by season); outro jogador: Wikipédia ar (الدوري السعودي الممتاز 1982–83) dá ماجد عبد الله (?) 14).
 
 ### 1983/84
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Hussam Abo Dawood (Al-Ahli de Jeddah), 12 (soma dos gols com autor (215 de 221)).
+- Artilheiro: Hussam Abo Dawood (Al-Ahli de Jeddah), 14 (Wikipédia en (Top scorers by season): Hussam Abu Dawood e Wikipédia ar (الدوري السعودي الممتاز 1983–84) (D-312); soma dos gols com autor (215 de 221) dá 12).
 
 ### 1984/85
 
@@ -314,7 +314,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Mohammed Al-Suwayed (Al-Ittihad), 17 (soma dos gols com autor (307 de 309)).
+- Artilheiro: Mohammed Al-Suwayed (Al-Ittihad), 17 (soma dos gols com autor (307 de 309) e Wikipédia en (Top scorers by season): Mohammad Suwaidi).
 
 ### 1987/88
 
@@ -340,7 +340,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: nenhuma (só a tabela).
-- Artilheiro: Said Oweiran (Al-Shabab), 16 (RSSSF (sau1992, artilheiros)).
+- Artilheiro: Said Oweiran (Al-Shabab), 16 (RSSSF (sau1992, artilheiros) e Wikipédia en (Top scorers by season): Saeed Al-Owairan; outro jogador: Wikipédia ar (الدوري السعودي الممتاز 1991–92) dá سعيد العويران (?) 16).
 
 ### 1992/93
 
@@ -361,7 +361,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: nenhuma (só a tabela).
-- Artilheiro: A Da Silva (Al-Ahli de Jeddah), 12 (RSSSF (sau1996, artilheiros)).
+- Artilheiro: Ohene Kennedy (Al-Nassr), 14 (Wikipédia en (Top scorers by season) e Wikipédia ar (الدوري السعودي الممتاز 1995–96) (D-312); outro jogador: RSSSF (sau1996, artilheiros) dá A Da Silva (Al-Ahli de Jeddah) 12).
 
 ### 1996/97
 
@@ -379,7 +379,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: RSSSF.
-- Artilheiro: Obaid Al-Dossari (Al-Wehda de Meca), 20 (RSSSF (sau1999, artilheiros)).
+- Artilheiro: Obaid Al-Dossari (Al-Wehda de Meca), 20 (RSSSF (sau1999, artilheiros) e Wikipédia en (Top scorers by season): Obeid Al-Dosari; outro jogador: Wikipédia ar (الدوري السعودي الممتاز 1998–99) dá عبيد الدوسري (?) 20).
 
 ### 1999/00
 
@@ -391,7 +391,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Al-Tai: -1 ponto(s) na tabela da RSSSF (punição ou bônus).
 - ogol: 126 placares iguais, 6 diferentes.
 - Diferenças: 1999-12-02 Al-Nassr 2-1 Al-Wehda de Meca (ogol 1-2); 2000-01-13 Al-Ettifaq 1-2 Al-Riyadh (ogol 0-2); 2000-04-04 Al-Tai 1-1 Al-Hilal (ogol 0-1); 2000-03-05 Al-Hilal 2-0 Al-Najma de Unaizah (ogol 2-1); tabela, Al-Wehda de Meca: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 5, 'derrotas': 11, 'gols_pro': 31, 'gols_contra': 58, 'pontos': 23}, jogos {'jogos': 22, 'vitorias': 6, 'empates': 4, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 58, 'pontos': 22}.
-- Artilheiro: Hamza Idriss Falatah (Al-Ittihad), 33 (RSSSF (sau2000, artilheiros)).
+- Artilheiro: Hamza Idriss Falatah (Al-Ittihad), 33 (RSSSF (sau2000, artilheiros) e Wikipédia en (Top scorers by season): Hamzah Idris; outro jogador: Wikipédia ar (الدوري السعودي الممتاز 1999–00) dá حمزة إدريس (?) 33).
 
 ### 2000/01
 
@@ -400,7 +400,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Al-Hilal: -3 ponto(s) na tabela da RSSSF (punição ou bônus).
 - ogol: 129 placares iguais, 3 diferentes.
 - Diferenças: 2000-11-07 Al-Qadsiah de Khobar 0-3 Sadous (ogol 2-2).
-- Artilheiro: Paulo Da Silva (Al-Ettifaq), 13 (RSSSF (sau2001, artilheiros)).
+- Artilheiro: Paulo Da Silva (Al-Ettifaq), 13 (RSSSF (sau2001, artilheiros) e Wikipédia en (Top scorers by season): Paulo Silva; soma dos gols com autor (341 de 353) dá 12; outro jogador: soma dos gols com autor (341 de 353) dá Riyadh Al-Gelassi (Al-Shabab) 12; Wikipédia ar (الدوري السعودي الممتاز 2000–01) dá باولو دا سيلفا (?) 13).
 
 ### 2001/02
 
@@ -408,7 +408,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Jogos: ogol.
 - RSSSF: 129 placares iguais, 3 diferentes.
 - Diferenças: 2001-11-01 Al-Shoulla 2-1 Al-Ansar de Medina (RSSSF 1-1); tabela, Al-Ettifaq: RSSSF {'jogos': 21, 'vitorias': 6, 'empates': 5, 'derrotas': 10, 'gols_pro': 23, 'gols_contra': 38, 'pontos': 23}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 5, 'derrotas': 10, 'gols_pro': 25, 'gols_contra': 39, 'pontos': 26}; tabela, Al-Shabab: RSSSF {'jogos': 21, 'vitorias': 5, 'empates': 7, 'derrotas': 9, 'gols_pro': 23, 'gols_contra': 28, 'pontos': 22}, jogos {'jogos': 22, 'vitorias': 5, 'empates': 7, 'derrotas': 10, 'gols_pro': 24, 'gols_contra': 30, 'pontos': 22}. A página da RSSSF não tem o jogo adiado Al-Ettifaq 2-1 Al-Shabab (05/04/2002, no ogol) e a tabela dela conta 21 jogos para os dois clubes; com o jogo, os dois fecham com 22.
-- Artilheiro: Ricardo Sergio (Al-Ittihad), 16 (RSSSF (sau2002, artilheiros)).
+- Artilheiro: Ricardo Sergio (Al-Ittihad), 16 (RSSSF (sau2002, artilheiros) e Wikipédia en (Top scorers by season): Sérgio Ricardo; soma dos gols com autor (405 de 416) dá 16; outro jogador: Wikipédia ar (الدوري السعودي الممتاز 2001–02) dá داين فالي (?) 10).
 
 ### 2002/03
 
@@ -416,7 +416,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Jogos: RSSSF.
 - ogol: 131 placares iguais, 1 diferentes.
 - Diferenças: 2003-01-23 Al-Tai 0-0 Al-Raed (ogol 1-1); tabela, Al-Nassr: RSSSF {'jogos': 22, 'vitorias': 12, 'empates': 6, 'derrotas': 4, 'gols_pro': 49, 'gols_contra': 26, 'pontos': 42}, jogos {'jogos': 22, 'vitorias': 12, 'empates': 6, 'derrotas': 4, 'gols_pro': 49, 'gols_contra': 27, 'pontos': 42}; tabela, Al-Raed: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 4, 'derrotas': 15, 'gols_pro': 24, 'gols_contra': 55, 'pontos': 13}, jogos {'jogos': 22, 'vitorias': 3, 'empates': 4, 'derrotas': 15, 'gols_pro': 25, 'gols_contra': 55, 'pontos': 13}. A tabela da RSSSF conta o Al-Nassr 6-1 Al-Raed da página (erro de digitação: a linha de autores, o ogol e o transfermarkt dão 6-2); com o 6-2, Al-Nassr 49-27 e Al-Raed 25-55. A classificação fica com os números da RSSSF (KSA1-004).
-- Artilheiro: Carlos Tenorio (Al-Nassr), 14 (soma dos gols com autor (399 de 412)).
+- Artilheiro: Carlos Tenorio (Al-Nassr), 15 (Wikipédia en (Top scorers by season) e Wikipédia ar (الدوري السعودي الممتاز 2002–03) (D-312); soma dos gols com autor (399 de 412) dá 14).
 
 ### 2003/04
 
@@ -435,7 +435,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Jogos: RSSSF.
 - ogol: 130 placares iguais, 2 diferentes.
 - Diferenças: 2005-11-12 Al-Hazem 3-7 Al-Ittihad (ogol 2-0); 2006-03-04 Al-Qadsiah de Khobar 2-0 Abha (ogol 2-1).
-- Artilheiro: Eissa Al-Mahyani (Al-Wehda de Meca), 17 (soma dos gols com autor (387 de 406)).
+- Artilheiro: Eissa Al-Mahyani (Al-Wehda de Meca), 16 (Wikipédia en (Top scorers by season): Essa Al-Mehyani e Wikipédia ar (الدوري السعودي الممتاز 2005–06) (D-312); soma dos gols com autor (387 de 406) dá 17).
 
 ### 2006/07
 
@@ -460,7 +460,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - transfermarkt: 132 placares iguais, 0 diferentes.
 - RSSSF: 132 placares iguais, 0 diferentes.
 - Autores do transfermarkt: 132 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
-- Artilheiro: Nasser Al-Shamrani (Al-Shabab), 12 (soma dos gols com autor (364 de 364)); Hicham Aboucherouane (Al-Ittihad), 12 (soma dos gols com autor (364 de 364)).
+- Artilheiro: Nasser Al-Shamrani (Al-Shabab), 12 (soma dos gols com autor (364 de 364) e Wikipédia en (Top scorers by season)); Hicham Aboucherouane (Al-Ittihad), 12 (soma dos gols com autor (364 de 364) e Wikipédia en (Top scorers by season)).
 
 ### 2009/10
 
@@ -469,7 +469,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - transfermarkt: 132 placares iguais, 0 diferentes.
 - RSSSF: 132 placares iguais, 0 diferentes.
 - Autores do transfermarkt: 132 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
-- Artilheiro: Mohammad Al-Shalhoub (Al-Hilal), 12 (soma dos gols com autor (377 de 377)).
+- Artilheiro: Mohammad Al-Shalhoub (Al-Hilal), 12 (soma dos gols com autor (377 de 377) e Wikipédia en (Top scorers by season)).
 
 ### 2010/11
 
@@ -479,7 +479,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Al-Wehda de Meca: -3 ponto(s) na tabela da RSSSF (punição ou bônus).
 - transfermarkt: 182 placares iguais, 0 diferentes.
 - Autores do transfermarkt: 182 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
-- Artilheiro: Nasser Al-Shamrani (Al-Shabab), 17 (soma dos gols com autor (534 de 534)).
+- Artilheiro: Nasser Al-Shamrani (Al-Shabab), 17 (soma dos gols com autor (534 de 534) e Wikipédia en (Top scorers by season)).
 
 ### 2011/12
 
@@ -487,7 +487,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Jogos: ogol.
 - transfermarkt: 182 placares iguais, 0 diferentes.
 - Autores do transfermarkt: 182 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
-- Artilheiro: Nasser Al-Shamrani (Al-Shabab), 21 (soma dos gols com autor (537 de 537)); Victor Simões (Al-Ahli de Jeddah), 21 (soma dos gols com autor (537 de 537)).
+- Artilheiro: Nasser Al-Shamrani (Al-Shabab), 21 (soma dos gols com autor (537 de 537) e Wikipédia en (Top scorers by season)); Victor Simões (Al-Ahli de Jeddah), 21 (soma dos gols com autor (537 de 537) e Wikipédia en (Top scorers by season)).
 
 ### 2012/13
 
@@ -512,7 +512,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - transfermarkt: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Autores do transfermarkt: 178 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
-- Artilheiro: Omar Al-Somah (Al-Ahli de Jeddah), 22 (soma dos gols com autor (516 de 528)).
+- Artilheiro: Omar Al-Somah (Al-Ahli de Jeddah), 22 (soma dos gols com autor (516 de 528) e Wikipédia en (Top scorers by season)).
 
 ### 2015/16
 
@@ -521,7 +521,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - transfermarkt: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Autores do transfermarkt: 182 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
-- Artilheiro: Omar Al-Somah (Al-Ahli de Jeddah), 27 (soma dos gols com autor (508 de 508)).
+- Artilheiro: Omar Al-Somah (Al-Ahli de Jeddah), 27 (soma dos gols com autor (508 de 508) e Wikipédia en (Top scorers by season)).
 
 ### 2016/17
 
@@ -531,7 +531,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - transfermarkt: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Autores do transfermarkt: 181 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
-- Artilheiro: Omar Al-Somah (Al-Ahli de Jeddah), 24 (soma dos gols com autor (544 de 549)).
+- Artilheiro: Omar Al-Somah (Al-Ahli de Jeddah), 24 (soma dos gols com autor (544 de 549) e Wikipédia en (Top scorers by season)).
 
 ### 2017/18
 
@@ -540,7 +540,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - transfermarkt: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Autores do transfermarkt: 178 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
-- Artilheiro: Ronnie Fernández (Al-Fayha), 13 (soma dos gols com autor (525 de 542)).
+- Artilheiro: Ronnie Fernández (Al-Fayha), 13 (soma dos gols com autor (525 de 542) e Wikipédia en (Top scorers by season)).
 
 ### 2018/19
 
@@ -550,7 +550,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - RSSSF: 237 placares iguais, 3 diferentes.
 - Diferenças: 2018-08-30 Al-Hazem 0-0 Al-Wehda de Meca (RSSSF 1-1); 2019-01-28 Al-Wehda de Meca 1-1 Al-Hazem (RSSSF 0-0).
 - Autores do transfermarkt: 240 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
-- Artilheiro: Abderrazak Hamdallah (Al-Nassr), 34 (soma dos gols com autor (706 de 706)).
+- Artilheiro: Abderrazak Hamdallah (Al-Nassr), 34 (soma dos gols com autor (706 de 706) e Wikipédia en (Top scorers by season)).
 
 ### 2019/20
 
@@ -559,7 +559,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - transfermarkt: 240 placares iguais, 0 diferentes.
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Autores do transfermarkt: 240 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
-- Artilheiro: Abderrazak Hamdallah (Al-Nassr), 29 (soma dos gols com autor (690 de 690)).
+- Artilheiro: Abderrazak Hamdallah (Al-Nassr), 29 (soma dos gols com autor (690 de 690) e Wikipédia en (Top scorers by season)).
 
 ### 2020/21
 
@@ -568,7 +568,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - transfermarkt: 240 placares iguais, 0 diferentes.
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Autores do transfermarkt: 239 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
-- Artilheiro: Bafétimbi Gomis (Al-Hilal), 24 (soma dos gols com autor (743 de 746)).
+- Artilheiro: Bafétimbi Gomis (Al-Hilal), 24 (soma dos gols com autor (743 de 746) e Wikipédia en (Top scorers by season)).
 
 ### 2021/22
 
@@ -577,7 +577,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - transfermarkt: 240 placares iguais, 0 diferentes.
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Autores do transfermarkt: 240 jogos (os outros: a página não tem todos os autores, ou não contam o placar).
-- Artilheiro: Odion Ighalo (Al-Shabab), 24 (soma dos gols com autor (637 de 637)).
+- Artilheiro: Odion Ighalo (Al-Shabab), 24 (soma dos gols com autor (637 de 637) e Wikipédia en (Top scorers by season)).
 
 ### 2022/23
 
@@ -586,7 +586,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - ESPN: 239 placares iguais, 0 diferentes.
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Jogos sem os autores (a ESPN não fecha com o placar): Al-Nassr 2-2 Al-Hilal: ESPN 0+0 autores; Al-Wehda de Meca 0-2 Al-Fateh: ESPN 0+0 autores; Al-Batin 2-2 Al-Adalah: ESPN 2+1 autores.
-- Artilheiro: Abderrazak Hamdallah (Al-Ittihad), 21 (soma dos gols com autor (636 de 648)).
+- Artilheiro: Abderrazak Hamdallah (Al-Ittihad), 21 (soma dos gols com autor (636 de 648) e Wikipédia en (Top scorers by season)).
 
 ### 2023/24
 
@@ -594,7 +594,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Jogos: ogol.
 - ESPN: 306 placares iguais, 0 diferentes.
 - RSSSF: 306 placares iguais, 0 diferentes.
-- Artilheiro: Cristiano Ronaldo (Al-Nassr), 35 (soma dos gols com autor (909 de 909)).
+- Artilheiro: Cristiano Ronaldo (Al-Nassr), 35 (soma dos gols com autor (909 de 909) e Wikipédia en (Top scorers by season)).
 
 ### 2024/25
 
@@ -602,11 +602,11 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 - Jogos: ogol.
 - ESPN: 305 placares iguais, 0 diferentes.
 - RSSSF: 306 placares iguais, 0 diferentes.
-- Artilheiro: Cristiano Ronaldo (Al-Nassr), 25 (soma dos gols com autor (899 de 902)).
+- Artilheiro: Cristiano Ronaldo (Al-Nassr), 25 (soma dos gols com autor (899 de 902) e Wikipédia en (Top scorers by season)).
 
 ### 2025/26
 
 - Formato: pontos corridos, 18 clubes.
 - Jogos: ogol.
 - ESPN: 306 placares iguais, 0 diferentes.
-- Artilheiro: Julián Quiñones (Al-Qadsiah de Khobar), 33 (soma dos gols com autor (921 de 921)).
+- Artilheiro: Julián Quiñones (Al-Qadsiah de Khobar), 33 (soma dos gols com autor (921 de 921) e Wikipédia en (Top scorers by season)).

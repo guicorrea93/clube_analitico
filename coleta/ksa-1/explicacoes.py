@@ -282,3 +282,12 @@ GRAFIA = {
                                                        "sau03 escreve 'Baldivieso' 3 vezes e 'Balivieso' 1, no mesmo clube e "
                                                        "temporada (RC5-608)"),
 }
+# artilheiro na Wikipédia ar (infobox "الهداف" da página da temporada, data/coleta/ksa-1/wikipedia/ar_*.txt): o nome em
+# árabe -> o nome da Wikipédia en (Top scorers by season), conferidos a olho (D-312 e D-324, RC5-656, 02/01/2027). Só os
+# das temporadas em que o pacote e a en divergem; nas outras a ar não é preciso (o pacote e a en já são duas fontes).
+AR_NOMES = {
+    "حسام أبو داود": "Hussam Abu Dawood",
+    "أوهين كينيدي": "Ohene Kennedy",
+    "كارلوس تينوريو": "Carlos Tenorio",
+    "عيسى المحياني": "Essa Al-Mehyani",
+}
