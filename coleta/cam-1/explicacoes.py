@@ -83,7 +83,8 @@ TEXTO_TEMPORADA: dict = {
     "2007": "tabela única em turno e returno (8 clubes, 14 rodadas); a RSSSF tem a tabela final só com os jogos, o saldo e "
             "os pontos e parte dos jogos (\"Phnom Penh Emp. 13-0 Baksey Chamkrong\", com os autores de 14 gols: \"14-0?\"; "
             "\"Baksey Chamkrong 0-10 Army\", com 11 autores: \"0-11?\")",
-    "2008": "a RSSSF tem 75 dos 90 jogos (os outros sem placar: \"bt\", \"lt\", \"drw\"; alguns placares sem o hífen, "
+    "2008": "a RSSSF tem 75 dos 90 jogos com placar e 11 só com o resultado (\"bt\", \"lt\", \"drw\"), que entram com o "
+            "resultado e sem gols (código comum a, 02/01/2027: vit_m, vit_v, emp; alguns placares sem o hífen, "
             "\"12\" é 1-2) e a tabela final com os gols dos jogos conhecidos (\"[*i] missing goals i matches\"; o saldo "
             "real entre parênteses); o Moha Garuda desistiu e os 4 jogos que faltavam viraram derrotas por 0-3 (não estão "
             "na lista); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense "
@@ -124,6 +125,13 @@ REBAIXADO_NOTA: dict = {
                                        "2009\")"),
     ("2015", "Western Phnom Penh"): (False, "caiu no campo (D-269) e ficou na 1ª divisão em 2016 pela desistência do Build "
                                             "Bright United (RSSSF cambod2016: \"NB: Build Bright United withdrew\")"),
+    # D-319 (02/01/2027): o salvo pela ampliação da liga, abaixo da linha de corte, fica sem a marca, com a nota
+    ("2013", "Asia Euro United"): (False, "9º, abaixo da linha de corte da tabela da RSSSF (cambod2013), sem a marca de "
+                                          "rebaixado: salvo pela ampliação da liga (\"Asia Euro University escaped "
+                                          "relegation as top level was extended to 12 clubs\"; D-319)"),
+    ("2016", "Asia Euro United"): (False, "10º e último, abaixo da linha de corte da tabela da RSSSF (cambod2016), sem a "
+                                          "marca de rebaixado: salvo pela ampliação da liga (\"eventually no relegation "
+                                          "as top level was extended to 12 clubs for 2017\"; D-319)"),
 }
 # o artilheiro publicado, só onde duas fontes dão o mesmo nome e os mesmos gols (D-75; revisão de 30/12/2026, CAM1-005):
 # temporada -> ([(jogador, clube, gols)], fontes). A Wikipédia en dá o artilheiro de 2005 e de 2008 a 2025/26; a 2ª fonte:

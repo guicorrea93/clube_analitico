@@ -39,6 +39,9 @@ L = r"[^\W\d_]"   # letra (com acento: "Electricité")
 NOME = rf"(?:{L}|')[\w'.,&()/ -]*?[\w.)']"
 JOGO = re.compile(rf"^\s*({NOME})\s+(\d+)\s*-\s*(\d+)\s+({NOME})(?:\s{{2,}}|\s*\[|\s*\(|\s*$)(.*)$")
 AWD = re.compile(rf"^\s*({NOME})\s+(?:awd|w/o)\s+({NOME})\s*(\[.*)$")
+# resultado sem placar (código comum a, 02/01/2027): "X bt Y [by 2 goals]" (vitória do mandante), "X lt Y" (do
+# visitante), "X drw Y" (empate); 2008: 11 jogos da liga
+SEM_PLACAR = re.compile(rf"^\s*({NOME})\s+(bt|lt|drw)\s+({NOME})\s*(\[.*)?$")
 NOME_T = rf"(?:{L}|')(?:{L}|['.,&()/ -]|(?<=[\w -])\d)*?(?:{L}|[.)']|(?<=[\w -])\d)"   # "Bati Academy U-18"
 TABELA = re.compile(rf"^\s*(\d+|-)\.\s*({NOME_T})#?\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(-?\d+)\s*(.*)$")
 TABELA_SEM_POS = re.compile(rf"^\s{{2,}}({NOME_T})\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(-?\d+)\s*(.*)$")
@@ -205,9 +208,10 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
     """Tabelas e jogos da página. Com trecho (as linhas de uma fase; parte2.py), lê só elas, sem o corte das outras
     competições."""
     linhas = texto(tp).split("\n") if trecho is None else trecho
-    tabelas, jogos = [], []
+    tabelas, jogos, sem_placar = [], [], []
     secao, data, fora, viu_liga, bloco = "", None, False, False, ""
     entre_ = None   # (1º dia, último dia) do cabeçalho de vários dias (D-228)
+    incerto_ = None   # o dia do cabeçalho com "?" ("[Jul 16?]"), só para os jogos sem placar (D-246)
     mando_incerto = False   # "Round 2 [Mar 11,12; home/away unclear]" (2006)
     i = 0
     while i < len(linhas):
@@ -234,6 +238,12 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                             "gp": int(t.group(7)), "gc": int(t.group(8)), "pontos": int(t.group(9)),
                             "obs": t.group(10).strip(), "fora": fora, "_linha": i})
             viu_liga = viu_liga or not fora
+            continue
+        sp = SEM_PLACAR.match(linha)
+        if sp:   # resultado sem placar (código comum a): fica à parte, em "sem_placar"
+            sem_placar.append({"secao": secao, "bloco": bloco, "fora": fora, "data": data, "entre": entre_, "incerto": incerto_,
+                               "mandante": sp.group(1).strip(), "visitante": sp.group(3).strip(), "res": sp.group(2),
+                               "obs": (sp.group(4) or "").strip(" []"), "linha": s})
             continue
         a = AWD.match(linha)
         if a:
@@ -282,6 +292,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
         if FAIXA.search(s) and not JOGO.match(linha):   # o título com a data em faixa: os jogos ficam sem a data
             data = None
             entre_ = intervalo(s, tp)
+            incerto_ = None if entre_ else _data(s.replace("?", ""), tp)
             mando_incerto = "home/away unclear" in s
             cab = re.sub(r"\[[^\]]*\]", "", s).strip()
             if cab:
@@ -292,6 +303,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             mando_incerto = "home/away unclear" in s
             data = d
             entre_ = intervalo(s, tp)
+            incerto_ = None
             cab = re.sub(r"\[[^\]]*\]", "", s).strip()
             if cab and not cab.startswith("["):
                 secao = cab
@@ -301,7 +313,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                     fora = True
             continue
         if SEM_DATA.match(s) or re.match(r"^\[\w+ \?\]", s):
-            data = entre_ = None
+            data = entre_ = incerto_ = None
             continue
         if s.startswith("["):
             continue
@@ -317,7 +329,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                 fora = False
             elif FORA_DA_LIGA.search(s) and viu_liga and trecho is None:
                 fora = True
-    return {"tabelas": tabelas, "jogos": jogos, "cruzadas": []}
+    return {"tabelas": tabelas, "jogos": jogos, "cruzadas": [], "sem_placar": sem_placar}
 
 
 if __name__ == "__main__":

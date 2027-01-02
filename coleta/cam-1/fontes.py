@@ -91,6 +91,34 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
     return saida
 
 
+def rsssf_sem_placar(tp: str) -> list[dict]:
+    """Os jogos da liga com o resultado sem placar (código comum a, 02/01/2027): "X bt Y" -> vit_m, "X lt Y" -> vit_v,
+    "X drw Y" -> emp, gols vazios; a diferença de gols ("[by 2 goals]") vai para a observação. Marcados "novo": o id vai
+    para o fim da temporada (os ids de antes não mudam)."""
+    if tp not in ler_rsssf.ARQUIVO:
+        return []
+    fid = ler_rsssf.ARQUIVO[tp][:-5]
+    saida = []
+    for x in ler_rsssf.pagina(tp)["sem_placar"]:
+        if x["fora"] or MATA_MATA.match(x["secao"]) or MATA_MATA.match(x["bloco"]):
+            continue
+        m, v = _c(x["mandante"], tp), _c(x["visitante"], tp)
+        esp = {"bt": "vit_m", "lt": "vit_v", "drw": "emp"}[x["res"]]
+        venc = m if esp == "vit_m" else v if esp == "vit_v" else None
+        dif = re.search(r"(?i)by (\d+) goals?", x["obs"])
+        x = dict(x, linha=re.sub(r"\s+", " ", x["linha"]))
+        obs = [f"vitória do {venc} sem placar conhecido (RSSSF: \"{x['linha']}\"; a página diz só quem venceu"
+               + (f", por {dif.group(1)} gol(s) de diferença" if dif else "") + ")" if venc else
+               f"empate sem placar conhecido (RSSSF: \"{x['linha']}\"; a página diz só que foi empate)"]
+        data = x["data"]
+        if not data and not x.get("entre") and x.get("incerto"):   # D-246: o dia com "?" fica, com a nota
+            data = x["incerto"]
+            obs.append(f"data incerta (a página: {data[8:]}/{data[5:7]}?)")
+        saida.append(_novo(m, v, None, None, data, "RSSSF", fid, esp=esp, vencedor=venc, novo=True,
+                           entre=x.get("entre"), secao=x["secao"], bloco=x["bloco"], obs=obs))
+    return saida
+
+
 def _blocos(tp: str) -> list[list[dict]]:
     brutas = []
     for x in ler_rsssf.pagina(tp)["tabelas"]:

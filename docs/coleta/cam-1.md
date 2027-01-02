@@ -47,13 +47,16 @@ Department of Municipal Constructions, Civil Aviation, Body Guards Club, Royal D
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora
 (o jogo de novo entra); data em intervalo ("[Jul 9-12]", "Round 6 [Jul 16,17]") fica vazia, com "data entre ..." na
-observação (D-228: 33 jogos, 2005 7, 2006 14, 2008 12). Jogos: a RSSSF; o ogol em 2011 e na primeira fase de
+observação (D-228: 42 jogos, 2005 7, 2006 14, 2008 21). Jogos: a RSSSF; o ogol em 2011 e na primeira fase de
 2012 (a RSSSF só tem a tabela), e para conferir. Correções com prova em `coleta/cam-1/explicacoes.py`. Classificação: a
 tabela final da RSSSF, com o campeão em cima; nas de playoff, a final, o 3º lugar, os semifinalistas (pela posição na
 primeira fase) e depois a primeira fase, com os números da primeira fase; nas acumuladas, as tabelas finais dos grupos
 e o resto da fase regular. Pontos por vitória tirados da tabela. Rebaixado: o marcado na tabela e, com a nota da prova,
 o que a tabela não marca (2011 pela Wikipédia en e a temporada seguinte; 2019 pela nota da RSSSF); quem caiu e ficou pela
-desistência de outro fica rebaixado, com a nota (D-269; explicacoes.REBAIXADO_NOTA, 30/12/2026). Artilheiro: o
+desistência de outro fica rebaixado, com a nota (D-269; explicacoes.REBAIXADO_NOTA, 30/12/2026); o salvo pela ampliação
+da liga fica sem a marca, com a nota (D-319: 2013 e 2016). Resultado sem placar ("bt", "lt", "drw", 2008: 11 jogos):
+vit_m, vit_v ou emp, sem gols (código comum a; a tabela final de 2008 fecha com eles, menos os 4 jogos dados ao
+adversário do Moha Garuda, que a página não lista). Artilheiro: o
 publicado, só onde duas fontes dão o mesmo nome e os mesmos gols (D-75: RSSSF ou transfermarkt com a Wikipédia en; 2005,
 2009, 2014, 2024/25 e 2025/26; explicacoes.ARTILHEIRO_FONTE); a soma dos gols com autor não chega a 95% em nenhuma.
 
@@ -62,7 +65,7 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 
 **Edições sem jogos:** 19 (1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2002).
 
-**Resumo:** 2219 jogos, 682 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 2230 jogos, 682 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -89,7 +92,7 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 | 2005 | 10 | 30 | 163 | 6 | RSSSF | Khemara Keila | Phnom Penh Crown |
 | 2006 | 10 | 22 | 113 | 0 | RSSSF | Khemara Keila | Phnom Penh Crown |
 | 2007 | 8 | 24 | 146 | 81 | RSSSF | Nagaworld | Khemara Keila |
-| 2008 | 10 | 75 | 269 | 221 | RSSSF | Phnom Penh Crown | Royal Cambodian Armed Forces |
+| 2008 | 10 | 86 | 269 | 221 | RSSSF | Phnom Penh Crown | Royal Cambodian Armed Forces |
 | 2009 | 10 | 94 | 321 | 296 | RSSSF | Nagaworld | Khemara Keila |
 | 2010 | 10 | 94 | 419 | 78 | RSSSF | Phnom Penh Crown | Preah Khan Reach Svay Rieng |
 | 2011 | 10 | 90 | 360 | 0 | ogol | Phnom Penh Crown | Nagaworld |
@@ -243,9 +246,10 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 
 - Formato: pontos corridos, 10 clubes (jogos incompletos).
 - Jogos: RSSSF.
-- a RSSSF tem 75 dos 90 jogos (os outros sem placar: "bt", "lt", "drw"; alguns placares sem o hífen, "12" é 1-2) e a tabela final com os gols dos jogos conhecidos ("[*i] missing goals i matches"; o saldo real entre parênteses); o Moha Garuda desistiu e os 4 jogos que faltavam viraram derrotas por 0-3 (não estão na lista); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense Ministry, Intry Kraham Post = Post-Tel.
+- a RSSSF tem 75 dos 90 jogos com placar e 11 só com o resultado ("bt", "lt", "drw"), que entram com o resultado e sem gols (código comum a, 02/01/2027: vit_m, vit_v, emp; alguns placares sem o hífen, "12" é 1-2) e a tabela final com os gols dos jogos conhecidos ("[*i] missing goals i matches"; o saldo real entre parênteses); o Moha Garuda desistiu e os 4 jogos que faltavam viraram derrotas por 0-3 (não estão na lista); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense Ministry, Intry Kraham Post = Post-Tel.
 - a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 20 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2008 não têm): fica como na RSSSF, e o mando desses jogos não é confiável.
-- 12 jogo(s) com só o intervalo de datas na página ("[Jul 16,17]"): sem data, com a nota "data entre ..." na observação do jogo (D-228).
+- 11 jogo(s) da RSSSF sem placar ("bt", "lt", "drw": a página diz só o resultado), com o resultado e sem gols.
+- 21 jogo(s) com só o intervalo de datas na página ("[Jul 16,17]"): sem data, com a nota "data entre ..." na observação do jogo (D-228).
 
 ### 2009
 

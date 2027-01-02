@@ -204,9 +204,10 @@
 "temporada": "2008",
 "difs": [],
 "obs": [
-"a RSSSF tem 75 dos 90 jogos (os outros sem placar: \"bt\", \"lt\", \"drw\"; alguns placares sem o hífen, \"12\" é 1-2) e a tabela final com os gols dos jogos conhecidos (\"[*i] missing goals i matches\"; o saldo real entre parênteses); o Moha Garuda desistiu e os 4 jogos que faltavam viraram derrotas por 0-3 (não estão na lista); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense Ministry, Intry Kraham Post = Post-Tel",
+"a RSSSF tem 75 dos 90 jogos com placar e 11 só com o resultado (\"bt\", \"lt\", \"drw\"), que entram com o resultado e sem gols (código comum a, 02/01/2027: vit_m, vit_v, emp; alguns placares sem o hífen, \"12\" é 1-2) e a tabela final com os gols dos jogos conhecidos (\"[*i] missing goals i matches\"; o saldo real entre parênteses); o Moha Garuda desistiu e os 4 jogos que faltavam viraram derrotas por 0-3 (não estão na lista); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense Ministry, Intry Kraham Post = Post-Tel",
 "a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 20 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2008 não têm): fica como na RSSSF, e o mando desses jogos não é confiável",
-"12 jogo(s) com só o intervalo de datas na página (\"[Jul 16,17]\"): sem data, com a nota \"data entre ...\" na observação do jogo (D-228)"
+"11 jogo(s) da RSSSF sem placar (\"bt\", \"lt\", \"drw\": a página diz só o resultado), com o resultado e sem gols",
+"21 jogo(s) com só o intervalo de datas na página (\"[Jul 16,17]\"): sem data, com a nota \"data entre ...\" na observação do jogo (D-228)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",

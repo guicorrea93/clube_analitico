@@ -18,7 +18,10 @@
   final, a data do início e "suspenso em ... e completado em ..."; 2015 e 2020; a ordem e o id pela data de antes); a
   ordem da classificação (D-263) já seguia a regra (uma tabela só na primeira fase; os semifinalistas sem a disputa do 3º
   lugar pela ordem dela); D-246 e D-258: nenhum caso (o "?" das páginas fica em intervalos, já sem data pela D-228, e num
-  jogo sem placar de 2008 que não entra).
+  jogo sem placar de 2008, que entra pelo código comum a com o dia e "data incerta").
+- 2º recado de 02/01/2027: código comum a (o resultado sem placar da RSSSF, "bt"/"lt"/"drw", entra como vit_m/vit_v/emp
+  sem gols: 11 jogos de 2008, ler_rsssf.SEM_PLACAR e fontes.rsssf_sem_placar; ids novos no fim da temporada); D-319 (o
+  salvo pela ampliação da liga fica sem a marca, com a nota: 2013 e 2016 Asia Euro United; explicacoes.REBAIXADO_NOTA).
 - D-228 (25/12/2026): jogo sob cabeçalho de vários dias da RSSSF ("Round 6 [Jul 16,17]", "[Jul 25-Aug 1]") fica sem data,
   com "data entre 16 e 17/07 (a página dá só o intervalo)" na observação; com o dia pelo ogol (o mesmo par e placar,
   dentro do intervalo) quando houver. O 1º dia fica só por dentro (a ordem e os ids dos jogos não mudam). 33 jogos: 2005
@@ -75,6 +78,12 @@ def tabela(jogos: list[dict], pv: int, sem_gols_awd: bool = False) -> dict[str, 
                 x["jogos"] += 1
                 x["vitorias" if c == j["vencedor"] else "derrotas"] += 1
                 x["pontos"] += pv if c == j["vencedor"] else 0
+            continue
+        if j["gm"] is None and j.get("esp") == "emp":   # empate sem placar ("drw", código comum a): só o resultado
+            for c in (j["mandante"], j["visitante"]):
+                t[c]["jogos"] += 1
+                t[c]["empates"] += 1
+                t[c]["pontos"] += 1
             continue
         if j["gm"] is None:
             continue
@@ -492,6 +501,13 @@ def edicao(of: dict) -> dict:
             j["gols"], txt = autores(j)
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
+    # os jogos da liga com o resultado sem placar ("bt", "lt", "drw"; código comum a, 02/01/2027): vit_m, vit_v, emp,
+    # sem gols; o id vai para o fim da temporada ("novo")
+    sp = F.rsssf_sem_placar(tp) if tp not in SEM_JOGOS_RSSSF else []
+    if sp and r["fonte_jogos"] == "RSSSF":
+        liga += sp
+        r["obs"].append(f"{len(sp)} jogo(s) da RSSSF sem placar (\"bt\", \"lt\", \"drw\": a página diz só o resultado), "
+                        "com o resultado e sem gols")
     # conferência da tabela (com os jogos todos)
     n_liga = sum(1 for j in liga if j["fase"] == "Liga")
     if tab0 and pv and esperados and n_liga >= esperados:
@@ -673,8 +689,9 @@ def main() -> None:
                          "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "",
-                                                  j.get("rodada") or 0))
+        # o jogo novo (o sem placar do código comum a) vai para o fim da temporada: os ids de antes não mudam
+        jogos = sorted(r["jogos"], key=lambda j: (j.get("novo", False), ordem_fase[j["fase"]], j["grupo"],
+                                                  j.get("data_ordem") or j["data"] or "", j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -706,6 +723,8 @@ def main() -> None:
                 if not j.get("vencedor"):
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
+            if j.get("esp"):   # resultado sem placar: vit_m, vit_v ou emp (código comum a)
+                esp = j["esp"]
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": data,
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
