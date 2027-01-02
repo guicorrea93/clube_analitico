@@ -19,8 +19,12 @@
 - Regras comuns (30/12/2026), sem mudança: a ordem (D-263) já segue a regra em 2013 e 2014 (o grupo do título acima do
   do rebaixamento, cada um pela tabela final da página, D-74); 1996 fica com a soma das duas séries do 3º em diante (as
   duas séries são como um Apertura e um Clausura que todos jogam, D-32; só pela segunda série, a última que todos
-  jogaram, o 3º passaria de Balestier Khalsa a Tanjong Pagar United: pergunta ao Guilherme); D-246 e D-258: nenhum caso
+  jogaram, o 3º passaria de Balestier Khalsa a Tanjong Pagar United; respondida 02/01/2027, D-295: sem isento, a
+  campanha toda, fica o Balestier Khalsa); D-246 e D-258: nenhum caso
   na liga; D-259: nenhum caso (os "abd" da liga são de jogos jogados de novo: 2007, 2008, 2018 e 2021).
+- D-313 (02/01/2027, RC5-594): as grafias do mesmo jogador nos gols (ponto, hífen, espaço, maiúscula, acento) viram uma
+  só no mesmo clube e temporada e, entre temporadas, no mesmo clube em temporadas seguidas (grafias_jogadores; fica a
+  mais usada).
 - 2º parecer da revisão (30/12/2026; docs/revisao/sgp-1.md): os rebaixados com prova que a tabela não marca
   (explicacoes.REBAIXADOS: 1976, 1979, 1985, 1988 e o perdedor da repescagem de 1991) e o rebaixamento anulado de 1999
   (NAO_REBAIXADO); os vices de 1987, 1988 e 1990 (D-286, explicacoes.VICE) e a tabela de 1988 do GIFFA; 5 datas da
@@ -40,6 +44,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -498,6 +503,49 @@ def nome_oficial(tp: str) -> str:
     return f"{nome} {tp}"
 
 
+# D-313 (02/01/2027; RC5-594): as grafias do mesmo jogador (acento, hífen, apóstrofo, ponto, espaço,
+# maiúscula, transliteração i/y) viram uma só no mesmo clube e na mesma temporada e, entre temporadas, só no mesmo clube
+# em temporadas seguidas; a que fica: a mais usada, depois a mais longa
+_TR_GRAFIA = str.maketrans({"ý": "y", "Ý": "Y", "ı": "i", "ñ": "n", "ň": "n", "Ň": "N"})
+
+
+def _chave_grafia(nome: str) -> str:
+    s = unicodedata.normalize("NFKD", nome.translate(_TR_GRAFIA)).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[\s.\-'’`]+", "", s).replace("i", "y").replace("j", "y")
+
+
+def grafias_jogadores(res: list[dict]) -> dict[tuple, str]:
+    """Troca, nos gols de todas as edições, cada grafia pela que fica (D-313) e devolve {(temporada, clube, grafia):
+    a que fica} das trocadas (para o artilheiro da lista da página)."""
+    ordem = [r["tp"] for r in res]
+    cont: dict = defaultdict(Counter)   # (temporada, clube, chave) -> {grafia: gols}
+    for r in res:
+        for j in r["jogos"]:
+            for g in j.get("gols") or []:
+                cont[(r["tp"], g["clube"], _chave_grafia(g["jogador"]))][g["jogador"]] += 1
+    pai = {k: k for k in cont}
+
+    def raiz(k):
+        while pai[k] != k:
+            pai[k] = pai[pai[k]]
+            k = pai[k]
+        return k
+    for (tp, cl, ch) in cont:   # o mesmo clube na temporada seguinte
+        i = ordem.index(tp)
+        if i + 1 < len(ordem) and (ordem[i + 1], cl, ch) in cont:
+            pai[raiz((tp, cl, ch))] = raiz((ordem[i + 1], cl, ch))
+    grupos: dict = defaultdict(Counter)
+    for k, c in cont.items():
+        grupos[raiz(k)].update(c)
+    fica = {k: max(c, key=lambda n: (c[n], len(n), n)) for k, c in grupos.items()}
+    troca = {(k[0], k[1], n): fica[raiz(k)] for k, c in cont.items() for n in c if n != fica[raiz(k)]}
+    for r in res:
+        for j in r["jogos"]:
+            for g in j.get("gols") or []:
+                g["jogador"] = troca.get((r["tp"], g["clube"], g["jogador"]), g["jogador"])
+    return troca
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -521,6 +569,7 @@ def main() -> None:
             if (r["tp"], j["mandante"], j["visitante"], j["data"]) in NOTA_JOGO:
                 j["obs"].append(NOTA_JOGO[(r["tp"], j["mandante"], j["visitante"], j["data"])])
         E.autores(r["tp"], r["jogos"], r)
+    grafias_jogadores(res)   # D-313: uma grafia por jogador (RC5-594)
     for r in res:
         if r["of"].get("campeao_motivo"):
             r["obs"].append("campeão: " + r["of"]["campeao_motivo"])

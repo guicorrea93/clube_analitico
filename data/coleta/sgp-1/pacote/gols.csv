@@ -1463,7 +1463,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0179,Lion City Sailors,Sutee Suksomkit,29,,normal,RSSSF
 2003-0179,Lion City Sailors,Peres De Oliveira,19,,normal,RSSSF
 2003-0179,Lion City Sailors,Peres De Oliveira,76,,normal,RSSSF
-2003-0179,Lion City Sailors,J.Surachai,23,,normal,RSSSF
+2003-0179,Lion City Sailors,J. Surachai,23,,normal,RSSSF
 2003-0179,Balestier Khalsa,Kim Eun Cher,5,,normal,RSSSF
 2003-0179,Balestier Khalsa,Jang Min Suk,31,,normal,RSSSF
 2003-0179,Balestier Khalsa,Jang Min Suk,54,,normal,RSSSF
@@ -1552,7 +1552,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0005,Tampines Rovers,Mohamed Noh Rahman,63,,contra,RSSSF
 2004-0005,Tampines Rovers,Mirko Grabovac,88,,normal,RSSSF
 2004-0006,Lion City Sailors,Indra Sahdan Daud,1,,normal,RSSSF
-2004-0006,Lion City Sailors,Peres de Oliveira,20,,normal,RSSSF
+2004-0006,Lion City Sailors,Peres De Oliveira,20,,normal,RSSSF
 2004-0006,Lion City Sailors,Sutee Suksomkit,22,,normal,RSSSF
 2004-0006,Lion City Sailors,Egmar Goncalves,36,,normal,RSSSF
 2004-0006,Tanjong Pagar United,Nicodeme Boucher,56,,normal,RSSSF
@@ -1585,7 +1585,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0013,Woodlands Wellington,Masrezwan Masturi,6,,normal,RSSSF
 2004-0013,Woodlands Wellington,Park Kung-guy,47,,normal,RSSSF
 2004-0013,Woodlands Wellington,Park Kung-guy,60,,normal,RSSSF
-2004-0013,Balestier Khalsa,Park Tae-won,37,,normal,RSSSF
+2004-0013,Balestier Khalsa,Park Tae Won,37,,normal,RSSSF
 2004-0013,Balestier Khalsa,Hea Sae-gyu,88,,normal,RSSSF
 2004-0014,Young Lions,Agu Casmir,51,,normal,RSSSF
 2004-0014,Young Lions,Itimi Dickson,53,,normal,RSSSF
@@ -1602,7 +1602,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0018,Geylang International,Aleksandar Duric,9,,penalti,RSSSF
 2004-0018,Woodlands Wellington,John Wilkinson,39,,penalti,RSSSF
 2004-0018,Woodlands Wellington,Samawira Basri,71,,normal,RSSSF
-2004-0019,Balestier Khalsa,Park Tae-won,45,,normal,RSSSF
+2004-0019,Balestier Khalsa,Park Tae Won,45,,normal,RSSSF
 2004-0019,Balestier Khalsa,Haffiz Nabrawi,64,,normal,RSSSF
 2004-0019,Balestier Khalsa,Haffiz Nabrawi,79,,normal,RSSSF
 2004-0019,Sinchi,Shi Jiayi,72,,normal,RSSSF
@@ -1617,7 +1617,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0021,Woodlands Wellington,Park Kung-guy,10,,normal,RSSSF
 2004-0021,Albirex Niigata (S),Ryuji Sueoka,49,,normal,RSSSF
 2004-0021,Albirex Niigata (S),Ryuji Sueoka,87,,normal,RSSSF
-2004-0022,Balestier Khalsa,Park Tae-won,6,,normal,RSSSF
+2004-0022,Balestier Khalsa,Park Tae Won,6,,normal,RSSSF
 2004-0022,Balestier Khalsa,Lee Ho-sung,35,,normal,RSSSF
 2004-0022,Tanjong Pagar United,Gimmy Bade,25,,normal,RSSSF
 2004-0023,Sinchi,Chen Xiao,40,,normal,RSSSF
@@ -1708,7 +1708,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0047,Young Lions,Syed Mohammad Fadhil,45,,normal,RSSSF
 2004-0047,Young Lions,Mustaqim Manzur,84,,normal,RSSSF
 2004-0048,Tampines Rovers,Sead Muratovic,90,,normal,RSSSF
-2004-0049,Lion City Sailors,J.Surachai,19,,normal,RSSSF
+2004-0049,Lion City Sailors,J. Surachai,19,,normal,RSSSF
 2004-0049,Lion City Sailors,Peres De Oliveira,45,,normal,RSSSF
 2004-0049,Lion City Sailors,Aide Iskandar,54,,normal,RSSSF
 2004-0049,Lion City Sailors,S.Subramani,85,,normal,RSSSF
@@ -1776,8 +1776,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0064,Young Lions,Ridhuan Muhamad,88,,normal,RSSSF
 2004-0064,Tanjong Pagar United,Eric Kwek,39,,normal,RSSSF
 2004-0064,Tanjong Pagar United,Benoit Salviat,77,,normal,RSSSF
-2004-0065,Woodlands Wellington,Park Kung Guy,88,,normal,RSSSF
-2004-0065,Woodlands Wellington,Park Kung Guy,90,,normal,RSSSF
+2004-0065,Woodlands Wellington,Park Kung-guy,88,,normal,RSSSF
+2004-0065,Woodlands Wellington,Park Kung-guy,90,,normal,RSSSF
 2004-0065,Geylang International,Aleksandar Duric,90,,normal,RSSSF
 2004-0066,Warriors,Jonathon Angelucci,51,,normal,RSSSF
 2004-0066,Lion City Sailors,Egmar Goncalves,5,,normal,RSSSF
@@ -1854,7 +1854,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0087,Sinchi,Zhong Cheng,70,,normal,RSSSF
 2004-0087,Young Lions,Seric Vladan,25,,normal,RSSSF
 2004-0087,Young Lions,Khairul Amri,38,,normal,RSSSF
-2004-0088,Woodlands Wellington,Park Kung Guy,58,,normal,RSSSF
+2004-0088,Woodlands Wellington,Park Kung-guy,58,,normal,RSSSF
 2004-0088,Tampines Rovers,Sead Muratovic,37,,normal,RSSSF
 2004-0088,Tampines Rovers,Sead Muratovic,82,,normal,RSSSF
 2004-0088,Tampines Rovers,Ismail Fitrey,49,,normal,RSSSF
@@ -1862,7 +1862,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0089,Lion City Sailors,Fahmie Abdullah,5,,normal,RSSSF
 2004-0089,Lion City Sailors,Peres De Oliveira,60,,normal,RSSSF
 2004-0089,Lion City Sailors,Peres De Oliveira,83,,normal,RSSSF
-2004-0089,Lion City Sailors,J Surachai,80,,normal,RSSSF
+2004-0089,Lion City Sailors,J. Surachai,80,,normal,RSSSF
 2004-0089,Geylang International,Rudy Khairon,22,,normal,RSSSF
 2004-0089,Geylang International,Aleksandar Duric,50,,normal,RSSSF
 2004-0090,Tanjong Pagar United,Haris Sumri,44,,normal,RSSSF
@@ -1870,7 +1870,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0091,Sinchi,Li Benjian,55,,normal,RSSSF
 2004-0091,Lion City Sailors,Egmar Goncalves,29,,normal,RSSSF
 2004-0091,Lion City Sailors,Egmar Goncalves,90,,normal,RSSSF
-2004-0091,Lion City Sailors,J Surachai,59,,normal,RSSSF
+2004-0091,Lion City Sailors,J. Surachai,59,,normal,RSSSF
 2004-0092,Albirex Niigata (S),Ryuji Sueoka,56,,normal,RSSSF
 2004-0092,Albirex Niigata (S),Norikazu Murakami,85,,normal,RSSSF
 2004-0092,Albirex Niigata (S),Eiichiro Ozaki,9,,normal,RSSSF
@@ -1878,8 +1878,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0093,Tampines Rovers,Aliff Shafaein,71,,normal,RSSSF
 2004-0094,Woodlands Wellington,Azmi Mahamud,63,,normal,RSSSF
 2004-0095,Young Lions,Shaiful Esah,3,,normal,RSSSF
-2004-0095,Young Lions,Shi Jiayi,28,,normal,RSSSF
-2004-0095,Young Lions,Shi Jiayi,56,,normal,RSSSF
+2004-0095,Young Lions,Shi Jia Yi,28,,normal,RSSSF
+2004-0095,Young Lions,Shi Jia Yi,56,,normal,RSSSF
 2004-0095,Young Lions,Ram Shanker,68,,normal,RSSSF
 2004-0095,Young Lions,Ram Shanker,87,,normal,RSSSF
 2004-0095,Young Lions,Farizal Basri,73,,normal,RSSSF
@@ -1903,7 +1903,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0100,Lion City Sailors,Indra Sahdan Daud,77,,normal,RSSSF
 2004-0100,Tanjong Pagar United,Haris Sumri,24,,normal,RSSSF
 2004-0100,Tanjong Pagar United,Benoit Salviat,51,,normal,RSSSF
-2004-0101,Woodlands Wellington,Kim Eun Cher,60,,normal,RSSSF
+2004-0101,Woodlands Wellington,Kim Eun-cher,60,,normal,RSSSF
 2004-0101,Woodlands Wellington,Masalan Mahat,83,,normal,RSSSF
 2004-0101,Balestier Khalsa,Park Tae Won,31,,normal,RSSSF
 2004-0101,Balestier Khalsa,Park Tae Won,90,3,normal,RSSSF
@@ -1958,14 +1958,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0114,Tanjong Pagar United,Haris Sumri,74,,normal,RSSSF
 2004-0114,Tanjong Pagar United,Haris Sumri,82,,normal,RSSSF
 2004-0114,Tanjong Pagar United,Benoit Salviat,84,,normal,RSSSF
-2004-0115,Woodlands Wellington,Park Kung Guy,8,,normal,RSSSF
+2004-0115,Woodlands Wellington,Park Kung-guy,8,,normal,RSSSF
 2004-0115,Albirex Niigata (S),Ryuji Sueoka,73,,normal,RSSSF
 2004-0115,Albirex Niigata (S),Kenji Arai,89,,normal,RSSSF
 2004-0116,Tanjong Pagar United,Haris Sumri,16,,normal,RSSSF
 2004-0116,Tanjong Pagar United,Benoit Salviat,20,,normal,RSSSF
 2004-0116,Tanjong Pagar United,Ballamodou Conde,82,,normal,RSSSF
 2004-0116,Woodlands Wellington,Ratna Suffian,17,,contra,RSSSF
-2004-0116,Woodlands Wellington,Kim Eun Cher,85,,normal,RSSSF
+2004-0116,Woodlands Wellington,Kim Eun-cher,85,,normal,RSSSF
 2004-0116,Woodlands Wellington,Masrezwan Masturi,87,,normal,RSSSF
 2004-0117,Tampines Rovers,Ismail Fitrey,53,,normal,RSSSF
 2004-0117,Tampines Rovers,Fauzie Amin,88,,normal,RSSSF
@@ -1998,11 +1998,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0125,Sinchi,Zhou Yi,50,,normal,RSSSF
 2004-0125,Sinchi,Li Benjian,64,,normal,RSSSF
 2004-0126,Woodlands Wellington,John Wilkinson,61,,normal,RSSSF
-2004-0126,Woodlands Wellington,Park Kung Guy,71,,normal,RSSSF
+2004-0126,Woodlands Wellington,Park Kung-guy,71,,normal,RSSSF
 2004-0126,Woodlands Wellington,Goh Tat Chuan,84,,normal,RSSSF
 2004-0126,Woodlands Wellington,Goh Tat Chuan,90,,normal,RSSSF
 2004-0127,Warriors,Dalis Supait,23,,normal,RSSSF
-2004-0127,Warriors,V Selvaraj,56,,normal,RSSSF
+2004-0127,Warriors,V.Selvaraj,56,,normal,RSSSF
 2004-0127,Warriors,Keita Boubacar,83,,normal,RSSSF
 2004-0128,Tampines Rovers,Noh Alam Shah,45,,normal,RSSSF
 2004-0128,Tampines Rovers,Noh Alam Shah,67,,normal,RSSSF
@@ -2322,7 +2322,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0090,Woodlands Wellington,Jonathon Angelucci,67,,normal,RSSSF
 2005-0091,Albirex Niigata (S),Hiroyuki Yamamoto,45,,normal,RSSSF
 2005-0091,Albirex Niigata (S),Norikazu Murakami,85,,normal,RSSSF
-2005-0092,Lion City Sailors,J.Surachai,4,,normal,RSSSF
+2005-0092,Lion City Sailors,J. Surachai,4,,normal,RSSSF
 2005-0092,Lion City Sailors,Indra Sahdan Daud,28,,normal,RSSSF
 2005-0092,Lion City Sailors,Aide Iskandar Sahak,45,,normal,RSSSF
 2005-0092,Geylang International,Fazrul Nawaz,31,,normal,RSSSF
@@ -2458,7 +2458,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0124,Young Lions,Shahril Ishak,13,,normal,RSSSF
 2005-0124,Young Lions,Shahril Ishak,82,,normal,RSSSF
 2005-0124,Young Lions,Itimi Dickson,90,,normal,RSSSF
-2005-0124,Paya Lebar Punggol,S Senthilan,56,,normal,RSSSF
+2005-0124,Paya Lebar Punggol,S.Senthilan,56,,normal,RSSSF
 2005-0125,Lion City Sailors,Egmar Goncalves,26,,normal,RSSSF
 2005-0125,Lion City Sailors,Egmar Goncalves,32,,normal,RSSSF
 2005-0125,Lion City Sailors,Egmar Goncalves,70,,normal,RSSSF
@@ -2778,7 +2778,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0079,Woodlands Wellington,Laakkad Abdelhadi,12,,normal,RSSSF
 2006-0079,Woodlands Wellington,Essa Basile,77,,normal,RSSSF
 2006-0080,Lion City Sailors,Kyung-jun Jeon,7,,normal,transfermarkt
-2006-0080,Lion City Sailors,Egmar Gonçalves,21,,normal,transfermarkt
+2006-0080,Lion City Sailors,Egmar Goncalves,21,,normal,transfermarkt
 2006-0080,Young Lions,Khairul Amri,26,,normal,transfermarkt
 2006-0080,Young Lions,Li Qiu,49,,normal,transfermarkt
 2006-0080,Lion City Sailors,Mohamed Coker Junior,76,,normal,transfermarkt
@@ -2926,10 +2926,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0125,Gombak United,O. J. Obatola,90,,normal,transfermarkt
 2006-0126,Woodlands Wellington,Agu Casmir,25,,normal,transfermarkt
 2006-0126,Woodlands Wellington,Lucian Dronca,61,,normal,transfermarkt
-2006-0127,Lion City Sailors,Egmar Gonçalves,7,,normal,transfermarkt
-2006-0127,Lion City Sailors,Egmar Gonçalves,27,,normal,transfermarkt
+2006-0127,Lion City Sailors,Egmar Goncalves,7,,normal,transfermarkt
+2006-0127,Lion City Sailors,Egmar Goncalves,27,,normal,transfermarkt
 2006-0127,Geylang International,Boyko Kamenov,36,,normal,transfermarkt
-2006-0127,Lion City Sailors,Egmar Gonçalves,75,,normal,transfermarkt
+2006-0127,Lion City Sailors,Egmar Goncalves,75,,normal,transfermarkt
 2006-0128,Woodlands Wellington,Tae-won Park,32,,normal,transfermarkt
 2006-0128,Warriors,Ashrin Shariff,90,5,penalti,transfermarkt
 2006-0129,Tampines Rovers,Mirko Grabovac,21,,normal,transfermarkt
@@ -3004,14 +3004,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0146,Hougang United,Steve McDonald,90,,normal,transfermarkt
 2006-0147,Woodlands Wellington,Abdelhadi Laakkad,37,,normal,transfermarkt
 2006-0147,Lion City Sailors,Fadzuhasny Juraimi,63,,normal,transfermarkt
-2006-0147,Lion City Sailors,Egmar Gonçalves,90,,normal,transfermarkt
+2006-0147,Lion City Sailors,Egmar Goncalves,90,,normal,transfermarkt
 2006-0148,Warriors,John Wilkinson,67,,normal,transfermarkt
 2006-0148,Tampines Rovers,Ahmad Latiff,90,,normal,transfermarkt
 2006-0149,Gombak United,Alfred Emuejeraye,36,,normal,transfermarkt
 2006-0149,Gombak United,Precious Emuejeraye,60,,normal,transfermarkt
 2006-0150,Geylang International,Fathi Yunus,6,,normal,transfermarkt
 2006-0150,Geylang International,Hafiz Rahim,39,,normal,transfermarkt
-2006-0151,Lion City Sailors,Egmar Gonçalves,37,,normal,transfermarkt
+2006-0151,Lion City Sailors,Egmar Goncalves,37,,normal,transfermarkt
 2006-0151,Balestier Khalsa,Akihiro Nakamura,40,,normal,transfermarkt
 2006-0151,Lion City Sailors,Kamarulariffin Karim,45,,contra,transfermarkt
 2006-0152,Warriors,Aleksandar Duric,5,,normal,transfermarkt
@@ -3057,7 +3057,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0005,Warriors,Therdsak Chaiman,32,,normal,RSSSF
 2007-0006,Woodlands Wellington,Laakkad Abdelhadi,12,,normal,RSSSF
 2007-0006,Woodlands Wellington,Park Tae-won,18,,normal,RSSSF
-2007-0006,Tampines Rovers,Peres de Oliveira,82,,normal,RSSSF
+2007-0006,Tampines Rovers,Peres De Oliveira,82,,normal,RSSSF
 2007-0007,Super Reds,Choi Sang-joon,16,,normal,RSSSF
 2007-0007,Gombak United,Fazli Jaffar,77,,normal,RSSSF
 2007-0007,Gombak United,Kingsley Njoku,87,,normal,RSSSF
@@ -3077,7 +3077,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0011,Liaoning Guangyuan,Zhang Haifeng,68,,normal,RSSSF
 2007-0011,Lion City Sailors,Indra Sahdan Daud,16,,normal,RSSSF
 2007-0011,Lion City Sailors,Goh Swee Swee,90,,normal,RSSSF
-2007-0012,Tampines Rovers,Peres de Oliveira,44,,normal,RSSSF
+2007-0012,Tampines Rovers,Peres De Oliveira,44,,normal,RSSSF
 2007-0013,Super Reds,Choi Sang-joon,28,,normal,RSSSF
 2007-0014,Lion City Sailors,Kengne Ludovick,13,,normal,RSSSF
 2007-0014,Lion City Sailors,Kengne Ludovick,53,,normal,RSSSF
@@ -3116,7 +3116,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0025,Balestier Khalsa,Ryuji Sueoka,24,,normal,RSSSF
 2007-0025,Tampines Rovers,Noh Alam Shah,15,,normal,RSSSF
 2007-0025,Tampines Rovers,Noh Alam Shah,90,,normal,RSSSF
-2007-0025,Tampines Rovers,Peres de Oliveira,39,,normal,RSSSF
+2007-0025,Tampines Rovers,Peres De Oliveira,39,,normal,RSSSF
 2007-0026,Warriors,Aleksandar Duric,26,,normal,RSSSF
 2007-0026,Warriors,Aleksandar Duric,28,,normal,RSSSF
 2007-0026,Warriors,Aleksandar Duric,63,,normal,RSSSF
@@ -3279,7 +3279,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0075,Hougang United,Farhan Farook,76,,normal,RSSSF
 2007-0075,Geylang International,Razali Johari,20,,normal,RSSSF
 2007-0076,Young Lions,Fazrul Nawaz,72,,normal,RSSSF
-2007-0076,Tampines Rovers,Peres de Oliveira,24,,normal,RSSSF
+2007-0076,Tampines Rovers,Peres De Oliveira,24,,normal,RSSSF
 2007-0076,Tampines Rovers,Yusiskandar Yusop,44,,contra,RSSSF
 2007-0077,Albirex Niigata (S),Hideaki Iwahana,70,,normal,RSSSF
 2007-0077,Albirex Niigata (S),Eiichiro Ozaki,80,,normal,RSSSF
@@ -3294,7 +3294,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0078,Geylang International,Razali Johari,57,,normal,RSSSF
 2007-0078,Geylang International,Rangsan Vivatchaichok,84,,normal,RSSSF
 2007-0079,Tampines Rovers,Mirko Grabovac,38,,normal,RSSSF
-2007-0079,Tampines Rovers,Peres de Oliveira,55,,normal,RSSSF
+2007-0079,Tampines Rovers,Peres De Oliveira,55,,normal,RSSSF
 2007-0079,Tampines Rovers,Aliff Shafaein,74,,normal,RSSSF
 2007-0079,Liaoning Guangyuan,Peng Zhiyi,83,,normal,RSSSF
 2007-0080,Woodlands Wellington,Park Tae-won,8,,normal,RSSSF
@@ -3351,7 +3351,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0016,Super Reds,Moon Soon-ho,31,,normal,RSSSF
 2008-0017,Geylang International,Mazreswan Masturi,89,,normal,RSSSF
 2008-0017,Albirex Niigata (S),Ryota Doi,23,,normal,RSSSF
-2008-0018,Lion City Sailors,Peres De Oliveira,54,,normal,RSSSF
+2008-0018,Lion City Sailors,Peres de Oliveira,54,,normal,RSSSF
 2008-0018,Lion City Sailors,Ridwan Jamil,83,,contra,RSSSF
 2008-0018,Lion City Sailors,Kengne Ludovick,90,2,normal,RSSSF
 2008-0018,Gombak United,Gabriel Obatola,19,,normal,RSSSF
@@ -3833,7 +3833,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0183,Warriors,Kenji Arai,54,,normal,RSSSF
 2008-0184,Gombak United,Kingsley Njoku,8,,normal,RSSSF
 2008-0184,Gombak United,Kingsley Njoku,50,,normal,RSSSF
-2008-0184,Woodlands Wellington,Park Tae-Won,60,,normal,RSSSF
+2008-0184,Woodlands Wellington,Park Tae-won,60,,normal,RSSSF
 2008-0185,Geylang International,Rivaldo Costa,20,,normal,RSSSF
 2008-0185,Geylang International,Rivaldo Costa,63,,penalti,RSSSF
 2008-0185,Geylang International,Rivaldo Costa,70,,normal,RSSSF
@@ -3965,7 +3965,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0033,Hougang United,Indra Sahdan Daud,37,,normal,RSSSF
 2009-0033,Hougang United,Indra Sahdan Daud,65,,normal,RSSSF
 2009-0033,Balestier Khalsa,Seth Galloway,10,,normal,RSSSF
-2009-0033,Balestier Khalsa,K. Vikraman,63,,normal,RSSSF
+2009-0033,Balestier Khalsa,K Vikraman,63,,normal,RSSSF
 2009-0034,Albirex Niigata (S),Kenji Adachihara,8,,normal,RSSSF
 2009-0034,Albirex Niigata (S),Tetsuya Kishida,31,,normal,RSSSF
 2009-0034,Young Lions,Obadin Aikhena,90,,normal,RSSSF
@@ -3987,7 +3987,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0040,Geylang International,Lloyd Butler,67,,normal,RSSSF
 2009-0041,Young Lions,Irwan Shah,33,,normal,RSSSF
 2009-0041,Young Lions,Yang Mu,64,,normal,RSSSF
-2009-0042,Lion City Sailors,Peres De Oliveira,45,,normal,RSSSF
+2009-0042,Lion City Sailors,Peres de Oliveira,45,,normal,RSSSF
 2009-0042,Lion City Sailors,Kengne Ludovick,59,,normal,RSSSF
 2009-0042,Lion City Sailors,Norikazu Murakami,73,,normal,RSSSF
 2009-0044,Geylang International,Lloyd Butler,12,,normal,RSSSF
@@ -4285,7 +4285,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0146,Super Reds,Su-jong Seo,90,,normal,transfermarkt
 2009-0147,Young Lions,Mu Yang,64,,normal,transfermarkt
 2009-0147,Young Lions,Khairul Nizam,90,3,normal,transfermarkt
-2009-0148,Lion City Sailors,Naruphol Ar-romsawa,57,,normal,transfermarkt
+2009-0148,Lion City Sailors,Naruphol Ar-Romsawa,57,,normal,transfermarkt
 2009-0149,Warriors,John Wilkinson,19,,normal,transfermarkt
 2009-0149,Super Reds,Jo-yoon Chang,34,,normal,transfermarkt
 2009-0149,Super Reds,Jo-yoon Chang,38,,normal,transfermarkt
