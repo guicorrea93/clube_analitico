@@ -68,9 +68,11 @@ Perozi Kabul. As 8 franquias da APL (2012) não têm ligação com os clubes de 
 na observação; prorrogação e pênaltis do mata-mata da APL ("[aet, 7-8 pen]"). Jogos: a RSSSF (com a data; a 2024/25 de
 dezembro a janeiro; o dia com "?" fica, com "data incerta (a página: 25/03?)", D-246). Todos os jogos da APL e da ACL de 2025 e 2026 em Cabul (o mandante é só a designação; a RSSSF e o
 ogol trocam o mando de alguns jogos). Classificação: a tabela final da RSSSF (2007 e ACL); na APL, o mata-mata e depois
-os eliminados na fase de grupos pelos pontos dela, saldo e gols pró (D-263), com os números da fase de grupos; em 1984 o pódio; nas outras da liga de Cabul e em 2021 o campeão (e
-o vice). Pontos por vitória: 3. Artilheiro: o do quadro do artigo da temporada na Wikipédia, nos anos com o número de
-gols (2012 a 2015, 2020, 2024/25 e 2025).
+os eliminados na fase de grupos pelos pontos dela, saldo e gols pró (D-263), com os números da fase de grupos (sem
+disputa do 3º, os semifinalistas pela campanha toda, D-295); em 1984 o pódio; nas outras da liga de Cabul e em 2021 o
+campeão (e o vice), com os rebaixados de 2021 sem posição. Pontos por vitória: 3. Artilheiro: só com duas fontes que se
+conferem (D-75): nenhum (ver `explicacoes.SEM_ARTILHEIRO`). As grafias do mesmo autor no mesmo clube e temporada ficam
+juntas (`explicacoes.NOME_JOGADOR`).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com os jogos inteiros: os grupos
 da APL e a ACL de 2022 a 2026); a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, das

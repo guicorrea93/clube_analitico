@@ -15,11 +15,14 @@
   Khadim, excluído depois da 9ª rodada). O ogol confere de 2012 a 2020 e 2022; as caixas de jogo da Wikipédia conferem
   os placares e dão os autores dos gols quando têm todos (2012, 2014, 2015, 2020 e 2024).
 - Classificação: a tabela final da RSSSF (2007 e a ACL); na APL, o mata-mata (campeão e vice pela final, 3º e 4º pela
-  disputa do 3º lugar ou, sem ela, pela fase de grupos) e depois os eliminados na fase de grupos (os 3ºs e os 4ºs,
+  disputa do 3º lugar ou, sem ela, pela campanha toda, a fase de grupos e a semifinal: D-295, 02/01/2027) e depois os eliminados na fase de grupos (os 3ºs e os 4ºs,
   juntos, pelos pontos, saldo e gols pró da fase; D-263, 30/12/2026: antes os 3ºs e depois os 4ºs), com os números da
   fase de grupos.
 - Regras comuns (30/12/2026): D-246 (o dia com "?" da RSSSF fica, com "data incerta (a página: 25/03?)"; 2021). Sem
   caso de D-228, D-258 e D-259 no trecho da liga.
+- Recado da revisão de 02/01/2027: os rebaixados de 2021 sem posição (explicacoes.REBAIXADO_FORA, AFG1-001); as grafias
+  do mesmo autor no mesmo clube e temporada juntas (explicacoes.NOME_JOGADOR); os semifinalistas sem disputa do 3º pela
+  campanha toda (D-295; a ordem de 2018 a 2020 não muda).
 
 Uso: python coleta/afg-1/importar.py [temporada ...]   (ex.: 2013 2024/25)
 """
@@ -40,7 +43,8 @@ import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_afg import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, REBAIXADO, SEM_ARTILHEIRO, TABELA_RSSSF  # noqa: E402
+from explicacoes import (ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, NOME_JOGADOR, REBAIXADO, REBAIXADO_FORA,  # noqa: E402
+                         SEM_ARTILHEIRO, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -431,10 +435,25 @@ def edicao_apl(of: dict) -> dict:
     if terc:
         ordem += [(venc(terc), "3º lugar (venceu a disputa do 3º lugar)"), (perd(terc), "4º lugar (perdeu a disputa do 3º lugar)")]
     else:
-        semif = sorted((linha[c] for c in semis - {venc(final), perd(final)}), key=chave)
-        ordem += [(x["clube"], "semifinalista (sem disputa do 3º lugar: a ordem pela fase de grupos)") for x in semif]
-        r["obs"].append("sem disputa do 3º lugar: os semifinalistas eliminados ficam em 3º e 4º pela campanha na fase de "
-                        "grupos (pontos, saldo, gols pró)")
+        # D-295 (02/01/2027): sem isento, a campanha toda (a fase de grupos e a semifinal; a decisão nos pênaltis conta
+        # como empate), por jogo se o número de jogos difere; a ordem da fase de grupos só desempata
+        def campanha(c):
+            x = linha[c]
+            n, pts, gp, gc = x["jogos"], x["pontos"], x["gp"], x["gc"]
+            for j in jogos:
+                if j["fase"] == "Semifinais" and c in (j["mandante"], j["visitante"]) and j["gm"] is not None:
+                    a, b = (j["gm"], j["gv"]) if c == j["mandante"] else (j["gv"], j["gm"])
+                    n, gp, gc = n + 1, gp + a, gc + b
+                    pts += 3 if a > b else 1 if a == b else 0
+            return n, pts, gp, gc
+        elim = sorted(semis - {venc(final), perd(final)}, key=lambda c: chave(linha[c]))
+        cs = {c: campanha(c) for c in elim}
+        pj = len({v[0] for v in cs.values()}) > 1
+        semif = [linha[c] for c in sorted(elim, key=lambda c: tuple(-v / (cs[c][0] if pj else 1) for v in
+                                                                       (cs[c][1], cs[c][2] - cs[c][3], cs[c][2])))]
+        ordem += [(x["clube"], "semifinalista (sem disputa do 3º lugar: a ordem pela campanha toda, D-295)") for x in semif]
+        r["obs"].append("sem disputa do 3º lugar: os semifinalistas eliminados ficam em 3º e 4º pela campanha toda (a fase "
+                        "de grupos e a semifinal; D-295: pontos, saldo, gols pró)")
     # os eliminados na fase de grupos (D-263, 30/12/2026; antes: os 3ºs e depois os 4ºs, a opção C recusada): pelos pontos
     # da fase de grupos, crus (os dois grupos têm 4 clubes; D-247 só para grupos de tamanhos diferentes), saldo e gols pró
     fora = [(x, pos_g) for _, t in grupos for pos_g, x in enumerate(t, 1) if pos_g >= 3]
@@ -444,7 +463,7 @@ def edicao_apl(of: dict) -> dict:
     for k, (c, nota) in enumerate(ordem, 1):
         r["clf"].append(_linha(linha[c], k, "campeao" if k == 1 else "vice" if k == 2 else "",
                                "RSSSF (a ordem pelo mata-mata e pela fase alcançada; os números da fase de grupos)", nota))
-    r["obs"].append("classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), "
+    r["obs"].append("classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela campanha toda), "
                     "depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os "
                     "números são os da fase de grupos")
     for g, t in grupos:
@@ -484,6 +503,8 @@ def edicao_acl(of: dict) -> dict:
         r["n"] = N_CLUBES[tp]
         r["clf"] = [_linha({"clube": of["campeao"], "pontos": None}, 1, "campeao", "RSSSF (\"Champions: Sorkh Poshan\")"),
                     _linha({"clube": of["vice"], "pontos": None}, 2, "vice", "Wikipédia (lista de campeões e vices)")]
+        r["clf"] += [_linha({"clube": c, "pontos": None}, None, "rebaixado",   # código comum (e): sem posição
+                            "RSSSF (rebaixado fora da classificação parcial)", nota) for c, nota in REBAIXADO_FORA[tp]]
         r["formato"] = "pontos corridos, 12 clubes (só o campeão, o vice e 5 jogos)"
         return r
     tabs = F.rsssf_tabelas(tp)
@@ -591,6 +612,7 @@ def main() -> None:
             fa_l.append({"temporada": tp, "ordem": o, "fase": f, "tipo": tipo, "num_grupos": ng, "formato_serie": serie,
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
+        juntados: set = set()
         jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "9999",
                                                   j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
@@ -611,8 +633,14 @@ def main() -> None:
             usados |= {j["mandante"], j["visitante"]}
             gols_ed += j["gm"] + j["gv"]
             for g in j["gols"]:
-                go_l.append(dict(g, partida_id=pid))
+                nome = NOME_JOGADOR.get((tp, g["clube"], g["jogador"]))   # código comum (d): a grafia única
+                if nome:
+                    juntados.add(f"{g['jogador']} = {nome} ({g['clube']})")
+                go_l.append(dict(g, partida_id=pid, jogador=nome or g["jogador"]))
                 autores_ed += 1
+        if juntados:
+            ed_l[-1]["observacao"] += ("; " if ed_l[-1]["observacao"] else "") + \
+                "grafias do mesmo autor juntadas (mesmo clube e temporada): " + "; ".join(sorted(juntados))
         for c in r["clf"]:
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])

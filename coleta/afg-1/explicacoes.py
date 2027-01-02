@@ -9,7 +9,8 @@
 - ARTILHEIRO: o artilheiro publicado, só onde duas fontes se conferem (D-75); SEM_ARTILHEIRO: os anos com o artilheiro
   de uma fonte só (o quadro do artigo da temporada na Wikipédia), com o motivo.
 - REBAIXADO: a marca de rebaixado que muda em relação à coluna da tabela da RSSSF (só com prova): (temporada, clube) ->
-  (rebaixado?, nota).
+  (rebaixado?, nota); REBAIXADO_FORA: os rebaixados da edição sem a tabela (sem posição e sem números).
+- NOME_JOGADOR: grafias do mesmo autor no mesmo clube e na mesma temporada: (temporada, clube, grafia) -> a grafia única.
 """
 from __future__ import annotations
 
@@ -61,6 +62,20 @@ SEM_ARTILHEIRO: dict = {
     "2020": _W.format(a="2020 Afghan Premier League", q="Javid Mirzad e Mostafa Rezaei, 3 cada"),
     "2024/25": _W.format(a="2024–25 Afghanistan Champions League", q="Farhad Alizada, Sorkh Poshan, 18"),
     "2025": _W.format(a="2025 Afghanistan Champions League", q="Farhad Alizada, Abu Muslim, 9"),
+}
+# código comum (e) (AFG1-001, 02/01/2027): os rebaixados de 2021, sem a tabela
+REBAIXADO_FORA: dict = {
+    "2021": [(c, "posição desconhecida; rebaixado: RSSSF (afgh2021: \"Relegated: Jabal Siraj (Parwan), Jawanan "
+                 "(Laghman)\")") for c in ("Jabal Siraj", "Jawanan de Laghman")],
+}
+# código comum (d), 02/01/2027: grafias do mesmo autor no mesmo clube e temporada (letra a mais ou trocada nas caixas da
+# Wikipédia). Ficam separados (na dúvida): os nomes curtos sem prova (Riza Rizayee / Rizayee, Barakzai / Hashmatullah
+# Barakzai, Muhammadi / Samiullah Muhammadi, M.Sohrab Afghan / Sohrab Afghan, Ahmad Nabi Moqadas / Nabi Moqadas) e
+# Khalid / Khalil Ahmad Ahmadi (dois nomes diferentes)
+NOME_JOGADOR: dict = {
+    ("2015", "De Spin Ghar Bazan", "Faqeer Husain Himati"): "Faqeer Hussain Himati",
+    ("2024", "Adalat", "Abdul Ali Wahedi"): "Abdul Ali Wahidi",
+    ("2024", "Mawj Sahel", "Esmat Hadfmand"): "Esmat Hadafmand",
 }
 REBAIXADO: dict = {
     ("2024/25", "Adalat"): (True, "rebaixado: a RSSSF (afgh2025) dá \"Relegated\" na 2ª tabela final da página (a 1ª, do "
