@@ -103,7 +103,7 @@ BANDEIRA = {"BRA": "br", "ARG": "ar", "URU": "uy", "CHI": "cl", "COL": "co", "PA
             "GLP": "gp", "GRN": "gd", "GUF": "gf", "LCA": "lc", "MSR": "ms", "MTQ": "mq", "SKN": "kn", "SXM": "sx", "TCA": "tc", "VGB": "vg",
             "VIN": "vc", "VIR": "vi", "MTN": "mr", "CGO": "cg", "ZAM": "zm", "GUI": "gn", "BOT": "bw", "DOM": "do", "GUY": "gy", "PUR": "pr",
             "NCA": "ni", "LBY": "ly", "TGA": "to", "ASA": "as", "TUV": "tv", "KIR": "ki", "THA": "th", "MAS": "my", "CHN": "cn",
-            "SGP": "sg", "OMA": "om", "JOR": "jo", "BHR": "bh", "TKM": "tm"}
+            "SGP": "sg", "OMA": "om", "JOR": "jo", "BHR": "bh", "TKM": "tm", "VIE": "vn", "CAM": "kh", "IRQ": "iq", "KUW": "kw"}
 CONTINENTE = {"CONMEBOL": "América do Sul", "UEFA": "Europa", "CONCACAF": "América do Norte e Central", "CAF": "África",
               "AFC": "Ásia", "OFC": "Oceania"}
 GRUPO = {"liga": "Ligas", "copa": "Copas", "estadual": "Estaduais"}
@@ -155,7 +155,8 @@ LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "ar
              "arg-trofeo-campeones",
              "ven-2", "uru-3",   # América do Sul (revisão de 30/12, 3º recado, pelo 95cd0159e)
              "ven-3",   # (revisão de 30/12, 10º recado, pelo d7c683376)
-             "sgp-1", "oma-1", "jor-1", "bhr-1", "tkm-1"}   # Ásia (revisão de 02/01/2027, 14º recado)
+             "sgp-1", "oma-1", "jor-1", "bhr-1", "tkm-1",   # Ásia (revisão de 02/01/2027, 14º recado)
+             "irq-1", "vie-1", "kuw-1", "cam-1", "chn-1"}   # Ásia (revisão de 02/01/2027, 15º recado)
 
 
 def competicoes_dos_pacotes() -> None:

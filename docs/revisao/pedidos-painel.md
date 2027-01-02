@@ -1522,3 +1522,41 @@ chi-2, chi-3, chi-copa, per-1, per-3, uru-3, ven-2, ven-3 e ven-copa. Todas "-> 
 
 **Teste:** testar_telas com 738 telas, 0 erro (todas as abas das 13 que mudaram e das 5 novas, e duas telas de cada uma
 das outras 198).
+
+## Agente 1 (02/01/2027): 5 novas da Ásia e 9 recargas (15º recado da revisão)
+
+Cada liga pelo commit do pacote, todos iguais ao do main, menos a aus-1: carregada pelo 2e90693bb, não pelo 1e0f2837c
+do main. Todas "-> OK".
+
+**SUBIRAM:** irq-1 8f7115acd, vie-1 e705f364c, kuw-1 98d61c848, cam-1 d0c890a47 e chn-1 41d747dda.
+- **221 competições no site** (216 + 5).
+- Nível 1, com país e bandeira: vn e kh do flagcdn, no acervo; iq, kw e cn já estavam. Cada uma é a única liga do seu
+  país no site.
+- **Cadastros novos, contados pelo banco: 345** (ids 12693 a 13037): CHN 133, IRQ 80, VIE 60, CAM 53 e KUW 19.
+  - Nenhum repete um cadastro que já existia: comparado pelo nome normalizado, no país.
+  - Só a China tinha cadastros antes: os 4 times-satélite chineses da liga de Singapura (Beijing Guoan Talent e
+    outros). São outros clubes, diferentes do Beijing Guoan e dos outros da chn-1.
+  - As 5 ligas só têm clubes do próprio país.
+- chn-1:
+  - rebaixados de 1963 (14), 1977 (24) e 1984 (3);
+  - Wuhan Optics Valley em 1973 e Tianjin Jinmen Tiger em 1977;
+  - 4 edições sem campeão (1966, 1976, 1983 e 2003), como as outras (D-31).
+- Clubes com escudo: chn-1 47/130, irq-1 31/79, vie-1 30/60, cam-1 28/53 e kuw-1 15/19.
+
+**Recarregadas:** qat-1 8b67f159c, ksa-1 7130102d8, uae-1 9f1d55125, irn-1 25eecb3d8, tha-1 df4383a96, mas-1
+54add6fab, uzb-1 04285b903, kor-1 579d7606b e aus-1 2e90693bb.
+- **3º que mudaram no ar** (os da lista):
+  - ksa-1: 1981/82 Al-Hilal, 1994/95 Al-Riyadh, 1997/98 Al-Ahli de Jeddah, 2002/03 Al-Qadsiah de Khobar e 2003/04 Al-Ahli
+    de Jeddah;
+  - irn-1: 1989/90 Malavan e 1992/93 Tractor.
+  - Nenhum campeão, vice ou rebaixado mudou.
+- **Além disso:**
+  - posições: irn-1 1970/71, 1971/72 e 1994/95 (além de 1989/90 e 1992/93); uae-1 1996/97, pela tabela da 2ª fase;
+  - edições com jogos mudados: ksa-1 5, irn-1 2, mas-1 2, qat-1 1 e tha-1 1;
+  - artilheiros em irn-1, ksa-1, mas-1, qat-1, uae-1 e uzb-1.
+- aus-1 e kor-1 saíram iguais no painel. A jpn-1 não foi recarregada.
+
+**Fora:** idn-1 (RC5-596), as 26 novas da Ásia, todo o Brasil, ncl-2 e a Europa nova.
+
+**Teste:** testar_telas com 646 telas, 0 erro (todas as abas das 7 que mudaram e das 5 novas, e duas telas de cada uma
+das outras 209).
