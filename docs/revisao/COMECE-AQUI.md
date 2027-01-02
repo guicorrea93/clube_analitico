@@ -97,8 +97,8 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 
 ## 4. Números do `achados.csv` (30/12/2026)
 
-- 4030 achados: 457 abertos (33 altos, 150 médios, 274 baixos), 2978 corrigidos, 588 `nao-e-erro`, 7 `sem-prova` (D-266).
-- Abertos por quem corrige: coleta-europa 141, coleta-asia 123, banco-painel 77, coleta-brasil 70, coleta-africa 20, coleta-sulamerica 19, coleta-concacaf 6, inventario 1.
+- 4030 achados: 456 abertos (33 altos, 150 médios, 273 baixos), 2979 corrigidos, 588 `nao-e-erro`, 7 `sem-prova` (D-266).
+- Abertos por quem corrige: coleta-europa 141, coleta-asia 123, banco-painel 77, coleta-brasil 70, coleta-africa 20, coleta-sulamerica 18, coleta-concacaf 6, inventario 1.
 - "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
 Números de 03/12 (4ª rodada):

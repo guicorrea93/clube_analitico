@@ -927,3 +927,11 @@ Abertos por dono: coleta-europa 141, coleta-asia 122, banco-painel 74, coleta-br
 
 `achados.csv` em 02/01 (10): 4030 achados: 457 abertos (33 altos, 150 médios, 274 baixos), 2978 corrigidos, 588 `nao-e-erro`, 7 `sem-prova`.
 Abertos por dono: coleta-europa 141, coleta-asia 123, banco-painel 77, coleta-brasil 70, coleta-africa 20, coleta-sulamerica 19, coleta-concacaf 6, inventario 1.
+
+## 58. América do Sul: conferência do 2564bd5c (RC5-624), 02/01/2027
+
+- RC5-624 corrigido (chi-1 1967-0162 pelo estádio, com a revista Estadio como 3ª fonte). A América do Sul fica com 18 abertos, nenhum
+  alto, todos com motivo aceito. O recado 20º ao agente 1 passa a recarregar a chi-1 pelo 2564bd5c (as 3 linhas).
+
+`achados.csv` em 02/01 (11): 4030 achados: 456 abertos (33 altos, 150 médios, 273 baixos), 2979 corrigidos, 588 `nao-e-erro`, 7 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 123, banco-painel 77, coleta-brasil 70, coleta-africa 20, coleta-sulamerica 18, coleta-concacaf 6, inventario 1.

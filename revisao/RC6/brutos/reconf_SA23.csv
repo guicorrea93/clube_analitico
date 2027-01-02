@@ -1,0 +1,2 @@
+id,situacao_nova,nota
+RC5-624,corrigido,"2564bd5c (coleta América do Sul): 1967-0162 Deportes Temuco 2-4 Unión Española, mesmo id, no Estadio Municipal de Temuco, com nota; 3ª fonte: revista Estadio nº 1264 (01/09/1967, memoriachilena MC0068713.pdf p. 465, ""Estadio Municipal de Temuco ... U. ESPAÑOLA (4) ... GREEN CROSS TEMUCO (2)""), texto guardado em data/coleta/chi-1/estadio/MC0068713_p465.txt; só essa linha do partidas.csv da chi-1 mudou contra o 5916145f. Conferido pela revisão."
