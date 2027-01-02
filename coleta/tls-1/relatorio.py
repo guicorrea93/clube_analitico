@@ -68,7 +68,8 @@ direto em 2025 e 2026 (as notas da RSSSF). Rebaixado: quem a tabela final da RSS
 temporada seguinte; em 2026 só o AS Marca e o Aitana (a Wikipédia en e a fr não rebaixam o Coração e o Assalam, que a
 RSSSF dá; a 2027 decide). Pontos por vitória: 3. Artilheiro: só onde duas fontes se conferem (D-75): o da tabela "Top
 scorers" do artigo da Primeira Divisão na Wikipédia com a RSSSF (2018), a Wikipédia de (2017) ou a soma dos autores da
-RSSSF (2021); 2016, 2019, 2023, 2025 e 2026 ficam sem (só a Wikipédia en).
+RSSSF (2021), e em 2026 a Wikipédia com a Rafa FM (23/07/2026; TLS1-002); 2016, 2019, 2023 e 2025 ficam sem (só a
+Wikipédia en).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha nas 8 edições); a tabela da RSSSF contra a da
 Wikipédia; os placares da RSSSF contra os do ogol (todos iguais) e contra a matriz da Wikipédia.
