@@ -24,6 +24,8 @@
   (fontes._setembro_depois_do_verao); o jogo dado sem placar de 2003/04 (explicacoes.AWD_SEM_PLACAR); o mando de 2 jogos de
   2008/09 pelo ogol e pelo Soccerway (trocar_mando); as grafias do mesmo jogador (juntar_grafias); os excluídos de
   1980/81 sem posição; notas de 1980/81, 2002/03, 2017/18 e dos artilheiros (ARTILHEIRO_NOTA).
+- Reconferência de 02/01/2027: o artilheiro de uma fonte só sai da lista (D-75; ARTILHEIRO_FORA: 2000/01, KUW1-011); a
+  ordem dos eliminados pela campanha toda (D-295; parte2.py, RC5-597).
 
 Uso: python coleta/kuw-1/importar.py [temporada ...]   (ex.: 1983/84 2010/11)
 """
@@ -544,11 +546,14 @@ def edicao(of: dict) -> dict:
 
 # a 2ª fonte do artilheiro (D-75; KUW1-011): a Wikipédia ar (الدوري_الكويتي, "قائمة هدافي كل موسم")
 ARTILHEIRO_NOTA = {
-    ("2000/01", "Bashar Abdullah"): "confere com a Wikipédia ar (10 gols)",
-    ("2000/01", "Faraj Laheeb"): "só a RSSSF (a soma e a lista \"Topscorers\" da mesma página); a Wikipédia ar dá só o Bashar "
-                                    "Abdullah",
+    ("2000/01", "Bashar Abdullah"): "confere com a Wikipédia ar (10 gols); a RSSSF dá também Faraj Laheeb (Al-Kuwait), 10 "
+                                    "(fica fora: uma fonte só, D-75)",
     ("2001/02", "Malek John"): "confere com a Wikipédia ar (10 gols)",
 }
+# o artilheiro de uma fonte só, que sai da lista (D-75; KUW1-011, reconferência de 02/01/2027): 2000/01, o Faraj Laheeb
+# (Al-Kuwait, 10), que só a RSSSF dá (a soma dos gols e a lista "Topscorers" são da mesma página; a Wikipédia ar dá só o
+# Bashar Abdullah)
+ARTILHEIRO_FORA = {("2000/01", "Faraj Laheeb")}
 
 
 def juntar_grafias(r: dict) -> None:
@@ -938,7 +943,7 @@ def main() -> None:
             if por:
                 topo = max(sum(c.values()) for c in por.values())
                 for p_, c in por.items():
-                    if sum(c.values()) == topo:
+                    if sum(c.values()) == topo and (tp, p_) not in ARTILHEIRO_FORA:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
                                      "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"
                                               + (f"; {ARTILHEIRO_NOTA[(tp, p_)]}" if (tp, p_) in ARTILHEIRO_NOTA else "")})

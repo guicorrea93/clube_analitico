@@ -260,7 +260,7 @@
 "pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a 1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte)",
 "Primeira fase Grupo A: só a tabela (a RSSSF não tem os 42 jogos)",
 "Primeira fase Grupo B: só a tabela (a RSSSF não tem os 42 jogos)",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pela campanha toda (todos os jogos da edição, sem os pontos de bônus da primeira fase e com os mata-matas que todos jogaram; por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (a ordem da tabela só desempata; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -283,7 +283,7 @@
 "pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a 1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte)",
 "Primeira fase Grupo 1: só a tabela (a RSSSF não tem os 12 jogos)",
 "Primeira fase Grupo 2: só a tabela (a RSSSF não tem os 12 jogos)",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pela campanha toda (todos os jogos da edição, sem os pontos de bônus da primeira fase e com os mata-matas que todos jogaram; por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (a ordem da tabela só desempata; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -306,7 +306,7 @@
 "Kazma: +3 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Al-Qadsia de Kuwait City: +2 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Khaitan: +1 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
-"classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pela campanha toda (todos os jogos da edição, sem os pontos de bônus da primeira fase e com os mata-matas que todos jogaram; por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (a ordem da tabela só desempata; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -317,7 +317,7 @@
 "difs": [],
 "obs": [
 "Primeira fase: só a tabela (a RSSSF não tem os 156 jogos)",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pela campanha toda (todos os jogos da edição, sem os pontos de bônus da primeira fase e com os mata-matas que todos jogaram; por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (a ordem da tabela só desempata; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -340,14 +340,14 @@
 "Al-Qadsia de Kuwait City: +3 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Al-Tadamon de Farwaniya: +2 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Al-Salmiya: +3 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
-"Al-Arabi de Kuwait City: +2 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Al-Yarmouk de Mishref: +1 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
+"Al-Arabi de Kuwait City: +2 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Al-Sahel de Abu Halifa: +2 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Al-Nasr de Jleeb Al-Shuyoukh: +1 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Kazma: +3 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Al-Jahra: +1 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Al-Fahaheel: -1 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, os eliminados nas quartas, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, os eliminados nas quartas, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pela campanha toda (todos os jogos da edição, sem os pontos de bônus da primeira fase e com os mata-matas que todos jogaram; por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (a ordem da tabela só desempata; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)",
 "67 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228)"
 ],
 "conf": {},
@@ -360,7 +360,7 @@
 "obs": [
 "os 6 primeiros da primeira fase jogaram o título (\"Premier League\") e os 8 últimos, duas vagas na 1ª divisão de 2000/01 (\"First Division\", numerada de 7 a 14 na RSSSF): a classificação junta os dois grupos",
 "a 14ª rodada do grupo do rebaixamento (\"First Division\") repete a 7ª na RSSSF: os mesmos quatro jogos, com o mesmo mando e o mesmo placar (o returno teria o mando trocado); a tabela final da RSSSF fecha com eles, então ficam como na página, com esta nota",
-"classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pela campanha toda (todos os jogos da edição, sem os pontos de bônus da primeira fase e com os mata-matas que todos jogaram; por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (a ordem da tabela só desempata; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)",
 "80 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228)",
 "4 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"): fica o dia, com a nota (D-246)",
 "16 gol(s) com a grafia do jogador unificada no clube (a RSSSF e o goalzz escrevem o mesmo jogador de vários jeitos)"
@@ -409,7 +409,7 @@
 "difs": [],
 "obs": [
 "a volta da semifinal do 5º ao 8º lugar (Al-Shabab x Al-Tadamon) foi abandonada com 2-1 e dada ao Al-Shabab; fica sem placar, com a vitória do Al-Shabab (D-59): o 3-0 é só o que a RSSSF presume (\"presumably by 3-0\")",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, 5º a 8º pelas disputas do 5º e do 7º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, 5º a 8º pelas disputas do 5º e do 7º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pela campanha toda (todos os jogos da edição, sem os pontos de bônus da primeira fase e com os mata-matas que todos jogaram; por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (a ordem da tabela só desempata; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)",
 "autores dos gols de 5 jogo(s) pelo goalzz (calendário arquivado; a RSSSF não os tem)",
 "10 gol(s) com a grafia do jogador unificada no clube (a RSSSF e o goalzz escrevem o mesmo jogador de vários jeitos)"
 ],
@@ -427,7 +427,7 @@
 "Kazma: +2 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Al-Nasr de Jleeb Al-Shuyoukh: +1 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
 "Al-Sahel de Abu Halifa: +3 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição)",
-"classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pela campanha toda (todos os jogos da edição, sem os pontos de bônus da primeira fase e com os mata-matas que todos jogaram; por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (a ordem da tabela só desempata; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)",
 "14 gol(s) com a grafia do jogador unificada no clube (a RSSSF e o goalzz escrevem o mesmo jogador de vários jeitos)"
 ],
 "conf": {
@@ -729,7 +729,7 @@
 "difs": [],
 "obs": [
 "fase de classificação em turno único (15 clubes); os 10 primeiros jogaram a \"Premier League\" (tabela nova, sem os pontos da primeira fase) e os 5 últimos a \"First League\", que é a 2ª divisão de 2021/22 e fica de fora (os 11º a 15º saem da fase de classificação)",
-"classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pela campanha toda (todos os jogos da edição, sem os pontos de bônus da primeira fase e com os mata-matas que todos jogaram; por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (a ordem da tabela só desempata; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "ogol": [
