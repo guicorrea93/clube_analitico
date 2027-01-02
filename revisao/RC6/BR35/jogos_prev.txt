@@ -1,0 +1,115 @@
+
+######## bra-ac-1 (518a58421): 1764 -> 1764
+  TOTAL {}
+
+######## bra-al-1 (518a58421): 3928 -> 3928
+  TOTAL {}
+
+######## bra-am-1 (518a58421): 3755 -> 3755
+  TOTAL {'observacao': 71, 'observacao 2022': 71, 'gols_texto': 2, 'gols_texto 2022': 2}
+
+######## bra-ap-1 (518a58421): 1377 -> 1377
+  TOTAL {}
+
+######## bra-ba-1 (518a58421): 8638 -> 8638
+  TOTAL {}
+
+######## bra-ce-1 (518a58421): 8604 -> 8604
+  TOTAL {}
+
+######## bra-copa-do-brasil (518a58421): 4165 -> 4165
+  TOTAL {'gols_texto': 2, 'gols_texto 2023': 2}
+
+######## bra-df-1 (518a58421): 4103 -> 4103
+  TOTAL {}
+
+######## bra-es-1 (518a58421): 5527 -> 5527
+  TOTAL {}
+
+######## bra-go-1 (518a58421): 8759 -> 8759
+  TOTAL {'gols_texto': 2, 'gols_texto 1982': 1, 'fase': 12, 'fase 1998': 12, 'gols_texto 1999': 1, 'observacao': 1, 'observacao 1999': 1}
+
+######## bra-ma-1 (518a58421): 4601 -> 4601
+  2021 DATA: 2021-0010 2021-03-01 IAPE 0-2 Moto Club  [Primeira fase|]  =>  2021-03-02
+  TOTAL {'observacao': 1, 'observacao 2021': 1, 'data': 1}
+
+######## bra-mg-1 (518a58421): 11513 -> 11513
+  TOTAL {'observacao': 1, 'observacao 1958': 1}
+
+######## bra-ms-1 (518a58421): 3520 -> 3520
+  TOTAL {}
+
+######## bra-mt-1 (518a58421): 4034 -> 4034
+  TOTAL {}
+
+######## bra-pa-1 (518a58421): 4664 -> 4664
+  TOTAL {}
+
+######## bra-pb-1 (518a58421): 7846 -> 7846
+  TOTAL {'gols_texto': 5, 'gols_texto 1932': 2, 'gols_texto 1933': 1, 'gols_texto 1949': 1, 'gols_texto 1983': 1}
+
+######## bra-pe-1 (518a58421): 9329 -> 9329
+  TOTAL {'gols_texto': 1, 'gols_texto 1921': 1, 'observacao': 1, 'observacao 1921': 1}
+
+######## bra-pi-1 (518a58421): 3658 -> 3655
+  1963 JOGO SAIU: 1963-0043 1963-12-17 Auto Esporte-PI 2-2 Comercial-PI  [Primeira fase|]
+  1963 JOGO SAIU: 1963-0046 1964-01-25 River-PI 3-4 Auto Esporte-PI  [Segunda fase|]
+  1963 JOGO SAIU: 1963-0049 1964-02-02 Flamengo-PI 3-1 Auto Esporte-PI  [Segunda fase|]
+  TOTAL {'saiu': 3, 'observacao': 2, 'observacao 1989': 2}
+
+######## bra-pr-1 (518a58421): 14571 -> 14570
+  1981 JOGO SAIU: 1981-0131 1981-09-19 Colorado-PR 1-0 Toledo FC  [Segunda fase|]
+  2000 DATA: 2000-0039 2000-04-05 Operário-PR 1-1 Batel  [Primeira fase|]  =>  2000-04-06
+  TOTAL {'observacao': 3, 'observacao 1941': 1, 'gols_texto': 11, 'gols_texto 1961': 1, 'gols_texto 1962': 1, 'saiu': 1, 'observacao 2000': 2, 'data': 1, 'gols_texto 2005': 1, 'gols_texto 2024': 8}
+
+######## bra-rj-1 (518a58421): 14088 -> 14077
+  1909 clubes saíram ['Bangu'] entraram []
+  1909 JOGO SAIU: 1909-0003 1909-05-09 Bangu 0-1 América-RJ  [Fase única|]
+  1909 JOGO SAIU: 1909-0007 1909-05-23 Bangu 0-9 Fluminense  [Fase única|]
+  1909 JOGO SAIU: 1909-0010 1909-06-06 Bangu 4-2 Riachuelo-RJ  [Fase única|]
+  1924 LMDT MUDOU: 1924 LMDT-0058 1924-05-25 Americano FC Rio 1-2 São Paulo-Rio  [Primeira fase|Série B]  =>  1924 LMDT-0058 1924-05-25 Americano FC Rio - São Paulo-Rio awd [Primeira fase|Série B]
+  1924 LMDT MUDOU: 1924 LMDT-0060 1924-06-01 Metropolitano-RJ 0-0 São Paulo-Rio  [Primeira fase|Série B]  =>  1924 LMDT-0060 1924-06-01 Metropolitano-RJ - São Paulo-Rio awd [Primeira fase|Série B]
+  1924 LMDT MUDOU: 1924 LMDT-0065 1924-06-08 São Paulo-Rio 2-2 Confiança-RJ  [Primeira fase|Série B]  =>  1924 LMDT-0065 1924-06-08 São Paulo-Rio - Confiança-RJ awd [Primeira fase|Série B]
+  1926 JOGO SAIU: 1926-0070 1926-08-01 Flamengo 3-1 São Cristóvão  [Fase única|]
+  1929 JOGO SAIU: 1929-0074 1929-08-11 América-RJ 1-0 Botafogo  [Fase única|]
+  1931 JOGO SAIU: 1931-0091 1931-11-22 SC Brasil-RJ 2-3 Flamengo  [Fase única|]
+  1932 JOGO SAIU: 1932-0016 1932-05-08 SC Brasil-RJ 1-2 Vasco  [Fase única|]
+  1935 FMD JOGO SAIU: 1935 FMD-0035 1935-08-11 Botafogo 2-1 Bangu  [Fase única|]
+  1935 FMD JOGO SAIU: 1935 FMD-0046 1935-09-15 Vasco 1-1 Botafogo  [Fase única|]
+  1953 MUDOU: 1953-0092 1953-10-24 Bangu 0-6 Botafogo  [2º Turno|]  =>  1953-0092 1953-10-24 Botafogo 6-0 Bangu  [2º Turno|]
+  1963 JOGO SAIU: 1963-0019 1963-07-20 Bonsucesso 0-3 Fluminense  [Fase única|]
+  1963 JOGO SAIU: 1963-0049 1963-08-18 Madureira 1-1 Vasco  [Fase única|]
+  TOTAL {'saiu': 11, 'mudou': 4, 'observacao': 6, 'observacao 1924 LMDT': 3, 'gols_texto': 2, 'gols_texto 1945': 1, 'observacao 1945': 1, 'gols_texto 1953': 1, 'observacao 2002': 1, 'observacao 2003': 1}
+
+######## bra-rn-1 (518a58421): 5737 -> 5737
+  TOTAL {}
+
+######## bra-ro-1 (518a58421): 2107 -> 2107
+  TOTAL {}
+
+######## bra-rr-1 (518a58421): 1011 -> 1011
+  TOTAL {}
+
+######## bra-rs-1 (518a58421): 12887 -> 12887
+  TOTAL {}
+
+######## bra-sc-1 (518a58421): 10376 -> 10376
+  TOTAL {'gols_texto': 1, 'gols_texto 1955': 1}
+
+######## bra-se-1 (518a58421): 7227 -> 7227
+  TOTAL {}
+
+######## bra-serie-c (518a58421): 8703 -> 8703
+  TOTAL {'gols_texto': 15, 'gols_texto 1998': 1, 'observacao': 1, 'observacao 2003': 1, 'gols_texto 2021': 8, 'gols_texto 2022': 6}
+
+######## bra-serie-d (518a58421): 6032 -> 6032
+  TOTAL {}
+
+######## bra-sp-1 (518a58421): 21849 -> 21849
+  TOTAL {}
+
+######## bra-sp-2 (518a58421): 9214 -> 9214
+  TOTAL {}
+
+######## bra-to-1 (518a58421): 1874 -> 1874
+  TOTAL {}

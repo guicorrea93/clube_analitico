@@ -727,3 +727,14 @@ RC5-725,T22-N02,tjk-1; lao-1; hkg-1,baixa,banco-painel
 RC5-726,T22-N03,ang-1; aus-1; nzl-1; nzl-copa; aut-1; bel-1; cro-1; fra-1; guf-1; jam-1; kor-1; ned-1; pan-1; smn-1; tri-1,baixa,banco-painel
 RC5-727,T22-N04,vie-1,baixa,banco-painel
 RC5-728,T22-N05,bra-pi-1,baixa,coleta-brasil
+RC5-729,BR35-N01,bra-pr-1,media,coleta-brasil
+RC5-730,BR35-N02,bra-rj-1; bra-pr-1; bra-pi-1,baixa,coleta-brasil
+RC5-731,BR35-N03,bra-serie-c; bra-ce-1; bra-rn-1; bra-pi-1; bra-mg-1,baixa,coleta-brasil
+RC5-732,BR35-N04,bra-rj-1; bra-ba-1; bra-ce-1; bra-pe-1; bra-am-1; bra-ap-1; bra-rn-1; bra-df-1; bra-ac-1; bra-es-1; bra-mt-1; bra-pa-1; bra-al-1,media,coleta-brasil
+RC5-733,BR36-N01,bra-se-1,alta,coleta-brasil
+RC5-734,BR36-N02,bra-rr-1,alta,coleta-brasil
+RC5-735,BR36-N03,bra-rs-1; bra-ro-1,alta,coleta-brasil
+RC5-736,BR36-N04,bra-rs-1,alta,coleta-brasil
+RC5-737,BR36-N05,bra-rj-1; bra-pi-1; bra-pr-1,baixa,coleta-brasil
+RC5-738,BR36-N06,bra-se-1,baixa,coleta-brasil
+RC5-739,BR36-N07,bra-se-1,baixa,coleta-brasil

@@ -1,0 +1,27 @@
+#### contra site
+bra-al-1 2002 3o Corinthians-AL -> Murici
+bra-pi-1 1961 3o Auto Esporte-PI -> Comercial-PI
+bra-pi-1 JOGOS {'1963': (59, 56)}
+bra-pr-1 JOGOS {'1981': (165, 164)}
+bra-rj-1 JOGOS {'1909': (33, 30), '1926': (91, 90), '1929': (114, 113), '1931': (113, 112), '1932': (133, 132), '1935 FMD': (91, 89), '1963': (158, 156)}
+bra-rr-1 1983 3o River-RR -> Baré
+bra-rs-1 1939 3o Gaúcho -> Novo Hamburgo
+bra-se-1 1999 CAMPEAO/VICE ('Sergipe', 'Coritiba-SE') -> ('Sergipe', 'Lagartense')
+bra-se-1 1953 3o Confiança -> Sergipe
+bra-se-1 1974 3o Cotinguiba -> Itabaiana
+bra-se-1 1999 3o Lagartense -> Coritiba-SE
+bra-se-1 2006 3o Itabaiana -> Sergipe
+bra-se-1 2012 3o Socorrense-SE -> São Domingos-SE
+bra-se-1 2013 3o Estanciano -> Confiança
+bra-se-1 2014 3o Estanciano -> Sergipe
+bra-se-1 JOGOS {'1999': (81, 80), '2006': (50, 90)}
+## site: 3os diferentes = 11
+#### contra prev
+bra-al-1 2002 3o Corinthians-AL -> Murici
+bra-pi-1 JOGOS {'1963': (59, 56)}
+bra-pr-1 JOGOS {'1981': (165, 164)}
+bra-rj-1 JOGOS {'1909': (33, 30), '1926': (91, 90), '1929': (114, 113), '1931': (113, 112), '1932': (133, 132), '1935 FMD': (91, 89), '1963': (158, 156)}
+bra-rr-1 1983 3o River-RR -> Baré
+bra-rs-1 1939 3o Gaúcho -> Novo Hamburgo
+bra-se-1 1997 3o Sergipe -> Olímpico-SE
+## prev: 3os diferentes = 4

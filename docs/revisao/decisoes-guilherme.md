@@ -263,6 +263,8 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-328 (CONCACAF, D-259, 02/01/2027):** Aplicar a D-259 agora aos ~75 jogos já coletados em 22 ligas (um jogo só, com a data do início e a nota; os 3 duplicados da usa-1 viram um), como a Oceania fez na D-261. Ids: CC21-D1.
 - **D-329 (regra comum, rebaixado que fica por outro meio, 02/01/2027):** O rebaixado que ficou na 1ª divisão comprando a vaga, pagando a multa ou ganhando um torneio de acesso fica COM a marca e a nota (a D-319 ao pé da letra): gua-1 1972 USAC, mex-1 2018 Lobos BUAP e 2019 Veracruz, atg-1 1999/00 Bassa. Ids: CC21-D2.
 - **D-330 (painel, escudo de clube antigo que se fundiu, 02/01/2027):** o clube antigo de uma fusão fica SEM escudo (o escudo é do clube que nasceu da fusão), até achar o próprio: SO Montpellier, Alkmaar '54, Rapid JC Heerlen; o mesmo para clubes antigos e refundados. Ids: T22-N03.
+- **D-331 (regra comum, desempate pelos pontos da última fase, 02/01/2027):** Os pontos da última fase (a regra do RC5-480) só desempatam quando ela é uma fase de verdade; quando é um turno com os mesmos clubes, valem vitórias, saldo e gols pró: PE 2002 Central 4º, AGA 5º, Intercontinental 6º, como a página (21 pares em 19 edições, nenhum pódio). Ids: BR36-D1, RC5-642.
+- **D-332 (regra comum, W.O. no desempate, 02/01/2027):** No desempate (D-321 e D-263), quem perdeu por W.O. (desistiu) fica atrás de quem perdeu em campo, qualquer que seja o saldo: RS 1939 Gaúcho 3º, RO 1984 União Cacoalense 6º, como o site. Ids: BR36-D2, BR36-N03.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4259,6 +4261,15 @@ Respondida em 02/01 pela recomendação.
 | D | Assunto | Resposta |
 |---|---|---|
 | D-330 | painel, escudo de fusão | O clube antigo de uma fusão fica sem escudo (o escudo é do clube novo), até achar o próprio |
+
+## Decisões novas (02/01/2027, Brasil: reconferência do dfaa0825b)
+
+Respondidas em 02/01 pela recomendação. Prova: revisao/RC6/brutos/decisoes_BR36.md.
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-331 | regra comum, desempate pelos pontos da última fase | os pontos da última fase (a regra do RC5-480) só desempatam quando ela é uma fase de verdade; quando é um turno com os mesmos clubes, valem vitórias, ... |
+| D-332 | regra comum, W.O. no desempate | no desempate (D-321 e D-263), quem perdeu por W.O. (desistiu) fica atrás de quem perdeu em campo, qualquer que seja o saldo: RS 1939 Gaúcho 3º, RO 198... |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

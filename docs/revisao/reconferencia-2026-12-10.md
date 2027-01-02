@@ -983,3 +983,14 @@ Abertos por dono: coleta-europa 141, banco-painel 77, coleta-brasil 65, coleta-c
 
 `achados.csv` em 02/01 (15): 4129 achados: 407 abertos (31 altos, 149 médios, 227 baixos), 3121 corrigidos, 589 `nao-e-erro`, 12 `sem-prova`.
 Abertos por dono: coleta-europa 141, banco-painel 76, coleta-brasil 66, coleta-concacaf 48, coleta-asia 37, coleta-africa 20, coleta-sulamerica 18, inventario 1.
+
+## 63. Brasil: reconferência do dfaa0825b (BR35, BR36), 02/01/2027
+
+- Dos 15 ids, 11 corrigidos (o alto RC5-570: a Série C e o PI com os gols; os anulados; SE 2006 por rodada; D-321). Novos RC5-729 a
+  739 (4 altos: SE 1997, RR 1983, RS 1939/RO 1984 e RS 1935; 1 regressão média no PR 2024). **O Brasil fica com 66 abertos, 4 altos.**
+- **Decisões:** D-331 (os pontos da última fase só desempatam quando ela é fase de verdade), D-332 (W.O. atrás da derrota em campo).
+- **Recarregam 28 pelo dfaa0825b** (com a bra-serie-c, a bra-pi-1 e a bra-se-1); esperam bra-pr-1, bra-rr-1, bra-rs-1. Roteiro:
+  `revisao/RC6/brutos/brief-br-02-01-b.md`. Recados: Brasil (3º) e agente 1 (25º).
+
+`achados.csv` em 02/01 (16): 4140 achados: 407 abertos (34 altos, 148 médios, 225 baixos), 3132 corrigidos, 589 `nao-e-erro`, 12 `sem-prova`.
+Abertos por dono: coleta-europa 141, banco-painel 76, coleta-brasil 66, coleta-concacaf 48, coleta-asia 37, coleta-africa 20, coleta-sulamerica 18, inventario 1.
