@@ -231,7 +231,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Hamidreza Enayati (Aboomoslem), 15.
+- Artilheiro: Reza Enayati (Aboomoslem), 17.
 
 ### 2002/03
 
@@ -247,7 +247,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Enayati (Esteghlal), 20.
+- Artilheiro: Reza Enayati (Esteghlal), 20.
 
 ### 2005/06
 
@@ -389,9 +389,9 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Machine Sazi x Persepolis: placar da RSSSF (o ogol dá 0-3).
 - 40 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - Esteghlal Khuzestan: -6 ponto(s) na tabela da RSSSF (punição ou bônus).
-- sem artilheiro: a soma dos autores dá Kiros com 16 e a Wikipédia en dá Kiros e Pereira com 16 (faltam autores ou a grafia muda entre as fichas).
 - RSSSF: 239 placares iguais, 0 diferentes.
 - Autores dos gols: fichas do ogol, 198 de 199 jogos com gol (as outras fichas não têm os gols ou não somam o placar).
+- Artilheiro: Kiros (Sepahan), 16.
 
 ### 2019/20
 
@@ -456,6 +456,6 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - A tabela da RSSSF na parada conta o Chadormalou 5-1 Gol Gohar de campo (20/02/2026); o jogo foi dado por 0-3 ao Gol Gohar (transfermarkt e Wikipédia en, IRN1-003), e por isso os dois diferem da tabela. O Esteghlal x Malavan dado por 3-0 fecha com ela..
 - 22 jogos marcados para depois da parada (adiados no ogol) não foram jogados.
 - 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
-- sem artilheiro: a soma dos autores dá Amirhossein Hosseinzadeh com 10 e a Wikipédia en dá Hosseinzadeh com 11 (faltam autores ou a grafia muda entre as fichas).
+- sem artilheiro: a soma dos autores dá Amirhossein Hosseinzadeh com 10, mas a temporada não tem todos os jogos (D-324).
 - Diferenças: tabela na parada, Gol Gohar: RSSSF 23 jogos 24-24, jogos do ogol 23 jogos 26-19; tabela na parada, Chadormalou: RSSSF 22 jogos 27-19, jogos do ogol 22 jogos 22-21.
 - Autores dos gols: fichas do ogol, 141 de 144 jogos com gol (as outras fichas não têm os gols ou não somam o placar).

@@ -245,6 +245,15 @@ GRAFIA_RSSSF = {
     (2004, "Aboomoslem", "Razaghi Rad"): "Razaghirad",   # 6 x 1
     # RC5-607: o bósnio do Bargh Shiraz é Enes Mešanović (Wikipédia en "Enes Mešanović": Tuzla, 1975; Bargh Shiraz);
     # "Anis" é a transliteração da RSSSF (iran06). Valor (grafia, nota no jogo)
+    # RC5-657 (revisão de 02/01/2027, D-313): Reza Enayati. 2001/02 Aboomoslem: "Hamidreza Enayati" 15 e "Reza Enayati" 2
+    # somam 17, o artilheiro da Wikipédia en (lista de campeões: "Reza Enayati (Aboomoslem) (17)"); o "Hamidreza Enayati"
+    # de 2002/03 é o mesmo, no mesmo clube na temporada seguinte (D-313). Esteghlal: o "Enayati" de 2003/04 e 2004/05 é
+    # o "Reza Enayati" de 2005/06, no mesmo clube em temporadas seguidas (D-313; a en dá "Reza Enayati (Esteghlal)
+    # (20)" em 2004/05). Fica a grafia da en
+    (2002, "Aboomoslem", "Hamidreza Enayati"): "Reza Enayati",
+    (2003, "Aboomoslem", "Hamidreza Enayati"): "Reza Enayati",
+    (2004, "Esteghlal", "Enayati"): "Reza Enayati",
+    (2005, "Esteghlal", "Enayati"): "Reza Enayati",
     (2006, "Bargh Shiraz", "Anis Mešanovic"): ("Enes Mešanović", "autor: Enes Mešanović (a RSSSF escreve \"Anis Mešanovic\"; "
                                                 "Wikipédia en Enes Mešanović)"),
 }
@@ -273,4 +282,37 @@ REBAIXADOS = {
                           "(Shiraz) relegated\"; Wikipédia en)"},
     2026: {"Mes Rafsanjan": "rebaixado: perdeu a repescagem para o Sanat Naft, 0-3 em 22/07/2026 (RSSSF iran2026: \"Sanat-Naft "
                             "(Abadan) promoted, Mes (Rafsanjan) relegated\"; Wikipédia en)"},
+}
+
+# Nota na classificação, SEM a marca de rebaixado: (ano em que a temporada termina) -> {clube: nota}.
+# - D-325 (Guilherme, 02/01/2027): a D-312 (duas Wikipédias) vale só para artilheiro; os 6 que só as Wikipédias en e fa
+#   dão como rebaixados ficam sem a marca, com a nota.
+# - RC5-666 (revisão de 02/01/2027): os que saem da liga sem cair em campo, com o motivo da saída (D-18: venda da vaga ou
+#   mudança não é queda). 1973/74 e 1974/75 conferidos nas Wikipédias en e fa da temporada (data/cache/wikipedia-irn-1/:
+#   en_1973_74 e en_1974_75_Takht_Jamshid_Cup, fa_1974, fa_1975 e fa_1976) e na RSSSF (iran74, iran75, iran76).
+_D325 = "as Wikipédias en e fa dão rebaixado; a RSSSF não marca"
+NOTA_SEM_MARCA = {
+    1974: {"Navard Ahvaz": "fora da 1ª divisão em 1974/75; as fontes não dizem por quê (9º, acima da linha de corte da "
+                           "RSSSF iran74; as Wikipédias en e fa de 1973/74 dão rebaixados só o Bargh Tehran e o Machine "
+                           "Sazi)"},
+    1975: {"Oghab": "fora da 1ª divisão em 1975/76: excluído pela federação por não cumprir as condições exigidas, e o "
+                    "Ararat entrou no lugar (Wikipédia fa, جام تخت جمشید ۱۳۵۴, que cita a Kayhan Varzeshi nº 1079, de 5 "
+                    "Bahman 1353 = 25/01/1975); ninguém caiu em 1974/75 (Wikipédia en: \"No team was relegated\"; fa)",
+           "Ab-o-Bargh Ahvaz": "fora da 1ª divisão em 1975/76 com este nome; ninguém caiu em 1974/75 (Wikipédia en: \"No "
+                               "team was relegated\"; fa), e a Wikipédia fa liga o \"آب و برق اهواز\" (Ab-o-Bargh) de "
+                               "1974/75 e o \"نیرو اهواز\" (Niru Ahvaz, 13º em 1975/76) ao mesmo artigo (RC5-666)"},
+    1977: dict.fromkeys(("Ararat", "Aboomoslem"), _D325),
+    1978: dict.fromkeys(("Sepahan", "Rah Ahan"), _D325),
+    1993: dict.fromkeys(("Polyacryl", "Esteghlal"), _D325),
+    2000: {"Bahman": "fora da 1ª divisão em 2000/01: o Bahman faliu e o Paykan assumiu a licença (a vaga), com o elenco "
+                     "do Bahman (RSSSF iran01: \"Peykan Tehran took over the license from Bahman Kardaj who went "
+                     "bankrupt\"; Wikipédia en Bahman F.C.)"},
+    2007: {"Pas Tehran": "fora da 1ª divisão em 2007/08: vendeu a licença (a vaga) ao Alvand Hamedan, o Pas Hamedan, "
+                         "fundado em 2007, e foi desfeito (RSSSF iran08: \"Paas sold their licence 2007/08 to Alvand "
+                         "Hamedan (newly founded) and dissolved\"; Wikipédia en PAS Hamedan F.C.)"},
+    2008: {"Saba Battery": "fora da 1ª divisão em 2008/09 com este nome: mudou de Tehran para Qom e virou o Saba Qom "
+                           "(RSSSF iran09: \"Saba moved from Tehran to Qom\"; Wikipédia en Saba Qom F.C.)"},
+    2018: {"Gostaresh Foolad": "fora da 1ª divisão em 2018/19: mudou para Urmia e o Machine Sazi ficou com a vaga (RSSSF "
+                               "iran2019: \"Gostaresh Foolad (Tabriz) moved to Urmia and were replaced by Mashin-Sazi "
+                               "(Tabriz)\"; Wikipédia en Machine Sazi F.C.)"},
 }
