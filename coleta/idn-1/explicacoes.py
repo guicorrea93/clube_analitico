@@ -135,7 +135,6 @@ ARTILHEIRO_RSSSF: dict = {
     "1994/95": ("Overall Topscorer", [("Peri Sandria", "Bandung Raya", 34)]),
     "1995/96": ("Overall Topscorer", [("Dejan Gluscevic", "Bandung Raya", 30)]),
     "1996/97": ("Topscorer", [("Jacksen F. Tiago", "Persebaya Surabaya", 26)]),
-    "1997/98": ("Topscorer overall", [("Kurniawan Dwi Yulianto", "Pelita Jaya", 20)]),
     "1999/00": ("Overall Topscorer", [("Bambang Pamungkas", "Persija Jakarta", 24)]),
     "2001": ("Overall Topscorer", [("Bako Sadissou", "Barito Putera", 22)]),
     "2002": ("Top Scorer Overall", [("Ilham Jayakesuma", "Persita Tangerang", 26)]),
@@ -144,6 +143,56 @@ ARTILHEIRO_RSSSF: dict = {
     "2005": ("Topscorers", [("Cristian Gonzales", "Persik Kediri", 25)]),
     "2007": ("Overall topscorers", [("Cristian Gonzales", "Persik Kediri", 32)]),
     "2008/09": ("Topscorers", [("Boaz Solossa", "Persipura Jayapura", 28), ("Cristian Gonzales", "Persib Bandung", 28)]),
+}
+# D-324 (02/01/2027, RC5-647): a lista da RSSSF é uma fonte; a 2ª é a lista de campeões da Wikipédia en (a coluna "Top
+# scorer", que cita o Arsip, a FIFA e o goal.com, e não a página da temporada da RSSSF; na Galatama, o Arsip), com o
+# mesmo jogador e os mesmos gols: temporada -> o texto. A soma dos autores da RSSSF não é 2ª fonte (a mesma página).
+# 1997/98 saiu (ARTILHEIRO_SAI).
+_EN = "lista de campeões da Wikipédia en (List of Indonesian football champions: {})"
+ARTILHEIRO_RSSSF_2A: dict = {
+    "1982/83": "Arsip Sepakbola Indonesia (galatama-1982-1983, \"Top Skor\": Dede Sulaiman, 17) e a lista de campeões da "
+               "Wikipédia en, que cita o Arsip; a Wikipédia id (Galatama 1982–83) dá 27",
+    "1993/94": _EN.format("\"Ansyari Lubis (Pelita Jaya, 19)\", na Galatama, que cita o Arsip"),
+    "1994/95": _EN.format("\"Peri Sandria (Bandung Raya, 34)\""),
+    "1995/96": _EN.format("\"Dejan Gluscevic (Bandung Raya, 30)\""),
+    "1996/97": _EN.format("\"Jacksen F. Tiago (Persebaya Surabaya, 26)\""),
+    "1999/00": _EN.format("\"Bambang Pamungkas (Persija Jakarta, 24)\""),
+    "2001": _EN.format("\"Sadissou Bako (Barito Putera, 22)\""),
+    "2002": _EN.format("\"Ilham Jaya Kesuma (Persita Tangerang, 26)\""),
+    "2003": _EN.format("\"Oscar Aravena (PSM Makassar, 31)\""),
+    "2004": _EN.format("\"Ilham Jaya Kesuma (Persita Tangerang, 22)\"") + "; a soma dos gols com autor da RSSSF (693 de "
+            "713) dá a ele 14 e põe à frente Camara Fode e Joe Nagbe, com 17",
+    "2005": _EN.format("\"Cristian Gonzáles (Persik Kediri, 25)\"") + "; a soma dos gols com autor também dá 25",
+    "2007": _EN.format("\"Cristian Gonzáles (Persik Kediri, 32)\", na linha 2007–08"),
+    "2008/09": _EN.format("\"Boaz Solossa (Persipura Jayapura, 28)\" e \"Cristian Gonzáles (Persik/Persib, 28)\"") +
+               "; a soma dos gols com autor dá 28 ao Boaz e 27 ao Cristian Gonzales",
+}
+# a lista de outra página que confirma o artilheiro da soma dos gols com autor (D-324): temporada -> o texto (vazio:
+# a soma sozinha não entra)
+ARTILHEIRO_SOMA_2A: dict = {}
+# RC5-648 (02/01/2027; D-245, D-246): clube com dois jogos no mesmo dia pela data da página; sem outra fonte com o dia
+# (o ogol não tem 1990/92 nem 1998/99; a Wikipédia en não tem datas desses jogos), fica sem data, com a nota; a ordem e
+# o id seguem a data de antes. Chave (temporada, mandante, visitante, data da página) -> (data que fica ou None, nota)
+_MESMO_DIA = "a página dá a mesma data de outro jogo do clube"
+_290291 = ("a página dá \"29/02/1991\", um dia que não existe (1991 não é bissexto; o Arsip Sepakbola Indonesia "
+           "também), e o leitor ficava com o 24/02 do bloco de cima; sem data")
+DATA_MESMO_DIA: dict = {
+    # o bloco "29/02/1991" da RSSSF (indo92): os três jogos ficam sem data (o Barito Putera ficava com dois em 24/02)
+    ("1990/92", "BPD Jateng", "Gajah Mungkur Muria Tama", "1991-02-24"): (None, _290291),
+    ("1990/92", "Bandung Raya", "Barito Putera", "1991-02-24"): (
+        None, f"{_MESMO_DIA} (24/02/1991: Pelita Jaya 0-0 Barito Putera); {_290291}"),
+    ("1990/92", "Mitra Kukar", "Aceh Putra", "1991-02-24"): (None, _290291),
+    # grupo E: "29-11-98 Persipura 2-1 PSM ... Persiba 2-1 PSM"; o Persipura 2-1 PSM aparece de novo em 24/02/1999, no fim
+    # da lista do grupo (CONSERTA_TEXTO 1998/99, 1): o dia dele é o incerto; o Persiba x PSM fica
+    ("1998/99", "Persipura Jayapura", "PSM Makassar", "1998-11-29"): (
+        None, f"{_MESMO_DIA} (29/11/1998: Persiba Balikpapan 2-1 PSM Makassar); a página dá este jogo em 29/11/1998 e de "
+              "novo em 24/02/1999, no fim da lista do grupo E: sem data (D-246)"),
+}
+# o artilheiro que sai pela D-324 (uma fonte só, depois de procurar a 2ª): temporada -> a nota da edição
+ARTILHEIRO_SAI: dict = {
+    "1997/98": "artilheiro: sem (D-324, uma fonte só): a RSSSF (indo98) dá \"Topscorer overall: Kurniawan DY (Pelita "
+               "Jakarta?) 20 goals (18 matches)\"; o artigo da temporada na Wikipédia en cita a própria RSSSF, a lista de "
+               "campeões da en não dá artilheiro (\"Competition abandoned\") e a busca não achou outra fonte",
 }
 # D-259 (29/12/2026; aplicada em 30/12/2026): o jogo suspenso e completado depois, do minuto em que parou ("X abd Y
 # [abandoned at 1-0 in 57']" e, noutro dia, "X 1-1 Y [remaining 33']"), é um jogo só, com o placar final, a data do
@@ -292,6 +341,10 @@ NOME_JOGADOR: dict = {
        for c in ("PSM Makassar", "Persik Kediri", "Persib Bandung")},
     **{(n, "Persipura Jayapura"): "Boaz Solossa" for n in ("Boaz Salossa", "Boaz TE Salossa", "Boaz T. Solossa",
                                                            "Boas T Salossa", "Boaz T. Erwin Salossa")},
+    # D-313 (RC5-644, 02/01/2027): a uma letra ("Christian"/"Cristian"), o mesmo jogador no mesmo clube e temporada
+    # (Persebaya 2004; PSMS 2005); as outras diferenças (acento) a juntar_grafias do importar junta
+    **{(n, c): n.replace("Christ", "Crist") for n in ("Christian Carrasco", "Christián Carrasco")
+       for c in ("Persebaya Surabaya", "PSMS Medan")},
 }
 # artilheiros de fonte nova (IDN1-017; D-75: duas fontes que se conferem): a lista de campeões da Wikipédia en e a lista de
 # artilheiros do transfermarkt (data/cache/tm-idn-1/torschuetzen_<saison_id>.html), onde as duas batem no nome e nos gols:
@@ -315,21 +368,31 @@ ARTILHEIRO_FONTE_NOVA: dict = {
 # de que não copia a en (D-312); 1992/93 não tem artigo na id. 1982/83 fica com o da RSSSF (o mesmo Dede Sulaiman, 17).
 # 1983/84: Bambang Nurdiansyah, 16 gols na en e no Arsip; o clube é o Yanita Utama (o Arsip, no "Top Skor" e no elenco do
 # campeão, e a carreira do jogador nas Wikipédias en e id: Yanita Utama de 1983 a 1985); a lista da en dá Mercu Buana.
-_GAL = "Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia ({})"
-_GAL_ID = _GAL[:-1] + "; a Wikipédia id, Galatama {}, bate)"
+# D-324 (02/01/2027, RC5-646): a lista da en cita o Arsip (a seção Galatama: "Source: RSSSF indochamp, Arsip"; a
+# indochamp não tem artilheiros), então as duas são uma fonte só; a 2ª fonte é o artigo da temporada na Wikipédia id
+# (o mesmo jogador; o número diverge em 1983/84, 1985 e 1986/87: fica o do Arsip, com o da id na fonte, D-253) e, em
+# 1992/93 (sem artigo na id), o bola.com (01/04/2016, "Galatama XII 1992-1993 dengan 16 gol";
+# data/coleta/idn-1/noticias/bola_2472466.html). A lista "Pencetak gol terbanyak" do artigo Galatama da id copia a da
+# en (dá o Mercu Buana em 1983/84, como a en) e não conta.
+_GAL = "Arsip Sepakbola Indonesia ({}) e a lista de campeões da Wikipédia en (List of Indonesian football champions), que " \
+       "cita o Arsip (uma fonte só; D-324)"
+_GAL_ID = _GAL + "; a Wikipédia id, Galatama {}, bate"
+_GAL_ID_DIF = _GAL + "; a Wikipédia id, Galatama {}, dá o mesmo jogador com {} gols: fica o número do Arsip (D-324, D-253)"
 ARTILHEIRO_FONTE_NOVA.update({
     "1979/80": (_GAL_ID.format("galatama-1979-1980", "1979–80"), [("Hadi Ismanto", "Indonesia Muda", 22)]),
     "1980/82": (_GAL_ID.format("galatama-1980-1982", "1980–82"), [("Syamsul Arifin", "Mitra Kukar", 30)]),
-    "1983/84": (_GAL.format("galatama-1983-1984; o clube pelo Arsip e pela carreira do jogador nas Wikipédias en e id, "
-                            "Yanita Utama de 1983 a 1985: a lista da en dá Mercu Buana"),
+    "1983/84": (_GAL_ID_DIF.format("galatama-1983-1984; o clube pelo Arsip e pela carreira do jogador nas Wikipédias en "
+                                   "e id, Yanita Utama de 1983 a 1985: a lista da en dá Mercu Buana", "1983–84", 13),
                 [("Bambang Nurdiansyah", "Yanita Utama", 16)]),
     "1984": (_GAL_ID.format("galatama-1984", "1984"), [("Bambang Nurdiansyah", "Yanita Utama", 13)]),
-    "1985": (_GAL.format("galatama-1985"), [("Bambang Nurdiansyah", "Krama Yudha Tiga Berlian", 9)]),
-    "1986/87": (_GAL.format("galatama-1986"), [("Ricky Yacobi", "Arseto", 9)]),
+    "1985": (_GAL_ID_DIF.format("galatama-1985", "1985", 13), [("Bambang Nurdiansyah", "Krama Yudha Tiga Berlian", 9)]),
+    "1986/87": (_GAL_ID_DIF.format("galatama-1986", "1986–87", 8), [("Ricky Yacobi", "Arseto", 9)]),
     "1987/88": (_GAL_ID.format("galatama-1987-1988", "1987–88"), [("Nasrul Koto", "Arseto", 16)]),
     "1988/89": (_GAL_ID.format("galatama-1988-1989", "1988–89"), [("Mecky Tata", "Arema", 18),
                                                                   ("Dadang Kurnia", "Bandung Raya", 18)]),
     "1990": (_GAL_ID.format("galatama-1990", "1990"), [("Bambang Nurdiansyah", "Pelita Jaya", 15)]),
     "1990/92": (_GAL_ID.format("galatama-1990-1992", "1990–1992"), [("Singgih Pitono", "Arema", 21)]),
-    "1992/93": (_GAL.format("galatama-1992-1993"), [("Singgih Pitono", "Arema", 16)]),
+    "1992/93": (_GAL.format("galatama-1992-1993") + "; e o bola.com (01/04/2016: \"Galatama XII 1992-1993 dengan 16 "
+                                                    "gol\"): o mesmo jogador e os mesmos gols",
+                [("Singgih Pitono", "Arema", 16)]),
 })

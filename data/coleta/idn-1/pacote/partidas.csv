@@ -330,9 +330,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199092-0122,1990/92,Liga,,,1991-02-24,,Warna Agung,Bontang,2,1,,,,,,,RSSSF,indo92,,
 199092-0123,1990/92,Liga,,,1991-02-24,,Semen Padang,Assyabaab,1,0,,,,,,,RSSSF,indo92,,
 199092-0124,1990/92,Liga,,,1991-02-24,,Medan Jaya,Gresik United,1,0,,,,,,,RSSSF,indo92,,
-199092-0125,1990/92,Liga,,,1991-02-24,,BPD Jateng,Gajah Mungkur Muria Tama,2,1,,,,,,,RSSSF,indo92,,
-199092-0126,1990/92,Liga,,,1991-02-24,,Bandung Raya,Barito Putera,0,1,,,,,,,RSSSF,indo92,,
-199092-0127,1990/92,Liga,,,1991-02-24,,Mitra Kukar,Aceh Putra,2,1,,,,,,,RSSSF,indo92,,
+199092-0125,1990/92,Liga,,,,,BPD Jateng,Gajah Mungkur Muria Tama,2,1,,,,,,,RSSSF,indo92,,"a página dá ""29/02/1991"", um dia que não existe (1991 não é bissexto; o Arsip Sepakbola Indonesia também), e o leitor ficava com o 24/02 do bloco de cima; sem data"
+199092-0126,1990/92,Liga,,,,,Bandung Raya,Barito Putera,0,1,,,,,,,RSSSF,indo92,,"a página dá a mesma data de outro jogo do clube (24/02/1991: Pelita Jaya 0-0 Barito Putera); a página dá ""29/02/1991"", um dia que não existe (1991 não é bissexto; o Arsip Sepakbola Indonesia também), e o leitor ficava com o 24/02 do bloco de cima; sem data"
+199092-0127,1990/92,Liga,,,,,Mitra Kukar,Aceh Putra,2,1,,,,,,,RSSSF,indo92,,"a página dá ""29/02/1991"", um dia que não existe (1991 não é bissexto; o Arsip Sepakbola Indonesia também), e o leitor ficava com o 24/02 do bloco de cima; sem data"
 199092-0128,1990/92,Liga,,,1991-03-03,,Assyabaab,Pelita Jaya,0,1,,,,,,,RSSSF,indo92,,
 199092-0129,1990/92,Liga,,,1991-03-03,,Arema,Aceh Putra,6,1,,,,,,,RSSSF,indo92,,
 199092-0130,1990/92,Liga,,,1991-03-03,,Bentoel Galatama,Semen Padang,1,0,,,,,,,RSSSF,indo92,,
@@ -1292,7 +1292,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199899-0116,1998/99,Primeira fase,Grupo E,,1998-11-19,,PSM Makassar,Persma Manado,2,1,,,,,,,RSSSF,indo99,,
 199899-0117,1998/99,Primeira fase,Grupo E,,1998-11-19,,Persipura Jayapura,Persiba Balikpapan,1,1,,,,,,,RSSSF,indo99,,
 199899-0118,1998/99,Primeira fase,Grupo E,,1998-11-22,,Persma Manado,Persiba Balikpapan,1,0,,,,,,,RSSSF,indo99,,
-199899-0119,1998/99,Primeira fase,Grupo E,,1998-11-29,,Persipura Jayapura,PSM Makassar,2,1,,,,,,,RSSSF,indo99,,
+199899-0119,1998/99,Primeira fase,Grupo E,,,,Persipura Jayapura,PSM Makassar,2,1,,,,,,,RSSSF,indo99,,"a página dá a mesma data de outro jogo do clube (29/11/1998: Persiba Balikpapan 2-1 PSM Makassar); a página dá este jogo em 29/11/1998 e de novo em 24/02/1999, no fim da lista do grupo E: sem data (D-246)"
 199899-0120,1998/99,Primeira fase,Grupo E,,1998-11-29,,Putra Samarinda,Persma Manado,1,2,,,,,,,RSSSF,indo99,,
 199899-0121,1998/99,Primeira fase,Grupo E,,1998-11-29,,Persiba Balikpapan,PSM Makassar,2,1,,,,,,,RSSSF,indo99,,
 199899-0122,1998/99,Primeira fase,Grupo E,,1998-12-06,,Putra Samarinda,Persipura Jayapura,4,2,,,,,,,RSSSF,indo99,,

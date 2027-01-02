@@ -189,8 +189,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993/94,7,Arseto,32,15,6,11,41,35,36,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 4º"
 1993/94,8,Mataram Putra,32,11,10,11,23,31,32,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 5º"
 1993/94,9,Mitra Kukar,28,7,13,8,35,36,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 4º"
-1993/94,10,Barito Putera,28,8,11,9,26,35,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 5º"
-1993/94,11,Arema,28,5,17,6,19,23,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 6º"
+1993/94,10,Arema,28,5,17,6,19,23,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 6º"
+1993/94,11,Barito Putera,28,8,11,9,26,35,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 5º"
 1993/94,12,BPD Jateng,32,9,10,13,34,41,28,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 6º"
 1993/94,13,Gresik United,28,6,12,10,26,31,24,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 7º"
 1993/94,14,Aceh Putra,32,6,14,12,27,34,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 7º"
@@ -199,8 +199,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993/94,17,Warna Agung,32,4,5,23,19,66,13,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 9º"
 1994/95,1,Persib Bandung,35,22,10,3,59,16,76,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 1994/95,2,Gresik United,35,18,11,6,67,33,65,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
-1994/95,3,Bontang,35,16,14,5,61,29,62,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
-1994/95,4,Barito Putera,35,18,7,10,54,33,61,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
+1994/95,3,Bontang,35,16,14,5,61,29,62,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 62 pontos em 36 jogos, saldo +31, com a semifinal (0-1)"
+1994/95,4,Barito Putera,35,18,7,10,54,33,61,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 61 pontos em 36 jogos, saldo +20, com a semifinal (0-1)"
 1994/95,5,Pelita Jaya,35,24,6,5,80,30,78,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo a, 4º"
 1994/95,6,Bandung Raya,35,20,11,4,72,29,71,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo a, 3º"
 1994/95,7,Assyabaab,35,18,7,10,61,51,61,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo b, 3º"
@@ -233,15 +233,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994/95,34,Warna Agung,32,2,5,25,24,81,11,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 17º"
 1995/96,1,Bandung Raya,31,21,7,3,66,18,70,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 1995/96,2,PSM Makassar,33,20,6,7,61,26,66,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
-1995/96,3,Mitra Kukar,33,17,10,6,54,32,61,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
-1995/96,4,Persipura Jayapura,33,16,7,10,53,34,55,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
+1995/96,3,Mitra Kukar,33,17,10,6,54,32,61,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 62 pontos em 34 jogos, saldo +22, com a semifinal (0-0, 2-4 nos pênaltis)"
+1995/96,4,Persipura Jayapura,33,16,7,10,53,34,55,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 55 pontos em 34 jogos, saldo +18, com a semifinal (3-4)"
 1995/96,5,Pelita Jaya,31,17,7,7,53,27,58,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo b, 3º"
-1995/96,6,Persib Bandung,31,14,11,6,34,18,53,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo c, 3º"
-1995/96,7,Bontang,33,17,7,9,57,35,55,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo a, 3º"
-1995/96,8,Deltras,33,15,10,8,51,30,55,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo b, 2º"
+1995/96,6,Bontang,33,17,7,9,57,35,55,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo a, 3º"
+1995/96,7,Deltras,33,15,10,8,51,30,55,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo b, 2º"
+1995/96,8,Persib Bandung,31,14,11,6,34,18,53,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo c, 3º"
 1995/96,9,Persikab Bandung,31,14,7,10,45,31,49,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo a, 2º"
-1995/96,10,Persita Tangerang,31,13,9,9,43,33,48,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo b, 4º"
-1995/96,11,Putra Samarinda,33,14,7,12,46,46,49,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo a, 4º"
+1995/96,10,Putra Samarinda,33,14,7,12,46,46,49,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo a, 4º"
+1995/96,11,Persita Tangerang,31,13,9,9,43,33,48,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo b, 4º"
 1995/96,12,Mataram Putra,31,12,9,10,32,34,45,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo c, 4º"
 1995/96,13,Persebaya Surabaya,30,12,11,7,45,35,47,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 7º"
 1995/96,14,Persiraja Banda Aceh,28,11,10,7,35,24,43,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 7º"
@@ -264,8 +264,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1995/96,31,Persegres Gresik,30,3,6,21,23,58,15,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 16º; rebaixado na repescagem com a Divisi I (Wikipédia en 1995-96: ""relegated = Persegres, BPD Jateng""; Arsip Sepakbola Indonesia: ""Persegres Gresik (D1) (D)"", degradasi)"
 1996/97,1,Persebaya Surabaya,23,16,4,3,76,22,52,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 1996/97,2,Bandung Raya,23,13,3,7,35,17,42,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
-1996/97,3,PSM Makassar,23,17,1,5,53,23,52,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
-1996/97,4,Mitra Kukar,23,10,8,5,34,18,38,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
+1996/97,3,PSM Makassar,23,17,1,5,53,23,52,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 52 pontos em 24 jogos, saldo +29, com a semifinal (2-3)"
+1996/97,4,Mitra Kukar,23,10,8,5,34,18,38,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 38 pontos em 24 jogos, saldo +15, com a semifinal (0-1)"
 1996/97,5,Pelita Jaya,23,11,6,6,40,24,39,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo c, 2º"
 1996/97,6,Persib Bandung,23,9,12,2,23,14,39,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo b, 2º"
 1996/97,7,Persma Manado,23,11,5,7,35,26,38,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo b, 3º"
@@ -283,8 +283,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996/97,19,PSP Padang,20,8,5,7,22,25,29,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo centro, 5º"
 1996/97,20,PSIS Semarang,20,7,5,8,21,20,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo centro, 6º"
 1996/97,21,Arseto,20,7,5,8,15,20,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo centro, 7º"
-1996/97,22,Persikab Bandung,20,6,7,7,17,19,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 8º"
-1996/97,23,Medan Jaya,20,6,7,7,24,25,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 9º"
+1996/97,22,Medan Jaya,20,6,7,7,24,25,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 9º"
+1996/97,23,Persikab Bandung,20,6,7,7,17,19,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 8º"
 1996/97,24,PSB Bogor,20,6,7,7,20,20,22,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo centro, 8º"
 1996/97,25,Persema Malang,20,7,1,12,30,37,22,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 8º"
 1996/97,26,PSDS Deli Serdang,20,5,7,8,13,25,22,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo centro, 8º"
@@ -328,8 +328,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1997/98,31,Arseto,14,3,2,9,10,16,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo centro, 11º"
 1998/99,1,PSIS Semarang,12,5,3,4,16,13,18,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 1998/99,2,Persebaya Surabaya,12,8,3,1,22,8,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
-1998/99,3,PSMS Medan,14,7,5,2,20,16,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
-1998/99,4,Persija Jakarta,12,6,5,1,19,8,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
+1998/99,3,PSMS Medan,14,7,5,2,20,16,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 27 pontos em 15 jogos (1,800 por jogo), saldo +4, com a semifinal (1-1, 2-4 nos pênaltis)"
+1998/99,4,Persija Jakarta,12,6,5,1,19,8,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 23 pontos em 13 jogos (1,769 por jogo), saldo +10, com a semifinal (0-1)"
 1998/99,5,Pelita Jaya,14,7,4,3,18,10,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo q, 3º"
 1998/99,6,Semen Padang,14,6,6,2,26,13,24,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo p, 3º"
 1998/99,7,Persikota Tangerang,14,6,4,4,17,12,22,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo p, 4º"
@@ -341,8 +341,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998/99,13,Arema,10,4,3,3,10,6,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo centro, 3º"
 1998/99,14,Persib Bandung,8,3,1,4,9,10,10,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo b, 3º"
 1998/99,15,Barito Putera,8,3,1,4,8,10,10,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo d, 3º"
-1998/99,16,Putra Samarinda,10,4,0,6,14,15,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo e, 4º"
-1998/99,17,Persipura Jayapura,10,3,3,4,15,16,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo e, 5º"
+1998/99,16,Persipura Jayapura,10,3,3,4,15,16,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo e, 5º"
+1998/99,17,Putra Samarinda,10,4,0,6,14,15,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo e, 4º"
 1998/99,18,Persiba Balikpapan,10,3,3,4,10,13,12,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo e, 6º; rebaixado (RSSSF indo99: ""Relegated: Persiba (Balikpapan)""; Wikipédia en 1998-99 e Arsip)"
 1998/99,19,Persema Malang,8,2,3,3,10,13,9,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo d, 4º"
 1998/99,20,Medan Jaya,10,3,2,5,6,14,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo a, 4º"
@@ -356,8 +356,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998/99,28,Persiraja Banda Aceh,10,1,4,5,8,16,4,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo a, 6º"
 1999/00,1,PSM Makassar,29,19,8,2,49,17,65,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 1999/00,2,Bontang,29,16,4,9,49,29,49,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
-1999/00,3,Persija Jakarta,29,15,10,4,52,31,55,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
-1999/00,4,Persikota Tangerang,29,14,8,7,43,23,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
+1999/00,3,Persija Jakarta,29,15,10,4,52,31,55,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 55 pontos em 30 jogos, saldo +20, com a semifinal (0-1)"
+1999/00,4,Persikota Tangerang,29,14,8,7,43,23,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 51 pontos em 30 jogos, saldo +20, com a semifinal (0-0, 3-4 nos pênaltis)"
 1999/00,5,Arema,29,15,6,8,34,23,51,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo oeste, 3º"
 1999/00,6,Persijatim,29,14,6,9,52,32,48,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo leste, 3º"
 1999/00,7,Pelita Jaya,29,13,9,7,35,21,48,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo oeste, 4º"
@@ -384,21 +384,21 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999/00,28,Medan Jaya,26,4,4,18,19,59,16,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 14º"
 2001,1,Persija Jakarta,29,17,7,5,52,21,58,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 2001,2,PSM Makassar,28,18,6,4,40,13,60,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
-2001,3,PSMS Medan,29,19,4,6,43,26,61,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
-2001,4,Persebaya Surabaya,28,17,6,5,47,13,57,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
+2001,3,PSMS Medan,29,19,4,6,43,26,61,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 62 pontos em 30 jogos (2,067 por jogo), saldo +17, com a semifinal (2-2, 2-3 nos pênaltis)"
+2001,4,Persebaya Surabaya,28,17,6,5,47,13,57,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 57 pontos em 29 jogos (1,966 por jogo), saldo +33, com a semifinal (1-2)"
 2001,5,Persib Bandung,29,16,2,11,25,21,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo a, 3º"
-2001,6,Arema,28,14,4,10,31,32,46,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo b, 4º"
-2001,7,Persita Tangerang,29,14,4,11,45,32,46,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo b, 3º"
+2001,6,Persita Tangerang,29,14,4,11,45,32,46,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo b, 3º"
+2001,7,Arema,28,14,4,10,31,32,46,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo b, 4º"
 2001,8,Barito Putera,28,12,7,9,34,27,43,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo a, 4º"
 2001,9,Persikota Tangerang,26,11,8,7,37,22,41,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 5º"
 2001,10,PSPS Pekanbaru,26,10,10,6,27,24,40,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 6º"
 2001,11,Bontang,25,12,2,11,34,29,38,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 5º"
 2001,12,Semen Padang,26,9,9,8,35,26,36,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 7º"
 2001,13,Gresik United,25,8,10,7,34,30,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 6º"
-2001,14,Persema Malang,25,8,9,8,23,24,33,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 7º"
-2001,15,Persijatim,26,9,7,10,30,36,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 8º"
-2001,16,Persipura Jayapura,25,10,2,13,30,37,32,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 8º"
-2001,17,PSBL Bandar Lampung,26,8,8,10,28,30,32,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 9º"
+2001,14,Persijatim,26,9,7,10,30,36,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 8º"
+2001,15,Persema Malang,25,8,9,8,23,24,33,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 7º"
+2001,16,PSBL Bandar Lampung,26,8,8,10,28,30,32,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 9º"
+2001,17,Persipura Jayapura,25,10,2,13,30,37,32,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 8º"
 2001,18,PSDS Deli Serdang,26,7,8,11,24,33,29,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 10º"
 2001,19,Persikab Bandung,26,7,8,11,26,36,29,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 11º"
 2001,20,Deltras,25,6,9,10,26,35,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 9º"
@@ -412,8 +412,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001,28,Putra Samarinda,13,4,2,7,13,21,14,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 14º; jogou 13 dos 25 jogos da fase (saiu no meio): abaixo dos que jogaram a fase toda"
 2002,1,Gresik United,25,13,7,5,45,24,46,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 2002,2,Persita Tangerang,25,13,5,7,48,26,44,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
-2002,3,Semen Padang,25,16,2,7,44,23,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
-2002,4,PSM Makassar,25,12,4,9,36,33,40,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
+2002,3,Semen Padang,25,16,2,7,44,23,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 51 pontos em 26 jogos, saldo +21, com a semifinal (1-1, 2-3 nos pênaltis)"
+2002,4,PSM Makassar,25,12,4,9,36,33,40,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 40 pontos em 26 jogos, saldo +1, com a semifinal (0-2)"
 2002,5,Arema,25,12,5,8,32,29,41,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo k, 4º"
 2002,6,Persija Jakarta,25,11,7,7,31,23,40,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo l, 3º"
 2002,7,Barito Putera,25,11,6,8,32,31,39,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo l, 4º"
@@ -502,8 +502,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005,28,PSPS Pekanbaru,26,6,7,13,29,42,25,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 14º; rebaixado: perdeu a repescagem dos quatro rebaixados pela vaga do Persebaya (RSSSF indo05: ""3.PSPS (Pekanbaru) ... Relegated""; Wikipédia en 2005)"
 2006,1,Persik Kediri,29,16,6,7,57,25,54,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 2006,2,PSIS Semarang,29,15,5,9,36,30,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
-2006,3,Persmin Minahasa,29,16,5,8,41,30,53,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
-2006,4,Persekabpas Pasuruan,29,14,7,8,45,31,49,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
+2006,3,Persmin Minahasa,29,16,5,8,41,30,53,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 53 pontos em 30 jogos, saldo +9, com a semifinal (1-3)"
+2006,4,Persekabpas Pasuruan,29,14,7,8,45,31,49,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 49 pontos em 30 jogos, saldo +13, com a semifinal (0-1)"
 2006,5,Arema,29,14,8,7,42,19,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo oeste, 3º"
 2006,6,Persija Jakarta,29,13,10,6,27,19,49,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo leste, 3º"
 2006,7,PSM Makassar,29,12,8,9,47,39,44,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo leste, 4º"
@@ -530,8 +530,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006,28,Persegi,26,5,6,15,24,49,21,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 14º"
 2007,1,Sriwijaya,37,21,8,8,63,33,71,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 2007,2,PSMS Medan,37,18,8,11,48,32,62,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
-2007,3,Persipura Jayapura,37,21,8,8,62,25,71,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
-2007,4,Persija Jakarta,37,19,9,9,58,42,66,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
+2007,3,Persipura Jayapura,37,21,8,8,62,25,71,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 72 pontos em 38 jogos, saldo +37, com a semifinal (0-0, 4-5 nos pênaltis)"
+2007,4,Persija Jakarta,37,19,9,9,58,42,66,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 66 pontos em 38 jogos, saldo +15, com a semifinal (0-1)"
 2007,5,Persiwa Wamena,37,18,7,12,59,34,61,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo oeste, 4º"
 2007,6,Arema,37,16,13,8,48,32,61,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo oeste, 3º"
 2007,7,Persik Kediri,37,18,6,13,65,57,60,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo leste, 3º"
@@ -653,20 +653,20 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013,18,PSPS Pekanbaru,34,4,5,25,26,107,17,,rebaixado,RSSSF (com o campeão da lista em cima),
 2014,1,Persib Bandung,26,16,6,4,53,27,54,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 2014,2,Persipura Jayapura,26,14,9,3,38,21,51,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
-2014,3,Arema,26,17,6,3,63,20,57,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
-2014,4,Pelita Jaya,26,12,7,7,34,25,43,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
+2014,3,Arema,26,17,6,3,63,20,57,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 57 pontos em 27 jogos, saldo +41, com a semifinal (1-3)"
+2014,4,Pelita Jaya,26,12,7,7,34,25,43,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"semifinalista; na ordem, a campanha: 43 pontos em 27 jogos, saldo +7, com a semifinal (0-2)"
 2014,5,Bhayangkara,26,14,9,3,54,22,48,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo 2, 4º"
 2014,6,Semen Padang,26,14,6,6,40,25,48,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo 1, 3º"
 2014,7,Mitra Kukar,26,12,6,8,42,28,42,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo 2, 3º"
 2014,8,Persela Lamongan,26,8,5,13,34,51,29,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo 1, 4º"
 2014,9,Persija Jakarta,20,9,7,4,27,15,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 5º"
-2014,10,Persiba Balikpapan,20,7,4,9,21,28,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 5º"
-2014,11,Putra Samarinda,20,6,7,7,29,22,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 6º"
-2014,12,PSM Makassar,20,7,4,9,22,26,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 7º"
-2014,13,Sriwijaya,20,6,5,9,22,29,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 6º"
-2014,14,Badak Lampung,20,6,5,9,21,29,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 8º"
-2014,15,Persiram Raja Ampat,20,6,5,9,17,21,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 9º"
-2014,16,Persepam Madura Utama,20,6,5,9,28,35,23,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 10º"
+2014,10,Putra Samarinda,20,6,7,7,29,22,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 6º"
+2014,11,PSM Makassar,20,7,4,9,22,26,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 7º"
+2014,12,Persiba Balikpapan,20,7,4,9,21,28,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 5º"
+2014,13,Persiram Raja Ampat,20,6,5,9,17,21,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 9º"
+2014,14,Persepam Madura Utama,20,6,5,9,28,35,23,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 10º"
+2014,15,Sriwijaya,20,6,5,9,22,29,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 6º"
+2014,16,Badak Lampung,20,6,5,9,21,29,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 8º"
 2014,17,Barito Putera,20,6,4,10,23,31,22,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 7º"
 2014,18,Persik Kediri,20,6,3,11,29,36,21,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 8º"
 2014,19,Gresik United,20,4,9,7,20,32,21,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 9º"
