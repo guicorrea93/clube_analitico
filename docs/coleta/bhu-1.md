@@ -56,8 +56,8 @@ Artilheiro: o publicado (RSSSF em 2007 e 2016; o quadro do artigo da Wikipédia 
 
 **Recado da revisão de 02/01/2027 (BHU1-001, 002 e o código comum):** os rebaixados de 2019 (Phuentsholing United),
 2021 (Gomo, FC Gelephu) e 2022 (FC Takin, Paro Rinpung), como os de 2023 a 2025: sem a vaga automática e fora da liga
-seguinte; o artilheiro só com duas fontes (D-75): fica 2016, e 2024 (Richard Gadze) sem o número (27 na Wikipédia, 23
-no transfermarkt); os de uma fonte só (2007, 2015, 2017, 2019, 2021, 2022) vão para a observação da edição; os jogos
+seguinte; o artilheiro só com duas fontes (D-75): fica 2016, e 2024 (Richard Gadze, Paro FC, 27: a Wikipédia e a BBS
+de 21/10/2024; 23 no transfermarkt, D-324); os de uma fonte só (2007, 2015, 2017, 2019, 2021, 2022) vão para a observação da edição; os jogos
 "bt"/"lt" da página (2003, 2007 e 2008, 7 jogos) entram sem placar como vitória ("vit_m"/"vit_v"), com os ids no fim da
 temporada, e contam na tabela.
 
@@ -358,7 +358,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 - ogol: 90 jogos; 88 placares iguais, 1 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 6 datas diferentes.
 - Wikipédia: 10 linhas da tabela iguais às da RSSSF.
 - Diferenças: 2024-10-09 Samtse FC 1-0 Phuentsholing Heroes (ogol 0-0).
-- Artilheiro: Richard Gadze, .
+- Artilheiro: Richard Gadze (Paro FC), 27.
 
 ### 2025
 

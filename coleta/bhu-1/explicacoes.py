@@ -78,17 +78,21 @@ TABELA_RSSSF: dict = {
             "jogados em 16/09 (RSSSF: \"2-0 [remaining 57']\"; o placar final, como o ogol)",
 }
 # D-75 (BHU1-002, revisão de 02/01/2027): o artilheiro só com duas fontes independentes que batem no nome e nos gols. Só
-# 2016 tem duas (a RSSSF e a Wikipédia). 2024: o transfermarkt (BH1L, torschuetzenliste saison_id 2023, a de 2024, com
-# os jogos incompletos) confirma o nome, com outro número: fica o nome sem os gols (como a prk-1 2021/22). Os de uma
+# 2016 tem duas (a RSSSF e a Wikipédia). 2024: a Wikipédia e a BBS dão 27 (D-324, caso 1); o transfermarkt (BH1L,
+# torschuetzenliste saison_id 2023, a de 2024, com os jogos incompletos) dá 23, na fonte. Os de uma
 # fonte só saem, com a fonte na observação da edição (ARTILHEIRO_UMA_FONTE); o transfermarkt não tem a lista de 2019 a
 # 2023 (saison_id 2018 a 2022 sem dados, consulta de 02/01/2027)
 ARTILHEIRO: dict = {
     "2016": [{"jogador": "Chencho Gyeltshen", "clube": "Thimphu FC", "gols": 15,
               "fonte": "RSSSF (bhutan2016: \"15 Tochencho Gyeltshen (Thimphu FC)\"; a Wikipédia dá \"Chencho Gyeltshen\", 15)"}],
-    "2024": [{"jogador": "Richard Gadze", "clube": "", "gols": None,
-              "fonte": "Wikipédia (2024 Bhutan Premier League, quadro: \"top_goalscorer\", 27 gols) e transfermarkt (BH1L, "
-                       "torschuetzenliste saison_id 2023: 1º, 23 gols, com os jogos incompletos); sem o número de gols: as "
-                       "duas fontes divergem (D-75)"}],
+    # 2024 (D-324, 02/01/2027): a BBS (a emissora pública do Butão) dá o mesmo número da Wikipédia: duas fontes
+    # independentes com o mesmo jogador e os mesmos gols (caso 1); o transfermarkt, com os jogos incompletos, na fonte
+    "2024": [{"jogador": "Richard Gadze", "clube": "Paro FC", "gols": 27,
+              "fonte": "Wikipédia (2024 Bhutan Premier League, quadro: \"top_goalscorer\", 27 gols) e BBS (bbs.bt/news/"
+                       "?p=210276, 21/10/2024, \"Paro FC dominates Bhutan Premier League, secures fourth straight "
+                       "championship\": \"their striker Richard Gadze bagging the highest goal scorer award with 27 "
+                       "goals\"; Web Archive de 21/10/2024); o transfermarkt (BH1L, torschuetzenliste saison_id 2023, com "
+                       "os jogos incompletos) dá 23 (D-75, D-324)"}],
 }
 _UMA = "; uma fonte só, fica de fora (D-75)"
 ARTILHEIRO_UMA_FONTE: dict = {
