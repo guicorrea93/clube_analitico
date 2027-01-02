@@ -10,6 +10,8 @@
 - Pendência de fonte de 25/12/2026: em 2010/11 a data e a hora do site da liga (qsl.qa; o ogol dá a data da rodada;
   datas_qsl); em 2011/12 o transfermarkt e o qsl.qa como 2ª fonte (um mando e uma data em JOGO_CORRIGE); autores dos
   gols do transfermarkt de 2011/12 em diante (autores_tm); artilheiros publicados pela RSSSF e pelo qsl.qa (artilheiro).
+- Artilheiro (D-324, 02/01/2027): a lista do qsl.qa e a soma dos gols com autor só ficam com a 2ª fonte do jogador (a
+  soma conferida, a qattops.html da RSSSF ou a tabela da página da liga na Wikipédia en) escrita na coluna fonte.
 - Datas (D-228, 25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 2 [Nov 25,26]"; 1996/97, 1998/99 e
   1999/00) fica sem data, com "data entre ... (a página dá só o intervalo)" na observação (d228).
 - D-259 (bloco de 30/12/2026): o Al-Rayyan x Al-Wakrah de 2021/22, suspenso em 08/01/2022 e completado em 10/01/2022, é um
@@ -25,8 +27,10 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
+from difflib import SequenceMatcher
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -383,11 +387,84 @@ def hora_qsl(fim: int, liga: list[dict], r: dict) -> None:
                     "hora do ogol era outra)")
 
 
+def _tokens(s: str) -> list[str]:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return [t for t in re.split(r"[^a-z]+", s) if len(t) >= 3]
+
+
+def mesmo_jogador(a: str, b: str) -> bool:
+    """O mesmo jogador em duas grafias (D-324): um nome igual ou quase igual fora do 1º nome dos dois ("Younus Mahmoud
+    Khalaf"/"Younis Mahmoud", "Rachid Rouki"/"Rachid Rokki", "Evraldo De Pereira (Cabore)"/"Caboré")."""
+    ta, tb = _tokens(a), _tokens(b)
+    for i, x in enumerate(ta):
+        for k, y in enumerate(tb):
+            if i == 0 and k == 0 and len(ta) > 1 and len(tb) > 1:
+                continue
+            if x == y or (len(x) >= 5 and SequenceMatcher(None, x, y).ratio() >= 0.8):
+                return True
+    return False
+
+
+def _celula(c: str) -> str:
+    """O conteúdo da célula da tabela da Wikipédia, sem os atributos ('rowspan="2" | x', '| x')."""
+    return re.sub(r'^\s*(?:[a-z]+="[^"]*"\s*)*\|(?!\|)', "", c).strip() if not c.lstrip().startswith(("[[", "{{")) else c.strip()
+
+
+def en_lista_artilheiros() -> dict[str, tuple[list[str], int]]:
+    """A tabela "Top goalscorers" da página da liga na Wikipédia en (wikipedia/en_qsl.txt; as células com rowspan valem
+    para as linhas de baixo): temporada -> ([jogadores], gols)."""
+    t = (DADOS / "wikipedia" / "en_qsl.txt").read_text(encoding="utf-8")
+    t = t[t.index("==Top goalscorers=="):]
+    t = t[:t.index("\n|}")]
+    pend, saida = {}, {}
+    for bloco in t.split("\n|-")[1:]:
+        linhas = [ln for ln in bloco.split("\n")[1:] if ln.startswith("|")]
+        if not linhas:
+            continue
+        pedacos = [p_ for ln in linhas for p_ in ln[1:].lstrip("|").split("||")]
+        m = re.search(r"'''(\d{4})[–-](\d{2})'''", pedacos[0])
+        if not m:
+            continue
+        cels, it = [], iter(pedacos[1:])
+        for col in range(4):   # bandeira, jogador, clube, gols
+            if pend.get(col, (0, ""))[0] > 0:
+                pend[col] = (pend[col][0] - 1, pend[col][1])
+                cels.append(pend[col][1])
+                continue
+            c = next(it, "")
+            n = re.match(r'\s*rowspan="(\d+)"', c)
+            c = _celula(c)
+            if n:
+                pend[col] = (int(n.group(1)) - 1, c)
+            cels.append(c)
+        g = re.findall(r"\d+", cels[3])
+        nomes = [x.split("|")[-1] for x in re.findall(r"\[\[([^\]]+)\]\]", cels[1])]
+        if g and nomes:
+            saida[f"{m.group(1)}/{m.group(2)}"] = (nomes, int(g[-1]))
+    return saida
+
+
+def qattops() -> dict[str, list[tuple[str, str, int]]]:
+    """A lista de artilheiros da RSSSF (rsssf/qattops.html, até 2003/04): temporada -> [(jogador, clube da página, gols)]."""
+    t = re.sub(r"<[^>]+>", "", (DADOS / "rsssf" / "qattops.html").read_text(encoding="latin-1"))
+    saida = defaultdict(list)
+    for ln in t.split("\n"):
+        m = re.match(r"^(\d{4}/\d{2})\s+(\S.*?)(?:\s*\([^)]*\))?\s{2,}(\S.*?)\s+(\d+)\s*$", ln.replace("\t", "  "))
+        if m:
+            saida[m.group(1)].append((m.group(2).strip(), m.group(3).strip(), int(m.group(4))))
+    return dict(saida)
+
+
+EN_LISTA, QATTOPS = en_lista_artilheiros(), qattops()
+
 def artilheiro(r: dict) -> tuple[list[dict], str]:
     """Os artilheiros da edição e a nota para a observação. De 2008/09 em diante, a lista oficial do qsl.qa (com o nome
     do jogador como no transfermarkt quando o artilheiro do clube na soma dos gols com autor tem até 2 gols de diferença;
     a soma diferente fica na nota). Antes: a soma dos gols com autor (ao menos 95% dos gols com autor; o publicado
-    diferente em ARTILHEIRO_DIFERENTE) ou, sem ela, o publicado pela RSSSF (ARTILHEIRO_PUBLICADO)."""
+    diferente em ARTILHEIRO_DIFERENTE) ou, sem ela, o publicado pela RSSSF (ARTILHEIRO_PUBLICADO).
+    D-324 (02/01/2027): a lista do qsl.qa e a soma só ficam com uma 2ª fonte que dê o mesmo jogador (a soma conferida, a
+    lista da RSSSF, qattops.html, ou a tabela da página da liga na Wikipédia en, EN_LISTA), escrita na coluna fonte; com
+    o mesmo número, as duas; com outro número, a D-253 (o da lista oficial, ou o da soma); uma fonte só sai, com a nota."""
     tp, fim = r["of"]["temporada"], r["fim"]
     gols_ed = sum((j["gm"] or 0) + (j["gv"] or 0) for j in r["jogos"])
     com = sum(len(j["gols"]) for j in r["jogos"])
@@ -401,16 +478,35 @@ def artilheiro(r: dict) -> tuple[list[dict], str]:
         soma = sorted(((p_, c.most_common(1)[0][0], sum(c.values())) for p_, c in por.items()), key=lambda x: -x[2])
     nota = ARTILHEIRO_DIFERENTE.get(tp, "")
     qsl = F.qsl_arquivo(fim)
+    conferida = bool(soma) and bool(r["esperados"]) and len(r["jogos"]) >= r["esperados"]   # D-324: todos os jogos
+    en = EN_LISTA.get(tp)
+    rot_en = "a Wikipédia en (tabela da página da liga)"
+    rot_soma = f"a soma dos gols com autor ({com} de {gols_ed})"
     if qsl and qsl["artilheiros"]:
         topo = max(x["gols"] for x in qsl["artilheiros"])
-        linhas = []
+        linhas, fora = [], []
         for x in (x for x in qsl["artilheiros"] if x["gols"] == topo):
             nome = x["jogador"]
             do_clube = [s_ for s_ in soma if s_[1] == x["clube"]]
             if do_clube and abs(do_clube[0][2] - topo) <= 2:
                 nome = do_clube[0][0]
+            bate, outro = [], []   # D-324: a 2ª fonte do jogador (e o número dela)
+            g_soma = next((n for p_, c, n in soma if c == x["clube"] and (mesmo_jogador(p_, nome) or
+                                                                           mesmo_jogador(p_, x["jogador"]))), None)
+            if conferida and g_soma is not None:
+                (bate if g_soma == topo else outro).append((rot_soma, g_soma))
+            if en and any(mesmo_jogador(n_, nome) or mesmo_jogador(n_, x["jogador"]) for n_ in en[0]):
+                (bate if en[1] == topo else outro).append((rot_en, en[1]))
+            if not bate and not outro:
+                fora.append(f"{x['jogador']} ({x['clube']}) {topo}")
+                continue
             linhas.append({"temporada": tp, "jogador": nome, "clube": x["clube"], "gols": topo,
-                           "fonte": f"qsl.qa (arquivo {fim - 1}/{fim}, lista oficial)" + (f"; nome do transfermarkt ({x['jogador']} no qsl.qa)" if nome != x["jogador"] else "")})
+                           "fonte": f"qsl.qa (arquivo {fim - 1}/{fim}, lista oficial)" + (f"; nome do transfermarkt ({x['jogador']} no qsl.qa)" if nome != x["jogador"] else "")
+                           + ("; confere com " + " e ".join(r_ for r_, _ in bate) if bate else "")
+                           + "".join(f"; {r_} dá o mesmo jogador com {g_}" for r_, g_ in outro)
+                           + ("" if bate else " (D-253: fica o número da lista oficial)")})
+        if fora:   # D-324: só a lista oficial dá o jogador
+            nota = "; ".join(x for x in (nota, "fora do artilheiros.csv (D-324: só o qsl.qa dá o jogador): " + ", ".join(fora)) if x)
         if soma:
             topo_s = soma[0][2]
             lider = [s_ for s_ in soma if s_[2] == topo_s]
@@ -424,10 +520,27 @@ def artilheiro(r: dict) -> tuple[list[dict], str]:
             lider = ", ".join(f"o {p_} ({c}) com {n}" for p_, c, n in soma if n == topo_s)
             return [], (f"artilheiro: sem artilheiro (D-75: nenhuma fonte confere com outra): a soma dos gols com autor "
                         f"({com} de {gols_ed}) dá {lider}; {SEM_ARTILHEIRO[tp]}")
-        igual = f"; {ARTILHEIRO_IGUAL[tp]}" if tp in ARTILHEIRO_IGUAL else ""
-        return [{"temporada": tp, "jogador": p_, "clube": c, "gols": n,
-                 "fonte": f"soma dos gols com autor ({com} de {gols_ed}){igual}"}
-                for p_, c, n in soma if n == topo_s], (f"artilheiro: {nota}" if nota else "")
+        linhas, fora = [], []
+        for p_, c, n in (x for x in soma if x[2] == topo_s):   # D-324: a 2ª fonte da soma
+            bate, outro = [], []
+            for rot, lst in (("a lista da RSSSF (qattops.html)", QATTOPS.get(tp, [])),
+                             (rot_en, [(n_, "", en[1]) for n_ in en[0]] if en else [])):
+                g_ = next((g_ for n_, _, g_ in lst if mesmo_jogador(n_, p_)), None)
+                if g_ is not None:
+                    (bate if g_ == n else outro).append((rot, g_))
+            if not conferida or not (bate or outro):
+                fora.append(f"{p_} ({c}) {n}")
+                continue
+            igual = f"; {ARTILHEIRO_IGUAL[tp]}" if tp in ARTILHEIRO_IGUAL else \
+                ("; igual " + " e ".join("à " + r_[2:] for r_, _ in bate) if bate else "")
+            linhas.append({"temporada": tp, "jogador": p_, "clube": c, "gols": n,
+                           "fonte": f"soma dos gols com autor ({com} de {gols_ed}){igual}" +
+                                    "".join(f"; {r_} dá o mesmo jogador com {g_}" for r_, g_ in outro) +
+                                    ("" if bate else " (D-253: fica o número da soma)")})
+        if fora:
+            nota = "; ".join(x for x in (nota, "fora do artilheiros.csv (D-324: só a soma dos gols com autor"
+                                         + ("" if conferida else ", sem todos os jogos") + "): " + ", ".join(fora)) if x)
+        return linhas, (f"artilheiro: {nota}" if nota else "")
     if tp in ARTILHEIRO_PUBLICADO:
         fonte, lista, conf = ARTILHEIRO_PUBLICADO[tp]
         return [{"temporada": tp, "jogador": n_, "clube": c, "gols": g, "fonte": f"{fonte}; {conf}"} for n_, c, g in lista], ""
