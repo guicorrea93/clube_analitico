@@ -5,13 +5,17 @@
 - OGOL_CORRIGE: clubes com o nome errado no calendário do ogol: chave (temporada, nome no ogol) -> {"clube", "motivo"}.
 - JOGO_CORRIGE: jogos da RSSSF com o placar ou o mando errados: chave (temporada, data, mandante, visitante) -> {"gm",
   "gv", "mandante", "visitante" (os que mudam), "motivo"}.
-- WO_SEM_GOLS: os W.O. que a RSSSF dá só com o vencedor ("lt", "bt") e que a tabela conta sem os gols: chave
-  (temporada, mandante, visitante) -> motivo.
+- VIT_SEM_GOLS: as vitórias que a RSSSF dá só com o vencedor ("lt", "bt") e a nota "[*16] w/o goals" ("sem os gols",
+  não W.O.), que a tabela conta sem os gols: chave (temporada, mandante, visitante) -> motivo (MAC1-002).
 - DATA_CAIXA: as rodadas com a data errada na RSSSF e certa nas caixas de jogo da Wikipédia.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
   "temporada/assunto" para uma segunda nota).
 - VICE: o vice que não sai da tabela: temporada -> (vice, motivo).
-- PUNICAO: os pontos tirados ou dados na tabela, com o motivo: (temporada, clube) -> motivo.
+- PUNICAO: os pontos tirados ou dados na tabela, com o motivo: (temporada, clube) -> motivo; PONTOS_CORRIGE: os pontos
+  da RSSSF que outra fonte corrige: (temporada, clube) -> (pontos, motivo).
+- REBAIXADO_FORA: os rebaixados das edições sem a tabela final, sem posição e sem números.
+- NOME_JOGADOR: grafias do mesmo autor no mesmo clube e na mesma temporada (acento, maiúscula, letra dobrada ou trocada
+  numa variante conhecida da romanização): (temporada, clube, grafia) -> a grafia única.
 - ARTILHEIROS: os artilheiros que a página da RSSSF dá (temporada -> [(jogador, clube, gols)]), só onde a lista da
   Wikipédia em inglês (Liga de Elite, "Top Goalscorers") confere (D-75); SEM_ARTILHEIRO: os que não conferem, com o
   motivo. A soma dos gols com autor não dá artilheiro (D-75: uma fonte só).
@@ -45,19 +49,25 @@ JOGO_CORRIGE: dict = {
     ("2024", "2024-07-27", "Benfica de Macau", "Must IPO"): {"mandante": "Must IPO", "visitante": "Benfica de Macau", "gm": 0,
                                                              "gv": 0, "motivo": _MANDO_2024},
 }
-WO_SEM_GOLS: dict = {
-    ("2006", "Kin Chong", "Vá Luen"): "W.O. (a RSSSF: \"Kin Chong lt Vá Luen\" na 16ª rodada e \"[*16] w/o goals rd 16\" "
-                                      "na tabela, que conta a vitória do Vá Luen sem os gols)",
-    ("2006", "MFA Development", "Vá Luen"): "W.O. (a RSSSF: \"Macao U-18 lt Vá Luen\" na 17ª rodada e \"[*17] w/o goals rd "
-                                            "17\" na tabela, que conta a vitória do Vá Luen sem os gols)",
-    ("2006", "Heng Tai", "Kuan Tai"): "W.O. (a RSSSF: \"Heng Tai bt Kuan Tai\" na 17ª rodada e \"[*17] w/o goals rd 17\" "
-                                      "na tabela, que conta a vitória do Heng Tai sem os gols)",
+# MAC1-002 (02/01/2027): "[*16] w/o goals" quer dizer "sem os gols" (a tabela conta o resultado sem o placar), não W.O.
+VIT_SEM_GOLS: dict = {
+    ("2006", "Kin Chong", "Vá Luen"): "a RSSSF dá só o vencedor (\"Kin Chong lt Vá Luen\" na 16ª rodada e \"[*16] w/o goals "
+                                      "rd 16\" na tabela: a vitória do Vá Luen contada sem os gols)",
+    ("2006", "MFA Development", "Vá Luen"): "a RSSSF dá só o vencedor (\"Macao U-18 lt Vá Luen\" na 17ª rodada e \"[*17] w/o "
+                                            "goals rd 17\" na tabela: a vitória do Vá Luen contada sem os gols)",
+    ("2006", "Heng Tai", "Kuan Tai"): "a RSSSF dá só o vencedor (\"Heng Tai bt Kuan Tai\" na 17ª rodada e \"[*17] w/o goals "
+                                      "rd 17\" na tabela: a vitória do Heng Tai contada sem os gols)",
 }
 # rodadas em que a data da RSSSF está errada e vale a da caixa de jogo da Wikipédia (o mesmo jogo, com o mesmo placar):
-# temporada -> (da rodada, até a rodada, motivo)
+# temporada -> (da rodada, até a rodada, motivo[, True: a ordem dos ids fica pela data da página])
 DATA_CAIXA: dict = {
     "2016": (10, 10, "a RSSSF dá \"[Mar 20]\" aos 5 jogos da 10ª rodada, o mesmo dia da 9ª; o ogol e as caixas de jogo da "
                      "Wikipédia dão de 25 a 27/03/2016"),
+    # MAC1-009 (02/01/2027): a 9ª rodada entre a 8ª (6 a 8/04) e a 10ª (27 a 29/04), com o mês errado na RSSSF
+    "2018": (9, 9, "a RSSSF dá \"[May 13]\", \"[May 14]\" e \"[Mar 15]\" à 9ª rodada, entre a 8ª (6 a 8/04) e a 10ª (27 a "
+                   "29/04): o mês está errado; as caixas de jogo da Wikipédia, com o relatório da federação "
+                   "(macaufa.com/pdf/2018/Match_info/League/result/First/<n>.pdf), dão 13, 14 e 15/04/2018, com os mesmos "
+                   "placares (o ogol põe a rodada em 14/04)", True),
 }
 TABELA_RSSSF: dict = {
     "2006": "a tabela da RSSSF dá à Polícia de Segurança Pública 37 gols contra e à seleção sub-18 (MFA Development) 23 gols "
@@ -92,9 +102,13 @@ PUNICAO: dict = {
                                                  "saldos dados da Polícia são outros (\"actual goal differences given: PSP "
                                                  "32-22 (cause confusion not clear)\"); fica o número da RSSSF (a ordem não "
                                                  "muda)",
-    ("2024", "Sporting de Macau"): "a RSSSF dá 9 pontos para 3-3-11 (12), sem nota; os jogos dão 12 (2 na fase regular e 10 "
-                                   "no grupo do rebaixamento) e a tabela da Wikipédia não tem ajuste; fica o número da RSSSF, "
-                                   "a confirmar (pode ser erro de digitação; a ordem não muda)",
+}
+# MAC1-003 (02/01/2027; reaberto do "falta de prova" de 30/12): a tabela da federação dá 12
+PONTOS_CORRIGE: dict = {
+    ("2024", "Sporting de Macau"): (12, "12 pontos (3-3-11) pela tabela do grupo do rebaixamento da Wikipédia zh "
+                                        "(\"2024年澳門甲組足球聯賽\", fonte: o PDF da federação, macaufa.com/uploads/ueditor/"
+                                        "file/20240805/1722841139483099.pdf: 3-3-11, 23-54, sem ajuste) e pela Wikipédia en; "
+                                        "os jogos dão 12; a RSSSF dá 9 pontos, sem nota (a ordem não muda)"),
 }
 # conferido em 30/12/2026 com a lista "Top Goalscorers" do artigo Liga de Elite da Wikipédia en (en_liga_de_elite.txt)
 ARTILHEIROS: dict = {
@@ -105,10 +119,51 @@ SEM_ARTILHEIRO: dict = {
     "2005": "a RSSSF (macao05) dá o Ka Li Man (Polícia) com 20 e a Wikipédia en (Liga de Elite, \"Top Goalscorers\") o "
             "Cheang Chon Man (Polícia) com 20; nada prova que sejam a mesma pessoa",
 }
+# D-319 (02/01/2027, MAC1-006): quem caiu no campo e ficou pela desistência ou exclusão de outro fica com a marca e a
+# nota; só o salvo pela ampliação da liga (ou rebaixamento revogado) fica sem a marca, com a nota
+_D319 = " (D-319: caiu no campo e ficou pela desistência ou exclusão de outro)"
 REBAIXADO: dict = {
     ("2005", "Kuan Tai"): (False, "a RSSSF (macao05) o dá como \"Relegated\", mas \"Kuan Tai later spared relegation due to "
-                                  "extension top level to 10 clubs\" (jogou a liga de 2006)"),
-    ("2007/08", "MFA Development"): (False, "a RSSSF (macao08) dá o Macao U-21 como \"Relegated\", mas \"Macao U-21 "
-                                            "eventually were not relegated as Monte Carlo and Vá Luen were excluded from "
-                                            "the league 2009\" (jogou a liga de 2009, como Macao U-23)"),
+                                  "extension top level to 10 clubs\" (jogou a liga de 2006): salvo pela ampliação da liga, "
+                                  "fica sem a marca (D-319)"),
+    ("2007/08", "MFA Development"): (True, "rebaixado (\"7.Macao U-21 ... Relegated\", macao08); ficou na liga de 2009 (como "
+                                           "Macao U-23): \"Macao U-21 eventually were not relegated as Monte Carlo and Vá "
+                                           "Luen were excluded from the league 2009\"" + _D319),
+    ("2013", "Kei Lun"): (True, "9º, na zona de queda da tabela da RSSSF (abaixo da linha); ficou porque \"as Kuan Tai, Lam "
+                                "Ieng and Lam Pak were all excluded or withdrew before the 2014 season, no clubs were "
+                                "relegated\" (macao2013)" + _D319),
+    ("2013", "MFA Development"): (True, "10º, na zona de queda da tabela da RSSSF (abaixo da linha); ficou porque \"as Kuan "
+                                        "Tai, Lam Ieng and Lam Pak were all excluded or withdrew before the 2014 season, no "
+                                        "clubs were relegated\" (macao2013)" + _D319),
+    ("2017", "Lai Chi"): (True, "9º, na zona de queda da tabela da RSSSF (abaixo da linha); ficou porque \"Kei Lun withdrew "
+                                "or were excluded for the 2018 season; because of this, Lai Chi remained at the top level\" "
+                                "(macao2017)" + _D319),
+    ("2024", "Sporting de Macau"): (True, "9º, na zona de queda do grupo do rebaixamento (abaixo da linha; a Wikipédia zh o dá "
+                                          "como rebaixado); ficou: \"Sporting reprieved from relegation after Monte Carlo "
+                                          "withdrew for the 2025 season\" (macao2024)" + _D319),
+}
+# código comum (e) (MAC1-005): os rebaixados da edição sem a tabela final inteira
+REBAIXADO_FORA: dict = {
+    "2002/03": [(c, "posição desconhecida; rebaixado: RSSSF (macao03: \"Relegated: Hoi Fan and Kuan Tai\")")
+                for c in ("Hoi Fan", "Kuan Tai")],
+}
+# código comum (d), 02/01/2027: grafias do mesmo autor no mesmo clube e temporada. Ficam separados (na dúvida): os nomes
+# curtos sem prova (Hugo / Hugo Afonso, Samiro / Samiro Soares, Chan Kin / Chan Kin Seng, Choi Weng / Choi Weng Sam,
+# Boakye Kwesi / John Boakye Kwesi, Geofredo de Sousa / ... Cheung, William / William Carlos, Agues Alison Brito /
+# Alison Brito, Francisco Falcao / ... de Marins, Antonio Lobo / Bruno António Lobo Brito, Rodrigo Veloso / ... Ferreira)
+# e as sílabas chinesas diferentes (Fok Iao / Iat Leng, Leong Hang / Hong, Choi Weng Sam / Sang, Chan / Chun Pak Chun,
+# Ho / Hou Man Hou, Lee Keng Pan / Pang)
+NOME_JOGADOR: dict = {
+    ("2007/08", "Monte Carlo", "Allison Brito"): "Alison Brito",
+    ("2007/08", "Monte Carlo", "Kong Cheng Ho"): "Kong Ching Ho",   # Cheng / Ching: a mesma sílaba
+    ("2007/08", "Vong Chiu", "Iou Hok Man"): "Iu Hok Man",   # Iou / Iu: a mesma sílaba
+    ("2009", "Lam Pak", "Iun Chong Fai"): "Iun Cheong Fai",   # Cheong / Chong; o Iun Cheong Fai do Lam Pak de 2007/08
+    ("2014", "Must IPO", "Cheong Kin Cheong"): "Cheong Kin Chong",
+    ("2014", "Must IPO", "Mayckol Savinio"): "Mayckol Savino",
+    ("2014", "Ka I", "Adilson Sousa da Silva"): "Adilson Sousa Da Silva",
+    ("2014", "Ka I", "Gustavo Roberto Xavier de Oliveira"): "Gustavo Roberto Xavier De Oliveira",
+    ("2014", "Ka I", "Kim Young-Bin"): "Kim Young-bin",
+    ("2014", "Monte Carlo", "Francisco Falcao de Marins"): "Francisco Falcão de Marins",
+    ("2014", "Monte Carlo", "Julio Cesár Tavares de Souza"): "Júlio César Tavares de Souza",
+    ("2014", "Sporting de Macau", "Luis Carlos Pereira Ferreira"): "Luís Carlos Pereira Ferreira",
 }

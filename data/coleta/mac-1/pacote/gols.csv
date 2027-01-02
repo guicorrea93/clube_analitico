@@ -52,7 +52,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0015,MFA Development,Lam Ga Chun,90,,normal,RSSSF
 200708-0016,Monte Carlo,Chan Kin Seng,6,,normal,RSSSF
 200708-0016,Monte Carlo,Samiro,52,,normal,RSSSF
-200708-0016,Monte Carlo,Allison Brito,65,,normal,RSSSF
+200708-0016,Monte Carlo,Alison Brito,65,,normal,RSSSF
 200708-0016,Monte Carlo,Kong Seng Ho,90,2,normal,RSSSF
 200708-0017,Lam Pak,Iun Cheong Fai,9,,normal,RSSSF
 200708-0017,Lam Pak,Iun Cheong Fai,19,,normal,RSSSF
@@ -62,8 +62,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0017,Lam Pak,Tseng Tak Hin,16,,normal,RSSSF
 200708-0017,Lam Pak,Ian Chi Pang,73,,normal,RSSSF
 200708-0018,MFA Development,Lei Chi Seng,70,,normal,RSSSF
-200708-0018,Vong Chiu,Iou Hok Man,5,,normal,RSSSF
-200708-0018,Vong Chiu,Iou Hok Man,78,,normal,RSSSF
+200708-0018,Vong Chiu,Iu Hok Man,5,,normal,RSSSF
+200708-0018,Vong Chiu,Iu Hok Man,78,,normal,RSSSF
 200708-0018,Vong Chiu,Jiu Lai Pang,35,,normal,RSSSF
 200708-0018,Vong Chiu,Iec Kim Pang,48,,normal,RSSSF
 200708-0019,Monte Carlo,Chan Kin Seng,7,,normal,RSSSF
@@ -94,7 +94,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0026,Monte Carlo,Lam Chiu Meng,20,,normal,RSSSF
 200708-0026,Monte Carlo,Chan Kin Seng,24,,normal,RSSSF
 200708-0026,Monte Carlo,Chan Kin Seng,70,,normal,RSSSF
-200708-0026,Monte Carlo,Allison Brito,74,,normal,RSSSF
+200708-0026,Monte Carlo,Alison Brito,74,,normal,RSSSF
 200708-0026,Lam Pak,Iun Cheong Fai,37,,penalti,RSSSF
 200708-0027,Hoi Fan,Hugo,27,,normal,RSSSF
 200708-0028,Vá Luen,Choi Weng,57,,normal,RSSSF
@@ -156,7 +156,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0048,Polícia de Segurança Pública,Zao Wai Chi,87,,normal,RSSSF
 200708-0048,Hoi Fan,Fok Iao Leng,45,,normal,RSSSF
 200708-0048,Hoi Fan,Fok Iao Leng,64,,normal,RSSSF
-200708-0049,Monte Carlo,Allison Brito,17,,normal,RSSSF
+200708-0049,Monte Carlo,Alison Brito,17,,normal,RSSSF
 200708-0049,Monte Carlo,Chan Pa Chun,35,,normal,RSSSF
 200708-0049,Monte Carlo,Chan Kin Seng,72,,normal,RSSSF
 200708-0049,Monte Carlo,Chan Kin Seng,90,,normal,RSSSF
@@ -171,8 +171,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0054,Vá Luen,Chen Ma Wen,75,,normal,RSSSF
 200708-0055,Lam Pak,Iun Cheong Fai,26,,normal,RSSSF
 200708-0055,Lam Pak,Ion Hei Chi,90,,normal,RSSSF
-200708-0055,Monte Carlo,Kong Cheng Ho,25,,normal,RSSSF
-200708-0055,Monte Carlo,Allison Brito,65,,normal,RSSSF
+200708-0055,Monte Carlo,Kong Ching Ho,25,,normal,RSSSF
+200708-0055,Monte Carlo,Alison Brito,65,,normal,RSSSF
 200708-0056,Vong Chiu,Chiu Lai Pang,35,,penalti,RSSSF
 200708-0056,Vong Chiu,Hoi Wai Cheong,40,,normal,RSSSF
 200708-0056,Hoi Fan,Fok Iat Leng,20,,penalti,RSSSF
@@ -234,7 +234,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0023,Lam Pak,Plíneo Tomas Vong de Souza,38,,normal,RSSSF
 2009-0023,Lam Pak,Kou Chon Seng,90,,normal,RSSSF
 2009-0025,Polícia de Segurança Pública,Chau Koi Wa,81,,normal,RSSSF
-2009-0026,Lam Pak,Iun Chong Fai,30,,normal,RSSSF
+2009-0026,Lam Pak,Iun Cheong Fai,30,,normal,RSSSF
 2009-0026,Lam Pak,Ieng Ioi,57,,normal,RSSSF
 2009-0026,Lam Pak,John Boakye Kwesi,,,normal,RSSSF
 2009-0026,MFA Development,Tam Ah Fook,12,,normal,RSSSF
@@ -343,7 +343,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0002,Lai Chi,Au Ip Nam,88,,normal,Wikipédia
 2014-0002,Lai Chi,Pang Chi Hang,70,,normal,Wikipédia
 2014-0003,Sporting de Macau,Bruno Logo,35,,normal,Wikipédia
-2014-0003,Sporting de Macau,Luis Carlos Pereira Ferreira,39,,penalti,Wikipédia
+2014-0003,Sporting de Macau,Luís Carlos Pereira Ferreira,39,,penalti,Wikipédia
 2014-0004,Must IPO,Aureo Neto,32,,normal,Wikipédia
 2014-0004,Must IPO,Aureo Neto,83,,normal,Wikipédia
 2014-0004,Must IPO,Diego Silva Patriota,45,,penalti,Wikipédia
@@ -352,16 +352,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0005,Sporting de Macau,Rodrigo Veloso Ferreira,80,,normal,Wikipédia
 2014-0007,Kei Lun,Zhao Jian,61,,normal,Wikipédia
 2014-0007,Kei Lun,Chang Gaohang,66,,normal,Wikipédia
-2014-0007,Must IPO,Mayckol Savinio,5,,normal,Wikipédia
-2014-0007,Must IPO,Mayckol Savinio,50,,normal,Wikipédia
-2014-0007,Must IPO,Mayckol Savinio,73,,normal,Wikipédia
+2014-0007,Must IPO,Mayckol Savino,5,,normal,Wikipédia
+2014-0007,Must IPO,Mayckol Savino,50,,normal,Wikipédia
+2014-0007,Must IPO,Mayckol Savino,73,,normal,Wikipédia
 2014-0007,Must IPO,Diego Silva Patriota,45,,normal,Wikipédia
 2014-0007,Must IPO,Cheong Kin Chong,72,,normal,Wikipédia
 2014-0007,Must IPO,Cheong Kin Chong,90,,normal,Wikipédia
 2014-0007,Must IPO,Chu Su Cheok,80,,normal,Wikipédia
 2014-0008,Polícia de Segurança Pública,Hoi Wai Tong,43,,normal,Wikipédia
 2014-0008,Monte Carlo,Rafael Medeiros,39,,normal,Wikipédia
-2014-0009,Ka I,Gustavo Roberto Xavier de Oliveira,8,,normal,Wikipédia
+2014-0009,Ka I,Gustavo Roberto Xavier De Oliveira,8,,normal,Wikipédia
 2014-0009,Ka I,Ho Man Hou,30,,normal,Wikipédia
 2014-0009,Ka I,Lee Keng Pan,44,,normal,Wikipédia
 2014-0009,Ka I,Christopher Nwaorou Ibe,50,,normal,Wikipédia
@@ -373,12 +373,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0011,Monte Carlo,Francisco Falcao,74,,normal,Wikipédia
 2014-0012,Sporting de Macau,Antonio Lobo,68,,normal,Wikipédia
 2014-0012,Sporting de Macau,Antonio Lobo,72,,normal,Wikipédia
-2014-0012,Sporting de Macau,Luis Carlos Pereira Ferreira,75,,normal,Wikipédia
+2014-0012,Sporting de Macau,Luís Carlos Pereira Ferreira,75,,normal,Wikipédia
 2014-0013,Polícia de Segurança Pública,Leong Chan Pong,16,,normal,Wikipédia
 2014-0013,Polícia de Segurança Pública,Un Tak Ian,58,,normal,Wikipédia
 2014-0013,Kei Lun,Cai Haojian,90,,normal,Wikipédia
 2014-0014,Lai Chi,Au Ip Nam,81,,normal,Wikipédia
-2014-0014,Must IPO,Cheong Kin Cheong,42,,normal,Wikipédia
+2014-0014,Must IPO,Cheong Kin Chong,42,,normal,Wikipédia
 2014-0014,Must IPO,Diego Silva Patriota,66,,normal,Wikipédia
 2014-0014,Must IPO,Mayckol Savino,69,,normal,Wikipédia
 2014-0014,Must IPO,Mayckol Savino,90,,normal,Wikipédia
@@ -402,8 +402,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0019,Lai Chi,Pang Chi Hang,49,,normal,Wikipédia
 2014-0019,Sporting de Macau,Bruno António Lobo Brito,17,,normal,Wikipédia
 2014-0019,Sporting de Macau,Bruno António Lobo Brito,84,,normal,Wikipédia
-2014-0019,Sporting de Macau,Luis Carlos Pereira Ferreira,39,,normal,Wikipédia
-2014-0019,Sporting de Macau,Luis Carlos Pereira Ferreira,58,,normal,Wikipédia
+2014-0019,Sporting de Macau,Luís Carlos Pereira Ferreira,39,,normal,Wikipédia
+2014-0019,Sporting de Macau,Luís Carlos Pereira Ferreira,58,,normal,Wikipédia
 2014-0020,Benfica de Macau,William Carlos,10,,normal,Wikipédia
 2014-0020,Benfica de Macau,William Carlos,13,,normal,Wikipédia
 2014-0020,Benfica de Macau,William Carlos,61,,normal,Wikipédia
@@ -417,7 +417,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0020,Benfica de Macau,Edgar Jesus Pereira Oliveira Teixeira,59,,normal,Wikipédia
 2014-0021,Monte Carlo,Leong Ka Hang,2,,normal,Wikipédia
 2014-0021,Monte Carlo,Chan Man,13,,normal,Wikipédia
-2014-0021,Monte Carlo,Francisco Falcao de Marins,24,,normal,Wikipédia
+2014-0021,Monte Carlo,Francisco Falcão de Marins,24,,normal,Wikipédia
 2014-0021,Monte Carlo,Rafael Francisco de Medeiros,32,,normal,Wikipédia
 2014-0021,Monte Carlo,Rodrigo Francisco do Carmo,65,,normal,Wikipédia
 2014-0021,Monte Carlo,Rodrigo Francisco do Carmo,82,,normal,Wikipédia
@@ -453,7 +453,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0026,Kei Lun,Chan Kin Seng,80,,normal,Wikipédia
 2014-0027,Must IPO,Mayckol Savino,25,,normal,Wikipédia
 2014-0027,Polícia de Segurança Pública,Leong Chon Kit,15,,normal,Wikipédia
-2014-0028,Ka I,Kim Young-Bin,17,,normal,Wikipédia
+2014-0028,Ka I,Kim Young-bin,17,,normal,Wikipédia
 2014-0028,Sporting de Macau,Bruno António Lobo Brito,72,,normal,Wikipédia
 2014-0029,Sporting de Macau,Rodrigo Ferreira Veloso,42,,normal,Wikipédia
 2014-0030,Benfica de Macau,Bruno Guilherme Silva Martinho,15,,normal,Wikipédia
@@ -462,8 +462,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0031,Monte Carlo,Anderson Cardona Fernandes Braz,23,,normal,Wikipédia
 2014-0031,Monte Carlo,Rodrigo Francisco do Carmo,87,,normal,Wikipédia
 2014-0032,Ka I,Ho Man Hou,53,,normal,Wikipédia
-2014-0032,Ka I,Kim Young-Bin,68,,normal,Wikipédia
-2014-0032,Ka I,Kim Young-Bin,79,,normal,Wikipédia
+2014-0032,Ka I,Kim Young-bin,68,,normal,Wikipédia
+2014-0032,Ka I,Kim Young-bin,79,,normal,Wikipédia
 2014-0032,Ka I,Carlos Reginaldo da Silva,90,,normal,Wikipédia
 2014-0032,Kei Lun,Yougeng Hu,71,,normal,Wikipédia
 2014-0033,Monte Carlo,Leong Ka Hang,78,,normal,Wikipédia
@@ -543,7 +543,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0053,Ka I,Adilson Silva,23,,normal,Wikipédia
 2014-0053,Ka I,Ho Man Hou,45,,normal,Wikipédia
 2014-0054,MFA Development,Lam Ka Seng,70,,normal,Wikipédia
-2014-0054,Monte Carlo,Julio Cesár Tavares de Souza,3,,normal,Wikipédia
+2014-0054,Monte Carlo,Júlio César Tavares de Souza,3,,normal,Wikipédia
 2014-0054,Monte Carlo,Francisco Falcão de Marins,12,,normal,Wikipédia
 2014-0054,Monte Carlo,Rodrigo Francisco do Carmo,82,,normal,Wikipédia
 2014-0055,Sporting de Macau,Luís Carlos Pereira Ferreira,14,,normal,Wikipédia
@@ -585,7 +585,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0061,Must IPO,Diego Silva Patriota,45,,penalti,Wikipédia
 2014-0063,Sporting de Macau,Bruno Brito,10,,normal,Wikipédia
 2014-0063,Sporting de Macau,Luís Carlos Pereira Ferreira,25,,normal,Wikipédia
-2014-0063,Ka I,Adilson Sousa da Silva,45,,normal,Wikipédia
+2014-0063,Ka I,Adilson Sousa Da Silva,45,,normal,Wikipédia
 2014-0065,Ka I,Leonardo Im de Abrantes,22,,normal,Wikipédia
 2014-0065,Ka I,Bruno Figueiredo,28,,normal,Wikipédia
 2014-0065,Ka I,Carlos Reginaldo da Silva,29,,normal,Wikipédia
@@ -605,7 +605,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0068,Monte Carlo,Sio Ka Un,32,,normal,Wikipédia
 2014-0068,Monte Carlo,Sio Ka Un,90,,normal,Wikipédia
 2014-0069,Polícia de Segurança Pública,Man Leong Lam,53,,normal,Wikipédia
-2014-0069,Ka I,Adilson Sousa da Silva,42,,normal,Wikipédia
+2014-0069,Ka I,Adilson Sousa Da Silva,42,,normal,Wikipédia
 2014-0069,Ka I,Carlos Reginaldo da Silva,45,,normal,Wikipédia
 2014-0069,Ka I,Ho Man Hou,51,,normal,Wikipédia
 2014-0070,Lai Chi,Au Chi Kun,7,,normal,Wikipédia

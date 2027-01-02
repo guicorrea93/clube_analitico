@@ -39,13 +39,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,8,Barra,14,0,2,12,10,64,2,,rebaixado,RSSSF,
 2002/03,1,Monte Carlo,14,10,3,1,,,33,,campeao,"RSSSF (o topo da tabela final, os 2 primeiros)",
 2002/03,2,Polícia de Segurança Pública,14,,,,,,32,,,"RSSSF (o topo da tabela final, os 2 primeiros)",
+2002/03,,Hoi Fan,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF (macao03: ""Relegated: Hoi Fan and Kuan Tai"")"
+2002/03,,Kuan Tai,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF (macao03: ""Relegated: Hoi Fan and Kuan Tai"")"
+2003/04,1,Monte Carlo,,,,,,,,,campeao,"RSSSF (macao04: ""Monte Carlo won championship"")",campeão; sem a tabela final
+2003/04,2,Polícia de Segurança Pública,,,,,,,,,,Wikipédia em português (a confirmar),"vice, a confirmar: a Wikipédia em português (""2004 Monte Carlo || Polícia""); a RSSSF só tem a tabela de 14/03/2004, com a Polícia em 2º, 7 pontos atrás do Monte Carlo, a 4 rodadas do fim (a confirmar)"
 2005,1,Polícia de Segurança Pública,14,10,2,2,41,12,32,,campeao,RSSSF,
 2005,2,Lam Pak,14,9,2,3,37,13,29,,,RSSSF,
 2005,3,Monte Carlo,14,6,5,3,32,24,23,,,RSSSF,
 2005,4,Vá Luen,14,6,4,4,23,21,22,,,RSSSF,
 2005,5,Serviços de Alfândega,14,6,3,5,24,23,21,,,RSSSF,
 2005,6,Heng Tai,14,4,2,8,29,40,14,,,RSSSF,
-2005,7,Kuan Tai,14,1,5,8,17,43,8,,,RSSSF,"a RSSSF (macao05) o dá como ""Relegated"", mas ""Kuan Tai later spared relegation due to extension top level to 10 clubs"" (jogou a liga de 2006)"
+2005,7,Kuan Tai,14,1,5,8,17,43,8,,,RSSSF,"a RSSSF (macao05) o dá como ""Relegated"", mas ""Kuan Tai later spared relegation due to extension top level to 10 clubs"" (jogou a liga de 2006): salvo pela ampliação da liga, fica sem a marca (D-319)"
 2005,8,Kei Lun,14,2,1,11,13,40,7,,rebaixado,RSSSF,
 2006,1,Lam Pak,18,15,3,0,64,8,48,,campeao,RSSSF,
 2006,2,Monte Carlo,18,13,3,2,65,23,42,,,RSSSF,
@@ -73,7 +77,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007/08,4,Vong Chiu,14,7,2,5,27,28,23,,,RSSSF,
 2007/08,5,Vá Luen,14,4,3,7,14,28,15,,,RSSSF,
 2007/08,6,Polícia de Segurança Pública,14,4,1,9,13,23,13,,,RSSSF,
-2007/08,7,MFA Development,14,4,1,9,20,35,13,,,RSSSF,"a RSSSF (macao08) dá o Macao U-21 como ""Relegated"", mas ""Macao U-21 eventually were not relegated as Monte Carlo and Vá Luen were excluded from the league 2009"" (jogou a liga de 2009, como Macao U-23)"
+2007/08,7,MFA Development,14,4,1,9,20,35,13,,rebaixado,RSSSF,"rebaixado (""7.Macao U-21 ... Relegated"", macao08); ficou na liga de 2009 (como Macao U-23): ""Macao U-21 eventually were not relegated as Monte Carlo and Vá Luen were excluded from the league 2009"" (D-319: caiu no campo e ficou pela desistência ou exclusão de outro)"
 2007/08,8,Heng Tai,14,0,1,13,7,41,1,,rebaixado,RSSSF,
 2009,1,Lam Pak,14,13,0,1,57,8,39,,campeao,RSSSF,
 2009,2,Ka I,14,12,1,1,41,10,37,,,RSSSF,
@@ -121,8 +125,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013,6,Lam Ieng,18,7,1,10,29,52,22,,,RSSSF,
 2013,7,Kuan Tai,18,6,0,12,22,35,18,,,RSSSF,
 2013,8,Must IPO,18,6,0,12,28,53,18,,,RSSSF,
-2013,9,Kei Lun,18,2,1,15,16,80,7,,,RSSSF,
-2013,10,MFA Development,18,0,0,18,8,68,0,,,RSSSF,
+2013,9,Kei Lun,18,2,1,15,16,80,7,,rebaixado,RSSSF,"9º, na zona de queda da tabela da RSSSF (abaixo da linha); ficou porque ""as Kuan Tai, Lam Ieng and Lam Pak were all excluded or withdrew before the 2014 season, no clubs were relegated"" (macao2013) (D-319: caiu no campo e ficou pela desistência ou exclusão de outro)"
+2013,10,MFA Development,18,0,0,18,8,68,0,,rebaixado,RSSSF,"10º, na zona de queda da tabela da RSSSF (abaixo da linha); ficou porque ""as Kuan Tai, Lam Ieng and Lam Pak were all excluded or withdrew before the 2014 season, no clubs were relegated"" (macao2013) (D-319: caiu no campo e ficou pela desistência ou exclusão de outro)"
 2014,1,Benfica de Macau,16,13,2,1,63,5,41,,campeao,RSSSF,
 2014,2,Sporting de Macau,16,12,2,2,41,11,38,,,RSSSF,
 2014,3,Monte Carlo,16,11,3,2,56,19,36,,,RSSSF,
@@ -160,7 +164,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2017,6,Ka I,18,6,4,8,31,42,22,,,RSSSF,
 2017,7,Sporting de Macau,18,4,4,10,16,49,16,,,RSSSF,
 2017,8,Polícia de Segurança Pública,18,2,5,11,11,42,11,,,RSSSF,
-2017,9,Lai Chi,18,2,3,13,17,68,9,,,RSSSF,
+2017,9,Lai Chi,18,2,3,13,17,68,9,,rebaixado,RSSSF,"9º, na zona de queda da tabela da RSSSF (abaixo da linha); ficou porque ""Kei Lun withdrew or were excluded for the 2018 season; because of this, Lai Chi remained at the top level"" (macao2017) (D-319: caiu no campo e ficou pela desistência ou exclusão de outro)"
 2017,10,MFA Development,18,2,3,13,19,60,9,,rebaixado,RSSSF,
 2018,1,Benfica de Macau,18,17,1,0,89,8,52,,campeao,RSSSF,
 2018,2,Must IPO,18,13,4,1,111,14,43,,,RSSSF,
@@ -228,7 +232,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2024,6,Universidade de Macau,17,9,1,7,31,27,28,,,"RSSSF (Fase final, Grupo do rebaixamento; a tabela do grupo soma as duas fases)",grupo do rebaixamento
 2024,7,Gala,17,8,3,6,46,23,27,,,"RSSSF (Fase final, Grupo do rebaixamento; a tabela do grupo soma as duas fases)",grupo do rebaixamento
 2024,8,Monte Carlo,17,6,4,7,27,23,22,,,"RSSSF (Fase final, Grupo do rebaixamento; a tabela do grupo soma as duas fases)","grupo do rebaixamento; desistiu da temporada seguinte (RSSSF: ""Withdrew"")"
-2024,9,Sporting de Macau,17,3,3,11,23,54,9,-3,,"RSSSF (Fase final, Grupo do rebaixamento; a tabela do grupo soma as duas fases)","-3 ponto(s): a RSSSF dá 9 pontos para 3-3-11 (12), sem nota; os jogos dão 12 (2 na fase regular e 10 no grupo do rebaixamento) e a tabela da Wikipédia não tem ajuste; fica o número da RSSSF, a confirmar (pode ser erro de digitação; a ordem não muda); grupo do rebaixamento"
+2024,9,Sporting de Macau,17,3,3,11,23,54,12,,rebaixado,"RSSSF (Fase final, Grupo do rebaixamento; a tabela do grupo soma as duas fases)","12 pontos (3-3-11) pela tabela do grupo do rebaixamento da Wikipédia zh (""2024年澳門甲組足球聯賽"", fonte: o PDF da federação, macaufa.com/uploads/ueditor/file/20240805/1722841139483099.pdf: 3-3-11, 23-54, sem ajuste) e pela Wikipédia en; os jogos dão 12; a RSSSF dá 9 pontos, sem nota (a ordem não muda); grupo do rebaixamento; 9º, na zona de queda do grupo do rebaixamento (abaixo da linha; a Wikipédia zh o dá como rebaixado); ficou: ""Sporting reprieved from relegation after Monte Carlo withdrew for the 2025 season"" (macao2024) (D-319: caiu no campo e ficou pela desistência ou exclusão de outro)"
 2024,10,Ka I,17,1,0,16,15,89,3,,rebaixado,"RSSSF (Fase final, Grupo do rebaixamento; a tabela do grupo soma as duas fases)",grupo do rebaixamento
 2025,1,Must IPO,17,14,2,1,78,10,44,,campeao,"RSSSF (Fase final, Grupo do título; a tabela do grupo soma as duas fases)",grupo do título
 2025,2,Shao Jiang,17,14,1,2,64,13,43,,,"RSSSF (Fase final, Grupo do título; a tabela do grupo soma as duas fases)",grupo do título

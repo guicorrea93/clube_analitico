@@ -45,8 +45,9 @@ import fontes as F  # noqa: E402
 from campeoes import DIVERGENCIA, lista, wiki_en, wiki_pt  # noqa: E402
 from clubes_mac import CLUBES, PAISES  # noqa: E402
 from edicoes import FASES  # noqa: E402
-from explicacoes import (ARTILHEIROS, CONSERTA_TEXTO, DATA_CAIXA, JOGO_CORRIGE, OGOL_CORRIGE, PUNICAO, REBAIXADO,  # noqa: E402
-                         SEM_ARTILHEIRO, TABELA_RSSSF, VICE, WO_SEM_GOLS)
+from explicacoes import (ARTILHEIROS, CONSERTA_TEXTO, DATA_CAIXA, JOGO_CORRIGE, NOME_JOGADOR, OGOL_CORRIGE,  # noqa: E402
+                         PONTOS_CORRIGE, PUNICAO, REBAIXADO, REBAIXADO_FORA, SEM_ARTILHEIRO, TABELA_RSSSF, VICE,
+                         VIT_SEM_GOLS)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -194,9 +195,8 @@ def _obs_jogo(j: dict, tp: str) -> None:
     if duvida:
         j["obs"].append(f"a RSSSF põe em dúvida o placar (\"[{duvida.group(1)}?]\"); fica o da lista")
     chave = (tp, j["mandante"], j["visitante"])
-    if chave in WO_SEM_GOLS:
-        j["awd"] = True
-        j["obs"].append(f"vitória do {j['vencedor']} por {WO_SEM_GOLS[chave]}; fica sem placar")
+    if chave in VIT_SEM_GOLS:   # MAC1-002: vitória sem placar (vit_m/vit_v), não W.O.
+        j["obs"].append(f"vitória do {j['vencedor']} sem placar conhecido: {VIT_SEM_GOLS[chave]}")
     elif j["sem_placar"]:
         res = "empate" if j["sem_placar"] == "drw" else f"vitória do {j['vencedor']}"
         j["obs"].append(f"placar não conhecido: {res} (RSSSF: \"{j['linha']}\"); a tabela conta o resultado sem os gols")
@@ -365,7 +365,23 @@ def edicao(of: dict) -> dict:
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
     caixas_wiki(tp, r["jogos"], r)
-    r["clf"] = [] if tp in SEM_CLASSIFICACAO else classificacao(tp, of, finais, pv, r)
+    if tp in SEM_CLASSIFICACAO:   # MAC1-004: o campeão e o vice, sem números
+        r["clf"] = [{"posicao": 1, "clube": of["campeao"], "jogos": None, "vitorias": None, "empates": None, "derrotas": None,
+                     "gols_pro": None, "gols_contra": None, "pontos": None, "ajuste_pontos": "", "situacao": "campeao",
+                     "fonte": f"RSSSF ({fid}: \"Monte Carlo won championship\")", "observacao": "campeão; sem a tabela final"}]
+        if tp in VICE:
+            r["clf"].append({"posicao": 2, "clube": VICE[tp][0], "jogos": None, "vitorias": None, "empates": None,
+                             "derrotas": None, "gols_pro": None, "gols_contra": None, "pontos": None, "ajuste_pontos": "",
+                             "situacao": "", "fonte": "Wikipédia em português (a confirmar)",
+                             "observacao": f"vice, a confirmar: {VICE[tp][1]}"})
+    else:
+        r["clf"] = classificacao(tp, of, finais, pv, r)
+    for c, nota in REBAIXADO_FORA.get(tp, []):   # código comum (e): sem posição e sem números, com a marca
+        assert c not in {x["clube"] for x in r["clf"]}, (tp, c)
+        r["clf"].append({"posicao": None, "clube": c, "jogos": None, "vitorias": None, "empates": None, "derrotas": None,
+                         "gols_pro": None, "gols_contra": None, "pontos": None, "ajuste_pontos": "",
+                         "situacao": "rebaixado", "fonte": "RSSSF (rebaixado fora da classificação parcial)",
+                         "observacao": nota})
     r["n"] = max(len(b) for b in lidas[0][1]["tabelas"])   # a maior tabela da primeira fase (nas parciais, a do meio)
     r["fases"] = fases(tp)
     r["formato"] = formato(tp, finais, r)
@@ -465,7 +481,7 @@ def caixas_wiki(tp: str, jogos: list[dict], r: dict) -> None:
         return
     alvo = [j for j in jogos if j["gm"] is not None and not j["awd"]]
     if tp in DATA_CAIXA:   # as rodadas com a data da RSSSF errada: a data da caixa do mesmo jogo, com o mesmo placar
-        de, ate, motivo = DATA_CAIXA[tp]
+        de, ate, motivo, *manter = DATA_CAIXA[tp]
         for j in alvo:
             if j["rodada"] is None or not de <= j["rodada"] <= ate:
                 continue
@@ -473,6 +489,8 @@ def caixas_wiki(tp: str, jogos: list[dict], r: dict) -> None:
                      (j["mandante"], j["visitante"], j["gm"], j["gv"])]
             if len(cands) == 1 and cands[0]["data"] != j["data"]:
                 j["obs"].append(f"data da caixa de jogo da Wikipédia (a RSSSF dá {j['data']}; {motivo})")
+                if manter:   # a ordem dos ids fica pela data da página (MAC1-009)
+                    j["data_ordem"] = j["data"]
                 j["data"] = cands[0]["data"]
         r["obs"].append(f"rodada {de}: a data das caixas de jogo da Wikipédia ({motivo})" if de == ate else
                         f"rodadas {de} a {ate}: a data das caixas de jogo da Wikipédia ({motivo})")
@@ -555,6 +573,11 @@ def classificacao(tp: str, of: dict, finais: list[tuple[dict, list[dict]]], pv: 
     for i, (f, x) in enumerate(linhas, 1):
         ajuste = ""
         obs = []
+        if (tp, x["clube"]) in PONTOS_CORRIGE:   # MAC1-003: os pontos de outra fonte
+            pts, motivo = PONTOS_CORRIGE[(tp, x["clube"])]
+            x = dict(x, pontos=pts)
+            obs.append(motivo)
+            r["obs"].append(f"{x['clube']}: {motivo}")
         if pv and x["v"] is not None and x["pontos"] != pv * x["v"] + x["e"]:
             ajuste = x["pontos"] - (pv * x["v"] + x["e"])
             motivo = PUNICAO.get((tp, x["clube"]), "punição ou bônus")
@@ -658,6 +681,7 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" + (" (com os pontos da fase regular)" if o > 1 else "")})
         ordem_fase = {f: k for k, (f, *_) in enumerate(r["fases"])}
         gols_ed = autores_ed = 0
+        juntados: set = set()
         # a ordem dos ids pela data lida da página (o dia da D-246 e o dia em que o jogo suspenso foi completado, D-259,
         # ficam só por dentro, em data_ordem)
         jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("rodada") or 0,
@@ -672,6 +696,8 @@ def main() -> None:
                 esp = "awd"
                 if j["gm"] is not None:
                     obs.append("decidido fora de campo: placar dado" + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
+            elif j["gm"] is None and j.get("sem_placar") in ("bt", "lt", "drw"):   # MAC1-001/002: sem placar, com o resultado
+                esp = "emp" if j["sem_placar"] == "drw" else "vit_m" if j["vencedor"] == j["mandante"] else "vit_v"
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
                          "data": j["data"], "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"],
                          "gols_mandante": j["gm"], "gols_visitante": j["gv"], "penaltis_mandante": j["pm"],
@@ -681,10 +707,15 @@ def main() -> None:
             usados |= {j["mandante"], j["visitante"]}
             gols_ed += (j["gm"] or 0) + (j["gv"] or 0) if not j["awd"] else 0
             for g in j["gols"]:
-                go_l.append(dict(g, partida_id=pid))
+                nome = NOME_JOGADOR.get((tp, g["clube"], g["jogador"]))   # código comum (d): a grafia única
+                if nome:
+                    juntados.add(f"{g['jogador']} = {nome} ({g['clube']})")
+                go_l.append(dict(g, partida_id=pid, jogador=nome or g["jogador"]))
                 autores_ed += 1
             for c in j["cartoes"]:
                 ca_l.append(dict(c, partida_id=pid))
+        if juntados:
+            ed_l[-1]["observacao"] += ("; " if ed_l[-1]["observacao"] else "") +                 "grafias do mesmo autor juntadas (mesmo clube e temporada): " + "; ".join(sorted(juntados))
         for c in r["clf"]:
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])

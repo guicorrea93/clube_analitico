@@ -52,16 +52,21 @@ Kei; Ka I = Windsor Arch Ka I = Tak Chun Ka I; Serviços de Alfândega = Políci
 Polícia de Segurança Pública = Polícia; as seleções de base de Macau (sub-18 em 2006, sub-19 em 2007, sub-21 em 2007/08,
 sub-23 de 2009 a 2011) e o MFA Development (2012 a 2019) num clube só, o MFA Development.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2007, o Keong Sai excluído; 2010, 2013 e 2025); os W.O. de
-2006 sem placar, com o vencedor ("lt", "bt"; a tabela da RSSSF conta o resultado sem os gols); os resultados sem placar
-de 2001/02 a 2003/04 ficam sem placar, com o vencedor ou o empate na observação; o jogo com só o intervalo ("[Dec 2,3]",
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2007, o Keong Sai excluído; 2010, 2013 e 2025); os resultados só
+com o vencedor ou o empate ("bt", "lt", "drw"; de 2001/02 a 2003/04 e os três de 2006 com "[*16] w/o goals", que quer
+dizer "sem os gols", não W.O.) ficam sem placar, com resultado_especial vit_m, vit_v ou emp (código comum de 02/01/2027),
+e a tabela os conta sem os gols; o jogo com só o intervalo ("[Dec 2,3]",
 "[Feb 15-18]") fica sem data, com "data entre ... (a página dá só o intervalo)" (D-228); o dia com "?" ("[Feb 8?]")
 fica, com "data incerta (a página: 08/02?)" (D-246); o jogo sem a data exata ("[Dec]", "[dates?]") fica sem data, com o
 texto na observação; o jogo completado depois do minuto em que parou (2014 e 2023) fica com a data do início e
-"suspenso em ... e completado em ..." (D-259). Correções com prova em `coleta/mac-1/explicacoes.py`.
-Classificação: a tabela final da RSSSF; em 2024 e 2025, o grupo do título e depois o do rebaixamento. 3 pontos por
-vitória. Artilheiro: o da página da RSSSF (2001/02, 2005 e 2021) ou a soma dos gols com autor quando ao menos 95% dos
-gols têm autor.
+"suspenso em ... e completado em ..." (D-259); a 9ª rodada de 2018 com as datas das caixas de jogo da Wikipédia (a
+RSSSF erra o mês). Correções com prova em `coleta/mac-1/explicacoes.py`. As grafias do mesmo autor no mesmo clube e
+temporada (acento, maiúscula, letra dobrada, variante da romanização) ficam juntas (`explicacoes.NOME_JOGADOR`).
+Classificação: a tabela final da RSSSF; em 2024 e 2025, o grupo do título e depois o do rebaixamento; 2003/04 só com o
+campeão e o vice; os rebaixados de 2002/03 sem posição; o rebaixado no campo que ficou pela desistência ou exclusão de
+outro fica com a marca e a nota (D-319: 2007/08, 2013, 2017, 2024); o salvo pela ampliação fica sem (2005 Kuan Tai); os
+pontos do Sporting em 2024 pela tabela da federação (12). 3 pontos por vitória. Artilheiro: só com duas fontes que se
+conferem (D-75: a página da RSSSF e a Wikipédia en, 2001/02 e 2021).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (de cada fase e grupo); a tabela da RSSSF contra a da
 Wikipédia; os placares da RSSSF contra os do ogol, da matriz (por mando) e das caixas de jogo da Wikipédia; a lista de

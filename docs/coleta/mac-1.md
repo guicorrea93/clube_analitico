@@ -35,16 +35,21 @@ Kei; Ka I = Windsor Arch Ka I = Tak Chun Ka I; Serviços de Alfândega = Políci
 Polícia de Segurança Pública = Polícia; as seleções de base de Macau (sub-18 em 2006, sub-19 em 2007, sub-21 em 2007/08,
 sub-23 de 2009 a 2011) e o MFA Development (2012 a 2019) num clube só, o MFA Development.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2007, o Keong Sai excluído; 2010, 2013 e 2025); os W.O. de
-2006 sem placar, com o vencedor ("lt", "bt"; a tabela da RSSSF conta o resultado sem os gols); os resultados sem placar
-de 2001/02 a 2003/04 ficam sem placar, com o vencedor ou o empate na observação; o jogo com só o intervalo ("[Dec 2,3]",
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2007, o Keong Sai excluído; 2010, 2013 e 2025); os resultados só
+com o vencedor ou o empate ("bt", "lt", "drw"; de 2001/02 a 2003/04 e os três de 2006 com "[*16] w/o goals", que quer
+dizer "sem os gols", não W.O.) ficam sem placar, com resultado_especial vit_m, vit_v ou emp (código comum de 02/01/2027),
+e a tabela os conta sem os gols; o jogo com só o intervalo ("[Dec 2,3]",
 "[Feb 15-18]") fica sem data, com "data entre ... (a página dá só o intervalo)" (D-228); o dia com "?" ("[Feb 8?]")
 fica, com "data incerta (a página: 08/02?)" (D-246); o jogo sem a data exata ("[Dec]", "[dates?]") fica sem data, com o
 texto na observação; o jogo completado depois do minuto em que parou (2014 e 2023) fica com a data do início e
-"suspenso em ... e completado em ..." (D-259). Correções com prova em `coleta/mac-1/explicacoes.py`.
-Classificação: a tabela final da RSSSF; em 2024 e 2025, o grupo do título e depois o do rebaixamento. 3 pontos por
-vitória. Artilheiro: o da página da RSSSF (2001/02, 2005 e 2021) ou a soma dos gols com autor quando ao menos 95% dos
-gols têm autor.
+"suspenso em ... e completado em ..." (D-259); a 9ª rodada de 2018 com as datas das caixas de jogo da Wikipédia (a
+RSSSF erra o mês). Correções com prova em `coleta/mac-1/explicacoes.py`. As grafias do mesmo autor no mesmo clube e
+temporada (acento, maiúscula, letra dobrada, variante da romanização) ficam juntas (`explicacoes.NOME_JOGADOR`).
+Classificação: a tabela final da RSSSF; em 2024 e 2025, o grupo do título e depois o do rebaixamento; 2003/04 só com o
+campeão e o vice; os rebaixados de 2002/03 sem posição; o rebaixado no campo que ficou pela desistência ou exclusão de
+outro fica com a marca e a nota (D-319: 2007/08, 2013, 2017, 2024); o salvo pela ampliação fica sem (2005 Kuan Tai); os
+pontos do Sporting em 2024 pela tabela da federação (12). 3 pontos por vitória. Artilheiro: só com duas fontes que se
+conferem (D-75: a página da RSSSF e a Wikipédia en, 2001/02 e 2021).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (de cada fase e grupo); a tabela da RSSSF contra a da
 Wikipédia; os placares da RSSSF contra os do ogol, da matriz (por mando) e das caixas de jogo da Wikipédia; a lista de
@@ -364,10 +369,11 @@ campeões contra as da Wikipédia em inglês e em português.
 - Formato: pontos corridos, 10 clubes, turno e returno.
 - Jogos: RSSSF.
 - a caixa de jogo da Wikipédia de 05/05 dá Chao Pak Kei (Must IPO) 2-2 Hang Sai; a RSSSF e o ogol dão 10-0, que fecha a tabela da RSSSF e a da Wikipédia: erro da caixa.
+- rodada 9: a data das caixas de jogo da Wikipédia (a RSSSF dá "[May 13]", "[May 14]" e "[Mar 15]" à 9ª rodada, entre a 8ª (6 a 8/04) e a 10ª (27 a 29/04): o mês está errado; as caixas de jogo da Wikipédia, com o relatório da federação (macaufa.com/pdf/2018/Match_info/League/result/First/<n>.pdf), dão 13, 14 e 15/04/2018, com os mesmos placares (o ogol põe a rodada em 14/04)).
 - ogol: 90 iguais, 0 diferentes.
 - tabela da RSSSF (calculada dos jogos): 10 iguais, 0 diferentes.
 - tabela da Wikipédia: 10 iguais, 0 diferentes.
-- caixas da Wikipédia: 84 iguais, 1 diferentes.
+- caixas da Wikipédia: 89 iguais, 1 diferentes.
 - Diferenças: 2018-05-05 Must IPO 10-0 Hang Sai (caixa da Wikipédia 2-2).
 
 ### 2019
@@ -431,7 +437,7 @@ campeões contra as da Wikipédia em inglês e em português.
 - a fase regular em turno único (10 clubes) e a fase final em dois grupos de 5 (o do título e o do rebaixamento), em turno e returno, com os pontos e os números da fase regular; o Monte Carlo desistiu da temporada de 2025 e o Sporting de Macau ficou na 1ª divisão.
 - o ogol dá outro placar em alguns jogos (2015, 2016, 2019 e 2026; os da RSSSF fecham a tabela dela e, de 2015 a 2019, batem com as caixas de jogo ou a matriz da Wikipédia), o mando trocado em outros (2010, 2011, 2019 e 2024, contra a matriz da Wikipédia) e não tem alguns jogos: ficam os da RSSSF.
 - jogo corrigido: o mando dos dois jogos do Benfica de Macau com o Must IPO (Chao Pak Kei) no grupo do título está trocado na RSSSF ("Chao Pak Kei 3-4 Benfica" em 16/06 e "Benfica 0-0 Chao Pak Kei" em 27/07): o ogol ("Benfica de Macau 4-3 Must IPO" em 16/06 e "Must IPO 0-0 Benfica de Macau" em 27/07) e a matriz do grupo do título na Wikipédia (Benfica 4-3 na linha do Benfica; 0-0 na do Must IPO, fonte Soccerway) dão o Benfica como mandante em 16/06; o placar de cada data é o mesmo nas três fontes, e a tabela não muda.
-- Sporting de Macau: -3 ponto(s) na tabela da RSSSF (a RSSSF dá 9 pontos para 3-3-11 (12), sem nota; os jogos dão 12 (2 na fase regular e 10 no grupo do rebaixamento) e a tabela da Wikipédia não tem ajuste; fica o número da RSSSF, a confirmar (pode ser erro de digitação; a ordem não muda)).
+- Sporting de Macau: 12 pontos (3-3-11) pela tabela do grupo do rebaixamento da Wikipédia zh ("2024年澳門甲組足球聯賽", fonte: o PDF da federação, macaufa.com/uploads/ueditor/file/20240805/1722841139483099.pdf: 3-3-11, 23-54, sem ajuste) e pela Wikipédia en; os jogos dão 12; a RSSSF dá 9 pontos, sem nota (a ordem não muda).
 - ogol: 83 iguais, 0 diferentes.
 - tabela da RSSSF (calculada dos jogos): 20 iguais, 0 diferentes.
 - tabela da Wikipédia: 10 iguais, 0 diferentes.
