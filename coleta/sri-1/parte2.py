@@ -20,11 +20,12 @@ Classificação: o campeão e o vice pela final; depois a fase alcançada (D-02,
 (da semifinal para trás); nas temporadas com o Super 8, a tabela do Super 8; depois os outros da primeira fase. Entre os
 eliminados na mesma fase, sem isento (D-295, 02/01/2027, SRI1-003), pela campanha toda (_campanha: a tabela da primeira
 fase e os jogos do mata-mata; a decisão nos pênaltis conta como empate; o jogo dado sem placar, como vitória sem gols),
-por jogo quando o número de jogos difere, depois o saldo e os gols pró (no mesmo grupo e com os mesmos pontos, a ordem
-da tabela); com isento (quem não jogou as mesmas fases), pelos pontos da primeira fase (a última fase de liga que todos
+por jogo só quando os grupos têm tamanhos diferentes (D-263, RC5-673), depois o saldo e os gols pró (RC5-674; a ordem
+da tabela do grupo só quando a campanha empata em tudo); com isento (quem não jogou as mesmas fases), pelos pontos da primeira fase (a última fase de liga que todos
 jogaram, D-268). A posição no grupo antes dos pontos (opção C da D-247) foi recusada. Mudam 2007 (Negombo Youth 3º, New
-Young's 4º: os dois com 23 pontos em 11 jogos, +13 e +10) e 2013 (Saunders 11º, 21 pontos em 16 jogos, à frente do
-Upcountry Lions, 22 em 18: por jogo). Os números somam as tabelas das fases de liga e de grupos (sem
+Young's 4º: os dois com 23 pontos em 11 jogos, +13 e +10). Em 2013 os dois grupos têm 10 clubes: pontos crus (D-263,
+RC5-673), Upcountry Lions 11º (22 pontos em 18 jogos) e Saunders 12º (21 em 16; os jogos que faltavam no grupo A não
+foram disputados). Os números somam as tabelas das fases de liga e de grupos (sem
 o mata-mata).
 
 Uso: trechos(tp) -> [(fase, linhas)]; edicao(of, I) -> o mesmo dicionário de importar.edicao (I é o importar).
@@ -194,15 +195,16 @@ def _campanha(linha_de: dict[str, dict], jogos: list[dict], pv: int) -> dict[str
 def _ordem_eliminados(clubes: list[str], linha_de: dict[str, dict], tam: dict[str, int],
                       camp: dict | None = None) -> list[str]:
     """Os eliminados na mesma fase (D-02, D-263). Sem isento (todos jogaram as mesmas fases) e com os números, pela
-    campanha toda (D-295: camp, _campanha): os pontos (por jogo quando o número de jogos difere), no mesmo grupo a ordem
-    da tabela, entre grupos o saldo e os gols pró. Com isento ou sem os números, pela primeira fase (a última fase de liga
+    campanha toda (D-295: camp, _campanha): os pontos (por jogo só quando os grupos têm tamanhos diferentes, D-263;
+    RC5-673), depois o saldo e os gols pró (RC5-674); a ordem da tabela do grupo só quando a campanha empata em tudo.
+    Com isento ou sem os números, pela primeira fase (a última fase de liga
     que todos jogaram, D-268): num grupo só, a ordem da tabela; entre grupos, os pontos (por jogo, com o saldo e os gols
     pró por jogo, só quando os grupos têm tamanhos diferentes, D-247), depois o saldo e os gols pró (no mesmo grupo e com
     os mesmos pontos, a ordem da tabela). A posição no grupo antes dos pontos (opção C da D-247) foi recusada."""
     grupos = {linha_de[c]["grupo"] for c in clubes}
     if camp is not None and clubes and all(camp.get(c) for c in clubes) and \
             len({frozenset(camp[c]["fases"]) for c in clubes}) == 1:
-        pj = len({camp[c]["jogos"] for c in clubes}) > 1
+        pj = len({tam[linha_de[c]["grupo"]] for c in clubes}) > 1   # D-263: só com grupos de tamanhos diferentes
 
         def cv(c, k):
             x = camp[c]
@@ -210,12 +212,9 @@ def _ordem_eliminados(clubes: list[str], linha_de: dict[str, dict], tam: dict[st
             return v / x["jogos"] if pj else v
 
         def cmp_c(a, b):
-            if cv(a, "p") != cv(b, "p"):
-                return -1 if cv(a, "p") > cv(b, "p") else 1
-            if linha_de[a]["grupo"] != linha_de[b]["grupo"]:
-                for k in ("s", "g"):
-                    if cv(a, k) != cv(b, k):
-                        return -1 if cv(a, k) > cv(b, k) else 1
+            for k in ("p", "s", "g"):   # D-295: o saldo e os gols pró da campanha antes da ordem do grupo
+                if cv(a, k) != cv(b, k):
+                    return -1 if cv(a, k) > cv(b, k) else 1
             return (linha_de[a]["pos"] or 99) - (linha_de[b]["pos"] or 99)
 
         return sorted(clubes, key=cmp_to_key(cmp_c))

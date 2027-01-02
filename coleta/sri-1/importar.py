@@ -44,6 +44,7 @@ from campeoes import lista, wiki_lista  # noqa: E402
 from clubes_sri import CLUBES, clube  # noqa: E402
 from explicacoes import (ARTILHEIRO, ARTILHEIRO_FORA, CONSERTA_TEXTO, JOGO_CORRIGE, JOGO_FORA, MANUAL,  # noqa: E402
                          REBAIXADO, REBAIXADO_FORA, REPETIDOS, TABELA_RSSSF)
+from explicacoes import NOME_CAIXA  # noqa: E402
 from ler_rsssf import ARQUIVO, anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -478,8 +479,8 @@ def autores_caixas(r: dict, liga: list[dict]) -> None:
             a, b = w["gols"] if direto else w["gols"][::-1]
             if a is None or b is None or (len(a), len(b)) != (j["gm"], j["gv"]):
                 break
-            j["gols"] = [{"clube": c, "jogador": nome, "minuto": mi, "acrescimo": ac, "tipo": tipo,
-                          "fonte": "Wikipédia (caixa de jogo)"} for c, lado in ((j["mandante"], a), (j["visitante"], b))
+            j["gols"] = [{"clube": c, "jogador": NOME_CAIXA.get((r["tp"], c, nome), nome), "minuto": mi, "acrescimo": ac,
+                          "tipo": tipo, "fonte": "Wikipédia (caixa de jogo)"} for c, lado in ((j["mandante"], a), (j["visitante"], b))
                          for nome, mi, ac, tipo in lado]
             j["gols_texto"] = ""
             n += 1

@@ -202,3 +202,10 @@ REBAIXADO: dict = {
     **{("2018/19", c): (True, _REF_2019) for c in ("Matara City SC", "Solid SC", "Java Lane SC", "Pelicans SC",
                                                      "Saunders SC")},
 }
+# o nome do autor nas caixas de jogo da Wikipédia -> o do artilheiro, quando o link da caixa confirma (D-313; D-324,
+# 02/01/2027): (temporada, clube, nome na caixa) -> o que fica. 2021: "[[Senal Sandesh Pingho|Sandesh Pingho]]" nas caixas
+# é o "[[Senal Sandesh Pingho]] (10 goals)" do artigo e o "10 Shenal Sandesh (Blue Star SC)" da RSSSF (srilanka2022)
+NOME_CAIXA: dict = {
+    ("2021", "Blue Star SC", "Sandesh Pingho"): "Shenal Sandesh",
+    ("2021", "Blue Star SC", "Sandesh Pingo"): "Shenal Sandesh",
+}
