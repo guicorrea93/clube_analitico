@@ -158,7 +158,8 @@ ARTILHEIRO_CONFERE: dict = {
     "2025/26": "o transfermarkt (lista de artilheiros da MLD1 2025/26, baixada em 02/01/2027: \"Sergio Mendi\", 1º com 12 "
                "gols) e a Wikipédia (a tabela \"Top scorers\" do artigo da temporada, 12) conferem o Sergio Mendigutxia "
                "(Maziya); a Wikipédia também dá 12 ao Mohamed Naim (Buru Sports Club, 12 na soma) e ao Ali Fasir (New "
-               "Radiant, 10 na soma): fonte única, ficam de fora (D-75)",
+               "Radiant, 10 na soma), que o transfermarkt não dá com 12: fonte única (a soma vem das caixas de jogo da "
+               "mesma Wikipédia e não conta como 2ª fonte), ficam de fora (D-75, D-324)",
 }
 # as edições em que só parte dos artilheiros da soma tem a segunda fonte: temporada -> os nomes que ficam
 ARTILHEIRO_SO: dict = {"2025/26": {"Sergio Mendigutxia"}}
