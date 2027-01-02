@@ -238,6 +238,8 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-303 (inventário, Peru, 30/12):** A Liga Mayor de Fútbol de Lima 1976-1982 entra como ajuste do per-2 (2º nível de cada época), não como competição própria. Ids: IR2-D1, INVS-039.
 - **D-304 (Oceania, nzl-1 2021, 30/12):** As ligas regionais de 2021 (fase nacional cancelada) entram no nzl-1 como edição só com a fase regional e sem campeão, com a nota; ajuste da coleta Oceania. Ids: IR4-D1.
 - **D-305 (Oceania, ncl-1, 30/12):** O Championnat des Îles de 2001 a 2011 fica fora, como fase classificatória de ilha não coletada (como Bahamas e Ilhas Virgens Americanas); a relação passa a dizer "fora, decidido". Ids: IR4-D2.
+- **D-306 (Brasil, ES 1977, 02/01/2027):** Dentro de cada bloco da D-294, vale a campanha toda (D-295, sem isento), como o pacote: Vitória 5º; o Santos fica à frente do Leão; nenhum pódio muda. Ids: BR30-D1, RC5-491.
+- **D-307 (Brasil, jogos "cancelled"/"annulled", 02/01/2027):** Caso a caso: os 4 anulados de fato saem da conta (MG 1920-0031 e MG 1955-0039, jogados de novo; MG 1933-0060 e RN 1986-0026, sem novo jogo; D-59); os 8 em que a palavra é de outra linha da página (GO 1985-0153, MG 1958-0177, PB 1931-0026, PB 1932-0019, 0023, 0025, 0037, PE 1986-0071) ficam e contam, só sem a nota no texto dos autores; nenhum campeão nem vice muda. Ids: BR29-D1, RC5-509.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4153,6 +4155,15 @@ Respondidas em 30/12 pela recomendação. Provas: revisao/RC6/brutos/decisoes_IR
 | D-303 | inventário, Peru | a Liga Mayor de Fútbol de Lima 1976-1982 entra como ajuste do per-2 (2º nível de cada época), não como competição própria |
 | D-304 | Oceania, nzl-1 2021 | as ligas regionais de 2021 (fase nacional cancelada) entram no nzl-1 como edição só com a fase regional e sem campeão, com a nota; ajuste da coleta Oc... |
 | D-305 | Oceania, ncl-1 | o Championnat des Îles de 2001 a 2011 fica fora, como fase classificatória de ilha não coletada (como Bahamas e Ilhas Virgens Americanas); a relação p... |
+
+## Decisões novas (02/01/2027, Brasil: reconferência do 596e7d9d7)
+
+Respondidas em 02/01 pela recomendação. Provas: revisao/RC6/brutos/decisoes_BR29.md e decisoes_BR30.md.
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-306 | Brasil, ES 1977 | dentro de cada bloco da D-294, vale a campanha toda (D-295, sem isento), como o pacote: Vitória 5º; o Santos fica à frente do Leão; nenhum pódio muda |
+| D-307 | Brasil, jogos "cancelled"/"annulled" | caso a caso: os 4 anulados de fato saem da conta (MG 1920-0031 e MG 1955-0039, jogados de novo; MG 1933-0060 e RN 1986-0026, sem novo jogo; D-59); os ... |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

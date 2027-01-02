@@ -1,0 +1,155 @@
+FASE? AC 2001: linha 120 (último jogo 130) fase='2º Turno' cf=True bate 3/6; 3º site Independência -> Independência
+   página: ['Vasco da Gama', 'Rio Branco', 'Independência', 'Andirá', 'ADESG', 'Atlético']
+AM 1999: linha 130 (último jogo 113) fase='Final Table (Second Stage)' cf=True bate 5/7; 3º site Nacional-AM -> Nacional-AM
+   página: ['São Raimundo', 'Rio Negro', 'Nacional', 'Fast Clube', 'América', 'Clíper', 'Sul América']
+AM 2003: linha 135 (último jogo 130) fase='Final Standings' cf=True bate 3/6; 3º site São Raimundo -> São Raimundo
+   página: ['Nacional', 'Rio Negro', 'São Raimundo', 'Sul América', 'Clíper', 'América']
+3º! AM 2006: linha 248 (último jogo 239) fase='2. Turno - Stage Final:' cf=True bate 7/10; 3º site Rio Negro-AM -> Nacional-AM
+   página: ['São Raimundo', 'Fast Clube', 'Nacional', 'Rio Negro', 'Sul América', 'Grêmio Coariense', 'Libermorro', 'Princesa do Solimões', 'América', 'Clíper']
+BA 1943: linha 258 (último jogo 249) fase='Segundo Turno:' cf=True bate 0/6; 3º site Vitória -> Vitória
+   página: ['Galícia', 'Botafogo', 'Vitória', 'Ypiranga', 'Bahia', 'Guarany']
+BA 1945: linha 332 (último jogo 319) fase='Terceiro Turno:' cf=True bate 3/6; 3º site Vitória -> Vitória
+   página: ['Bahia', 'Galícia', 'Vitória', 'Botafogo', 'Ypiranga', 'Guarany']
+3º! BA 1948: linha 435 (último jogo 421) fase='Final:' cf=True bate 1/7; 3º site Ypiranga-BA -> Vitória
+   página: ['Bahia', 'Galícia', 'Vitória', 'Ypiranga', 'São Cristóvão', 'Botafogo', 'Guarany']
+FASE? BA 1951: linha 513 (último jogo 524) fase='Classifica��o Final:' cf=True bate 4/7; 3º site Bahia -> Bahia
+   página: ['Ypiranga', 'Vitória', 'Bahia', 'Galícia', 'Botafogo', 'Guarany', 'São Cristóvão']
+BA 1953: linha 123 (último jogo 117) fase='Turno Final' cf=True bate 7/7; 3º site Bahia -> Bahia
+   página: ['Vitória', 'Botafogo', 'Bahia', 'Ypiranga', 'Galícia', 'São Cristóvão', 'Guarany']
+BA 1983: linha 691 (último jogo 684) fase='Superturno:' cf=True bate 7/12; 3º site Fluminense-BA -> Fluminense-BA
+   página: ['Bahia', 'Catuense', 'Fluminense', 'Serrano', 'Vitória', 'Galícia', 'Leônico', 'Itabuna', 'Redenção', 'Botafogo', 'Atlético', 'Bahia de Feira']
+FASE? BA 2009: linha 332 (último jogo 364) fase='Primeira Fase' cf=True bate 8/12; 3º site Fluminense-BA -> Fluminense-BA
+   página: ['Vitória', 'Bahia', 'Fluminense', 'Atlético', 'Vitória da Conquista', 'Itabuna', 'Colo-Colo', 'Camaçari', 'Ipitanga', 'Madre de Deus', 'Feirense', 'Poções']
+3º! CE 1994: linha 2246 (último jogo 2121) fase='Championship Final' cf=True bate 2/11; 3º site Fortaleza -> Guarany
+   página: ['Ferroviário', 'Ceará', 'Guarany', 'Fortaleza', 'Itapipoca', 'Tiradentes', 'Icasa', 'Quixadá', 'Guarani', 'Calouros do Ar', 'América']
+FASE? DF 1987: linha 241 (último jogo 272) fase='3. Turno' cf=True bate 2/8; 3º site Guará -> Guará
+   página: ['Brasília', 'Taguatinga', 'Guará', 'Ceilândia', 'Sobradinho', 'Tiradentes', 'Gama', 'Planaltina']
+FASE? DF 1995: linha 229 (último jogo 258) fase='2. Turno - Final' cf=True bate 4/10; 3º site Guará -> Guará
+   página: ['Gama', 'Brasília', 'Guará', 'Planaltina', 'Sobradinho', 'Ceilandense', 'Tiradentes', 'Taguatinga', 'Samambaia', 'Comercial']
+ES 2004: linha 272 (último jogo 253) fase='2º Turno' cf=True bate 8/9; 3º site Rio Branco-ES -> Rio Branco-ES
+   página: ['Serra', 'Estrela do Norte', 'Rio Branco', 'Desportiva', 'São Mateus', 'CTE/Colatina', 'Vilavelhense', 'Vitória', 'Tupy']
+FASE? ES 2005: linha 269 (último jogo 307) fase='2º Turno' cf=True bate 5/9; 3º site São Mateus -> São Mateus
+   página: ['Serra', 'Estrela do Norte', 'São Mateus', 'Jaguaré', 'Vitória', 'CTE/Colatina', 'Vilavelhense', 'Cachoeiro', 'Veneciano']
+MA 1983: linha 461 (último jogo 455) fase='Final standings:' cf=True bate 4/10; 3º site Sampaio Corrêa -> Sampaio Corrêa
+   página: ['Moto Club', 'Maranhão', 'Sampaio Corrêa', 'Expressinho', 'Tupan', 'Imperatriz', 'São José', 'Boa Vontade', 'Tocantins', 'Vitória do Mar']
+3º! MA 1985: linha 403 (último jogo 390) fase='Final standings:' cf=True bate 8/10; 3º site Maranhão -> Imperatriz
+   página: ['Sampaio Corrêa', 'Moto Club', 'Imperatriz', 'Maranhão', 'Tocantins', 'Tupan', 'Expressinho', 'Boa Vontade', 'Vitória do Mar', 'São José']
+MA 1989: linha 454 (último jogo 441) fase='Final standings' cf=True bate 8/10; 3º site Sampaio Corrêa -> Sampaio Corrêa
+   página: ['Moto Club', 'Maranhão', 'Sampaio Corrêa', 'Caxiense', 'Expressinho', 'Tupan', 'Imperatriz', 'Vitória do Mar', 'Tocantins', 'Boa Vontade']
+MA 1990: linha 467 (último jogo 452) fase='Final standings' cf=True bate 10/12; 3º site Bacabal -> Bacabal
+   página: ['Sampaio Corrêa', 'Moto Club', 'Bacabal', 'Maranhão', 'Imperatriz', 'Caxiense', 'Pinheiro', 'Expressinho', 'Tocantins', 'Tupan', 'Vitória do Mar', 'Boa Vontade']
+MA 2008: linha 435 (último jogo 413) fase='Final Standings                           AP' cf=True bate 9/10; 3º site Bacabal -> Bacabal
+   página: ['Moto Club', 'Sampaio Corrêa', 'Bacabal', 'Imperatriz', 'São José', 'Nacional', 'Maranhão', 'Itinga', 'Santa Quitéria', 'Chapadinha']
+MA 2009: linha 441 (último jogo 417) fase='Final Standings                             AP' cf=True bate 7/10; 3º site Nacional-MA -> Nacional-MA
+   página: ['JV Lideral', 'Sampaio Corrêa', 'Nacional', 'São José', 'Bacabal', 'Maranhão', 'Imperatriz', 'Iape', 'Moto Club', 'Itinga']
+MA 2010: linha 264 (último jogo 239) fase='Final Standings' cf=True bate 7/9; 3º site IAPE -> IAPE
+   página: ['Sampaio Corrêa', 'Santa Quitéria', 'IAPE', 'Maranhão', 'Imperatriz', 'São José', 'Nacional', 'Bacabal', 'Viana']
+MG 1955: linha 461 (último jogo 440) fase='Final standings:' cf=True bate 5/9; 3º site Villa Nova-MG -> Villa Nova-MG
+   página: ['Atlético', 'Democrata', 'Villa Nova', 'América', 'Siderúrgica', 'Cruzeiro', 'Asas', 'Metalusina', 'Sete de Setembro']
+FASE? MG 1961: linha 538 (último jogo 593) fase='Final table' cf=True bate 11/14; 3º site Atlético-MG -> Atlético-MG
+   página: ['Cruzeiro', 'América', 'Atlético', 'Democrata-SL', 'Guarani', 'Uberaba', 'Siderúrgica', 'Pedro Leopoldo', 'Villa Nova', 'Valeriodoce', 'Renascença', 'Bela Vista', 'Sete de Setembro', 'Meridional']
+MG 1974: linha 488 (último jogo 461) fase='Final Phase' cf=False bate 14/14; 3º site Caldense -> Caldense
+   página: ['Cruzeiro', 'Atlético', 'Caldense', 'Uberaba', 'América', 'Valeriodoce', 'Villa Nova', 'Nacional-M', 'ESAB', 'Atlético-TC', 'Sete de Setembro', 'Uberlândia', 'União Tijucana', 'Nacional-U']
+3º! MG 1985: linha 680 (último jogo 666) fase='Final standings:' cf=True bate 12/14; 3º site Valeriodoce -> América-MG
+   página: ['Atlético', 'Cruzeiro', 'América', 'Tupi', 'Valeriodoce', 'Uberaba', 'Uberlândia', 'Democrata/GV', 'Democrata/SL', 'Fabril', 'XV de Novembro', 'Nacional', 'Guarani', 'Villa Nova']
+MG 1986: linha 585 (último jogo 557) fase='Final standings:    M   W   D   L  GF-GA  Pts' cf=True bate 13/16; 3º site Uberlândia -> Uberlândia
+   página: ['Atlético', 'Cruzeiro', 'Uberlândia', 'América', 'Fabril', 'Valeriodoce', 'Esportivo', 'Caldense', 'Tupi', 'Uberaba', 'Nacional', 'Democrata-SL', 'Democrata-GV', 'Villa Nova', 'Guarani', 'XV de Novembro']
+3º! MG 1987: linha 733 (último jogo 716) fase='Final standings:' cf=True bate 9/16; 3º site Atlético-MG -> Uberlândia
+   página: ['Cruzeiro', 'Atlético', 'Uberlândia', 'Tupi', 'América', 'Esportivo', 'Uberaba', 'Caldense', 'Valeriodoce', 'Fabril', 'Villa Nova', 'Rio Branco', 'Democrata-SL', 'Nacional', 'Atlético-TC', 'Democrata-GV']
+3º! MG 1988: linha 458 (último jogo 434) fase='Final table       M  W  D  L  GF-GA Pts' cf=True bate 13/16; 3º site Esportivo-MG -> Fabril
+   página: ['Atlético', 'Cruzeiro', 'Fabril', 'Valeriodoce', 'Uberlândia', 'Esportivo', 'América', 'Democrata-SL', 'Caldense', 'Uberaba', 'Tupi', 'Villa Nova', 'Nacional-U', 'Rio Branco', 'Sport', 'Minas EC']
+MG 1993: linha 581 (último jogo 559) fase='Final standings:' cf=True bate 23/23; 3º site Cruzeiro -> Cruzeiro
+   página: ['América', 'Atlético/BH', 'Cruzeiro', 'Democrata/GV', 'Araxá', 'Uberlândia', 'Caldense', 'Valeriodoce', 'Ipiranga', 'Democrata/SL', 'URT', 'Flamengo', 'Patrocinense', 'Atlético/TC', 'Mamoré', 'Rio Branco', 'Villa Nova', 'Tupi', 'Uberaba', 'Trespontano', 'Juventus', 'Alfenense', 'Nacional']
+MG 2009: linha 305 (último jogo 290) fase='Final standings:' cf=True bate 10/12; 3º site Boa Esporte -> Boa Esporte
+   página: ['Cruzeiro', 'Atlético', 'Ituiutaba', 'Rio Branco', 'América', 'Democrata', 'Tupi', 'Uberaba', 'Uberlândia', 'Villa Nova', 'Social', 'Guarani']
+FASE? MT 1998: linha 114 (último jogo 142) fase='Second Phase:' cf=True bate 2/6; 3º site Barra do Garças -> Barra do Garças
+   página: ['Sinop', 'Oper rio (VG)', 'Barra do Garças', 'União', 'Dom Bosco', 'Cáceres']
+PA 1974: linha 257 (último jogo 245) fase='Final standings:' cf=True bate 5/9; 3º site Tuna Luso -> Tuna Luso
+   página: ['Remo', 'Paysandu', 'Tuna Luso', 'Sporting', 'Liberato de Castro', 'Sport Belém', 'Júlio César', 'Tiradentes', 'Sacramenta']
+PA 1979: linha 299 (último jogo 280) fase='Final standings:' cf=True bate 2/6; 3º site Tuna Luso -> Tuna Luso
+   página: ['Remo', 'Paysandu', 'Tuna Luso', 'Sport Belém', 'Tiradentes', 'Liberato de Castro']
+3º! PA 1981: linha 306 (último jogo 294) fase='Final standings:' cf=True bate 4/7; 3º site Izabelense -> Tuna Luso
+   página: ['Paysandu', 'Remo', 'Tuna Luso', 'Izabelense', 'Pinheirense', 'Sport Belém', 'Tiradentes']
+PA 1989: linha 350 (último jogo 342) fase='Final standings' cf=True bate 9/11; 3º site Tuna Luso -> Tuna Luso
+   página: ['Remo', 'Paysandu', 'Tuna Luso', 'Vila Nova', 'Izabelense', 'Pinheirense', 'Sport Belém', 'Santa Rosa', 'Elo', 'Independente', 'Tiradentes']
+PA 1991: linha 318 (último jogo 305) fase='Final standings:' cf=True bate 7/9; 3º site Paysandu -> Paysandu
+   página: ['Remo', 'Tuna Luso', 'Paysandu', 'Izabelense', 'Pinheirense', 'Sport Belém', 'Tiradentes', 'Santa Rosa', 'Independente']
+PA 1993: linha 401 (último jogo 395) fase='Final standings (some results missing):' cf=True bate 9/11; 3º site Tuna Luso -> Tuna Luso
+   página: ['Remo', 'Paysandu', 'Tuna Luso', 'Pinheirense', 'Marituba', 'Izabelense', 'Bragantino', 'Sport Belém', 'Tiradentes', 'Independente', 'Santa Rosa']
+PA 2005: linha 375 (último jogo 351) fase='Second Stage - Overall Table' cf=True bate 11/14; 3º site Abaeté -> Abaeté
+   página: ['Paysandu', 'Remo', 'Abaeté', 'São Raimundo', 'Águia', 'Pedreira', 'Castanhal', 'Ananindeua', 'Bragantino', 'Carajás', 'Tuna Luso', 'Sport Belém', 'Vênus', 'Independente']
+RJ 2006: linha 261 (último jogo 256) fase='Championship Finals' cf=True bate 6/12; 3º site América-RJ -> América-RJ
+   página: ['Botafogo', 'Madureira', 'América', 'Cabofriense', 'Americano', 'Friburguense', 'Volta Redonda', 'Fluminense', 'Vasco da Gama', 'Nova Igua�u', 'Flamengo', 'Portuguesa']
+3º! RJ 2012: linha 534 (último jogo 527) fase='FINALS:' cf=True bate 9/16; 3º site Vasco -> Flamengo
+   página: ['Fluminense', 'Botafogo', 'Flamengo', 'Vasco da Gama', 'Resende', 'Volta Redonda', 'Macaé', 'Friburguense', 'Nova Iguaçu', 'Boavista', 'Duque de Caxias', 'Madureira', 'Bangu', 'Olaria', 'Bonsucesso', 'Americano']
+FASE? 3º! RJ 2022: linha 220 (último jogo 322) fase='Final table:            MP  V   D  L  GF-GA  Pts' cf=True bate 4/12; 3º site Botafogo -> Vasco
+   página: ['Fluminense', 'Flamengo', 'Vasco da Gama', 'Botafogo', 'Nova Iguaçu', 'Portuguesa', 'Resende', 'Audax Rio', 'Madureira', 'Bangu', 'Boavista', 'Volta Redonda']
+3º! RN 1943: linha 111 (último jogo 94) fase='Final standings:' cf=True bate 5/6; 3º site Atlético Potiguar -> ABC
+   página: ['Santa Cruz/N', 'América', 'ABC', 'Atlético', 'Alecrim', 'Baependi']
+FASE? RN 1953: linha 125 (último jogo 138) fase='Final Standings' cf=True bate 5/7; 3º site Santa Cruz Esporte e Cultura -> Santa Cruz Esporte e Cultura
+   página: ['ABC', 'América', 'Santa Cruz/N', 'Alecrim', 'Riachuelo', 'Potiguar/P', 'Atlético']
+RN 1958: linha 182 (último jogo 169) fase='Final standings' cf=True bate 2/6; 3º site Riachuelo-RN -> Riachuelo-RN
+   página: ['ABC', 'América', 'Riachuelo', 'Alecrim', 'Santa Cruz/N', 'Atlético']
+RN 1960: linha 176 (último jogo 171) fase='Final standings' cf=True bate 3/5; 3º site Riachuelo-RN -> Riachuelo-RN
+   página: ['ABC', 'Alecrim', 'Riachuelo', 'Globo/N', 'Atlético']
+RN 1961: linha 209 (último jogo 204) fase='Final standings' cf=True bate 3/6; 3º site Riachuelo-RN -> Riachuelo-RN
+   página: ['ABC', 'Atlético', 'Riachuelo', 'Globo/N', 'Alecrim', 'Ferroviário']
+RN 1963: linha 252 (último jogo 247) fase='Final standings' cf=True bate 3/8; 3º site Globo SC -> Globo SC
+   página: ['Alecrim', 'ABC', 'Globo/N', 'Riachuelo', 'Atlético', 'Ferroviário', 'Santa Cruz/N', 'Potiguar/P']
+RN 1964: linha 181 (último jogo 177) fase='DECISÃO' cf=True bate 4/8; 3º site Ferroviário-RN -> Ferroviário-RN
+   página: ['Alecrim', 'ABC', 'Ferroviário', 'Globo/N', 'Potiguar/P', 'Atlético', 'Riachuelo', 'Santa Cruz/N']
+RN 1965: linha 151 (último jogo 144) fase='Final standings:' cf=True bate 4/6; 3º site Ferroviário-RN -> Ferroviário-RN
+   página: ['ABC', 'Alecrim', 'Ferroviário', 'Santa Cruz/N', 'Atlético', 'Riachuelo']
+3º! RN 1966: linha 182 (último jogo 175) fase='Final standings:' cf=True bate 2/7; 3º site Riachuelo-RN -> América-RN
+   página: ['ABC', 'Alecrim', 'América', 'Riachuelo', 'Atlético', 'Ferroviário', 'Santa Cruz/N']
+RN 1969: linha 230 (último jogo 223) fase='Final standings:' cf=True bate 5/7; 3º site Alecrim -> Alecrim
+   página: ['América', 'ABC', 'Alecrim', 'Ferroviário', 'Atlético', 'Riachuelo', 'Racing']
+RN 1971: linha 217 (último jogo 210) fase='Final standings:' cf=True bate 6/8; 3º site Força e Luz-RN -> Força e Luz-RN
+   página: ['ABC', 'América', 'Força e Luz', 'Alecrim', 'Monte Castelo', 'Atlético', 'Ferroviário', 'Riachuelo']
+3º! RN 1972: linha 161 (último jogo 144) fase='Final standings:' cf=True bate 5/7; 3º site Força e Luz-RN -> América-RN
+   página: ['ABC', 'Alecrim', 'América', 'Força e Luz', 'Riachuelo', 'Atlético', 'Ferroviário']
+RN 1973: linha 136 (último jogo 122) fase='Final standings:' cf=True bate 3/7; 3º site Força e Luz-RN -> Força e Luz-RN
+   página: ['ABC', 'América', 'Força e Luz', 'Ferroviário', 'Riachuelo', 'Alecrim', 'Atlético']
+RN 1976: linha 358 (último jogo 351) fase='Final standings:' cf=True bate 8/10; 3º site Potiguar -> Potiguar
+   página: ['ABC', 'América', 'Potiguar/M', 'Baraúnas', 'Alecrim', 'Potyguar/CN', 'Riachuelo', 'Força e Luz', 'Ferroviário', 'Atlético']
+RN 1979: linha 399 (último jogo 392) fase='Final standings:' cf=True bate 10/12; 3º site Baraúnas -> Baraúnas
+   página: ['América', 'ABC', 'Baraúnas', 'Potiguar/M', 'Alecrim', 'Força e Luz', 'Atlético', 'Potyguar/CN', 'Ferroviário', 'Caicó', 'Macau', 'Riachuelo']
+RN 1980: linha 353 (último jogo 346) fase='Final standings:' cf=True bate 2/6; 3º site Baraúnas -> Baraúnas
+   página: ['América', 'ABC', 'Baraúnas', 'Alecrim', 'Potyguar/CN', 'Potiguar/M']
+RN 1981: linha 308 (último jogo 295) fase='Final standings:' cf=True bate 6/8; 3º site Baraúnas -> Baraúnas
+   página: ['América', 'ABC', 'Baraúnas', 'Potyguar/CN', 'Alecrim', 'Atlético', 'Riachuelo', 'Ferroviário']
+RN 1986: linha 354 (último jogo 347) fase='Final standings:' cf=True bate 3/7; 3º site América-RN -> América-RN
+   página: ['Alecrim', 'ABC', 'América', 'Potiguar/M', 'Baraúnas', 'Riachuelo', 'Atlético']
+RN 1989: linha 333 (último jogo 326) fase='Final standings:' cf=True bate 4/6; 3º site Alecrim -> Alecrim
+   página: ['América', 'ABC', 'Alecrim', 'Baraúnas', 'Potiguar/M', 'Riachuelo']
+RN 1991: linha 371 (último jogo 364) fase='Final standings:' cf=True bate 2/6; 3º site Potiguar -> Potiguar
+   página: ['América', 'ABC', 'Potiguar', 'Alecrim', 'Potyguar', 'Atlético']
+FASE? RN 1997: linha 216 (último jogo 257) fase='Final Table:' cf=True bate 0/9; 3º site Potiguar -> Potiguar
+   página: ['ABC', 'América', 'Potiguar', 'Alecrim', 'Baraúnas', 'Pauferrense', 'Parnamirim', 'Força e Luz', 'Fluminense']
+RS 1987: linha 502 (último jogo 487) fase='FINAL STANDINGS:' cf=True bate 9/14; 3º site Esportivo-RS -> Esportivo-RS
+   página: ['Grêmio', 'Inter', 'Esportivo', 'Caxias', 'Juventude', 'Brasil/PE', 'Inter/SM', 'Santa Cruz', 'São Paulo/RG', 'Passo Fundo', 'Pelotas', 'Lajeadense', 'Nh', 'São Borja']
+FASE? SC 1998: linha 245 (último jogo 313) fase='Final:' cf=True bate 5/10; 3º site Avaí -> Avaí
+   página: ['Criciúma', 'Tubarão', 'Avaí', 'Brusque', 'Chapecoense', 'Figueirense', 'Joinville', 'Atlético', 'Blumenau', 'Marcílio Dias']
+SC 2008: linha 342 (último jogo 337) fase='Final standings:' cf=True bate 8/12; 3º site Avaí -> Avaí
+   página: ['Figueirense', 'Criciúma', 'Avaí', 'Metropolitano', 'Marcílio Dias', 'Joinville', 'Hermann Aichinger', 'Chapecoense', 'Cidade Azul', 'Guarani', 'Juventus', 'Brusque']
+SC 2009: linha 312 (último jogo 307) fase='Final standings:' cf=True bate 8/10; 3º site Joinville -> Joinville
+   página: ['Avaí', 'Chapecoense', 'Joinville', 'Criciúma', 'Figueirense', 'Hermann Aichinger', 'Brusque', 'Metropolitano', 'Marcílio Dias', 'Atlético Tubarão']
+3º! SE 1974: linha 267 (último jogo 249) fase='Final standings:' cf=True bate 10/12; 3º site Cotinguiba -> Itabaiana
+   página: ['Sergipe', 'Confiança', 'Itabaiana', 'Vasco', 'Cotinguiba', 'Lagarto', 'Maruinense', 'Propriá', 'Estanciano', 'América', 'Santa Cruz', 'Olímpico']
+SE 1978: linha 505 (último jogo 497) fase='Final standings:' cf=True bate 1/9; 3º site Vasco-SE -> Vasco-SE
+   página: ['Itabaiana', 'Sergipe', 'Vasco', 'Confiança', 'Lagarto', 'Propriá', 'Maruinense', 'Olímpico', 'Santa Cruz']
+SE 1985: linha 330 (último jogo 316) fase='Final standings:' cf=True bate 5/8; 3º site Vasco-SE -> Vasco-SE
+   página: ['Sergipe', 'Itabaiana', 'Vasco', 'Estanciano', 'Santa Cruz', 'Confiança', 'Maruinense', 'Lagarto']
+SE 1991: linha 359 (último jogo 352) fase='Final standings:' cf=True bate 6/9; 3º site Itabaiana -> Itabaiana
+   página: ['Sergipe', 'Confiança', 'Itabaiana', 'Maruinense', 'Estanciano', 'Amadense', 'União', 'Lagarto', 'Olímpico']
+FASE? SE 1995: linha 423 (último jogo 477) fase='2. Turno - Overall Table (1st phases of both stages)' cf=True bate 6/10; 3º site Itabaiana -> Itabaiana
+   página: ['Sergipe', 'Confiança', 'Itabaiana', 'Cotinguiba', 'Olímpico', 'Vasco', 'Maruinense', 'Guarany', 'Gararu', 'São Cristóvão']
+SE 2008: linha 241 (último jogo 228) fase='Final standings:' cf=True bate 6/10; 3º site São Cristóvão-SE -> São Cristóvão-SE
+   página: ['Confiança', 'Sergipe', 'São Cristóvão', 'Itabaiana', 'Olímpico', 'América', 'São Domingos', 'Guarany', 'Pirambu', 'Boca Júnior']
+SE 2009: linha 350 (último jogo 343) fase='Final standings:' cf=True bate 5/10; 3º site Sete de Junho -> Sete de Junho
+   página: ['Confiança', 'Sergipe', 'Sete de Junho', 'Itabaiana', 'São Domingos', 'América', 'Olímpico', 'Guarany', 'São Cristóvão', 'Canindé']
+SE 2011: linha 431 (último jogo 425) fase='Final Standings:' cf=True bate 6/10; 3º site Sergipe -> Sergipe
+   página: ['River Plate', 'São Domingos', 'Sergipe', 'Confiança', 'Guarany', 'Socorrense', 'Olímpico', 'Itabaiana', 'Estanciano', 'América']
+TO 2003: linha 173 (último jogo 166) fase='Final Standings' cf=True bate 10/10; 3º site Tocantinópolis -> Tocantinópolis
+   página: ['Palmas', 'Gurupi', 'Tocantinópolis', 'Miracema', 'Intercap', 'Atlético Tocantinense', 'Interporto', 'Araguaína', 'Colinas', 'Alvorada']
+TOTAL {'edições': 77, 'tabela antes do último jogo': 13, 'antes e números não batem (suspeita de fase)': 13}

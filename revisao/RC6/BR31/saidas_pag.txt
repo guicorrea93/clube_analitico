@@ -1,0 +1,270 @@
+##### SAÍRAM da tabela da página: 79
+AC 1996 [RC5-517] CALC novo=site; 3º site Independência 8e11 Vasco da Gama-AC novo Independência
+   8e11: ['Juventus-AC', 'Rio Branco-AC', 'Vasco da Gama-AC', 'Independência', 'Atlético-AC', 'ADESG', 'Grêmio Acreano', 'Andirá-AC']
+   novo: ['Juventus-AC', 'Rio Branco-AC', 'Independência', 'Vasco da Gama-AC', 'Atlético-AC', 'ADESG', 'Grêmio Acreano', 'Andirá-AC']
+AL 1987 [RC5-517] CALC novo=site; 3º site ASA 8e11 CSA novo ASA
+   8e11: ['CRB', 'CSE', 'CSA', 'Penedense', 'Comercial-AL', 'Capelense-AL', 'São Domingos', 'Cruzeiro-AL', 'Ferroviário-AL', 'ASA']
+   novo: ['CRB', 'CSE', 'ASA', 'CSA', 'Comercial-AL', 'Penedense', 'Capelense-AL', 'São Domingos', 'Cruzeiro-AL', 'Ferroviário-AL']
+AL 1997 [RC5-517] CALC novo=site; 3º site ASA 8e11 Miguelense novo ASA
+   8e11: ['CSA', 'CRB', 'Miguelense', 'Dínamo EC-AL', 'Comercial-AL', 'Zumbi', 'ASA', 'Sporting FC', 'Capela', 'São Domingos']
+   novo: ['CSA', 'CRB', 'ASA', 'Miguelense', 'Comercial-AL', 'Sporting FC', 'Zumbi', 'Dínamo EC-AL', 'Capela', 'São Domingos']
+AL 2004 [-] CALC novo=site; 3º site CRB 8e11 CRB novo CRB
+   8e11: ['Corinthians-AL', 'Coruripe', 'CRB', 'Bom Jesus-AL', 'Murici', 'ASA', 'CSE', 'Capela']
+   novo: ['Corinthians-AL', 'Coruripe', 'CRB', 'ASA', 'Bom Jesus-AL', 'Murici', 'CSE', 'Capela']
+AL 2007 [RC5-490 (as 11 de 8e11)] CALC novo=site; 3º site CRB 8e11 ASA novo CRB
+   8e11: ['Coruripe', 'Corinthians-AL', 'ASA', 'CRB', 'Murici', 'Penedense', 'Igaci', 'Ipanema-AL', 'CSA', 'CSE']
+   novo: ['Coruripe', 'Corinthians-AL', 'CRB', 'Penedense', 'ASA', 'Murici', 'Igaci', 'Ipanema-AL', 'CSA', 'CSE']
+AM 1996 [RC5-517] CALC novo≠8e11≠site; 3º site Rio Negro-AM 8e11 São Raimundo novo Rio Negro-AM
+   8e11: ['Nacional-AM', 'Cliper', 'São Raimundo', 'Sul América', 'Rio Negro-AM', 'Princesa', 'Fast-AM', 'Libermorro', 'América-AM']
+   novo: ['Nacional-AM', 'Cliper', 'Rio Negro-AM', 'São Raimundo', 'Fast-AM', 'Princesa', 'Sul América', 'América-AM', 'Libermorro']
+   site: ['Nacional-AM', 'Cliper', 'Rio Negro-AM', 'São Raimundo', 'Sul América', 'Princesa', 'Fast-AM', 'Libermorro', 'América-AM']
+AM 1997 [-] CALC novo=8e11; 3º site Sul América 8e11 Sul América novo Sul América
+BA 1966 [-] CALC novo=8e11; 3º site Ypiranga-BA 8e11 Ypiranga-BA novo Ypiranga-BA
+BA 1967 [-] CALC novo=site; 3º site Fluminense-BA 8e11 Fluminense-BA novo Fluminense-BA
+   8e11: ['Bahia', 'Galícia', 'Fluminense-BA', 'Flamengo-BA', 'Itabuna-BA', 'Conquista 1967', 'Colo Colo-BA', 'Vitória', 'Leônico-BA', 'Bahia de Feira', 'Vitória de Ilhéus', 'Botafogo-BA', 'Ypiranga-BA', 'São Cristóvão-BA']
+   novo: ['Bahia', 'Galícia', 'Fluminense-BA', 'Flamengo-BA', 'Itabuna-BA', 'Vitória', 'Leônico-BA', 'Bahia de Feira', 'Conquista 1967', 'Colo Colo-BA', 'Vitória de Ilhéus', 'Botafogo-BA', 'Ypiranga-BA', 'São Cristóvão-BA']
+BA 2013 [D-296] CALC novo=site; 3º site Juazeirense 8e11 Juazeirense novo Juazeirense
+   8e11: ['Vitória', 'Bahia', 'Juazeirense', 'Vitória da Conquista', 'Bahia de Feira', 'Juazeiro', 'Botafogo-BA', 'Jacuipense', 'Serrano-BA', 'Fluminense-BA', 'Atlético-BA', 'Feirense']
+   novo: ['Vitória', 'Bahia', 'Juazeirense', 'Juazeiro', 'Bahia de Feira', 'Vitória da Conquista', 'Botafogo-BA', 'Feirense', 'Jacuipense', 'Serrano-BA', 'Fluminense-BA', 'Atlético-BA']
+CE 2004 [RC5-490 (as 11 de 8e11)] CALC novo=site; 3º site Limoeiro 8e11 Limoeiro novo Limoeiro
+   8e11: ['Fortaleza', 'Ceará', 'Limoeiro', 'Atlético Cearense', 'Itapipoca', 'Quixadá', 'Ferroviário-CE', 'Boa Viagem', 'Maranguape', 'Icasa']
+   novo: ['Fortaleza', 'Ceará', 'Limoeiro', 'Atlético Cearense', 'Itapipoca', 'Quixadá', 'Icasa', 'Ferroviário-CE', 'Boa Viagem', 'Maranguape']
+CE 2013 [D-296] CALC novo=site; 3º site Icasa 8e11 Icasa novo Icasa
+   8e11: ['Ceará', 'Guarany', 'Icasa', 'Horizonte', 'Tiradentes-CE', 'Ferroviário-CE', 'Guarani de Juazeiro', 'Fortaleza', 'Crato', 'São Benedito', 'Maracanã']
+   novo: ['Ceará', 'Guarany', 'Icasa', 'Fortaleza', 'Horizonte', 'Tiradentes-CE', 'Ferroviário-CE', 'Guarani de Juazeiro', 'Crato', 'São Benedito', 'Maracanã']
+ES 1985 [-] CALC novo=8e11; 3º site Estrela do Norte 8e11 Estrela do Norte novo Estrela do Norte
+ES 1987 [-] CALC novo=8e11; 3º site Desportiva-ES 8e11 Desportiva-ES novo Desportiva-ES
+ES 1999 [-] CALC novo=8e11; 3º site Rio Branco-ES 8e11 Rio Branco-ES novo Rio Branco-ES
+ES 2001 [-] CALC novo=8e11; 3º site Serra 8e11 Serra novo Serra
+ES 2007 [-] CALC novo=8e11; 3º site Colatinense 8e11 Colatinense novo Colatinense
+GO 1996 [RC5-518] CALC novo=site; 3º site Anápolis 8e11 Vila Nova-GO novo Anápolis
+   8e11: ['Goiás', 'Atlético-GO', 'Vila Nova-GO', 'Itumbiara', 'Santa Helena', 'Jataiense', 'CRAC', 'América-GO', 'Anapolina', 'Caldas', 'Goiatuba EC', 'Anápolis']
+   novo: ['Goiás', 'Atlético-GO', 'Anápolis', 'Vila Nova-GO', 'Itumbiara', 'Santa Helena', 'Jataiense', 'CRAC', 'América-GO', 'Anapolina', 'Caldas', 'Goiatuba EC']
+GO 1997 [RC5-517] CALC novo=site; 3º site Jataiense 8e11 Bom Jesus EC novo Jataiense
+   8e11: ['Goiás', 'CRAC', 'Bom Jesus EC', 'Vila Nova-GO', 'Itumbiara', 'Anápolis', 'Jataiense', 'Goiânia', 'Anapolina', 'América-GO', 'Santa Helena', 'Atlético-GO', 'Aparecidense']
+   novo: ['Goiás', 'CRAC', 'Jataiense', 'Vila Nova-GO', 'Santa Helena', 'Atlético-GO', 'Itumbiara', 'Anápolis', 'Bom Jesus EC', 'Anapolina', 'Goiânia', 'América-GO', 'Aparecidense']
+GO 2000 [RC5-517] CALC novo=site; 3º site Anápolis 8e11 Goianésia novo Anápolis
+   8e11: ['Goiás', 'Anapolina', 'Goianésia', 'Anápolis', 'Goiânia', 'Rioverdense', 'Caldas', 'União Inhumas', 'Aparecida-GO', 'Goiatuba EC', 'Minaçu', 'Atlético-GO', 'Itumbiara', 'Vila Nova-GO']
+   novo: ['Goiás', 'Anapolina', 'Anápolis', 'Caldas', 'Goianésia', 'Goiânia', 'Rioverdense', 'Minaçu', 'União Inhumas', 'Atlético-GO', 'Goiatuba EC', 'Aparecida-GO', 'Itumbiara', 'Vila Nova-GO']
+GO 2004 [RC5-518] CALC novo=site; 3º site Goiás 8e11 Jataiense novo Goiás
+   8e11: ['CRAC', 'Vila Nova-GO', 'Jataiense', 'Grêmio Anápolis', 'Anapolina', 'Itumbiara', 'Novo Horizonte', 'Goiatuba EC', 'Anápolis', 'Rioverdense', 'Real-GO', 'Goiás']
+   novo: ['CRAC', 'Vila Nova-GO', 'Goiás', 'Jataiense', 'Grêmio Anápolis', 'Anapolina', 'Itumbiara', 'Novo Horizonte', 'Goiatuba EC', 'Anápolis', 'Rioverdense', 'Real-GO']
+GO 2007 [RC5-518] CALC novo=site; 3º site Vila Nova-GO 8e11 Canedense novo Vila Nova-GO
+   8e11: ['Atlético-GO', 'Goiás', 'Canedense', 'Trindade', 'Anapolina', 'Jataiense', 'Rioverdense', 'Goiânia', 'Vila Nova-GO', 'Itumbiara', 'CRAC', 'Mineiros']
+   novo: ['Atlético-GO', 'Goiás', 'Vila Nova-GO', 'Itumbiara', 'CRAC', 'Mineiros', 'Canedense', 'Trindade', 'Anapolina', 'Jataiense', 'Rioverdense', 'Goiânia']
+MA 1986 [RC5-519,RC5-490 (as 11 de 8e11)] CALC novo=site; 3º site Tupan 8e11 Imperatriz novo Tupan
+   8e11: ['Sampaio Corrêa', 'Maranhão', 'Imperatriz', 'Tupan', 'Moto Club', 'Americano-MA', 'Expressinho', 'Tocantins-MA', 'Lago Verde', 'Vitória do Mar']
+   novo: ['Sampaio Corrêa', 'Maranhão', 'Tupan', 'Imperatriz', 'Moto Club', 'Vitória do Mar', 'Americano-MA', 'Expressinho', 'Tocantins-MA', 'Lago Verde']
+MA 1994 [-] CALC novo=site; 3º site Moto Club 8e11 Moto Club novo Moto Club
+   8e11: ['Maranhão', 'Sampaio Corrêa', 'Moto Club', 'Caxiense', 'Imperatriz', 'Coroatá', 'Bacabal', 'Tupan', 'Expressinho', 'Porto Franco', 'Duque de Caxias-MA', 'Vitória do Mar', 'Lago Verde']
+   novo: ['Maranhão', 'Sampaio Corrêa', 'Moto Club', 'Caxiense', 'Imperatriz', 'Coroatá', 'Bacabal', 'Tupan', 'Porto Franco', 'Expressinho', 'Duque de Caxias-MA', 'Vitória do Mar', 'Lago Verde']
+MA 2000 [-] CALC novo=site; 3º site Maranhão 8e11 Maranhão novo Maranhão
+   8e11: ['Moto Club', 'Sampaio Corrêa', 'Maranhão', 'Viana', 'Pindaré', 'Imperatriz', 'Expressinho', 'Americano-MA', 'Bacabal', 'Açailândia', 'Lago Verde', 'Ferroviário-MA']
+   novo: ['Moto Club', 'Sampaio Corrêa', 'Maranhão', 'Imperatriz', 'Viana', 'Pindaré', 'Expressinho', 'Americano-MA', 'Bacabal', 'Açailândia', 'Lago Verde', 'Ferroviário-MA']
+MA 2002 [RC5-517] CALC novo=site; 3º site Moto Club 8e11 Maranhão novo Moto Club
+   8e11: ['Sampaio Corrêa', 'Santa Inês', 'Maranhão', 'Viana', 'São Bento-MA', 'Moto Club', 'Caxiense', 'Lago Verde', 'Bacabal', 'Imperatriz', 'Tocantins-MA', 'Expressinho']
+   novo: ['Sampaio Corrêa', 'Santa Inês', 'Moto Club', 'Viana', 'Maranhão', 'São Bento-MA', 'Caxiense', 'Lago Verde', 'Bacabal', 'Imperatriz', 'Tocantins-MA', 'Expressinho']
+MG 1954 [RC5-517] CALC novo=site; 3º site América-MG 8e11 Siderúrgica novo América-MG
+   8e11: ['Atlético-MG', 'Cruzeiro', 'Siderúrgica', 'América-MG', 'Villa Nova-MG', 'Asas', 'Sete de Setembro-MG', 'Democrata-SL', 'Metalusina']
+   novo: ['Atlético-MG', 'Cruzeiro', 'América-MG', 'Asas', 'Siderúrgica', 'Villa Nova-MG', 'Sete de Setembro-MG', 'Democrata-SL', 'Metalusina']
+MG 1980 [RC5-519] CALC novo≠8e11≠site; 3º site América-MG 8e11 América-MG novo América-MG
+   8e11: ['Atlético-MG', 'Cruzeiro', 'América-MG', 'Uberaba', 'Valeriodoce', 'Democrata-GV', 'Guarani-MG', 'Alfenense', 'Villa Nova-MG', 'Nacional de Muriaé', 'Ateneu', 'Caldense', 'Araxá', 'Araguari', 'Sport-MG', 'Uberlândia', 'Tupi', 'Flamengo-MG', 'Nacional Uberaba', 'Esportiva Guaxupé', 'Atlético Três Corações']
+   novo: ['Atlético-MG', 'Cruzeiro', 'América-MG', 'Uberaba', 'Valeriodoce', 'Democrata-GV', 'Guarani-MG', 'Esportiva Guaxupé', 'Alfenense', 'Villa Nova-MG', 'Atlético Três Corações', 'Nacional de Muriaé', 'Ateneu', 'Araguari', 'Caldense', 'Araxá', 'Sport-MG', 'Uberlândia', 'Tupi', 'Flamengo-MG', 'Nacional Uberaba']
+   site: ['Atlético-MG', 'Cruzeiro', 'América-MG', 'Uberaba', 'Valeriodoce', 'Democrata-GV', 'Guarani-MG', 'Esportiva Guaxupé', 'Alfenense', 'Villa Nova-MG', 'Atl. Três Corações', 'Nacional Atl. Muriaé', 'Ateneu', 'Araguari', 'Caldense', 'Araxá', 'Sport-MG', 'Uberlândia', 'Tupi', 'Flamengo-MG', 'Nacional Uberaba']
+MG 1984 [RC5-518] CALC novo=site; 3º site América-MG 8e11 Democrata-GV novo América-MG
+   8e11: ['Cruzeiro', 'Atlético-MG', 'Democrata-GV', 'Tupi', 'Guarani-MG', 'Democrata-SL', 'Uberlândia', 'Valeriodoce', 'Nacional Uberaba', 'Uberaba', 'Alfenense', 'Caldense', 'América-MG', 'Villa Nova-MG']
+   novo: ['Cruzeiro', 'Atlético-MG', 'América-MG', 'Villa Nova-MG', 'Democrata-GV', 'Tupi', 'Guarani-MG', 'Democrata-SL', 'Uberlândia', 'Valeriodoce', 'Nacional Uberaba', 'Alfenense', 'Uberaba', 'Caldense']
+MG 1987 [RC5-519] GER novo≠8e11≠site; 3º site Atlético-MG 8e11 Atlético-MG novo Uberlândia
+   8e11: ['Cruzeiro', 'Atlético-MG', 'Uberlândia', 'Tupi', 'América-MG', 'Esportivo-MG', 'Uberaba', 'Caldense', 'Valeriodoce', 'Fabril', 'Villa Nova-MG', 'Rio Branco-MG', 'Democrata-SL', 'Nacional Uberaba', 'Democrata-GV', 'Atlético Três Corações']
+   novo: ['Cruzeiro', 'Atlético-MG', 'Uberlândia', 'Tupi', 'América-MG', 'Esportivo-MG', 'Uberaba', 'Caldense', 'Valeriodoce', 'Fabril', 'Villa Nova-MG', 'Rio Branco-MG', 'Democrata-SL', 'Nacional Uberaba', 'Atlético Três Corações', 'Democrata-GV']
+   site: ['Cruzeiro', 'Atlético-MG', 'Tupi', 'Uberlândia', 'América-MG', 'Uberaba', 'Esportivo-MG', 'Caldense', 'Valeriodoce', 'Villa Nova-MG', 'Fabril', 'Rio Branco-MG', 'Democrata-SL', 'Nacional Uberaba', 'Atl. Três Corações', 'Democrata-GV']
+MG 1993 [RC5-519] GER novo≠8e11≠site; 3º site Cruzeiro 8e11 Cruzeiro novo Cruzeiro
+   8e11: ['América-MG', 'Atlético-MG', 'Cruzeiro', 'Democrata-GV', 'Araxá', 'Uberlândia', 'Caldense', 'Valeriodoce', 'Ipiranga', 'Democrata-SL', 'URT', 'Flamengo-MG', 'CA Patrocinense', 'Mamoré', 'Rio Branco-MG', 'Villa Nova-MG', 'Tupi', 'Uberaba', 'Trespontano', 'Juventus de Divinópolis', 'Alfenense', 'Nacional Uberaba', 'Atlético Três Corações']
+   novo: ['América-MG', 'Atlético-MG', 'Cruzeiro', 'Democrata-GV', 'Araxá', 'Uberlândia', 'Caldense', 'Valeriodoce', 'Ipiranga', 'Democrata-SL', 'URT', 'Flamengo-MG', 'CA Patrocinense', 'Atlético Três Corações', 'Mamoré', 'Rio Branco-MG', 'Villa Nova-MG', 'Tupi', 'Uberaba', 'Trespontano', 'Juventus de Divinópolis', 'Alfenense', 'Nacional Uberaba']
+   site: ['América-MG', 'Atlético-MG', 'Cruzeiro', 'Democrata-GV', 'Araxá', 'Uberlândia', 'Caldense', 'Valeriodoce', 'Ipiranga', 'Democrata-SL', 'URT', 'Flamengo-MG', 'CA Patrocinense', 'Mamoré', 'Atl. Três Corações', 'Rio Branco-MG', 'Villa Nova-MG', 'Tupi', 'Uberaba', 'Trespontano', 'Juventus de Divinópolis', 'Nacional Uberaba', 'Alfenense']
+MG 2013 [-] CALC novo=site; 3º site Tombense 8e11 Tombense novo Tombense
+   8e11: ['Atlético-MG', 'Cruzeiro', 'Tombense', 'Villa Nova-MG', 'Tupi', 'Caldense', 'Guarani-MG', 'Nacional-MG', 'Boa Esporte', 'Araxá', 'América-MG', 'América T.O.']
+   novo: ['Atlético-MG', 'Cruzeiro', 'Tombense', 'Villa Nova-MG', 'Tupi', 'Caldense', 'Guarani-MG', 'América-MG', 'Nacional-MG', 'Boa Esporte', 'América T.O.', 'Araxá']
+MS 1980 [RC5-519] CALC novo=site; 3º site EC Aquidauana 8e11 Corumbaense novo EC Aquidauana
+   8e11: ['Operário-MS', 'Comercial-MS', 'Corumbaense', 'Operário de Dourados', 'Atlântico (Campo Grande)', 'Taveirópolis', 'EC Aquidauana', 'Iguatemiense']
+   novo: ['Operário-MS', 'Comercial-MS', 'EC Aquidauana', 'Corumbaense', 'Operário de Dourados', 'Atlântico (Campo Grande)', 'Taveirópolis', 'Iguatemiense']
+MS 2009 [RC5-518] CALC novo=site; 3º site Itaporã 8e11 Aquidauanense novo Itaporã
+   8e11: ['Naviraiense', 'Ivinhema', 'Aquidauanense', 'Corumbaense', 'União-MS', 'Pantanal', 'Rio Verde-MS', 'Coxim', 'Comercial-MS', 'Maracaju', 'Operário-MS', 'Itaporã', 'Águia Negra', 'Costa Rica EC', 'Misto', 'CENE', 'Nova Andradina', '7 de Setembro-MS']
+   novo: ['Naviraiense', 'Ivinhema', 'Itaporã', 'Águia Negra', 'Costa Rica EC', 'CENE', 'Nova Andradina', 'Misto', '7 de Setembro-MS', 'Aquidauanense', 'Corumbaense', 'União-MS', 'Pantanal', 'Rio Verde-MS', 'Coxim', 'Comercial-MS', 'Maracaju', 'Operário-MS']
+MS 2016 [-] CALC novo=8e11; 3º site Operário-MS 8e11 Operário-MS novo Operário-MS
+MT 2000 [-] CALC novo=site; 3º site Berga 8e11 Berga novo Berga
+   8e11: ['Juventude-MT', 'Sinop', 'Berga', 'União-MT', 'Mixto', 'Mato Grosso EC', 'Grêmio Jaciara', 'EC Operário-MT', 'Cáceres']
+   novo: ['Juventude-MT', 'Sinop', 'Berga', 'Mixto', 'União-MT', 'Mato Grosso EC', 'Grêmio Jaciara', 'EC Operário-MT', 'Cáceres']
+MT 2006 [-] CALC novo=site; 3º site União-MT 8e11 União-MT novo União-MT
+   8e11: ['Operário-MT', 'Barra do Garças', 'União-MT', 'Luverdense', 'Grêmio Jaciara', 'Mixto', 'Cacerense', 'Santa Cruz-MT', 'Cuiabá', 'Vila Aurora', 'Sorriso EC', 'Dom Bosco-MT']
+   novo: ['Operário-MT', 'Barra do Garças', 'União-MT', 'Luverdense', 'Grêmio Jaciara', 'Mixto', 'Vila Aurora', 'Cacerense', 'Cuiabá', 'Santa Cruz-MT', 'Sorriso EC', 'Dom Bosco-MT']
+PA 2004 [-] CALC novo=site; 3º site Castanhal 8e11 Castanhal novo Castanhal
+   8e11: ['Remo', 'Paysandu', 'Castanhal', 'Ananindeua', 'Tuna Luso', 'Carajás', 'Bragantino-PA', 'São Raimundo-PA', 'Pedreira-PA', 'Vênus-PA', 'Sport Belém', 'Vila Rica', 'Tiradentes-PA', 'Águia']
+   novo: ['Remo', 'Paysandu', 'Castanhal', 'Ananindeua', 'Tuna Luso', 'Carajás', 'Águia', 'Bragantino-PA', 'São Raimundo-PA', 'Pedreira-PA', 'Vênus-PA', 'Sport Belém', 'Vila Rica', 'Tiradentes-PA']
+PA 2010 [D-296] CALC novo=site; 3º site Remo 8e11 Cametá novo Remo
+   8e11: ['Paysandu', 'Águia', 'Cametá', 'Remo', 'Independente Tucuruí', 'Ananindeua', 'Santa Rosa', 'São Raimundo-PA', 'Tuna Luso', 'Castanhal', 'Sport Belém', 'Carajás', 'Vila Rica', 'Bragantino-PA']
+   novo: ['Paysandu', 'Águia', 'Remo', 'Cametá', 'Independente Tucuruí', 'São Raimundo-PA', 'Ananindeua', 'Santa Rosa', 'Tuna Luso', 'Castanhal', 'Sport Belém', 'Carajás', 'Vila Rica', 'Bragantino-PA']
+PA 2011 [D-296] CALC novo=site; 3º site Remo 8e11 Remo novo Remo
+   8e11: ['Independente Tucuruí', 'Paysandu', 'Remo', 'Cametá', 'Tuna Luso', 'Castanhal', 'São Raimundo-PA', 'Ananindeua', 'Águia', 'Abaeté', 'Parauapebas', 'Sport Belém', 'Santa Rosa', 'Carajás']
+   novo: ['Independente Tucuruí', 'Paysandu', 'Remo', 'Cametá', 'São Raimundo-PA', 'Águia', 'Tuna Luso', 'Castanhal', 'Ananindeua', 'Abaeté', 'Parauapebas', 'Sport Belém', 'Santa Rosa', 'Carajás']
+PB 1996 [-] CALC novo=8e11; 3º site Sousa 8e11 Sousa novo Sousa
+PB 2008 [-] CALC novo=8e11; 3º site Sousa 8e11 Sousa novo Sousa
+PE 1999 [-] CALC novo≠8e11≠site; 3º site Náutico 8e11 Náutico novo Náutico
+   8e11: ['Sport', 'Santa Cruz', 'Náutico', 'Vitória das Tabocas', 'Porto-PE', 'Unibol Pernambuco', 'Santo Amaro-PE', 'Ferroviário Serra Talhada', 'Surubim', 'Flamengo-PE']
+   novo: ['Sport', 'Santa Cruz', 'Náutico', 'Vitória das Tabocas', 'Unibol Pernambuco', 'Porto-PE', 'Santo Amaro-PE', 'Ferroviário Serra Talhada', 'Surubim', 'Flamengo-PE']
+   site: ['Sport', 'Santa Cruz', 'Náutico', 'Vitória das Tabocas', 'Unibol Pernambuco', 'Porto-PE', 'Santo Amaro-PE', 'Ferroviário Serra Talhada', 'Flamengo-PE', 'Surubim']
+PE 2002 [-] CALC novo≠8e11≠site; 3º site Sport 8e11 Sport novo Sport
+   8e11: ['Náutico', 'Santa Cruz', 'Sport', 'Central', 'AGA', 'Intercontinental', 'Petrolina', 'Santo Amaro-PE', 'Ferroviário Serra Talhada', 'Porto-PE']
+   novo: ['Náutico', 'Santa Cruz', 'Sport', 'Intercontinental', 'AGA', 'Central', 'Petrolina', 'Santo Amaro-PE', 'Ferroviário Serra Talhada', 'Porto-PE']
+   site: ['Náutico', 'Santa Cruz', 'Sport', 'Central', 'AGA', 'Intercontinental', 'Petrolina', 'Santo Amaro-PE', 'Ferroviário Serra Talhada', 'Porto-PE']
+PE 2003 [RC5-517] CALC novo=site; 3º site Náutico 8e11 AGA novo Náutico
+   8e11: ['Sport', 'Santa Cruz', 'AGA', 'Náutico', 'Petrolina', 'Central', 'Santo Amaro-PE', 'Itacuruba', 'Intercontinental', '1º de Maio de Petrolina']
+   novo: ['Sport', 'Santa Cruz', 'Náutico', 'AGA', 'Itacuruba', 'Central', 'Santo Amaro-PE', 'Petrolina', 'Intercontinental', '1º de Maio de Petrolina']
+PE 2013 [D-296] CALC novo=site; 3º site Náutico 8e11 Náutico novo Náutico
+   8e11: ['Santa Cruz', 'Sport', 'Náutico', 'Central', 'Pesqueira', 'Serra Talhada', 'Chã Grande', 'Porto-PE', 'Ypiranga-PE', 'Belo Jardim', 'Salgueiro', 'Petrolina']
+   novo: ['Santa Cruz', 'Sport', 'Náutico', 'Pesqueira', 'Central', 'Salgueiro', 'Porto-PE', 'Serra Talhada', 'Chã Grande', 'Ypiranga-PE', 'Petrolina', 'Belo Jardim']
+PI 1961 [RC5-490 (as 11 de 8e11)] CALC novo=site; 3º site Auto Esporte-PI 8e11 Comercial-PI novo Auto Esporte-PI
+   8e11: ['River-PI', 'Piauí', 'Comercial-PI', 'Auto Esporte-PI', 'Fluminense-PI', 'Flamengo-PI', 'Botafogo-PI', 'Rio Negro-PI', 'Caiçara', 'Artístico']
+   novo: ['River-PI', 'Piauí', 'Auto Esporte-PI', 'Comercial-PI', 'Fluminense-PI', 'Flamengo-PI', 'Botafogo-PI', 'Rio Negro-PI', 'Caiçara', 'Artístico']
+PI 1975 [-] CALC novo=8e11; 3º site Flamengo-PI 8e11 Flamengo-PI novo Flamengo-PI
+PI 2005 [-] CALC novo=8e11; 3º site River-PI 8e11 River-PI novo River-PI
+PR 1938 [RC5-517] CALC novo=site; 3º site Rio Branco-PR 8e11 Coritiba novo Rio Branco-PR
+   8e11: ['Ferroviário-PR', 'Operário-PR', 'Coritiba', 'Britânia', 'Palestra Itália', 'Juventus-PR', 'Athletico-PR', 'Água Verde', 'Rio Branco-PR', 'Ypiranga-PR', 'Guarany (Rebouças)']
+   novo: ['Ferroviário-PR', 'Operário-PR', 'Rio Branco-PR', 'Ypiranga-PR', 'Guarany (Rebouças)', 'Coritiba', 'Britânia', 'Palestra Itália', 'Athletico-PR', 'Juventus-PR', 'Água Verde']
+PR 1941 [RC5-517] CALC novo≠8e11≠site; 3º site Jacarezinho 8e11 Athletico-PR novo Jacarezinho
+   8e11: ['Coritiba', 'Antoninense', 'Athletico-PR', 'Ferroviário-PR', 'Palestra Itália', 'Britânia', 'Juventus-PR', 'Água Verde', 'Jacarezinho']
+   novo: ['Coritiba', 'Antoninense', 'Jacarezinho', 'Athletico-PR', 'Ferroviário-PR', 'Britânia', 'Juventus-PR', 'Palestra Itália', 'Água Verde']
+   site: ['Coritiba', 'Antoninense', 'Jacarezinho', 'Athletico-PR', 'Palestra Itália', 'Ferroviário-PR', 'Britânia', 'Juventus-PR', 'Água Verde']
+PR 1982 [-] CALC novo=site; 3º site Londrina 8e11 Londrina novo Londrina
+   8e11: ['Athletico-PR', 'Colorado-PR', 'Londrina', 'Grêmio Maringá', 'Operário-PR', 'Matsubara', 'Cascavel', 'União Bandeirante', 'Toledo FC', 'Coritiba', 'Pato Branco', 'Paranavaí', 'União Beltrão']
+   novo: ['Athletico-PR', 'Colorado-PR', 'Londrina', 'União Bandeirante', 'Grêmio Maringá', 'Operário-PR', 'Matsubara', 'Paranavaí', 'Cascavel', 'Coritiba', 'Toledo FC', 'Pato Branco', 'União Beltrão']
+PR 1992 [RC5-517] CALC novo≠8e11≠site; 3º site Paraná 8e11 Coritiba novo Paraná
+   8e11: ['Londrina', 'União Bandeirante', 'Coritiba', 'Paraná', 'Athletico-PR', 'Operário-PR', 'Matsubara', 'Cascavel', 'Grêmio Maringá', 'Apucarana', 'Iguaçu', 'Umuarama', 'Platinense', 'Toledo FC', 'Goioerê', 'Campo Mourão', 'Batel', 'Foz do Iguaçu EC', 'Comercial-PR', 'Pato Branco']
+   novo: ['Londrina', 'União Bandeirante', 'Paraná', 'Athletico-PR', 'Coritiba', 'Operário-PR', 'Matsubara', 'Cascavel', 'Grêmio Maringá', 'Apucarana', 'Iguaçu', 'Umuarama', 'Platinense', 'Toledo FC', 'Goioerê', 'Campo Mourão', 'Batel', 'Foz do Iguaçu EC', 'Comercial-PR', 'Pato Branco']
+   site: ['Londrina', 'União Bandeirante', 'Paraná', 'Athletico-PR', 'Coritiba', 'Operário-PR', 'Matsubara', 'Cascavel', 'Grêmio Maringá', 'Apucarana', 'Iguaçu', 'Umuarama', 'Platinense', 'Toledo FC', 'Goioerê', 'Campo Mourão', 'Batel', 'Pato Branco', 'Foz do Iguaçu EC', 'Comercial-PR']
+PR 1998 [RC5-517] CALC novo≠8e11≠site; 3º site Paraná 8e11 Iraty novo Paraná
+   8e11: ['Athletico-PR', 'Coritiba', 'Iraty', 'Apucarana', 'Paraná', 'União Bandeirante', 'Francisco Beltrão', 'Londrina', 'Matsubara', 'Ponta Grossa', 'Rio Branco-PR', 'Maringá FC 1995']
+   novo: ['Athletico-PR', 'Coritiba', 'Paraná', 'Iraty', 'Apucarana', 'Francisco Beltrão', 'União Bandeirante', 'Rio Branco-PR', 'Matsubara', 'Ponta Grossa', 'Londrina', 'Maringá FC 1995']
+   site: ['Athletico-PR', 'Coritiba', 'Paraná', 'Iraty', 'Apucarana', 'Rio Branco-PR', 'Francisco Beltrão', 'União Bandeirante', 'Matsubara', 'Ponta Grossa', 'Londrina', 'Maringá FC 1995']
+PR 2022 [-] CALC novo=site; 3º site Operário-PR 8e11 Operário-PR novo Operário-PR
+   8e11: ['Coritiba', 'Maringá', 'Operário-PR', 'Athletico-PR', 'Londrina', 'FC Cascavel', 'Cianorte', 'Rio Branco-PR', 'Azuriz Futebol', 'Paraná', 'São Joseense', 'União Beltrão']
+   novo: ['Coritiba', 'Maringá', 'Operário-PR', 'Athletico-PR', 'Londrina', 'São Joseense', 'FC Cascavel', 'Cianorte', 'Rio Branco-PR', 'Azuriz Futebol', 'União Beltrão', 'Paraná']
+PR 2024 [-] CALC novo=site; 3º site Coritiba 8e11 Coritiba novo Coritiba
+   8e11: ['Athletico-PR', 'Maringá', 'Coritiba', 'Operário-PR', 'Azuriz Futebol', 'FC Cascavel', 'Londrina', 'Cianorte', 'Andraus', 'São Joseense', 'PSTC', 'Galo Maringá 2020']
+   novo: ['Athletico-PR', 'Maringá', 'Coritiba', 'Operário-PR', 'FC Cascavel', 'Azuriz Futebol', 'Londrina', 'Cianorte', 'Andraus', 'São Joseense', 'PSTC', 'Galo Maringá 2020']
+RJ 1983 [-] CALC novo=8e11; 3º site Bangu 8e11 Bangu novo Bangu
+RJ 1985 [-] CALC novo=8e11; 3º site Flamengo 8e11 Flamengo novo Flamengo
+RJ 1996 [RC5-517] CALC novo=site; 3º site Botafogo 8e11 Fluminense novo Botafogo
+   8e11: ['Flamengo', 'Vasco', 'Fluminense', 'Botafogo', 'Itaperuna', 'Americano-RJ', 'América-RJ', 'Bangu', 'Volta Redonda', 'Barreira', 'Madureira', 'Olaria']
+   novo: ['Flamengo', 'Vasco', 'Botafogo', 'Fluminense', 'Itaperuna', 'Americano-RJ', 'Olaria', 'América-RJ', 'Bangu', 'Volta Redonda', 'Madureira', 'Barreira']
+RJ 2002 [RC5-517] CALC novo=site; 3º site Bangu 8e11 Vasco novo Bangu
+   8e11: ['Fluminense', 'Americano-RJ', 'Vasco', 'Volta Redonda', 'Botafogo', 'Bangu', 'Friburguense', 'Madureira', 'Olaria', 'Flamengo', 'América-RJ', 'Entrerriense']
+   novo: ['Fluminense', 'Americano-RJ', 'Bangu', 'Friburguense', 'Vasco', 'Volta Redonda', 'Botafogo', 'Flamengo', 'Madureira', 'Olaria', 'América-RJ', 'Entrerriense']
+RJ 2007 [RC5-518] CALC novo=site; 3º site Madureira 8e11 Vasco novo Madureira
+   8e11: ['Flamengo', 'Botafogo', 'Vasco', 'Volta Redonda', 'Friburguense', 'América-RJ', 'Fluminense', 'Cabofriense', 'Americano-RJ', 'Boavista-RJ', 'Nova Iguaçu', 'Madureira']
+   novo: ['Flamengo', 'Botafogo', 'Madureira', 'Vasco', 'Volta Redonda', 'Friburguense', 'América-RJ', 'Cabofriense', 'Fluminense', 'Americano-RJ', 'Boavista-RJ', 'Nova Iguaçu']
+RJ 2022 [RC5-517] GER novo=8e11; 3º site Botafogo 8e11 Vasco novo Vasco
+RN 1974 [RC5-517] CALC novo=site; 3º site Força e Luz-RN 8e11 Potiguar novo Força e Luz-RN
+   8e11: ['América-RN', 'ABC', 'Potiguar', 'Força e Luz-RN', 'Riachuelo-RN', 'Alecrim', 'Atlético Potiguar', 'Ferroviário-RN']
+   novo: ['América-RN', 'ABC', 'Força e Luz-RN', 'Riachuelo-RN', 'Potiguar', 'Alecrim', 'Atlético Potiguar', 'Ferroviário-RN']
+RN 2004 [-] CALC novo=site; 3º site São Gonçalo-RN 8e11 São Gonçalo-RN novo São Gonçalo-RN
+   8e11: ['Potiguar', 'América-RN', 'São Gonçalo-RN', 'Potyguar Seridoense', 'Coríntians-RN', 'ASSU', 'ABC', 'Caicó', 'Baraúnas', 'Pauferrense', 'Alecrim', 'Atlético Piranhas', 'Potengi', 'Potiguar de Parnamirim']
+   novo: ['Potiguar', 'América-RN', 'São Gonçalo-RN', 'Coríntians-RN', 'Potyguar Seridoense', 'ASSU', 'ABC', 'Caicó', 'Baraúnas', 'Potiguar de Parnamirim', 'Pauferrense', 'Alecrim', 'Atlético Piranhas', 'Potengi']
+RN 2009 [-] CALC novo=8e11; 3º site ABC 8e11 ABC novo ABC
+RO 1975 [RC5-490 (as 11 de 8e11)] CALC novo=site; 3º site Ypiranga-RO 8e11 Cruzeiro-RO novo Ypiranga-RO
+   8e11: ['Moto Clube-RO', 'Flamengo-RO', 'Cruzeiro-RO', 'Ypiranga-RO', 'Botafogo-RO', 'Ferroviário-RO', 'São Domingos-RO', 'EC Rondônia', 'Vasco da Gama-RO']
+   novo: ['Moto Clube-RO', 'Flamengo-RO', 'Ypiranga-RO', 'Cruzeiro-RO', 'Botafogo-RO', 'Ferroviário-RO', 'São Domingos-RO', 'EC Rondônia', 'Vasco da Gama-RO']
+RO 1992 [RC5-518] CALC novo=site; 3º site Vilhena 8e11 União Cacoalense novo Vilhena
+   8e11: ['Ji-Paraná', 'Grêmio (Espigão do Oeste)', 'União Cacoalense', 'Pinheiros-RO', 'Colorado (Pimenta Bueno)', 'SE Ariquemes', 'Industrial (Ouro Preto)', 'Operário-RO', 'Santos (Jaru)', 'Vilhena', 'Flamengo-RO']
+   novo: ['Ji-Paraná', 'Grêmio (Espigão do Oeste)', 'Vilhena', 'Flamengo-RO', 'União Cacoalense', 'Pinheiros-RO', 'Colorado (Pimenta Bueno)', 'SE Ariquemes', 'Industrial (Ouro Preto)', 'Operário-RO', 'Santos (Jaru)']
+RO 1993 [-] CALC novo=8e11; 3º site Ji-Paraná 8e11 Ji-Paraná novo Ji-Paraná
+RS 1988 [RC5-517] CALC novo=site; 3º site Pelotas 8e11 Inter de Santa Maria novo Pelotas
+   8e11: ['Grêmio', 'Internacional', 'Inter de Santa Maria', 'Esportivo-RS', 'Aimoré', 'Passo Fundo', 'Lajeadense', 'São Paulo-RS', 'Brasil de Pelotas', 'Guarany-RS', 'Pelotas', 'Santa Cruz-RS', 'Juventude', 'Caxias']
+   novo: ['Grêmio', 'Internacional', 'Pelotas', 'Santa Cruz-RS', 'Juventude', 'Caxias', 'Inter de Santa Maria', 'Aimoré', 'Esportivo-RS', 'Passo Fundo', 'São Paulo-RS', 'Guarany-RS', 'Lajeadense', 'Brasil de Pelotas']
+RS 1990 [RC5-517] CALC novo=site; 3º site Internacional 8e11 Guarany-RS novo Internacional
+   8e11: ['Grêmio', 'Caxias', 'Guarany-RS', 'Santa Cruz-RS', 'Esportivo-RS', 'Glória', 'Lajeadense', 'Passo Fundo', 'Novo Hamburgo', 'Aimoré', 'Internacional', 'Pelotas', 'Juventude', 'Ypiranga-RS']
+   novo: ['Grêmio', 'Caxias', 'Internacional', 'Pelotas', 'Juventude', 'Ypiranga-RS', 'Guarany-RS', 'Santa Cruz-RS', 'Glória', 'Esportivo-RS', 'Lajeadense', 'Passo Fundo', 'Novo Hamburgo', 'Aimoré']
+SC 1973 [RC5-518] CALC novo=site; 3º site Figueirense 8e11 Blumenau novo Figueirense
+   8e11: ['Avaí', 'Juventus de Rio do Sul', 'Blumenau', 'Próspera', 'América-SC', 'Internacional-SC', 'Paysandu-SC', 'Figueirense', 'Caxias-SC', 'Hercílio Luz']
+   novo: ['Avaí', 'Juventus de Rio do Sul', 'Figueirense', 'Caxias-SC', 'Blumenau', 'Próspera', 'América-SC', 'Internacional-SC', 'Paysandu-SC', 'Hercílio Luz']
+SC 1997 [RC5-517] CALC novo≠8e11≠site; 3º site Chapecoense 8e11 Joinville novo Chapecoense
+   8e11: ['Avaí', 'Tubarão FC', 'Joinville', 'Chapecoense', 'Figueirense', 'Criciúma', 'Marcílio Dias', 'Blumenau', 'Jaraguá-SC', 'Atlético Alto Vale']
+   novo: ['Avaí', 'Tubarão FC', 'Chapecoense', 'Joinville', 'Blumenau', 'Atlético Alto Vale', 'Figueirense', 'Marcílio Dias', 'Criciúma', 'Jaraguá-SC']
+   site: ['Avaí', 'Tubarão FC', 'Chapecoense', 'Joinville', 'Blumenau', 'Atlético Alto Vale', 'Figueirense', 'Criciúma', 'Marcílio Dias', 'Jaraguá-SC']
+SC 2000 [-] CALC novo≠8e11≠site; 3º site Figueirense 8e11 Figueirense novo Figueirense
+   8e11: ['Joinville', 'Marcílio Dias', 'Figueirense', 'Avaí', 'Atlético Alto Vale', 'Criciúma', 'Fraiburgo', 'Tubarão FC', 'Chapecoense', 'Brusque', 'Avaí/Kindermann', 'Lages']
+   novo: ['Joinville', 'Marcílio Dias', 'Figueirense', 'Atlético Alto Vale', 'Avaí', 'Criciúma', 'Fraiburgo', 'Tubarão FC', 'Chapecoense', 'Brusque', 'Avaí/Kindermann', 'Lages']
+   site: ['Joinville', 'Marcílio Dias', 'Figueirense', 'Atlético Alto Vale', 'Fraiburgo', 'Criciúma', 'Avaí', 'Tubarão FC', 'Chapecoense', 'Brusque', 'Avaí/Kindermann', 'Lages']
+SE 1945 [RC5-437/482] CALC novo=site; 3º site Vasco-SE 8e11 Vasco-SE novo Vasco-SE
+   8e11: ['Ipiranga (Maruim)', 'Sergipe', 'Vasco-SE', 'Cotinguiba', 'Pirambu', 'Paulistano-SE', 'Palestra-SE', 'Riachuelo-SE', 'Socialista', 'Laranjeiras AC']
+   novo: ['Ipiranga (Maruim)', 'Sergipe', 'Vasco-SE', 'Riachuelo-SE', 'Cotinguiba', 'Pirambu', 'Paulistano-SE', 'Palestra-SE', 'Socialista', 'Laranjeiras AC']
+SE 1953 [RC5-437/482] CALC novo≠8e11≠site; 3º site Confiança 8e11 Sergipe novo Confiança
+   8e11: ['Vasco-SE', 'Riachuelo-SE', 'Sergipe', 'Confiança', 'Pirambu', 'Cotinguiba', 'Paulistano-SE', 'Atlético-SE', 'Palestra-SE', 'ADM', 'Propriá', 'Passagem', 'América-SE', 'Itabaiana']
+   novo: ['Vasco-SE', 'Riachuelo-SE', 'Confiança', 'ADM', 'Pirambu', 'Sergipe', 'Cotinguiba', 'Propriá', 'Passagem', 'Paulistano-SE', 'América-SE', 'Atlético-SE', 'Palestra-SE', 'Itabaiana']
+   site: ['Vasco-SE', 'Riachuelo-SE', 'Confiança', 'Sergipe', 'Pirambu', 'Cotinguiba', 'Paulistano-SE', 'Atlético-SE', 'ADM', 'Palestra-SE', 'Passagem', 'Propriá', 'América-SE', 'Itabaiana']
+SE 1956 [RC5-437/482] CALC novo=site; 3º site Sergipe 8e11 Sergipe novo Sergipe
+   8e11: ['Santa Cruz-SE', 'Paulistano-SE', 'Sergipe', 'Pirambu', 'Palestra-SE', 'Cotinguiba', 'Madureira-SE', 'Vasco-SE', 'Atlético-SE', 'América-SE', 'Passagem', 'Brasiliense-SE', 'Itabaiana', 'Rio Branco-SE']
+   novo: ['Santa Cruz-SE', 'Paulistano-SE', 'Sergipe', 'Pirambu', 'Palestra-SE', 'Madureira-SE', 'Cotinguiba', 'Vasco-SE', 'América-SE', 'Passagem', 'Atlético-SE', 'Brasiliense-SE', 'Itabaiana', 'Rio Branco-SE']
+SE 1987 [RC5-517] CALC novo=site; 3º site Confiança 8e11 Sergipe novo Confiança
+   8e11: ['Vasco-SE', 'Itabaiana', 'Sergipe', 'Confiança', 'Estanciano', 'Lagarto EC', 'Maruinense', 'Santa Cruz-SE']
+   novo: ['Vasco-SE', 'Itabaiana', 'Confiança', 'Estanciano', 'Sergipe', 'Lagarto EC', 'Maruinense', 'Santa Cruz-SE']
+SE 2003 [-] CALC novo=site; 3º site Olímpico-SE 8e11 Olímpico-SE novo Olímpico-SE
+   8e11: ['Sergipe', 'Confiança', 'Olímpico-SE', 'Dorense', 'Riachuelo-SE', 'Maruinense', 'Lagartense', 'Guarany-SE', 'Itabaiana', 'Amadense', 'São Cristóvão (Carmópolis)', 'Propriá', 'Coritiba-SE', 'Estanciano']
+   novo: ['Sergipe', 'Confiança', 'Olímpico-SE', 'Riachuelo-SE', 'Dorense', 'Lagartense', 'Maruinense', 'São Cristóvão (Carmópolis)', 'Itabaiana', 'Amadense', 'Guarany-SE', 'Coritiba-SE', 'Propriá', 'Estanciano']
+SE 2004 [RC5-517] CALC novo=site; 3º site Riachuelo-SE 8e11 Itabaiana novo Riachuelo-SE
+   8e11: ['Confiança', 'Sergipe', 'Itabaiana', 'Riachuelo-SE', 'Lagartense', 'Olímpico-SE', 'Maruinense', 'Guarany-SE', 'Dorense', 'Amadense']
+   novo: ['Confiança', 'Sergipe', 'Riachuelo-SE', 'Lagartense', 'Itabaiana', 'Olímpico-SE', 'Guarany-SE', 'Maruinense', 'Dorense', 'Amadense']
+##### FICARAM na tabela da página: 48
+AL 1986 [-] PAG novo=8e11; 3º site CSE 8e11 CSE novo CSE
+AP 1944 [-] PAG novo=8e11; 3º site Construção 8e11 Construção novo Construção
+AP 2009 [-] PAG novo=8e11; 3º site Mazagão 8e11 Mazagão novo Mazagão
+AP 2013 [-] PAG novo=8e11; 3º site Trem 8e11 Trem novo Trem
+BA 2006 [-] PAG novo≠8e11≠site; 3º site Bahia 8e11 Fluminense-BA novo Fluminense-BA
+   8e11: ['Colo Colo-BA', 'Vitória', 'Fluminense-BA', 'Bahia', 'Ipitanga', 'Itabuna-BA', 'Camaçari', 'Juazeiro', 'Catuense', 'Poções', 'Camaçariense', 'Atlético-BA']
+   novo: ['Colo Colo-BA', 'Vitória', 'Fluminense-BA', 'Bahia', 'Ipitanga', 'Itabuna-BA', 'Camaçari', 'Catuense', 'Juazeiro', 'Poções', 'Camaçariense', 'Atlético-BA']
+   site: ['Colo Colo-BA', 'Vitória', 'Bahia', 'Ipitanga', 'Itabuna-BA', 'Juazeiro', 'Catuense', 'Fluminense-BA', 'Camaçari', 'Poções', 'Camaçariense', 'Atlético-BA']
+BA 2011 [D-296] PAG novo=8e11; 3º site Bahia 8e11 Bahia novo Bahia
+DF 1976 [-] PAG novo=8e11; 3º site Humaitá (Guará) 8e11 Humaitá (Guará) novo Humaitá (Guará)
+ES 2006 [-] PAG novo=8e11; 3º site Rio Branco-ES 8e11 Rio Branco-ES novo Rio Branco-ES
+ES 2008 [-] PAG novo=8e11; 3º site Linhares FC 8e11 Linhares FC novo Linhares FC
+GO 1959 [RC5-490 (as 11 de 8e11)] PAG novo=8e11; 3º site Campineira 8e11 Goiás novo Goiás
+GO 1976 [-] PAG novo=8e11; 3º site Atlético-GO 8e11 Atlético-GO novo Atlético-GO
+MA 1979 [-] PAG novo=8e11; 3º site Moto Club 8e11 Moto Club novo Moto Club
+MA 1982 [-] PAG novo=8e11; 3º site Maranhão 8e11 Maranhão novo Maranhão
+MA 2007 [-] PAG novo=8e11; 3º site Bacabal 8e11 Bacabal novo Bacabal
+MA 2013 [D-296] PAG novo=8e11; 3º site Sampaio Corrêa 8e11 Sampaio Corrêa novo Sampaio Corrêa
+MG 1952 [RC5-490 (as 11 de 8e11)] PAG novo=8e11; 3º site Villa Nova-MG 8e11 Siderúrgica novo Siderúrgica
+MG 1956 [-] PAG novo=8e11; 3º site Democrata-SL 8e11 Siderúrgica novo Siderúrgica
+MS 2003 [-] PAG novo=8e11; 3º site Taveirópolis 8e11 Taveirópolis novo Taveirópolis
+MS 2006 [-] PAG novo=8e11; 3º site CENE 8e11 CENE novo CENE
+MT 2009 [-] PAG novo=8e11; 3º site Sorriso EC 8e11 Sorriso EC novo Sorriso EC
+MT 2013 [-] PAG novo=8e11; 3º site Luverdense 8e11 Luverdense novo Luverdense
+PA 1923 [-] PAG novo=8e11; 3º site Brasil-PA 8e11 Brasil-PA novo Brasil-PA
+PA 2008 [RC5-490 (as 11 de 8e11)] PAG novo=8e11; 3º site Castanhal 8e11 Paysandu novo Paysandu
+PA 2013 [-] PAG novo=8e11; 3º site Remo 8e11 Remo novo Remo
+PA 2021 [RC5-517] PAG novo=8e11; 3º site Remo 8e11 Remo novo Remo
+PB 1935 [-] PAG novo=8e11; 3º site Sol Levante 8e11 Sol Levante novo Sol Levante
+PB 1943 [-] PAG novo=8e11; 3º site 19 de Março 8e11 19 de Março novo 19 de Março
+PB 1948 [-] PAG novo=8e11; 3º site Ipiranga-PB 8e11 Ipiranga-PB novo Ipiranga-PB
+PB 1949 [-] PAG novo=8e11; 3º site AFA 8e11 AFA novo AFA
+PB 1964 [-] PAG novo=8e11; 3º site Guarabira EC 8e11 Guarabira EC novo Guarabira EC
+PB 1965 [-] PAG novo=8e11; 3º site Treze 8e11 Treze novo Treze
+PB 1976 [-] PAG novo=8e11; 3º site Treze 8e11 Treze novo Treze
+PB 1993 [-] PAG novo=8e11; 3º site Botafogo-PB 8e11 Botafogo-PB novo Botafogo-PB
+PR 1976 [-] PAG novo=8e11; 3º site Londrina 8e11 Londrina novo Londrina
+PR 1979 [-] PAG novo=site; 3º site Athletico-PR 8e11 Athletico-PR novo Athletico-PR
+   8e11: ['Coritiba', 'Colorado-PR', 'Athletico-PR', 'Grêmio Maringá', 'Matsubara', 'Londrina', 'União Bandeirante', 'Toledo FC', 'Operário-PR', 'Palmeiras de Pato Branco', 'Guarapuava', 'Agroceres', '9 de Julho', 'Umuarama', 'Iguaçu', 'Apucarana', 'Rio Branco-PR', 'Centenário']
+   novo: ['Coritiba', 'Colorado-PR', 'Athletico-PR', 'Grêmio Maringá', 'Matsubara', 'Londrina', 'União Bandeirante', 'Toledo FC', 'Operário-PR', 'Palmeiras de Pato Branco', 'Guarapuava', 'Agroceres', '9 de Julho', 'Umuarama', 'Iguaçu', 'Centenário', 'Apucarana', 'Rio Branco-PR']
+RJ 1934 AMEA [-] PAG novo=8e11; 3º site Olaria 8e11 Olaria novo Olaria
+RJ 1998 [-] PAG novo=8e11; 3º site Fluminense 8e11 Fluminense novo Fluminense
+RN 1944 [-] PAG novo=8e11; 3º site Santa Cruz Esporte e Cultura 8e11 Santa Cruz Esporte e Cultura novo Santa Cruz Esporte e Cultura
+RN 1970 [-] PAG novo=8e11; 3º site Ferroviário-RN 8e11 Alecrim novo Alecrim
+RO 2010 [-] PAG novo=8e11; 3º site Rolim de Moura 8e11 Rolim de Moura novo Rolim de Moura
+RR 2013 [-] PAG novo=8e11; 3º site Baré 8e11 Baré novo Baré
+RS 2007 [-] PAG novo=8e11; 3º site Veranópolis 8e11 Veranópolis novo Veranópolis
+RS 2008 [-] PAG novo=8e11; 3º site Inter de Santa Maria 8e11 Inter de Santa Maria novo Inter de Santa Maria
+SE 1976 [-] PAG novo=8e11; 3º site Itabaiana 8e11 Itabaiana novo Itabaiana
+SE 1980 [-] PAG novo=8e11; 3º site Sergipe 8e11 Sergipe novo Sergipe
+SE 1981 [-] PAG novo=8e11; 3º site Confiança 8e11 Confiança novo Confiança
+SE 1982 [-] PAG novo=8e11; 3º site Confiança 8e11 Confiança novo Confiança
+SE 1992 [-] PAG novo=8e11; 3º site São Cristóvão (Carmópolis) 8e11 São Cristóvão (Carmópolis) novo São Cristóvão (Carmópolis)

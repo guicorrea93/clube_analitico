@@ -1,0 +1,765 @@
+[8E11] bra-ac-1 1991 ORDEM mudou: 5 Vasco da Gama-AC->Independência; 6 Independência->Vasco da Gama-AC
+[8E11 8e11eb4a8] bra-ac-1 1996 3º: Vasco da Gama-AC -> Independência | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Independência (12 J 19 p); 4º Vasco da Gama-AC (12 J 18 p) | antes 3º Vasco da Gama-AC (12 J 18 p)
+[8E11] bra-ac-1 1996 ORDEM mudou: 3 Vasco da Gama-AC->Independência; 4 Independência->Vasco da Gama-AC
+[8E11] bra-ac-1 1997 ORDEM mudou: 4 ADESG->Atlético-AC; 5 Andirá-AC->ADESG; 6 Atlético-AC->Andirá-AC
+[8E11 8e11eb4a8] bra-ac-1 2000 3º: Andirá-AC -> Atlético-AC | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Atlético-AC (10 J 15 p); 4º Andirá-AC (10 J 10 p) | antes 3º Andirá-AC (10 J 10 p)
+[8E11] bra-ac-1 2000 ORDEM mudou: 3 Andirá-AC->Atlético-AC; 4 Atlético-AC->Andirá-AC
+[8E11 8e11eb4a8] bra-ac-1 2004 3º: Independência -> Vasco da Gama-AC | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Vasco da Gama-AC (12 J 18 p); 4º Independência (12 J 16 p) | antes 3º Independência (12 J 16 p)
+[8E11] bra-ac-1 2004 ORDEM mudou: 3 Independência->Vasco da Gama-AC; 4 Andirá-AC->Independência; 5 Vasco da Gama-AC->Andirá-AC
+[SITE] bra-al-1 1986 ORDEM mudou: 5 Capelense-AL->Penedense; 6 Penedense->Capelense-AL
+[8E11 8e11eb4a8] bra-al-1 1987 3º: CSA -> ASA | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º ASA (42 J 58 p); 4º CSA (34 J 35 p) | antes 3º CSA (34 J 35 p)
+[8E11] bra-al-1 1987 ORDEM mudou: 3 CSA->ASA; 4 Penedense->CSA; 6 Capelense-AL->Penedense; 7 São Domingos->Capelense-AL; 8 Cruzeiro-AL->São Domingos; 9 Ferroviário-AL->Cruzeiro-AL; 10 ASA->Ferroviário-AL
+[8E11 8e11eb4a8] bra-al-1 1997 3º: Miguelense -> ASA | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º ASA (26 J 39 p); 4º Miguelense (22 J 31 p) | antes 3º Miguelense (22 J 31 p)
+[8E11] bra-al-1 1997 ORDEM mudou: 3 Miguelense->ASA; 4 Dínamo EC-AL->Miguelense; 6 Zumbi->Sporting FC; 7 ASA->Zumbi; 8 Sporting FC->Dínamo EC-AL
+[8E11] bra-al-1 2002 ORDEM mudou: 6 Capela->Bom Jesus-AL; 7 Bom Jesus-AL->Capela
+[8E11] bra-al-1 2004 ORDEM mudou: 4 Bom Jesus-AL->ASA; 5 Murici->Bom Jesus-AL; 6 ASA->Murici
+[8E11] bra-al-1 2006 ORDEM mudou: 4 ASA->Murici; 5 CRB->ASA; 6 Murici->CRB
+[8E11 8e11eb4a8] bra-al-1 2007 3º: ASA -> CRB | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º CRB (28 J 37 p); 5º ASA (28 J 36 p) | antes 3º ASA (28 J 36 p)
+[8E11] bra-al-1 2007 ORDEM mudou: 3 ASA->CRB; 4 CRB->Penedense; 5 Murici->ASA; 6 Penedense->Murici
+[8E11 8e11eb4a8] bra-al-1 2016 3º: Coruripe -> Murici | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Murici (17 J 25 p); 4º Coruripe (17 J 24 p) | antes 3º Coruripe (17 J 24 p)
+[8E11] bra-al-1 2016 ORDEM mudou: 3 Coruripe->Murici; 4 Murici->Coruripe; 5 Santa Rita->ASA; 6 ASA->Santa Rita
+[8E11] bra-al-1 2017 ORDEM mudou: 6 Coruripe->Sporting FC; 7 Sporting FC->Santa Rita; 8 Santa Rita->Coruripe; 9 Miguelense->CEO; 10 CEO->Miguelense
+[SITE] bra-am-1 1963 ORDEM mudou: 5 Auto Esporte-AM->São Raimundo; 6 São Raimundo->Auto Esporte-AM; 7 Labor->Sul América; 8 Sul América->Labor
+[SITE] bra-am-1 1988 ORDEM mudou: 4 Penarol-AM->Nacional-AM; 5 Nacional-AM->Penarol-AM
+[SITE] bra-am-1 1996 ORDEM mudou: 5 Sul América->Fast-AM; 7 Fast-AM->Sul América; 8 Libermorro->América-AM; 9 América-AM->Libermorro
+[SITE] bra-am-1 1998 ORDEM mudou: 5 Libermorro->Princesa; 6 Princesa->América-AM; 7 América-AM->Libermorro
+[SITE] bra-am-1 1999 ORDEM mudou: 6 Sul América->Cliper; 7 Cliper->Sul América
+[SITE] bra-am-1 2003 ORDEM mudou: 5 América-AM->Cliper; 6 Cliper->América-AM
+[SITE 6121ddd97] bra-am-1 2006 3º: Rio Negro-AM -> Nacional-AM | fonte: RSSSF (classificação geral publicada)
+     agora 3º Nacional-AM (13 J 24 p); 4º Rio Negro-AM (14 J 24 p) | antes 3º Rio Negro-AM (14 J 24 p)
+[SITE] bra-am-1 2006 ORDEM mudou: 3 Rio Negro-AM->Nacional-AM; 4 Nacional-AM->Rio Negro-AM
+[SITE] bra-am-1 2025 ORDEM mudou: 4 Manauara EC->Parintins FC; 5 Parintins FC->Manauara EC; 6 São Raimundo->Princesa; 7 Princesa->São Raimundo
+[8E11] bra-am-1 1963 ORDEM mudou: 5 Auto Esporte-AM->São Raimundo; 6 São Raimundo->Auto Esporte-AM; 7 Labor->Sul América; 8 Sul América->Labor
+[8E11] bra-am-1 1988 ORDEM mudou: 4 Penarol-AM->Nacional-AM; 5 Nacional-AM->Penarol-AM
+[8E11 8e11eb4a8] bra-am-1 1996 3º: São Raimundo -> Rio Negro-AM | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Rio Negro-AM (22 J 34 p); 4º São Raimundo (22 J 39 p) | antes 3º São Raimundo (22 J 39 p)
+[8E11] bra-am-1 1996 ORDEM mudou: 3 São Raimundo->Rio Negro-AM; 4 Sul América->São Raimundo; 5 Rio Negro-AM->Fast-AM; 7 Fast-AM->Sul América; 8 Libermorro->América-AM; 9 América-AM->Libermorro
+[8E11] bra-am-1 1998 ORDEM mudou: 5 Libermorro->Princesa; 6 Princesa->América-AM; 7 América-AM->Libermorro
+[8E11] bra-am-1 2012 ORDEM mudou: 4 São Raimundo->Iranduba; 5 Iranduba->São Raimundo
+[8E11 8e11eb4a8] bra-am-1 2013 3º: Penarol-AM -> Fast-AM | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Fast-AM (15 J 26 p); 4º Penarol-AM (13 J 21 p) | antes 3º Penarol-AM (13 J 21 p)
+[8E11] bra-am-1 2013 ORDEM mudou: 3 Penarol-AM->Fast-AM; 4 Fast-AM->Penarol-AM
+[8E11] bra-am-1 2019 ORDEM mudou: 4 Princesa->Penarol-AM; 5 Penarol-AM->Princesa
+[SITE f0a64d701] bra-ap-1 1976 3º: Amapá -> Macapá | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Macapá (4 J 5 p); 4º Amapá (5 J 6 p) | antes 3º Amapá (5 J 6 p)
+[SITE] bra-ap-1 1976 ORDEM mudou: 3 Amapá->Macapá; 4 Macapá->Amapá
+[8E11] bra-ap-1 1991 ORDEM mudou: 5 Londrina-AP->Trem; 6 Trem->Cristal; 7 Cristal->Oratório; 8 Oratório->Londrina-AP
+[8E11 8e11eb4a8] bra-ap-1 1993 3º: Independente-AP -> Ypiranga-AP | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Ypiranga-AP (15 J 15 p); 4º Independente-AP (15 J 13 p) | antes 3º Independente-AP (15 J 13 p)
+[8E11] bra-ap-1 1993 ORDEM mudou: 3 Independente-AP->Ypiranga-AP; 4 Ypiranga-AP->Independente-AP
+[8E11] bra-ap-1 1998 ORDEM mudou: 5 São Paulo-AP->Santos-AP; 6 Santos-AP->São Paulo-AP
+[8E11] bra-ap-1 2002 ORDEM mudou: 5 São Paulo-AP->Cristal; 6 Cristal->São Paulo-AP
+[8E11] bra-ap-1 2005 ORDEM mudou: 5 Cristal->Macapá; 6 Macapá->Cristal
+[8E11 8e11eb4a8] bra-ap-1 2011 3º: Mazagão -> Oratório | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Oratório (12 J 23 p); 4º Mazagão (11 J 22 p) | antes 3º Mazagão (11 J 22 p)
+[8E11] bra-ap-1 2011 ORDEM mudou: 3 Mazagão->Oratório; 4 Oratório->Mazagão
+[SITE] bra-ba-1 1923 ORDEM mudou: 4 Vitória->Democrata; 5 Bahiano de Tênis->Vitória; 6 Ypiranga-BA->Bahiano de Tênis; 7 Auto Bahia->Ypiranga-BA; 8 Democrata->Auto Bahia; 9 São Bento-BA->Fluminense de Salvador; 10 Fluminense de Salvador->Internacional de Cricket; 11 Internacional de Cricket->São Bento-BA
+[SITE 6121ddd97] bra-ba-1 1948 3º: Ypiranga-BA -> Vitória | fonte: RSSSF (classificação geral publicada)
+     agora 3º Vitória (21 J 24 p); 4º Ypiranga-BA (23 J 28 p) | antes 3º Ypiranga-BA (23 J 28 p)
+[SITE] bra-ba-1 1948 ORDEM mudou: 3 Ypiranga-BA->Vitória; 4 Vitória->Ypiranga-BA
+[SITE] bra-ba-1 1968 ORDEM mudou: 11 Ypiranga-BA->Flamengo-BA; 12 Flamengo-BA->Colo Colo-BA; 13 Colo Colo-BA->Ypiranga-BA
+[SITE] bra-ba-1 1983 ORDEM mudou: 10 Atlético-BA->Botafogo-BA; 11 Botafogo-BA->Atlético-BA
+[SITE] bra-ba-1 1997 ORDEM mudou: 4 São Francisco 1996->Poções; 5 Poções->São Francisco 1996
+[SITE] bra-ba-1 1999 ORDEM mudou: 5 Camaçari->Poções; 6 Poções->Camaçari; 7 Cruzeiro-BA->Atlético-BA; 8 Atlético-BA->Cruzeiro-BA
+[SITE 6121ddd97] bra-ba-1 2000 3º: Camaçari -> Juazeiro | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Juazeiro (20 J 34 p); 4º Camaçari (18 J 29 p) | antes 3º Camaçari (18 J 29 p)
+[SITE] bra-ba-1 2000 ORDEM mudou: 3 Camaçari->Juazeiro; 4 Cruzeiro-BA->Camaçari; 5 Juazeiro->Cruzeiro-BA; 7 Colo Colo-BA->Fluminense-BA; 8 Fluminense-BA->Colo Colo-BA
+[SITE 6121ddd97] bra-ba-1 2001 3º: Colo Colo-BA -> Vitória | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Vitória (10 J 16 p); 4º Colo Colo-BA (24 J 31 p) | antes 3º Colo Colo-BA (24 J 31 p)
+[SITE] bra-ba-1 2001 ORDEM mudou: 3 Colo Colo-BA->Vitória; 4 Vitória->Colo Colo-BA; 5 Camaçari->Poções; 6 Poções->Camaçari; 7 Barreiras->Fluminense-BA; 8 Fluminense-BA->Barreiras
+[SITE] bra-ba-1 2004 ORDEM mudou: 11 Atlético-BA->Juazeiro; 12 Juazeiro->Atlético-BA
+[SITE 6121ddd97] bra-ba-1 2006 3º: Bahia -> Fluminense-BA | fonte: RSSSF (classificação final publicada, do 3º para baixo)
+     agora 3º Fluminense-BA (26 J 35 p); 4º Bahia (30 J 46 p) | antes 3º Bahia (30 J 46 p)
+[SITE] bra-ba-1 2006 ORDEM mudou: 3 Bahia->Fluminense-BA; 4 Ipitanga->Bahia; 5 Itabuna-BA->Ipitanga; 6 Juazeiro->Itabuna-BA; 7 Catuense->Camaçari; 8 Fluminense-BA->Catuense; 9 Camaçari->Juazeiro
+[SITE] bra-ba-1 2010 ORDEM mudou: 6 Feirense->Atlético-BA; 8 Atlético-BA->Feirense; 9 Madre de Deus->Ipitanga; 10 Ipitanga->Colo Colo-BA; 11 Colo Colo-BA->Madre de Deus
+[SITE] bra-ba-1 2011 ORDEM mudou: 4 Serrano-BA->Vitória da Conquista; 5 Fluminense-BA->Atlético-BA; 6 Ipitanga->Colo Colo-BA; 7 Juazeiro->Fluminense-BA; 8 Vitória da Conquista->Serrano-BA; 9 Atlético-BA->Feirense; 10 Colo Colo-BA->Camaçari; 11 Feirense->Juazeiro; 12 Camaçari->Ipitanga
+[SITE 6121ddd97] bra-ba-1 2022 REBAIXADOS: saem [] entram ['Vitória da Conquista'] | agora ['UNIRB', 'Vitória da Conquista']
+[8E11] bra-ba-1 1967 ORDEM mudou: 6 Conquista 1967->Vitória; 7 Colo Colo-BA->Leônico-BA; 8 Vitória->Bahia de Feira; 9 Leônico-BA->Conquista 1967; 10 Bahia de Feira->Colo Colo-BA
+[8E11] bra-ba-1 1968 ORDEM mudou: 11 Ypiranga-BA->Flamengo-BA; 12 Flamengo-BA->Colo Colo-BA; 13 Colo Colo-BA->Ypiranga-BA
+[8E11] bra-ba-1 1985 ORDEM mudou: 7 Fluminense-BA->Ypiranga-BA; 8 Ypiranga-BA->Fluminense-BA
+[8E11] bra-ba-1 1991 ORDEM mudou: 7 Ypiranga-BA->Itabuna-BA; 8 Atlético-BA->Ypiranga-BA; 9 Itabuna-BA->Atlético-BA
+[8E11] bra-ba-1 1999 ORDEM mudou: 5 Camaçari->Poções; 6 Poções->Camaçari; 7 Cruzeiro-BA->Atlético-BA; 8 Atlético-BA->Cruzeiro-BA
+[8E11 8e11eb4a8] bra-ba-1 2000 3º: Camaçari -> Juazeiro | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Juazeiro (20 J 34 p); 4º Camaçari (18 J 29 p) | antes 3º Camaçari (18 J 29 p)
+[8E11] bra-ba-1 2000 ORDEM mudou: 3 Camaçari->Juazeiro; 4 Cruzeiro-BA->Camaçari; 5 Juazeiro->Cruzeiro-BA; 7 Colo Colo-BA->Fluminense-BA; 8 Fluminense-BA->Colo Colo-BA
+[8E11 8e11eb4a8] bra-ba-1 2001 3º: Colo Colo-BA -> Vitória | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Vitória (10 J 16 p); 4º Colo Colo-BA (24 J 31 p) | antes 3º Colo Colo-BA (24 J 31 p)
+[8E11] bra-ba-1 2001 ORDEM mudou: 3 Colo Colo-BA->Vitória; 4 Vitória->Colo Colo-BA; 5 Camaçari->Poções; 6 Poções->Camaçari; 7 Barreiras->Fluminense-BA; 8 Fluminense-BA->Barreiras
+[8E11] bra-ba-1 2006 ORDEM mudou: 8 Juazeiro->Catuense; 9 Catuense->Juazeiro
+[8E11] bra-ba-1 2010 ORDEM mudou: 6 Feirense->Atlético-BA; 8 Atlético-BA->Feirense
+[8E11] bra-ba-1 2013 ORDEM mudou: 4 Vitória da Conquista->Juazeiro; 6 Juazeiro->Vitória da Conquista; 8 Jacuipense->Feirense; 9 Serrano-BA->Jacuipense; 10 Fluminense-BA->Serrano-BA; 11 Atlético-BA->Fluminense-BA; 12 Feirense->Atlético-BA
+[SITE f0a64d701] bra-ce-1 1948 3º: Fortaleza -> Ferroviário-CE | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Ferroviário-CE (13 J 18 p); 4º Fortaleza (13 J 18 p) | antes 3º Fortaleza (13 J 18 p)
+[SITE] bra-ce-1 1948 ORDEM mudou: 3 Fortaleza->Ferroviário-CE; 4 Ferroviário-CE->Fortaleza
+[SITE] bra-ce-1 1982 ORDEM mudou: 5 Guarani de Juazeiro->Tiradentes-CE; 6 Tiradentes-CE->Guarani de Juazeiro
+[SITE f0a64d701] bra-ce-1 1994 3º: Fortaleza -> Guarany | fonte: RSSSF (classificação geral publicada)
+     agora 3º Guarany (34 J 41 p); 4º Fortaleza (29 J 38 p) | antes 3º Fortaleza (29 J 38 p)
+[SITE] bra-ce-1 1994 ORDEM mudou: 3 Fortaleza->Guarany; 4 Guarany->Fortaleza; 7 Guarani de Juazeiro->Icasa; 8 Icasa->Quixadá; 9 Quixadá->Guarani de Juazeiro
+[SITE f0a64d701] bra-ce-1 2014 3º: Icasa -> Guarany | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Guarany (12 J 13 p); 4º Icasa (28 J 39 p) | antes 3º Icasa (28 J 39 p)
+[SITE] bra-ce-1 2014 ORDEM mudou: 3 Icasa->Guarany; 4 Guarany->Icasa
+[SITE] bra-ce-1 2016 ORDEM mudou: 9 Icasa->Quixadá; 10 Quixadá->Icasa
+[SITE f0a64d701] bra-ce-1 2022 3º: Iguatu -> Ferroviário-CE | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Ferroviário-CE (15 J 23 p); 4º Iguatu (18 J 23 p) | antes 3º Iguatu (18 J 23 p)
+[SITE] bra-ce-1 2022 ORDEM mudou: 3 Iguatu->Ferroviário-CE; 4 Ferroviário-CE->Iguatu; 5 Pacajus->Ceará; 6 Ceará->Pacajus
+[SITE f0a64d701] bra-ce-1 2024 3º: Ferroviário-CE -> Maracanã | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Maracanã (9 J 13 p); 4º Ferroviário-CE (9 J 15 p) | antes 3º Ferroviário-CE (9 J 15 p)
+[SITE] bra-ce-1 2024 ORDEM mudou: 3 Ferroviário-CE->Maracanã; 4 Maracanã->Ferroviário-CE; 8 Caucaia->Barbalha; 9 Barbalha->Atlético Cearense; 10 Atlético Cearense->Caucaia
+[8E11 8e11eb4a8] bra-ce-1 1948 3º: Gentilândia -> Ferroviário-CE | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Ferroviário-CE (13 J 18 p); 5º Gentilândia (13 J 15 p) | antes 3º Gentilândia (13 J 15 p)
+[8E11] bra-ce-1 1948 ORDEM mudou: 3 Gentilândia->Ferroviário-CE; 4 Ferroviário-CE->Fortaleza; 5 Fortaleza->Gentilândia
+[8E11] bra-ce-1 1960 ORDEM mudou: 4 Usina Ceará->América-CE; 5 América-CE->Ceará; 6 Ceará->Usina Ceará
+[8E11 8e11eb4a8] bra-ce-1 1977 3º: Icasa -> Ferroviário-CE | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Ferroviário-CE (42 J 48 p); 4º Icasa (42 J 39 p) | antes 3º Icasa (42 J 39 p)
+[8E11] bra-ce-1 1977 ORDEM mudou: 3 Icasa->Ferroviário-CE; 4 Ferroviário-CE->Icasa
+[8E11] bra-ce-1 1978 ORDEM mudou: 5 Guarani de Juazeiro->Icasa; 6 Icasa->Tiradentes-CE; 7 Tiradentes-CE->Guarani de Juazeiro
+[8E11] bra-ce-1 1981 ORDEM mudou: 4 Guarany->Tiradentes-CE; 5 Tiradentes-CE->Guarany
+[8E11] bra-ce-1 1995 ORDEM mudou: 6 Quixadá->Guarany; 7 Guarany->Quixadá; 8 EC Limoeiro->Tiradentes-CE; 9 Tiradentes-CE->EC Limoeiro
+[8E11] bra-ce-1 1997 ORDEM mudou: 4 Icasa->Quixadá; 5 Quixadá->Icasa
+[8E11] bra-ce-1 1998 ORDEM mudou: 5 Fortaleza->EC Limoeiro; 6 EC Limoeiro->Fortaleza
+[8E11] bra-ce-1 2000 ORDEM mudou: 7 Ferroviário-CE->Tiradentes-CE; 8 Tiradentes-CE->Ferroviário-CE
+[8E11] bra-ce-1 2004 ORDEM mudou: 7 Ferroviário-CE->Icasa; 8 Boa Viagem->Ferroviário-CE; 9 Maranguape->Boa Viagem; 10 Icasa->Maranguape
+[8E11] bra-ce-1 2013 ORDEM mudou: 4 Horizonte->Fortaleza; 5 Tiradentes-CE->Horizonte; 6 Ferroviário-CE->Tiradentes-CE; 7 Guarani de Juazeiro->Ferroviário-CE; 8 Fortaleza->Guarani de Juazeiro
+[8E11 8e11eb4a8] bra-ce-1 2014 3º: Icasa -> Guarany | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Guarany (12 J 13 p); 4º Icasa (28 J 39 p) | antes 3º Icasa (28 J 39 p)
+[8E11] bra-ce-1 2014 ORDEM mudou: 3 Icasa->Guarany; 4 Guarany->Icasa
+[8E11] bra-ce-1 2019 ORDEM mudou: 7 Horizonte->Barbalha; 8 Barbalha->Horizonte
+[8E11] bra-ce-1 2020 ORDEM mudou: 6 Caucaia->Barbalha; 7 Pacajus->Caucaia; 8 Barbalha->Pacajus
+[8E11 8e11eb4a8] bra-ce-1 2022 3º: Iguatu -> Ferroviário-CE | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Ferroviário-CE (15 J 23 p); 4º Iguatu (18 J 23 p) | antes 3º Iguatu (18 J 23 p)
+[8E11] bra-ce-1 2022 ORDEM mudou: 3 Iguatu->Ferroviário-CE; 4 Ferroviário-CE->Iguatu; 5 Pacajus->Ceará; 6 Ceará->Pacajus
+[8E11 8e11eb4a8] bra-ce-1 2024 3º: Ferroviário-CE -> Maracanã | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Maracanã (9 J 13 p); 4º Ferroviário-CE (9 J 15 p) | antes 3º Ferroviário-CE (9 J 15 p)
+[8E11] bra-ce-1 2024 ORDEM mudou: 3 Ferroviário-CE->Maracanã; 4 Maracanã->Ferroviário-CE
+[SITE] bra-df-1 1976 ORDEM mudou: 5 Canarinho->Gama; 6 Gama->Flamengo (Cruzeiro); 7 Flamengo (Cruzeiro)->Canarinho
+[SITE] bra-df-1 1996 ORDEM mudou: 10 Tiradentes-DF->Samambaia; 11 Taguatinga->Tiradentes-DF; 12 Samambaia->Bandeirante-DF; 13 Bandeirante-DF->Taguatinga
+[8E11] bra-df-1 1996 ORDEM mudou: 5 Ceilandense->Braz FC; 6 Braz FC->Ceilandense
+[8E11] bra-df-1 2004 ORDEM mudou: 6 Luziânia->Unaí EC; 7 Unaí EC->Luziânia
+[8E11] bra-df-1 2013 ORDEM mudou: 4 Gama->Sobradinho; 5 Sobradinho->Gama
+[SITE] bra-es-1 1977 ORDEM mudou: 5 Santos de Barra de São Francisco->Vitória-ES; 7 Vitória-ES->Santo Antônio-ES; 8 Santo Antônio-ES->São Mateus; 9 Leão de São Marcos->Veneciano; 10 São Mateus->Leão de São Marcos; 11 Caxias-ES->Santos de Barra de São Francisco; 12 III de Maio->Caxias-ES; 13 Veneciano->III de Maio
+[SITE] bra-es-1 1995 ORDEM mudou: 9 Alfredo Chaves->Colatina; 11 Colatina->Rio Pardo-ES; 12 Rio Pardo-ES->Alfredo Chaves
+[SITE] bra-es-1 1996 ORDEM mudou: 6 Colatina->Rio Branco-ES; 7 Rio Branco-ES->Colatina; 9 Comercial de Alegre->São Mateus; 10 São Mateus->Comercial de Alegre
+[SITE] bra-es-1 2004 ORDEM mudou: 6 Vilavelhense->CTE Colatina; 7 CTE Colatina->Vilavelhense
+[8E11] bra-es-1 1977 ORDEM mudou: 5 Santos de Barra de São Francisco->Vitória-ES; 8 Vitória-ES->São Mateus; 9 Leão de São Marcos->Veneciano; 10 São Mateus->Leão de São Marcos; 11 III de Maio->Santos de Barra de São Francisco; 13 Veneciano->III de Maio
+[8E11] bra-es-1 1996 ORDEM mudou: 5 Rio Branco-ES->Muniz Freire; 6 São Mateus->Rio Branco-ES; 9 Vitória-ES->São Mateus; 11 Mimosense->Vitória-ES; 12 Muniz Freire->Mimosense
+[SITE f0a64d701] bra-go-1 1959 3º: Campineira -> Goiás | fonte: RSSSF (classificação final publicada, do 3º para baixo)
+     agora 3º Goiás (13 J 15 p); 5º Campineira (13 J 13 p) | antes 3º Campineira (13 J 13 p)
+[SITE] bra-go-1 1959 ORDEM mudou: 3 Campineira->Goiás; 4 Goiás->Vila Nova-GO; 5 Vila Nova-GO->Campineira; 6 Ipiranga-GO->Goianás; 7 Ceres->Ferroviário-GO; 8 Goianás->Botafogo de Goiânia; 9 Ferroviário-GO->Santa Rita-GO; 10 Botafogo de Goiânia->América-GO; 11 Santa Rita-GO->Ipiranga-GO; 12 América-GO->Ceres
+[SITE] bra-go-1 1977 ORDEM mudou: 9 Goiatuba EC->Mineiros; 10 Mineiros->Goiatuba EC
+[SITE] bra-go-1 1994 ORDEM mudou: 12 Inhumas->CRAC; 13 CRAC->Inhumas; 16 Quirinópolis->Piracanjuba; 17 Piracanjuba->Quirinópolis
+[SITE] bra-go-1 1995 ORDEM mudou: 12 Caldas->Itapuranga; 13 América-GO->Luziânia; 14 Itapuranga->América-GO; 15 Luziânia->Caldas
+[SITE] bra-go-1 1998 ORDEM mudou: 5 Atlético-GO->Jataiense; 6 Jataiense->Atlético-GO
+[8E11] bra-go-1 1994 ORDEM mudou: 5 Itumbiara->Rio Verde-GO; 6 Rio Verde-GO->Itumbiara; 7 Anápolis->Caldas; 8 Caldas->Anápolis; 13 Anapolina->Inhumas; 14 Piracanjuba->Anapolina; 16 Quirinópolis->Piracanjuba; 17 Inhumas->Quirinópolis
+[8E11 8e11eb4a8] bra-go-1 1995 3º: CRAC -> Rio Verde-GO | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Rio Verde-GO (42 J 67 p); 4º CRAC (42 J 56 p) | antes 3º CRAC (42 J 56 p)
+[8E11] bra-go-1 1995 ORDEM mudou: 3 CRAC->Rio Verde-GO; 4 Rio Verde-GO->CRAC
+[8E11 8e11eb4a8] bra-go-1 1996 3º: Vila Nova-GO -> Anápolis | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Anápolis (35 J 60 p); 4º Vila Nova-GO (33 J 55 p) | antes 3º Vila Nova-GO (33 J 55 p)
+[8E11] bra-go-1 1996 ORDEM mudou: 3 Vila Nova-GO->Anápolis; 4 Itumbiara->Vila Nova-GO; 5 Santa Helena->Itumbiara; 6 Jataiense->Santa Helena; 7 CRAC->Jataiense; 8 América-GO->CRAC; 9 Anapolina->América-GO; 10 Caldas->Anapolina; 11 Goiatuba EC->Caldas; 12 Anápolis->Goiatuba EC
+[8E11 8e11eb4a8] bra-go-1 1997 3º: Bom Jesus EC -> Jataiense | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Jataiense (33 J 53 p); 9º Bom Jesus EC (24 J 30 p) | antes 3º Bom Jesus EC (24 J 30 p)
+[8E11] bra-go-1 1997 ORDEM mudou: 3 Bom Jesus EC->Jataiense; 5 Itumbiara->Santa Helena; 6 Anápolis->Atlético-GO; 7 Jataiense->Itumbiara; 8 Goiânia->Anápolis; 9 Anapolina->Bom Jesus EC; 10 América-GO->Anapolina; 11 Santa Helena->Goiânia; 12 Atlético-GO->América-GO
+[8E11] bra-go-1 1998 ORDEM mudou: 5 Atlético-GO->Jataiense; 6 Jataiense->Atlético-GO
+[8E11 8e11eb4a8] bra-go-1 2000 3º: Goianésia -> Anápolis | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Anápolis (32 J 59 p); 5º Goianésia (30 J 44 p) | antes 3º Goianésia (30 J 44 p)
+[8E11] bra-go-1 2000 ORDEM mudou: 3 Goianésia->Anápolis; 4 Anápolis->Caldas; 5 Goiânia->Goianésia; 6 Rioverdense->Goiânia; 7 Caldas->Rioverdense; 8 União Inhumas->Minaçu; 9 Aparecida-GO->União Inhumas; 10 Goiatuba EC->Atlético-GO; 11 Minaçu->Goiatuba EC; 12 Atlético-GO->Aparecida-GO
+[8E11 8e11eb4a8] bra-go-1 2004 3º: Jataiense -> Goiás | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Goiás (19 J 43 p); 4º Jataiense (19 J 36 p) | antes 3º Jataiense (19 J 36 p)
+[8E11] bra-go-1 2004 ORDEM mudou: 3 Jataiense->Goiás; 4 Grêmio Anápolis->Jataiense; 5 Anapolina->Grêmio Anápolis; 6 Itumbiara->Anapolina; 7 Novo Horizonte->Itumbiara; 8 Goiatuba EC->Novo Horizonte; 9 Anápolis->Goiatuba EC; 10 Rioverdense->Anápolis; 11 Real-GO->Rioverdense; 12 Goiás->Real-GO
+[8E11 8e11eb4a8] bra-go-1 2007 3º: Canedense -> Vila Nova-GO | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Vila Nova-GO (19 J 37 p); 7º Canedense (17 J 21 p) | antes 3º Canedense (17 J 21 p)
+[8E11] bra-go-1 2007 ORDEM mudou: 3 Canedense->Vila Nova-GO; 4 Trindade->Itumbiara; 5 Anapolina->CRAC; 6 Jataiense->Mineiros; 7 Rioverdense->Canedense; 8 Goiânia->Trindade; 9 Vila Nova-GO->Anapolina; 10 Itumbiara->Jataiense; 11 CRAC->Rioverdense; 12 Mineiros->Goiânia
+[SITE 6121ddd97] bra-ma-1 1985 3º: Maranhão -> Imperatriz | fonte: RSSSF (classificação geral publicada)
+     agora 3º Imperatriz (23 J 23 p); 4º Maranhão (26 J 29 p) | antes 3º Maranhão (26 J 29 p)
+[SITE] bra-ma-1 1985 ORDEM mudou: 3 Maranhão->Imperatriz; 4 Imperatriz->Maranhão
+[SITE] bra-ma-1 1998 ORDEM mudou: 4 Bacabal->Moto Club; 5 Moto Club->Bacabal
+[SITE] bra-ma-1 2001 ORDEM mudou: 8 Bacabal->Lago Verde; 9 Lago Verde->Bacabal; 10 Tocantins-MA->Imperatriz; 11 Imperatriz->Expressinho; 12 Expressinho->Tocantins-MA
+[SITE] bra-ma-1 2004 ORDEM mudou: 4 Santa Inês->Chapadinha; 5 Maranhão->Santa Inês; 6 Chapadinha->Maranhão
+[SITE] bra-ma-1 2008 ORDEM mudou: 7 Itinga->Maranhão; 8 Luminense->Itinga; 9 Chapadinha->Luminense; 10 Maranhão->Chapadinha
+[SITE] bra-ma-1 2009 ORDEM mudou: 6 Imperatriz->Maranhão; 7 Maranhão->Imperatriz
+[SITE] bra-ma-1 2012 ORDEM mudou: 7 Moto Club->Bacabal; 8 Bacabal->Imperatriz; 9 Imperatriz->Moto Club
+[SITE] bra-ma-1 2013 ORDEM mudou: 5 Cordino->SE Balsas FC; 6 SE Balsas FC->Cordino; 7 São José-MA->Luminense; 8 Luminense->São José-MA
+[SITE 6121ddd97] bra-ma-1 2022 3º: IAPE -> Moto Club | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Moto Club (9 J 14 p); 4º IAPE (9 J 13 p) | antes 3º IAPE (9 J 13 p)
+[SITE] bra-ma-1 2022 ORDEM mudou: 3 IAPE->Moto Club; 4 São José-MA->IAPE; 5 Pinheiro-MA->São José-MA; 6 Moto Club->Pinheiro-MA
+[8E11 8e11eb4a8] bra-ma-1 1986 3º: Imperatriz -> Tupan | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Tupan (19 J 18 p); 4º Imperatriz (20 J 16 p) | antes 3º Imperatriz (20 J 16 p)
+[8E11] bra-ma-1 1986 ORDEM mudou: 3 Imperatriz->Tupan; 4 Tupan->Imperatriz; 6 Americano-MA->Vitória do Mar; 7 Expressinho->Americano-MA; 8 Tocantins-MA->Expressinho; 9 Lago Verde->Tocantins-MA; 10 Vitória do Mar->Lago Verde
+[8E11] bra-ma-1 1991 ORDEM mudou: 9 Caxiense->Tupan; 10 Tupan->Caxiense
+[8E11] bra-ma-1 1994 ORDEM mudou: 9 Expressinho->Porto Franco; 10 Porto Franco->Expressinho
+[8E11] bra-ma-1 1998 ORDEM mudou: 4 Bacabal->Moto Club; 5 Moto Club->Bacabal
+[8E11 8e11eb4a8] bra-ma-1 1999 3º: Bacabal -> Moto Club | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Moto Club (29 J 49 p); 4º Bacabal (26 J 48 p) | antes 3º Bacabal (26 J 48 p)
+[8E11] bra-ma-1 1999 ORDEM mudou: 3 Bacabal->Moto Club; 4 Moto Club->Bacabal
+[8E11] bra-ma-1 2000 ORDEM mudou: 4 Viana->Imperatriz; 5 Pindaré->Viana; 6 Imperatriz->Pindaré
+[8E11] bra-ma-1 2001 ORDEM mudou: 8 Bacabal->Lago Verde; 9 Lago Verde->Bacabal; 10 Tocantins-MA->Imperatriz; 11 Imperatriz->Expressinho; 12 Expressinho->Tocantins-MA
+[8E11 8e11eb4a8] bra-ma-1 2002 3º: Maranhão -> Moto Club | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Moto Club (28 J 33 p); 5º Maranhão (26 J 43 p) | antes 3º Maranhão (26 J 43 p)
+[8E11] bra-ma-1 2002 ORDEM mudou: 3 Maranhão->Moto Club; 5 São Bento-MA->Maranhão; 6 Moto Club->São Bento-MA
+[8E11] bra-ma-1 2003 ORDEM mudou: 4 Moto Club->São Bento-MA; 5 Santa Inês->Moto Club; 6 São Bento-MA->Santa Inês
+[8E11] bra-ma-1 2004 ORDEM mudou: 4 Santa Inês->Chapadinha; 5 Maranhão->Santa Inês; 6 Chapadinha->Maranhão
+[8E11 8e11eb4a8] bra-ma-1 2022 3º: IAPE -> Moto Club | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Moto Club (9 J 14 p); 4º IAPE (9 J 13 p) | antes 3º IAPE (9 J 13 p)
+[8E11] bra-ma-1 2022 ORDEM mudou: 3 IAPE->Moto Club; 4 São José-MA->IAPE; 5 Pinheiro-MA->São José-MA; 6 Moto Club->Pinheiro-MA
+[SITE 6121ddd97] bra-mg-1 1941 3º: América-MG -> Cruzeiro | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Cruzeiro (15 J 20 p); 4º América-MG (15 J 12 p) | antes 3º América-MG (15 J 12 p)
+[SITE] bra-mg-1 1941 ORDEM mudou: 3 América-MG->Cruzeiro; 4 Cruzeiro->América-MG
+[SITE 6121ddd97] bra-mg-1 1952 3º: Villa Nova-MG -> Siderúrgica | fonte: RSSSF (classificação final publicada, do 3º para baixo)
+     agora 3º Siderúrgica (18 J 23 p); 4º Villa Nova-MG (16 J 19 p) | antes 3º Villa Nova-MG (16 J 19 p)
+[SITE] bra-mg-1 1952 ORDEM mudou: 3 Villa Nova-MG->Siderúrgica; 4 Siderúrgica->Villa Nova-MG; 8 Sete de Setembro-MG->Asas; 9 Asas->Sete de Setembro-MG
+[SITE] bra-mg-1 1953 ORDEM mudou: 4 Cruzeiro->Sete de Setembro-MG; 5 Asas->Cruzeiro; 6 Sete de Setembro-MG->Asas; 7 Democrata-SL->América-MG; 8 Metalusina->Meridional; 9 América-MG->Metalusina; 10 Meridional->Democrata-SL
+[SITE 6121ddd97] bra-mg-1 1956 3º: Democrata-SL -> Siderúrgica | fonte: RSSSF (classificação final publicada, do 3º para baixo)
+     agora 3º Siderúrgica (18 J 23 p); 4º Democrata-SL (18 J 23 p) | antes 3º Democrata-SL (18 J 23 p)
+[SITE] bra-mg-1 1956 ORDEM mudou: 3 Democrata-SL->Siderúrgica; 4 América-MG->Democrata-SL; 5 Sete de Setembro-MG->América-MG; 6 Siderúrgica->Sete de Setembro-MG; 7 Villa Nova-MG->Asas; 8 Asas->Villa Nova-MG
+[SITE] bra-mg-1 1957 ORDEM mudou: 7 Asas->Meridional; 8 Meridional->Asas; 9 Sete de Setembro-MG->Metalusina; 10 Metalusina->Sete de Setembro-MG
+[SITE] bra-mg-1 1961 ORDEM mudou: 8 Renascença->Pedro Leopoldo FC; 9 Pedro Leopoldo FC->Villa Nova-MG; 10 Villa Nova-MG->Valeriodoce; 11 Bela Vista-MG->Renascença; 12 Valeriodoce->Bela Vista-MG; 13 Meridional->Sete de Setembro-MG; 14 Sete de Setembro-MG->Meridional
+[SITE] bra-mg-1 1970 ORDEM mudou: 9 Atl. Três Corações->Atlético Três Corações; 15 Nacional Atl. Muriaé->Nacional de Muriaé
+[SITE] bra-mg-1 1971 ORDEM mudou: 8 Atl. Três Corações->Atlético Três Corações; 13 Araguari->Democrata-SL; 14 Democrata-SL->Araguari; 15 Nacional Atl. Muriaé->Nacional de Muriaé; 17 Nacional Uberaba->Caldense; 18 Caldense->Democrata-GV; 19 Democrata-GV->Olympic-MG; 20 Araxá->Nacional Uberaba; 21 Olympic-MG->Araxá
+[SITE] bra-mg-1 1972 ORDEM mudou: 4 Atl. Três Corações->Atlético Três Corações; 13 Uberaba->Nacional de Muriaé; 14 Nacional Atl. Muriaé->Uberaba; 15 Araguari->Cassimiro de Abreu; 16 Cassimiro de Abreu->Flamengo FC-MG; 17 Flamengo FC-MG->Araguari
+[SITE] bra-mg-1 1973 ORDEM mudou: 5 Atl. Três Corações->Villa Nova-MG; 6 Villa Nova-MG->Atlético Três Corações; 12 Nacional Atl. Muriaé->Nacional de Muriaé
+[SITE] bra-mg-1 1974 ORDEM mudou: 8 Nacional Atl. Muriaé->Nacional de Muriaé; 10 Sete de Setembro-MG->Atlético Três Corações; 11 União Tijucana->Sete de Setembro-MG; 13 Atl. Três Corações->União Tijucana
+[SITE] bra-mg-1 1975 ORDEM mudou: 6 Villa Nova-MG->ESAB; 7 União Tijucana->Villa Nova-MG; 8 ESAB->União Tijucana; 10 Nacional Atl. Muriaé->Nacional de Muriaé
+[SITE] bra-mg-1 1976 ORDEM mudou: 12 Nacional Atl. Muriaé->Nacional de Muriaé; 14 13 De Maio->13 de Maio
+[SITE] bra-mg-1 1977 ORDEM mudou: 4 Caldense->Villa Nova-MG; 5 Valeriodoce->Caldense; 6 Uberaba->Valeriodoce; 7 Villa Nova-MG->Uberaba; 8 Uberlândia->Guarani-MG; 9 Guarani-MG->Uberlândia; 12 Nacional Atl. Muriaé->Nacional de Muriaé
+[SITE] bra-mg-1 1978 ORDEM mudou: 5 Uberaba->Caldense; 6 Villa Nova-MG->Uberaba; 7 Nacional Atl. Muriaé->Villa Nova-MG; 8 Caldense->Nacional de Muriaé; 10 Guarani-MG->Uberlândia; 11 Uberlândia->Guarani-MG
+[SITE] bra-mg-1 1979 ORDEM mudou: 8 Nacional Atl. Muriaé->Nacional de Muriaé; 10 Caldense->Esportiva Guaxupé; 11 Araxá->Caldense; 12 Nacional Uberaba->Araxá; 13 Esportiva Guaxupé->Nacional Uberaba
+[SITE] bra-mg-1 1980 ORDEM mudou: 11 Atl. Três Corações->Atlético Três Corações; 12 Nacional Atl. Muriaé->Nacional de Muriaé
+[SITE] bra-mg-1 1982 ORDEM mudou: 10 Caldense->Valeriodoce; 11 Tupi->Caldense; 12 Valeriodoce->Tupi
+[SITE 6121ddd97] bra-mg-1 1985 3º: Valeriodoce -> América-MG | fonte: RSSSF (classificação geral publicada)
+     agora 3º América-MG (33 J 36 p); 5º Valeriodoce (32 J 33 p) | antes 3º Valeriodoce (32 J 33 p)
+[SITE] bra-mg-1 1985 ORDEM mudou: 3 Valeriodoce->América-MG; 5 América-MG->Valeriodoce; 6 Uberlândia->Uberaba; 7 Uberaba->Uberlândia
+[SITE] bra-mg-1 1986 ORDEM mudou: 8 Uberaba->Caldense; 9 Caldense->Tupi; 10 Tupi->Uberaba; 11 Democrata-GV->Nacional Uberaba; 12 Nacional Uberaba->Democrata-SL; 13 Democrata-SL->Democrata-GV
+[SITE 6121ddd97] bra-mg-1 1987 3º: Tupi -> Uberlândia | fonte: RSSSF (classificação geral publicada)
+     agora 3º Uberlândia (30 J 35 p); 4º Tupi (32 J 37 p) | antes 3º Tupi (32 J 37 p)
+[SITE 6121ddd97] bra-mg-1 1987 REBAIXADOS: saem ['Atlético-MG'] entram ['Atlético Três Corações'] | agora ['Atlético Três Corações', 'Democrata-GV']
+[SITE] bra-mg-1 1987 ORDEM mudou: 3 Tupi->Uberlândia; 4 Uberlândia->Tupi; 6 Uberaba->Esportivo-MG; 7 Esportivo-MG->Uberaba; 10 Villa Nova-MG->Fabril; 11 Fabril->Villa Nova-MG; 15 Atl. Três Corações->Atlético Três Corações
+[SITE 6121ddd97] bra-mg-1 1988 3º: Esportivo-MG -> Fabril | fonte: RSSSF (classificação geral publicada)
+     agora 3º Fabril (30 J 36 p); 6º Esportivo-MG (30 J 32 p) | antes 3º Esportivo-MG (30 J 32 p)
+[SITE] bra-mg-1 1988 ORDEM mudou: 3 Esportivo-MG->Fabril; 5 América-MG->Uberlândia; 6 Democrata-SL->Esportivo-MG; 7 Fabril->América-MG; 8 Uberlândia->Democrata-SL; 9 Rio Branco-MG->Caldense; 10 Caldense->Uberaba; 11 Villa Nova-MG->Tupi; 12 Sport-MG->Villa Nova-MG; 13 Minas EC->Nacional Uberaba; 14 Tupi->Rio Branco-MG; 15 Nacional Uberaba->Sport-MG; 16 Uberaba->Minas EC
+[SITE] bra-mg-1 1990 ORDEM mudou: 5 Esportivo-MG->Pouso Alegre; 6 Pouso Alegre->Esportivo-MG; 10 Villa Nova-MG->Democrata-SL; 11 Uberaba->Caldense; 12 Democrata-SL->Valeriodoce; 13 Caldense->Villa Nova-MG; 14 Juventus de Divinópolis->Uberaba; 15 Tupi->Juventus de Divinópolis; 16 Valeriodoce->Tupi; 17 Nacional Uberaba->Flamengo-MG; 18 Flamengo-MG->Nacional Uberaba
+[SITE] bra-mg-1 1993 ORDEM mudou: 14 Mamoré->Atlético Três Corações; 15 Atl. Três Corações->Mamoré; 22 Nacional Uberaba->Alfenense; 23 Alfenense->Nacional Uberaba
+[SITE 6121ddd97] bra-mg-1 1994 REBAIXADOS: saem ['Atl. Três Corações'] entram ['Atlético Três Corações'] | agora ['Alfenense', 'Atlético Três Corações', 'CA Patrocinense', 'Villa Nova-MG']
+[SITE] bra-mg-1 1994 ORDEM mudou: 10 Atl. Três Corações->Atlético Três Corações
+[SITE] bra-mg-1 1996 ORDEM mudou: 7 Guarani-MG->Democrata-GV; 8 Democrata-GV->Mamoré; 9 Valeriodoce->Rio Branco-MG; 10 Mamoré->Guarani-MG; 11 Rio Branco-MG->Valeriodoce
+[SITE] bra-mg-1 2001 ORDEM mudou: 4 Villa Nova-MG->Mamoré; 5 Mamoré->Villa Nova-MG
+[8E11] bra-mg-1 1929 ORDEM mudou: 7 Alves Nogueira->Palmeiras-MG; 8 Calafate->Alves Nogueira; 9 Palmeiras-MG->Calafate
+[8E11 8e11eb4a8] bra-mg-1 1941 3º: América-MG -> Cruzeiro | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Cruzeiro (15 J 20 p); 4º América-MG (15 J 12 p) | antes 3º América-MG (15 J 12 p)
+[8E11] bra-mg-1 1941 ORDEM mudou: 3 América-MG->Cruzeiro; 4 Cruzeiro->América-MG
+[8E11] bra-mg-1 1953 ORDEM mudou: 4 Cruzeiro->Sete de Setembro-MG; 5 Asas->Cruzeiro; 6 Sete de Setembro-MG->Asas; 7 Democrata-SL->América-MG; 8 Metalusina->Meridional; 9 América-MG->Metalusina; 10 Meridional->Democrata-SL
+[8E11 8e11eb4a8] bra-mg-1 1954 3º: Siderúrgica -> América-MG | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º América-MG (21 J 25 p); 5º Siderúrgica (21 J 23 p) | antes 3º Siderúrgica (21 J 23 p)
+[8E11] bra-mg-1 1954 ORDEM mudou: 3 Siderúrgica->América-MG; 4 América-MG->Asas; 5 Villa Nova-MG->Siderúrgica; 6 Asas->Villa Nova-MG
+[8E11] bra-mg-1 1957 ORDEM mudou: 7 Asas->Meridional; 8 Meridional->Asas; 9 Sete de Setembro-MG->Metalusina; 10 Metalusina->Sete de Setembro-MG
+[8E11] bra-mg-1 1973 ORDEM mudou: 5 Atlético Três Corações->Villa Nova-MG; 6 Villa Nova-MG->Atlético Três Corações
+[8E11] bra-mg-1 1974 ORDEM mudou: 10 Sete de Setembro-MG->Atlético Três Corações; 11 União Tijucana->Sete de Setembro-MG; 13 Atlético Três Corações->União Tijucana
+[8E11] bra-mg-1 1975 ORDEM mudou: 6 Villa Nova-MG->ESAB; 7 União Tijucana->Villa Nova-MG; 8 ESAB->União Tijucana
+[8E11] bra-mg-1 1977 ORDEM mudou: 4 Caldense->Villa Nova-MG; 5 Valeriodoce->Caldense; 6 Uberaba->Valeriodoce; 7 Villa Nova-MG->Uberaba; 8 Uberlândia->Guarani-MG; 9 Guarani-MG->Uberlândia
+[8E11] bra-mg-1 1978 ORDEM mudou: 5 Uberaba->Caldense; 6 Villa Nova-MG->Uberaba; 7 Nacional de Muriaé->Villa Nova-MG; 8 Caldense->Nacional de Muriaé; 10 Guarani-MG->Uberlândia; 11 Uberlândia->Guarani-MG
+[8E11] bra-mg-1 1979 ORDEM mudou: 10 Caldense->Esportiva Guaxupé; 11 Araxá->Caldense; 12 Nacional Uberaba->Araxá; 13 Esportiva Guaxupé->Nacional Uberaba
+[8E11] bra-mg-1 1980 ORDEM mudou: 8 Alfenense->Esportiva Guaxupé; 9 Villa Nova-MG->Alfenense; 10 Nacional de Muriaé->Villa Nova-MG; 11 Ateneu->Atlético Três Corações; 12 Caldense->Nacional de Muriaé; 13 Araxá->Ateneu; 15 Sport-MG->Caldense; 16 Uberlândia->Araxá; 17 Tupi->Sport-MG; 18 Flamengo-MG->Uberlândia; 19 Nacional Uberaba->Tupi; 20 Esportiva Guaxupé->Flamengo-MG; 21 Atlético Três Corações->Nacional Uberaba
+[8E11 8e11eb4a8] bra-mg-1 1984 3º: Democrata-GV -> América-MG | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º América-MG (30 J 33 p); 5º Democrata-GV (28 J 30 p) | antes 3º Democrata-GV (28 J 30 p)
+[8E11] bra-mg-1 1984 ORDEM mudou: 3 Democrata-GV->América-MG; 4 Tupi->Villa Nova-MG; 5 Guarani-MG->Democrata-GV; 6 Democrata-SL->Tupi; 7 Uberlândia->Guarani-MG; 8 Valeriodoce->Democrata-SL; 9 Nacional Uberaba->Uberlândia; 10 Uberaba->Valeriodoce; 11 Alfenense->Nacional Uberaba; 12 Caldense->Alfenense; 13 América-MG->Uberaba; 14 Villa Nova-MG->Caldense
+[8E11 8e11eb4a8] bra-mg-1 1987 REBAIXADOS: saem ['Atlético-MG'] entram ['Atlético Três Corações'] | agora ['Atlético Três Corações', 'Democrata-GV']
+[8E11] bra-mg-1 1987 ORDEM mudou: 15 Democrata-GV->Atlético Três Corações; 16 Atlético Três Corações->Democrata-GV
+[8E11] bra-mg-1 1990 ORDEM mudou: 5 Esportivo-MG->Pouso Alegre; 6 Pouso Alegre->Esportivo-MG; 10 Villa Nova-MG->Democrata-SL; 11 Uberaba->Caldense; 12 Democrata-SL->Valeriodoce; 13 Caldense->Villa Nova-MG; 14 Juventus de Divinópolis->Uberaba; 15 Tupi->Juventus de Divinópolis; 16 Valeriodoce->Tupi; 17 Nacional Uberaba->Flamengo-MG; 18 Flamengo-MG->Nacional Uberaba
+[8E11] bra-mg-1 1993 ORDEM mudou: 14 Mamoré->Atlético Três Corações; 15 Rio Branco-MG->Mamoré; 16 Villa Nova-MG->Rio Branco-MG; 17 Tupi->Villa Nova-MG; 18 Uberaba->Tupi; 19 Trespontano->Uberaba; 20 Juventus de Divinópolis->Trespontano; 21 Alfenense->Juventus de Divinópolis; 22 Nacional Uberaba->Alfenense; 23 Atlético Três Corações->Nacional Uberaba
+[8E11] bra-mg-1 1996 ORDEM mudou: 7 Guarani-MG->Democrata-GV; 8 Democrata-GV->Mamoré; 9 Valeriodoce->Rio Branco-MG; 10 Mamoré->Guarani-MG; 11 Rio Branco-MG->Valeriodoce
+[8E11] bra-mg-1 2001 ORDEM mudou: 4 Villa Nova-MG->Mamoré; 5 Mamoré->Villa Nova-MG
+[8E11] bra-mg-1 2013 ORDEM mudou: 8 Nacional-MG->América-MG; 9 Boa Esporte->Nacional-MG; 10 Araxá->Boa Esporte; 11 América-MG->América T.O.; 12 América T.O.->Araxá
+[SITE] bra-ms-1 1995 ORDEM mudou: 10 Operário de Dourados->Paranaibense; 11 Paranaibense->Operário de Dourados
+[SITE] bra-ms-1 1998 ORDEM mudou: 5 Comercial-MS->Cassilandense; 6 Cassilandense->Comercial-MS; 10 Ponta Porã->Marítimos; 11 Marítimos->Ponta Porã
+[SITE f0a64d701] bra-ms-1 2003 REBAIXADOS: saem [] entram ['Paranaibense'] | agora ['Ivinhema AC', 'Maracaju', 'Moreninhas', 'Paranaibense']
+[SITE] bra-ms-1 2003 ORDEM mudou: 7 Águia Negra->União-MS; 8 Pantanal->Águia Negra; 9 Moreninhas->Mundo Novo EC; 10 União-MS->Pantanal; 11 Paranaibense->Moreninhas; 14 Mundo Novo EC->Paranaibense
+[SITE] bra-ms-1 2007 ORDEM mudou: 5 Coxim->Corumbaense; 6 Corumbaense->Coxim
+[SITE] bra-ms-1 2017 ORDEM mudou: 6 União-MS->Comercial-MS; 7 Comercial-MS->União-MS
+[8E11 8e11eb4a8] bra-ms-1 1980 3º: Corumbaense -> EC Aquidauana | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º EC Aquidauana (20 J 18 p); 4º Corumbaense (20 J 17 p) | antes 3º Corumbaense (20 J 17 p)
+[8E11] bra-ms-1 1980 ORDEM mudou: 3 Corumbaense->EC Aquidauana; 4 Operário de Dourados->Corumbaense; 5 Atlântico (Campo Grande)->Operário de Dourados; 6 Taveirópolis->Atlântico (Campo Grande); 7 EC Aquidauana->Taveirópolis
+[8E11] bra-ms-1 1995 ORDEM mudou: 9 Paranaibense->Comercial-MS; 10 Comercial-MS->Paranaibense
+[8E11] bra-ms-1 2002 ORDEM mudou: 11 Coxim->Operário-MS; 12 Operário-MS->Coxim
+[8E11] bra-ms-1 2008 ORDEM mudou: 7 Operário-MS->Comercial-MS; 8 Comercial-MS->Operário-MS
+[8E11 8e11eb4a8] bra-ms-1 2009 3º: Aquidauanense -> Itaporã | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Itaporã (32 J 59 p); 10º Aquidauanense (26 J 35 p) | antes 3º Aquidauanense (26 J 35 p)
+[8E11] bra-ms-1 2009 ORDEM mudou: 3 Aquidauanense->Itaporã; 4 Corumbaense->Águia Negra; 5 União-MS->Costa Rica EC; 6 Pantanal->CENE; 7 Rio Verde-MS->Nova Andradina; 8 Coxim->Misto; 9 Comercial-MS->7 de Setembro-MS; 10 Maracaju->Aquidauanense; 11 Operário-MS->Corumbaense; 12 Itaporã->União-MS; 13 Águia Negra->Pantanal; 14 Costa Rica EC->Rio Verde-MS; 15 Misto->Coxim; 16 CENE->Comercial-MS; 17 Nova Andradina->Maracaju; 18 7 de Setem
+[8E11] bra-ms-1 2017 ORDEM mudou: 6 União-MS->Comercial-MS; 7 Comercial-MS->União-MS
+[SITE f0a64d701] bra-mt-1 1979 3º: União-MT -> Dom Bosco-MT | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Dom Bosco-MT (18 J 20 p); 4º União-MT (18 J 20 p) | antes 3º União-MT (18 J 20 p)
+[SITE] bra-mt-1 1979 ORDEM mudou: 3 União-MT->Dom Bosco-MT; 4 Dom Bosco-MT->União-MT
+[SITE] bra-mt-1 2004 ORDEM mudou: 11 Barra do Garças->Atlético Sorriso; 12 Atlético Sorriso->Barra do Garças; 13 Tangará->Parecis; 14 Dom Bosco-MT->Tangará; 15 Parecis->Dom Bosco-MT
+[SITE] bra-mt-1 2009 ORDEM mudou: 11 Sinop->Rondonópolis; 12 Rondonópolis->Cáceres; 13 Cáceres->Sinop; 15 Grêmio Jaciara->Cacerense; 16 Cacerense->Grêmio Jaciara
+[SITE f0a64d701] bra-mt-1 2020 3º: Dom Bosco-MT -> Luverdense | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Luverdense (15 J 15 p); 4º Dom Bosco-MT (15 J 18 p) | antes 3º Dom Bosco-MT (15 J 18 p)
+[SITE] bra-mt-1 2020 ORDEM mudou: 3 Dom Bosco-MT->Luverdense; 4 Luverdense->Dom Bosco-MT
+[8E11] bra-mt-1 1991 ORDEM mudou: 8 Cáceres->Mixto; 9 Gabirobense->Tangará; 10 Mixto->Cáceres; 11 Tangará->Gabirobense
+[8E11] bra-mt-1 2000 ORDEM mudou: 4 União-MT->Mixto; 5 Mixto->União-MT
+[8E11] bra-mt-1 2004 ORDEM mudou: 8 Santa Cruz-MT->Sinop; 9 Luverdense->Santa Cruz-MT; 10 Sinop->Luverdense
+[8E11] bra-mt-1 2005 ORDEM mudou: 9 Tangará->Santa Cruz-MT; 10 São José-MT->Tangará; 11 Santa Cruz-MT->São José-MT
+[8E11] bra-mt-1 2006 ORDEM mudou: 7 Cacerense->Vila Aurora; 8 Santa Cruz-MT->Cacerense; 10 Vila Aurora->Santa Cruz-MT
+[8E11] bra-mt-1 2016 ORDEM mudou: 6 União-MT->CEOV Operário; 7 CEOV Operário->Dom Bosco-MT; 8 Dom Bosco-MT->União-MT
+[8E11 8e11eb4a8] bra-mt-1 2020 3º: Dom Bosco-MT -> Luverdense | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Luverdense (15 J 15 p); 4º Dom Bosco-MT (15 J 18 p) | antes 3º Dom Bosco-MT (15 J 18 p)
+[8E11] bra-mt-1 2020 ORDEM mudou: 3 Dom Bosco-MT->Luverdense; 4 Luverdense->Dom Bosco-MT
+[8E11] bra-mt-1 2021 ORDEM mudou: 5 Luverdense->União-MT; 6 Sorriso FC->Luverdense; 7 União-MT->Sorriso FC
+[SITE] bra-pa-1 1923 ORDEM mudou: 4 Remo->Panther; 5 Panther->Guarany-PA; 6 Guarany-PA->Remo
+[SITE] bra-pa-1 1974 ORDEM mudou: 4 Sport Belém->Sporting-PA; 5 Sporting-PA->Liberato de Castro; 6 Liberato de Castro->Sport Belém
+[SITE 6121ddd97] bra-pa-1 1981 3º: Izabelense -> Tuna Luso | fonte: RSSSF (classificação geral publicada)
+     agora 3º Tuna Luso (21 J 25 p); 4º Izabelense (21 J 21 p) | antes 3º Izabelense (21 J 21 p)
+[SITE] bra-pa-1 1981 ORDEM mudou: 3 Izabelense->Tuna Luso; 4 Tuna Luso->Izabelense; 5 Sport Belém->Pinheirense; 6 Pinheirense->Sport Belém
+[SITE] bra-pa-1 1982 ORDEM mudou: 4 Sport Belém->Tuna Luso; 5 Tuna Luso->Sport Belém
+[SITE] bra-pa-1 1989 ORDEM mudou: 5 Sport Belém->Izabelense; 6 Izabelense->Pinheirense; 7 Pinheirense->Sport Belém
+[SITE] bra-pa-1 1993 ORDEM mudou: 9 Independente Tucuruí->Tiradentes-PA; 10 Tiradentes-PA->Independente Tucuruí
+[SITE 6121ddd97] bra-pa-1 1998 3º: Tuna Luso -> Bragantino-PA | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Bragantino-PA (14 J 14 p); 4º Tuna Luso (13 J 13 p) | antes 3º Tuna Luso (13 J 13 p)
+[SITE] bra-pa-1 1998 ORDEM mudou: 3 Tuna Luso->Bragantino-PA; 4 Bragantino-PA->Tuna Luso; 7 Santa Rosa->São Francisco-PA; 8 São Francisco-PA->Santa Rosa
+[SITE] bra-pa-1 2001 ORDEM mudou: 4 Carajás->Pedreira-PA; 5 Águia->Carajás; 8 Pedreira-PA->Águia
+[SITE 6121ddd97] bra-pa-1 2002 3º: Ananindeua -> Remo | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Remo (16 J 26 p); 4º Ananindeua (25 J 30 p) | antes 3º Ananindeua (25 J 30 p)
+[SITE] bra-pa-1 2002 ORDEM mudou: 3 Ananindeua->Remo; 4 Remo->Ananindeua
+[SITE] bra-pa-1 2005 ORDEM mudou: 5 Castanhal->Águia; 6 Águia->Pedreira-PA; 7 Ananindeua->Castanhal; 8 Pedreira-PA->Ananindeua
+[SITE 6121ddd97] bra-pa-1 2008 3º: Castanhal -> Paysandu | fonte: RSSSF (classificação final publicada, do 3º para baixo)
+     agora 3º Paysandu (21 J 41 p); 5º Castanhal (27 J 48 p) | antes 3º Castanhal (27 J 48 p)
+[SITE] bra-pa-1 2008 ORDEM mudou: 3 Castanhal->Paysandu; 4 Vila Rica->Ananindeua; 5 Paysandu->Castanhal; 6 Ananindeua->Vila Rica; 9 Pedreira-PA->Tuna Luso; 10 Tuna Luso->Pedreira-PA
+[SITE 6121ddd97] bra-pa-1 2016 3º: Remo -> São Raimundo-PA | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º São Raimundo-PA (10 J 16 p); 4º Remo (11 J 15 p) | antes 3º Remo (11 J 15 p)
+[SITE] bra-pa-1 2016 ORDEM mudou: 3 Remo->São Raimundo-PA; 4 Águia->Remo; 5 Parauapebas->Paragominas; 6 São Raimundo-PA->Águia; 7 Paragominas->Cametá; 8 Cametá->Parauapebas
+[SITE] bra-pa-1 2021 ORDEM mudou: 4 Castanhal->Independente Tucuruí; 6 Independente Tucuruí->Bragantino-PA; 7 Bragantino-PA->Castanhal; 9 Tapajós->Paragominas; 10 Paragominas->Carajás; 11 Carajás->Tapajós
+[8E11] bra-pa-1 1982 ORDEM mudou: 4 Sport Belém->Tuna Luso; 5 Tuna Luso->Sport Belém
+[8E11 8e11eb4a8] bra-pa-1 1998 3º: Tuna Luso -> Bragantino-PA | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Bragantino-PA (14 J 14 p); 4º Tuna Luso (13 J 13 p) | antes 3º Tuna Luso (13 J 13 p)
+[8E11] bra-pa-1 1998 ORDEM mudou: 3 Tuna Luso->Bragantino-PA; 4 Bragantino-PA->Tuna Luso; 7 Santa Rosa->São Francisco-PA; 8 São Francisco-PA->Santa Rosa
+[8E11] bra-pa-1 2001 ORDEM mudou: 4 Carajás->Pedreira-PA; 5 Águia->Carajás; 8 Pedreira-PA->Águia
+[8E11 8e11eb4a8] bra-pa-1 2002 3º: Ananindeua -> Remo | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Remo (16 J 26 p); 4º Ananindeua (25 J 30 p) | antes 3º Ananindeua (25 J 30 p)
+[8E11] bra-pa-1 2002 ORDEM mudou: 3 Ananindeua->Remo; 4 Remo->Ananindeua
+[8E11] bra-pa-1 2004 ORDEM mudou: 7 Bragantino-PA->Águia; 8 São Raimundo-PA->Bragantino-PA; 9 Pedreira-PA->São Raimundo-PA; 10 Vênus-PA->Pedreira-PA; 11 Sport Belém->Vênus-PA; 12 Vila Rica->Sport Belém; 13 Tiradentes-PA->Vila Rica; 14 Águia->Tiradentes-PA
+[8E11 8e11eb4a8] bra-pa-1 2010 3º: Cametá -> Remo | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Remo (20 J 37 p); 4º Cametá (24 J 41 p) | antes 3º Cametá (24 J 41 p)
+[8E11] bra-pa-1 2010 ORDEM mudou: 3 Cametá->Remo; 4 Remo->Cametá; 6 Ananindeua->São Raimundo-PA; 7 Santa Rosa->Ananindeua; 8 São Raimundo-PA->Santa Rosa
+[8E11] bra-pa-1 2011 ORDEM mudou: 5 Tuna Luso->São Raimundo-PA; 6 Castanhal->Águia; 7 São Raimundo-PA->Tuna Luso; 8 Ananindeua->Castanhal; 9 Águia->Ananindeua
+[8E11 8e11eb4a8] bra-pa-1 2016 3º: Remo -> São Raimundo-PA | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º São Raimundo-PA (10 J 16 p); 4º Remo (11 J 15 p) | antes 3º Remo (11 J 15 p)
+[8E11] bra-pa-1 2016 ORDEM mudou: 3 Remo->São Raimundo-PA; 4 Águia->Remo; 5 Parauapebas->Paragominas; 6 São Raimundo-PA->Águia; 7 Paragominas->Cametá; 8 Cametá->Parauapebas
+[SITE] bra-pb-1 1935 ORDEM mudou: 4 Internacional (João Pessoa)->Felipeia; 5 Pitaguares->Internacional (João Pessoa); 6 Felipeia->Pitaguares
+[SITE] bra-pb-1 1974 ORDEM mudou: 4 Nacional-PB->Auto Esporte; 5 Auto Esporte->Nacional-PB
+[SITE] bra-pb-1 1996 ORDEM mudou: 6 Vila Branca->Conceição; 7 Conceição->Vila Branca
+[SITE f0a64d701] bra-pb-1 1999 3º: Nacional-PB -> Sousa | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Sousa (30 J 49 p); 4º Nacional-PB (31 J 50 p) | antes 3º Nacional-PB (31 J 50 p)
+[SITE] bra-pb-1 1999 ORDEM mudou: 3 Nacional-PB->Sousa; 4 Sousa->Nacional-PB
+[SITE] bra-pb-1 2002 ORDEM mudou: 13 Perilima->Nacional-PB; 14 Nacional-PB->Perilima
+[SITE] bra-pb-1 2014 ORDEM mudou: 6 Atlético-PB->Treze; 7 Treze->Atlético-PB
+[SITE f0a64d701] bra-pb-1 2018 3º: Serrano-PB -> Treze | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Treze (12 J 14 p); 4º Serrano-PB (14 J 20 p) | antes 3º Serrano-PB (14 J 20 p)
+[SITE] bra-pb-1 2018 ORDEM mudou: 3 Serrano-PB->Treze; 4 Treze->Serrano-PB
+[8E11] bra-pb-1 1974 ORDEM mudou: 5 Santos-PB->Nacional-PB; 6 Nacional-PB->Santos-PB
+[8E11 8e11eb4a8] bra-pb-1 1999 3º: Nacional-PB -> Sousa | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Sousa (30 J 49 p); 4º Nacional-PB (31 J 50 p) | antes 3º Nacional-PB (31 J 50 p)
+[8E11] bra-pb-1 1999 ORDEM mudou: 3 Nacional-PB->Sousa; 4 Sousa->Nacional-PB; 9 Atlético-PB->Vila Branca; 10 Vila Branca->Atlético-PB
+[8E11] bra-pb-1 2000 ORDEM mudou: 4 Sousa->Campinense; 5 Campinense->Sousa; 6 Serrano-PB->Guarabira EC; 7 Atlético-PB->Nacional-PB; 8 Guarabira EC->Atlético-PB; 9 Socremo->Serrano-PB; 10 Nacional-PB->Socremo
+[8E11 8e11eb4a8] bra-pb-1 2018 3º: Serrano-PB -> Treze | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Treze (12 J 14 p); 4º Serrano-PB (14 J 20 p) | antes 3º Serrano-PB (14 J 20 p)
+[8E11] bra-pb-1 2018 ORDEM mudou: 3 Serrano-PB->Treze; 4 Treze->Serrano-PB; 6 Atlético-PB->Sousa; 7 Auto Esporte->Atlético-PB; 8 Desportiva Guarabira->CSP; 9 Sousa->Auto Esporte; 10 CSP->Desportiva Guarabira
+[SITE] bra-pe-1 1933 ORDEM mudou: 8 Flamengo Recife->América-PE; 9 Encruzilhada->Flamengo Recife; 10 América-PE->Encruzilhada
+[SITE] bra-pe-1 1977 ORDEM mudou: 4 Central->Caruaru; 5 América-PE->Central; 6 Caruaru->América-PE
+[SITE] bra-pe-1 1996 ORDEM mudou: 4 Vitória-PE->Cabense; 6 Cabense->Vitória-PE
+[SITE] bra-pe-1 1998 ORDEM mudou: 4 Santa Cruz->Santo Amaro-PE; 5 Ferroviário Serra Talhada->Santa Cruz; 6 Santo Amaro-PE->Ferroviário Serra Talhada; 7 Central->Vitória-PE; 8 Vitória-PE->Central
+[SITE] bra-pe-1 1999 ORDEM mudou: 9 Flamengo-PE->Surubim; 10 Surubim->Flamengo-PE
+[SITE] bra-pe-1 2001 ORDEM mudou: 9 Centro Limoeirense->Vitória das Tabocas; 10 Vitória das Tabocas->Centro Limoeirense
+[SITE] bra-pe-1 2002 ORDEM mudou: 4 Central->Intercontinental; 6 Intercontinental->Central
+[SITE] bra-pe-1 2004 ORDEM mudou: 6 Porto-PE->Santo Amaro-PE; 7 Santo Amaro-PE->Petrolina; 8 Petrolina->Porto-PE
+[SITE] bra-pe-1 2014 ORDEM mudou: 10 Porto-PE->América-PE; 11 América-PE->Porto-PE
+[SITE f0a64d701] bra-pe-1 2015 3º: Central -> Sport | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Sport (14 J 30 p); 4º Central (28 J 40 p) | antes 3º Central (28 J 40 p)
+[SITE] bra-pe-1 2015 ORDEM mudou: 3 Central->Sport; 4 Sport->Central; 7 Vera Cruz-PE->Atlético Pernambucano; 8 Serra Talhada->América-PE; 9 Atlético Pernambucano->Vera Cruz-PE; 10 América-PE->Serra Talhada; 11 Ypiranga-PE->Náutico; 12 Náutico->Ypiranga-PE
+[SITE] bra-pe-1 2017 ORDEM mudou: 8 América-PE->Afogados da Ingazeira; 9 Afogados da Ingazeira->América-PE
+[SITE f0a64d701] bra-pe-1 2019 3º: Salgueiro -> Afogados da Ingazeira | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Afogados da Ingazeira (12 J 16 p); 4º Salgueiro (12 J 19 p) | antes 3º Salgueiro (12 J 19 p)
+[SITE] bra-pe-1 2019 ORDEM mudou: 3 Salgueiro->Afogados da Ingazeira; 4 Afogados da Ingazeira->Salgueiro
+[SITE] bra-pe-1 2020 ORDEM mudou: 5 Sport->Retrô FC; 6 Retrô FC->Central; 7 Central->Sport; 8 Petrolina->Vitória das Tabocas; 9 Vitória das Tabocas->Petrolina
+[SITE f0a64d701] bra-pe-1 2024 3º: Santa Cruz -> Retrô FC | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Retrô FC (11 J 23 p); 4º Santa Cruz (12 J 24 p) | antes 3º Santa Cruz (12 J 24 p)
+[SITE] bra-pe-1 2024 ORDEM mudou: 3 Santa Cruz->Retrô FC; 4 Retrô FC->Santa Cruz
+[8E11 8e11eb4a8] bra-pe-1 1997 3º: Santa Cruz -> Santo Amaro-PE | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Santo Amaro-PE (24 J 35 p); 4º Santa Cruz (22 J 33 p) | antes 3º Santa Cruz (22 J 33 p)
+[8E11] bra-pe-1 1997 ORDEM mudou: 3 Santa Cruz->Santo Amaro-PE; 4 Santo Amaro-PE->Santa Cruz
+[8E11] bra-pe-1 1999 ORDEM mudou: 5 Porto-PE->Unibol Pernambuco; 6 Unibol Pernambuco->Porto-PE
+[8E11 8e11eb4a8] bra-pe-1 2000 3º: Santo Amaro-PE -> Náutico | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Náutico (28 J 41 p); 5º Santo Amaro-PE (28 J 34 p) | antes 3º Santo Amaro-PE (28 J 34 p)
+[8E11] bra-pe-1 2000 ORDEM mudou: 3 Santo Amaro-PE->Náutico; 5 Náutico->Santo Amaro-PE
+[8E11] bra-pe-1 2002 ORDEM mudou: 4 Central->Intercontinental; 6 Intercontinental->Central
+[8E11 8e11eb4a8] bra-pe-1 2003 3º: AGA -> Náutico | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Náutico (26 J 42 p); 4º AGA (26 J 36 p) | antes 3º AGA (26 J 36 p)
+[8E11] bra-pe-1 2003 ORDEM mudou: 3 AGA->Náutico; 4 Náutico->AGA; 5 Petrolina->Itacuruba; 8 Itacuruba->Petrolina
+[8E11] bra-pe-1 2004 ORDEM mudou: 6 Central->Santo Amaro-PE; 7 Santo Amaro-PE->Petrolina; 8 Petrolina->Porto-PE; 9 AGA->Central; 10 Porto-PE->AGA
+[8E11] bra-pe-1 2006 ORDEM mudou: 6 Estudantes->Serrano-PE; 7 Central->Estudantes; 8 Serrano-PE->Central
+[8E11] bra-pe-1 2013 ORDEM mudou: 4 Central->Pesqueira; 5 Pesqueira->Central; 6 Serra Talhada->Salgueiro; 7 Chã Grande->Porto-PE; 8 Porto-PE->Serra Talhada; 9 Ypiranga-PE->Chã Grande; 10 Belo Jardim->Ypiranga-PE; 11 Salgueiro->Petrolina; 12 Petrolina->Belo Jardim
+[8E11] bra-pe-1 2014 ORDEM mudou: 5 Pesqueira->Central; 7 Ypiranga-PE->Pesqueira; 8 América-PE->Chã Grande; 9 Central->Ypiranga-PE; 10 Chã Grande->América-PE; 11 Vitória das Tabocas->Porto-PE; 12 Porto-PE->Vitória das Tabocas
+[8E11 8e11eb4a8] bra-pe-1 2015 3º: Central -> Sport | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Sport (14 J 30 p); 4º Central (28 J 40 p) | antes 3º Central (28 J 40 p)
+[8E11] bra-pe-1 2015 ORDEM mudou: 3 Central->Sport; 4 Sport->Central
+[8E11] bra-pe-1 2017 ORDEM mudou: 6 Afogados da Ingazeira->Vitória das Tabocas; 7 Vitória das Tabocas->Serra Talhada; 8 Serra Talhada->Afogados da Ingazeira
+[8E11 8e11eb4a8] bra-pe-1 2019 3º: Salgueiro -> Afogados da Ingazeira | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Afogados da Ingazeira (12 J 16 p); 4º Salgueiro (12 J 19 p) | antes 3º Salgueiro (12 J 19 p)
+[8E11] bra-pe-1 2019 ORDEM mudou: 3 Salgueiro->Afogados da Ingazeira; 4 Afogados da Ingazeira->Salgueiro
+[8E11 8e11eb4a8] bra-pe-1 2024 3º: Santa Cruz -> Retrô FC | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Retrô FC (11 J 23 p); 4º Santa Cruz (12 J 24 p) | antes 3º Santa Cruz (12 J 24 p)
+[8E11] bra-pe-1 2024 ORDEM mudou: 3 Santa Cruz->Retrô FC; 4 Retrô FC->Santa Cruz
+[8E11 8e11eb4a8] bra-pi-1 1961 3º: Comercial-PI -> Auto Esporte-PI | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Auto Esporte-PI (14 J 14 p); 4º Comercial-PI (14 J 17 p) | antes 3º Comercial-PI (14 J 17 p)
+[8E11] bra-pi-1 1961 ORDEM mudou: 3 Comercial-PI->Auto Esporte-PI; 4 Auto Esporte-PI->Comercial-PI
+[8E11] bra-pi-1 1976 ORDEM mudou: 5 Piauí->Comercial-PI; 6 Comercial-PI->Piauí
+[8E11 8e11eb4a8] bra-pi-1 1980 3º: Piauí -> Flamengo-PI | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Flamengo-PI (20 J 21 p); 4º Piauí (19 J 20 p) | antes 3º Piauí (19 J 20 p)
+[8E11] bra-pi-1 1980 ORDEM mudou: 3 Piauí->Flamengo-PI; 4 Flamengo-PI->Piauí
+[8E11] bra-pi-1 1995 ORDEM mudou: 4 Picos->4 de Julho; 5 Paysandu-PI->Picos; 6 4 de Julho->Paysandu-PI
+[8E11 8e11eb4a8] bra-pi-1 2006 3º: Piauí -> 4 de Julho | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º 4 de Julho (16 J 23 p); 5º Piauí (12 J 19 p) | antes 3º Piauí (12 J 19 p)
+[8E11] bra-pi-1 2006 ORDEM mudou: 3 Piauí->4 de Julho; 4 Flamengo-PI->River-PI; 5 Comercial-PI->Piauí; 6 River-PI->Flamengo-PI; 7 4 de Julho->Corisabbá; 8 Corisabbá->Comercial-PI
+[8E11] bra-pi-1 2009 ORDEM mudou: 4 Comercial-PI->Barras; 5 Barras->Comercial-PI; 6 Parnaíba->River-PI; 7 River-PI->Parnaíba
+[8E11] bra-pi-1 2014 ORDEM mudou: 6 Barras->4 de Julho; 7 4 de Julho->Barras
+[8E11 8e11eb4a8] bra-pi-1 2015 3º: Caiçara -> Parnaíba | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Parnaíba (13 J 16 p); 4º Caiçara (12 J 15 p) | antes 3º Caiçara (12 J 15 p)
+[8E11] bra-pi-1 2015 ORDEM mudou: 3 Caiçara->Parnaíba; 4 Parnaíba->Caiçara
+[8E11] bra-pi-1 2016 ORDEM mudou: 5 Piauí->Flamengo-PI; 6 Flamengo-PI->Piauí
+[SITE] bra-pr-1 1937 ORDEM mudou: 8 Britânia->Palestra Itália; 9 Palestra Itália->Britânia
+[SITE] bra-pr-1 1941 ORDEM mudou: 5 Palestra Itália->Ferroviário-PR; 6 Ferroviário-PR->Britânia; 7 Britânia->Juventus-PR; 8 Juventus-PR->Palestra Itália
+[SITE] bra-pr-1 1974 ORDEM mudou: 8 Operário-PR->Umuarama; 9 Umuarama->Operário-PR
+[SITE] bra-pr-1 1976 ORDEM mudou: 5 União Bandeirante->Grêmio Maringá; 6 Grêmio Maringá->União Bandeirante
+[SITE] bra-pr-1 1978 ORDEM mudou: 10 Matsubara->Rio Branco-PR; 11 Rio Branco-PR->Matsubara
+[SITE f0a64d701] bra-pr-1 1981 3º: Athletico-PR -> Matsubara | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Matsubara (28 J 26 p); 4º Athletico-PR (30 J 34 p) | antes 3º Athletico-PR (30 J 34 p)
+[SITE] bra-pr-1 1981 ORDEM mudou: 3 Athletico-PR->Matsubara; 4 Matsubara->Athletico-PR; 8 Cascavel->Pinheiros-PR; 9 União Bandeirante->Cascavel; 10 Paranavaí->União Bandeirante; 12 Pinheiros-PR->Paranavaí
+[SITE] bra-pr-1 1984 ORDEM mudou: 8 Cascavel->Pato Branco; 9 Pato Branco->Cascavel
+[SITE] bra-pr-1 1992 ORDEM mudou: 18 Pato Branco->Foz do Iguaçu EC; 19 Foz do Iguaçu EC->Comercial-PR; 20 Comercial-PR->Pato Branco
+[SITE] bra-pr-1 1993 ORDEM mudou: 13 Operário-PR->Grêmio Maringá; 14 Grêmio Maringá->Operário-PR
+[SITE] bra-pr-1 1995 ORDEM mudou: 9 Ponta Grossa->Francisco Beltrão; 10 Francisco Beltrão->União Bandeirante; 11 Foz do Iguaçu EC->Ponta Grossa; 12 Jandaia->Coronel Vivida; 13 Paranavaí->Foz do Iguaçu EC; 14 Cascavel->Jandaia; 15 Grêmio Maringá->Comercial-PR; 16 União Bandeirante->Cascavel; 17 Coronel Vivida->Grêmio Maringá; 19 Comercial-PR->Paranavaí
+[SITE] bra-pr-1 1996 ORDEM mudou: 9 Londrina->Cascavel; 10 Cascavel->Londrina
+[SITE] bra-pr-1 1997 ORDEM mudou: 15 Londrina->Toledo FC; 16 Toledo FC->Londrina; 17 Batel->Paranavaí; 18 Paranavaí->Batel
+[SITE] bra-pr-1 1998 ORDEM mudou: 6 Rio Branco-PR->Francisco Beltrão; 7 Francisco Beltrão->União Bandeirante; 8 União Bandeirante->Rio Branco-PR
+[SITE] bra-pr-1 2004 ORDEM mudou: 13 Nacional-PR->Paraná; 14 Paraná->Nacional-PR
+[SITE] bra-pr-1 2008 ORDEM mudou: 5 Iraty->J.Malucelli; 6 J.Malucelli->Iraty
+[SITE] bra-pr-1 2014 ORDEM mudou: 9 Cianorte->Operário-PR; 10 Operário-PR->Arapongas; 11 Arapongas->Toledo; 12 Toledo->Cianorte
+[8E11 8e11eb4a8] bra-pr-1 1921 3º: Internacional-PR -> Água Verde | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Água Verde (14 J 18 p); 5º Internacional-PR (12 J 13 p) | antes 3º Internacional-PR (12 J 13 p)
+[8E11] bra-pr-1 1921 ORDEM mudou: 3 Internacional-PR->Água Verde; 4 Água Verde->Coritiba; 5 Coritiba->Internacional-PR; 6 América-PR->Paraná SC; 7 Paraná SC->América-PR
+[8E11 8e11eb4a8] bra-pr-1 1938 3º: Coritiba -> Rio Branco-PR | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Rio Branco-PR (2 J 3 p); 6º Coritiba (11 J 11 p) | antes 3º Coritiba (11 J 11 p)
+[8E11] bra-pr-1 1938 ORDEM mudou: 3 Coritiba->Rio Branco-PR; 4 Britânia->Ypiranga-PR; 5 Palestra Itália->Guarany (Rebouças); 6 Juventus-PR->Coritiba; 7 Athletico-PR->Britânia; 8 Água Verde->Palestra Itália; 9 Rio Branco-PR->Athletico-PR; 10 Ypiranga-PR->Juventus-PR; 11 Guarany (Rebouças)->Água Verde
+[8E11] bra-pr-1 1939 ORDEM mudou: 4 Athletico-PR->Palestra Itália; 5 Palestra Itália->Athletico-PR
+[8E11 8e11eb4a8] bra-pr-1 1941 3º: Athletico-PR -> Jacarezinho | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Jacarezinho (1 J 0 p); 4º Athletico-PR (13 J 17 p) | antes 3º Athletico-PR (13 J 17 p)
+[8E11] bra-pr-1 1941 ORDEM mudou: 3 Athletico-PR->Jacarezinho; 4 Ferroviário-PR->Athletico-PR; 5 Palestra Itália->Ferroviário-PR; 8 Água Verde->Palestra Itália; 9 Jacarezinho->Água Verde
+[8E11] bra-pr-1 1945 ORDEM mudou: 4 Ferroviário-PR->Palestra Itália; 5 Britânia->Ferroviário-PR; 6 Palestra Itália->Britânia
+[8E11 8e11eb4a8] bra-pr-1 1965 3º: Coritiba -> Londrina | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Londrina (32 J 45 p); 10º Coritiba (26 J 36 p) | antes 3º Coritiba (26 J 36 p)
+[8E11] bra-pr-1 1965 ORDEM mudou: 3 Coritiba->Londrina; 4 Água Verde->União Bandeirante; 5 Athletico-PR->Apucarana; 6 Seleto->São Paulo-PR; 7 Primavera-PR->Paranavaí; 8 Britânia->Jacarezinho; 9 Rio Branco-PR->Cambará; 10 Guarani-PR->Coritiba; 11 Londrina->Arapongas FC; 12 Apucarana->Jandaia; 13 São Paulo-PR->Água Verde; 14 União Bandeirante->CAFE; 15 Paranavaí->Athletico-PR; 16 Jacarezinho->Seleto; 17 Cambará->Primavera-PR; 18 Pal
+[8E11] bra-pr-1 1977 ORDEM mudou: 5 Matsubara->Londrina; 6 Londrina->Matsubara; 7 União Bandeirante->Centenário; 8 Centenário->União Bandeirante
+[8E11] bra-pr-1 1979 ORDEM mudou: 16 Apucarana->Centenário; 17 Rio Branco-PR->Apucarana; 18 Centenário->Rio Branco-PR
+[8E11] bra-pr-1 1982 ORDEM mudou: 4 Grêmio Maringá->União Bandeirante; 5 Operário-PR->Grêmio Maringá; 6 Matsubara->Operário-PR; 7 Cascavel->Matsubara; 8 União Bandeirante->Paranavaí; 9 Toledo FC->Cascavel; 11 Pato Branco->Toledo FC; 12 Paranavaí->Pato Branco
+[8E11] bra-pr-1 1984 ORDEM mudou: 7 Pato Branco->Londrina; 8 Londrina->Pato Branco
+[8E11 8e11eb4a8] bra-pr-1 1992 3º: Coritiba -> Paraná | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Paraná (27 J 41 p); 5º Coritiba (25 J 34 p) | antes 3º Coritiba (25 J 34 p)
+[8E11] bra-pr-1 1992 ORDEM mudou: 3 Coritiba->Paraná; 4 Paraná->Athletico-PR; 5 Athletico-PR->Coritiba
+[8E11] bra-pr-1 1993 ORDEM mudou: 6 Toledo FC->Cascavel; 7 Cascavel->Coritiba; 8 Coritiba->Toledo FC; 10 Francisco Beltrão->Goioerê; 11 Paranavaí->Francisco Beltrão; 12 Goioerê->Platinense; 14 Umuarama->Operário-PR; 15 Platinense->Paranavaí; 16 Operário-PR->Iguaçu; 17 Apucarana->Umuarama; 18 Iguaçu->Apucarana
+[8E11] bra-pr-1 1995 ORDEM mudou: 6 Batel->Rio Branco-PR; 7 Rio Branco-PR->Batel
+[8E11] bra-pr-1 1996 ORDEM mudou: 5 Ponta Grossa->Paranavaí; 6 Rio Branco-PR->Maringá FC 1995; 7 Paranavaí->Ponta Grossa; 8 Maringá FC 1995->Rio Branco-PR; 11 Francisco Beltrão->Grêmio Maringá; 12 Grêmio Maringá->Francisco Beltrão; 13 Matsubara->Apucarana; 14 Apucarana->Jandaia; 15 Jandaia->Matsubara
+[8E11 8e11eb4a8] bra-pr-1 1998 3º: Iraty -> Paraná | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Paraná (28 J 41 p); 4º Iraty (28 J 35 p) | antes 3º Iraty (28 J 35 p)
+[8E11] bra-pr-1 1998 ORDEM mudou: 3 Iraty->Paraná; 4 Apucarana->Iraty; 5 Paraná->Apucarana; 6 União Bandeirante->Francisco Beltrão; 7 Francisco Beltrão->União Bandeirante; 8 Londrina->Rio Branco-PR; 11 Rio Branco-PR->Londrina
+[8E11] bra-pr-1 2000 ORDEM mudou: 7 Londrina->União Bandeirante; 8 União Bandeirante->Londrina
+[8E11] bra-pr-1 2004 ORDEM mudou: 5 Paranavaí->ADAP; 6 Roma Apucarana->Paranavaí; 7 ADAP->Roma Apucarana
+[8E11] bra-pr-1 2008 ORDEM mudou: 6 Engenheiro Beltrão->Iraty; 7 Iraty->Engenheiro Beltrão
+[8E11] bra-pr-1 2022 ORDEM mudou: 6 FC Cascavel->São Joseense; 7 Cianorte->FC Cascavel; 8 Rio Branco-PR->Cianorte; 9 Azuriz Futebol->Rio Branco-PR; 10 Paraná->Azuriz Futebol; 11 São Joseense->União Beltrão; 12 União Beltrão->Paraná
+[8E11] bra-pr-1 2024 ORDEM mudou: 5 Azuriz Futebol->FC Cascavel; 6 FC Cascavel->Azuriz Futebol
+[SITE] bra-rj-1 1934 AMEA ORDEM mudou: 5 Cocotá->Portuguesa-RJ; 6 Engenho de Dentro->Cocotá; 7 Portuguesa-RJ->Engenho de Dentro
+[SITE] bra-rj-1 2006 ORDEM mudou: 4 Americano-RJ->Cabofriense; 5 Cabofriense->Americano-RJ
+[SITE f0a64d701] bra-rj-1 2012 3º: Vasco -> Flamengo | fonte: RSSSF (classificação geral publicada)
+     agora 3º Flamengo (17 J 36 p); 4º Vasco (19 J 41 p) | antes 3º Vasco (19 J 41 p)
+[SITE] bra-rj-1 2012 ORDEM mudou: 3 Vasco->Flamengo; 4 Flamengo->Vasco
+[SITE] bra-rj-1 2017 ORDEM mudou: 14 Carapebus->Bonsucesso; 15 Bonsucesso->Carapebus
+[SITE f0a64d701] bra-rj-1 2018 REBAIXADOS: saem [] entram ['América-RJ', 'Bonsucesso'] | agora ['América-RJ', 'Bonsucesso']
+[SITE] bra-rj-1 2018 ORDEM mudou: 14 Bonsucesso->Resende; 15 América-RJ->Bonsucesso; 16 Resende->América-RJ
+[SITE] bra-rj-1 2019 ORDEM mudou: 14 América-RJ->Macaé; 15 Macaé->América-RJ
+[SITE f0a64d701] bra-rj-1 2022 3º: Botafogo -> Vasco | fonte: RSSSF (classificação geral publicada)
+     agora 3º Vasco (13 J 22 p); 4º Botafogo (13 J 23 p) | antes 3º Botafogo (13 J 23 p)
+[SITE] bra-rj-1 2022 ORDEM mudou: 3 Botafogo->Vasco; 4 Vasco->Botafogo; 6 Resende->Portuguesa-RJ; 7 Portuguesa-RJ->Resende; 8 Boavista-RJ->Audax Rio; 9 Audax Rio->Madureira; 10 Madureira->Bangu; 11 Bangu->Boavista-RJ
+[8E11 8e11eb4a8] bra-rj-1 1996 3º: Fluminense -> Botafogo | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Botafogo (22 J 42 p); 4º Fluminense (22 J 37 p) | antes 3º Fluminense (22 J 37 p)
+[8E11] bra-rj-1 1996 ORDEM mudou: 3 Fluminense->Botafogo; 4 Botafogo->Fluminense; 7 América-RJ->Olaria; 8 Bangu->América-RJ; 9 Volta Redonda->Bangu; 10 Barreira->Volta Redonda; 12 Olaria->Barreira
+[8E11 8e11eb4a8] bra-rj-1 1997 3º: Fluminense -> Flamengo | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Flamengo (23 J 42 p); 4º Fluminense (23 J 40 p) | antes 3º Fluminense (23 J 40 p)
+[8E11] bra-rj-1 1997 ORDEM mudou: 3 Fluminense->Flamengo; 4 Americano-RJ->Fluminense; 5 Flamengo->Americano-RJ
+[8E11 8e11eb4a8] bra-rj-1 2002 3º: Vasco -> Bangu | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Bangu (26 J 37 p); 5º Vasco (25 J 49 p) | antes 3º Vasco (25 J 49 p)
+[8E11] bra-rj-1 2002 ORDEM mudou: 3 Vasco->Bangu; 4 Volta Redonda->Friburguense; 5 Botafogo->Vasco; 6 Bangu->Volta Redonda; 7 Friburguense->Botafogo; 8 Madureira->Flamengo; 9 Olaria->Madureira; 10 Flamengo->Olaria
+[8E11 8e11eb4a8] bra-rj-1 2005 3º: Botafogo -> Americano-RJ | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Americano-RJ (13 J 23 p); 4º Botafogo (12 J 21 p) | antes 3º Botafogo (12 J 21 p)
+[8E11] bra-rj-1 2005 ORDEM mudou: 3 Botafogo->Americano-RJ; 4 Americano-RJ->Botafogo; 7 Madureira->Flamengo; 8 Flamengo->Madureira
+[8E11 8e11eb4a8] bra-rj-1 2007 3º: Vasco -> Madureira | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Madureira (14 J 29 p); 4º Vasco (13 J 22 p) | antes 3º Vasco (13 J 22 p)
+[8E11] bra-rj-1 2007 ORDEM mudou: 3 Vasco->Madureira; 4 Volta Redonda->Vasco; 5 Friburguense->Volta Redonda; 6 América-RJ->Friburguense; 7 Fluminense->América-RJ; 9 Americano-RJ->Fluminense; 10 Boavista-RJ->Americano-RJ; 11 Nova Iguaçu->Boavista-RJ; 12 Madureira->Nova Iguaçu
+[8E11 8e11eb4a8] bra-rj-1 2018 REBAIXADOS: saem [] entram ['América-RJ'] | agora ['América-RJ', 'Bonsucesso']
+[SITE dfd9b513] bra-rn-1 1943 3º: Atlético Potiguar -> ABC | fonte: RSSSF (classificação geral publicada)
+     agora 3º ABC (10 J 12 p); 4º Atlético Potiguar (10 J 8 p) | antes 3º Atlético Potiguar (10 J 11 p)
+[SITE] bra-rn-1 1943 ORDEM mudou: 3 Atlético Potiguar->ABC; 4 ABC->Atlético Potiguar
+[SITE] bra-rn-1 1963 ORDEM mudou: 7 Potiguar de Parnamirim->Santa Cruz Esporte e Cultura; 8 Santa Cruz Esporte e Cultura->Potiguar de Parnamirim
+[SITE] bra-rn-1 1964 ORDEM mudou: 4 Atlético Potiguar->Globo SC; 5 Globo SC->Potiguar de Parnamirim; 6 Potiguar de Parnamirim->Atlético Potiguar
+[SITE dfd9b513] bra-rn-1 1966 3º: Riachuelo-RN -> América-RN | fonte: RSSSF (classificação geral publicada)
+     agora 3º América-RN (19 J 24 p); 4º Riachuelo-RN (19 J 17 p) | antes 3º Riachuelo-RN (19 J 17 p)
+[SITE] bra-rn-1 1966 ORDEM mudou: 3 Riachuelo-RN->América-RN; 4 Atlético Potiguar->Riachuelo-RN; 5 América-RN->Atlético Potiguar
+[SITE dfd9b513] bra-rn-1 1970 3º: Ferroviário-RN -> Alecrim | fonte: RSSSF (classificação final publicada, do 3º para baixo)
+     agora 3º Alecrim (18 J 27 p); 4º Ferroviário-RN (19 J 13 p) | antes 3º Ferroviário-RN (19 J 13 p)
+[SITE] bra-rn-1 1970 ORDEM mudou: 3 Ferroviário-RN->Alecrim; 4 Riachuelo-RN->Ferroviário-RN; 5 Alecrim->Riachuelo-RN
+[SITE dfd9b513] bra-rn-1 1972 3º: Força e Luz-RN -> América-RN | fonte: RSSSF (classificação geral publicada)
+     agora 3º América-RN (12 J 14 p); 4º Força e Luz-RN (12 J 14 p) | antes 3º Força e Luz-RN (12 J 15 p)
+[SITE] bra-rn-1 1972 ORDEM mudou: 3 Força e Luz-RN->América-RN; 4 América-RN->Força e Luz-RN
+[SITE] bra-rn-1 1973 ORDEM mudou: 6 Atlético Potiguar->Alecrim; 7 Alecrim->Atlético Potiguar
+[SITE] bra-rn-1 1979 ORDEM mudou: 5 Força e Luz-RN->Alecrim; 6 Alecrim->Força e Luz-RN
+[SITE] bra-rn-1 1989 ORDEM mudou: 4 Potiguar->Baraúnas; 5 Baraúnas->Potiguar
+[SITE] bra-rn-1 1997 ORDEM mudou: 5 Parnamirim SC->Baraúnas; 6 Baraúnas->Pauferrense; 7 Pauferrense->Parnamirim SC
+[SITE] bra-rn-1 1999 ORDEM mudou: 7 Atlético Piranhas->São Paulo-RN; 8 São Paulo-RN->Atlético Piranhas
+[SITE] bra-rn-1 2001 ORDEM mudou: 8 Alecrim->Parnamirim SC; 9 Parnamirim SC->Alecrim
+[SITE] bra-rn-1 2003 ORDEM mudou: 7 Potengi->Potyguar Seridoense; 8 Potiguar de Parnamirim->Potengi; 9 Alecrim->Potiguar de Parnamirim; 10 Potyguar Seridoense->Alecrim
+[SITE] bra-rn-1 2012 ORDEM mudou: 5 Coríntians-RN->ASSU; 6 ASSU->Coríntians-RN
+[SITE dfd9b513] bra-rn-1 2017 3º: Potiguar -> América-RN | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º América-RN (14 J 22 p); 4º Potiguar (16 J 21 p) | antes 3º Potiguar (16 J 21 p)
+[SITE] bra-rn-1 2017 ORDEM mudou: 3 Potiguar->América-RN; 4 ASSU->Potiguar; 5 América-RN->ASSU; 6 Santa Cruz de Natal->Baraúnas; 7 Baraúnas->Santa Cruz de Natal
+[SITE] bra-rn-1 2021 ORDEM mudou: 7 Palmeira do Potengi->ASSU; 8 ASSU->Palmeira do Potengi
+[SITE dfd9b513] bra-rn-1 2026 REBAIXADOS: saem [] entram ['Potyguar Seridoense'] | agora ['Globo FC', 'Potyguar Seridoense']
+[8E11 8e11eb4a8] bra-rn-1 1974 3º: Potiguar -> Força e Luz-RN | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Força e Luz-RN (17 J 17 p); 5º Potiguar (16 J 17 p) | antes 3º Potiguar (16 J 17 p)
+[8E11] bra-rn-1 1974 ORDEM mudou: 3 Potiguar->Força e Luz-RN; 4 Força e Luz-RN->Riachuelo-RN; 5 Riachuelo-RN->Potiguar
+[8E11] bra-rn-1 1994 ORDEM mudou: 6 Alecrim->Desportiva Vale do Açu; 7 Desportiva Vale do Açu->Alecrim; 8 Currais Novos->Vênus-RN; 9 Vênus-RN->Currais Novos
+[8E11] bra-rn-1 2000 ORDEM mudou: 8 São Paulo-RN->Alecrim; 9 Alecrim->São Paulo-RN
+[8E11] bra-rn-1 2004 ORDEM mudou: 4 Potyguar Seridoense->Coríntians-RN; 5 Coríntians-RN->Potyguar Seridoense; 10 Pauferrense->Potiguar de Parnamirim; 11 Alecrim->Pauferrense; 12 Atlético Piranhas->Alecrim; 13 Potengi->Atlético Piranhas; 14 Potiguar de Parnamirim->Potengi
+[8E11 8e11eb4a8] bra-rn-1 2008 3º: Potyguar Seridoense -> América-RN | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º América-RN (15 J 24 p); 5º Potyguar Seridoense (13 J 22 p) | antes 3º Potyguar Seridoense (13 J 22 p)
+[8E11] bra-rn-1 2008 ORDEM mudou: 3 Potyguar Seridoense->América-RN; 4 América-RN->Santa Cruz-RN; 5 Santa Cruz-RN->Potyguar Seridoense
+[8E11 8e11eb4a8] bra-rn-1 2017 3º: Potiguar -> América-RN | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º América-RN (14 J 22 p); 4º Potiguar (16 J 21 p) | antes 3º Potiguar (16 J 21 p)
+[8E11] bra-rn-1 2017 ORDEM mudou: 3 Potiguar->América-RN; 4 ASSU->Potiguar; 5 América-RN->ASSU; 6 Santa Cruz de Natal->Baraúnas; 7 Baraúnas->Santa Cruz de Natal
+[SITE f0a64d701] bra-ro-1 1997 3º: Vilhena -> Vila Nova (Ji-Paraná) | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Vila Nova (Ji-Paraná) (6 J 6 p); 4º Vilhena (6 J 7 p) | antes 3º Vilhena (6 J 7 p)
+[SITE] bra-ro-1 1997 ORDEM mudou: 3 Vilhena->Vila Nova (Ji-Paraná); 4 Vila Nova (Ji-Paraná)->Vilhena
+[SITE] bra-ro-1 1999 ORDEM mudou: 6 União Cacoalense->Guajará; 7 Guajará->União Cacoalense
+[SITE] bra-ro-1 2017 ORDEM mudou: 5 Rondoniense->Ariquemes; 6 Ariquemes->Rondoniense
+[8E11 8e11eb4a8] bra-ro-1 1975 3º: Cruzeiro-RO -> Ypiranga-RO | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Ypiranga-RO (17 J 19 p); 4º Cruzeiro-RO (14 J 18 p) | antes 3º Cruzeiro-RO (14 J 18 p)
+[8E11] bra-ro-1 1975 ORDEM mudou: 3 Cruzeiro-RO->Ypiranga-RO; 4 Ypiranga-RO->Cruzeiro-RO
+[8E11 8e11eb4a8] bra-ro-1 1992 3º: União Cacoalense -> Vilhena | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Vilhena (24 J 32 p); 5º União Cacoalense (22 J 22 p) | antes 3º União Cacoalense (22 J 22 p)
+[8E11] bra-ro-1 1992 ORDEM mudou: 3 União Cacoalense->Vilhena; 4 Pinheiros-RO->Flamengo-RO; 5 Colorado (Pimenta Bueno)->União Cacoalense; 6 SE Ariquemes->Pinheiros-RO; 7 Industrial (Ouro Preto)->Colorado (Pimenta Bueno); 8 Operário-RO->SE Ariquemes; 9 Santos (Jaru)->Industrial (Ouro Preto); 10 Vilhena->Operário-RO; 11 Flamengo-RO->Santos (Jaru)
+[8E11 8e11eb4a8] bra-ro-1 1997 3º: Vilhena -> Vila Nova (Ji-Paraná) | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Vila Nova (Ji-Paraná) (6 J 6 p); 4º Vilhena (6 J 7 p) | antes 3º Vilhena (6 J 7 p)
+[8E11] bra-ro-1 1997 ORDEM mudou: 3 Vilhena->Vila Nova (Ji-Paraná); 4 Vila Nova (Ji-Paraná)->Vilhena
+[8E11] bra-ro-1 2017 ORDEM mudou: 6 Ji-Paraná->Rondoniense; 7 Rondoniense->Ji-Paraná
+[8E11] bra-ro-1 2018 ORDEM mudou: 6 Ji-Paraná->Genus; 7 Genus->Ji-Paraná
+[8E11 8e11eb4a8] bra-ro-1 2023 3º: União Cacoalense -> Real Ariquemes | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Real Ariquemes (11 J 18 p); 4º União Cacoalense (9 J 16 p) | antes 3º União Cacoalense (9 J 16 p)
+[8E11] bra-ro-1 2023 ORDEM mudou: 3 União Cacoalense->Real Ariquemes; 4 Real Ariquemes->União Cacoalense
+[SITE] bra-rs-1 1928 ORDEM mudou: 4 Nacional (São Leopoldo)->Guarany (Rosário do Sul); 5 Guarany (Rosário do Sul)->Nacional (São Leopoldo)
+[SITE 6121ddd97] bra-rs-1 1936 3º: Novo Hamburgo -> FC Riograndense | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º FC Riograndense (1 J 1 p); 4º Novo Hamburgo (2 J 2 p) | antes 3º Novo Hamburgo (2 J 2 p)
+[SITE] bra-rs-1 1936 ORDEM mudou: 3 Novo Hamburgo->FC Riograndense; 4 FC Riograndense->Novo Hamburgo
+[SITE] bra-rs-1 1972 ORDEM mudou: 4 Caxias->Gaúcho; 5 Novo Hamburgo->Esportivo-RS; 6 Gaúcho->Caxias; 7 Esportivo-RS->Novo Hamburgo; 8 Cruzeiro-RS->Bagé; 9 Aimoré->Santa Cruz-RS; 10 Santa Cruz-RS->Cruzeiro-RS; 12 Bagé->Aimoré; 14 Pelotas->Tamoio; 15 Inter de Santa Maria->Pelotas; 16 São Paulo-RS->Inter de Santa Maria; 17 Tamoio->São Paulo-RS; 18 Sá Viana->Ypiranga-RS; 20 Ypiranga-RS->Sá Viana
+[SITE 6121ddd97] bra-rs-1 1974 3º: Caxias -> Atlético-RS | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Atlético-RS (31 J 36 p); 4º Caxias (33 J 39 p) | antes 3º Caxias (33 J 39 p)
+[SITE] bra-rs-1 1974 ORDEM mudou: 3 Caxias->Atlético-RS; 4 Atlético-RS->Caxias
+[SITE] bra-rs-1 1975 ORDEM mudou: 12 São José-RS->Cachoeira; 13 AE Santo Ângelo->São José-RS; 14 Internacional (São Borja)->AE Santo Ângelo; 15 Rio Grande->Lajeado; 16 Cachoeira->Internacional (São Borja); 17 Lajeado->Rio Grande
+[SITE] bra-rs-1 1976 ORDEM mudou: 6 Atlético-RS->Internacional (São Borja); 7 Internacional (São Borja)->Juventude; 10 Juventude->Bagé; 11 Ypiranga-RS->Guarany de Bagé; 12 Bagé->Atlético-RS; 13 Gaúcho->Ypiranga-RS; 14 Santa Cruz-RS->Gaúcho; 15 Guarany de Bagé->Santa Cruz-RS; 16 Cruzeiro-RS->São Luiz; 17 São Luiz->Cruzeiro-RS
+[SITE] bra-rs-1 1977 ORDEM mudou: 7 Cruzeiro-RS->Pelotas; 9 Pelotas->Brasil de Pelotas; 10 Brasil de Pelotas->Cruzeiro-RS
+[SITE] bra-rs-1 1979 ORDEM mudou: 9 Gaúcho->Pelotas; 10 Inter de Santa Maria->SE São Borja; 11 14 de Julho-PF->Gaúcho; 12 Pelotas->Bagé; 13 Farroupilha->Riograndense; 14 SE São Borja->Inter de Santa Maria; 15 Bagé->Farroupilha; 17 Guarany de Bagé->Cachoeira; 18 Riograndense->Guarany de Bagé; 20 Cachoeira->14 de Julho-PF
+[SITE] bra-rs-1 1986 ORDEM mudou: 5 Brasil de Pelotas->Caxias; 6 São Paulo-RS->Santa Cruz-RS; 7 Caxias->Inter de Santa Maria; 8 SE São Borja->Brasil de Pelotas; 9 Santa Cruz-RS->São Paulo-RS; 10 Pelotas->SE São Borja; 11 Inter de Santa Maria->Esportivo-RS; 12 Aimoré->Pelotas; 13 Esportivo-RS->Aimoré
+[SITE] bra-rs-1 1987 ORDEM mudou: 4 Juventude->Caxias; 5 Caxias->Juventude; 8 Passo Fundo->Santa Cruz-RS; 9 Santa Cruz-RS->São Paulo-RS; 10 São Paulo-RS->Passo Fundo; 11 Novo Hamburgo->Pelotas; 12 Pelotas->Lajeadense; 13 Lajeadense->Novo Hamburgo
+[SITE] bra-rs-1 1991 ORDEM mudou: 5 Glória->Guarani V. Aires; 6 Brasil de Pelotas->Glória; 7 São Luiz->Brasil de Pelotas; 8 Guarani V. Aires->São Luiz
+[SITE] bra-rs-1 1993 ORDEM mudou: 11 Esportivo-RS->Glória; 12 Glória->Esportivo-RS
+[SITE] bra-rs-1 1995 ORDEM mudou: 11 Veranópolis->Caxias; 12 Pelotas->Grêmio Santanense; 13 Grêmio Santanense->Veranópolis; 14 Caxias->Pelotas
+[SITE] bra-rs-1 1996 ORDEM mudou: 26 Pelotas->Veranópolis; 27 Veranópolis->Pelotas
+[SITE 6121ddd97] bra-rs-1 1997 REBAIXADOS: saem ['Grêmio'] entram ['Grêmio Santanense'] | agora ['14 de Julho', 'Esportivo-RS', 'Grêmio Santanense', 'SE São Borja']
+[SITE] bra-rs-1 1997 ORDEM mudou: 7 Inter de Santa Maria->Taquariense; 8 Taquariense->15 de Novembro; 9 São Paulo-RS->Inter de Santa Maria; 11 15 de Novembro->São Paulo-RS; 16 Brasil de Farroupilha->São José-RS; 17 Glória->Ypiranga-RS; 18 Ypiranga-RS->Glória; 19 São José-RS->GA Guarany; 21 GA Guarany->Palmeirense; 22 Palmeirense->Brasil de Farroupilha
+[SITE] bra-rs-1 1998 ORDEM mudou: 5 São Luiz->Grêmio; 6 Santa Cruz-RS->São Luiz; 7 Glória->Santa Cruz-RS; 8 Grêmio->Glória; 11 Lajeadense->Inter de Santa Maria; 12 Ypiranga-RS->Grêmio Santanense; 13 Santo Ângelo->Lajeadense; 14 Inter de Santa Maria->Ypiranga-RS; 15 Grêmio Santanense->Santo Ângelo; 17 Novo Hamburgo->15 de Novembro; 18 15 de Novembro->Novo Hamburgo; 20 São Paulo-RS->Pelotas; 21 Pelotas->Caxias; 22 Caxias->Guarani V.
+[SITE] bra-rs-1 1999 ORDEM mudou: 9 Santo Ângelo->Inter de Santa Maria; 10 Guarani V. Aires->Santo Ângelo; 11 Inter de Santa Maria->São Luiz; 12 São Luiz->Guarani V. Aires
+[SITE 6121ddd97] bra-rs-1 2001 3º: Caxias -> Pelotas | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Pelotas (26 J 45 p); 8º Caxias (14 J 19 p) | antes 3º Caxias (14 J 19 p)
+[SITE] bra-rs-1 2001 ORDEM mudou: 3 Caxias->Pelotas; 4 Internacional->São José-RS; 5 Pelotas->Santa Cruz-RS; 6 São José-RS->Esportivo-RS; 7 Esportivo-RS->Internacional; 8 Santa Cruz-RS->Caxias
+[SITE] bra-rs-1 2002 ORDEM mudou: 11 São José-RS->São Luiz; 12 Passo Fundo->São José-RS; 13 São Luiz->Passo Fundo; 14 Veranópolis->Santa Cruz-RS; 15 Palmeirense->Veranópolis; 16 Santa Cruz-RS->Palmeirense
+[SITE] bra-rs-1 2003 ORDEM mudou: 5 Santa Cruz-RS->Glória; 6 Glória->Santa Cruz-RS; 12 Pelotas->Caxias; 13 Passo Fundo->Pelotas; 14 Veranópolis->Passo Fundo; 15 Palmeirense->Veranópolis; 16 São Luiz->Palmeirense; 17 Caxias->São Luiz
+[SITE] bra-rs-1 2005 ORDEM mudou: 4 Grêmio->Caxias; 5 Caxias->Grêmio; 6 Juventude->Brasil de Pelotas; 7 Brasil de Pelotas->Juventude
+[SITE] bra-rs-1 2006 ORDEM mudou: 5 Veranópolis->São José-RS; 6 São José-RS->Veranópolis
+[SITE] bra-rs-1 2012 ORDEM mudou: 9 Cruzeiro-RS->Lajeadense; 10 Lajeadense->Cerâmica; 11 Cerâmica->Canoas; 12 Canoas->São Luiz; 13 São Luiz->Cruzeiro-RS
+[8E11] bra-rs-1 1928 ORDEM mudou: 4 Nacional (São Leopoldo)->Guarany (Rosário do Sul); 5 Guarany (Rosário do Sul)->Nacional (São Leopoldo)
+[8E11 8e11eb4a8] bra-rs-1 1936 3º: Novo Hamburgo -> FC Riograndense | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º FC Riograndense (1 J 1 p); 4º Novo Hamburgo (2 J 2 p) | antes 3º Novo Hamburgo (2 J 2 p)
+[8E11] bra-rs-1 1936 ORDEM mudou: 3 Novo Hamburgo->FC Riograndense; 4 FC Riograndense->Novo Hamburgo
+[8E11 8e11eb4a8] bra-rs-1 1974 3º: Caxias -> Atlético-RS | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Atlético-RS (31 J 36 p); 4º Caxias (33 J 39 p) | antes 3º Caxias (33 J 39 p)
+[8E11] bra-rs-1 1974 ORDEM mudou: 3 Caxias->Atlético-RS; 4 Atlético-RS->Caxias
+[8E11] bra-rs-1 1976 ORDEM mudou: 6 Atlético-RS->Internacional (São Borja); 7 Internacional (São Borja)->Juventude; 10 Juventude->Bagé; 11 Ypiranga-RS->Guarany de Bagé; 12 Bagé->Atlético-RS; 13 Gaúcho->Ypiranga-RS; 14 Santa Cruz-RS->Gaúcho; 15 Guarany de Bagé->Santa Cruz-RS; 16 Cruzeiro-RS->São Luiz; 17 São Luiz->Cruzeiro-RS
+[8E11] bra-rs-1 1977 ORDEM mudou: 7 Cruzeiro-RS->Pelotas; 9 Pelotas->Brasil de Pelotas; 10 Brasil de Pelotas->Cruzeiro-RS; 13 14 de Julho-PF->Bagé; 14 Bagé->Atlético-RS; 15 Atlético-RS->14 de Julho-PF; 16 SE São Borja->Guarany de Bagé; 17 Guarany de Bagé->SE São Borja; 21 Ypiranga-RS->São Paulo-RS; 22 São Paulo-RS->Ypiranga-RS
+[8E11] bra-rs-1 1986 ORDEM mudou: 5 Brasil de Pelotas->Caxias; 6 São Paulo-RS->Santa Cruz-RS; 7 Caxias->Inter de Santa Maria; 8 SE São Borja->Brasil de Pelotas; 9 Santa Cruz-RS->São Paulo-RS; 10 Pelotas->SE São Borja; 11 Inter de Santa Maria->Esportivo-RS; 12 Aimoré->Pelotas; 13 Esportivo-RS->Aimoré
+[8E11 8e11eb4a8] bra-rs-1 1988 3º: Inter de Santa Maria -> Pelotas | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Pelotas (24 J 25 p); 7º Inter de Santa Maria (28 J 30 p) | antes 3º Inter de Santa Maria (28 J 30 p)
+[8E11] bra-rs-1 1988 ORDEM mudou: 3 Inter de Santa Maria->Pelotas; 4 Esportivo-RS->Santa Cruz-RS; 5 Aimoré->Juventude; 6 Passo Fundo->Caxias; 7 Lajeadense->Inter de Santa Maria; 8 São Paulo-RS->Aimoré; 9 Brasil de Pelotas->Esportivo-RS; 10 Guarany-RS->Passo Fundo; 11 Pelotas->São Paulo-RS; 12 Santa Cruz-RS->Guarany-RS; 13 Juventude->Lajeadense; 14 Caxias->Brasil de Pelotas
+[8E11 8e11eb4a8] bra-rs-1 1990 3º: Guarany-RS -> Internacional | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Internacional (32 J 36 p); 7º Guarany-RS (27 J 28 p) | antes 3º Guarany-RS (27 J 28 p)
+[8E11] bra-rs-1 1990 ORDEM mudou: 3 Guarany-RS->Internacional; 4 Santa Cruz-RS->Pelotas; 5 Esportivo-RS->Juventude; 6 Glória->Ypiranga-RS; 7 Lajeadense->Guarany-RS; 8 Passo Fundo->Santa Cruz-RS; 9 Novo Hamburgo->Glória; 10 Aimoré->Esportivo-RS; 11 Internacional->Lajeadense; 12 Pelotas->Passo Fundo; 13 Juventude->Novo Hamburgo; 14 Ypiranga-RS->Aimoré
+[8E11] bra-rs-1 1991 ORDEM mudou: 5 Glória->Guarani V. Aires; 6 Brasil de Pelotas->Glória; 7 São Luiz->Brasil de Pelotas; 8 Guarani V. Aires->São Luiz
+[8E11] bra-rs-1 1993 ORDEM mudou: 11 Esportivo-RS->Glória; 12 Glória->Esportivo-RS
+[8E11] bra-rs-1 1995 ORDEM mudou: 11 Veranópolis->Caxias; 12 Pelotas->Grêmio Santanense; 13 Grêmio Santanense->Veranópolis; 14 Caxias->Pelotas
+[8E11 8e11eb4a8] bra-rs-1 1997 REBAIXADOS: saem ['Grêmio'] entram ['Grêmio Santanense'] | agora ['14 de Julho', 'Esportivo-RS', 'Grêmio Santanense', 'SE São Borja']
+[8E11] bra-rs-1 1997 ORDEM mudou: 7 Inter de Santa Maria->Taquariense; 8 Taquariense->15 de Novembro; 9 São Paulo-RS->Inter de Santa Maria; 11 15 de Novembro->São Paulo-RS
+[8E11] bra-rs-1 1998 ORDEM mudou: 5 São Luiz->Grêmio; 6 Santa Cruz-RS->São Luiz; 7 Glória->Santa Cruz-RS; 8 Grêmio->Glória; 11 Lajeadense->Inter de Santa Maria; 12 Ypiranga-RS->Grêmio Santanense; 13 Santo Ângelo->Lajeadense; 14 Inter de Santa Maria->Ypiranga-RS; 15 Grêmio Santanense->Santo Ângelo
+[8E11] bra-rs-1 1999 ORDEM mudou: 9 Santo Ângelo->Inter de Santa Maria; 10 Guarani V. Aires->Santo Ângelo; 11 Inter de Santa Maria->São Luiz; 12 São Luiz->Guarani V. Aires
+[8E11 8e11eb4a8] bra-rs-1 2001 3º: Caxias -> Pelotas | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Pelotas (26 J 45 p); 8º Caxias (14 J 19 p) | antes 3º Caxias (14 J 19 p)
+[8E11] bra-rs-1 2001 ORDEM mudou: 3 Caxias->Pelotas; 4 Internacional->São José-RS; 5 Pelotas->Santa Cruz-RS; 6 São José-RS->Esportivo-RS; 7 Esportivo-RS->Internacional; 8 Santa Cruz-RS->Caxias
+[8E11] bra-rs-1 2002 ORDEM mudou: 11 São José-RS->São Luiz; 12 Passo Fundo->São José-RS; 13 São Luiz->Passo Fundo; 14 Veranópolis->Santa Cruz-RS; 15 Palmeirense->Veranópolis; 16 Santa Cruz-RS->Palmeirense
+[8E11] bra-rs-1 2005 ORDEM mudou: 4 Grêmio->Caxias; 5 Caxias->Grêmio; 6 Juventude->Brasil de Pelotas; 7 Brasil de Pelotas->Juventude
+[8E11] bra-rs-1 2006 ORDEM mudou: 5 Veranópolis->São José-RS; 6 São José-RS->Veranópolis
+[8E11] bra-rs-1 2011 ORDEM mudou: 5 Ypiranga-RS->Caxias; 6 Caxias->São José-RS; 7 São José-RS->Ypiranga-RS
+[8E11] bra-rs-1 2012 ORDEM mudou: 4 Veranópolis->Novo Hamburgo; 5 Novo Hamburgo->Veranópolis; 6 São José-RS->Juventude; 7 Juventude->São José-RS; 11 São Luiz->Canoas; 12 Cruzeiro-RS->São Luiz; 13 Santa Cruz-RS->Cruzeiro-RS; 14 Canoas->Santa Cruz-RS
+[8E11 8e11eb4a8] bra-rs-1 2013 3º: Juventude -> São Luiz | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º São Luiz (19 J 34 p); 4º Juventude (18 J 30 p) | antes 3º Juventude (18 J 30 p)
+[8E11] bra-rs-1 2013 ORDEM mudou: 3 Juventude->São Luiz; 4 São Luiz->Juventude; 6 Passo Fundo->Caxias; 7 Caxias->Passo Fundo
+[SITE 6121ddd97] bra-sc-1 1951 3º: Olímpico-SC -> Hercílio Luz | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Hercílio Luz (4 J 4 p); 4º Olímpico-SC (6 J 6 p) | antes 3º Olímpico-SC (6 J 6 p)
+[SITE] bra-sc-1 1951 ORDEM mudou: 3 Olímpico-SC->Hercílio Luz; 4 Cruzeiro-SC->Olímpico-SC; 5 Hercílio Luz->Cruzeiro-SC
+[SITE] bra-sc-1 1953 ORDEM mudou: 5 Cruzeiro-SC->Grêmio-SC; 6 Grêmio-SC->Hercílio Luz; 7 Hercílio Luz->Estivadores; 8 Estivadores->Cruzeiro-SC
+[SITE] bra-sc-1 1954 ORDEM mudou: 4 Carlos Renaux->Lages; 5 Lages->Figueirense; 6 Figueirense->Carlos Renaux
+[SITE] bra-sc-1 1974 ORDEM mudou: 6 Marcílio Dias->Caxias-SC; 7 Caxias-SC->Blumenau; 8 Blumenau->Marcílio Dias
+[SITE] bra-sc-1 1976 ORDEM mudou: 5 Marcílio Dias->Blumenau; 6 Blumenau->Carlos Renaux; 7 Carlos Renaux->Marcílio Dias
+[SITE] bra-sc-1 1977 ORDEM mudou: 7 Blumenau->Xanxerense; 8 Xanxerense->Juventus Jaraguá; 9 Juventus Jaraguá->Blumenau; 11 Internacional-SC->Carlos Renaux; 12 Carlos Renaux->Marcílio Dias; 13 Marcílio Dias->Internacional-SC; 14 Figueirense->Palmitos; 15 Palmitos->Figueirense
+[SITE] bra-sc-1 1978 ORDEM mudou: 7 Figueirense->Carlos Renaux; 8 Blumenau->Figueirense; 9 Caçadorense->Juventus de Rio do Sul; 10 Marcílio Dias->Blumenau; 11 Operário-SC->Juventus Jaraguá; 12 Carlos Renaux->Caçadorense; 13 Juventus de Rio do Sul->Marcílio Dias; 14 Juventus Jaraguá->Operário-SC
+[SITE] bra-sc-1 1979 ORDEM mudou: 7 Rio do Sul->Internacional-SC; 9 Internacional-SC->Rio do Sul; 10 Marcílio Dias->Paysandu-SC; 12 Paysandu-SC->Marcílio Dias; 13 Avaí->Carlos Renaux; 14 Carlos Renaux->Avaí
+[SITE] bra-sc-1 1980 ORDEM mudou: 11 Caçadorense->Rio do Sul; 12 Rio do Sul->Caçadorense
+[SITE] bra-sc-1 1990 ORDEM mudou: 8 Brusque->Marcílio Dias; 9 Hercílio Luz->Avaí; 10 Marcílio Dias->Brusque; 11 Avaí->Hercílio Luz
+[SITE] bra-sc-1 1993 ORDEM mudou: 8 Concórdia->Internacional-SC; 9 Internacional-SC->Concórdia; 10 Brusque->Juventus Jaraguá; 11 Avaí->Tubarão FC; 12 Juventus Jaraguá->Brusque; 13 Tubarão FC->Avaí
+[SITE] bra-sc-1 1994 ORDEM mudou: 5 Internacional-SC->Blumenau; 6 Tubarão FC->Internacional-SC; 7 Blumenau->Tubarão FC; 9 Joinville->Caçadorense; 11 Araranguá->Concórdia; 12 Concórdia->Araranguá; 13 Caçadorense->Joinville
+[SITE 6121ddd97] bra-sc-1 1995 3º: Joaçaba EC -> Imbituba | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Imbituba (12 J 20 p); 4º Joaçaba EC (28 J 35 p) | antes 3º Joaçaba EC (28 J 35 p)
+[SITE] bra-sc-1 1995 ORDEM mudou: 3 Joaçaba EC->Imbituba; 4 Imbituba->Joaçaba EC; 5 Sombrio->Tupy-SC; 6 Tupy-SC->Sombrio
+[SITE] bra-sc-1 1996 ORDEM mudou: 4 Figueirense->Criciúma; 5 Criciúma->Jaraguá-SC; 6 Jaraguá-SC->Figueirense; 7 Avaí->Blumenau; 8 Blumenau->Avaí
+[SITE] bra-sc-1 1997 ORDEM mudou: 8 Criciúma->Marcílio Dias; 9 Marcílio Dias->Criciúma
+[SITE] bra-sc-1 1999 ORDEM mudou: 5 Tubarão FC->Chapecoense; 6 Chapecoense->Tubarão FC; 7 Atlético Alto Vale->Fraiburgo; 8 Fraiburgo->Avaí/Kindermann; 9 Avaí/Kindermann->Atlético Alto Vale
+[SITE] bra-sc-1 2000 ORDEM mudou: 5 Fraiburgo->Avaí; 7 Avaí->Fraiburgo
+[SITE] bra-sc-1 2005 ORDEM mudou: 5 Guarani-SC->Figueirense; 6 Figueirense->Guarani-SC
+[SITE] bra-sc-1 2006 ORDEM mudou: 5 Metropolitano->Brusque; 6 Marcílio Dias->Metropolitano; 7 Brusque->Marcílio Dias
+[SITE 6121ddd97] bra-sc-1 2007 3º: Avaí -> Hermann Aichinger | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Hermann Aichinger (22 J 37 p); 4º Avaí (22 J 36 p) | antes 3º Avaí (22 J 36 p)
+[SITE] bra-sc-1 2007 ORDEM mudou: 3 Avaí->Hermann Aichinger; 4 Figueirense->Avaí; 5 Hermann Aichinger->Figueirense; 6 Guarani-SC->Juventus Jaraguá; 7 Metropolitano->Guarani-SC; 8 Brusque->Metropolitano; 9 Marcílio Dias->Brusque; 10 Joinville->Marcílio Dias; 11 Juventus Jaraguá->Joinville
+[SITE] bra-sc-1 2008 ORDEM mudou: 4 Atlético Tubarão->Metropolitano; 5 Metropolitano->Marcílio Dias; 6 Marcílio Dias->Joinville; 7 Joinville->Hermann Aichinger; 8 Hermann Aichinger->Chapecoense; 9 Chapecoense->Atlético Tubarão; 10 Juventus Jaraguá->Guarani-SC; 11 Brusque->Juventus Jaraguá; 12 Guarani-SC->Brusque
+[SITE] bra-sc-1 2009 ORDEM mudou: 5 Metropolitano->Figueirense; 6 Figueirense->Hermann Aichinger; 8 Hermann Aichinger->Metropolitano
+[SITE 6121ddd97] bra-sc-1 2013 3º: Avaí -> Figueirense | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Figueirense (20 J 33 p); 4º Avaí (20 J 32 p) | antes 3º Avaí (20 J 32 p)
+[SITE] bra-sc-1 2013 ORDEM mudou: 3 Avaí->Figueirense; 4 Figueirense->Avaí; 5 Hermann Aichinger->Metropolitano; 6 Metropolitano->Hermann Aichinger; 7 Guarani-SC->Joinville; 8 Joinville->Juventus Jaraguá; 9 Juventus Jaraguá->Guarani-SC
+[SITE] bra-sc-1 2014 ORDEM mudou: 6 Brusque->Avaí; 8 Avaí->Brusque
+[SITE 6121ddd97] bra-sc-1 2015 REBAIXADOS: saem [] entram ['Guarani-SC', 'Marcílio Dias'] | agora ['Guarani-SC', 'Marcílio Dias']
+[SITE] bra-sc-1 2015 ORDEM mudou: 5 Hermann Aichinger->Metropolitano; 6 Avaí->Criciúma; 7 Guarani-SC->Hermann Aichinger; 8 Marcílio Dias->Avaí; 9 Metropolitano->Guarani-SC; 10 Criciúma->Marcílio Dias
+[SITE 6121ddd97] bra-sc-1 2016 3º: Figueirense -> Criciúma | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Criciúma (18 J 32 p); 4º Figueirense (18 J 26 p) | antes 3º Figueirense (18 J 26 p)
+[SITE 6121ddd97] bra-sc-1 2016 REBAIXADOS: saem [] entram ['Guarani-SC'] | agora ['Camboriú', 'Guarani-SC']
+[SITE] bra-sc-1 2016 ORDEM mudou: 3 Figueirense->Criciúma; 4 Criciúma->Figueirense; 5 Metropolitano->Brusque; 6 Guarani-SC->Internacional-SC; 7 Brusque->Metropolitano; 8 Internacional-SC->Avaí; 9 Camboriú->Guarani-SC; 10 Avaí->Camboriú
+[SITE] bra-sc-1 2021 ORDEM mudou: 5 Figueirense->Juventus Jaraguá; 6 Joinville->Figueirense; 7 Juventus Jaraguá->Joinville
+[SITE 6121ddd97] bra-sc-1 2022 3º: Figueirense -> Concórdia | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Concórdia (15 J 22 p); 4º Figueirense (15 J 20 p) | antes 3º Figueirense (15 J 20 p)
+[SITE] bra-sc-1 2022 ORDEM mudou: 3 Figueirense->Concórdia; 4 Concórdia->Figueirense; 5 Chapecoense->Hercílio Luz; 6 Avaí->Chapecoense; 7 Hercílio Luz->Marcílio Dias; 8 Marcílio Dias->Avaí
+[SITE] bra-sc-1 2026 ORDEM mudou: 5 Brusque->Avaí; 6 Avaí->Brusque; 10 Concórdia->Santa Catarina; 11 Joinville->Concórdia; 12 Santa Catarina->Joinville
+[8E11 8e11eb4a8] bra-sc-1 1951 3º: Olímpico-SC -> Hercílio Luz | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Hercílio Luz (4 J 4 p); 4º Olímpico-SC (6 J 6 p) | antes 3º Olímpico-SC (6 J 6 p)
+[8E11] bra-sc-1 1951 ORDEM mudou: 3 Olímpico-SC->Hercílio Luz; 4 Cruzeiro-SC->Olímpico-SC; 5 Hercílio Luz->Cruzeiro-SC
+[8E11] bra-sc-1 1953 ORDEM mudou: 5 Cruzeiro-SC->Grêmio-SC; 6 Grêmio-SC->Hercílio Luz; 7 Hercílio Luz->Estivadores; 8 Estivadores->Cruzeiro-SC
+[8E11] bra-sc-1 1954 ORDEM mudou: 4 Carlos Renaux->Lages; 5 Lages->Figueirense; 6 Figueirense->Carlos Renaux
+[8E11 8e11eb4a8] bra-sc-1 1973 3º: Blumenau -> Figueirense | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Figueirense (30 J 38 p); 5º Blumenau (26 J 30 p) | antes 3º Blumenau (26 J 30 p)
+[8E11] bra-sc-1 1973 ORDEM mudou: 3 Blumenau->Figueirense; 4 Próspera->Caxias-SC; 5 América-SC->Blumenau; 6 Internacional-SC->Próspera; 7 Paysandu-SC->América-SC; 8 Figueirense->Internacional-SC; 9 Caxias-SC->Paysandu-SC
+[8E11] bra-sc-1 1974 ORDEM mudou: 6 Marcílio Dias->Caxias-SC; 7 Caxias-SC->Blumenau; 8 Blumenau->Marcílio Dias
+[8E11] bra-sc-1 1976 ORDEM mudou: 5 Marcílio Dias->Blumenau; 6 Blumenau->Carlos Renaux; 7 Carlos Renaux->Marcílio Dias
+[8E11] bra-sc-1 1983 ORDEM mudou: 5 Internacional-SC->Marcílio Dias; 6 Blumenau->Internacional-SC; 7 Marcílio Dias->Chapecoense; 8 Chapecoense->Blumenau
+[8E11] bra-sc-1 1984 ORDEM mudou: 6 Chapecoense->Hercílio Luz; 7 Internacional-SC->Chapecoense; 8 Marcílio Dias->Internacional-SC; 9 Hercílio Luz->Marcílio Dias
+[8E11] bra-sc-1 1985 ORDEM mudou: 9 Ferroviário-SC->Blumenau; 10 Blumenau->Ferroviário-SC
+[8E11] bra-sc-1 1986 ORDEM mudou: 7 Internacional-SC->Figueirense; 8 Figueirense->Internacional-SC
+[8E11 8e11eb4a8] bra-sc-1 1995 3º: Joaçaba EC -> Imbituba | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Imbituba (12 J 20 p); 4º Joaçaba EC (28 J 35 p) | antes 3º Joaçaba EC (28 J 35 p)
+[8E11] bra-sc-1 1995 ORDEM mudou: 3 Joaçaba EC->Imbituba; 4 Imbituba->Joaçaba EC; 5 Sombrio->Tupy-SC; 6 Tupy-SC->Sombrio
+[8E11] bra-sc-1 1996 ORDEM mudou: 4 Figueirense->Criciúma; 5 Criciúma->Jaraguá-SC; 6 Jaraguá-SC->Figueirense; 7 Avaí->Blumenau; 8 Blumenau->Avaí
+[8E11 8e11eb4a8] bra-sc-1 1997 3º: Joinville -> Chapecoense | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Chapecoense (26 J 41 p); 4º Joinville (24 J 33 p) | antes 3º Joinville (24 J 33 p)
+[8E11] bra-sc-1 1997 ORDEM mudou: 3 Joinville->Chapecoense; 4 Chapecoense->Joinville; 5 Figueirense->Blumenau; 6 Criciúma->Atlético Alto Vale; 7 Marcílio Dias->Figueirense; 8 Blumenau->Marcílio Dias; 9 Jaraguá-SC->Criciúma; 10 Atlético Alto Vale->Jaraguá-SC
+[8E11] bra-sc-1 1999 ORDEM mudou: 5 Tubarão FC->Chapecoense; 6 Chapecoense->Tubarão FC; 7 Atlético Alto Vale->Fraiburgo; 8 Fraiburgo->Avaí/Kindermann; 9 Avaí/Kindermann->Atlético Alto Vale
+[8E11] bra-sc-1 2000 ORDEM mudou: 4 Avaí->Atlético Alto Vale; 5 Atlético Alto Vale->Avaí
+[8E11] bra-sc-1 2005 ORDEM mudou: 5 Guarani-SC->Figueirense; 6 Figueirense->Guarani-SC
+[8E11] bra-sc-1 2006 ORDEM mudou: 5 Metropolitano->Brusque; 6 Marcílio Dias->Metropolitano; 7 Brusque->Marcílio Dias
+[8E11 8e11eb4a8] bra-sc-1 2007 3º: Avaí -> Hermann Aichinger | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Hermann Aichinger (22 J 37 p); 4º Avaí (22 J 36 p) | antes 3º Avaí (22 J 36 p)
+[8E11] bra-sc-1 2007 ORDEM mudou: 3 Avaí->Hermann Aichinger; 4 Figueirense->Avaí; 5 Hermann Aichinger->Figueirense; 6 Guarani-SC->Juventus Jaraguá; 7 Metropolitano->Guarani-SC; 8 Brusque->Metropolitano; 9 Marcílio Dias->Brusque; 10 Joinville->Marcílio Dias; 11 Juventus Jaraguá->Joinville
+[8E11 8e11eb4a8] bra-sc-1 2013 3º: Avaí -> Figueirense | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Figueirense (20 J 33 p); 4º Avaí (20 J 32 p) | antes 3º Avaí (20 J 32 p)
+[8E11] bra-sc-1 2013 ORDEM mudou: 3 Avaí->Figueirense; 4 Figueirense->Avaí; 5 Hermann Aichinger->Metropolitano; 6 Metropolitano->Hermann Aichinger; 7 Guarani-SC->Joinville; 8 Joinville->Juventus Jaraguá; 9 Juventus Jaraguá->Guarani-SC
+[8E11] bra-sc-1 2015 ORDEM mudou: 5 Hermann Aichinger->Metropolitano; 6 Avaí->Criciúma; 7 Guarani-SC->Hermann Aichinger; 8 Marcílio Dias->Avaí; 9 Metropolitano->Guarani-SC; 10 Criciúma->Marcílio Dias
+[8E11 8e11eb4a8] bra-sc-1 2016 3º: Figueirense -> Criciúma | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Criciúma (18 J 32 p); 4º Figueirense (18 J 26 p) | antes 3º Figueirense (18 J 26 p)
+[8E11] bra-sc-1 2016 ORDEM mudou: 3 Figueirense->Criciúma; 4 Criciúma->Figueirense; 5 Metropolitano->Brusque; 6 Guarani-SC->Internacional-SC; 7 Brusque->Metropolitano; 8 Internacional-SC->Avaí; 9 Camboriú->Guarani-SC; 10 Avaí->Camboriú
+[8E11] bra-sc-1 2021 ORDEM mudou: 5 Figueirense->Juventus Jaraguá; 6 Joinville->Figueirense; 7 Juventus Jaraguá->Joinville
+[8E11] bra-sc-1 2026 ORDEM mudou: 5 Brusque->Avaí; 6 Avaí->Brusque; 10 Concórdia->Santa Catarina; 11 Joinville->Concórdia; 12 Santa Catarina->Joinville
+[SITE] bra-se-1 1953 ORDEM mudou: 4 Sergipe->ADM; 6 Cotinguiba->Sergipe; 7 Paulistano-SE->Cotinguiba; 8 Atlético-SE->Propriá; 9 ADM->Passagem; 10 Palestra-SE->Paulistano-SE; 11 Passagem->América-SE; 12 Propriá->Atlético-SE; 13 América-SE->Palestra-SE
+[SITE 6121ddd97] bra-se-1 1974 3º: Cotinguiba -> Itabaiana | fonte: RSSSF (classificação geral publicada)
+     agora 3º Itabaiana (21 J 26 p); 5º Cotinguiba (21 J 22 p) | antes 3º Cotinguiba (21 J 22 p)
+[SITE] bra-se-1 1974 ORDEM mudou: 3 Cotinguiba->Itabaiana; 5 Itabaiana->Cotinguiba
+[SITE] bra-se-1 1980 ORDEM mudou: 6 Pirambu->Cotinguiba; 7 Cotinguiba->Propriá; 8 Propriá->Pirambu
+[SITE] bra-se-1 1985 ORDEM mudou: 4 Santa Cruz-SE->Estanciano; 5 Estanciano->Santa Cruz-SE
+[SITE 6121ddd97] bra-se-1 1997 3º: Olímpico-SE -> Sergipe | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Sergipe (47 J 67 p); 4º Olímpico-SE (37 J 38 p) | antes 3º Olímpico-SE (37 J 38 p)
+[SITE] bra-se-1 1997 ORDEM mudou: 3 Olímpico-SE->Sergipe; 4 Sergipe->Olímpico-SE; 6 Vasco-SE->Guarany-SE; 7 Guarany-SE->Vasco-SE; 9 Estanciano->Pirambu; 10 Pirambu->Estanciano
+[SITE 6121ddd97] bra-se-1 1999 VICE: 'Coritiba-SE' -> 'Lagartense'
+[SITE 6121ddd97] bra-se-1 1999 3º: Lagartense -> Coritiba-SE | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Coritiba-SE (26 J 37 p); 2º Lagartense (24 J 36 p) | antes 3º Lagartense (24 J 36 p)
+[SITE] bra-se-1 1999 ORDEM mudou: 2 Coritiba-SE->Lagartense; 3 Lagartense->Coritiba-SE
+[SITE] bra-se-1 2000 ORDEM mudou: 7 Propriá->Itabaiana; 10 Itabaiana->Maruinense; 11 Pirambu->Propriá; 12 Maruinense->Pirambu
+[SITE 6121ddd97] bra-se-1 2006 3º: Itabaiana -> Sergipe | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Sergipe (18 J 36 p); 4º Itabaiana (18 J 33 p) | antes 3º Itabaiana (11 J 20 p)
+[SITE] bra-se-1 2006 ORDEM mudou: 3 Itabaiana->Sergipe; 4 Sergipe->Itabaiana; 5 Olímpico-SE->Lagartense; 6 Lagartense->Olímpico-SE; 7 Guarany-SE->Amadense; 8 Amadense->Guarany-SE; 9 Boca Júnior-SE->Riachuelo-SE; 10 Riachuelo-SE->Boca Júnior-SE
+[SITE] bra-se-1 2009 ORDEM mudou: 5 América-SE->São Domingos-SE; 6 São Domingos-SE->América-SE; 7 Guarany-SE->Olímpico-SE; 8 Olímpico-SE->Guarany-SE
+[SITE] bra-se-1 2011 ORDEM mudou: 4 Socorrense-SE->Confiança; 6 Confiança->Socorrense-SE
+[SITE 6121ddd97] bra-se-1 2012 3º: Socorrense-SE -> São Domingos-SE | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º São Domingos-SE (24 J 40 p); 5º Socorrense-SE (22 J 34 p) | antes 3º Socorrense-SE (22 J 34 p)
+[SITE] bra-se-1 2012 ORDEM mudou: 3 Socorrense-SE->São Domingos-SE; 4 São Domingos-SE->River Plate-SE; 5 River Plate-SE->Socorrense-SE
+[SITE 6121ddd97] bra-se-1 2014 3º: Estanciano -> Sergipe | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Sergipe (20 J 43 p); 4º Estanciano (27 J 56 p) | antes 3º Estanciano (27 J 56 p)
+[SITE] bra-se-1 2014 ORDEM mudou: 3 Estanciano->Sergipe; 4 Sergipe->Estanciano; 6 Lagarto->Amadense; 8 Amadense->Lagarto
+[SITE] bra-se-1 2017 ORDEM mudou: 4 Dorense->Amadense; 5 Lagarto->Boca Júnior-SE; 6 Amadense->Frei Paulistano; 7 Estanciano->Dorense; 8 Boca Júnior-SE->Lagarto; 9 Frei Paulistano->Estanciano
+[SITE] bra-se-1 2019 ORDEM mudou: 4 Dorense->Lagarto; 5 Lagarto->Dorense
+[8E11] bra-se-1 1945 ORDEM mudou: 4 Cotinguiba->Riachuelo-SE; 5 Pirambu->Cotinguiba; 6 Paulistano-SE->Pirambu; 7 Palestra-SE->Paulistano-SE; 8 Riachuelo-SE->Palestra-SE
+[8E11 8e11eb4a8] bra-se-1 1953 3º: Sergipe -> Confiança | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Confiança (14 J 19 p); 6º Sergipe (16 J 19 p) | antes 3º Sergipe (16 J 19 p)
+[8E11] bra-se-1 1953 ORDEM mudou: 3 Sergipe->Confiança; 4 Confiança->ADM; 6 Cotinguiba->Sergipe; 7 Paulistano-SE->Cotinguiba; 8 Atlético-SE->Propriá; 9 Palestra-SE->Passagem; 10 ADM->Paulistano-SE; 11 Propriá->América-SE; 12 Passagem->Atlético-SE; 13 América-SE->Palestra-SE
+[8E11] bra-se-1 1956 ORDEM mudou: 6 Cotinguiba->Madureira-SE; 7 Madureira-SE->Cotinguiba; 9 Atlético-SE->América-SE; 10 América-SE->Passagem; 11 Passagem->Atlético-SE
+[8E11 8e11eb4a8] bra-se-1 1987 3º: Sergipe -> Confiança | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Confiança (35 J 40 p); 5º Sergipe (29 J 37 p) | antes 3º Sergipe (29 J 37 p)
+[8E11] bra-se-1 1987 ORDEM mudou: 3 Sergipe->Confiança; 4 Confiança->Estanciano; 5 Estanciano->Sergipe
+[8E11] bra-se-1 1996 ORDEM mudou: 4 Itabaiana->Confiança; 5 Confiança->Itabaiana
+[8E11] bra-se-1 1997 ORDEM mudou: 6 Vasco-SE->Guarany-SE; 7 Guarany-SE->Vasco-SE; 9 Estanciano->Pirambu; 10 Pirambu->Estanciano
+[8E11] bra-se-1 2000 ORDEM mudou: 7 Propriá->Itabaiana; 10 Itabaiana->Maruinense; 11 Pirambu->Propriá; 12 Maruinense->Pirambu
+[8E11] bra-se-1 2003 ORDEM mudou: 4 Dorense->Riachuelo-SE; 5 Riachuelo-SE->Dorense; 6 Maruinense->Lagartense; 7 Lagartense->Maruinense; 8 Guarany-SE->São Cristóvão (Carmópolis); 11 São Cristóvão (Carmópolis)->Guarany-SE; 12 Propriá->Coritiba-SE; 13 Coritiba-SE->Propriá
+[8E11 8e11eb4a8] bra-se-1 2004 3º: Itabaiana -> Riachuelo-SE | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Riachuelo-SE (30 J 45 p); 5º Itabaiana (28 J 40 p) | antes 3º Itabaiana (28 J 40 p)
+[8E11] bra-se-1 2004 ORDEM mudou: 3 Itabaiana->Riachuelo-SE; 4 Riachuelo-SE->Lagartense; 5 Lagartense->Itabaiana; 7 Maruinense->Guarany-SE; 8 Guarany-SE->Maruinense
+[8E11 8e11eb4a8] bra-se-1 2006 3º: Itabaiana -> Sergipe | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Sergipe (18 J 36 p); 4º Itabaiana (18 J 33 p) | antes 3º Itabaiana (11 J 20 p)
+[8E11] bra-se-1 2006 ORDEM mudou: 3 Itabaiana->Sergipe; 4 Sergipe->Itabaiana; 5 Olímpico-SE->Lagartense; 6 Lagartense->Olímpico-SE; 7 Guarany-SE->Amadense; 8 Amadense->Guarany-SE; 9 Boca Júnior-SE->Riachuelo-SE; 10 Riachuelo-SE->Boca Júnior-SE
+[8E11 8e11eb4a8] bra-se-1 2012 3º: Socorrense-SE -> São Domingos-SE | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º São Domingos-SE (24 J 40 p); 5º Socorrense-SE (22 J 34 p) | antes 3º Socorrense-SE (22 J 34 p)
+[8E11] bra-se-1 2012 ORDEM mudou: 3 Socorrense-SE->São Domingos-SE; 4 São Domingos-SE->River Plate-SE; 5 River Plate-SE->Socorrense-SE
+[8E11 8e11eb4a8] bra-se-1 2014 3º: Estanciano -> Sergipe | fonte: calculada (fase alcançada, pontos da última fase, pontos, vitórias, sa
+     agora 3º Sergipe (20 J 43 p); 4º Estanciano (27 J 56 p) | antes 3º Estanciano (27 J 56 p)
+[8E11] bra-se-1 2014 ORDEM mudou: 3 Estanciano->Sergipe; 4 Sergipe->Estanciano; 6 Lagarto->Amadense; 8 Amadense->Lagarto
+[8E11] bra-se-1 2019 ORDEM mudou: 4 Dorense->Lagarto; 5 Lagarto->Dorense
+[SITE] bra-to-1 2003 ORDEM mudou: 6 Interporto->Tocantins-TO; 7 Tocantins-TO->Interporto
+TOTAIS: {('8E11', 'ordem'): 237, ('8E11', '3'): 87, ('SITE', 'ordem'): 228, ('SITE', '3'): 56, ('SITE', 'reb'): 9, ('8E11', 'reb'): 3, ('SITE', 'vice'): 1}

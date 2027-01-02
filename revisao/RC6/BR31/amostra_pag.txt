@@ -1,0 +1,151 @@
+AL 1986: tabela linha 298 (8 de 8 clubes; último jogo 285) fase='Final standings:'
+   página do 3º: ['CSE', 'ASA', 'Penedense', 'Capelense', 'São Domingos', 'Ferroviário']
+   pacote do 3º: ['CSE', 'ASA', 'Penedense', 'Capelense-AL', 'São Domingos', 'Ferroviário-AL']
+AP 1944: tabela linha 42 (2 de 4 clubes; último jogo 37) fase='Final standings:'
+   página do 3º: []
+   pacote do 3º: ['Construção', 'Amapá']
+AP 2009: tabela linha 244 (11 de 11 clubes; último jogo 232) fase='Final Standings'
+   página do 3º: ['Mazagão', 'São Paulo', 'Macapá', 'Ypiranga', 'Oratório', 'Trem', 'Independente', 'Cristal', 'Santos']
+   pacote do 3º: ['Mazagão', 'São Paulo-AP', 'Macapá', 'Ypiranga-AP', 'Oratório', 'Trem', 'Independente-AP', 'Cristal', 'Santos-AP']
+AP 2013: tabela linha 227 (8 de 8 clubes; último jogo 212) fase='Final Standings'
+   página do 3º: ['Trem', 'Ypiranga', 'Independente', 'São Paulo', 'São José', 'Santana']
+   pacote do 3º: ['Trem', 'Ypiranga-AP', 'Independente-AP', 'São Paulo-AP', 'São José-AP', 'Santana']
+BA 2006: tabela linha 358 (7 de 12 clubes; último jogo 344) fase='Final'
+   página do 3º: ['Fluminense', 'Bahia', 'Ipitanga', 'Itabuna', 'Camaçari']
+   pacote do 3º: ['Fluminense-BA', 'Bahia', 'Ipitanga', 'Itabuna-BA', 'Camaçari', 'Catuense', 'Juazeiro', 'Poções', 'Camaçariense', 'Atlético-BA']
+   3º muda contra o site: Bahia -> Fluminense-BA
+BA 2011: tabela linha 295 (12 de 12 clubes; último jogo 284) fase='Final Standings'
+   página do 3º: ['Bahia', 'Vitória da Conquista', 'Atlético', 'Colo Colo', 'Fluminense', 'Serrano', 'Feirense', 'Camaçari', 'Juazeiro', 'Ipitanga']
+   pacote do 3º: ['Bahia', 'Vitória da Conquista', 'Atlético-BA', 'Colo Colo-BA', 'Fluminense-BA', 'Serrano-BA', 'Feirense', 'Camaçari', 'Juazeiro', 'Ipitanga']
+DIFERE DF 1976: tabela linha 303 (7 de 8 clubes; último jogo 297) fase='CLASSIFICAÇÃO FINAL'
+   página do 3º: ['Humaitá/Guará', 'Taguatinga', 'Gama', 'Flamengo/Cruzeiro', 'CEUB']
+   pacote do 3º: ['Humaitá (Guará)', 'Taguatinga', 'Gama', 'Flamengo (Cruzeiro)', 'Canarinho', 'CEUB']
+ES 2006: tabela linha 262 (10 de 10 clubes; último jogo 255) fase='Final'
+   página do 3º: ['Rio Branco', 'Linhares', 'Jaguaré', 'Serra', 'CTE/Colatina', 'Vilavelhense', 'Cachoeiro', 'São Mateus']
+   pacote do 3º: ['Rio Branco-ES', 'Linhares FC', 'Jaguaré', 'Serra', 'CTE Colatina', 'Vilavelhense', 'Cachoeiro', 'São Mateus']
+ES 2008: tabela linha 254 (9 de 10 clubes; último jogo 248) fase='Final standings:'
+   página do 3º: ['Linhares', 'Jaguaré', 'Vilavelhense', 'Atlético Colatinense', 'Rio Branco', 'Desportiva', 'Pinheiros']
+   pacote do 3º: ['Linhares FC', 'Jaguaré', 'Vilavelhense', 'Colatinense', 'Rio Branco-ES', 'Desportiva-ES', 'Pinheiros-ES', 'CTE Colatina']
+GO 1959: tabela linha 281 (10 de 12 clubes; último jogo 258) fase='Final Standings (Superchampionship not included):'
+   página do 3º: ['Goiás', 'Vila Nova', 'Campineira', 'Goianás', 'Ferroviário', 'Sírio Libanês', 'Santa Rita', 'América']
+   pacote do 3º: ['Goiás', 'Vila Nova-GO', 'Campineira', 'Goianás', 'Ferroviário-GO', 'Botafogo de Goiânia', 'Santa Rita-GO', 'América-GO', 'Ipiranga-GO', 'Ceres']
+   3º muda contra o site: Campineira -> Goiás
+GO 1976: tabela linha 351 (12 de 13 clubes; último jogo 331) fase='Final Standings'
+   página do 3º: ['Atlético', 'Itumbiara', 'Vila Nova', 'Rio Verde', 'Goiatuba', 'Anápolis', 'Santa Helena', 'Jataiense', 'Anapolina', 'Inhumas']
+   pacote do 3º: ['Atlético-GO', 'Itumbiara', 'Vila Nova-GO', 'Rio Verde-GO', 'Goiatuba EC', 'Anápolis', 'Santa Helena', 'Jataiense', 'Anapolina', 'Inhumas', 'GOLAS']
+MA 1979: tabela linha 200 (4 de 6 clubes; último jogo 194) fase='Final standings:'
+   página do 3º: ['Moto Club', 'Vitória do Mar']
+   pacote do 3º: ['Moto Club', 'Vitória do Mar', 'Tupan', 'São José (São Luís)']
+MA 1982: tabela linha 452 (10 de 10 clubes; último jogo 437) fase='Final standings:'
+   página do 3º: ['Maranhão', 'Tupan', 'Imperatriz', 'Expressinho', 'Tocantins', 'Boa Vontade', 'Vitória do Mar', 'São José']
+   pacote do 3º: ['Maranhão', 'Tupan', 'Imperatriz', 'Expressinho', 'Tocantins-MA', 'Lago Verde', 'Vitória do Mar', 'São José (São Luís)']
+MA 2007: tabela linha 446 (10 de 10 clubes; último jogo 435) fase='Final Table'
+   página do 3º: ['Bacabal', 'Chapadinha', 'Sampaio Corrêa', 'Moto Club', 'Santa Quitéria', 'Nacional', 'Americano', 'Comerciário']
+   pacote do 3º: ['Bacabal', 'Chapadinha', 'Sampaio Corrêa', 'Moto Club', 'Luminense', 'Nacional-MA', 'Americano-MA', 'Comerciário']
+MA 2013: tabela linha 293 (9 de 9 clubes; último jogo 278) fase='Final Standings'
+   página do 3º: ['Sampaio Corrêa', 'Bacabal', 'Balsas', 'Cordino', 'Santa Quitéria', 'São José', 'Americano']
+   pacote do 3º: ['Sampaio Corrêa', 'Bacabal', 'SE Balsas FC', 'Cordino', 'Luminense', 'São José-MA', 'Americano-MA']
+MG 1952: tabela linha 321 (9 de 9 clubes; último jogo 303) fase='Final table:             M  W  D  L  GF-GA Pts'
+   página do 3º: ['Siderúrgica', 'Villa Nova', 'Cruzeiro', 'Metalusina', 'Meridional', 'Asas', 'Sete de Setembro']
+   pacote do 3º: ['Siderúrgica', 'Villa Nova-MG', 'Cruzeiro', 'Metalusina', 'Meridional', 'Asas', 'Sete de Setembro-MG']
+   3º muda contra o site: Villa Nova-MG -> Siderúrgica
+MG 1956: tabela linha 416 (10 de 10 clubes; último jogo 392) fase='Final standings:'
+   página do 3º: ['Siderúrgica', 'Democrata', 'América', 'Sete de Setembro', 'Asas', 'Villa Nova', 'Meridional', 'Metalusina']
+   pacote do 3º: ['Siderúrgica', 'Democrata-SL', 'América-MG', 'Sete de Setembro-MG', 'Asas', 'Villa Nova-MG', 'Meridional', 'Metalusina']
+   3º muda contra o site: Democrata-SL -> Siderúrgica
+MS 2003: tabela linha 289 (13 de 14 clubes; último jogo 284) fase='Final Standings'
+   página do 3º: ['Taveirópolis', 'Comercial', 'Coxim', 'Operário', 'União', 'Águia Negra', 'Mundo Novo', 'Ladário Pantanal', 'Moreninhas', 'Ivinhema', 'Maracaju']
+   pacote do 3º: ['Taveirópolis', 'Comercial-MS', 'Coxim', 'Operário-MS', 'União-MS', 'Águia Negra', 'Mundo Novo EC', 'Pantanal', 'Moreninhas', 'Ivinhema AC', 'Maracaju', 'Paranaibense']
+MS 2006: tabela linha 242 (7 de 10 clubes; último jogo 229) fase='LEAGUE FINALS:'
+   página do 3º: ['CENE', 'Águia Negra', 'Operário', 'Rio Verde', 'Mundo Novo']
+   pacote do 3º: ['CENE', 'Águia Negra', 'Operário-MS', 'Rio Verde-MS', 'URSO Mundo Novo', '7 de Setembro-MS', 'Pantanal', 'Maracaju']
+MT 2009: tabela linha 424 (15 de 16 clubes; último jogo 419) fase='Final standings:'
+   página do 3º: ['Sorriso', 'Vila Aurora', 'Barra do Garças', 'CRAC', 'Mixto', 'União', 'Operário', 'Palmeiras', 'Rondonópolis', 'Cáceres', 'Sinop', 'Tangará', 'Cacerense']
+   pacote do 3º: ['Sorriso EC', 'Vila Aurora', 'Barra do Garças', 'CRAC-MT', 'Mixto', 'União-MT', 'Operário-MT', 'Mato Grosso EC', 'Rondonópolis', 'Cáceres', 'Sinop', 'Tangará', 'Cacerense', 'Grêmio Jaciara']
+MT 2013: tabela linha 225 (9 de 9 clubes; último jogo 215) fase='Final Standings'
+   página do 3º: ['Luverdense', 'Mato Grosso', 'União', 'Rondonópolis', 'Cacerense', 'Sinop', 'Vila Aurora']
+   pacote do 3º: ['Luverdense', 'Mato Grosso EC', 'União-MT', 'Rondonópolis', 'Cacerense', 'Sinop', 'Vila Aurora']
+PA 1923: tabela linha 139 (5 de 6 clubes; último jogo 134) fase='Final standings:'
+   página do 3º: ['Brasil', 'Panther', 'Guarany']
+   pacote do 3º: ['Brasil-PA', 'Panther', 'Guarany-PA', 'Remo']
+PA 2008: tabela linha 435 (10 de 13 clubes; último jogo 429) fase='Final standings:'
+   página do 3º: ['Paysandu', 'Ananindeua', 'Castanhal', 'Vila Rica', 'Tiradentes', 'São Raimundo', 'Tuna Luso', 'Pedreira']
+   pacote do 3º: ['Paysandu', 'Ananindeua', 'Castanhal', 'Vila Rica', 'Tiradentes-PA', 'São Raimundo-PA', 'Tuna Luso', 'Pedreira-PA', 'Pinheirense', 'Bragantino-PA', 'Vênus-PA']
+   3º muda contra o site: Castanhal -> Paysandu
+PA 2013: tabela linha 293 (12 de 12 clubes; último jogo 283) fase='Final Standings'
+   página do 3º: ['Remo', 'Santa Cruz', 'São Francisco', 'Cametá', 'Tuna Luso', 'Águia', 'Parauapebas', 'São Raimundo', 'Independente', 'Castanhal']
+   pacote do 3º: ['Remo', 'Santa Cruz-PA', 'São Francisco-PA', 'Cametá', 'Tuna Luso', 'Águia', 'Parauapebas', 'São Raimundo-PA', 'Independente Tucuruí', 'Castanhal']
+PA 2021: tabela linha 188 (12 de 12 clubes; último jogo 151) fase='FIRST STAGE:'
+   página do 3º: ['Remo', 'Independente', 'Itupiranga', 'Bragantino', 'Castanhal', 'Águia', 'Paragominas', 'Carajás', 'Tapajós', 'Gavião']
+   pacote do 3º: ['Remo', 'Independente Tucuruí', 'Itupiranga', 'Bragantino-PA', 'Castanhal', 'Águia', 'Paragominas', 'Carajás', 'Tapajós', 'Gavião Kyikatejê']
+PB 1935: tabela linha 111 (4 de 6 clubes; último jogo 106) fase='Final standings according to newspaper A União:'
+   página do 3º: ['Sol Levante', 'Felipeia']
+   pacote do 3º: ['Sol Levante', 'Felipeia', 'Internacional (João Pessoa)', 'Pitaguares']
+PB 1943: tabela linha 97 (2 de 4 clubes; último jogo 78) fase='Final standings:'
+   página do 3º: []
+   pacote do 3º: ['19 de Março', 'Palmeiras-PB']
+PB 1948: tabela linha 155 (5 de 6 clubes; último jogo 149) fase='Final standings:'
+   página do 3º: ['Ipiranga', 'Central', 'Equador']
+   pacote do 3º: ['Ipiranga-PB', 'Central-PB', 'Equador-PB', '19 de Março']
+PB 1949: tabela linha 125 (5 de 6 clubes; último jogo 119) fase='Final standings:'
+   página do 3º: ['AFA', 'Central', 'Ipiranga']
+   pacote do 3º: ['AFA', 'Central-PB', 'Ipiranga-PB', '19 de Março']
+PB 1964: tabela linha 250 (6 de 9 clubes; último jogo 243) fase='Final standings:'
+   página do 3º: ['Guarabira', 'Botafogo', 'União', 'Auto Esporte']
+   pacote do 3º: ['Guarabira EC', 'Botafogo-PB', 'União-PB', 'Auto Esporte', '5 de Agosto', 'Santos-PB', 'Red Cross']
+PB 1965: tabela linha 330 (8 de 10 clubes; último jogo 323) fase='Final standings:'
+   página do 3º: ['Treze', 'União', 'Nacional', 'Guarabira', 'Esporte', 'Santos']
+   pacote do 3º: ['Treze', 'União-PB', 'Nacional-PB', 'Guarabira EC', 'Esporte de Patos', 'Santos-PB', '5 de Agosto', 'Auto Esporte']
+PB 1976: tabela linha 328 (13 de 13 clubes; último jogo 317) fase='Final standings:'
+   página do 3º: ['Treze', 'Auto Esporte', 'Campinense', 'Atlético-S', 'Guarabira', 'Nacional-P', 'Santos', 'Nacional-C', 'Santa Cruz', 'América-E', 'Esporte']
+   pacote do 3º: ['Treze', 'Auto Esporte', 'Campinense', 'Atlético de Sousa', 'Guarabira EC', 'Nacional-PB', 'Santos-PB', 'Nacional de Cabedelo', 'Santa Cruz-PB', 'América (Esperança)', 'Esporte de Patos']
+PB 1993: tabela linha 677 (12 de 12 clubes; último jogo 659) fase='Final standings:'
+   página do 3º: ['Botafogo', 'Treze', 'Nacional-P', 'Sousa', 'Guarabira', 'Atlético', 'Esporte', 'Socremo', 'Santa Cruz', 'Atalaia']
+   pacote do 3º: ['Botafogo-PB', 'Treze', 'Nacional-PB', 'Sousa', 'Guarabira EC', 'Atlético-PB', 'Esporte de Patos', 'Socremo', 'Santa Cruz-PB', 'Atalaia']
+PR 1976: tabela linha 550 (10 de 14 clubes; último jogo 537) fase='Final standings:'
+   página do 3º: ['Londrina', 'Atlético', 'Grêmio Maringá', 'União Bandeirante', 'Pinheiros', 'Iguaçu', 'Paranavaí', 'Umuarama']
+   pacote do 3º: ['Londrina', 'Athletico-PR', 'Grêmio Maringá', 'União Bandeirante', 'Pinheiros-PR', 'Iguaçu', 'Paranavaí', 'Umuarama', '9 de Julho', 'Operário-PR', 'Rio Branco-PR', 'Mourãoense']
+PR 1979: tabela linha 752 (12 de 18 clubes; último jogo 738) fase='Final standings'
+   página do 3º: ['Atlético', 'Grêmio Maringá', 'Matsubara', 'Londrina', 'União Bandeirante', 'Toledo', 'Operário', 'Palmeiras', 'Guarapuava', 'Agroceres']
+   pacote do 3º: ['Athletico-PR', 'Grêmio Maringá', 'Matsubara', 'Londrina', 'União Bandeirante', 'Toledo FC', 'Operário-PR', 'Palmeiras de Pato Branco', 'Guarapuava', 'Agroceres', '9 de Julho', 'Umuarama', 'Iguaçu', 'Centenário', 'Apucarana', 'Rio Branco-PR']
+RJ 1934 AMEA: tabela linha 82 (5 de 10 clubes; último jogo 69) fase='Final Table counting all matches:'
+   página do 3º: ['Olaria', 'Mavilis', 'Portuguesa']
+   pacote do 3º: ['Olaria', 'Mavilis', 'Portuguesa-RJ', 'Cocotá', 'Engenho de Dentro', 'River-RJ', 'Confiança-RJ', 'SC Brasil-RJ']
+RJ 1998: tabela linha 188 (8 de 12 clubes; último jogo 184) fase='Final Table:'
+   página do 3º: ['Fluminense', 'Friburguense', 'Bangú', 'Botafogo', 'Madureira', 'Americano']
+   pacote do 3º: ['Fluminense', 'Friburguense', 'Bangu', 'Botafogo', 'Madureira', 'Americano-RJ', 'Olaria', 'Volta Redonda', 'América-RJ', 'Itaperuna']
+RN 1944: tabela linha 111 (5 de 5 clubes; último jogo 96) fase='Final standings:'
+   página do 3º: ['Santa Cruz/N', 'Atlético', 'Alecrim']
+   pacote do 3º: ['Santa Cruz Esporte e Cultura', 'Atlético Potiguar', 'Alecrim']
+RN 1970: tabela linha 199 (7 de 7 clubes; último jogo 185) fase='Final standings:'
+   página do 3º: ['Alecrim', 'Ferroviário', 'Riachuelo', 'Força e Luz', 'Atlético']
+   pacote do 3º: ['Alecrim', 'Ferroviário-RN', 'Riachuelo-RN', 'Força e Luz-RN', 'Atlético Potiguar']
+   3º muda contra o site: Ferroviário-RN -> Alecrim
+RO 2010: tabela linha 227 (8 de 8 clubes; último jogo 215) fase='Final Table'
+   página do 3º: ['Rolim de Moura', 'Espigão', 'Moto Clube', 'Shallon', 'Genus', 'Cruzeiro']
+   pacote do 3º: ['Rolim de Moura', 'Espigão', 'Moto Clube-RO', 'Shallon', 'Genus', 'Cruzeiro-RO']
+RR 2013: tabela linha 134 (5 de 5 clubes; último jogo 120) fase='Final Standings'
+   página do 3º: ['Baré', 'GAS', 'Roraima']
+   pacote do 3º: ['Baré', 'GAS', 'Atlético Roraima']
+RS 2007: tabela linha 377 (10 de 18 clubes; último jogo 371) fase='Final standings:'
+   página do 3º: ['Veranópolis', 'Caxias', 'Ulbra', 'Esportivo', 'Internacional', 'Guarany/B', 'Novo Hamburgo', 'Brasil']
+   pacote do 3º: ['Veranópolis', 'Caxias', 'Canoas', 'Esportivo-RS', 'Internacional', 'Guarany de Bagé', 'Novo Hamburgo', 'Brasil de Pelotas', '15 de Novembro', 'São José-RS', 'Santa Cruz-RS', 'São Luiz', 'Guarani V. Aires', 'Grêmio São José', 'Glória', 'Gaúcho']
+RS 2008: tabela linha 370 (14 de 16 clubes; último jogo 365) fase='Final standings:'
+   página do 3º: ['Inter/SM', 'Caxias', 'Grêmio', 'Sapucaiense', 'São José', 'Ulbra', 'Esportivo', 'São Luiz', 'Veranópolis', 'Novo Hamburgo', 'Brasil', 'Santa Cruz']
+   pacote do 3º: ['Inter de Santa Maria', 'Caxias', 'Grêmio', 'Sapucaiense', 'São José-RS', 'Canoas', 'Esportivo-RS', 'São Luiz', 'Veranópolis', 'Novo Hamburgo', 'Brasil de Pelotas', 'Santa Cruz-RS', '15 de Novembro', 'Guarany de Bagé']
+SE 1976: tabela linha 264 (12 de 12 clubes; último jogo 257) fase='Final standings:'
+   página do 3º: ['Itabaiana', 'Vasco', 'Sergipe', 'Lagarto', 'Olímpico', 'Santa Cruz', 'América', 'Propriá', 'Estanciano', 'Maruinense']
+   pacote do 3º: ['Itabaiana', 'Vasco-SE', 'Sergipe', 'Lagarto EC', 'Pirambu', 'Santa Cruz-SE', 'América-SE', 'Propriá', 'Estanciano', 'Maruinense']
+SE 1980: tabela linha 429 (12 de 12 clubes; último jogo 411) fase='Final standings:'
+   página do 3º: ['Sergipe', 'Estanciano', 'Vasco', 'Cotinguiba', 'Propriá', 'Olímpico', 'Lagarto', 'América', 'Santa Cruz', 'Maruinense']
+   pacote do 3º: ['Sergipe', 'Estanciano', 'Vasco-SE', 'Cotinguiba', 'Propriá', 'Pirambu', 'Lagarto EC', 'América-SE', 'Santa Cruz-SE', 'Maruinense']
+SE 1981: tabela linha 354 (8 de 8 clubes; último jogo 340) fase='Final standings:'
+   página do 3º: ['Confiança', 'Cotinguiba', 'Vasco', 'Olímpico', 'Estanciano', 'Propriá']
+   pacote do 3º: ['Confiança', 'Cotinguiba', 'Vasco-SE', 'Pirambu', 'Estanciano', 'Propriá']
+SE 1982: tabela linha 459 (8 de 8 clubes; último jogo 439) fase='Final standings:'
+   página do 3º: ['Confiança', 'Vasco', 'Cotinguiba', 'Estanciano', 'Lagarto', 'Olímpico']
+   pacote do 3º: ['Confiança', 'Vasco-SE', 'Cotinguiba', 'Estanciano', 'Lagarto EC', 'Pirambu']
+SE 1992: tabela linha 375 (6 de 9 clubes; último jogo 364) fase='Final standings:  M  W  D  L  GF-GA Pts'
+   página do 3º: ['São Cristóvão', 'Itabaiana', 'Gararu', 'Amadense']
+   pacote do 3º: ['São Cristóvão (Carmópolis)', 'Itabaiana', 'Gararu', 'Amadense', 'Maruinense', 'União-SE', 'Estanciano']
+TOTAL {'ordem = página: True': 47, 'ordem = página: False': 1}

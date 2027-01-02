@@ -1,0 +1,38 @@
+BR30 (reconferência de 02/01/2027 do 596e7d9d7): 3º e rebaixados que mudam contra o site (f0a64d701 nas 22 recarregadas; 6121ddd97
+em am ba ma mg pa rs sc se; dfd9b513 em rn). Fonte: regressao.txt e tres.txt (56 terceiros, 9 edições com rebaixados), conferidos
+com par.py, ver.py, pag.py, cmp_ed.py.
+
+CAMPEÕES: nenhum muda. VICES: só SE 1999 Coritiba-SE -> Lagartense contra o 6121ddd97 (D-265, já autorizado).
+Nas nacionais (bra-sp-2, serie-c, serie-d, copa): nenhum 3º nem rebaixado muda.
+
+REBAIXADOS que mudam contra o site (9 edições, todas com id):
+- BA 2022 +Vitória da Conquista (RC5-445); MG 1987 Atlético-MG -> Atlético Três Corações (RC5-520); MG 1994 Atl. Três Corações ->
+  Atlético Três Corações (só o nome, BRAMG1-009); MS 2003 +Paranaibense (RC5-484); RJ 2018 +Bonsucesso +América-RJ (RC5-516, nota
+  na edição); RN 2026 +Potyguar Seridoense (já no f0a64d701; a página); RS 1997 Grêmio -> Grêmio Santanense (RC5-521); SC 2015
+  +Guarani-SC +Marcílio Dias (D-269, RC5-515); SC 2016 +Guarani-SC (RC5-281).
+
+TERCEIROS que mudam contra o site (56). Pela tabela da página (BR31 confere): AM 2006, BA 1948, BA 2006, CE 1994, GO 1959, MA 1985,
+MG 1952, 1956, 1985, 1987, 1988, PA 1981, PA 2008, RJ 2012, RJ 2022, RN 1943, 1966, 1970, 1972, SE 1974 (20).
+Pela ordem calculada (BR30, 36):
+ certos (id ou decisão, e batem com a página quando ela diz):
+  BA 2001 Vitória, CE 2014 Guarany, CE 2022 Ferroviário-CE, PA 2002 Remo, PB 2018 Treze, PE 2024 Retrô FC, RS 1936 FC Riograndense
+    (RC5-513, isento eliminado no mata-mata, D-295);
+  MT 2020 Luverdense, PE 2015 Sport, PE 2019 Afogados da Ingazeira, RS 1974 Atlético-RS, SE 2012 São Domingos-SE (disputa do 3º,
+    D-295; as 30 disputas das 27 ligas: nenhum vencedor atrás do perdedor, terceiro_lugar.txt);
+  SE 2014 Sergipe (isento da Primeira fase; Segunda fase 36 x 32, D-295);
+  BA 2000 Juazeiro (campanha 34 x 29; a tabela geral da página: 3.Juazeiro 31, 4.Camaçari 29), MG 1941 Cruzeiro (pontos corridos em
+    3 turnos; a página acumula 3.Cruzeiro 20, 4.América 12), PA 1998 Bragantino-PA (14 x 13, campanha com os triangulares de
+    turno), RN 2017 América-RN (22 x 21; Potiguar finalista do 2º turno, D-295), SC 2007 Hermann Aichinger, SC 2013 Figueirense,
+    SC 2016 Criciúma (turno + returno: a tabela acumulada da página dá o mesmo 3º), MA 2022 Moto Club (14 x 13, sem isento),
+    CE 1948 Ferroviário-CE (empate 18 x 18 na campanha, desempate pela última fase 7 x 5, como o RC5-480; a página: Grupo A
+    2.Ferroviário, 3.Fortaleza) (todos pela D-295: sem isento, a campanha toda);
+  MT 1979 Dom Bosco-MT (empate 20 x 20, Fase final 5 x 4); SC 2022 Concórdia (RC5-489); SE 1997 Sergipe (BR25); SE 1999
+    Coritiba-SE (D-265); SE 2006 Sergipe (RC5-505, a página).
+ ERRADOS (achados novos):
+  RS 2001 Pelotas (D-268 desfeita: Caxias 3º, Internacional 4º, como o site) -> BR30-N01;
+  CE 2024 Maracanã (Ferroviário-CE 15 x 13), RO 1997 Vila Nova (Vilhena 7 x 6), PB 1999 Sousa (Nacional-PB 50 x 49): isento
+    falso -> BR30-N02; AP 1976 Macapá (Amapá 6 x 5; dados incompletos) -> BR30-N02, a conferir;
+  SC 1995 Imbituba, rebaixado, 3º (os semifinalistas Figueirense 7º e Joaçaba 4º) -> BR30-N03 (alta);
+  SC 1951 Hercílio Luz (a página, "Final classification": 3rd Olímpico, 4th Hercílio Luz) -> BR30-N04;
+  PR 1981 Matsubara (desde o 8e11; a campanha e a tabela "Final" da página dão Athletico-PR 34 em 3º) -> BR30-N05;
+  PA 2016 São Raimundo-PA (estrutura de 2016 misturada; sem prova) -> BR30-N06.

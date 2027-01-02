@@ -1,0 +1,100 @@
+bra-al-1 GANHOU 2016 2016-01-27 Sporting FC x Coruripe (3-1) | saiu: {} | entrou: {('Sporting FC', 'Paulinho'): 1, ('Sporting FC', 'Nado'): 1, ('Sporting FC', 'Etinho'): 1, ('Coruripe', 'Igor'): 1}
+bra-am-1 GANHOU 2023 2023-04-23 Amazonas x Manauara EC (1-0) | saiu: {} | entrou: {('Amazonas', 'Luan Santos'): 1}
+bra-ba-1 TROCOU 2004 2004-04-18 Vitória x Bahia (1-0) | saiu: {('Vitória', 'Ariv�lton'): 1} | entrou: {('Vitória', 'Arivélton'): 1}
+bra-ba-1 PERDEU 2013 2013-03-31 Bahia de Feira x Bahia (2-2) | saiu: {('Bahia de Feira', 'Rômulo'): 2, ('Bahia', 'Obina'): 2} | entrou: {}
+bra-ce-1 PERDEU 2000 2000-04-23 Fortaleza x Guarany (0-2) | saiu: {('Guarany', '*'): 1, ('Guarany', 'resumed in Apr'): 1} | entrou: {}
+bra-es-1 GANHOU 2014 2014-01-17 Conilon x Desportiva-ES (1-0) | saiu: {} | entrou: {('Conilon', 'Adriano Gabiru'): 1}
+bra-go-1 TROCOU 2001 2001-01-21 Rioverdense x Goianésia (2-1) | saiu: {('Rioverdense', 'T�o'): 2} | entrou: {('Rioverdense', 'Téo'): 2}
+bra-go-1 TROCOU 2001 2001-01-28 Vila Nova-GO x Rioverdense (3-1) | saiu: {('Rioverdense', 'T�o'): 1} | entrou: {('Rioverdense', 'Téo'): 1}
+bra-go-1 TROCOU 2001 2001-02-18 Goiás x Goianésia (2-1) | saiu: {('Goianésia', 'N�bio'): 1} | entrou: {('Goianésia', 'Núbio'): 1}
+bra-go-1 TROCOU 2001 2001-02-18 União Inhumas x Rioverdense (1-2) | saiu: {('Rioverdense', 'T�o'): 1} | entrou: {('Rioverdense', 'Téo'): 1}
+bra-go-1 TROCOU 2001 2001-02-24 Goiânia x Santa Helena (2-2) | saiu: {('Santa Helena', 'N�lson Bertolazzi'): 2} | entrou: {('Santa Helena', 'Nélson Bertolazzi'): 2}
+bra-go-1 TROCOU 2001 2001-03-04 Goianésia x Atlético-GO (1-0) | saiu: {('Goianésia', 'N�bio'): 1} | entrou: {('Goianésia', 'Núbio'): 1}
+bra-go-1 TROCOU 2001 2001-03-04 União Inhumas x Caldas (3-0) | saiu: {('União Inhumas', 'Cl�sio'): 1} | entrou: {('União Inhumas', 'Clésio'): 1}
+bra-go-1 TROCOU 2001 2001-03-11 Rioverdense x Santa Helena (3-1) | saiu: {('Rioverdense', 'T�o'): 1} | entrou: {('Rioverdense', 'Téo'): 1}
+bra-go-1 TROCOU 2001 2001-03-18 Santa Helena x Novo Horizonte (2-0) | saiu: {('Santa Helena', 'Cac�'): 2} | entrou: {('Santa Helena', 'Cacá'): 2}
+bra-go-1 TROCOU 2001 2001-03-31 Grêmio Anápolis x Rioverdense (1-1) | saiu: {('Rioverdense', 'T�o'): 1} | entrou: {('Rioverdense', 'Téo'): 1}
+bra-go-1 TROCOU 2001 2001-04-01 Santa Helena x Real-GO (2-0) | saiu: {('Santa Helena', 'Cac�'): 1} | entrou: {('Santa Helena', 'Cacá'): 1}
+bra-go-1 TROCOU 2001 2001-04-14 Anápolis x Santa Helena (0-1) | saiu: {('Santa Helena', 'Cac�'): 1} | entrou: {('Santa Helena', 'Cacá'): 1}
+bra-go-1 TROCOU 2001 2001-04-22 Santa Helena x Vila Nova-GO (1-3) | saiu: {('Santa Helena', 'Cac�'): 1} | entrou: {('Santa Helena', 'Cacá'): 1}
+bra-mg-1 GANHOU 1928 1928-07-15 Guarany B. Horizonte x Palmeiras-MG (0-1) | saiu: {} | entrou: {('Palmeiras-MG', 'Cannabrava'): 1}
+bra-mg-1 GANHOU 1933 1933-08-13 América-MG x Cruzeiro (2-2) | saiu: {} | entrou: {('América-MG', 'Apocalipse'): 1, ('América-MG', 'Paulista'): 1, ('Cruzeiro', 'Ninão'): 2}
+bra-mg-1 GANHOU 1933 1933-08-13 Sport-MG x Tupi (2-4) | saiu: {} | entrou: {('Sport-MG', 'Cabinho'): 2, ('Tupi', 'Neri'): 2, ('Tupi', 'Lage'): 1, ('Tupi', 'Miro'): 1}
+bra-mg-1 GANHOU 1933 1933-10-15 Villa Nova-MG x Tupi (3-0) | saiu: {} | entrou: {('Villa Nova-MG', 'Alfredo Bernardino'): 2, ('Villa Nova-MG', 'Vareta'): 1}
+bra-mg-1 GANHOU 1933 1933-10-22 Retiro x Villa Nova-MG (1-0) | saiu: {} | entrou: {('Retiro', 'Pires'): 1}
+bra-mg-1 GANHOU 1934 1934-11-18 Villa Nova-MG x Atlético-MG (1-0) | saiu: {} | entrou: {('Villa Nova-MG', 'Perácio'): 1}
+bra-mg-1 GANHOU 1940 1940-06-30 América-MG x Cruzeiro (3-2) | saiu: {} | entrou: {('América-MG', 'Baiano'): 1, ('América-MG', 'Madureira'): 2, ('Cruzeiro', 'Niginho'): 1, ('Cruzeiro', 'Geninho'): 1}
+bra-mg-1 GANHOU 1942 1942-07-05 Cruzeiro x América-MG (1-1) | saiu: {} | entrou: {('Cruzeiro', 'Ismael'): 1, ('América-MG', 'Téo'): 1}
+bra-mg-1 GANHOU 1949 1949-07-17 Metalusina x Villa Nova-MG (1-1) | saiu: {} | entrou: {('Metalusina', 'Álvaro'): 1, ('Villa Nova-MG', 'Osório'): 1}
+bra-mg-1 GANHOU 1965 1966-01-25 Uberaba x Villa Nova-MG (2-1) | saiu: {} | entrou: {('Uberaba', 'Dodó'): 1, ('Uberaba', 'Carlos Alberto'): 1, ('Villa Nova-MG', 'Paulinho'): 1}
+bra-mg-1 GANHOU 1969 1969-02-02 Formiga x Sete de Setembro-MG (3-0) | saiu: {} | entrou: {('Formiga', 'Canhoto'): 2, ('Formiga', 'Jair'): 1}
+bra-mg-1 GANHOU 1969 1969-04-20 Villa do Carmo x Democrata-SL (2-2) | saiu: {} | entrou: {('Villa do Carmo', 'Clóvis'): 1, ('Villa do Carmo', 'Zé Antônio'): 1, ('Democrata-SL', 'Dico'): 1, ('Democrata-SL', 'Tiê'): 1}
+bra-mg-1 GANHOU 1969 1969-04-27 Democrata-GV x Uberaba (5-0) | saiu: {} | entrou: {('Democrata-GV', 'Marco Antônio'): 2, ('Democrata-GV', 'Antoninho'): 1, ('Democrata-GV', 'Crispim'): 1, ('Democrata-GV', 'Coutinho'): 1}
+bra-mg-1 GANHOU 1970 1970-09-20 Cruzeiro x Atlético-MG (1-1) | saiu: {} | entrou: {('Cruzeiro', 'Zé Carlos'): 1, ('Atlético-MG', 'Dario'): 1}
+bra-mg-1 GANHOU 1987 1987-05-07 Atlético-MG x Uberaba (1-1) | saiu: {} | entrou: {('Atlético-MG', 'Zenon'): 1, ('Uberaba', 'Zé Maria'): 1}
+bra-mg-1 PERDEU 1988 1988-04-13 Democrata-SL x Nacional Uberaba (2-0) | saiu: {('Democrata-SL', 'match suspended'): 1, ('Democrata-SL', 'postponed from Apr'): 1} | entrou: {}
+bra-mg-1 GANHOU 2002 2002-04-14 Caldense x Uberlândia (2-2) | saiu: {} | entrou: {('Caldense', 'Zezinho'): 1, ('Caldense', 'Gustavinho'): 1, ('Uberlândia', 'Demétrio'): 1, ('Uberlândia', 'Flávio Costa'): 1}
+bra-mg-1 GANHOU 2022 2022-01-26 Tombense x Pouso Alegre (1-1) | saiu: {} | entrou: {('Tombense', 'Ciel'): 1, ('Pouso Alegre', 'Bruno Moraes'): 1}
+bra-pi-1 PERDEU 2004 2004-06-06 4 de Julho x Oeiras AC (1-0) | saiu: {('4 de Julho', 'Esquerdinha'): 1} | entrou: {}
+bra-rj-1 GANHOU 1971 1971-06-27 Botafogo x Fluminense (0-1) | saiu: {} | entrou: {('Fluminense', 'Jun'): 1}
+bra-rj-1 TROCOU 2003 2003-01-26 Americano-RJ x Flamengo (1-4) | saiu: {('Americano-RJ', 'Al�'): 1} | entrou: {('Americano-RJ', 'Alê'): 1}
+bra-rj-1 TROCOU 2003 2003-02-09 Americano-RJ x Bangu (3-1) | saiu: {('Bangu', 'Ed�lson'): 1} | entrou: {('Bangu', 'Edílson'): 1}
+bra-rj-1 TROCOU 2003 2003-02-12 Friburguense x Cabofriense (1-1) | saiu: {('Cabofriense', 'Éverton Or�quio'): 1} | entrou: {('Cabofriense', 'Éverton Oréquio'): 1}
+bra-ro-1 GANHOU 2005 2005-06-04 Cruzeiro-RO x União Cacoalense (0-6) | saiu: {} | entrou: {('União Cacoalense', 'Thiago'): 1, ('União Cacoalense', 'Keid'): 2, ('União Cacoalense', 'Andrade'): 2, ('União Cacoalense', 'Saulo'): 1}
+bra-sc-1 GANHOU 2021 2021-04-28 Avaí x Próspera (2-1) | saiu: {} | entrou: {('Avaí', 'Edilson'): 1, ('Avaí', 'Matheus Lucas'): 1, ('Próspera', 'Lucas Sebastian'): 1}
+bra-se-1 GANHOU 2006 2006-04-09 Olímpico-SE x Amadense (2-1) | saiu: {} | entrou: {('Olímpico-SE', 'Cebi'): 1, ('Olímpico-SE', 'Bimba'): 1, ('Amadense', 'Adroaldo'): 1}
+bra-se-1 TROCOU 2011 2011-03-05 Socorrense-SE x Confiança (1-0) | saiu: {('Confiança', 'Joabio'): 1} | entrou: {('Socorrense-SE', 'Joabio'): 1}
+bra-serie-c TROCOU 2021 2021-05-29 Tombense x Paysandu (1-1) | saiu: {('Tombense', '[og] Israel'): 1} | entrou: {('Tombense', 'og] Israel'): 1}
+bra-serie-c PERDEU 2021 2021-06-05 Ituano x Novorizontino (1-4) | saiu: {('Ituano', 'Tiago Marques'): 1, ('Novorizontino', 'Douglas Baggio'): 1, ('Novorizontino', 'Guilherme Queiroz'): 2, ('Novorizontino', '[og] Leonardo'): 1} | entrou: {}
+bra-serie-c TROCOU 2021 2021-06-05 Mirassol x Ypiranga-RS (1-2) | saiu: {('Mirassol', '[og] Andre'): 1} | entrou: {('Mirassol', 'og] Andre'): 1}
+bra-serie-c PERDEU 2021 2021-06-12 Jacuipense x Paysandu (0-2) | saiu: {('Paysandu', 'Marlon'): 1, ('Paysandu', '[og] Gedeilson'): 1} | entrou: {}
+bra-serie-c TROCOU 2021 2021-06-26 Mirassol x Ituano (1-2) | saiu: {('Mirassol', '[og] Kaio'): 1} | entrou: {('Mirassol', 'og] Kaio'): 1}
+bra-serie-c TROCOU 2021 2021-07-11 Paysandu x Ferroviário-CE (0-2) | saiu: {('Ferroviário-CE', '[og] Denilson'): 1} | entrou: {('Ferroviário-CE', 'og] Denilson'): 1}
+bra-serie-c TROCOU 2021 2021-07-12 Botafogo-SP x Criciúma (3-1) | saiu: {('Botafogo-SP', '[og] Marcel'): 1} | entrou: {('Botafogo-SP', 'og] Marcel'): 1}
+bra-serie-c PERDEU 2021 2021-07-24 Floresta-CE x Ferroviário-CE (1-1) | saiu: {('Floresta-CE', 'Alison'): 1, ('Ferroviário-CE', '[og] Joedson'): 1} | entrou: {}
+bra-serie-c PERDEU 2021 2021-08-01 São José-RS x Botafogo-SP (4-2) | saiu: {('São José-RS', 'Claudio'): 2, ('São José-RS', 'Crystopher'): 1, ('São José-RS', '[og] Yan'): 1, ('Botafogo-SP', 'Neto'): 1, ('Botafogo-SP', '[og] Jadson'): 1} | entrou: {}
+bra-serie-c TROCOU 2021 2021-08-07 Tombense x Jacuipense (3-0) | saiu: {('Tombense', '[og] Tiago'): 1} | entrou: {('Tombense', 'og] Tiago'): 1}
+bra-serie-c PERDEU 2021 2021-08-14 Ituano x São José-RS (2-2) | saiu: {('Ituano', 'Fernando'): 1, ('Ituano', 'Leonardo'): 1, ('São José-RS', '[og] Mateus Silva'): 1, ('São José-RS', 'Jadson'): 1} | entrou: {}
+bra-serie-c PERDEU 2021 2021-08-15 Oeste x Novorizontino (1-2) | saiu: {('Oeste', 'Léo Artur'): 1, ('Novorizontino', '[og] VITÃO'): 1, ('Novorizontino', 'Cleo Silva'): 1} | entrou: {}
+bra-serie-c TROCOU 2021 2021-08-22 Criciúma x Oeste (3-1) | saiu: {('Criciúma', '[og] Douglas'): 1} | entrou: {('Criciúma', 'og] Douglas'): 1}
+bra-serie-c PERDEU 2021 2021-08-28 Tombense x Manaus FC (2-1) | saiu: {('Tombense', 'Everton'): 1, ('Tombense', '[og] GILSON'): 1, ('Manaus FC', 'Rafhael Lucas'): 1} | entrou: {}
+bra-serie-c PERDEU 2021 2021-09-18 Altos x Paysandu (2-3) | saiu: {('Altos', 'Manoel Cristiano'): 1, ('Altos', '[og] Leandro Silva'): 1, ('Paysandu', 'Robinho'): 1, ('Paysandu', 'Perema'): 1, ('Paysandu', 'Leandro Silva'): 1} | entrou: {}
+bra-serie-c TROCOU 2021 2021-09-19 Manaus FC x Ferroviário-CE (1-1) | saiu: {('Manaus FC', '[og] Richardson'): 1} | entrou: {('Manaus FC', 'og] Richardson'): 1}
+bra-serie-c TROCOU 2022 2022-04-23 Atlético Cearense x Ferroviário-CE (0-1) | saiu: {('Ferroviário-CE', '[og] WALDSON'): 1} | entrou: {('Ferroviário-CE', 'og] WALDSON'): 1}
+bra-serie-c TROCOU 2022 2022-05-15 Volta Redonda x Brasil de Pelotas (3-1) | saiu: {('Volta Redonda', '[og] Romulo'): 1} | entrou: {('Volta Redonda', 'og] Romulo'): 1}
+bra-serie-c PERDEU 2022 2022-05-23 Ypiranga-RS x Remo (2-1) | saiu: {('Ypiranga-RS', 'Hugo Almeida'): 1, ('Ypiranga-RS', '[og] Kevem'): 1, ('Remo', 'Netto'): 1} | entrou: {}
+bra-serie-c PERDEU 2022 2022-07-02 Manaus FC x Ferroviário-CE (4-2) | saiu: {('Manaus FC', 'Alvinho'): 2, ('Manaus FC', 'Renan Pereira Muniz Oliveira'): 2, ('Ferroviário-CE', '[og] Weriton'): 1, ('Ferroviário-CE', 'Mateus Anderson'): 1} | entrou: {}
+bra-serie-c PERDEU 2022 2022-07-31 Floresta-CE x Brasil de Pelotas (2-1) | saiu: {('Floresta-CE', 'Joedson'): 1, ('Floresta-CE', '[og] Gabi'): 1, ('Brasil de Pelotas', 'Gabi'): 1} | entrou: {}
+bra-serie-c TROCOU 2022 2022-08-13 Manaus FC x Mirassol (2-1) | saiu: {('Manaus FC', '[og] Luiz Gustavo'): 1} | entrou: {('Manaus FC', 'og] Luiz Gustavo'): 1}
+bra-serie-c PERDEU 2022 2022-08-13 Vitória x Brasil de Pelotas (3-1) | saiu: {('Vitória', 'Marco Antonio da Silva Carvalho'): 2, ('Vitória', 'Rafinha'): 1, ('Brasil de Pelotas', '[og] Alemão Teixeira'): 1} | entrou: {}
+bra-serie-c PERDEU 2022 2022-08-21 Botafogo-SP x Volta Redonda (3-1) | saiu: {('Botafogo-SP', 'Gustavo Xuxa'): 1, ('Botafogo-SP', 'Bruno Michel'): 1, ('Botafogo-SP', 'Ericson'): 1, ('Volta Redonda', '[og] Diego'): 1} | entrou: {}
+bra-serie-c TROCOU 2022 2022-08-28 Figueirense x Vitória (5-1) | saiu: {('Figueirense', '[og] Alemão Teixeira'): 1} | entrou: {('Figueirense', 'og] Alemão Teixeira'): 1}
+bra-serie-c PERDEU 2022 2022-09-11 Mirassol x Volta Redonda (3-3) | saiu: {('Mirassol', 'Mingotti'): 1, ('Mirassol', 'Negueba'): 1, ('Mirassol', 'Para'): 1, ('Volta Redonda', 'Leanderson'): 2, ('Volta Redonda', '[og] Osman Junior'): 1} | entrou: {}
+bra-sp-1 PERDEU 2014 2014-01-29 Paulista x Ituano (2-3) | saiu: {('Paulista', 'David'): 2, ('Ituano', 'Anderson Sales'): 1, ('Ituano', 'Rafael Silva'): 1, ('Ituano', 'Gian'): 1} | entrou: {}
+bra-sp-1 PERDEU 2014 2014-02-09 Mogi Mirim x Corinthians (1-1) | saiu: {('Mogi Mirim', 'Mirita'): 1, ('Corinthians', 'Mirita'): 1} | entrou: {}
+bra-sp-1 PERDEU 2018 2018-02-03 Red Bull Bragantino II x Bragantino (1-1) | saiu: {('Red Bull Bragantino II', 'Claudinho'): 1, ('Bragantino', 'Matheus'): 1} | entrou: {}
+bra-sp-1 PERDEU 2018 2018-02-24 Corinthians x Palmeiras (2-0) | saiu: {('Corinthians', 'Rodriguinho'): 1, ('Corinthians', 'Clayson'): 1} | entrou: {}
+bra-sp-1 PERDEU 2025 2025-01-16 Santos x Mirassol (2-1) | saiu: {('Santos', 'Guilherme'): 2, ('Mirassol', 'Iuri Castilho'): 1} | entrou: {}
+bra-sp-2 PERDEU 2014 2014-03-16 Guaratinguetá x Batatais (4-0) | saiu: {('Guaratinguetá', 'Dewide'): 2, ('Guaratinguetá', 'Bruno'): 1, ('Guaratinguetá', 'De Lazzari'): 1} | entrou: {}
+TOTAL ('bra-al-1', 'GANHOU') 1
+TOTAL ('bra-am-1', 'GANHOU') 1
+TOTAL ('bra-ba-1', 'PERDEU') 1
+TOTAL ('bra-ba-1', 'TROCOU') 1
+TOTAL ('bra-ce-1', 'PERDEU') 1
+TOTAL ('bra-es-1', 'GANHOU') 1
+TOTAL ('bra-go-1', 'TROCOU') 13
+TOTAL ('bra-mg-1', 'GANHOU') 17
+TOTAL ('bra-mg-1', 'PERDEU') 1
+TOTAL ('bra-pi-1', 'PERDEU') 1
+TOTAL ('bra-rj-1', 'GANHOU') 1
+TOTAL ('bra-rj-1', 'TROCOU') 3
+TOTAL ('bra-ro-1', 'GANHOU') 1
+TOTAL ('bra-ro-1', 'jogo novo') 2
+TOTAL ('bra-sc-1', 'GANHOU') 1
+TOTAL ('bra-se-1', 'GANHOU') 1
+TOTAL ('bra-se-1', 'TROCOU') 1
+TOTAL ('bra-se-1', 'jogo novo') 112
+TOTAL ('bra-serie-c', 'PERDEU') 14
+TOTAL ('bra-serie-c', 'TROCOU') 12
+TOTAL ('bra-sp-1', 'PERDEU') 5
+TOTAL ('bra-sp-2', 'PERDEU') 1

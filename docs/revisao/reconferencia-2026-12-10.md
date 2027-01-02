@@ -808,3 +808,29 @@ Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-br
 
 `achados.csv` em 30/12 (17): 3821 achados: 458 abertos (49 altos, 157 médios, 252 baixos), 2835 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
 Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, coleta-sulamerica 35, coleta-africa 20, coleta-concacaf 6, inventario 2.
+
+## 48. Retomada (02/01/2027): inventário 664c4ccd9 e recados de retomada
+
+- INVR-012 corrigido (664c4ccd9: a D-279 na seção 1.4 do plano de coleta; recados por agente em docs/inventario/, com os números
+  que batem com o ordem). Nenhum dado do inventário mudou. **O inventário fica com 1 aberto (INVU1-014).** A África pergunta ao
+  Guilherme se a Ligi Kuu ya Zanzibar entra no 1º lote ou no fim da fase 1.
+- O limite de uso parou o trabalho em 30/12: a reconferência do Brasil 596e7d9d7 (BR29 a BR31) foi retomada em 02/01. Recados
+  de retomada aos agentes 1, inventário, Brasil, América do Sul (pede o recado de volta do 76d1f5d49 e do 29166d9b6), Oceania e
+  Ásia (pede o recado de volta do 20a34d25a).
+
+`achados.csv` em 02/01: 3821 achados: 457 abertos (49 altos, 156 médios, 252 baixos), 2836 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, coleta-sulamerica 35, coleta-africa 20, coleta-concacaf 6, inventario 1.
+
+## 49. Brasil: reconferência do 2º parecer de 30/12 (b77996571, 26f48fa12, 596e7d9d7), 02/01/2027
+
+- **BR29 (jogos), BR30 (ordem), BR31 (tabela da página)** (interrompidos pelo limite de uso em 30/12 e retomados em 02/01): dos
+  22 ids, 17 corrigidos, 5 abertos (RC5-509, 517, 482, 483, 490). Nenhum campeão nem vice mudou; nenhum jogo certo sumiu. Mas os
+  códigos novos estragaram outras edições: RC5-570 a 588 (5 altos: 79 gols sumidos pelo leitor de autores, RC5-570; SC 1995 com
+  rebaixado em 3º, RC5-580; tabela de fase aceita como classificação, RC5-585; BA 2006 soma de pontos, RC5-587; e o 517).
+- **Decisões:** D-306 (ES 1977: a campanha dentro de cada bloco) e D-307 (os 12 "cancelled"/"annulled" caso a caso).
+- **Nenhuma liga do Brasil é recarregada pelo 596e7d9d7** (o próximo conserto mexe de novo no código comum). Lista de partida_id
+  contra o site de hoje: revisao/RC6/BR29/ids_lista.csv. Roteiro: `revisao/RC6/brutos/brief-br-30-12-c.md`. Recado: 02/01 à
+  coleta Brasil.
+
+`achados.csv` em 02/01 (2): 3840 achados: 459 abertos (49 altos, 157 médios, 253 baixos), 2853 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 70, coleta-sulamerica 35, coleta-africa 20, coleta-concacaf 6, inventario 1.
