@@ -1478,3 +1478,47 @@ bra-copa-do-brasil. Todas "-> OK".
 - **Fora:** todo o Brasil (RC5-517 a 519), chn-1, ncl-2 e a Europa nova.
 - **Teste:** testar_telas com 477 telas, 0 erro (todas as abas das 3, a nzl-1 2021 e duas telas de cada uma das outras
   208).
+
+## Agente 1 (02/01/2027): América do Sul pelo 29166d9b6 e 5 novas da Ásia (14º recado da revisão)
+
+**1. América do Sul, pelo 29166d9b6** (o mesmo commit do main nos 14 pacotes): arg-1, arg-2, arg-3, bol-2, chi-1,
+chi-2, chi-3, chi-copa, per-1, per-3, uru-3, ven-2, ven-3 e ven-copa. Todas "-> OK".
+- **RC5-564:** saíram como órfãos exatamente os cadastros 12401, 8670, 8691 e 8686 (ven-3: 1; ven-copa: 3). Os jogos
+  foram todos para o que fica:
+  - Cenfemaca FC 8674: 1 + 38 = 39;
+  - Atlético Córdoba (Venezuela) 12383: 46 + 2 = 48;
+  - Pacairigua SC 12468: 17 + 4 = 21;
+  - Marineros de Margarita 12460: 44 + 1 = 45.
+  Na ven-3 (2005/06 e 2007/08) e na ven-copa (2008, 2009 e 2017) muda só o nome desses clubes; as posições ficam
+  iguais.
+- **3º que mudaram no ar** (os 5 da lista): arg-1 1919 Amateurs Atlanta, arg-2 1932 Sportivo Acassuso, arg-2 1959
+  Unión, per-1 1931 Alianza Frigorífico e per-1 1933 Ciclista Lima. Nenhum campeão, vice ou rebaixado mudou.
+- **Posições abaixo do pódio:** arg-1 1919 Amateurs; arg-2 1931, 1932, 1933, 1940, 1949, 1959 e 1971; bol-2 2024 e
+  2026; per-1 1931 e 1933; per-3 2015 a 2018, 2025 e 2026.
+- **Placares** (conferidos no banco, contra a cópia de antes da carga):
+  - arg-2 1932, 25 de Mayo × Sportsman: W.O. → "n/p";
+  - chi-2 2009, San Luis de Quillota × Deportes Copiapó: W.O. → "awd" 0-3;
+  - ven-2 2007/08, Minervén × América FC: 3-0 "awd" → "n/p";
+  - ven-copa 2014, Lotería del Táchira × Ureña SC: "awd" → "wo_v".
+- **Edições com jogos mudados:** arg-1 13, arg-2 8, per-3 7, arg-3, bol-2 e per-1 2 cada, e chi-2, chi-3, uru-3, ven-2
+  e ven-copa 1 cada.
+- chi-1 e chi-copa saíram iguais no painel.
+
+**2. Ásia, novas na LIBERADAS, cada uma pelo commit do pacote** (o mesmo do main):
+- sgp-1 eb0ca76e4, oma-1 43947e98e, jor-1 36334c853, bhr-1 0faf1f256 e tkm-1 4019502ac.
+- Nível 1, com país e bandeira: sg, om, bh e tm do flagcdn, no acervo; jo já estava.
+- "De onde veio/para onde foi": cada uma é a única liga do país no site.
+- **216 competições no site** (211 + 5).
+- **Cadastros novos, contados pelo banco: 180** (ids 12513 a 12692): OMA 40, JOR 40, TKM 33, SGP 32, BHR 25, e 10
+  estrangeiros da liga de Singapura (CHN 4, AUS 2, JPN 1, MAS 1, KOR 1, FRA 1).
+  - Nenhum repete um cadastro que já existia: comparado pelo nome, no país e entre os novos.
+  - Os estrangeiros são times-satélite ou convidados, como o Albirex Niigata (S) e o Harimau Muda B, diferentes do
+    Albirex Niigata e do Harimau Muda A.
+  - Casaram com cadastros que já existiam o Harimau Muda A e o DPMM, da mas-1. As outras 4 não têm clube em comum com
+    as competições do banco.
+- Clubes com escudo: sgp-1 16/45, oma-1 28/40, jor-1 20/40, bhr-1 18/24 e tkm-1 14/33.
+
+**Fora:** todo o Brasil, chn-1, ncl-2, a Europa nova e as 26 novas da Ásia (idn, kuw, irq, vie, cam e as do lote 2).
+
+**Teste:** testar_telas com 738 telas, 0 erro (todas as abas das 13 que mudaram e das 5 novas, e duas telas de cada uma
+das outras 198).

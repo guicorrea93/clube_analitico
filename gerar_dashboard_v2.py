@@ -102,7 +102,8 @@ BANDEIRA = {"BRA": "br", "ARG": "ar", "URU": "uy", "CHI": "cl", "COL": "co", "PA
             "AIA": "ai", "ARU": "aw", "ATG": "ag", "BAH": "bs", "BER": "bm", "BLZ": "bz", "BOE": "bq", "BRB": "bb", "CAY": "ky", "DMA": "dm",
             "GLP": "gp", "GRN": "gd", "GUF": "gf", "LCA": "lc", "MSR": "ms", "MTQ": "mq", "SKN": "kn", "SXM": "sx", "TCA": "tc", "VGB": "vg",
             "VIN": "vc", "VIR": "vi", "MTN": "mr", "CGO": "cg", "ZAM": "zm", "GUI": "gn", "BOT": "bw", "DOM": "do", "GUY": "gy", "PUR": "pr",
-            "NCA": "ni", "LBY": "ly", "TGA": "to", "ASA": "as", "TUV": "tv", "KIR": "ki", "THA": "th", "MAS": "my", "CHN": "cn"}
+            "NCA": "ni", "LBY": "ly", "TGA": "to", "ASA": "as", "TUV": "tv", "KIR": "ki", "THA": "th", "MAS": "my", "CHN": "cn",
+            "SGP": "sg", "OMA": "om", "JOR": "jo", "BHR": "bh", "TKM": "tm"}
 CONTINENTE = {"CONMEBOL": "América do Sul", "UEFA": "Europa", "CONCACAF": "América do Norte e Central", "CAF": "África",
               "AFC": "Ásia", "OFC": "Oceania"}
 GRUPO = {"liga": "Ligas", "copa": "Copas", "estadual": "Estaduais"}
@@ -153,7 +154,8 @@ LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "ar
              "arg-copa-liga", "arg-copa-superliga", "arg-copa-campeonato", "arg-supercopa", "arg-supercopa-internacional",
              "arg-trofeo-campeones",
              "ven-2", "uru-3",   # América do Sul (revisão de 30/12, 3º recado, pelo 95cd0159e)
-             "ven-3"}   # (revisão de 30/12, 10º recado, pelo d7c683376)
+             "ven-3",   # (revisão de 30/12, 10º recado, pelo d7c683376)
+             "sgp-1", "oma-1", "jor-1", "bhr-1", "tkm-1"}   # Ásia (revisão de 02/01/2027, 14º recado)
 
 
 def competicoes_dos_pacotes() -> None:
