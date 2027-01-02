@@ -1591,3 +1591,44 @@ Nenhuma recarga; só o gerador, o baixar_escudos e os dados que eles mudam.
   per-1 mudaram no 04a6f8bf9 pelo escudo e pela cor do "Sur"; esse caso é o primeiro item acima.
 - **Teste:** testar_telas com 595 telas, 0 erro (todas as abas das 9 com nota ou escudo mudados e duas telas de cada
   uma das outras 212).
+
+## Agente 1 (02/01/2027): América do Sul pelo bcba5894 e 20 novas da Ásia (17º e 18º recados da revisão)
+
+Cada pacote no commit pedido, o mesmo do main. Todas "-> OK".
+
+**1. América do Sul, recarregadas pelo bcba5894:** arg-2, bol-2, chi-1, chi-2, per-1, per-3 e uru-1.
+- Nenhum campeão, vice, 3º ou rebaixado mudou.
+- Mudou no ar:
+  - posições: arg-2 1941, 1955, 1960 e 1962; chi-1 1964; chi-2 1960 e 1967; uru-1 1965;
+  - números da classificação (J, V, E, D, gols, ajuste), sem mudar a ordem: per-1 1931, 1933 e 1934; bol-2 2023;
+  - jogos: arg-2 4 edições, chi-1 4 (as datas novas de 1967, 1969 e 1970), chi-2 2, per-3 2 e uru-1 1;
+  - per-3 2025 e 2026: a ordem das fases.
+
+**2. Ásia, SUBIRAM (20):** hkg-1 bcec07cb, lib-1 90bd6377, ind-1 c542cfbd, tjk-1 c044c2dc, phi-1 2a055650, tpe-1
+b62d87ac, syr-1 178c5f25, mya-1 c7316093, prk-1 33bc7e5a, ple-1 82833e40, bru-1 a175f61b, lao-1 f33b456d, mac-1
+57000bc0, afg-1 a93e93f2, nep-1 66b2d781, tls-1 ada501ca, yem-1 30aa9a8a, pak-1 b26ceb0e, gum-1 b2778463 e nmi-1
+0b347abd.
+- **241 competições no site** (221 + 20).
+- Nível 1. Cada uma é a única liga do seu país no site.
+- Bandeiras: 18 novas do flagcdn (hk, lb, in, tj, ph, sy, mm, ps, bn, la, mo, af, np, tl, ye, pk, gu, mp); kp já
+  estava. **Taipé Chinesa fica sem bandeira**: no futebol ela usa a bandeira olímpica, e o flagcdn só tem a nacional.
+- **Cadastros novos, contados pelo banco: 932** (ids 13038 a 13969): HKG 114, PAK 67, GUM 59, TJK 57, IND 56, LAO 56,
+  YEM 51, AFG 48, MYA 45, MAC 44, LBN 43, BRU 42, TPE 37, SYR 36, NMI 35, PLE 34, NEP 34, PRK 23, PHI 21 e TLS 16, mais
+  8 da China e 6 de Bangladesh.
+  - Nenhum tem o nome de um cadastro que já existia (nome normalizado, em todos os países).
+  - Brunei já tinha o DPMM (8796), que a bru-1 reaproveitou. O DPMM II é o time B, outro clube. O Brunei FA (8795) só
+    joga a mas-1.
+  - Os 8 chineses são times da liga de Hong Kong (Lanwa, R&F (Hong Kong), Sunray Cave, Xiangxue...), diferentes dos da
+    chn-1: o R&F (Hong Kong) não é o Guangzhou City.
+  - Os 6 de Bangladesh são da pak-1 na época do Paquistão Oriental (East Pakistan, Dacca Division...). A ban-1 não está
+    no banco. **Quando ela entrar, conferir se casam.**
+- Clubes com escudo: phi-1 20/21, tls-1 16/16, mac-1 31/44, hkg-1 28/122, ind-1 28/56, pak-1 17/73; nmi-1 e prk-1
+  nenhum.
+- **Jogos "awd" sem placar:** 9 (ind-1 1, tjk-1 3, mac-1 3, pak-1 1, gum-1 1). O painel mostra "W.O." sem destacar
+  vencedor, com a dica "derrota dada aos dois...". Não quebra nada, mas "W.O." não é o termo exato. Quando a coleta
+  trocar por vit_m ou vit_v, o painel mostra o vencedor.
+
+**Fora:** kgz-1, ban-1, mng-1, bhu-1, mdv-1, sri-1, idn-1, todo o Brasil, ncl-2 e a Europa nova.
+
+**Teste:** testar_telas com 941 telas, 0 erro (todas as abas das 7 recarregadas e das 20 novas, e duas telas de cada uma
+das outras 214).

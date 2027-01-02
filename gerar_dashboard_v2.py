@@ -103,7 +103,11 @@ BANDEIRA = {"BRA": "br", "ARG": "ar", "URU": "uy", "CHI": "cl", "COL": "co", "PA
             "GLP": "gp", "GRN": "gd", "GUF": "gf", "LCA": "lc", "MSR": "ms", "MTQ": "mq", "SKN": "kn", "SXM": "sx", "TCA": "tc", "VGB": "vg",
             "VIN": "vc", "VIR": "vi", "MTN": "mr", "CGO": "cg", "ZAM": "zm", "GUI": "gn", "BOT": "bw", "DOM": "do", "GUY": "gy", "PUR": "pr",
             "NCA": "ni", "LBY": "ly", "TGA": "to", "ASA": "as", "TUV": "tv", "KIR": "ki", "THA": "th", "MAS": "my", "CHN": "cn",
-            "SGP": "sg", "OMA": "om", "JOR": "jo", "BHR": "bh", "TKM": "tm", "VIE": "vn", "CAM": "kh", "IRQ": "iq", "KUW": "kw"}
+            "SGP": "sg", "OMA": "om", "JOR": "jo", "BHR": "bh", "TKM": "tm", "VIE": "vn", "CAM": "kh", "IRQ": "iq", "KUW": "kw",
+            # Taipé Chinesa fica sem: no futebol é a bandeira olímpica, e o flagcdn só tem a nacional
+            "HKG": "hk", "LBN": "lb", "IND": "in", "TJK": "tj", "PHI": "ph", "SYR": "sy", "MYA": "mm", "PRK": "kp", "PLE": "ps",
+            "BRU": "bn", "LAO": "la", "MAC": "mo", "AFG": "af", "NEP": "np", "TLS": "tl", "YEM": "ye", "PAK": "pk", "GUM": "gu",
+            "NMI": "mp"}
 CONTINENTE = {"CONMEBOL": "América do Sul", "UEFA": "Europa", "CONCACAF": "América do Norte e Central", "CAF": "África",
               "AFC": "Ásia", "OFC": "Oceania"}
 GRUPO = {"liga": "Ligas", "copa": "Copas", "estadual": "Estaduais"}
@@ -172,7 +176,9 @@ LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "ar
              "ven-2", "uru-3",   # América do Sul (revisão de 30/12, 3º recado, pelo 95cd0159e)
              "ven-3",   # (revisão de 30/12, 10º recado, pelo d7c683376)
              "sgp-1", "oma-1", "jor-1", "bhr-1", "tkm-1",   # Ásia (revisão de 02/01/2027, 14º recado)
-             "irq-1", "vie-1", "kuw-1", "cam-1", "chn-1"}   # Ásia (revisão de 02/01/2027, 15º recado)
+             "irq-1", "vie-1", "kuw-1", "cam-1", "chn-1",   # Ásia (revisão de 02/01/2027, 15º recado)
+             "hkg-1", "lib-1", "ind-1", "tjk-1", "phi-1", "tpe-1", "syr-1", "mya-1", "prk-1", "ple-1", "bru-1", "lao-1",
+             "mac-1", "afg-1", "nep-1", "tls-1", "yem-1", "pak-1", "gum-1", "nmi-1"}   # Ásia (17º/18º recados de 02/01/2027)
 
 
 def competicoes_dos_pacotes() -> None:
