@@ -511,4 +511,5 @@ esses gols têm a fonte de onde vieram ("Wikipédia ko (NNNN년 K리그의 경�
 - Formato: pontos corridos (12 clubes) e depois divisão em grupo do título e grupo de baixo, com os pontos acumulados.
 - ogol: 228 placares iguais.
 - 78 cartão(ões) de técnico ou comissão (sem número de camisa) fora do pacote.
+- Rebaixados: Gimcheon Sangmu.
 - Artilheiro (Wikipédia): Yago Cariello (Ulsan Hyundai), 17.

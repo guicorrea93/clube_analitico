@@ -45,7 +45,8 @@ from campeoes_wiki import artilheiros, podio  # noqa: E402
 from clubes_kor import CLUBES, clube  # noqa: E402
 from competicoes import eh_primeira  # noqa: E402
 from edicoes import ANOS, FASES, nome_oficial, pontos  # noqa: E402
-from explicacoes import AWD, DATA_CORRIGIDA, FONTE_GOL, GOL_FALTANDO, OBS_CLASSIFICACAO, SORTEIO, TABELA_RSSSF, WO  # noqa: E402
+from explicacoes import (AWD, DATA_CORRIGIDA, FONTE_GOL, GOL_FALTANDO, OBS_CLASSIFICACAO, REBAIXADO_ULTIMA, SORTEIO,  # noqa: E402
+                         TABELA_RSSSF, WO)
 from nomes_kor import NOME_POR_CODIGO, _palavra, nome as nome_jog, romanizar  # noqa: E402
 from nomes_wiki_ko import nome_wiki_ko  # noqa: E402
 
@@ -692,6 +693,9 @@ def main() -> None:
         for c in r["clf"]:
             if a >= 2012 and prox and c["clube"] not in prox:
                 c["situacao"] = "rebaixado"
+            if (a, c["clube"]) in REBAIXADO_ULTIMA and not prox:   # 2026: sem a edição seguinte (o "não está" não serve)
+                c["situacao"] = "rebaixado"
+                c["observacao"] = "; ".join(filter(None, [c["observacao"], REBAIXADO_ULTIMA[(a, c["clube"])]]))
             if (a, c["clube"]) in OBS_CLASSIFICACAO:
                 c["observacao"] = "; ".join(filter(None, [c["observacao"], OBS_CLASSIFICACAO[(a, c["clube"])]]))
     wiki = podio()

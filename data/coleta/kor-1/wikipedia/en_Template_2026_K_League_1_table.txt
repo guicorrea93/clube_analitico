@@ -1,0 +1,66 @@
+<noinclude>{{Main|2026 K League 1}}
+'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>
+{{#invoke:Sports table|main|style=WDL
+|teamwidth=210 |match_col_width=35
+|source=[https://www.soccerway.com/south-korea/k-league-1/standings/vTuPHTw1/standings/overall/ Soccerway] [https://www.kleague.com/record/team.do K League]
+
+<!--Update team positions here-->
+|team_order=SEO, DHC, USH, GWN, JHM, ICU, JSK, AYG, PHS, GCS, BCN, GJU 
+
+|split6=yes  |note_header_res=Teams played each other three times (33 matches), before the league was split into two groups, the top six and the bottom six.
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter).-->
+
+|update=complete
+
+<!--UPDATE DATE AFTER UPDATING LEAGUE TABLE-->
+|win_AYG=13|draw_AYG=14|loss_AYG=11|gf_AYG=45|ga_AYG=51|status_AYG=<!-- FC Anyang -->
+|win_BCN=7 |draw_BCN=12|loss_BCN=19|gf_BCN=38|ga_BCN=60|status_BCN=<!-- Bucheon FC 1995 -->
+|win_DHC=16|draw_DHC=11|loss_DHC=11|gf_DHC=62|ga_DHC=47|status_DHC=<!-- Daejeon Hana Citizen -->
+|win_GWN=13|draw_GWN=16|loss_GWN=9 |gf_GWN=50|ga_GWN=39|status_GWN=<!-- Gangwon FC -->
+|win_GCS=8 |draw_GCS=20|loss_GCS=10|gf_GCS=41|ga_GCS=45|status_GCS=R<!-- Gimcheon Sangmu -->
+|win_GJU=5 |draw_GJU=14|loss_GJU=19|gf_GJU=40|ga_GJU=76|status_GJU=O<!-- Gwangju FC -->
+|win_ICU=14|draw_ICU=10|loss_ICU=14|gf_ICU=48|ga_ICU=44|status_ICU=<!-- Incheon United -->
+|win_JSK=14|draw_JSK=12|loss_JSK=12|gf_JSK=45|ga_JSK=40|status_JSK=<!-- Jeju SK -->
+|win_JHM=14|draw_JHM=13|loss_JHM=11|gf_JHM=49|ga_JHM=39|status_JHM=<!-- Jeonbuk Hyundai Motors -->
+|win_PHS=11|draw_PHS=12|loss_PHS=15|gf_PHS=37|ga_PHS=51|status_PHS=<!-- Pohang Steelers -->
+|win_SEO=22|draw_SEO=8 |loss_SEO=8 |gf_SEO=68|ga_SEO=34|status_SEO=C<!-- FC Seoul -->
+|win_USH=17|draw_USH=6 |loss_USH=15|gf_USH=59|ga_USH=56|status_USH=<!-- Ulsan HD -->
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLELS |result2=CLELS |result3=CLEPO |result4=CL2CW |result10=REL |result12=RPO 
+
+<!--Team definitions (wikilinks in table)-->
+|name_AYG=[[FC Anyang]]
+|name_BCN=[[Bucheon FC 1995]]
+|name_DHC=[[Daejeon Hana Citizen]]
+|name_GWN=[[Gangwon FC]]
+|name_GCS=[[Gimcheon Sangmu FC|Gimcheon Sangmu]]
+|note_GCS=Military-owned team Gimcheon Sangmu cannot qualify for AFC competitions. They were relegated to the K League 2 regardless of the league table.
+|name_GJU=[[Gwangju FC]]
+|name_ICU=[[Incheon United FC|Incheon United]]
+|name_JSK=[[Jeju SK FC|Jeju SK]]
+|name_JHM=[[Jeonbuk Hyundai Motors]] 
+|name_PHS=[[Pohang Steelers]]
+|name_SEO=[[FC Seoul]]
+|name_USH=[[Ulsan HD FC|Ulsan HD]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Goals scored; 3) Goal difference; 4) Wins; 5) Head-to-head points
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLELS=green1 |text_CLELS=Qualification for {{nowrap|[[2027–28 AFC Champions League Elite#League stage|Champions League Elite league stage]]}}
+|col_CLEPO=green2 |text_CLEPO=Qualification for {{nowrap|[[2027–28 AFC Champions League Elite#Preliminary stage|Champions League Elite preliminary stage]]}}
+|col_CL2CW=blue1  |text_CL2CW=Qualification for {{nowrap|[[2027–28 AFC Champions League Two#Group stage|Champions League Two group stage]]}}
+|note_res_CLEPO= Can qualify for league stage according to [[2026-27 Korea Cup|Korea Cup]] results.
+|note_res_CL2CW= Can qualify for Champions League Elite according to [[2026-27 Korea Cup|Korea Cup]] results.
+|col_RPO=red2     |text_RPO=Qualification for {{nowrap|[[2026 K League 1#Relegation play-offs|relegation play-offs]]}}
+|col_REL=red1     |text_REL=Relegation to {{nowrap|[[2027 K League 2|K League 2]]}}
+
+}}<noinclude>
+{{reflist}}
+[[Category:South Korea football templates]]
+[[Category:Asia association football standings templates]]
+</noinclude>

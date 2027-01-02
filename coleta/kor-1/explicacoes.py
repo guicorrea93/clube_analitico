@@ -120,6 +120,17 @@ OBS_CLASSIFICACAO = {
                              "o resto da temporada (14 derrotas por W.O.)",
     (2020, "Sangju Sangmu"): "rebaixado por decisão da liga: o time do Exército mudou para Gimcheon e recomeçou na K League 2 "
                              "(Gimcheon Sangmu, outro código na K League)",
+    (2026, "Gwangju FC"): "12º; ganhou a repescagem contra o Seoul E-Land (2º da repescagem da K League 2): 1-1 em 09/12 e 2-1 "
+                          "na prorrogação em 12/12/2026, e ficou na K League 1 (Wikipédia en, 2026 K League 1, e ko, 2026년 "
+                          "K리그1)",
+}
+
+# rebaixado da última edição do pacote (sem a edição seguinte para conferir): só com a prova da página (2 fontes)
+REBAIXADO_ULTIMA = {
+    (2026, "Gimcheon Sangmu"): "rebaixado por decisão da liga, fora da tabela: o acordo do time do Exército com Gimcheon "
+                               "acabou em 2026 e o clube recomeça na K League 2 em 2027 (Wikipédia en, 2026 K League 1: "
+                               "\"They were relegated to the K League 2 regardless of the league table\"; ko, 2026년 K리그1: "
+                               "\"순위에 상관 없이 K리그2(2027년 시즌)로 자동강등\")",
 }
 
 # jogos decididos fora de campo: placar oficial (gm_of, gv_of); os autores de campo vão para o gols_texto
