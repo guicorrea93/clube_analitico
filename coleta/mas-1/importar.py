@@ -539,6 +539,22 @@ def formato(tp: str, r: dict) -> str:
     return s
 
 
+def _mesmos_nomes(nossos: list[str], da_lista: list[str]) -> bool:
+    """Os mesmos jogadores pelo nome sem acento, pontuação e espaço: iguais, um no fim do outro ("Khalid Jamlus" =
+    "Muhamad Khalid Jamlus") ou quase iguais (uma letra trocada: "Chipeta" = "Chepita"; difflib 0,85 ou mais)."""
+    import difflib
+    import unicodedata
+
+    def ch(n: str) -> str:
+        n = unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower()
+        return re.sub(r"[^a-z]", "", n)
+
+    def igual(x: str, y: str) -> bool:
+        return x == y or x.endswith(y) or y.endswith(x) or difflib.SequenceMatcher(None, x, y).ratio() >= 0.85
+    a, b = [ch(n) for n in nossos], [ch(n) for n in da_lista]
+    return len(a) == len(b) and all(any(igual(x, y) for y in b) for x in a) and all(any(igual(x, y) for x in a) for y in b)
+
+
 def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
     with (PACOTE / f"{nome}.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore", lineterminator="\n")
@@ -624,10 +640,21 @@ def main() -> None:
                         por[g["jogador"]][g["clube"]] += 1
             if por:
                 topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
+                lideres = [(p_, c) for p_, c in por.items() if sum(c.values()) == topo]
+                # D-324 (02/01/2027): a soma (conferida) só fica com uma lista que dá o mesmo jogador e o mesmo número:
+                # o infobox da temporada na Wikipédia en (outra fonte que a RSSSF, de onde vêm os autores). O nome pode
+                # vir escrito de outro jeito ("Phillimon Chepita" na en, "Phillimon Chipeta" na RSSSF, 2003)
+                nomes_w, gols_w = F.wiki.artilheiros(tp)
+                if gols_w == topo and _mesmos_nomes([p_ for p_, _ in lideres], nomes_w):
+                    for p_, c in lideres:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}) e Wikipédia en (infobox "
+                                              f"da temporada: {', '.join(nomes_w)}, {gols_w}) (D-324)"})
+                else:
+                    ed_l[-1]["observacao"] = "; ".join(filter(None, [ed_l[-1]["observacao"], (
+                        f"artilheiro fora: a soma dos gols com autor ({autores_ed} de {gols_ed}) dá "
+                        f"{', '.join(p_ for p_, _ in lideres)} ({topo}) e a Wikipédia en, {', '.join(nomes_w) or 'nada'} "
+                        f"({gols_w or '-'}): sem duas fontes iguais, uma fonte só (D-324)")]))
         if not any(a["temporada"] == tp for a in ar_l):   # sem a soma dos autores: o artilheiro de duas fontes (D-75)
             ar_l += [dict(a) for a in ARTILHEIROS if a["temporada"] == tp]
         n_liga = sum(1 for j in jogos if j["fase"] == "Liga")
