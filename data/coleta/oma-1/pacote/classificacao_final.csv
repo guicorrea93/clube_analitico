@@ -347,7 +347,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019/20,9,Al-Rustaq,26,8,9,9,33,30,33,,,RSSSF (com o campeão da lista em cima),
 2019/20,10,Saham,26,8,9,9,32,36,33,,,RSSSF (com o campeão da lista em cima),
 2019/20,11,Sohar,26,9,5,12,28,30,32,,,RSSSF (com o campeão da lista em cima),
-2019/20,12,Oman Club,26,7,6,13,21,38,27,,,RSSSF (com o campeão da lista em cima),
+2019/20,12,Oman Club,26,7,6,13,21,38,27,,rebaixado,RSSSF (com o campeão da lista em cima),"caiu no campo (12º, abaixo da linha de corte da tabela da RSSSF oman2020) e ficou na 1ª divisão em 2020/21 pela desistência do Fanja (""Oman remained at first level following withdrawal Fanja for financial reasons"") (D-319)"
 2019/20,13,Al-Oruba de Sur,26,7,5,14,21,33,26,,rebaixado,RSSSF (com o campeão da lista em cima),
 2019/20,14,Mirbat,26,2,6,18,20,56,12,,rebaixado,RSSSF (com o campeão da lista em cima),
 2020/21,1,Al-Seeb,10,7,1,2,21,3,22,,,RSSSF,
@@ -402,7 +402,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023/24,8,Sur,22,6,6,10,29,34,24,,,RSSSF (com o campeão da lista em cima),
 2023/24,9,Ibri,22,7,3,12,21,27,24,,,RSSSF (com o campeão da lista em cima),
 2023/24,10,Dhofar,22,6,2,14,23,36,20,,rebaixado,RSSSF (com o campeão da lista em cima),"excluído depois da temporada (RSSSF: ""Excluded"")"
-2023/24,11,Bahla,22,4,6,12,12,25,18,,,RSSSF (com o campeão da lista em cima),
+2023/24,11,Bahla,22,4,6,12,12,25,18,,rebaixado,RSSSF (com o campeão da lista em cima),"caiu no campo (11º, abaixo da linha de corte da tabela da RSSSF oman2024) e ficou na 1ª divisão em 2024/25 pela exclusão do Dhofar (""Dhofar were relegated because of failing to obtain the necessary local and Asian licenses; because of that, Bahla were reprieved from relegation""; oman2025: ""Bahla were readmitted on Sep 8"") (D-319)"
 2023/24,12,Al-Wahda de Sur,22,4,1,17,16,47,13,,rebaixado,RSSSF (com o campeão da lista em cima),
 2024/25,1,Al-Seeb,22,16,3,3,46,17,51,,campeao,RSSSF (com o campeão da lista em cima),
 2024/25,2,Al-Nahda de Buraimi,22,13,8,1,36,10,47,,,RSSSF (com o campeão da lista em cima),

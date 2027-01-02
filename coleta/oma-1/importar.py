@@ -16,7 +16,8 @@
 - Classificação: a tabela final da RSSSF, com o campeão em cima.
 - 2º parecer da revisão (30/12/2026; docs/revisao/oma-1.md): os rebaixados que a linha da tabela não marca ("Relegated:
   ..." e "NB: X relegated" depois da tabela e da repescagem; explicacoes.REBAIXADOS) e o que ficou pela ampliação da liga
-  (NAO_REBAIXADO); o artilheiro só com os jogos da edição completos (antes a regra dos 95% contava só os jogos do pacote:
+  (NAO_REBAIXADO); com a marca, o que caiu e ficou pela desistência ou exclusão de outro (D-319, 02/01/2027:
+  explicacoes.REBAIXADO_FICOU, 2019/20 Oman Club e 2023/24 Bahla); o artilheiro só com os jogos da edição completos (antes a regra dos 95% contava só os jogos do pacote:
   1994/95 saía do desempate); as grafias do mesmo jogador na página (explicacoes.GRAFIAS).
 - Regras comuns (30/12/2026): a ordem de 1985/86 (parte2.py, D-263: os eliminados na primeira fase pelos pontos, não pela
   posição no grupo; a ordem não muda, só a observação); D-246, D-258 e D-259: nenhum caso (o "abd" de 2014/15 foi jogado
@@ -46,7 +47,7 @@ import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_oma import CLUBES, clube  # noqa: E402
 from explicacoes import (AWD, AWD_SEM_GOLS, EXTRAS, GRAFIAS, JOGO_CORRIGE, MATRIZ_CORRIGE, NAO_REBAIXADO,  # noqa: E402
-                         OBS_LINHA, REBAIXADOS, SEM_AJUSTE, TABELA_RSSSF)
+                         OBS_LINHA, REBAIXADO_FICOU, REBAIXADOS, SEM_AJUSTE, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -658,6 +659,9 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             obs_linha[x["clube"]] = NAO_REBAIXADO[(tp, x["clube"])]
         if (tp, x["clube"]) in OBS_LINHA:
             obs_linha[x["clube"]] = OBS_LINHA[(tp, x["clube"])]
+        if (tp, x["clube"]) in REBAIXADO_FICOU:   # D-319: caiu no campo e ficou pela desistência ou exclusão de outro
+            caiu = True
+            obs_linha[x["clube"]] = REBAIXADO_FICOU[(tp, x["clube"])]
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,

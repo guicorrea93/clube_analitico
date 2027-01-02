@@ -59,7 +59,9 @@ com o mesmo clube na frente: pela matriz da Wikipédia ou pelo ogol, quando eles
 2011/12, 2012/13 do título; 1998/99 do 2º lugar) e a decisão de 1975/76 em fases próprias. Correções com prova em
 `coleta/oma-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; 1985/86 em fases
 (`parte2.py`, só as tabelas). Pontos por vitória tirados da tabela (2 até 1991/92, 3 desde 1994/95). Rebaixado: o
-marcado na tabela (e o excluído, Dhofar 2023/24). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm
+marcado na tabela (e o excluído, Dhofar 2023/24); quem caiu no campo e ficou pela desistência ou exclusão de outro fica
+rebaixado, com a nota (D-319: 2019/20 Oman Club, 2023/24 Bahla); o salvo pela ampliação da liga fica sem a marca, com a
+nota (2011/12). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm
 autor.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares

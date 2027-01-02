@@ -144,6 +144,17 @@ NAO_REBAIXADO: dict = {
                                 "Salalah and Al-Masnaa regained their place at the top level\"); jogou a 1ª divisão de "
                                 "2012/13",
 }
+# D-319 (02/01/2027): quem caiu em campo (abaixo da linha de corte da tabela da RSSSF) e ficou na 1ª divisão pela
+# desistência ou exclusão de outro fica COM a marca de rebaixado e a nota: (temporada, clube) -> nota
+REBAIXADO_FICOU: dict = {
+    ("2019/20", "Oman Club"): "caiu no campo (12º, abaixo da linha de corte da tabela da RSSSF oman2020) e ficou na 1ª "
+                              "divisão em 2020/21 pela desistência do Fanja (\"Oman remained at first level following "
+                              "withdrawal Fanja for financial reasons\") (D-319)",
+    ("2023/24", "Bahla"): "caiu no campo (11º, abaixo da linha de corte da tabela da RSSSF oman2024) e ficou na 1ª divisão "
+                          "em 2024/25 pela exclusão do Dhofar (\"Dhofar were relegated because of failing to obtain the "
+                          "necessary local and Asian licenses; because of that, Bahla were reprieved from relegation\"; "
+                          "oman2025: \"Bahla were readmitted on Sep 8\") (D-319)",
+}
 # a nota da linha, no lugar da que o código dá, sem mudar a situação: (temporada, clube) -> nota
 OBS_LINHA: dict = {
     ("2011/12", "Salalah"): "perdeu a repescagem contra o Al-Seeb (RSSSF oman2012: \"Salalah 2-3 Seeb NB: Salalah "
