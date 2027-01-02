@@ -347,6 +347,16 @@ ARTILHEIROS = [
     ("1998/99", "Pablo Cardozo", "Sydney Olympic", 18, "ozfootball e RSSSF (a Wikipédia en soma os jogos da fase final)"),
     ("2002/03", "Damian Mori", "Perth Glory", 24, _OW), ("2003/04", "Ante Milicic", "Parramatta Power", 20, _OW),
 ]
+# D-324 (02/01/2027): na A-League a soma dos gols com autor só vale como fonte do artilheiro com 95% ou mais dos gols da
+# fase regular com autor. Em 2008/09 ela cobre 235 de 249 (94,4%): a 2ª fonte é a lista de artilheiros do transfermarkt
+# (https://www.transfermarkt.com/a-league-men/torschuetzenliste/wettbewerb/AUS1/saison_id/2008, baixada em 02/01/2027
+# para data/cache/tm-aus-1/torschuetzenliste_2008.html: "1 Shane Smeltz ... Wellington Phoenix ... 20 [jogos] 12 [gols]"),
+# outra página que as rodadas de onde vêm os autores, contra o infobox da Wikipédia en (12). A lista do transfermarkt
+# desta temporada é parcial (o Eugène Dadi, 2º, aparece com 7 jogos e 5 gols), mas dá o 1º igual à Wikipédia
+# temporada -> ([jogadores], gols, fonte)
+ARTILHEIRO_2A_LISTA = {
+    "2008/09": (["Shane Smeltz"], 12, "transfermarkt (torschuetzenliste AUS1, saison_id 2008: Shane Smeltz 12)"),
+}
 TABELA_RSSSF = {
     # AUS1-010: o Eastern Pride jogou as 30 rodadas (só o último jogo, 27/04/2001, foi dado ao Sydney Olympic); o texto
     # antigo dizia que ele "também saiu no meio da temporada"

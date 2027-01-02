@@ -270,6 +270,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - jogos da fase regular do ozfootball (arquivo de John Punshon e Greg Stock; D-124): a tabela refeita deles fecha com a da RSSSF; 2 placar(es) pela lista de gols da página: Sydney Olympic 2-0 Sunshine George Cross (1990-12-02): placar da lista de gols da página (o ozfootball escreve 2-2); Parramatta FC 3-0 Wollongong United (1991-01-06): placar da lista de gols da página (o ozfootball escreve 2-0).
 - fase final do ozfootball (a RSSSF não tem os jogos).
 - melhor campanha da fase regular (Premier): Melbourne Knights; o campeão é o vencedor da Grand Final.
+- autores e cartões: 1 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - Artilheiro: David Seal (Marconi Stallions), 19.
 
 ### 1991/92
@@ -287,6 +288,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - jogos da fase regular do ozfootball (arquivo de John Punshon e Greg Stock; D-124): a tabela refeita deles fecha com a da RSSSF; 1 placar(es) pela lista de gols da página: Parramatta FC 2-2 Melbourne Knights (1993-01-03): placar da lista de gols da página (o ozfootball escreve 3-2).
 - melhor campanha da fase regular (Premier): South Melbourne; o campeão é o vencedor da Grand Final.
 - Preston Lions: -4 ponto(s) na tabela (RSSSF; 4 pontos tirados por punição disciplinar (briga de torcida; Wikipédia en: "Preston Makedonia deducted 4 points for crowd disturbances"; ozfootball)).
+- autores e cartões: 1 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - Artilheiro: Francis Awaritefe (South Melbourne), 19.
 
 ### 1993/94
@@ -296,6 +298,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - jogos da fase regular do ozfootball (arquivo de John Punshon e Greg Stock; D-124): a tabela refeita deles fecha com a da RSSSF; 2 placar(es) pela lista de gols da página: West Adelaide 5-0 Heidelberg United (1994-02-20): placar da lista de gols da página (o ozfootball escreve 3-0); Sydney Olympic 3-1 West Adelaide (1994-03-13): placar da lista de gols da página (o ozfootball escreve 2-1).
 - o Newcastle Breakers desistiu da liga depois da temporada, por dificuldades financeiras (RSSSF aus94: "Newcastle Breakers withdrew after the season"; Wikipédia en 1994-95: "withdrew from the competition citing financial difficulties"; o ozfootball diz "relegated due to financial issues"), e voltou em 1995/96: sem a marca de rebaixado.
 - melhor campanha da fase regular (Premier): Melbourne Knights; o campeão é o vencedor da Grand Final.
+- autores e cartões: 1 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 
 ### 1994/95
 
@@ -305,6 +308,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - jogos da fase regular do ozfootball (arquivo de John Punshon e Greg Stock; D-124): a tabela refeita deles fecha com a da RSSSF.
 - 127 jogo(s) da rodada de vários dias do ozfootball ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Parramatta FC, Brunswick Zebras (Melbourne SC) e Heidelberg United foram excluídos da liga depois da temporada (Wikipédia en 1995-96: "Parramatta Eagles, Melbourne SC and Heidelberg United were excluded from the national league").
+- autores e cartões: 1 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - Artilheiro: Mark Viduka (Melbourne Knights), 18.
 
 ### 1995/96
@@ -345,6 +349,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - público do ozfootball (páginas das rodadas) em 213 jogo(s) que a RSSSF não tem.
 - o West Adelaide desistiu depois da temporada (RSSSF aus99: "West Adelaide Sharks withdrew after the season").
 - melhor campanha da fase regular (Premier): Sydney United; o campeão é o vencedor da Grand Final.
+- autores e cartões: 1 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - Artilheiro: Pablo Cardozo (Sydney Olympic), 18.
 
 ### 1999/00
@@ -359,6 +364,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - público do ozfootball (páginas das rodadas) em 273 jogo(s) que a RSSSF não tem.
 - os Newcastle Breakers foram desfeitos: a Soccer Australia cassou a licença (Wikipédia en Newcastle Jets); o Newcastle United de 2000/01 é outro clube (D-126 a).
 - melhor campanha da fase regular (Premier): Perth Glory; o campeão é o vencedor da Grand Final.
+- autores e cartões: 3 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 
 ### 2000/01
 
@@ -383,6 +389,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - autores do ozfootball (páginas das rodadas e da fase final) em 151 jogo(s), onde a lista de gols de cada lado soma o placar.
 - público do ozfootball (páginas das rodadas) em 158 jogo(s) que a RSSSF não tem.
 - melhor campanha da fase regular (Premier): Perth Glory; o campeão é o vencedor da Grand Final.
+- autores e cartões: 2 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 
 ### 2002/03
 
@@ -393,6 +400,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - público do ozfootball (páginas das rodadas) em 184 jogo(s) que a RSSSF não tem.
 - o Adelaide City saiu da liga depois da temporada (Wikipédia en Adelaide City FC).
 - melhor campanha da fase regular (Premier): Sydney Olympic; o campeão é o vencedor da Grand Final.
+- autores e cartões: 1 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - Artilheiro: Damian Mori (Perth Glory), 24.
 
 ### 2003/04
@@ -412,6 +420,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - ESPN (só no jogo com o mesmo placar): estádio em 87 jogo(s), 313 cartões em 83 jogo(s), público em mais 23, autores em mais 16, hora em 73 jogo(s) que não tinham.
 - autores do transfermarkt x ESPN (gols de cada lado): 60 jogos iguais, 0 diferentes.
 - melhor campanha da fase regular (Premier): Adelaide United; o campeão é o vencedor da Grand Final.
+- autores e cartões: 2 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 84 placares iguais, 0 diferentes.
 - transfermarkt: 84 placares iguais, 0 diferentes.
 - ESPN: 87 placares iguais, 3 diferentes.
@@ -428,6 +437,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - autores do transfermarkt x ESPN (gols de cada lado): 22 jogos iguais, 0 diferentes.
 - o New Zealand Knights perdeu a licença depois da temporada (Wikipédia en New Zealand Knights FC).
 - Sydney FC: -3 ponto(s) na tabela (RSSSF; 3 pontos tirados por estourar o teto salarial (Wikipédia en: "penalised three competition points following round 18 due to salary cap breaches")).
+- autores e cartões: 2 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - artilheiro: a soma dos gols com autor dá Archie Thompson (10) e a Wikipédia en, Archie Thompson (15); sem as duas fontes iguais, fica de fora (D-75).
 - RSSSF: 84 placares iguais, 0 diferentes.
 - transfermarkt: 89 placares iguais, 1 diferentes.
@@ -443,6 +453,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - ESPN (só no jogo com o mesmo placar): estádio em 88 jogo(s), 423 cartões em 88 jogo(s), sem 25 cartão(ões) repetido(s) do feed em 7 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), público em mais 3, autores em mais 69, hora em 46 jogo(s) que não tinham.
 - autores do transfermarkt x ESPN (gols de cada lado): 5 jogos iguais, 0 diferentes.
 - melhor campanha da fase regular (Premier): Central Coast Mariners; o campeão é o vencedor da Grand Final.
+- autores e cartões: 1 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 84 placares iguais, 0 diferentes.
 - transfermarkt: 18 placares iguais, 0 diferentes.
 - ESPN: 88 placares iguais, 1 diferentes.
@@ -458,6 +469,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - transfermarkt (rodadas e fase final): autores dos gols em 28 jogo(s) e público em 67 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
 - ESPN (só no jogo com o mesmo placar): estádio em 90 jogo(s), 322 cartões em 85 jogo(s), sem 2 cartão(ões) repetido(s) do feed em 2 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), público em mais 2, autores em mais 49, hora em 25 jogo(s) que não tinham.
 - autores do transfermarkt x ESPN (gols de cada lado): 24 jogos iguais, 1 diferentes.
+- autores e cartões: 4 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 84 placares iguais, 0 diferentes.
 - transfermarkt: 87 placares iguais, 1 diferentes.
 - ESPN: 90 placares iguais, 0 diferentes.
@@ -475,6 +487,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - ESPN (só no jogo com o mesmo placar): estádio em 138 jogo(s), 386 cartões em 120 jogo(s), sem 39 cartão(ões) repetido(s) do feed em 17 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), hora em 2 jogo(s) que não tinham.
 - hora do ogol x ESPN: 68 iguais (até 5 minutos), 58 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 71 jogos iguais, 1 diferentes.
+- autores e cartões: 4 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 135 placares iguais, 0 diferentes.
 - transfermarkt: 136 placares iguais, 2 diferentes.
 - ESPN: 138 placares iguais, 1 diferentes.
@@ -492,6 +505,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - hora do ogol x ESPN: 76 iguais (até 5 minutos), 77 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 140 jogos iguais, 0 diferentes.
 - o North Queensland Fury foi tirado da liga em 01/03/2011, depois da temporada (Wikipédia en).
+- autores e cartões: 6 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 165 placares iguais, 0 diferentes.
 - transfermarkt: 171 placares iguais, 1 diferentes.
 - ESPN: 171 placares iguais, 0 diferentes.
@@ -510,6 +524,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - autores do transfermarkt x ESPN (gols de cada lado): 97 jogos iguais, 1 diferentes.
 - o Gold Coast United perdeu a licença em 29/02/2012 ("FFA revoked Palmer's Gold Coast United A-League licence"; Wikipédia en).
 - melhor campanha da fase regular (Premier): Central Coast Mariners; o campeão é o vencedor da Grand Final.
+- autores e cartões: 4 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - transfermarkt: 136 placares iguais, 0 diferentes.
 - ESPN: 139 placares iguais, 0 diferentes.
 - Artilheiro: Besart Berisha (Brisbane Roar), 19.
@@ -525,6 +540,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - hora do ogol x ESPN: 28 iguais (até 5 minutos), 106 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 118 jogos iguais, 0 diferentes.
 - melhor campanha da fase regular (Premier): Western Sydney Wanderers; o campeão é o vencedor da Grand Final.
+- autores e cartões: 5 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - artilheiro: a soma dos gols com autor dá Daniel McBreen (17) e a Wikipédia en, Daniel McBreen (19); sem as duas fontes iguais, fica de fora (D-75).
 - RSSSF: 135 placares iguais, 0 diferentes.
 - transfermarkt: 137 placares iguais, 0 diferentes.
@@ -540,6 +556,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - ESPN (só no jogo com o mesmo placar): estádio em 138 jogo(s), 241 cartões em 51 jogo(s), estádio "TBC" (a definir) da ESPN deixado de lado em 1 jogo(s), público em mais 1, autores em mais 3, hora em 2 jogo(s) que não tinham.
 - hora do ogol x ESPN: 55 iguais (até 5 minutos), 80 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 48 jogos iguais, 1 diferentes.
+- autores e cartões: 5 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 135 placares iguais, 0 diferentes.
 - transfermarkt: 137 placares iguais, 0 diferentes.
 - ESPN: 140 placares iguais, 0 diferentes.
@@ -555,6 +572,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - ESPN (só no jogo com o mesmo placar): estádio em 139 jogo(s), 586 cartões em 134 jogo(s), hora em 5 jogo(s) que não tinham.
 - hora do ogol x ESPN: 88 iguais (até 5 minutos), 42 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 124 jogos iguais, 1 diferentes.
+- autores e cartões: 6 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 134 placares iguais, 0 diferentes.
 - transfermarkt: 140 placares iguais, 0 diferentes.
 - ESPN: 139 placares iguais, 0 diferentes.
@@ -570,6 +588,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - ESPN (só no jogo com o mesmo placar): estádio em 140 jogo(s), 719 cartões em 140 jogo(s), hora em 2 jogo(s) que não tinham.
 - hora do ogol x ESPN: 124 iguais (até 5 minutos), 11 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 128 jogos iguais, 2 diferentes.
+- autores e cartões: 4 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - artilheiro: a soma dos gols com autor dá Bruno Fornaroli (24) e a Wikipédia en, Bruno Fornaroli (25); sem as duas fontes iguais, fica de fora (D-75).
 - RSSSF: 135 placares iguais, 0 diferentes.
 - transfermarkt: 140 placares iguais, 0 diferentes.
@@ -585,6 +604,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - ESPN (só no jogo com o mesmo placar): estádio em 140 jogo(s), 662 cartões em 137 jogo(s), público em mais 2, autores em mais 1, hora em 1 jogo(s) que não tinham.
 - hora do ogol x ESPN: 132 iguais (até 5 minutos), 3 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 126 jogos iguais, 4 diferentes.
+- autores e cartões: 3 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 135 placares iguais, 0 diferentes.
 - transfermarkt: 138 placares iguais, 2 diferentes.
 - ESPN: 140 placares iguais, 0 diferentes.
@@ -602,6 +622,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - hora do ogol x ESPN: 131 iguais (até 5 minutos), 4 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 133 jogos iguais, 3 diferentes.
 - melhor campanha da fase regular (Premier): Sydney FC; o campeão é o vencedor da Grand Final.
+- autores e cartões: 3 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 135 placares iguais, 0 diferentes.
 - transfermarkt: 140 placares iguais, 0 diferentes.
 - ESPN: 140 placares iguais, 0 diferentes.
@@ -618,6 +639,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - hora do ogol x ESPN: 121 iguais (até 5 minutos), 14 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 130 jogos iguais, 1 diferentes.
 - melhor campanha da fase regular (Premier): Perth Glory; o campeão é o vencedor da Grand Final.
+- autores e cartões: 3 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 135 placares iguais, 0 diferentes.
 - transfermarkt: 138 placares iguais, 2 diferentes.
 - ESPN: 140 placares iguais, 0 diferentes.
@@ -636,6 +658,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - ESPN (só no jogo com o mesmo placar): estádio em 146 jogo(s), 568 cartões em 144 jogo(s), público em mais 1, autores em mais 3, hora em 6 jogo(s) que não tinham.
 - hora do ogol x ESPN: 135 iguais (até 5 minutos), 7 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 135 jogos iguais, 2 diferentes.
+- autores e cartões: 4 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - artilheiro: a soma dos gols com autor dá Jamie Maclaren (22) e a Wikipédia en, Jamie Maclaren (23); sem as duas fontes iguais, fica de fora (D-75).
 - RSSSF: 143 placares iguais, 0 diferentes.
 - transfermarkt: 148 placares iguais, 0 diferentes.
@@ -652,6 +675,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - ESPN (só no jogo com o mesmo placar): estádio em 161 jogo(s), 667 cartões em 158 jogo(s), público em mais 155, hora em 6 jogo(s) que não tinham.
 - hora do ogol x ESPN: 124 iguais (até 5 minutos), 5 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 149 jogos iguais, 3 diferentes.
+- autores e cartões: 4 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 156 placares iguais, 0 diferentes.
 - transfermarkt: 161 placares iguais, 0 diferentes.
 - ESPN: 161 placares iguais, 0 diferentes.
@@ -669,6 +693,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - hora do ogol x ESPN: 128 iguais (até 5 minutos), 1 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 145 jogos iguais, 3 diferentes.
 - melhor campanha da fase regular (Premier): Melbourne City; o campeão é o vencedor da Grand Final.
+- autores e cartões: 3 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 154 placares iguais, 0 diferentes.
 - transfermarkt: 161 placares iguais, 0 diferentes.
 - ESPN: 163 placares iguais, 0 diferentes.
@@ -684,6 +709,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - hora do ogol x ESPN: 140 iguais (até 5 minutos), 5 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 159 jogos iguais, 0 diferentes.
 - melhor campanha da fase regular (Premier): Melbourne City; o campeão é o vencedor da Grand Final.
+- autores e cartões: 5 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 156 placares iguais, 0 diferentes.
 - transfermarkt: 163 placares iguais, 0 diferentes.
 - ESPN: 163 placares iguais, 0 diferentes.
@@ -699,6 +725,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - ESPN (só no jogo com o mesmo placar): estádio em 169 jogo(s), 682 cartões em 167 jogo(s), público em mais 2, hora em 6 jogo(s) que não tinham.
 - hora do ogol x ESPN: 159 iguais (até 5 minutos), 2 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 157 jogos iguais, 2 diferentes.
+- autores e cartões: 4 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 162 placares iguais, 0 diferentes.
 - transfermarkt: 168 placares iguais, 1 diferentes.
 - ESPN: 169 placares iguais, 0 diferentes.
@@ -717,6 +744,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - autores do transfermarkt x ESPN (gols de cada lado): 166 jogos iguais, 0 diferentes.
 - o Western United de Melbourne não jogou a 2025/26 (transfermarkt: "Western United FC (- 2026)").
 - melhor campanha da fase regular (Premier): Auckland FC; o campeão é o vencedor da Grand Final.
+- autores e cartões: 6 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 169 placares iguais, 0 diferentes.
 - transfermarkt: 176 placares iguais, 0 diferentes.
 - ESPN: 176 placares iguais, 0 diferentes.
@@ -733,6 +761,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - hora do ogol x ESPN: 144 iguais (até 5 minutos), 1 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 151 jogos iguais, 1 diferentes.
 - melhor campanha da fase regular (Premier): Newcastle Jets; o campeão é o vencedor da Grand Final.
+- autores e cartões: 2 jogador(es) com 2 ou mais grafias no mesmo clube ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - transfermarkt: 161 placares iguais, 2 diferentes.
 - ESPN: 163 placares iguais, 0 diferentes.
 - Diferenças: 2026-05-02 Auckland FC 1-1 Melbourne City (transfermarkt 8-7); 2026-05-16 Newcastle Jets 1-1 Sydney FC (transfermarkt 3-5).

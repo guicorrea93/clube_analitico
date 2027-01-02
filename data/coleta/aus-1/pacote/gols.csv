@@ -3355,7 +3355,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199091-0157,Marconi Stallions,Gray,19,,normal,ozfootball
 199091-0158,Wollongong United,Murray,89,,normal,ozfootball
 199091-0158,St George,Ilic,55,,normal,ozfootball
-199091-0158,St George,harper,56,,normal,ozfootball
+199091-0158,St George,Harper,56,,normal,ozfootball
 199091-0158,St George,O'Shea,60,,normal,ozfootball
 199091-0160,Adelaide City,Veart,2,,normal,ozfootball
 199091-0160,Adelaide City,Veart,67,,normal,ozfootball
@@ -3911,7 +3911,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199293-0014,West Adelaide,Iriarte,73,,normal,ozfootball
 199293-0015,Newcastle Breakers,Spink,64,,normal,ozfootball
 199293-0015,West Adelaide,Iriarte,77,,normal,ozfootball
-199293-0016,Marconi Stallions,Mcculloch,7,,normal,ozfootball
+199293-0016,Marconi Stallions,McCulloch,7,,normal,ozfootball
 199293-0016,Marconi Stallions,Cerro,86,,normal,ozfootball
 199293-0016,South Melbourne,Hasler,84,,normal,ozfootball
 199293-0017,Heidelberg United,Stubbins,19,,normal,ozfootball
@@ -4705,8 +4705,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199394-0105,Wollongong Wolves,Coveny,10,,normal,ozfootball
 199394-0106,Newcastle Breakers,Spink,74,,normal,ozfootball
 199394-0106,West Adelaide,Blair,18,,normal,ozfootball
-199394-0106,West Adelaide,cardozo,31,,normal,ozfootball
-199394-0106,West Adelaide,cardozo,75,,normal,ozfootball
+199394-0106,West Adelaide,Cardozo,31,,normal,ozfootball
+199394-0106,West Adelaide,Cardozo,75,,normal,ozfootball
 199394-0106,West Adelaide,Brazzale,86,,normal,ozfootball
 199394-0107,Marconi Stallions,Gray,44,,normal,ozfootball
 199394-0107,Marconi Stallions,Johnson,54,,normal,ozfootball
@@ -5086,7 +5086,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199495-0058,Sydney Olympic,Joe Bacak,20,,normal,ozfootball
 199495-0058,Sydney Olympic,Joe Bacak,47,,normal,ozfootball
 199495-0058,Marconi Stallions,Matthew Bingley,51,,normal,ozfootball
-199495-0059,Melbourne Knights,Fausto DeAmicis,50,,normal,ozfootball
+199495-0059,Melbourne Knights,Fausto De Amicis,50,,normal,ozfootball
 199495-0059,Melbourne Knights,Danny Tiatto,67,,normal,ozfootball
 199495-0059,Melbourne Knights,Mark Viduka,88,,normal,ozfootball
 199495-0060,Adelaide City,Joe Mullen,12,,normal,ozfootball
@@ -7439,7 +7439,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0151,Perth Glory,Despotovski,7,,normal,ozfootball
 199899-0151,Perth Glory,Edwards,75,,normal,ozfootball
 199899-0151,Perth Glory,Edwards,86,,normal,ozfootball
-199899-0151,Canberra Cosmos,de Jesus,78,,normal,ozfootball
+199899-0151,Canberra Cosmos,De Jesus,78,,normal,ozfootball
 199899-0152,Newcastle Breakers,Buonavoglia,39,,normal,ozfootball
 199899-0152,Newcastle Breakers,Haythornthwaite,88,,normal,ozfootball
 199899-0152,West Adelaide,Artone,59,,normal,ozfootball
@@ -7461,7 +7461,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0159,Sydney United,Griffiths,34,,normal,ozfootball
 199899-0159,Sydney United,Griffiths,40,,normal,ozfootball
 199899-0159,Melbourne Knights,Kutlesovski,7,,normal,ozfootball
-199899-0160,Canberra Cosmos,de Jesus,33,,normal,ozfootball
+199899-0160,Canberra Cosmos,De Jesus,33,,normal,ozfootball
 199899-0160,Canberra Cosmos,Buljan,36,,normal,ozfootball
 199899-0161,Newcastle Breakers,Haythornthwaite,10,,normal,ozfootball
 199899-0162,Adelaide City,Brain,43,,normal,ozfootball
@@ -7686,7 +7686,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0033,Sydney Olympic,Rudan,15,,contra,ozfootball
 199900-0035,Canberra Cosmos,Popovich,56,,normal,ozfootball
 199900-0035,Perth Glory,Boutsianis,62,,normal,ozfootball
-199900-0036,Football Kingz,DeJong,51,,normal,ozfootball
+199900-0036,Football Kingz,deJong,51,,normal,ozfootball
 199900-0036,Football Kingz,Mennillo,77,,normal,ozfootball
 199900-0036,Football Kingz,Jones,89,,normal,ozfootball
 199900-0036,Wollongong Wolves,Horsley,3,,normal,ozfootball
@@ -7773,7 +7773,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0064,Wollongong Wolves,Petrovski,57,,normal,ozfootball
 199900-0065,Adelaide City,Pelosi,46,,normal,ozfootball
 199900-0065,Adelaide City,Mori,89,,normal,ozfootball
-199900-0065,Football Kingz,De Jong,28,,normal,ozfootball
+199900-0065,Football Kingz,deJong,28,,normal,ozfootball
 199900-0065,Football Kingz,Riddle,49,,normal,ozfootball
 199900-0065,Football Kingz,Jackson,71,,normal,ozfootball
 199900-0066,Canberra Cosmos,Polak,24,,normal,ozfootball
@@ -7836,7 +7836,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0084,Carlton de Melbourne,Markovski,43,,normal,ozfootball
 199900-0084,Sydney United,Younis,90,,normal,ozfootball
 199900-0085,Football Kingz,Mennillo,37,,normal,ozfootball
-199900-0085,Football Kingz,de Jong,64,,normal,ozfootball
+199900-0085,Football Kingz,deJong,64,,normal,ozfootball
 199900-0085,Football Kingz,van Steeden,86,,normal,ozfootball
 199900-0086,Eastern Pride,MacNicol,25,,normal,ozfootball
 199900-0087,Perth Glory,Edwards,18,,normal,ozfootball
@@ -7941,7 +7941,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0123,Marconi Stallions,Z Babic,63,,normal,ozfootball
 199900-0123,Canberra Cosmos,Burt,50,,normal,ozfootball
 199900-0123,Canberra Cosmos,Burt,80,,normal,ozfootball
-199900-0123,Canberra Cosmos,deJesus,89,,normal,ozfootball
+199900-0123,Canberra Cosmos,De Jesus,89,,normal,ozfootball
 199900-0124,Melbourne Knights,Kovacevic,87,,normal,ozfootball
 199900-0124,Adelaide City,Pelosi,11,,normal,ozfootball
 199900-0125,Carlton de Melbourne,Marth,86,,penalti,ozfootball
@@ -7978,7 +7978,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0135,Parramatta Power,Berry,49,,normal,ozfootball
 199900-0136,South Melbourne,Panopoulos,6,,penalti,ozfootball
 199900-0136,South Melbourne,Vlahos,64,,normal,ozfootball
-199900-0137,Canberra Cosmos,deJesus,65,,penalti,ozfootball
+199900-0137,Canberra Cosmos,De Jesus,65,,penalti,ozfootball
 199900-0137,Melbourne Knights,Susa,23,,normal,ozfootball
 199900-0138,Northern Spirit,Seal,50,,normal,ozfootball
 199900-0138,Northern Spirit,Bingley,80,,normal,ozfootball
@@ -8040,8 +8040,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0153,Sydney Olympic,Arambasic,83,,normal,ozfootball
 199900-0153,Sydney Olympic,Arambasic,87,,normal,ozfootball
 199900-0153,Canberra Cosmos,Burt,10,,normal,ozfootball
-199900-0153,Canberra Cosmos,deJesus,43,,normal,ozfootball
-199900-0153,Canberra Cosmos,deJesus,57,,normal,ozfootball
+199900-0153,Canberra Cosmos,De Jesus,43,,normal,ozfootball
+199900-0153,Canberra Cosmos,De Jesus,57,,normal,ozfootball
 199900-0154,Wollongong Wolves,Chipperfield,7,,normal,ozfootball
 199900-0154,Newcastle Breakers,Bounavoglia,60,,normal,ozfootball
 199900-0154,Newcastle Breakers,Owens,86,,normal,ozfootball
@@ -8099,8 +8099,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0177,Perth Glory,Edwards,2,,normal,ozfootball
 199900-0177,Perth Glory,Edwards,28,,normal,ozfootball
 199900-0177,Perth Glory,Boutsianis,42,,normal,ozfootball
-199900-0177,Canberra Cosmos,deJesus,31,,penalti,ozfootball
-199900-0177,Canberra Cosmos,deJesus,70,,penalti,ozfootball
+199900-0177,Canberra Cosmos,De Jesus,31,,penalti,ozfootball
+199900-0177,Canberra Cosmos,De Jesus,70,,penalti,ozfootball
 199900-0178,Sydney United,Bosevski,83,,normal,ozfootball
 199900-0178,Melbourne Knights,Reda,52,,normal,ozfootball
 199900-0178,Melbourne Knights,Urlovic,82,,normal,ozfootball
@@ -8161,7 +8161,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0199,Parramatta Power,Townsend,76,,normal,ozfootball
 199900-0200,Canberra Cosmos,James,27,,normal,ozfootball
 199900-0200,Canberra Cosmos,Popovich,36,,normal,ozfootball
-199900-0200,Canberra Cosmos,deJesus,54,,normal,ozfootball
+199900-0200,Canberra Cosmos,De Jesus,54,,normal,ozfootball
 199900-0200,Canberra Cosmos,Clark,83,,normal,ozfootball
 199900-0200,South Melbourne,Anastasiadis,45,,normal,ozfootball
 199900-0200,South Melbourne,Liparoti,81,,normal,ozfootball
@@ -8278,7 +8278,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0238,South Melbourne,Coveny,13,,normal,ozfootball
 199900-0238,South Melbourne,Curcija,51,,normal,ozfootball
 199900-0238,South Melbourne,Curcija,72,,normal,ozfootball
-199900-0238,South Melbourne,deAmicis,78,,normal,ozfootball
+199900-0238,South Melbourne,De Amicis,78,,normal,ozfootball
 199900-0238,South Melbourne,Anastasiadis,89,,normal,ozfootball
 199900-0239,Brisbane Strikers,Grierson,33,,normal,ozfootball
 199900-0239,Brisbane Strikers,Hews,58,,normal,ozfootball
@@ -8337,7 +8337,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0259,Football Kingz,Silva,23,,normal,ozfootball
 199900-0259,Football Kingz,Silva,55,,normal,ozfootball
 199900-0259,Brisbane Strikers,Dwyer,63,,normal,ozfootball
-199900-0260,Canberra Cosmos,de Jesus,45,,normal,ozfootball
+199900-0260,Canberra Cosmos,De Jesus,45,,normal,ozfootball
 199900-0260,Canberra Cosmos,Clark,53,,normal,ozfootball
 199900-0261,Melbourne Knights,Rados,9,,normal,ozfootball
 199900-0261,Melbourne Knights,Cervinski,39,,normal,ozfootball
@@ -9209,7 +9209,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0053,Adelaide City,Sabljak,9,,normal,ozfootball
 200102-0054,Sydney United,Milicic,46,,penalti,ozfootball
 200102-0054,Sydney United,Milicic,78,,normal,ozfootball
-200102-0054,Melbourne Knights,da Costa,10,,normal,ozfootball
+200102-0054,Melbourne Knights,Da Costa,10,,normal,ozfootball
 200102-0055,Newcastle Jets,Baillie,35,,normal,ozfootball
 200102-0055,Perth Glory,Faria,65,,normal,ozfootball
 200102-0056,Adelaide City,Tunbridge,50,,normal,ozfootball
@@ -9286,7 +9286,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0081,Marconi Stallions,Maisano,75,,normal,ozfootball
 200102-0081,Wollongong Wolves,Mennillo,84,,normal,ozfootball
 200102-0083,Melbourne Knights,Marth,61,,normal,ozfootball
-200102-0083,Melbourne Knights,deJesus,89,,normal,ozfootball
+200102-0083,Melbourne Knights,DeJesus,89,,normal,ozfootball
 200102-0083,Newcastle Jets,Middleby,50,,normal,ozfootball
 200102-0084,Sydney United,Kopic,83,,normal,ozfootball
 200102-0084,Sydney Olympic,North,2,,normal,ozfootball
@@ -9296,8 +9296,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0085,Adelaide City,Pantelis,56,,normal,ozfootball
 200102-0085,Adelaide City,Pantelis,88,,normal,ozfootball
 200102-0085,Adelaide City,Seric,79,,normal,ozfootball
-200102-0085,Melbourne Knights,DaCosta,45,,normal,ozfootball
-200102-0085,Melbourne Knights,DaCosta,82,,normal,ozfootball
+200102-0085,Melbourne Knights,Da Costa,45,,normal,ozfootball
+200102-0085,Melbourne Knights,Da Costa,82,,normal,ozfootball
 200102-0086,Newcastle Jets,McBreen,81,,normal,ozfootball
 200102-0086,Northern Spirit,Cervinski,23,,normal,ozfootball
 200102-0087,South Melbourne,Bacak,27,,normal,ozfootball
@@ -9314,7 +9314,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0092,Northern Spirit,Watts,30,,normal,ozfootball
 200102-0093,Parramatta Power,Barrett,57,,normal,ozfootball
 200102-0093,Parramatta Power,Holman,83,,normal,ozfootball
-200102-0094,Melbourne Knights,DaCosta,70,,normal,ozfootball
+200102-0094,Melbourne Knights,Da Costa,70,,normal,ozfootball
 200102-0094,Sydney Olympic,Pondeljak,8,,normal,ozfootball
 200102-0094,Sydney Olympic,Juric,84,,normal,ozfootball
 200102-0095,Perth Glory,Maloney,44,,normal,ozfootball
@@ -9330,7 +9330,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0099,Brisbane Strikers,Rech,31,,normal,ozfootball
 200102-0099,Brisbane Strikers,Rech,70,,normal,ozfootball
 200102-0099,Brisbane Strikers,Trajanovski,39,,normal,ozfootball
-200102-0099,Melbourne Knights,DaCosta,7,,normal,ozfootball
+200102-0099,Melbourne Knights,Da Costa,7,,normal,ozfootball
 200102-0099,Melbourne Knights,Porter,23,,normal,ozfootball
 200102-0099,Melbourne Knights,Porter,49,,normal,ozfootball
 200102-0099,Melbourne Knights,Porter,57,,normal,ozfootball
@@ -9369,7 +9369,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0111,Adelaide City,Tunbridge,45,,normal,ozfootball
 200102-0112,Marconi Stallions,Maisano,13,,normal,ozfootball
 200102-0112,Melbourne Knights,Porter,39,,normal,ozfootball
-200102-0112,Melbourne Knights,DaCosta,43,,normal,ozfootball
+200102-0112,Melbourne Knights,Da Costa,43,,normal,ozfootball
 200102-0112,Melbourne Knights,DeJesus,90,,normal,ozfootball
 200102-0113,Brisbane Strikers,Foster,10,,normal,ozfootball
 200102-0113,Brisbane Strikers,Foster,84,,normal,ozfootball
@@ -10010,7 +10010,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0161,Sydney Olympic,Parisi,13,,normal,RSSSF
 200203-0161,Northern Spirit,Spencer,31,,normal,RSSSF
 200203-0161,Northern Spirit,Hutchinson,36,,normal,RSSSF
-200203-0161,Northern Spirit,MacAllister,78,,normal,RSSSF
+200203-0161,Northern Spirit,Macallister,78,,normal,RSSSF
 200203-0162,Parramatta Power,Brown,23,,normal,RSSSF
 200203-0162,Parramatta Power,Elrich,34,,normal,RSSSF
 200203-0162,Perth Glory,Hanwell,47,,normal,RSSSF
@@ -10555,7 +10555,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0012,Sydney FC,Dwight Yorke,77,,normal,transfermarkt
 200506-0013,Sydney FC,Andrew Packer,13,,normal,transfermarkt
 200506-0013,Central Coast Mariners,Stewart Petrie,19,,penalti,transfermarkt
-200506-0013,Central Coast Mariners,André Gumprecht,35,,normal,transfermarkt
+200506-0013,Central Coast Mariners,Andre Gumprecht,35,,normal,transfermarkt
 200506-0013,Sydney FC,Dwight Yorke,72,,normal,transfermarkt
 200506-0013,Central Coast Mariners,Noel Spencer,90,2,normal,transfermarkt
 200506-0014,Perth Glory,Michael Valkanis,21,,contra,transfermarkt
@@ -10586,7 +10586,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0024,New Zealand Knights,Simon Yeo,44,,normal,transfermarkt
 200506-0024,Adelaide United,Shengqing Qu,82,,normal,transfermarkt
 200506-0025,Central Coast Mariners,Noel Spencer,42,,normal,transfermarkt
-200506-0025,Brisbane Roar,Hyuk-su Seo,57,,normal,transfermarkt
+200506-0025,Brisbane Roar,HyukSu Seo,57,,normal,transfermarkt
 200506-0026,Perth Glory,Damian Mori,33,,normal,transfermarkt
 200506-0026,Perth Glory,Jamie Harnwell,46,,normal,transfermarkt
 200506-0026,Perth Glory,Bobby Despotovski,52,,normal,transfermarkt
@@ -10610,7 +10610,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0030,Melbourne Victory,Archie Thompson,57,,normal,transfermarkt
 200506-0030,Melbourne Victory,Archie Thompson,69,,normal,transfermarkt
 200506-0030,Melbourne Victory,Kevin Muscat,78,,penalti,transfermarkt
-200506-0031,Brisbane Roar,Hyuk-su Seo,8,,normal,transfermarkt
+200506-0031,Brisbane Roar,HyukSu Seo,8,,normal,transfermarkt
 200506-0031,Brisbane Roar,Michael Baird,57,,normal,transfermarkt
 200506-0032,Central Coast Mariners,Stewart Petrie,14,,normal,transfermarkt
 200506-0032,Central Coast Mariners,Stewart Petrie,49,,normal,transfermarkt
@@ -10845,7 +10845,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0029,Central Coast Mariners,Damian Mori,53,,normal,ESPN
 200607-0030,Newcastle Jets,Jade North,72,,normal,transfermarkt
 200607-0030,Newcastle Jets,Stuart Musialik,85,,normal,transfermarkt
-200607-0030,Newcastle Jets,Milton Rodríguez,90,,normal,transfermarkt
+200607-0030,Newcastle Jets,Milton Rodriguez,90,,normal,transfermarkt
 200607-0031,Adelaide United,Greg Owens,83,,normal,ESPN
 200607-0032,Perth Glory,Stuart Young,2,,normal,ESPN
 200607-0032,Brisbane Roar,Ante Milicic,14,,normal,ESPN
@@ -10865,7 +10865,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0036,Adelaide United,Travis Dodd,84,,normal,transfermarkt
 200607-0037,Melbourne Victory,Fred,9,,normal,transfermarkt
 200607-0037,Melbourne Victory,Archie Thompson,57,,normal,transfermarkt
-200607-0037,Melbourne Victory,Adrián Cáceres,59,,normal,transfermarkt
+200607-0037,Melbourne Victory,Adrian Caceres,59,,normal,transfermarkt
 200607-0037,Melbourne Victory,Danny Allsopp,72,,normal,transfermarkt
 200607-0038,Newcastle Jets,Vaughan Coveny,22,,normal,ESPN
 200607-0038,Adelaide United,Carl Veart,33,,penalti,ESPN
@@ -10942,7 +10942,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0067,Central Coast Mariners,Adam Kwasnik,77,,penalti,ESPN
 200607-0067,Brisbane Roar,Dario Vidosic,80,,normal,ESPN
 200607-0068,Melbourne Victory,Danny Allsopp,35,,normal,transfermarkt
-200607-0068,Melbourne Victory,Adrián Cáceres,39,,normal,transfermarkt
+200607-0068,Melbourne Victory,Adrian Caceres,39,,normal,transfermarkt
 200607-0068,Melbourne Victory,Danny Allsopp,44,,normal,transfermarkt
 200607-0068,Melbourne Victory,Archie Thompson,45,,normal,transfermarkt
 200607-0070,New Zealand Knights,John Tambouras,14,,normal,transfermarkt
@@ -10973,7 +10973,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0084,Central Coast Mariners,Tom Pondeljak,77,,normal,ESPN
 200607-0085,Sydney FC,Alex Brosque,14,,normal,transfermarkt
 200607-0085,Sydney FC,Mark Milligan,29,,normal,transfermarkt
-200607-0085,Newcastle Jets,Milton Rodríguez,71,,normal,transfermarkt
+200607-0085,Newcastle Jets,Milton Rodriguez,71,,normal,transfermarkt
 200607-0087,Newcastle Jets,Joel Griffiths,57,,normal,transfermarkt
 200607-0087,Newcastle Jets,Vaughan Coveny,71,,normal,transfermarkt
 200607-0088,Adelaide United,Travis Dodd,4,,normal,transfermarkt
@@ -11056,7 +11056,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0035,Central Coast Mariners,Dean Heffernan,16,,normal,ESPN
 200708-0035,Wellington Phoenix,Ahmad Elrich,24,,normal,ESPN
 200708-0035,Central Coast Mariners,Sasho Petrovski,90,1,normal,ESPN
-200708-0036,Melbourne Victory,Carlos Hernandez,26,,normal,ESPN
+200708-0036,Melbourne Victory,Carlos Hernández,26,,normal,ESPN
 200708-0036,Melbourne Victory,Archie Thompson,34,,normal,ESPN
 200708-0036,Perth Glory,Jamie Harnwell,43,,normal,ESPN
 200708-0037,Newcastle Jets,Adam Griffiths,8,,normal,ESPN
@@ -11079,7 +11079,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0040,Adelaide United,Jason Spagnuolo,75,,normal,ESPN
 200708-0041,Brisbane Roar,Reinaldo,64,,normal,ESPN
 200708-0043,Sydney FC,Michael Bridges,69,,normal,ESPN
-200708-0044,Melbourne Victory,Carlos Hernandez,77,,normal,ESPN
+200708-0044,Melbourne Victory,Carlos Hernández,77,,normal,ESPN
 200708-0044,Central Coast Mariners,Sasho Petrovski,83,,normal,ESPN
 200708-0044,Central Coast Mariners,Tom Pondeljak,88,,normal,ESPN
 200708-0045,Perth Glory,Andrew Durante,25,,contra,ESPN
@@ -11132,7 +11132,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0066,Sydney FC,Steve Corica,50,,normal,ESPN
 200708-0066,Perth Glory,Billy Celeski,77,,penalti,ESPN
 200708-0066,Sydney FC,Michael Bridges,90,,normal,ESPN
-200708-0067,Melbourne Victory,Carlos Hernandez,11,,normal,ESPN
+200708-0067,Melbourne Victory,Carlos Hernández,11,,normal,ESPN
 200708-0067,Newcastle Jets,Denni,41,,normal,ESPN
 200708-0067,Newcastle Jets,Joel Griffiths,54,,normal,ESPN
 200708-0067,Newcastle Jets,Joel Griffiths,76,,normal,ESPN
@@ -11176,7 +11176,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0075,Brisbane Roar,Marcinho,73,,normal,ESPN
 200708-0076,Central Coast Mariners,John Hutchinson,38,,normal,ESPN
 200708-0076,Perth Glory,Nikita Rukavytsya,69,,normal,ESPN
-200708-0077,Melbourne Victory,Carlos Hernandez,31,,normal,ESPN
+200708-0077,Melbourne Victory,Carlos Hernández,31,,normal,ESPN
 200708-0077,Melbourne Victory,Nick Ward,35,,normal,ESPN
 200708-0077,Melbourne Victory,Kaz Patafta,88,,normal,ESPN
 200708-0078,Newcastle Jets,James Holland,6,,normal,ESPN
@@ -11217,9 +11217,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0003,Wellington Phoenix,Shane Smeltz,53,,normal,transfermarkt
 200809-0004,Adelaide United,Travis Dodd,41,,normal,transfermarkt
 200809-0005,Newcastle Jets,Joel Griffiths,20,,normal,transfermarkt
-200809-0005,Perth Glory,Adrián Trinidad,36,,normal,transfermarkt
+200809-0005,Perth Glory,Adrian Trinidad,36,,normal,transfermarkt
 200809-0005,Newcastle Jets,Jamie Coyne,49,,contra,transfermarkt
-200809-0005,Perth Glory,Eugène Dadi,58,,normal,transfermarkt
+200809-0005,Perth Glory,Eugene Dadi,58,,normal,transfermarkt
 200809-0005,Perth Glory,Nikita Rukavytsya,81,,normal,transfermarkt
 200809-0005,Newcastle Jets,Jade North,90,,normal,transfermarkt
 200809-0006,Sydney FC,Steve Corica,6,,normal,transfermarkt
@@ -11244,11 +11244,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0010,Adelaide United,Cristiano,48,,normal,transfermarkt
 200809-0010,Adelaide United,Cristiano,60,,normal,transfermarkt
 200809-0011,Sydney FC,Alex Brosque,2,,normal,transfermarkt
-200809-0011,Perth Glory,Eugène Dadi,12,,normal,transfermarkt
+200809-0011,Perth Glory,Eugene Dadi,12,,normal,transfermarkt
 200809-0011,Sydney FC,Steve Corica,20,,penalti,transfermarkt
 200809-0011,Sydney FC,Mark Bridge,39,,normal,transfermarkt
 200809-0011,Sydney FC,Shannon Cole,43,,normal,transfermarkt
-200809-0011,Perth Glory,Eugène Dadi,67,,penalti,transfermarkt
+200809-0011,Perth Glory,Eugene Dadi,67,,penalti,transfermarkt
 200809-0011,Sydney FC,Nikolai Topor-Stanley,88,,contra,transfermarkt
 200809-0012,Central Coast Mariners,Matt Simon,32,,normal,transfermarkt
 200809-0012,Central Coast Mariners,Mile Jedinak,48,,normal,transfermarkt
@@ -11268,7 +11268,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0019,Sydney FC,Terry McFlynn,2,,normal,ESPN
 200809-0019,Sydney FC,Alex Brosque,34,,normal,ESPN
 200809-0019,Sydney FC,Brendon Santalab,79,,normal,ESPN
-200809-0020,Perth Glory,Eugène Dadi,78,,penalti,transfermarkt
+200809-0020,Perth Glory,Eugene Dadi,78,,penalti,transfermarkt
 200809-0021,Central Coast Mariners,Sasho Petrovski,9,,normal,ESPN
 200809-0021,Central Coast Mariners,Mile Jedinak,29,,normal,ESPN
 200809-0021,Central Coast Mariners,Adrian Caceres,41,,normal,ESPN
@@ -11358,8 +11358,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0053,Adelaide United,Sasa Ognenovski,21,,normal,transfermarkt
 200809-0053,Adelaide United,Cristiano,43,,normal,transfermarkt
 200809-0053,Wellington Phoenix,Fred,55,,normal,transfermarkt
-200809-0053,Adelaide United,Cássio,57,,normal,transfermarkt
-200809-0053,Adelaide United,Cássio,69,,normal,transfermarkt
+200809-0053,Adelaide United,Cassio,57,,normal,transfermarkt
+200809-0053,Adelaide United,Cassio,69,,normal,transfermarkt
 200809-0053,Adelaide United,Cristiano,74,,normal,transfermarkt
 200809-0053,Adelaide United,Travis Dodd,90,,normal,transfermarkt
 200809-0054,Brisbane Roar,Serginho van Dijk,11,,normal,ESPN
@@ -11371,7 +11371,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0056,Newcastle Jets,Jobe Wheelhouse,11,,normal,ESPN
 200809-0056,Sydney FC,Iain Fyfe,15,,normal,ESPN
 200809-0056,Sydney FC,Brendan Gan,78,,normal,ESPN
-200809-0057,Perth Glory,Eugène Dadi,76,,normal,transfermarkt
+200809-0057,Perth Glory,Eugene Dadi,76,,normal,transfermarkt
 200809-0057,Wellington Phoenix,Tim Brown,83,,normal,transfermarkt
 200809-0059,Newcastle Jets,Joel Griffiths,26,,normal,ESPN
 200809-0059,Brisbane Roar,Mitch Nichols,45,2,normal,ESPN
@@ -11428,7 +11428,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0075,Melbourne Victory,Fabiano,48,,normal,ESPN
 200809-0075,Perth Glory,Eugene Dadi,76,,normal,ESPN
 200809-0077,Melbourne Victory,Daniel Allsopp,68,,normal,ESPN
-200809-0077,Melbourne Victory,Carlos Hernandez,71,,normal,ESPN
+200809-0077,Melbourne Victory,Carlos Hernández,71,,normal,ESPN
 200809-0077,Melbourne Victory,Archie Thompson,75,,normal,ESPN
 200809-0078,Brisbane Roar,Serginho van Dijk,16,,normal,ESPN
 200809-0078,Sydney FC,Kofi Danning,25,,normal,ESPN
@@ -11525,7 +11525,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0024,Sydney FC,Steve Corica,75,,normal,transfermarkt
 200910-0025,North Queensland Fury,Robbie Fowler,7,,normal,transfermarkt
 200910-0025,Brisbane Roar,Reinaldo,85,,normal,transfermarkt
-200910-0026,Adelaide United,Cássio,33,,normal,transfermarkt
+200910-0026,Adelaide United,Cassio,33,,normal,transfermarkt
 200910-0027,Brisbane Roar,Henrique,24,,normal,transfermarkt
 200910-0027,Brisbane Roar,Reinaldo,26,,normal,transfermarkt
 200910-0027,Brisbane Roar,Charlie Miller,71,,normal,transfermarkt
@@ -11568,7 +11568,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0043,Melbourne Victory,Adrian Leijer,73,,normal,transfermarkt
 200910-0044,Sydney FC,Terry McFlynn,21,,normal,transfermarkt
 200910-0045,Newcastle Jets,Jin-hyung Song,6,,normal,transfermarkt
-200910-0045,Adelaide United,Cássio,76,,normal,transfermarkt
+200910-0045,Adelaide United,Cassio,76,,normal,transfermarkt
 200910-0046,Sydney FC,Alex Brosque,15,,normal,transfermarkt
 200910-0046,Sydney FC,Mark Bridge,16,,normal,transfermarkt
 200910-0046,Sydney FC,Mark Bridge,19,,normal,transfermarkt
@@ -11802,7 +11802,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0135,Sydney FC,Karol Kisel,34,,normal,transfermarkt
 200910-0135,Sydney FC,John Aloisi,49,,normal,transfermarkt
 200910-0136,Melbourne Victory,Mrdja,16,,normal,RSSSF
-200910-0136,Melbourne Victory,Hernandez,40,,normal,RSSSF
+200910-0136,Melbourne Victory,Hernández,40,,normal,RSSSF
 200910-0136,Sydney FC,Aloisi,42,,normal,RSSSF
 200910-0138,Wellington Phoenix,Greenacre,36,,normal,RSSSF
 200910-0138,Perth Glory,Neville,67,,normal,RSSSF
@@ -12001,7 +12001,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201011-0074,Central Coast Mariners,Joshua Rose,17,,normal,transfermarkt
 201011-0074,Central Coast Mariners,Joshua Rose,80,,normal,transfermarkt
 201011-0074,Central Coast Mariners,Adam John Kwasnik,86,,normal,transfermarkt
-201011-0075,Newcastle Jets,Nikolai Topor-Stanley,5,,normal,transfermarkt
+201011-0075,Newcastle Jets,Nikolai ToporStanley,5,,normal,transfermarkt
 201011-0075,Newcastle Jets,Marko Jesic,13,,normal,transfermarkt
 201011-0075,Newcastle Jets,Marko Jesic,52,,normal,transfermarkt
 201011-0075,Adelaide United,Iain Fyfe,79,,normal,transfermarkt
@@ -12071,7 +12071,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201011-0096,Central Coast Mariners,Matt Simon,5,,normal,transfermarkt
 201011-0096,Central Coast Mariners,Adam John Kwasnik,23,,normal,transfermarkt
 201011-0096,Central Coast Mariners,Sebastian Ryall,46,,contra,transfermarkt
-201011-0097,Newcastle Jets,Nikolai Topor-Stanley,79,,normal,transfermarkt
+201011-0097,Newcastle Jets,Nikolai ToporStanley,79,,normal,transfermarkt
 201011-0097,Newcastle Jets,Sasho Petrovski,90,3,normal,transfermarkt
 201011-0098,Adelaide United,Sergio van Dijk,14,,normal,transfermarkt
 201011-0098,Wellington Phoenix,Tim Brown,46,,normal,transfermarkt
@@ -12126,7 +12126,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201011-0118,North Queensland Fury,Chris Payne,12,,normal,transfermarkt
 201011-0118,Wellington Phoenix,Dylan Macallister,77,,normal,transfermarkt
 201011-0119,Adelaide United,Sergio van Dijk,35,,normal,transfermarkt
-201011-0119,Adelaide United,Cássio,58,,normal,transfermarkt
+201011-0119,Adelaide United,Cassio,58,,normal,transfermarkt
 201011-0120,Central Coast Mariners,Adrian Leijer,48,,contra,transfermarkt
 201011-0120,Melbourne Victory,Diogo Ferreira,85,,normal,transfermarkt
 201011-0120,Melbourne Victory,Grant Brebner,87,,normal,transfermarkt
@@ -12229,7 +12229,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201011-0156,Perth Glory,Adam Taggart,75,,normal,transfermarkt
 201011-0157,Brisbane Roar,Mitch Nichols,14,,normal,transfermarkt
 201011-0157,Brisbane Roar,Henrique,58,,normal,transfermarkt
-201011-0157,North Queensland Fury,André Kilian,65,,normal,transfermarkt
+201011-0157,North Queensland Fury,Andre Kilian,65,,normal,transfermarkt
 201011-0158,Central Coast Mariners,Bernie Ibini-Isei,13,,normal,transfermarkt
 201011-0158,Central Coast Mariners,Mustafa Amini,40,,normal,transfermarkt
 201011-0158,Central Coast Mariners,Mitchell Duke,67,,normal,transfermarkt
@@ -12526,7 +12526,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201112-0095,Wellington Phoenix,Dani Sánchez,38,,normal,transfermarkt
 201112-0096,Brisbane Roar,Erik Paartalu,5,,normal,transfermarkt
 201112-0096,Brisbane Roar,Besart Berisha,38,,normal,transfermarkt
-201112-0098,Newcastle Jets,Nikolai Topor-Stanley,22,,normal,transfermarkt
+201112-0098,Newcastle Jets,Nikolai ToporStanley,22,,normal,transfermarkt
 201112-0098,Newcastle Jets,Ruben Zadkovich,29,,normal,transfermarkt
 201112-0098,Newcastle Jets,Jeremy Brockie,38,,normal,transfermarkt
 201112-0098,Sydney FC,Hirofumi Moriyasu,47,,normal,transfermarkt
@@ -12591,7 +12591,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201112-0120,Wellington Phoenix,Andrew Durante,29,,normal,transfermarkt
 201112-0120,Wellington Phoenix,Nick Ward,90,,normal,transfermarkt
 201112-0121,Gold Coast United,Daniel Bowles,23,,normal,transfermarkt
-201112-0121,Newcastle Jets,Nikolai Topor-Stanley,90,,normal,transfermarkt
+201112-0121,Newcastle Jets,Nikolai ToporStanley,90,,normal,transfermarkt
 201112-0122,Melbourne City,Eli Babalj,32,,normal,transfermarkt
 201112-0122,Wellington Phoenix,Paul Ifill,80,,normal,transfermarkt
 201112-0123,Sydney FC,Karol Kisel,44,,penalti,transfermarkt
@@ -12692,7 +12692,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201213-0016,Melbourne Victory,Archie Thompson,71,,normal,transfermarkt
 201213-0017,Wellington Phoenix,Stein Huysegems,42,,normal,transfermarkt
 201213-0017,Adelaide United,Jerónimo Morales Neumann,56,,normal,transfermarkt
-201213-0017,Adelaide United,Cássio,68,,normal,transfermarkt
+201213-0017,Adelaide United,Cassio,68,,normal,transfermarkt
 201213-0017,Adelaide United,Jerónimo Morales Neumann,85,,normal,transfermarkt
 201213-0018,Western Sydney Wanderers,Mark Bridge,19,,normal,transfermarkt
 201213-0019,Central Coast Mariners,Predrag Bojic,51,,normal,transfermarkt
@@ -12723,7 +12723,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201213-0025,Wellington Phoenix,Jeremy Brockie,81,,normal,transfermarkt
 201213-0025,Wellington Phoenix,Jeremy Brockie,90,,normal,transfermarkt
 201213-0026,Melbourne City,Patrick Gerhardt Nyema,20,,normal,transfermarkt
-201213-0026,Melbourne City,Richard García,63,,normal,transfermarkt
+201213-0026,Melbourne City,Richard Garcia,63,,normal,transfermarkt
 201213-0026,Melbourne City,Josip Tadić,72,,penalti,transfermarkt
 201213-0026,Melbourne City,David Williams,75,,normal,transfermarkt
 201213-0026,Brisbane Roar,Henrique,82,,normal,transfermarkt
@@ -12756,11 +12756,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201213-0036,Adelaide United,Fábio Ferreira,21,,normal,transfermarkt
 201213-0036,Sydney FC,Yairo Yau,57,,normal,transfermarkt
 201213-0036,Adelaide United,Dario Vidosic,88,,normal,transfermarkt
-201213-0037,Melbourne City,Richard García,1,,normal,transfermarkt
+201213-0037,Melbourne City,Richard Garcia,1,,normal,transfermarkt
 201213-0037,Melbourne City,Josip Tadić,5,,penalti,transfermarkt
 201213-0037,Newcastle Jets,Craig Goodwin,56,,normal,transfermarkt
 201213-0037,Newcastle Jets,Ruben Zadkovich,63,,normal,transfermarkt
-201213-0037,Melbourne City,Richard García,72,,normal,transfermarkt
+201213-0037,Melbourne City,Richard Garcia,72,,normal,transfermarkt
 201213-0037,Newcastle Jets,Ryan Griffiths,87,,penalti,transfermarkt
 201213-0038,Melbourne Victory,Michael Beauchamp,44,,contra,transfermarkt
 201213-0038,Melbourne Victory,Archie Thompson,60,,normal,transfermarkt
@@ -12867,11 +12867,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201213-0078,Newcastle Jets,Ryan Griffiths,48,,normal,transfermarkt
 201213-0079,Western Sydney Wanderers,Nikolai Topor-Stanley,71,,normal,transfermarkt
 201213-0079,Western Sydney Wanderers,Labinot Haliti,83,,normal,transfermarkt
-201213-0080,Melbourne City,Richard García,24,,normal,transfermarkt
+201213-0080,Melbourne City,Richard Garcia,24,,normal,transfermarkt
 201213-0080,Sydney FC,Brett Emerton,85,,normal,transfermarkt
 201213-0080,Sydney FC,Rhyan Grant,90,,normal,transfermarkt
 201213-0081,Melbourne City,Josip Tadić,5,,normal,transfermarkt
-201213-0081,Melbourne City,Richard García,50,,normal,transfermarkt
+201213-0081,Melbourne City,Richard Garcia,50,,normal,transfermarkt
 201213-0082,Sydney FC,Joel Griffiths,11,,normal,transfermarkt
 201213-0082,Sydney FC,Alessandro Del Piero,21,,normal,transfermarkt
 201213-0082,Sydney FC,Alessandro Del Piero,23,,penalti,transfermarkt
@@ -13016,7 +13016,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201213-0132,Western Sydney Wanderers,Rocky Visconte,79,,normal,transfermarkt
 201213-0133,Central Coast Mariners,Daniel McBreen,35,,penalti,transfermarkt
 201213-0133,Central Coast Mariners,Mitchell Duke,63,,normal,transfermarkt
-201213-0133,Melbourne City,Richard García,73,,normal,transfermarkt
+201213-0133,Melbourne City,Richard Garcia,73,,normal,transfermarkt
 201213-0134,Perth Glory,Adrian Zahra,58,,normal,transfermarkt
 201213-0134,Adelaide United,Jake Barker-Daish,90,1,normal,transfermarkt
 201213-0135,Melbourne Victory,Marco Rojas,10,,normal,transfermarkt
@@ -13540,7 +13540,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201415-0044,Adelaide United,Fábio Ferreira,55,,normal,transfermarkt
 201415-0045,Melbourne City,Aaron Mooy,49,,penalti,transfermarkt
 201415-0046,Brisbane Roar,Henrique,18,,normal,transfermarkt
-201415-0047,Perth Glory,Richard García,11,,normal,transfermarkt
+201415-0047,Perth Glory,Richard Garcia,11,,normal,transfermarkt
 201415-0047,Perth Glory,Nebojsa Marinkovic,86,,normal,transfermarkt
 201415-0048,Central Coast Mariners,Matt Simon,40,,normal,transfermarkt
 201415-0048,Wellington Phoenix,Roy Krishna,76,,normal,transfermarkt
@@ -13562,7 +13562,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201415-0053,Wellington Phoenix,Nathan Burns,73,,normal,transfermarkt
 201415-0053,Wellington Phoenix,Nathan Burns,81,,normal,transfermarkt
 201415-0054,Melbourne City,Aaron Mooy,48,,normal,transfermarkt
-201415-0054,Perth Glory,Richard García,62,,normal,transfermarkt
+201415-0054,Perth Glory,Richard Garcia,62,,normal,transfermarkt
 201415-0055,Adelaide United,Bruce Djite,67,,normal,transfermarkt
 201415-0055,Adelaide United,Pablo Sánchez,81,,normal,transfermarkt
 201415-0055,Adelaide United,Awer Mabil,90,1,normal,transfermarkt
@@ -13637,7 +13637,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201415-0076,Melbourne Victory,Fahid Ben Khalfallah,62,,normal,transfermarkt
 201415-0077,Sydney FC,Marc Janko,31,,penalti,transfermarkt
 201415-0077,Sydney FC,Milos Dimitrijevic,69,,penalti,transfermarkt
-201415-0077,Perth Glory,Denis Kramar,74,,normal,transfermarkt
+201415-0077,Perth Glory,Denis Kramár,74,,normal,transfermarkt
 201415-0077,Sydney FC,Bernie Ibini-Isei,89,,normal,transfermarkt
 201415-0078,Western Sydney Wanderers,Nikita Rukavytsya,18,,normal,transfermarkt
 201415-0078,Western Sydney Wanderers,Brendon Santalab,90,1,normal,transfermarkt
@@ -13726,7 +13726,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201415-0105,Western Sydney Wanderers,Nick Kalmar,51,,normal,transfermarkt
 201415-0106,Melbourne Victory,Fahid Ben Khalfallah,9,,normal,transfermarkt
 201415-0106,Adelaide United,Pablo Sánchez,43,,normal,transfermarkt
-201415-0106,Adelaide United,Dylan McGowan,74,,normal,transfermarkt
+201415-0106,Adelaide United,Dylan Mcgowan,74,,normal,transfermarkt
 201415-0106,Melbourne Victory,Archie Thompson,77,,normal,transfermarkt
 201415-0107,Perth Glory,Jamie Maclaren,79,,normal,transfermarkt
 201415-0107,Central Coast Mariners,Nick Montgomery,90,2,normal,transfermarkt
@@ -13838,7 +13838,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201516-0001,Brisbane Roar,Daniel Bowles,23,,normal,transfermarkt
 201516-0001,Brisbane Roar,Jamie Maclaren,34,,normal,transfermarkt
 201516-0003,Central Coast Mariners,Roy O'Donovan,9,,normal,transfermarkt
-201516-0003,Perth Glory,Richard García,23,,normal,transfermarkt
+201516-0003,Perth Glory,Richard Garcia,23,,normal,transfermarkt
 201516-0003,Central Coast Mariners,Fábio Ferreira,58,,penalti,transfermarkt
 201516-0003,Central Coast Mariners,Fábio Ferreira,67,,penalti,transfermarkt
 201516-0003,Perth Glory,György Sándor,90,3,normal,transfermarkt
@@ -14139,7 +14139,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201516-0099,Perth Glory,Nebojsa Marinkovic,38,,normal,transfermarkt
 201516-0099,Perth Glory,Shane Lowry,41,,normal,transfermarkt
 201516-0099,Perth Glory,Diego Castro,49,,penalti,transfermarkt
-201516-0099,Perth Glory,Richard García,86,,normal,transfermarkt
+201516-0099,Perth Glory,Richard Garcia,86,,normal,transfermarkt
 201516-0100,Central Coast Mariners,Mitch Austin,34,,normal,transfermarkt
 201516-0100,Melbourne City,Patrick Kisnorbo,48,,normal,transfermarkt
 201516-0100,Melbourne City,Aaron Mooy,66,,penalti,transfermarkt
@@ -14162,7 +14162,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201516-0106,Western Sydney Wanderers,Romeo Castelen,78,,normal,transfermarkt
 201516-0106,Brisbane Roar,Jamie Maclaren,81,,normal,transfermarkt
 201516-0106,Brisbane Roar,Dimitri Petratos,83,,normal,transfermarkt
-201516-0107,Adelaide United,Dylan McGowan,31,,normal,transfermarkt
+201516-0107,Adelaide United,Dylan Mcgowan,31,,normal,transfermarkt
 201516-0107,Adelaide United,Stefan Mauk,41,,normal,transfermarkt
 201516-0107,Adelaide United,Bruce Djite,49,,normal,transfermarkt
 201516-0107,Adelaide United,Pablo Sánchez,90,,normal,transfermarkt
@@ -14262,7 +14262,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201516-0138,Adelaide United,Bruce Djite,48,,normal,transfermarkt
 201516-0138,Adelaide United,Bruce Djite,60,,penalti,transfermarkt
 201516-0138,Melbourne City,Nicholas Fitzgerald,72,,normal,transfermarkt
-201516-0138,Adelaide United,Dylan McGowan,88,,normal,transfermarkt
+201516-0138,Adelaide United,Dylan Mcgowan,88,,normal,transfermarkt
 201516-0138,Adelaide United,Pablo Sánchez,90,4,normal,transfermarkt
 201516-0139,Brisbane Roar,Dimitri Petratos,16,,penalti,transfermarkt
 201516-0139,Brisbane Roar,Andreu Guerao,20,,contra,transfermarkt
@@ -14486,7 +14486,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201617-0069,Central Coast Mariners,Scott Galloway,76,,normal,transfermarkt
 201617-0069,Sydney FC,David Carney,77,,normal,transfermarkt
 201617-0070,Melbourne City,Bruno Fornaroli,4,,normal,transfermarkt
-201617-0070,Adelaide United,Dylan McGowan,10,,normal,transfermarkt
+201617-0070,Adelaide United,Dylan Mcgowan,10,,normal,transfermarkt
 201617-0070,Adelaide United,Mark Ochieng,87,,normal,transfermarkt
 201617-0071,Melbourne Victory,James Troisi,12,,normal,transfermarkt
 201617-0071,Melbourne Victory,Marco Rojas,17,,normal,transfermarkt
@@ -14625,7 +14625,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201617-0116,Western Sydney Wanderers,Brendon Santalab,68,,normal,transfermarkt
 201617-0117,Central Coast Mariners,Kwabena Appiah-Kubi,44,,normal,transfermarkt
 201617-0117,Adelaide United,Baba,56,,normal,transfermarkt
-201617-0117,Adelaide United,Dylan McGowan,61,,normal,transfermarkt
+201617-0117,Adelaide United,Dylan Mcgowan,61,,normal,transfermarkt
 201617-0117,Adelaide United,Baba,66,,normal,transfermarkt
 201617-0117,Central Coast Mariners,Roy O'Donovan,90,,penalti,transfermarkt
 201617-0118,Brisbane Roar,Jamie Maclaren,51,,normal,transfermarkt
@@ -14637,7 +14637,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201617-0120,Sydney FC,Lucian Goian,38,,contra,transfermarkt
 201617-0120,Sydney FC,Brandon O'Neill,41,,normal,transfermarkt
 201617-0120,Sydney FC,Bobô,63,,normal,transfermarkt
-201617-0121,Adelaide United,Dylan McGowan,23,,normal,transfermarkt
+201617-0121,Adelaide United,Dylan Mcgowan,23,,normal,transfermarkt
 201617-0121,Perth Glory,Diego Castro,45,1,penalti,transfermarkt
 201617-0122,Western Sydney Wanderers,Robert Cornthwaite,40,,normal,transfermarkt
 201617-0122,Western Sydney Wanderers,Jaushua Sotirio,42,,normal,transfermarkt
@@ -14657,7 +14657,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201617-0126,Melbourne City,Tim Cahill,36,,normal,transfermarkt
 201617-0127,Sydney FC,Bobô,72,,penalti,transfermarkt
 201617-0127,Wellington Phoenix,Michael McGlinchey,90,2,normal,transfermarkt
-201617-0129,Perth Glory,Richard García,35,,normal,transfermarkt
+201617-0129,Perth Glory,Richard Garcia,35,,normal,transfermarkt
 201617-0129,Brisbane Roar,Brett Holman,56,,normal,transfermarkt
 201617-0129,Perth Glory,Andy Keogh,67,,normal,transfermarkt
 201617-0129,Perth Glory,Rostyn Griffiths,76,,normal,transfermarkt
@@ -14667,7 +14667,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201617-0132,Sydney FC,Milos Ninkovic,56,,normal,transfermarkt
 201617-0132,Sydney FC,Alex Brosque,87,,normal,transfermarkt
 201617-0133,Adelaide United,Marcelo Carrusca,10,,penalti,transfermarkt
-201617-0133,Adelaide United,Dylan McGowan,38,,normal,transfermarkt
+201617-0133,Adelaide United,Dylan Mcgowan,38,,normal,transfermarkt
 201617-0133,Western Sydney Wanderers,Dimas Delgado,63,,normal,transfermarkt
 201617-0133,Western Sydney Wanderers,Steven Lustica,74,,penalti,transfermarkt
 201617-0134,Wellington Phoenix,Roy Krishna,6,,normal,transfermarkt
@@ -15034,7 +15034,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201718-0116,Newcastle Jets,Ben Kantarovski,62,,normal,transfermarkt
 201718-0116,Adelaide United,Ryan Kitto,68,,normal,transfermarkt
 201718-0116,Adelaide United,Johan Absalonsen,71,,normal,transfermarkt
-201718-0116,Adelaide United,Džengis Čavušević,79,,normal,transfermarkt
+201718-0116,Adelaide United,Dzengis Cavusevic,79,,normal,transfermarkt
 201718-0116,Newcastle Jets,Ben Kantarovski,89,,normal,transfermarkt
 201718-0117,Sydney FC,Milos Ninkovic,32,,normal,transfermarkt
 201718-0117,Central Coast Mariners,Jake McGing,82,,normal,transfermarkt
@@ -15117,7 +15117,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201819-0001,Adelaide United,Scott Galloway,45,3,normal,transfermarkt
 201819-0001,Sydney FC,Adam Le Fondre,78,,normal,transfermarkt
 201819-0002,Melbourne Victory,Keisuke Honda,28,,normal,transfermarkt
-201819-0002,Melbourne City,Ritchie De Laet,40,,normal,transfermarkt
+201819-0002,Melbourne City,Ritchie de Laet,40,,normal,transfermarkt
 201819-0002,Melbourne City,Riley McGree,70,,normal,transfermarkt
 201819-0003,Wellington Phoenix,Daniel Georgievski,32,,contra,transfermarkt
 201819-0003,Wellington Phoenix,Roy Krishna,89,,normal,transfermarkt
@@ -15150,7 +15150,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201819-0015,Adelaide United,Craig Goodwin,9,,normal,transfermarkt
 201819-0015,Adelaide United,Apostolos Stamatelopoulos,16,,normal,transfermarkt
 201819-0015,Adelaide United,Craig Goodwin,56,,normal,transfermarkt
-201819-0016,Melbourne City,Ritchie De Laet,9,,normal,transfermarkt
+201819-0016,Melbourne City,Ritchie de Laet,9,,normal,transfermarkt
 201819-0016,Melbourne City,Bruno Fornaroli,59,,normal,transfermarkt
 201819-0017,Western Sydney Wanderers,Oriol Riera,10,,normal,transfermarkt
 201819-0017,Western Sydney Wanderers,Oriol Riera,17,,normal,transfermarkt
@@ -15188,7 +15188,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201819-0027,Sydney FC,Adam Le Fondre,42,,penalti,transfermarkt
 201819-0027,Sydney FC,Brandon O'Neill,65,,normal,transfermarkt
 201819-0028,Melbourne Victory,Keisuke Honda,11,,normal,transfermarkt
-201819-0028,Melbourne Victory,Raúl Baena,31,,normal,transfermarkt
+201819-0028,Melbourne Victory,Raul Baena,31,,normal,transfermarkt
 201819-0028,Melbourne Victory,Kosta Barbarouses,39,,penalti,transfermarkt
 201819-0028,Melbourne Victory,Terry Antonis,83,,normal,transfermarkt
 201819-0029,Wellington Phoenix,Roy Krishna,44,,normal,transfermarkt
@@ -15254,7 +15254,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201819-0049,Central Coast Mariners,Jordan Murray,77,,normal,transfermarkt
 201819-0049,Perth Glory,Andy Keogh,90,2,normal,transfermarkt
 201819-0050,Melbourne City,Lachlan Wales,35,,normal,transfermarkt
-201819-0050,Melbourne City,Ritchie De Laet,37,,normal,transfermarkt
+201819-0050,Melbourne City,Ritchie de Laet,37,,normal,transfermarkt
 201819-0051,Newcastle Jets,Dimitri Petratos,5,,normal,transfermarkt
 201819-0051,Brisbane Roar,Adam Taggart,65,,normal,transfermarkt
 201819-0051,Newcastle Jets,Roy O'Donovan,67,,normal,transfermarkt
@@ -15289,7 +15289,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201819-0059,Perth Glory,Joel Chianese,24,,normal,transfermarkt
 201819-0059,Perth Glory,Brendon Santalab,45,3,normal,transfermarkt
 201819-0059,Sydney FC,Adam Le Fondre,68,,normal,transfermarkt
-201819-0060,Melbourne City,Ritchie De Laet,52,,normal,transfermarkt
+201819-0060,Melbourne City,Ritchie de Laet,52,,normal,transfermarkt
 201819-0061,Central Coast Mariners,Matt Simon,8,,penalti,transfermarkt
 201819-0061,Central Coast Mariners,Andrew Hoole,21,,normal,transfermarkt
 201819-0061,Wellington Phoenix,Roy Krishna,48,,penalti,transfermarkt
@@ -15328,12 +15328,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201819-0070,Melbourne Victory,Kosta Barbarouses,88,,normal,transfermarkt
 201819-0071,Central Coast Mariners,Matthew Millar,3,,normal,transfermarkt
 201819-0071,Brisbane Roar,Luke DeVere,45,1,normal,transfermarkt
-201819-0072,Melbourne City,Ritchie De Laet,1,,normal,transfermarkt
+201819-0072,Melbourne City,Ritchie de Laet,1,,normal,transfermarkt
 201819-0072,Western Sydney Wanderers,Roly Bonevacia,28,,penalti,transfermarkt
 201819-0072,Melbourne City,Luke Brattan,38,,normal,transfermarkt
 201819-0072,Western Sydney Wanderers,Tass Mourdoukoutas,49,,normal,transfermarkt
 201819-0072,Western Sydney Wanderers,Jaushua Sotirio,54,,normal,transfermarkt
-201819-0072,Melbourne City,Ritchie De Laet,84,,normal,transfermarkt
+201819-0072,Melbourne City,Ritchie de Laet,84,,normal,transfermarkt
 201819-0072,Melbourne City,Bart Schenkeveld,90,4,normal,transfermarkt
 201819-0073,Sydney FC,Siem de Jong,25,,normal,transfermarkt
 201819-0074,Newcastle Jets,Kaine Sheppard,54,,normal,transfermarkt
@@ -15471,7 +15471,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201819-0116,Melbourne City,Rostyn Griffiths,27,,normal,transfermarkt
 201819-0116,Brisbane Roar,Harrison Delbridge,54,,contra,transfermarkt
 201819-0116,Melbourne City,Shayon Harrison,59,,normal,transfermarkt
-201819-0116,Melbourne City,Ritchie De Laet,70,,normal,transfermarkt
+201819-0116,Melbourne City,Ritchie de Laet,70,,normal,transfermarkt
 201819-0116,Melbourne City,Riley McGree,90,4,normal,transfermarkt
 201819-0117,Western Sydney Wanderers,Rashid Mahazi,43,,normal,transfermarkt
 201819-0117,Newcastle Jets,Roy O'Donovan,63,,normal,transfermarkt
@@ -15551,7 +15551,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201920-0001,Sydney FC,Adam Le Fondre,22,,penalti,transfermarkt
 201920-0001,Sydney FC,Adam Le Fondre,28,,normal,transfermarkt
 201920-0001,Adelaide United,Nikola Mileusnic,44,,normal,transfermarkt
-201920-0001,Adelaide United,Al Hassan Touré,51,,normal,transfermarkt
+201920-0001,Adelaide United,Al Hassan Toure,51,,normal,transfermarkt
 201920-0001,Sydney FC,Ryan McGowan,87,,normal,transfermarkt
 201920-0002,Central Coast Mariners,Milan Djuric,36,,normal,transfermarkt
 201920-0002,Western Sydney Wanderers,Mitchell Duke,41,,normal,transfermarkt
@@ -15704,7 +15704,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201920-0054,Central Coast Mariners,Milan Djuric,42,,normal,transfermarkt
 201920-0054,Adelaide United,Ben Halloran,46,,normal,transfermarkt
 201920-0055,Western Sydney Wanderers,Nicolai Müller,11,,normal,transfermarkt
-201920-0055,Adelaide United,Al Hassan Touré,19,,normal,transfermarkt
+201920-0055,Adelaide United,Al Hassan Toure,19,,normal,transfermarkt
 201920-0055,Western Sydney Wanderers,Nicolai Müller,59,,normal,transfermarkt
 201920-0055,Western Sydney Wanderers,Mohamed Adam,77,,normal,transfermarkt
 201920-0055,Adelaide United,George Blackwood,90,4,penalti,transfermarkt
@@ -15790,7 +15790,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201920-0084,Western Sydney Wanderers,Mitchell Duke,76,,penalti,transfermarkt
 201920-0084,Central Coast Mariners,Matt Simon,82,,penalti,transfermarkt
 201920-0084,Western Sydney Wanderers,Simon Cox,90,5,normal,transfermarkt
-201920-0085,Melbourne City,Florin Bérenguer,8,,normal,transfermarkt
+201920-0085,Melbourne City,Florin Berenguer,8,,normal,transfermarkt
 201920-0085,Melbourne City,Jamie Maclaren,71,,normal,transfermarkt
 201920-0085,Melbourne Victory,Ola Toivonen,78,,normal,transfermarkt
 201920-0086,Perth Glory,Tomislav Mrcela,43,,normal,transfermarkt
@@ -15830,7 +15830,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201920-0096,Melbourne Victory,Ola Toivonen,49,,normal,transfermarkt
 201920-0097,Sydney FC,Milos Ninkovic,8,,normal,transfermarkt
 201920-0097,Sydney FC,Marco Tilio,89,,normal,transfermarkt
-201920-0097,Sydney FC,Harry Van der Saag,90,1,normal,transfermarkt
+201920-0097,Sydney FC,Harry Van Der Saag,90,1,normal,transfermarkt
 201920-0098,Western Sydney Wanderers,Mitchell Duke,81,,normal,transfermarkt
 201920-0099,Newcastle Jets,Nikolai Topor-Stanley,12,,normal,transfermarkt
 201920-0099,Perth Glory,Neil Kilkenny,29,,penalti,transfermarkt
@@ -15867,7 +15867,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201920-0106,Wellington Phoenix,Jaushua Sotirio,78,,normal,transfermarkt
 201920-0106,Central Coast Mariners,Jair,89,,normal,transfermarkt
 201920-0107,Melbourne City,Rostyn Griffiths,24,,normal,transfermarkt
-201920-0107,Melbourne City,Florin Bérenguer,30,,normal,transfermarkt
+201920-0107,Melbourne City,Florin Berenguer,30,,normal,transfermarkt
 201920-0107,Melbourne City,Markel Susaeta,34,,normal,transfermarkt
 201920-0107,Perth Glory,Joel Chianese,53,,normal,transfermarkt
 201920-0107,Perth Glory,Bruno Fornaroli,65,,normal,transfermarkt
@@ -15890,7 +15890,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201920-0115,Sydney FC,Adam Le Fondre,35,,normal,transfermarkt
 201920-0115,Western Sydney Wanderers,Kwame Yeboah,82,,normal,transfermarkt
 201920-0116,Newcastle Jets,Nicholas Fitzgerald,45,1,normal,transfermarkt
-201920-0116,Melbourne City,Florin Bérenguer,70,,normal,transfermarkt
+201920-0116,Melbourne City,Florin Berenguer,70,,normal,transfermarkt
 201920-0116,Newcastle Jets,Steven Ugarkovic,78,,normal,transfermarkt
 201920-0117,Wellington Phoenix,Reno Piscopo,66,,penalti,transfermarkt
 201920-0117,Sydney FC,Adam Le Fondre,76,,penalti,transfermarkt
@@ -16142,7 +16142,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202021-0055,Brisbane Roar,Dylan Wenzel-Halls,18,,normal,transfermarkt
 202021-0055,Sydney FC,Bobô,71,,normal,transfermarkt
 202021-0056,Melbourne City,Jamie Maclaren,34,,normal,transfermarkt
-202021-0056,Melbourne City,Florin Bérenguer,52,,normal,transfermarkt
+202021-0056,Melbourne City,Florin Berenguer,52,,normal,transfermarkt
 202021-0056,Melbourne City,Rostyn Griffiths,56,,normal,transfermarkt
 202021-0056,Melbourne City,Connor Metcalfe,74,,normal,transfermarkt
 202021-0056,Melbourne City,Connor Metcalfe,77,,normal,transfermarkt
@@ -16426,7 +16426,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202021-0151,Wellington Phoenix,Tomer Hemed,46,,normal,transfermarkt
 202021-0151,Wellington Phoenix,Ben Waine,90,2,normal,transfermarkt
 202021-0152,Sydney FC,Kosta Barbarouses,16,,normal,transfermarkt
-202021-0152,Sydney FC,Harry Van der Saag,90,5,normal,transfermarkt
+202021-0152,Sydney FC,Harry Van Der Saag,90,5,normal,transfermarkt
 202021-0153,Perth Glory,Bruno Fornaroli,21,,normal,transfermarkt
 202021-0153,Newcastle Jets,Jonathan Aspropotamitis,70,,contra,transfermarkt
 202021-0154,Central Coast Mariners,Jack Clisby,25,,normal,transfermarkt
@@ -16586,7 +16586,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202122-0052,Macarthur FC,Ulises Dávila,58,,normal,transfermarkt
 202122-0052,Wellington Phoenix,Jaushua Sotirio,71,,normal,transfermarkt
 202122-0052,Wellington Phoenix,Jaushua Sotirio,78,,normal,transfermarkt
-202122-0053,Melbourne City,Florin Bérenguer,40,,normal,transfermarkt
+202122-0053,Melbourne City,Florin Berenguer,40,,normal,transfermarkt
 202122-0053,Melbourne City,Jamie Maclaren,52,,normal,transfermarkt
 202122-0053,Melbourne City,Mathew Leckie,56,,normal,transfermarkt
 202122-0053,Newcastle Jets,Beka Mikeltadze,59,,penalti,transfermarkt
@@ -16601,7 +16601,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202122-0055,Macarthur FC,Craig Noone,90,,normal,transfermarkt
 202122-0056,Melbourne City,Mathew Leckie,36,,normal,transfermarkt
 202122-0056,Melbourne City,Mathew Leckie,43,,normal,transfermarkt
-202122-0056,Melbourne City,Florin Bérenguer,64,,normal,transfermarkt
+202122-0056,Melbourne City,Florin Berenguer,64,,normal,transfermarkt
 202122-0056,Western Sydney Wanderers,Dimitri Petratos,80,,penalti,transfermarkt
 202122-0057,Wellington Phoenix,Gael Sandoval,20,,normal,transfermarkt
 202122-0057,Adelaide United,Bernardo Oliveira,90,2,normal,transfermarkt
@@ -16644,7 +16644,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202122-0070,Western Sydney Wanderers,Steven Ugarkovic,86,,normal,transfermarkt
 202122-0071,Central Coast Mariners,Béni Nkololo,45,,normal,transfermarkt
 202122-0071,Melbourne City,Jamie Maclaren,52,,penalti,transfermarkt
-202122-0071,Melbourne City,Florin Bérenguer,57,,normal,transfermarkt
+202122-0071,Melbourne City,Florin Berenguer,57,,normal,transfermarkt
 202122-0071,Central Coast Mariners,Oliver Bozanic,65,,normal,transfermarkt
 202122-0071,Melbourne City,Marco Tilio,74,,normal,transfermarkt
 202122-0072,Newcastle Jets,Angus Thurgate,61,,normal,transfermarkt
@@ -16658,7 +16658,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202122-0077,Adelaide United,Nestory Irankunda,90,2,normal,transfermarkt
 202122-0078,Western United de Melbourne,Aleksandar Prijovic,37,,normal,transfermarkt
 202122-0078,Western United de Melbourne,Dylan Pierias,56,,normal,transfermarkt
-202122-0079,Melbourne City,Florin Bérenguer,8,,normal,transfermarkt
+202122-0079,Melbourne City,Florin Berenguer,8,,normal,transfermarkt
 202122-0079,Melbourne City,Mathew Leckie,29,,normal,transfermarkt
 202122-0079,Perth Glory,Bruno Fornaroli,31,,normal,transfermarkt
 202122-0079,Perth Glory,Callum Timmins,56,,normal,transfermarkt
@@ -16679,7 +16679,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202122-0084,Perth Glory,Bruno Fornaroli,90,,penalti,transfermarkt
 202122-0085,Macarthur FC,Apostolos Giannou,15,,normal,transfermarkt
 202122-0085,Melbourne City,Adrian Mariappa,28,,contra,transfermarkt
-202122-0085,Melbourne City,Florin Bérenguer,44,,normal,transfermarkt
+202122-0085,Melbourne City,Florin Berenguer,44,,normal,transfermarkt
 202122-0085,Melbourne City,Jamie Maclaren,54,,penalti,transfermarkt
 202122-0086,Wellington Phoenix,Jaushua Sotirio,25,,penalti,transfermarkt
 202122-0086,Newcastle Jets,Daniel Penha,42,,normal,transfermarkt
@@ -16957,7 +16957,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202223-0016,Adelaide United,Ryan Kitto,13,,normal,transfermarkt
 202223-0016,Sydney FC,Joe Lolley,48,,normal,transfermarkt
 202223-0016,Sydney FC,Patrick Wood,52,,normal,transfermarkt
-202223-0016,Adelaide United,Harry Van der Saag,58,,normal,transfermarkt
+202223-0016,Adelaide United,Harry Van Der Saag,58,,normal,transfermarkt
 202223-0017,Central Coast Mariners,Sam Silvera,21,,normal,transfermarkt
 202223-0017,Perth Glory,Giordano Colli,43,,normal,transfermarkt
 202223-0017,Perth Glory,Aaron McEneff,56,,normal,transfermarkt
@@ -17027,7 +17027,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202223-0035,Adelaide United,George Blackwood,72,,normal,transfermarkt
 202223-0035,Brisbane Roar,Jay O'Shea,90,4,penalti,transfermarkt
 202223-0036,Wellington Phoenix,Bozhidar Kraev,61,,normal,transfermarkt
-202223-0036,Western Sydney Wanderers,Yeni Ngbakoto,79,,normal,transfermarkt
+202223-0036,Western Sydney Wanderers,Yeni N'Gbakoto,79,,normal,transfermarkt
 202223-0037,Melbourne City,Jamie Maclaren,22,,penalti,transfermarkt
 202223-0037,Sydney FC,Joe Lolley,23,,normal,transfermarkt
 202223-0037,Sydney FC,Adam Le Fondre,61,,normal,transfermarkt
@@ -17068,7 +17068,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202223-0054,Central Coast Mariners,Jason Cummings,53,,normal,transfermarkt
 202223-0055,Sydney FC,Adam Le Fondre,37,,normal,transfermarkt
 202223-0055,Sydney FC,Róbert Mak,41,,normal,transfermarkt
-202223-0056,Western Sydney Wanderers,Yeni Ngbakoto,16,,normal,transfermarkt
+202223-0056,Western Sydney Wanderers,Yeni N'Gbakoto,16,,normal,transfermarkt
 202223-0056,Western Sydney Wanderers,Oliver Bozanic,18,,normal,transfermarkt
 202223-0056,Western Sydney Wanderers,Brandon Borrello,70,,normal,transfermarkt
 202223-0056,Western Sydney Wanderers,Ramy Najjarine,88,,penalti,transfermarkt
@@ -17135,7 +17135,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202223-0081,Macarthur FC,Jed Drew,81,,normal,transfermarkt
 202223-0081,Western United de Melbourne,Nicolas Milanovic,89,,normal,transfermarkt
 202223-0082,Central Coast Mariners,Sam Silvera,30,,normal,transfermarkt
-202223-0082,Western Sydney Wanderers,Yeni Ngbakoto,35,,normal,transfermarkt
+202223-0082,Western Sydney Wanderers,Yeni N'Gbakoto,35,,normal,transfermarkt
 202223-0082,Western Sydney Wanderers,Brandon Borrello,60,,normal,transfermarkt
 202223-0082,Central Coast Mariners,Jason Cummings,73,,normal,transfermarkt
 202223-0083,Adelaide United,George Blackwood,1,,normal,transfermarkt
@@ -17167,7 +17167,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202223-0088,Newcastle Jets,Reno Piscopo,59,,normal,transfermarkt
 202223-0088,Perth Glory,Mark Beevers,79,,normal,transfermarkt
 202223-0088,Newcastle Jets,Archie Goodwin,88,,normal,transfermarkt
-202223-0089,Western Sydney Wanderers,Yeni Ngbakoto,28,,normal,transfermarkt
+202223-0089,Western Sydney Wanderers,Yeni N'Gbakoto,28,,normal,transfermarkt
 202223-0090,Central Coast Mariners,Marco Túlio,19,,normal,transfermarkt
 202223-0090,Brisbane Roar,Jay O'Shea,23,,penalti,transfermarkt
 202223-0090,Central Coast Mariners,Béni Nkololo,69,,penalti,transfermarkt
@@ -17182,7 +17182,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202223-0093,Melbourne City,Valon Berisha,62,,penalti,transfermarkt
 202223-0093,Perth Glory,David Williams,71,,normal,transfermarkt
 202223-0093,Melbourne City,Mathew Leckie,76,,normal,transfermarkt
-202223-0093,Melbourne City,Florin Bérenguer,90,2,normal,transfermarkt
+202223-0093,Melbourne City,Florin Berenguer,90,2,normal,transfermarkt
 202223-0094,Newcastle Jets,Beka Mikeltadze,37,,penalti,transfermarkt
 202223-0094,Melbourne Victory,Nishan Velupillay,51,,normal,transfermarkt
 202223-0094,Newcastle Jets,Kosta Grozos,58,,normal,transfermarkt
@@ -17456,7 +17456,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202324-0012,Adelaide United,Nestory Irankunda,14,,normal,transfermarkt
 202324-0012,Adelaide United,Callum Talbot,29,,contra,transfermarkt
 202324-0012,Adelaide United,Ryan Tunnicliffe,75,,normal,transfermarkt
-202324-0012,Adelaide United,Musa Touré,81,,normal,transfermarkt
+202324-0012,Adelaide United,Musa Toure,81,,normal,transfermarkt
 202324-0012,Adelaide United,Bernardo Oliveira,88,,normal,transfermarkt
 202324-0012,Adelaide United,Bernardo Oliveira,90,4,normal,transfermarkt
 202324-0013,Melbourne City,Steven Ugarkovic,45,,normal,transfermarkt
@@ -17567,7 +17567,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202324-0046,Melbourne Victory,Daniel Arzani,20,,normal,transfermarkt
 202324-0046,Melbourne Victory,Zinédine Machach,24,,normal,transfermarkt
 202324-0046,Melbourne Victory,Bruno Fornaroli,57,,normal,transfermarkt
-202324-0047,Melbourne City,Marin Jakoliš,2,,normal,transfermarkt
+202324-0047,Melbourne City,Marin Jakolis,2,,normal,transfermarkt
 202324-0047,Central Coast Mariners,Ángel Torres,49,,normal,transfermarkt
 202324-0047,Central Coast Mariners,Ángel Torres,60,,normal,transfermarkt
 202324-0047,Melbourne City,Tolgay Arslan,62,,normal,transfermarkt
@@ -17915,7 +17915,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202324-0151,Newcastle Jets,Alex Paulsen,15,,contra,transfermarkt
 202324-0151,Wellington Phoenix,Kosta Barbarouses,71,,normal,transfermarkt
 202324-0152,Melbourne City,Léo Natel,28,,normal,transfermarkt
-202324-0152,Melbourne City,Marin Jakoliš,39,,normal,transfermarkt
+202324-0152,Melbourne City,Marin Jakolis,39,,normal,transfermarkt
 202324-0152,Western Sydney Wanderers,Marcus Younis,69,,normal,transfermarkt
 202324-0154,Macarthur FC,Jed Drew,45,4,normal,transfermarkt
 202324-0155,Western United de Melbourne,Matthew Grimaldi,4,,normal,transfermarkt
@@ -17929,7 +17929,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202324-0156,Adelaide United,Hiroshi Ibusuki,39,,normal,transfermarkt
 202324-0156,Adelaide United,Hiroshi Ibusuki,47,,normal,transfermarkt
 202324-0156,Adelaide United,Stefan Mauk,64,,normal,transfermarkt
-202324-0156,Adelaide United,Harry Van der Saag,74,,normal,transfermarkt
+202324-0156,Adelaide United,Harry Van Der Saag,74,,normal,transfermarkt
 202324-0156,Brisbane Roar,Thomas Waddingham,78,,normal,transfermarkt
 202324-0156,Brisbane Roar,Henry Hore,83,,normal,transfermarkt
 202324-0157,Wellington Phoenix,Kosta Barbarouses,22,,normal,transfermarkt
@@ -18002,7 +18002,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202425-0012,Western United de Melbourne,Hiroshi Ibusuki,48,,normal,transfermarkt
 202425-0013,Sydney FC,Patryk Klimala,51,,normal,transfermarkt
 202425-0013,Brisbane Roar,Thomas Waddingham,67,,normal,transfermarkt
-202425-0013,Sydney FC,Léo Sena,71,,normal,transfermarkt
+202425-0013,Sydney FC,Leo Sena,71,,normal,transfermarkt
 202425-0013,Brisbane Roar,Rafael Struick,78,,normal,transfermarkt
 202425-0013,Sydney FC,Jaiden Kucharski,90,,normal,transfermarkt
 202425-0014,Auckland FC,Jake Brimmer,89,,normal,transfermarkt
@@ -18302,7 +18302,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202425-0107,Newcastle Jets,Clayton Taylor,55,,normal,transfermarkt
 202425-0108,Macarthur FC,Anthony Pantazopoulos,56,,contra,transfermarkt
 202425-0108,Western Sydney Wanderers,Nicolas Milanovic,67,,normal,transfermarkt
-202425-0108,Western Sydney Wanderers,Gabriel Cléùr,77,,normal,transfermarkt
+202425-0108,Western Sydney Wanderers,Gabriel Cleur,77,,normal,transfermarkt
 202425-0109,Newcastle Jets,Kota Mizunuma,21,,normal,transfermarkt
 202425-0109,Newcastle Jets,Eli Adams,38,,normal,transfermarkt
 202425-0109,Brisbane Roar,Jay O'Shea,43,,normal,transfermarkt
@@ -18449,7 +18449,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202425-0145,Melbourne City,Marco Tilio,57,,normal,transfermarkt
 202425-0145,Melbourne City,Max Caputo,61,,normal,transfermarkt
 202425-0145,Brisbane Roar,Keegan Jelacic,69,,normal,transfermarkt
-202425-0145,Melbourne City,Germán Ferreyra,85,,normal,transfermarkt
+202425-0145,Melbourne City,German Ferreyra,85,,normal,transfermarkt
 202425-0146,Melbourne Victory,Nishan Velupillay,4,,normal,transfermarkt
 202425-0146,Wellington Phoenix,Corban Piper,10,,normal,transfermarkt
 202425-0146,Melbourne Victory,Zinédine Machach,45,1,normal,transfermarkt
@@ -18535,7 +18535,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202425-0171,Melbourne Victory,Kasey Bos,7,,normal,transfermarkt
 202425-0171,Western Sydney Wanderers,Zachary Sapsford,23,,normal,transfermarkt
 202425-0171,Melbourne Victory,Zinédine Machach,42,,normal,transfermarkt
-202425-0172,Melbourne City,Germán Ferreyra,16,,normal,transfermarkt
+202425-0172,Melbourne City,German Ferreyra,16,,normal,transfermarkt
 202425-0172,Melbourne City,Yonatan Cohen,54,,normal,transfermarkt
 202425-0172,Melbourne City,Mathew Leckie,72,,normal,transfermarkt
 202425-0173,Auckland FC,Logan Rogerson,64,,normal,transfermarkt
