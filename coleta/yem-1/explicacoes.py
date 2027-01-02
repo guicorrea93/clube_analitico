@@ -65,8 +65,11 @@ ARTILHEIRO_CONFERE: dict = {
     "2002/03": _TOPS + ", \"Fikri Al-Habishi, Shaab Ibb, 13\"; e yemen03: \"Topscorers: Fikri al-Habishi (Sha'ab I) "
                        "13\")",
     "2003/04": "RSSSF (yemen04: \"Topscorers: 15 Yourdanus (Saqr)\")",
-    "2005": "RSSSF (yemen05: a soma dos autores dos gols da página dá 16 ao \"Yourdanus\" do Al-Saqr, o maior; 457 dos "
-            "490 gols com autor)",
+    "2005": "national-football-teams.com (Al-Saqr Ta'izz 2005, Division 1 / 2nd Rank: \"Abay, Yordanos\", 16 gols; "
+            "https://www.national-football-teams.com/club/3137/2005_2/Al_Saqr_Ta_Izz.html, consultado em 02/01/2027; a "
+            "página bloqueia a cópia por robô) (D-324); a soma dos autores da RSSSF (yemen05) também dá 16 ao Yordanos "
+            "Abay, o maior, mas cobre 457 dos 490 gols (93%, menos de 95%: não conta como fonte); a tabela \"Top scorers "
+            "by season\" do mesmo artigo da Wikipédia dá 15",
     "2006": "national-football-teams.com (Al-Sha'ab Ibb 2006, Division 1: Fekri Al-Hubaishi, 26 gols; "
             "https://www.national-football-teams.com/club/2979/2006/Al_Sha_Ab_Ibb.html)",
 }
@@ -94,7 +97,10 @@ NOME_JOGADOR: dict = {   # (clube, nome nos autores da RSSSF) -> nome único (a 
     ("Al-Hilal de Hodeida", "Yasir Basahi"): "Yassir Basahi",
     ("Al-Ittihad de Ibb", "Taha M. al-Mahmoudi"): "Taha al-Mahmoudi",
     ("Al-Ittihad de Ibb", "Omar al-Aisos"): "Omar al-Aisus",
-    ("Al-Saqr", "Yordanos"): "Yourdanus",
+    # o "Yourdanus" da RSSSF é o Yordanos Abay do artilheiro (RSSSF yemen04 "15 Yourdanus (Saqr)" = Wikipédia "Yordanos
+    # Abay", Al-Saqr, 15): um nome só nos gols e no artilheiros.csv (D-313, D-324, 02/01/2027)
+    ("Al-Saqr", "Yordanos"): "Yordanos Abay",
+    ("Al-Saqr", "Yourdanus"): "Yordanos Abay",
     ("Al-Sha'ab Hadramaut", "Khalid bin Brik"): "Khalid Bin Brik",
     ("Al-Sha'ab Hadramaut", "Salih bin Rabia'a"): "Salih Bin Rabia",
     ("Al-Sha'ab de Ibb", "Yasir al-Badaani"): "Yasir al-Badani",

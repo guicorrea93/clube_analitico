@@ -174,8 +174,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0037,Al-Ahli de Sanaa,Sami Juaim,,,normal,RSSSF
 200304-0037,Al-Ahli de Sanaa,al-Zol Talal Muhammad,,,normal,RSSSF
 200304-0038,Hassan Abyan,Raid Hamada,28,,normal,RSSSF
-200304-0038,Al-Saqr,Yourdanus,78,,normal,RSSSF
-200304-0038,Al-Saqr,Yourdanus,90,,normal,RSSSF
+200304-0038,Al-Saqr,Yordanos Abay,78,,normal,RSSSF
+200304-0038,Al-Saqr,Yordanos Abay,90,,normal,RSSSF
 200304-0039,Al-Sha'ab de Ibb,Abdul Salam al-Gharbani,76,,normal,RSSSF
 200304-0039,Al-Sha'ab de Ibb,Akrum al-Warfi,86,,normal,RSSSF
 200304-0040,Al-Shabab de Al-Bayda,Muhammad al-Izzi,45,,normal,RSSSF
@@ -194,7 +194,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0045,Al-Yarmuk Al-Rawda,Rashad al-Dahiri,45,,normal,RSSSF
 200304-0045,Al-Sha'ab de Ibb,Abdul Salam al-Gharbani,34,,normal,RSSSF
 200304-0046,Al-Sha'ab Hadramaut,Ali al-Amki,22,,normal,RSSSF
-200304-0047,Al-Saqr,Yourdanus,53,,normal,RSSSF
+200304-0047,Al-Saqr,Yordanos Abay,53,,normal,RSSSF
 200304-0048,Al-Hilal de Hodeida,Isam Abdul Ghani,3,,normal,RSSSF
 200304-0048,Al-Hilal de Hodeida,Isam Abdul Ghani,58,,normal,RSSSF
 200304-0050,Al-Sha'ab Hadramaut,Ghazi Karrar,47,,normal,RSSSF
@@ -247,7 +247,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0073,Al-Ahli de Sanaa,Ali al-Nuno,,,normal,RSSSF
 200304-0073,Al-Ahli de Sanaa,al-Zol Talal Muhammad,,,normal,RSSSF
 200304-0073,22 May,Assad al-Zubir,,,normal,RSSSF
-200304-0074,Al-Saqr,Yourdanus,73,,penalti,RSSSF
+200304-0074,Al-Saqr,Yordanos Abay,73,,penalti,RSSSF
 200304-0074,Al-Hilal de Hodeida,Muhammadsalih Yousif,90,,normal,RSSSF
 200304-0075,Al-Yarmuk Al-Rawda,Abdul Razzak Muhammad,36,,normal,RSSSF
 200304-0075,Al-Yarmuk Al-Rawda,Muhammad Ahmad Sharaf,90,,normal,RSSSF
@@ -269,8 +269,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0081,22 May,Asaad al-Zubair,31,,normal,RSSSF
 200304-0081,22 May,Khalid Awad,90,,normal,RSSSF
 200304-0081,Al-Saqr,Ahmad Adnan,33,,normal,RSSSF
-200304-0081,Al-Saqr,Yourdanus,34,,normal,RSSSF
-200304-0082,Al-Saqr,Yourdanus,85,,normal,RSSSF
+200304-0081,Al-Saqr,Yordanos Abay,34,,normal,RSSSF
+200304-0082,Al-Saqr,Yordanos Abay,85,,normal,RSSSF
 200304-0082,Al-Shabab de Al-Bayda,Ahmad Amwas,90,,normal,RSSSF
 200304-0083,Hassan Abyan,Awsam al-Said,53,,penalti,RSSSF
 200304-0083,Hassan Abyan,Awsam al-Said,81,,normal,RSSSF
@@ -292,7 +292,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0092,Hassan Abyan,Wasim al-Kaar,1,,normal,RSSSF
 200304-0092,Al-Ahli de Sanaa,al-Zol Talal,82,,normal,RSSSF
 200304-0092,Al-Ahli de Sanaa,al-Zol Talal,83,,normal,RSSSF
-200304-0093,Al-Saqr,Yourdanus,16,,normal,RSSSF
+200304-0093,Al-Saqr,Yordanos Abay,16,,normal,RSSSF
 200304-0093,Al-Sha'ab de Ibb,Nashwan al-Hajjam,8,,normal,RSSSF
 200304-0093,Al-Sha'ab de Ibb,Nashwan al-Hajjam,56,,normal,RSSSF
 200304-0096,Al-Ahli de Sanaa,Ali al-Nuno,30,,normal,RSSSF
@@ -326,8 +326,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0105,Al-Wahda de Sanaa,Nasir Ghazi,82,,penalti,RSSSF
 200304-0105,Al-Shabab de Al-Bayda,Ahmad Amwas,15,,penalti,RSSSF
 200304-0106,Al-Hilal de Hodeida,Salih al-Shihri,50,,penalti,RSSSF
-200304-0107,Al-Saqr,Yourdanus,21,,normal,RSSSF
-200304-0107,Al-Saqr,Yourdanus,36,,penalti,RSSSF
+200304-0107,Al-Saqr,Yordanos Abay,21,,normal,RSSSF
+200304-0107,Al-Saqr,Yordanos Abay,36,,penalti,RSSSF
 200304-0107,Al-Saqr,Anwer Yasin,75,,normal,RSSSF
 200304-0107,Al-Saqr,Anwer Yasin,86,,normal,RSSSF
 200304-0107,Al-Ahli de Hodeida,Sabri Abdullah,53,,normal,RSSSF
@@ -393,7 +393,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0126,Al-Wahda de Sanaa,Muhsin Abdul Raqeeb,65,,normal,RSSSF
 200304-0127,Al-Sha'ab de Ibb,Ali al-Maitami,60,,normal,RSSSF
 200304-0127,Al-Sha'ab de Ibb,Nashwan al-Hajjam,90,,normal,RSSSF
-200304-0128,Al-Saqr,Yourdanus,41,,normal,RSSSF
+200304-0128,Al-Saqr,Yordanos Abay,41,,normal,RSSSF
 200304-0128,Al-Tilal,Fathi al-Jabbir,70,,normal,RSSSF
 200304-0128,Al-Tilal,Fathi al-Jabbir,85,,normal,RSSSF
 200304-0129,Al-Sha'ab Hadramaut,Ghazi Karrar,54,,normal,RSSSF
@@ -421,7 +421,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0010,Al-Tilal,Abdul Hakim Karama,55,,normal,RSSSF
 2005-0010,Al-Tilal,Fathi al-Jabbir,58,,normal,RSSSF
 2005-0010,Al-Tilal,Hamada al-Wadi,90,7,normal,RSSSF
-2005-0010,Al-Saqr,Yourdanus,23,,penalti,RSSSF
+2005-0010,Al-Saqr,Yordanos Abay,23,,penalti,RSSSF
 2005-0010,Al-Saqr,Fadil al-Aromi,42,,normal,RSSSF
 2005-0010,Al-Saqr,Khalid al-Tahish,70,,normal,RSSSF
 2005-0011,Al-Yarmuk Al-Rawda,Aiman Khidr,15,,normal,RSSSF
@@ -467,8 +467,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0024,22 May,Nabil Atifa,48,,normal,RSSSF
 2005-0024,22 May,Talal Muhammad,75,,normal,RSSSF
 2005-0025,Al-Hilal de Hodeida,Muhammad Ramadan,,,normal,RSSSF
-2005-0025,Al-Saqr,Yourdanus,,,normal,RSSSF
-2005-0025,Al-Saqr,Yourdanus,,,normal,RSSSF
+2005-0025,Al-Saqr,Yordanos Abay,,,normal,RSSSF
+2005-0025,Al-Saqr,Yordanos Abay,,,normal,RSSSF
 2005-0025,Al-Saqr,Sami Karama,,,normal,RSSSF
 2005-0027,Al-Wahda de Sanaa,Ibrahim al-Naami,66,,normal,RSSSF
 2005-0027,Al-Wahda de Sanaa,Walid Swaid,78,,normal,RSSSF
@@ -561,7 +561,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0060,Al-Sha'ab de Ibb,Ihab al-Nazili,89,,normal,RSSSF
 2005-0061,Al-Saqr,Sami Karama,26,,normal,RSSSF
 2005-0061,Al-Saqr,Sami al-Tam,40,,normal,RSSSF
-2005-0061,Al-Saqr,Yourdanus,63,,normal,RSSSF
+2005-0061,Al-Saqr,Yordanos Abay,63,,normal,RSSSF
 2005-0061,Al-Sha'ab Hadramaut,Ali al-Amki,24,,normal,RSSSF
 2005-0061,Al-Sha'ab Hadramaut,Anis al-Yafai,32,,normal,RSSSF
 2005-0061,Al-Sha'ab Hadramaut,Muhammad al-Bahri,47,,normal,RSSSF
@@ -579,7 +579,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0064,Al-Ittihad de Ibb,Muhi al-Deen,84,,normal,RSSSF
 2005-0064,Shabab Al-Jeel,Tarik Fawz,13,,normal,RSSSF
 2005-0067,Al-Saqr,Bayomolo,59,,normal,RSSSF
-2005-0067,Al-Saqr,Yourdanus,62,,normal,RSSSF
+2005-0067,Al-Saqr,Yordanos Abay,62,,normal,RSSSF
 2005-0068,Al-Sha'ab de Ibb,Ihab al-Nazili,10,,normal,RSSSF
 2005-0068,Al-Sha'ab de Ibb,Ihab al-Nazili,5,,normal,RSSSF
 2005-0068,Al-Sha'ab de Ibb,Ihab al-Nazili,35,,normal,RSSSF
@@ -596,7 +596,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0072,Shabab Al-Jeel,Younas,71,,normal,RSSSF
 2005-0072,Shabab Al-Jeel,Tarik Fawz,75,,normal,RSSSF
 2005-0073,Al-Saqr,Bayomolo,31,,normal,RSSSF
-2005-0073,Al-Saqr,Yourdanus,34,,normal,RSSSF
+2005-0073,Al-Saqr,Yordanos Abay,34,,normal,RSSSF
 2005-0075,Al-Tilal,Abdul Hakim Karama,5,,normal,RSSSF
 2005-0075,Al-Tilal,Abdul Hakim Karama,87,,normal,RSSSF
 2005-0075,Al-Tilal,Abdul Hakim Karama,90,3,normal,RSSSF
@@ -642,7 +642,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0093,Al-Yarmuk Al-Rawda,Salim Ali Muhsin,57,,normal,RSSSF
 2005-0094,Al-Ahli de Sanaa,Sami Juaim,58,,normal,RSSSF
 2005-0094,Al-Saqr,Khalid al-Tahish,21,,normal,RSSSF
-2005-0094,Al-Saqr,Yourdanus,90,3,normal,RSSSF
+2005-0094,Al-Saqr,Yordanos Abay,90,3,normal,RSSSF
 2005-0096,Al-Sha'ab Hadramaut,Ashraf Bawadi,15,,normal,RSSSF
 2005-0096,Shabab Al-Jeel,Younas,34,,normal,RSSSF
 2005-0096,Shabab Al-Jeel,Tarik Fawz,41,,normal,RSSSF
@@ -656,7 +656,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0099,Al-Shula,Mazin Abdul Raqib,63,,normal,RSSSF
 2005-0099,Al-Sha'ab de Sanaa,Adil Sinan,5,,normal,RSSSF
 2005-0100,Al-Saqr,Muhammad al-Izzi,65,,normal,RSSSF
-2005-0100,Al-Saqr,Yourdanus,75,,normal,RSSSF
+2005-0100,Al-Saqr,Yordanos Abay,75,,normal,RSSSF
 2005-0100,Al-Tilal,Ambu,8,,normal,RSSSF
 2005-0100,Al-Tilal,Ambu,27,,normal,RSSSF
 2005-0101,Shabab Al-Jeel,Tarik Fawz,15,,normal,RSSSF
@@ -736,8 +736,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0132,Al-Sha'ab de Sanaa,Aziz Alzuraiki,90,1,normal,RSSSF
 2005-0133,Al-Yarmuk Al-Rawda,Muhammad al-Badawi,20,,normal,RSSSF
 2005-0133,Al-Saqr,Fahman Ayish,13,,normal,RSSSF
-2005-0133,Al-Saqr,Yourdanus,20,,normal,RSSSF
-2005-0133,Al-Saqr,Yourdanus,90,,penalti,RSSSF
+2005-0133,Al-Saqr,Yordanos Abay,20,,normal,RSSSF
+2005-0133,Al-Saqr,Yordanos Abay,90,,penalti,RSSSF
 2005-0134,22 May,Dayl al-Shamiri,11,,normal,RSSSF
 2005-0134,22 May,Dayl al-Shamiri,78,,normal,RSSSF
 2005-0134,22 May,Dayl al-Shamiri,90,1,normal,RSSSF
@@ -796,7 +796,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0152,Al-Ahli de Sanaa,Nazar Juma,35,,normal,RSSSF
 2005-0153,Al-Sha'ab Hadramaut,Khalid Bin Brik,24,,normal,RSSSF
 2005-0153,Al-Sha'ab Hadramaut,Ali al-Amki,60,,normal,RSSSF
-2005-0153,Al-Saqr,Yourdanus,8,,normal,RSSSF
+2005-0153,Al-Saqr,Yordanos Abay,8,,normal,RSSSF
 2005-0154,Al-Sha'ab de Sanaa,Aziz al-Zuraiki,27,,normal,RSSSF
 2005-0154,Al-Tilal,Rafat al-Asbahi,17,,normal,RSSSF
 2005-0155,Al-Wahda de Sanaa,Walid Swaid,35,,normal,RSSSF
@@ -808,7 +808,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0157,Al-Yarmuk Al-Rawda,Abdul Razzak al-Ushbi,8,,normal,RSSSF
 2005-0158,Al-Saqr,Khalid al-Tahish,42,,normal,RSSSF
 2005-0158,Al-Saqr,Sami Karama,73,,normal,RSSSF
-2005-0158,Al-Saqr,Yourdanus,90,,normal,RSSSF
+2005-0158,Al-Saqr,Yordanos Abay,90,,normal,RSSSF
 2005-0159,Al-Sha'ab de Ibb,Muhammad Naji Salim,51,,normal,RSSSF
 2005-0160,Al-Tilal,Abdul Hakim Karama,16,,normal,RSSSF
 2005-0161,Al-Ahli de Sanaa,al-Shanafi Karma,62,,normal,RSSSF
@@ -827,7 +827,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0170,Al-Yarmuk Al-Rawda,Abdul Razzak al-Ushbi,90,,normal,RSSSF
 2005-0171,Al-Shabab de Al-Bayda,Rashad al-Dahiri,90,2,normal,RSSSF
 2005-0171,Al-Saqr,Muhammad al-Izzi,45,,normal,RSSSF
-2005-0171,Al-Saqr,Yourdanus,90,5,normal,RSSSF
+2005-0171,Al-Saqr,Yordanos Abay,90,5,normal,RSSSF
 2005-0172,Al-Hilal de Hodeida,Haitham Maisara,36,,normal,RSSSF
 2005-0172,Al-Shula,Nibras Muhammad,16,,normal,RSSSF
 2005-0173,Al-Tilal,Fathi al-Jabbir,21,,normal,RSSSF
@@ -849,9 +849,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0175,Al-Sha'ab de Ibb,Ihab al-Nazili,90,,normal,RSSSF
 2005-0175,Al-Sha'ab Hadramaut,Mirun Subhi,22,,normal,RSSSF
 2005-0176,Al-Yarmuk Al-Rawda,Abdul Razzak al-Ushbi,9,,normal,RSSSF
-2005-0177,Al-Saqr,Yourdanus,28,,normal,RSSSF
-2005-0177,Al-Saqr,Yourdanus,52,,normal,RSSSF
-2005-0177,Al-Saqr,Yourdanus,58,,normal,RSSSF
+2005-0177,Al-Saqr,Yordanos Abay,28,,normal,RSSSF
+2005-0177,Al-Saqr,Yordanos Abay,52,,normal,RSSSF
+2005-0177,Al-Saqr,Yordanos Abay,58,,normal,RSSSF
 2005-0177,Al-Saqr,Sami al-Tam,30,,normal,RSSSF
 2005-0177,Al-Saqr,Tarik Salim,61,,normal,RSSSF
 2005-0178,Al-Ahli de Sanaa,Alaa al-Sasi,10,,normal,RSSSF

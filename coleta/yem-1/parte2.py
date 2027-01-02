@@ -437,8 +437,8 @@ def _vencedor_serie(js: list[dict], I) -> tuple[str, str] | None:
 def _ordem_eliminados(clubes: list[str], grupos_fase: list) -> list[str]:
     """Os eliminados na mesma fase (D-02, D-263), pela última fase de liga que todos eles jogaram (D-268): num grupo só,
     a ordem da tabela; entre grupos, os pontos (por jogo, com o saldo e os gols pró por jogo, só quando os grupos têm
-    tamanhos diferentes, D-247), depois o saldo e os gols pró (no mesmo grupo e com os mesmos pontos, a ordem da tabela).
-    A posição no grupo antes dos pontos (opção C da D-247) foi recusada. Cópia do coleta/kuw-1/parte2.py."""
+    tamanhos diferentes, D-247), depois o saldo e os gols pró (também no mesmo grupo, D-295, RC5-674: a ordem da tabela
+    só quando empatam em tudo). A posição no grupo antes dos pontos (opção C da D-247) foi recusada. Cópia do coleta/kuw-1/parte2.py."""
     for _, tabs in reversed(grupos_fase):
         linha = {x["clube"]: (g, x, len(t)) for g, t in tabs.items() for x in t}
         if clubes and all(c in linha for c in clubes):
@@ -456,7 +456,7 @@ def _ordem_eliminados(clubes: list[str], grupos_fase: list) -> list[str]:
     def cmp(a, b):
         if len(grupos) > 1 and val(a, "p") != val(b, "p"):
             return -1 if val(a, "p") > val(b, "p") else 1
-        if len(grupos) > 1 and linha[a][0] != linha[b][0]:
+        if len(grupos) > 1:   # D-295 (RC5-674): o saldo e os gols pró antes da ordem do grupo, também no mesmo grupo
             for k in ("s", "g"):
                 if val(a, k) != val(b, k):
                     return -1 if val(a, k) > val(b, k) else 1
@@ -569,7 +569,7 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
         txt = "a fase do título, os dois que desistiram dela e a fase do rebaixamento (ORDEM_FINAL)"
     r["obs"].append(f"classificação: {txt}, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da "
                     "última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e "
-                    "os gols pró (num grupo só, a ordem da tabela)" +
+                    "os gols pró, também no mesmo grupo (num grupo só, a ordem da tabela)" +
                     ("; os números somam as tabelas das fases de grupos (sem o mata-mata)" if len(grupos_fase) > 1 or FI in fases_mm
                      else ""))
     return clf, pub

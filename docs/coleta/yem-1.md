@@ -60,7 +60,7 @@ Al-Yarmuk Al-Rawda = Al-Yarmouk (Sanaa); Al-Shula = Al-Shoala = Shula; 22 May = 
 em quatro temporadas, um erro: os dois estão na tabela de 2000/01), Al-Mukalla ≠ Al-Sha'ab Hadramaut.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados e de clubes excluídos ficam de fora, e o
-excluído fica no fim da classificação, sem números, como rebaixado quando a vaga dele foi para a 2ª divisão (2010/11 e
+excluído fica no fim da classificação, sem posição e sem números, como rebaixado quando a vaga dele foi para a 2ª divisão (2010/11 e
 2023/24; código comum (e), 02/01/2027; os de Áden de 2021, que saíram para a liga de Áden, não). Jogos: a RSSSF; o ogol só confere. O mando é o da lista da RSSSF; quando ela põe o mesmo clube
 em casa nos dois jogos do par, fica a lista, com a nota (não há matriz de resultados). Correções com prova em
 `coleta/yem-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases,
@@ -69,7 +69,7 @@ vitória tirados da tabela (2 até 1993/94, 3 depois). Rebaixado: o marcado na t
 (1999/2000, 2005, 2007 e 2021) e, em 1990/91, os 4 últimos de cada grupo, que jogaram a 2ª divisão de 1991/92 ("bottom-4
 of each group played 2nd level 1991/92", como a D-113). Artilheiro (D-75, duas fontes que se conferem): o da lista de
 campeões da Wikipédia conferido com a lista de artilheiros da RSSSF (yementops, 1991/92 a 2002/03), com a página da
-temporada (2003/04; 2005 pela soma dos autores dos gols) ou com o national-football-teams.com (2006); 1990/91 e 2007 a
+temporada (2003/04) ou com o national-football-teams.com (2005 e 2006; D-324); 1990/91 e 2007 a
 2011/12 sem artilheiro (só a Wikipédia, ou as fontes não se conferem).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
@@ -115,7 +115,7 @@ da RSSSF contra os do ogol.
 - Formato: 4 grupos de 8 em turno e returno (só as tabelas), as semifinais, a disputa do 3º lugar e a final dos campeões dos grupos, em ida e volta.
 - Jogos: RSSSF.
 - primeira liga do Iêmen unificado: 16 clubes do Norte e 16 do Sul em 4 grupos de 8 (4 de cada lado em cada grupo; jogados de 01/11/1990 a 15/03/1991; a RSSSF só tem as tabelas), os campeões dos grupos nas semifinais, a disputa do 3º lugar e a final em ida e volta; os 4 primeiros de cada grupo formaram a 1ª divisão de 1991/92.
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró, também no mesmo grupo (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - artilheiro fora (D-75: só a lista de campeões da Wikipédia o dá; a RSSSF não tem a lista dessa temporada; a yementops começa em 1991/92).
 
 ### 1991/92
@@ -175,7 +175,7 @@ da RSSSF contra os do ogol.
 - Jogos: RSSSF.
 - os 2 últimos de cada grupo jogaram a repescagem ("Relegation Playoffs", 23/04/2000: Hassan Abyan 2-1 Shamsan e Al-Sharara 0-3 Al-Sha'ab de Sanaa), que fica de fora; o Al-Sharara e o Shamsan caíram; a maior parte das rodadas só com o intervalo dos dias, sem a data de cada jogo.
 - 4 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró, também no mesmo grupo (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - a Wikipédia chama a temporada de 1999–2000.
 - correção na página da RSSSF: 4ª rodada, grupo 1: "Sha'ab  S" com dois espaços (o Al-Sha'ab de Sanaa, o único Sha'ab do grupo 1).
 - ogol: 2 placares iguais, 0 diferentes.
@@ -281,7 +281,7 @@ da RSSSF contra os do ogol.
 
 - Formato: pontos corridos, 11 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
-- o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos ("excluded"): ficam no fim da classificação, sem números, como rebaixados (não jogaram a 1ª divisão de 2011/12: o Al-Saqr e o Al-Rasheed de Taiz voltaram a subir da 2ª divisão no fim dela, "Promoted" na RSSSF yemen2012); a RSSSF só tem a tabela final, sem os jogos.
+- o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos ("excluded"): ficam no fim da classificação, sem posição e sem números, como rebaixados (não jogaram a 1ª divisão de 2011/12: o Al-Saqr e o Al-Rasheed de Taiz voltaram a subir da 2ª divisão no fim dela, "Promoted" na RSSSF yemen2012); a RSSSF só tem a tabela final, sem os jogos.
 - a tabela da Wikipédia difere em 1 gol em 2 linhas (o Al-Ahli de Sanaa e o Al-Sha'ab de Ibb): fica a da RSSSF (sem jogos para decidir).
 - fora da tabela: Al-Rasheed de Taiz (RSSSF: "excluded"; os jogos dele foram anulados).
 - fora da tabela: Al-Saqr (RSSSF: "excluded"; os jogos dele foram anulados).
@@ -328,7 +328,7 @@ da RSSSF contra os do ogol.
 - Formato: fase classificatória regional em 8 grupos por cidade (só as tabelas; desempates do 1º lugar em três grupos) e a fase final em Seiyun: dois grupos de 4 (só as tabelas), as semifinais e a final.
 - Jogos: RSSSF.
 - YFA Tournament, o primeiro torneio nacional desde o começo da guerra civil (decisão do Guilherme de 23/12/2026: oficial, em duas fases); a fase classificatória regional (de 11/07 a 01/10/2019) só com as tabelas (com menos jogos que o turno completo em alguns grupos) e os 3 desempates do 1º lugar, sem a data; a fase final no Estádio Olímpico de Seiyun (12 a 26/01/2020): os grupos só com as tabelas, as semifinais e a final (0-0 na prorrogação, 3-2 nos pênaltis; público de 40.000); o ogol só tem a final.
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró, também no mesmo grupo (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - a Wikipédia chama a temporada de 2020.
 - ogol: 1 placares iguais, 0 diferentes.
 
@@ -340,7 +340,7 @@ da RSSSF contra os do ogol.
 - Primeira fase: Al-Tilal fora da tabela (RSSSF: "excluded after two no-shows"; os jogos dele foram anulados).
 - Primeira fase: Al-Shula fora da tabela (RSSSF: "excluded after two no-shows"; os jogos dele foram anulados).
 - Primeira fase: Al-Wahda de Áden fora da tabela (RSSSF: "excluded after two no-shows"; os jogos dele foram anulados).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró, também no mesmo grupo (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - a Wikipédia chama a temporada de 2021–22.
 - ogol: 54 placares iguais, 0 diferentes.
 
@@ -348,10 +348,10 @@ da RSSSF contra os do ogol.
 
 - Formato: dois grupos de 7 (um excluído em cada) em turno e returno e o "Golden Square" dos 2 primeiros de cada grupo: as semifinais em ida e volta, a disputa do 3º lugar e a final.
 - Jogos: RSSSF.
-- dois grupos (jogos em Sanaa e em Seiyun) de outubro de 2023 a janeiro de 2024; o Al-Saqr (grupo 1) e o Al-Taliya de Taiz (grupo 2) foram excluídos depois de faltar a dois jogos ("excluded after two no-shows"): os jogos deles ("n/p", anulados) ficam de fora (decisão do Guilherme), e eles ficam no fim da classificação, sem números, como rebaixados; o "Golden Square" (Al-Murabae al-Dhahabi) dos 2 primeiros de cada grupo, em Mukalla e Sanaa, de 27/01 a 11/02/2024.
+- dois grupos (jogos em Sanaa e em Seiyun) de outubro de 2023 a janeiro de 2024; o Al-Saqr (grupo 1) e o Al-Taliya de Taiz (grupo 2) foram excluídos depois de faltar a dois jogos ("excluded after two no-shows"): os jogos deles ("n/p", anulados) ficam de fora (decisão do Guilherme), e eles ficam no fim da classificação, sem posição e sem números, como rebaixados; o "Golden Square" (Al-Murabae al-Dhahabi) dos 2 primeiros de cada grupo, em Mukalla e Sanaa, de 27/01 a 11/02/2024.
 - o ogol dá 0-0 em quatro jogos que a RSSSF tem com outro placar (três da 12ª rodada, em 01/01/2024, e a volta da semifinal Al-Wahda de Sanaa x Al-Tadamun Hadramaut, 1-1 e pênaltis): fica a RSSSF, cujos placares fecham as tabelas dos dois grupos (o 0-0 do ogol parece o registro sem placar do jogo).
 - Primeira fase: Al-Saqr fora da tabela (RSSSF: "excluded after two no-shows"; os jogos dele foram anulados).
 - Primeira fase: Al-Taliya de Taiz fora da tabela (RSSSF: "excluded after two no-shows"; os jogos dele foram anulados).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró, também no mesmo grupo (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - ogol: 48 placares iguais, 4 diferentes.
 - Diferenças: 2024-01-01 Al-Ahli de Sanaa 6-0 Al-Hilal de Hodeida (ogol 0-0); 2024-01-01 Al-Sha'ab de Ibb 1-2 Al-Sha'ab Hadramaut (ogol 0-0); 2024-01-01 Fahman 1-2 Al-Wahda de Sanaa (ogol 0-0); 2024-02-07 Al-Wahda de Sanaa 1-1 Al-Tadamun Hadramaut (ogol 0-0).

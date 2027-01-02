@@ -56,7 +56,8 @@ SEM_PLACAR: dict = {
     "1997/98": [("Al-Wahda de Sanaa", "Al-Zohra", "vit_m", 19, "Al-Wahda            bt  Al-Zohra"),
                 ("Al-Ahli de Sanaa", "Al-Sha'ab Hadramaut", "emp", 19, "Al-Ahli             drw Al-Shaab Hadramaut")],
 }
-# rebaixados fora da tabela (os excluídos, sem números): a linha entra no fim, com a marca e a nota, sem número inventado
+# rebaixados fora da tabela (os excluídos, que a RSSSF lista com "-." sem posição): a linha entra no fim, com a marca e a
+# nota, sem posição e sem números (RC5-675)
 # (código comum (e), 02/01/2027): temporada -> {clube: a prova}. Os três clubes de Áden de 2021 ("excluded after two
 # no-shows") não entram: saíram para formar a liga de Áden ("all Aden clubs withdrew from the official championship to
 # form an independent league", RSSSF yemen2022), não foram para a 2ª divisão
@@ -121,7 +122,7 @@ TEXTO_TEMPORADA = {
     "2007": "o 10º e o 11º (Al-Tilal e Al-Wahda de Sanaa) jogaram a repescagem (\"Relegation Playoff\", 04/08/2007: 1-1 "
             "e 1-3 nos pênaltis para o Al-Wahda de Sanaa), que fica de fora; o Al-Tilal caiu (\"NB: Al-Tilal relegated\")",
     "2010/11": "o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos (\"excluded\"): ficam no fim da "
-               "classificação, sem números, como rebaixados (não "
+               "classificação, sem posição e sem números, como rebaixados (não "
                "jogaram a 1ª divisão de 2011/12: o Al-Saqr e o Al-Rasheed de Taiz voltaram a subir da 2ª divisão no fim "
                "dela, \"Promoted\" na RSSSF yemen2012); a RSSSF só tem a tabela final, sem os jogos",
     "2011/12": "a RSSSF só tem a tabela final e o desempate do título entre o Al-Sha'ab de Ibb e o Al-Ittihad de Ibb (48 "
@@ -143,7 +144,7 @@ TEXTO_TEMPORADA = {
     "2023/24": "dois grupos (jogos em Sanaa e em Seiyun) de outubro de 2023 a janeiro de 2024; o Al-Saqr (grupo 1) e o "
                "Al-Taliya de Taiz (grupo 2) foram excluídos depois de faltar a dois jogos (\"excluded after two "
                "no-shows\"): os jogos deles (\"n/p\", anulados) ficam de fora (decisão do Guilherme), e eles ficam no "
-               "fim da classificação, sem números, como rebaixados; o \"Golden "
+               "fim da classificação, sem posição e sem números, como rebaixados; o \"Golden "
                "Square\" (Al-Murabae al-Dhahabi) dos 2 primeiros de cada grupo, em Mukalla e Sanaa, de 27/01 a "
                "11/02/2024",
     "2014/15": "a liga parou em janeiro de 2015 pela guerra civil (\"league interrupted in Jan 2015 due to civil unrest and "
@@ -944,9 +945,9 @@ def main() -> None:
             for g in j["gols"]:
                 go_l.append(dict(g, partida_id=pid))
                 autores_ed += 1
-        for c_, nota_ in REBAIXADOS_FORA.get(tp, {}).items():   # código comum (e): o excluído, no fim, sem números
+        for c_, nota_ in REBAIXADOS_FORA.get(tp, {}).items():   # código comum (e): o excluído, no fim, sem posição e sem números
             assert all(x["clube"] != c_ for x in r["clf"]), (tp, c_)
-            r["clf"].append({"posicao": len(r["clf"]) + 1, "clube": c_, "jogos": None, "vitorias": None, "empates": None,
+            r["clf"].append({"posicao": None, "clube": c_, "jogos": None, "vitorias": None, "empates": None,
                              "derrotas": None, "gols_pro": None, "gols_contra": None, "pontos": None, "ajuste_pontos": "",
                              "situacao": "rebaixado", "fonte": "RSSSF (fora da tabela: excluído)", "observacao": nota_})
         for c in r["clf"]:

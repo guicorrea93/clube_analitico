@@ -78,7 +78,7 @@ Al-Yarmuk Al-Rawda = Al-Yarmouk (Sanaa); Al-Shula = Al-Shoala = Shula; 22 May = 
 em quatro temporadas, um erro: os dois estão na tabela de 2000/01), Al-Mukalla ≠ Al-Sha'ab Hadramaut.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados e de clubes excluídos ficam de fora, e o
-excluído fica no fim da classificação, sem números, como rebaixado quando a vaga dele foi para a 2ª divisão (2010/11 e
+excluído fica no fim da classificação, sem posição e sem números, como rebaixado quando a vaga dele foi para a 2ª divisão (2010/11 e
 2023/24; código comum (e), 02/01/2027; os de Áden de 2021, que saíram para a liga de Áden, não). Jogos: a RSSSF; o ogol só confere. O mando é o da lista da RSSSF; quando ela põe o mesmo clube
 em casa nos dois jogos do par, fica a lista, com a nota (não há matriz de resultados). Correções com prova em
 `coleta/yem-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases,
@@ -87,7 +87,7 @@ vitória tirados da tabela (2 até 1993/94, 3 depois). Rebaixado: o marcado na t
 (1999/2000, 2005, 2007 e 2021) e, em 1990/91, os 4 últimos de cada grupo, que jogaram a 2ª divisão de 1991/92 ("bottom-4
 of each group played 2nd level 1991/92", como a D-113). Artilheiro (D-75, duas fontes que se conferem): o da lista de
 campeões da Wikipédia conferido com a lista de artilheiros da RSSSF (yementops, 1991/92 a 2002/03), com a página da
-temporada (2003/04; 2005 pela soma dos autores dos gols) ou com o national-football-teams.com (2006); 1990/91 e 2007 a
+temporada (2003/04) ou com o national-football-teams.com (2005 e 2006; D-324); 1990/91 e 2007 a
 2011/12 sem artilheiro (só a Wikipédia, ou as fontes não se conferem).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
