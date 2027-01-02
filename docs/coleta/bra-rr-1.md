@@ -80,7 +80,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2010 | RSSSF + ogol | 6 | 14 (14) | 58 | 0 | 5 / 0 | Baré | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 6 | 22 (22) | 71 | 0 | 3 / 0 | Real-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 6 | 31 (31) | 140 | 2 | 1 / 2 | São Raimundo-RR | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 5 | 21 (21) | 60 | 60 | 3 / 0 | Náutico-RR | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2013 | RSSSF + ogol | 5 | 21 (21) | 60 | 60 | 3 / 0 | Náutico-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 6 | 18 (18) | 69 | 69 | 1 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 6 | 24 (24) | 84 | 72 | 3 / 0 | Náutico-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 4 | 15 (15) | 40 | 40 | 2 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

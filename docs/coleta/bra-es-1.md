@@ -113,8 +113,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2002 | RSSSF | 10 | 96 (0) | 247 | 227 | 0 / 1 | Alegrense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF | 10 | 102 (0) | 283 | 279 | 2 / 2 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF | 9 | 72 (0) | 223 | 184 | 1 / 2 | Serra | RSSSF (classificação geral publicada) |
-| 2005 | RSSSF | 9 | 78 (0) | 268 | 252 | 3 / 0 | Serra | RSSSF (classificação geral publicada) |
-| 2006 | RSSSF + ogol | 10 | 51 (51) | 160 | 148 | 4 / 1 | Vitória-ES | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2005 | RSSSF | 9 | 78 (0) | 268 | 252 | 3 / 0 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 10 | 51 (51) | 160 | 148 | 4 / 1 | Vitória-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 51 (51) | 132 | 128 | 2 / 3 | Linhares FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 10 | 96 (96) | 291 | 0 | 2 / 0 | Serra | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2009 | RSSSF + ogol | 10 | 96 (96) | 283 | 0 | 0 / 2 | São Mateus | RSSSF (classificação geral publicada) |
@@ -127,7 +127,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2016 | RSSSF + ogol | 10 | 82 (84) | 167 | 156 | 3 / 2 | Desportiva-ES | RSSSF (classificação geral publicada) |
 | 2017 | RSSSF + ogol | 10 | 51 (51) | 116 | 116 | 3 / 1 | At. Itapemirim | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 10 | 51 (51) | 139 | 103 | 0 / 1 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 10 | 58 (59) | 161 | 144 | 1 / 0 | Vitória-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 10 | 58 (59) | 161 | 148 | 1 / 0 | Vitória-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 59 (59) | 167 | 0 | 1 / 0 | Rio Branco de Venda Nova | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 10 | 59 (58) | 152 | 0 | 1 / 0 | Real Noroeste | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 10 | 59 (59) | 157 | 0 | 1 / 0 | Real Noroeste | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

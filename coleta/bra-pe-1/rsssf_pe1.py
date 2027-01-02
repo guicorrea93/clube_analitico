@@ -378,7 +378,10 @@ def _pe1979(t: str) -> str:
     nome do visitante."""
     t = re.sub(r"(?m)^([^\n]*\d-\d[ \t]+Sant[oa])[ \t]*\n[ \t]*(Amaro|Cruz)\b", r"\1 \2", t)
     t = re.sub(r"[ \t]*\[extra-time:[ \t]*(\d+-\d+)\]", r"  [extra time: \1]", t)
-    return re.sub(r"[ \t]*\[\*\]", "", t)
+    # o "[*]" do Náutico 2-0 Central de 20/06 marca a nota "[* points awarded to Central ...]", que vem depois do Sport x
+    # Central de 28/06 e entrava nele: a nota vira rodapé "[*] ..." e vai para o jogo marcado (rsssf.ler; RC5-572)
+    t = re.sub(r"\[\*[ \t]+(points awarded to Central[^\]]*)\]", lambda m: "[*] " + re.sub(r"\s+", " ", m[1]), t)
+    return re.sub(r"[ \t]*\[\*\](?![ \t]+points awarded)", "  [*]", t)
 
 
 _MES_PT = {"jan": 1, "fev": 2, "mar": 3, "abr": 4, "mai": 5, "jun": 6, "jul": 7, "ago": 8, "set": 9, "out": 10, "nov": 11,
@@ -728,6 +731,11 @@ def trofeu(temporada: str) -> list:
 # jogos anulados ou cancelados que a página traz ("[annulled]", "[cancelled]"): ficam fora; temporada -> jogos tirados
 # (o importador registra no relatório e tira os mesmos do ogol)
 ANULADO = re.compile(r"\bannul|\bcancel|\banulad", re.I)
+# D-307 (02/01/2027): a nota com "cancelled" / "annulled" que ficou no texto dos autores, caso a caso (rsssf.notas_d307):
+# "anulado" (anulado de fato: sai da conta, D-59) ou "fora" (a palavra é de outra linha da página: o jogo fica e conta)
+NOTAS_D307: dict[str, list[tuple[str, str]]] = {
+    "1986": [(r"\[2\] Match postponed due to lack of police officials.*?cancelado\.", "fora")],
+}
 ANULADOS: dict[str, list] = {}
 
 
@@ -830,6 +838,7 @@ def ler(temporada: str):
     import edicoes
     if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
         rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
+    rsssf.notas_d307(jogos, NOTAS_D307.get(temporada, []))   # D-307, antes da regra dos anulados
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase) and not JOGO_FORA.match(j.fase)]
     jogos = [j for j in jogos if not (FORA_DO_CAMPEONATO.search(j.mandante.strip()) or FORA_DO_CAMPEONATO.search(j.visitante.strip()))]

@@ -113,7 +113,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2008 | RSSSF + ogol | 10 | 70 (70) | 249 | 0 | 4 / 0 | Holanda-AM | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 10 | 70 (70) | 201 | 183 | 4 / 0 | América-AM | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 70 (70) | 230 | 168 | 4 / 0 | Penarol-AM | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 9 | 80 (80) | 244 | 223 | 3 / 0 | Penarol-AM | RSSSF (classificação geral publicada) |
+| 2011 | RSSSF + ogol | 9 | 80 (80) | 244 | 223 | 3 / 0 | Penarol-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 10 | 104 (104) | 294 | 164 | 1 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 10 | 59 (59) | 174 | 119 | 4 / 0 | Princesa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 10 | 59 (59) | 169 | 169 | 4 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -124,7 +124,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2019 | RSSSF + ogol | 8 | 64 (64) | 149 | 147 | 3 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 8 | 44 (13) | 114 | 113 | 2 / 1 | Penarol-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 9 | 50 (50) | 167 | 123 | 1 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 12 | 80 (80) | 227 | 11 | 2 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 12 | 80 (80) | 227 | 0 | 2 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 9 | 50 (50) | 107 | 74 | 1 / 0 | Amazonas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 10 | 60 (60) | 159 | 0 | 4 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 8 | 39 (39) | 95 | 0 | 0 / 0 | Amazonas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

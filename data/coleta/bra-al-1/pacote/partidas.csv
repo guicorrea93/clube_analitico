@@ -618,7 +618,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1983-0109,1983,Fase final,,1,1983-06-26,,CSE,CSA,2,0,,,,,,,RSSSF Brasil,,,
 1983-0110,1983,Fase final,,1,1983-06-26,,CRB,ASA,2,0,,,,,,,RSSSF Brasil,,,
 1983-0111,1983,Fase final,,2,1983-06-29,,CRB,CSE,1,0,,,,,,,RSSSF Brasil,,,
-1983-0112,1983,Fase final,,2,1983-06-29,,ASA,CSA,0,0,,,,,,,RSSSF Brasil,,[jogo interrompido no intervalo por falta de energia],stopped at 45' due to power failure
+1983-0112,1983,Fase final,,2,1983-06-29,,ASA,CSA,0,0,,,,,,,RSSSF Brasil,,,stopped at 45' due to power failure; jogo interrompido no intervalo por falta de energia
 1983-0113,1983,Fase final,,3,1983-07-03,,ASA,CSE,1,1,,,,,,,RSSSF Brasil,,,
 1983-0114,1983,Fase final,,3,1983-07-03,,CRB,CSA,1,0,,,,,,,RSSSF Brasil,,,
 1983-0115,1983,Fase final,,1,1983-08-25,,CSA,CSE,0,0,,,,,,,RSSSF Brasil,,,
@@ -1097,7 +1097,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0191,1988,Fase final,,,1988-10-26,,CRB,CSE,1,0,,,,,,,RSSSF Brasil,,,
 1988-0192,1988,Fase final,,,1988-10-26,,São Domingos,CSA,0,1,,,,,,,RSSSF Brasil,,,
 1988-0193,1988,Fase final,,,1988-10-30,,CRB,São Domingos,1,0,,,,,,,RSSSF Brasil,,,
-1988-0194,1988,Fase final,,,1988-10-30,,CSE,CSA,2,1,,,,,,,RSSSF Brasil,,[Nov 2] CSE - CRB [Nov 2] CSA - São Domingos [Nov 6] São Domingos - CSE [Nov 6] CSA - CRB,
+1988-0194,1988,Fase final,,,1988-10-30,,CSE,CSA,2,1,,,,,,,RSSSF Brasil,,,
 1988-0195,1988,Fase final,,,1988-11-10,,ASA,CSE,2,2,,,,,,,RSSSF Brasil,,,
 1988-0196,1988,Fase final,,,1988-11-10,,São Domingos,CSA,0,1,,,,,,,RSSSF Brasil,,,
 1988-0197,1988,Fase final,,,1988-11-13,,CSE,São Domingos,1,3,,,,,,,RSSSF Brasil,,,
@@ -2103,7 +2103,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0080,2002,Segunda fase,,13,2002-06-02,,Murici,Capela,2,3,,,,,,,RSSSF Brasil,ogol:8626742,,
 2002-0081,2002,Segunda fase,,13,2002-06-02,,CRB,ASA,4,1,,,,,,,RSSSF Brasil,ogol:8626743,,
 2002-0082,2002,Segunda fase,,13,2002-06-02,,Bom Jesus-AL,CSA,3,1,,,,,,,RSSSF Brasil,ogol:8626744,,
-2002-0083,2002,Segunda fase,,7,2002-06-05,,Capela,Bom Jesus-AL,2,1,,,abd,,,,RSSSF Brasil,ogol:8626720,[Jun 5] - rematch,abandoned at 67' in 1-1 due to power shortage
+2002-0083,2002,Segunda fase,,7,2002-06-05,,Capela,Bom Jesus-AL,2,1,,,abd,,,,RSSSF Brasil,ogol:8626720,,abandoned at 67' in 1-1 due to power shortage
 2002-0084,2002,Segunda fase,,14,2002-06-09,,ASA,Corinthians-AL,3,1,,,,,,,RSSSF Brasil,ogol:8626745,,
 2002-0085,2002,Segunda fase,,14,2002-06-09,,CRB,CSA,0,2,,,,,,,RSSSF Brasil,ogol:8626746,,
 2002-0086,2002,Segunda fase,,14,2002-06-09,,Murici,Penedense,,,,,n/p,,,,RSSSF Brasil,,,

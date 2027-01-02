@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 113, de 1915 a 2026.
-- **Jogos:** 11516; **gols:** 31072; **gols com autor:** 24383 (78%); **cartões:** 0.
+- **Jogos:** 11513; **gols:** 31056; **gols com autor:** 24391 (79%); **cartões:** 0.
 - **Clubes:** 96; **artilheiros:** 111 temporadas com artilheiro (122 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 49 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2517 linhas.
@@ -25,7 +25,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - Cada temporada é comparada com as tabelas publicadas (RSSSF): 170 tabelas fecham com os jogos e 116 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1915, 1918, 1919, 1922, 1923, 1926, 1927, 1928, 1929, 1930, 1931, 1932 LMDT, 1932 AMEG, 1936, 1937, 1938, 1939, 1940, 1941, 1944, 1945, 1946, 1947, 1948, 1949, 1952, 1954, 1955, 1956, 1957, 1958, 1960, 1961, 1963, 1965, 1966, 1969, 1970, 1971, 1972, 1974, 1975, 1976, 1977, 1978, 1979, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1996, 1999, 2000, 2001, 2003, 2004, 2009, 2016, 2018, 2020, 2022, 2023, 2024.
 - Temporadas sem tabela para conferir: 1925, 1933.
-- Temporadas com menos jogos do que o ogol: 1923 (19 de 21), 1926 (31 de 36), 1927 (58 de 59), 1930 (42 de 52), 1931 (22 de 55), 1936 (9 de 36), 1939 (44 de 45), 1940 (23 de 30), 1942 (30 de 36), 1976 (189 de 251), 1982 (200 de 201), 2020 (72 de 75), 2021 (72 de 75), 2022 (73 de 78), 2023 (59 de 66), 2024 (60 de 66), 2025 (54 de 60), 2026 (53 de 59).
+- Temporadas com menos jogos do que o ogol: 1923 (19 de 21), 1926 (31 de 36), 1927 (58 de 59), 1930 (42 de 52), 1931 (22 de 55), 1936 (9 de 36), 1939 (44 de 45), 1940 (23 de 30), 1942 (30 de 36), 1955 (91 de 92), 1976 (189 de 251), 1982 (200 de 201), 2020 (72 de 75), 2021 (72 de 75), 2022 (73 de 78), 2023 (59 de 66), 2024 (60 de 66), 2025 (54 de 60), 2026 (53 de 59).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -34,10 +34,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
 | 1910s | 85 | 100% | 0% | 0% | 0% | 0% | 0% | 61% | 0.0 |
-| 1920s | 377 | 100% | 2% | 0% | 0% | 0% | 0% | 62% | 0.0 |
-| 1930s | 426 | 100% | 0% | 10% | 0% | 0% | 0% | 84% | 0.0 |
+| 1920s | 376 | 100% | 2% | 0% | 0% | 0% | 0% | 62% | 0.0 |
+| 1930s | 425 | 100% | 0% | 10% | 0% | 0% | 0% | 85% | 0.0 |
 | 1940s | 474 | 100% | 0% | 0% | 0% | 0% | 0% | 95% | 0.0 |
-| 1950s | 1026 | 100% | 0% | 5% | 0% | 0% | 0% | 96% | 0.0 |
+| 1950s | 1025 | 100% | 0% | 5% | 0% | 0% | 0% | 96% | 0.0 |
 | 1960s | 1594 | 100% | 0% | 25% | 0% | 0% | 0% | 98% | 0.0 |
 | 1970s | 1732 | 100% | 0% | 87% | 0% | 0% | 0% | 93% | 0.0 |
 | 1980s | 1996 | 100% | 1% | 62% | 0% | 0% | 0% | 66% | 0.0 |
@@ -46,7 +46,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010s | 736 | 100% | 100% | 90% | 0% | 0% | 0% | 96% | 0.0 |
 | 2020s | 443 | 100% | 100% | 88% | 0% | 0% | 0% | 98% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 11501; ogol: 15.
+**Fonte de cada jogo:** RSSSF Brasil: 11499; ogol: 14.
 
 ## 5. Formato ao longo do tempo
 
@@ -397,7 +397,7 @@ Registradas nos módulos de `coleta/bra-mg-1/`; cada uma também aparece no rela
 - **mg1954.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)
 - **mg1955.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou); o 2º turno começa em outubro de 1955 (a data de cima é a de um desempate jogado em abril de 1956)
 - **mg1956.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)
-- **mg1957.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)
+- **mg1957.htm:** "(2)," digitado "(20,"; letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)
 - **mg1958.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)
 - **mg1959.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou); a zona metalúrgica é outra chave do torneio de classificação (vinha depois do desempate da zona do sertão)
 - **mg1960.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; placar com travessão ("1–2"); frase ("X are qualified ..."), não título de fase; público "Att: 535" (o leitor comum lê "att:"); linha de tabela de clube empatado sem o número da posição; "A bt B": vitória do A, placar desconhecido; W.O. "1-WO" / "WO-1" (o WO marca quem faltou)

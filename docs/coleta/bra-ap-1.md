@@ -89,11 +89,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2006 | RSSSF | 6 | 34 (0) | 121 | 0 | 2 / 0 | São José-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF | 6 | 34 (0) | 106 | 0 | 3 / 0 | Trem | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF | 10 | 48 (0) | 138 | 0 | 2 / 0 | Cristal | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF | 11 | 46 (0) | 140 | 107 | 5 / 0 | São José-AP | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2009 | RSSSF | 11 | 46 (0) | 140 | 107 | 5 / 0 | São José-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF | 5 | 20 (0) | 61 | 32 | 0 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF | 10 | 53 (0) | 120 | 0 | 4 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 8 | 44 (44) | 107 | 1 | 0 / 0 | Oratório | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 8 | 47 (47) | 124 | 114 | 3 / 1 | Santos-AP | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2013 | RSSSF + ogol | 8 | 47 (47) | 124 | 114 | 3 / 1 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 4 | 14 (14) | 29 | 29 | 2 / 0 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 9 | 42 (42) | 107 | 107 | 1 / 1 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 5 | 23 (23) | 66 | 66 | 2 / 0 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 135, de 1902 a 2026.
-- **Jogos:** 21849; **gols:** 64382; **gols com autor:** 6870 (11%); **cartões:** 0.
+- **Jogos:** 21849; **gols:** 64382; **gols com autor:** 6896 (11%); **cartões:** 0.
 - **Clubes:** 112; **artilheiros:** 135 temporadas com artilheiro (161 linhas, com empates).
 - **Classificação final:** 135 temporadas; **rodada a rodada:** 22 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2454 linhas.
@@ -47,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010s | 1594 | 100% | 100% | 93% | 1% | 1% | 6% | 95% | 0.0 |
 | 2020s | 696 | 100% | 100% | 76% | 0% | 0% | 0% | 79% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 21642; ogol: 190; Futebol Nacional: 17.
+**Fonte de cada jogo:** RSSSF Brasil: 21645; ogol: 187; Futebol Nacional: 17.
 
 ## 5. Formato ao longo do tempo
 
@@ -479,7 +479,7 @@ Registradas nos módulos de `coleta/bra-sp-1/`; cada uma também aparece no rela
 - **sp2011.htm:** letras trocadas por "�" na página; a página traz o Troféu do Interior (torneio à parte)
 - **sp2012.htm:** letras trocadas por "�" na página; a página traz o Troféu do Interior (torneio à parte)
 - **sp2013.htm:** letras trocadas por "�" na página; a página traz o Troféu do Interior (torneio à parte)
-- **sp2014.htm:** letras trocadas por "�" na página; nomes de clube quebrados em duas linhas
+- **sp2014.htm:** letras trocadas por "�" na página; gol contra sem o ")"; nomes de clube quebrados em duas linhas
 - **sp2015.htm:** letras trocadas por "�" na página
 - **sp2016.htm:** letras trocadas por "�" na página; títulos das tabelas dos grupos
 - **sp2017.htm:** letras trocadas por "�" na página; a página traz o Troféu do Interior (torneio à parte); títulos das tabelas dos grupos

@@ -1208,7 +1208,7 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
     # final. O expulso que parou antes não é isento (RO 1975)
     fases_clube: dict[str, set] = defaultdict(set)   # fases de liga com alcance
     fora_clube: dict[str, set] = defaultdict(set)   # o torneio de rebaixamento de cada clube
-    sinal: dict[str, set] = defaultdict(set)   # (fase, com grupo) das fases com alcance que o clube jogou, sem as de turno
+    sinal: dict[str, set] = defaultdict(set)   # (fase, False) das fases com alcance que o clube jogou, sem as de turno
     jogou: dict[str, set] = defaultdict(set)   # todas as fases com alcance que o clube jogou (o mata-mata da D-292)
     for p in partidas:
         o = ordem_fase.get(p.fase, 0)
@@ -1217,8 +1217,11 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
                 fases_clube[c].add(p.fase)
             elif p.fase in fases_liga:
                 fora_clube[c].add(p.fase)
-            if o > 0 and "Turno" not in p.fase:   # (sem as fases de dentro de um turno: o mata-mata de turno não é
-                sinal[c].add((p.fase, bool(p.grupo)))   # isenção; AP 2000)
+            # (sem as fases de dentro de um turno: o mata-mata de turno não é isenção, AP 2000; sem os desempates, que só
+            # alguns jogam: PR 1981, RC5-582; e só a fase, sem o grupo: o rótulo de grupo partido não é isenção, CE 2024,
+            # RO 1997, AP 1976, RC5-579)
+            if o > 0 and "Turno" not in p.fase and "Desempate" not in p.fase:
+                sinal[c].add((p.fase, False))
             if o > 0:
                 jogou[c].add(p.fase)
     nivel: dict = defaultdict(list)

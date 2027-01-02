@@ -102,7 +102,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1909-0028,1909,Fase única,,,1909-09-26,,Riachuelo-RJ,Fluminense,2,8,,,,,,,RSSSF Brasil,ogol:4323614,,Rua Magalhães Castro
 1909-0029,1909,Fase única,,,1909-10-03,,América-RJ,Mangueira,,,,,awd,,,,RSSSF Brasil,ogol:4323612,,W.O.: vitória do América-RJ
 1909-0030,1909,Fase única,,,1909-10-10,,Haddock Lobo,Botafogo,,,,,awd,,,,ogol,ogol:4323611,,"W.O.: vitória do Botafogo (a página dá 0-1); Futebol Nacional (0-WO: O Haddock Lobo não compareceu; D-59 A, BRARJ1-010)"
-1909-0031,1909,Fase única,,,1909-10-10,,Fluminense,Mangueira,,,,,awd,,,,RSSSF Brasil,ogol:4323610,[Oct 10] Haddock Lobo wo-0 Botafogo [Rua Voluntários da Pátria],W.O.: vitória do Fluminense
+1909-0031,1909,Fase única,,,1909-10-10,,Fluminense,Mangueira,,,,,awd,,,,RSSSF Brasil,ogol:4323610,,W.O.: vitória do Fluminense
 1909-0032,1909,Fase única,,,1909-10-24,,América-RJ,Riachuelo-RJ,3,0,,,,,,,RSSSF Brasil,ogol:4323609,,Rua Voluntários da Pátria
 1909-0033,1909,Fase única,,,1909-10-31,,Riachuelo-RJ,Haddock Lobo,6,2,,,,,,,RSSSF Brasil,ogol:4323608,,Rua Magalhães Castro
 1910-0001,1910,Fase única,,,1910-05-01,,América-RJ,Fluminense,2,5,,,,,,,RSSSF Brasil,ogol:4323599,,Rua Guanabara
@@ -499,7 +499,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1917-0068,1917,Fase única,,,1917-11-11,,América-RJ,Mangueira,4,2,,,,,,,RSSSF Brasil,ogol:4319801,,Rua Campos Salles
 1917-0069,1917,Fase única,,,1917-11-18,,Andarahy,Bangu,,,,,awd,,,,ogol,ogol:4319797,,"W.O.: vitória do Andarahy (a página dá 1-0); Futebol Nacional (WO-0: O Bangu não compareceu; D-59 A, BRARJ1-010)"
 1917-0070,1917,Fase única,,,1917-11-18,,Fluminense,Botafogo,1,2,,,,,,,RSSSF Brasil,ogol:4319795,,Rua Guanabara
-1917-0071,1917,Fase única,,,1917-11-18,,Carioca FC,Flamengo,3,5,,,,,,,RSSSF Brasil,ogol:4319796,[Nov 18] Andarahy 0-wo Bangu [Rua Pref. Serzedello Corrêa],Estrada Dona Castorina
+1917-0071,1917,Fase única,,,1917-11-18,,Carioca FC,Flamengo,3,5,,,,,,,RSSSF Brasil,ogol:4319796,,Estrada Dona Castorina
 1917-0072,1917,Fase única,,,1917-11-18,,América-RJ,São Cristóvão,2,1,,,,,,,RSSSF Brasil,ogol:4319798,,Rua Campos Salles
 1917-0073,1917,Fase única,,,1917-11-25,,Villa Isabel,Fluminense,1,4,,,,,,,RSSSF Brasil,ogol:4319792,,"Jd. Zoológico, V. Isabel"
 1917-0074,1917,Fase única,,,1917-11-25,,Botafogo,Flamengo,3,0,,,,,,,RSSSF Brasil,ogol:4319793,,Rua General Severiano
@@ -511,7 +511,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1917-0080,1917,Fase única,,,1917-12-09,,Andarahy,Botafogo,4,1,,,,,,,RSSSF Brasil,ogol:4319789,,Rua Pref. Serzedello Corrêa
 1917-0081,1917,Fase única,,,1917-12-16,,Bangu,Flamengo,,,,,awd,,,,ogol,ogol:4319786,,"W.O.: vitória do Flamengo (a página dá 0-1); Futebol Nacional (0-WO: O campo do Bangu estava interditado pela Liga, e a diretoria do Bangu não indicou outro local para o jogo. O Flamengo ganhou os pontos; D-59 A, BRARJ1-010)"
 1917-0082,1917,Fase única,,,1917-12-16,,Villa Isabel,Mangueira,1,2,,,,,,,RSSSF Brasil,ogol:4319784,,"Jd. Zoológico, V. Isabel"
-1917-0083,1917,Fase única,,,1917-12-16,,América-RJ,Andarahy,1,3,,,,,,,RSSSF Brasil,ogol:4319785,[Dec 16] Bangu wo-0 Flamengo,Rua Campos Salles
+1917-0083,1917,Fase única,,,1917-12-16,,América-RJ,Andarahy,1,3,,,,,,,RSSSF Brasil,ogol:4319785,,Rua Campos Salles
 1917-0084,1917,Fase única,,,1917-12-23,,São Cristóvão,Bangu,5,0,,,,,,,RSSSF Brasil,ogol:4319781,,Rua Figueira de Mello
 1917-0085,1917,Fase única,,,1917-12-23,,Flamengo,Fluminense,2,2,,,,,,,RSSSF Brasil,ogol:4319782,,Rua Paysandu
 1917-0086,1917,Fase única,,,1917-12-23,,Carioca FC,América-RJ,1,4,,,,,,,RSSSF Brasil,ogol:4319783,,Estrada Dona Castorina
@@ -555,7 +555,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1918-0033,1918,Fase única,,,1918-06-09,16:10,Villa Isabel,Bangu,6,2,,,,,,,RSSSF Brasil,ogol:4319360,,"Jd. Zoológico, Villa Isabel"
 1918-0034,1918,Fase única,,,1918-06-23,,São Cristóvão,Mangueira,3,0,,,,,,,RSSSF Brasil,ogol:4319359,,Rua Figueira de Mello
 1918-0035,1918,Fase única,,,1918-06-23,,Flamengo,Fluminense,0,3,,,,,,,RSSSF Brasil,ogol:4319356,,Rua Paysandu
-1918-0036,1918,Fase única,,,1918-06-23,,Andarahy,Carioca FC,6,0,,,,,,,RSSSF Brasil,ogol:4319357,[Jun 30] Mangueira wo-0 Botafogo [Rua Paysandu],Rua Pref. Serzedello Corrêa
+1918-0036,1918,Fase única,,,1918-06-23,,Andarahy,Carioca FC,6,0,,,,,,,RSSSF Brasil,ogol:4319357,,Rua Pref. Serzedello Corrêa
 1918-0037,1918,Fase única,,,1918-06-23,15:50,Bangu,Botafogo,0,3,,,,,,,RSSSF Brasil,ogol:4319358,,Rua Ferrer
 1918-0038,1918,Fase única,,,1918-06-30,,Mangueira,Botafogo,,,,,awd,,,,ogol,ogol:4319353,,"W.O.: vitória do Botafogo (a página dá 0-1); Futebol Nacional (0-WO: O Mangueira não compareceu; D-59 A, BRARJ1-010)"
 1918-0039,1918,Fase única,,,1918-06-30,,Carioca FC,Fluminense,0,6,,,,,,,RSSSF Brasil,ogol:4319354,,Estrada Dona Castorina
@@ -603,7 +603,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1918-0081,1918,Fase única,,,1918-12-15,,Flamengo,Andarahy,0,3,,,,,,,RSSSF Brasil,ogol:4319311,,Rua Paysandu
 1918-0082,1918,Fase única,,,1918-12-15,,Carioca FC,São Cristóvão,4,3,,,,,,,RSSSF Brasil,ogol:4319312,,Estrada Dona Castorina
 1918-0083,1918,Fase única,,,1918-12-22,,Fluminense,Carioca FC,,,,,awd,,,,ogol,ogol:4319310,,"W.O.: vitória do Carioca FC (a página dá 0-1); Futebol Nacional (0-WO: O Fluminense não compareceu; D-59 A, BRARJ1-010)"
-1918-0084,1918,Fase única,,,1918-12-22,,Botafogo,Andarahy,6,0,,,,,,,RSSSF Brasil,ogol:4319309,[Dec 22] Fluminense wo-0 Carioca [Rua Paysandu],Rua General Severiano
+1918-0084,1918,Fase única,,,1918-12-22,,Botafogo,Andarahy,6,0,,,,,,,RSSSF Brasil,ogol:4319309,,Rua General Severiano
 1918-0085,1918,Fase única,,,1918-12-25,,Flamengo,América-RJ,1,3,,,,,,,RSSSF Brasil,ogol:4319308,,Rua Paysandu
 1918-0086,1918,Fase única,,,1918-12-29,,Villa Isabel,Mangueira,4,3,,,,,,,RSSSF Brasil,ogol:4319305,,"Jd. Zoológico, V. Isabel"
 1918-0087,1918,Fase única,,,1918-12-29,,São Cristóvão,Flamengo,5,1,,,,,,,RSSSF Brasil,ogol:4319306,,Rua Figueira de Mello
@@ -695,12 +695,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1919-0081,1919,Fase única,,,1919-12-21,,Andarahy,América-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4319123,,Rua Pref. Serzedello Corrêa
 1919-0082,1919,Fase única,,,1919-12-25,,Bangu,Andarahy,,,,,awd,,,,ogol,ogol:4319118,,"W.O.: vitória do Bangu (a página dá 1-0); Futebol Nacional (WO-0: O Andarahy não compareceu; D-59 A, BRARJ1-010)"
 1919-0083,1919,Fase única,,,1919-12-25,,Mangueira,São Cristóvão,0,1,,,,,,,RSSSF Brasil,ogol:4319116,,Rua P. Serzedello Corrêa
-1919-0084,1919,Fase única,,,1919-12-25,,Botafogo,Carioca FC,6,2,,,,,,,RSSSF Brasil,ogol:4319117,[Dec 25] Bangu 0-wo Andarahy [Rua Ferrer],Rua General Severiano
+1919-0084,1919,Fase única,,,1919-12-25,,Botafogo,Carioca FC,6,2,,,,,,,RSSSF Brasil,ogol:4319117,,Rua General Severiano
 1919-0085,1919,Fase única,,,1919-12-25,,América-RJ,Villa Isabel,0,1,,,,,,,RSSSF Brasil,ogol:4319119,,Rua Campos Salles
 1919-0086,1919,Fase única,,,1919-12-28,,Bangu,Flamengo,,,,,awd,,,,ogol,ogol:4319115,,W.O.: vitória do Bangu (o ogol não diz o vencedor; vencedor pela tabela publicada)
 1919-0087,1919,Fase única,,,1919-12-28,,São Cristóvão,Carioca FC,6,0,,,,,,,RSSSF Brasil,ogol:4319112,,Rua Figueira de Mello
 1919-0088,1919,Fase única,,,1919-12-28,,Mangueira,Villa Isabel,1,1,,,,,,,RSSSF Brasil,ogol:4319113,,Rua P. Serzedello Corrêa
-1919-0089,1919,Fase única,,,1919-12-28,,Fluminense,América-RJ,4,1,,,,,,,RSSSF Brasil,ogol:4319114,[Dec 28] Bangu 0-wo Flamengo [Rua Ferrer],Laranjeiras
+1919-0089,1919,Fase única,,,1919-12-28,,Fluminense,América-RJ,4,1,,,,,,,RSSSF Brasil,ogol:4319114,,Laranjeiras
 1919-0090,1919,Fase única,,,1919-12-31,,São Cristóvão,Botafogo,2,1,,,,,,,RSSSF Brasil,ogol:4319111,,Rua Figueira de Mello
 1919-0091,1919,Fase única,,,1920-01-06,,Andarahy,Mangueira,3,2,,,,,,,RSSSF Brasil,ogol:4319110,,Rua P. Serzedello Corrêa
 1920-0001,1920,Fase única,,,1920-04-11,,Palmeiras-RJ,América-RJ,3,6,,,,,,,RSSSF Brasil,ogol:4316927,,Rua Pref. Serzedello Corrêa
@@ -786,7 +786,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1920-0081,1920,Fase única,,,1920-12-05,,América-RJ,Flamengo,0,0,,,,,,,RSSSF Brasil,ogol:4317006,,Rua Campos Salles
 1920-0082,1920,Fase única,,,1920-12-12,,Bangu,São Cristóvão,,,,,awd,,,,ogol,ogol:4317009,,W.O.: vitória do Bangu (o ogol não diz o vencedor; vencedor pela tabela publicada)
 1920-0083,1920,Fase única,,,1920-12-12,,Palmeiras-RJ,Andarahy,1,4,,,,,,,RSSSF Brasil,ogol:4317007,,Rua Campos Salles
-1920-0084,1920,Fase única,,,1920-12-12,,Mangueira,Fluminense,2,3,,,,,,,RSSSF Brasil,ogol:4317008,[Dec 12] Bangu 0-wo São Cristóvão [Rua Ferrer],Rua Paysandu
+1920-0084,1920,Fase única,,,1920-12-12,,Mangueira,Fluminense,2,3,,,,,,,RSSSF Brasil,ogol:4317008,,Rua Paysandu
 1920-0085,1920,Fase única,,,1920-12-19,,Villa Isabel,Andarahy,1,0,,,,,,,RSSSF Brasil,ogol:4317010,,"Jd. Zoológico, Villa Isabel"
 1920-0086,1920,Fase única,,,1920-12-19,,São Cristóvão,América-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4317011,,Rua Figueira de Mello
 1920-0087,1920,Fase única,,,1920-12-19,,Fluminense,Flamengo,2,2,,,,,,,RSSSF Brasil,ogol:4317012,,Laranjeiras
@@ -965,7 +965,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1922-0083,1922,Primeira fase,Série A,,1922-07-16,,Andarahy,Flamengo,1,4,,,,,,,RSSSF Brasil,ogol:4319237,,Rua Pref. Serzedello Corrêa
 1922-0084,1922,Primeira fase,Série A,,1922-07-16,,América-RJ,São Cristóvão,3,1,,,,,,,RSSSF Brasil,ogol:4319238,,Rua Campos Salles
 1922-0085,1922,Primeira fase,Série A,,1922-07-23,,Botafogo,América-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4319239,,Rua General Severiano
-1922-0086,1922,Primeira fase,Série A,,1922-07-23,16:00,Bangu,Flamengo,2,3,,,,,,,RSSSF Brasil,ogol:4319240,[Sep 01] Fluminense 0-wo América [rematch],Rua Ferrer
+1922-0086,1922,Primeira fase,Série A,,1922-07-23,16:00,Bangu,Flamengo,2,3,,,,,,,RSSSF Brasil,ogol:4319240,,Rua Ferrer
 1923-0001,1923,Série B,,,1923-04-15,,River-RJ,Villa Isabel,2,2,,,,,,,RSSSF Brasil,,,Rua Pref. Serzedello Corrêa
 1923-0002,1923,Série B,,,1923-04-15,,Americano FC Rio,Mackenzie-RJ,0,1,,,,,,,RSSSF Brasil,,,Rua Moraes e Silva
 1923-0003,1923,Série B,,,1923-04-22,,Carioca FC,Americano FC Rio,7,2,,,,,,,RSSSF Brasil,,,Estrada Dona Castorina
@@ -1079,7 +1079,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1923-0111,1923,Primeira fase,Série A,,1923-08-19,15:50,Bangu,Vasco,2,2,,,,,,,RSSSF Brasil,ogol:4319919,,Rua Ferrer
 1923-0112,1923,Primeira fase,Série A,,1923-08-26,,Andarahy,Botafogo,,,,,awd,,,,ogol,ogol:4319922,,W.O.: vitória do Andarahy (o ogol não diz o vencedor; vencedor pela tabela publicada)
 1923-0113,1923,Primeira fase,Série A,,1923-08-26,,Fluminense,São Cristóvão,0,1,,,,,,,RSSSF Brasil,ogol:4319920,,Laranjeiras
-1923-0114,1923,Primeira fase,Série A,,1923-08-26,,Flamengo,América-RJ,1,3,,,,,,,RSSSF Brasil,ogol:4319921,[Aug 26] Andarahy 0-wo Botafogo [Rua Pref. Serzedello Corrêa],Rua Paysandu
+1923-0114,1923,Primeira fase,Série A,,1923-08-26,,Flamengo,América-RJ,1,3,,,,,,,RSSSF Brasil,ogol:4319921,,Rua Paysandu
 1924 LMDT-0001,1924 LMDT,Primeira fase,Série A,,1924-05-25,,Vasco,Villa Isabel,3,1,,,,,,,RSSSF Brasil,ogol:4320259,,
 1924 LMDT-0002,1924 LMDT,Primeira fase,Série A,,1924-05-25,,Palmeiras-RJ,River-RJ,3,3,,,,,,,RSSSF Brasil,ogol:4320260,,
 1924 LMDT-0003,1924 LMDT,Primeira fase,Série A,,1924-05-25,,Carioca FC,Andarahy,1,1,,,,,,,RSSSF Brasil,ogol:4320261,,
@@ -1134,105 +1134,108 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1924 LMDT-0052,1924 LMDT,Primeira fase,Série A,,1924-10-19,,Palmeiras-RJ,Mackenzie-RJ,4,4,,,,,,,RSSSF Brasil,ogol:4320310,,
 1924 LMDT-0053,1924 LMDT,Primeira fase,Série A,,1924-10-19,,Andarahy,River-RJ,3,0,,,,,,,RSSSF Brasil,ogol:4320311,,
 1924 LMDT-0054,1924 LMDT,Primeira fase,Série A,,1924-10-26,,Mackenzie-RJ,Andarahy,1,9,,,,,,,RSSSF Brasil,ogol:4320312,,
-1924 LMDT-0055,1924 LMDT,Primeira fase,Série A,,1924-10-26,,River-RJ,Vasco,1,3,,,,,,,RSSSF Brasil,ogol:4320313,[Nov 02] Carioca 0-wo Villa Isabel,
-1924 LMDT-0056,1924 LMDT,Primeira fase,Série B,,1924-05-25,,Bonsucesso,Metropolitano-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320315,,
-1924 LMDT-0057,1924 LMDT,Primeira fase,Série B,,1924-05-25,,Americano FC Rio,São Paulo-Rio,1,2,,,,,,,RSSSF Brasil,ogol:4320316,,*
-1924 LMDT-0058,1924 LMDT,Primeira fase,Série B,,1924-05-25,,Confiança-RJ,Fidalgo,0,1,,,,,,,RSSSF Brasil,ogol:4320317,,
-1924 LMDT-0059,1924 LMDT,Primeira fase,Série B,,1924-06-01,,Metropolitano-RJ,São Paulo-Rio,0,0,,,,,,,RSSSF Brasil,ogol:4320318,,*
-1924 LMDT-0060,1924 LMDT,Primeira fase,Série B,,1924-06-01,,Bonsucesso,Americano FC Rio,2,1,,,,,,,RSSSF Brasil,ogol:4320319,,
-1924 LMDT-0061,1924 LMDT,Primeira fase,Série B,,1924-06-01,,Esperança-RJ,Progresso-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4320320,,
-1924 LMDT-0062,1924 LMDT,Primeira fase,Série B,,1924-06-08,,Bonsucesso,Progresso-RJ,3,1,,,,,,,RSSSF Brasil,ogol:4320321,,
-1924 LMDT-0063,1924 LMDT,Primeira fase,Série B,,1924-06-08,,Fidalgo,Esperança-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320322,,
-1924 LMDT-0064,1924 LMDT,Primeira fase,Série B,,1924-06-08,,São Paulo-Rio,Confiança-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4320323,,"*; match awarded as win of Americano FC, Metropolitano e Confiança due to"
-1924 LMDT-0065,1924 LMDT,Primeira fase,Série B,,1924-06-15,,Bonsucesso,Fidalgo,3,2,,,,,,,RSSSF Brasil,ogol:4320324,,
-1924 LMDT-0066,1924 LMDT,Primeira fase,Série B,,1924-06-15,,Esperança-RJ,Americano FC Rio,4,2,,,,,,,RSSSF Brasil,ogol:4320325,,
-1924 LMDT-0067,1924 LMDT,Primeira fase,Série B,,1924-06-15,,Metropolitano-RJ,Progresso-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4320326,,
-1924 LMDT-0068,1924 LMDT,Primeira fase,Série B,,1924-06-22,,Metropolitano-RJ,Americano FC Rio,3,1,,,,,,,RSSSF Brasil,ogol:4320327,,
-1924 LMDT-0069,1924 LMDT,Primeira fase,Série B,,1924-06-22,,Bonsucesso,Confiança-RJ,3,3,,,,,,,RSSSF Brasil,ogol:4320328,,
-1924 LMDT-0070,1924 LMDT,Primeira fase,Série B,,1924-06-22,,São Paulo-Rio,Fidalgo,1,0,,,,,,,RSSSF Brasil,ogol:4320329,,
-1924 LMDT-0071,1924 LMDT,Primeira fase,Série B,,1924-06-29,,Metropolitano-RJ,Esperança-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4320330,,
-1924 LMDT-0072,1924 LMDT,Primeira fase,Série B,,1924-06-29,,Progresso-RJ,Americano FC Rio,0,2,,,,,,,RSSSF Brasil,ogol:4320331,,
-1924 LMDT-0073,1924 LMDT,Primeira fase,Série B,,1924-06-29,,Bonsucesso,São Paulo-Rio,1,2,,,,,,,RSSSF Brasil,ogol:4320332,,
-1924 LMDT-0074,1924 LMDT,Primeira fase,Série B,,1924-07-06,,Progresso-RJ,Fidalgo,3,4,,,,,,,RSSSF Brasil,ogol:4320333,,
-1924 LMDT-0075,1924 LMDT,Primeira fase,Série B,,1924-07-06,,Esperança-RJ,Confiança-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4320334,,
-1924 LMDT-0076,1924 LMDT,Primeira fase,Série B,,1924-07-13,,São Paulo-Rio,Progresso-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4320335,,
-1924 LMDT-0077,1924 LMDT,Primeira fase,Série B,,1924-07-13,,Metropolitano-RJ,Fidalgo,1,4,,,,,,,RSSSF Brasil,ogol:4320336,,
-1924 LMDT-0078,1924 LMDT,Primeira fase,Série B,,1924-07-13,,Americano FC Rio,Confiança-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4320337,,
-1924 LMDT-0079,1924 LMDT,Primeira fase,Série B,,1924-07-20,,São Paulo-Rio,Esperança-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4320338,,
-1924 LMDT-0080,1924 LMDT,Primeira fase,Série B,,1924-07-20,,Confiança-RJ,Progresso-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4320339,,
-1924 LMDT-0081,1924 LMDT,Primeira fase,Série B,,1924-07-20,,Americano FC Rio,Fidalgo,2,3,,,,,,,RSSSF Brasil,ogol:4320340,,
-1924 LMDT-0082,1924 LMDT,Primeira fase,Série B,,1924-07-27,,Esperança-RJ,Bonsucesso,1,2,,,,,,,RSSSF Brasil,ogol:4320341,,
-1924 LMDT-0083,1924 LMDT,Primeira fase,Série B,,1924-07-27,,Confiança-RJ,Metropolitano-RJ,5,3,,,,,,,RSSSF Brasil,ogol:4320342,,
-1924 LMDT-0084,1924 LMDT,Primeira fase,Série B,,1924-08-03,,Fidalgo,Confiança-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4320343,,
-1924 LMDT-0085,1924 LMDT,Primeira fase,Série B,,1924-08-03,,Esperança-RJ,Metropolitano-RJ,2,3,,,,,,,RSSSF Brasil,ogol:4320344,,
-1924 LMDT-0086,1924 LMDT,Primeira fase,Série B,,1924-08-03,,São Paulo-Rio,Americano FC Rio,2,1,,,,,,,RSSSF Brasil,ogol:4320345,,
-1924 LMDT-0087,1924 LMDT,Primeira fase,Série B,,1924-08-10,,Progresso-RJ,Metropolitano-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4320346,,
-1924 LMDT-0088,1924 LMDT,Primeira fase,Série B,,1924-08-10,,Confiança-RJ,São Paulo-Rio,1,2,,,,,,,RSSSF Brasil,ogol:4320347,,
-1924 LMDT-0089,1924 LMDT,Primeira fase,Série B,,1924-08-17,,Confiança-RJ,Bonsucesso,4,5,,,,,,,RSSSF Brasil,ogol:4320348,,
-1924 LMDT-0090,1924 LMDT,Primeira fase,Série B,,1924-08-17,,São Paulo-Rio,Metropolitano-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4320349,,
-1924 LMDT-0091,1924 LMDT,Primeira fase,Série B,,1924-08-17,,Americano FC Rio,Esperança-RJ,4,1,,,,,,,RSSSF Brasil,ogol:4320350,,
-1924 LMDT-0092,1924 LMDT,Primeira fase,Série B,,1924-08-24,,Progresso-RJ,Esperança-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4320351,,
-1924 LMDT-0093,1924 LMDT,Primeira fase,Série B,,1924-08-24,,Fidalgo,Bonsucesso,0,3,,,,,,,RSSSF Brasil,ogol:4320352,,
-1924 LMDT-0094,1924 LMDT,Primeira fase,Série B,,1924-08-31,,Progresso-RJ,Confiança-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4320353,,
-1924 LMDT-0095,1924 LMDT,Primeira fase,Série B,,1924-08-31,,Americano FC Rio,Metropolitano-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4320354,,
-1924 LMDT-0096,1924 LMDT,Primeira fase,Série B,,1924-09-07,,Fidalgo,São Paulo-Rio,1,1,,,,,,,RSSSF Brasil,ogol:4320355,,
-1924 LMDT-0097,1924 LMDT,Primeira fase,Série B,,1924-09-07,,Progresso-RJ,Bonsucesso,1,1,,,,,,,RSSSF Brasil,ogol:4320356,,
-1924 LMDT-0098,1924 LMDT,Primeira fase,Série B,,1924-09-14,,São Paulo-Rio,Bonsucesso,1,5,,,,,,,RSSSF Brasil,ogol:4320357,,
-1924 LMDT-0099,1924 LMDT,Primeira fase,Série B,,1924-09-14,,Esperança-RJ,Fidalgo,1,0,,,,,,,RSSSF Brasil,ogol:4320358,,
-1924 LMDT-0100,1924 LMDT,Primeira fase,Série B,,1924-09-14,,Americano FC Rio,Progresso-RJ,3,0,,,,,,,RSSSF Brasil,ogol:4320359,,
-1924 LMDT-0101,1924 LMDT,Primeira fase,Série B,,1924-10-05,,Fidalgo,Metropolitano-RJ,0,0,,,,,,,RSSSF Brasil,ogol:4320360,,
-1924 LMDT-0102,1924 LMDT,Primeira fase,Série B,,1924-10-05,,Bonsucesso,Esperança-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4320361,,
-1924 LMDT-0103,1924 LMDT,Primeira fase,Série B,,1924-10-12,,Metropolitano-RJ,Confiança-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4320362,,
-1924 LMDT-0104,1924 LMDT,Primeira fase,Série B,,1924-10-12,,Fidalgo,Americano FC Rio,1,0,,,,,,,RSSSF Brasil,ogol:4320363,,
-1924 LMDT-0105,1924 LMDT,Primeira fase,Série B,,1924-10-19,,Confiança-RJ,Esperança-RJ,4,0,,,,,,,RSSSF Brasil,ogol:4320364,,
-1924 LMDT-0106,1924 LMDT,Primeira fase,Série B,,1924-10-19,,Americano FC Rio,Bonsucesso,0,3,,,,,,,RSSSF Brasil,ogol:4320365,,
-1924 LMDT-0107,1924 LMDT,Primeira fase,Série B,,1924-10-26,,Metropolitano-RJ,Bonsucesso,1,3,,,,,,,RSSSF Brasil,ogol:4320366,,
-1924 LMDT-0108,1924 LMDT,Primeira fase,Série B,,1924-10-26,,Fidalgo,Progresso-RJ,4,0,,,,,,,RSSSF Brasil,ogol:4320367,,
-1924 LMDT-0109,1924 LMDT,Primeira fase,Série B,,1924-10-26,,Esperança-RJ,São Paulo-Rio,2,3,,,,,,,RSSSF Brasil,ogol:4320368,[Oct 26] Confiança 0-wo Americano FC [Nov 02] Progresso wo-0 São Paulo-Rio,
-1924 LMDT-0110,1924 LMDT,Primeira fase,Série C,,1924-05-25,,Engenho de Dentro,Modesto,2,1,,,,,,,RSSSF Brasil,ogol:4320371,,
-1924 LMDT-0111,1924 LMDT,Primeira fase,Série C,,1924-05-25,,SC Everest-RJ,Independência-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320372,,
-1924 LMDT-0112,1924 LMDT,Primeira fase,Série C,,1924-06-01,,Modesto,Ramos,5,0,,,,,,,RSSSF Brasil,ogol:4320373,,
-1924 LMDT-0113,1924 LMDT,Primeira fase,Série C,,1924-06-01,,Campo Grande-RJ,Olaria,1,0,,,,,,,RSSSF Brasil,ogol:4320374,,
-1924 LMDT-0114,1924 LMDT,Primeira fase,Série C,,1924-06-08,,Ramos,Engenho de Dentro,0,5,,,,,,,RSSSF Brasil,ogol:4320375,,
-1924 LMDT-0115,1924 LMDT,Primeira fase,Série C,,1924-06-08,,Independência-RJ,Campo Grande-RJ,0,1,,,,,,,RSSSF Brasil,ogol:4320376,,
-1924 LMDT-0116,1924 LMDT,Primeira fase,Série C,,1924-06-15,,Olaria,Independência-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4320377,,
-1924 LMDT-0117,1924 LMDT,Primeira fase,Série C,,1924-06-15,,Modesto,SC Everest-RJ,2,3,,,,,,,RSSSF Brasil,ogol:4320378,,
-1924 LMDT-0118,1924 LMDT,Primeira fase,Série C,,1924-06-22,,Campo Grande-RJ,Modesto,0,2,,,,,,,RSSSF Brasil,ogol:4320379,,
-1924 LMDT-0119,1924 LMDT,Primeira fase,Série C,,1924-06-22,,SC Everest-RJ,Ramos,5,0,,,,,,,RSSSF Brasil,ogol:4320380,,
-1924 LMDT-0120,1924 LMDT,Primeira fase,Série C,,1924-06-29,,Campo Grande-RJ,Ramos,1,2,,,,,,,RSSSF Brasil,ogol:4320381,,
-1924 LMDT-0121,1924 LMDT,Primeira fase,Série C,,1924-06-29,,Independência-RJ,Modesto,0,6,,,,,,,RSSSF Brasil,ogol:4320382,,
-1924 LMDT-0122,1924 LMDT,Primeira fase,Série C,,1924-07-06,,Engenho de Dentro,Olaria,3,1,,,,,,,RSSSF Brasil,ogol:4320383,,
-1924 LMDT-0123,1924 LMDT,Primeira fase,Série C,,1924-07-06,,Ramos,Independência-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4320384,,
-1924 LMDT-0124,1924 LMDT,Primeira fase,Série C,,1924-07-13,,SC Everest-RJ,Engenho de Dentro,2,2,,,,,,,RSSSF Brasil,ogol:4320385,,
-1924 LMDT-0125,1924 LMDT,Primeira fase,Série C,,1924-07-13,,Olaria,Modesto,2,2,,,,,,,RSSSF Brasil,ogol:4320386,,
-1924 LMDT-0126,1924 LMDT,Primeira fase,Série C,,1924-07-20,,Engenho de Dentro,Campo Grande-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4320387,,
-1924 LMDT-0127,1924 LMDT,Primeira fase,Série C,,1924-07-20,,Olaria,SC Everest-RJ,3,3,,,,,,,RSSSF Brasil,ogol:4320388,,
-1924 LMDT-0128,1924 LMDT,Primeira fase,Série C,,1924-07-27,,Engenho de Dentro,Independência-RJ,,,,,awd,,,,ogol,ogol:4320390,,W.O.: vitória do Engenho de Dentro (o ogol não diz o vencedor; vencedor pela tabela publicada)
-1924 LMDT-0129,1924 LMDT,Primeira fase,Série C,,1924-07-27,,Ramos,Olaria,1,2,,,,,,,RSSSF Brasil,ogol:4320389,[Jul 27] Engenho de Dentro 0-wo Independência,*
-1924 LMDT-0130,1924 LMDT,Primeira fase,Série C,,1924-07-27,,Campo Grande-RJ,SC Everest-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4320391,,
-1924 LMDT-0131,1924 LMDT,Primeira fase,Série C,,1924-08-03,,Independência-RJ,Ramos,4,2,,,,,,,RSSSF Brasil,ogol:4320392,,
-1924 LMDT-0132,1924 LMDT,Primeira fase,Série C,,1924-08-03,,Olaria,Campo Grande-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4320393,,
-1924 LMDT-0133,1924 LMDT,Primeira fase,Série C,,1924-08-10,,Independência-RJ,SC Everest-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4320394,,
-1924 LMDT-0134,1924 LMDT,Primeira fase,Série C,,1924-08-10,,Ramos,Modesto,0,7,,,,,,,RSSSF Brasil,ogol:4320395,,
-1924 LMDT-0135,1924 LMDT,Primeira fase,Série C,,1924-08-17,,Olaria,Ramos,4,2,,,,,,,RSSSF Brasil,ogol:4320396,,
-1924 LMDT-0136,1924 LMDT,Primeira fase,Série C,,1924-08-17,,Campo Grande-RJ,Engenho de Dentro,0,1,,,,,,,RSSSF Brasil,ogol:4320397,,
-1924 LMDT-0137,1924 LMDT,Primeira fase,Série C,,1924-08-31,,Modesto,Campo Grande-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4320398,,**
-1924 LMDT-0138,1924 LMDT,Primeira fase,Série C,,1924-08-31,,Olaria,Engenho de Dentro,0,3,,,,,,,RSSSF Brasil,ogol:4320399,,
-1924 LMDT-0139,1924 LMDT,Primeira fase,Série C,,1924-09-07,,Ramos,Campo Grande-RJ,0,2,,,,,,,RSSSF Brasil,ogol:4320400,,
-1924 LMDT-0140,1924 LMDT,Primeira fase,Série C,,1924-09-14,,Modesto,Independência-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320401,,
-1924 LMDT-0141,1924 LMDT,Primeira fase,Série C,,1924-09-14,,Ramos,SC Everest-RJ,0,2,,,,,,,RSSSF Brasil,ogol:4320402,,
-1924 LMDT-0142,1924 LMDT,Primeira fase,Série C,,1924-10-05,,Independência-RJ,Olaria,7,0,,,,,,,RSSSF Brasil,ogol:4320403,,
-1924 LMDT-0143,1924 LMDT,Primeira fase,Série C,,1924-10-05,,Engenho de Dentro,SC Everest-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320404,[Oct 12] Modesto 0-wo Olaria,
-1924 LMDT-0144,1924 LMDT,Primeira fase,Série C,,1924-10-12,,Modesto,Olaria,,,,,awd,,,,ogol,ogol:4320405,,W.O.: vitória do Modesto (o ogol não diz o vencedor; vencedor pela tabela publicada)
-1924 LMDT-0145,1924 LMDT,Primeira fase,Série C,,1924-10-12,,Independência-RJ,Engenho de Dentro,2,4,,,,,,,RSSSF Brasil,ogol:4320406,,
-1924 LMDT-0146,1924 LMDT,Primeira fase,Série C,,1924-10-12,,SC Everest-RJ,Campo Grande-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320407,[Oct 19] Everest 0-wo Olaria,
-1924 LMDT-0147,1924 LMDT,Primeira fase,Série C,,1924-10-19,,SC Everest-RJ,Olaria,,,,,awd,,,,ogol,ogol:4320408,,W.O.: vitória do SC Everest-RJ (o ogol não diz o vencedor; vencedor pela tabela publicada)
-1924 LMDT-0148,1924 LMDT,Primeira fase,Série C,,1924-10-19,,Engenho de Dentro,Ramos,14,1,,,,,,,RSSSF Brasil,ogol:4320409,,
-1924 LMDT-0149,1924 LMDT,Primeira fase,Série C,,1924-10-26,,Campo Grande-RJ,Independência-RJ,,,,,awd,,,,ogol,ogol:4320411,,W.O.: vitória do Campo Grande-RJ (o ogol não diz o vencedor; vencedor pela tabela publicada)
-1924 LMDT-0150,1924 LMDT,Primeira fase,Série C,,1924-10-26,,SC Everest-RJ,Modesto,0,2,,,,,,,RSSSF Brasil,ogol:4320410,,
-1924 LMDT-0151,1924 LMDT,Primeira fase,Série C,,1924-11-02,,Modesto,Engenho de Dentro,2,2,,,,,,,RSSSF Brasil,ogol:4320412,,
-1924 LMDT-0152,1924 LMDT,Fase final,,1,1924-11-23,,Vasco,Engenho de Dentro,5,0,,,,,,,RSSSF Brasil,ogol:4320413,,
-1924 LMDT-0153,1924 LMDT,Fase final,,2,1924-11-30,,Vasco,Bonsucesso,1,0,,,,,,,RSSSF Brasil,ogol:4320414,,
+1924 LMDT-0055,1924 LMDT,Primeira fase,Série A,,1924-10-26,,River-RJ,Vasco,1,3,,,,,,,RSSSF Brasil,ogol:4320313,,
+1924 LMDT-0056,1924 LMDT,Primeira fase,Série A,,1924-11-02,,Carioca FC,Villa Isabel,,,,,awd,,,,RSSSF Brasil,ogol:4320314,,W.O.: vitória do Carioca FC
+1924 LMDT-0057,1924 LMDT,Primeira fase,Série B,,1924-05-25,,Bonsucesso,Metropolitano-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320315,,
+1924 LMDT-0058,1924 LMDT,Primeira fase,Série B,,1924-05-25,,Americano FC Rio,São Paulo-Rio,1,2,,,,,,,RSSSF Brasil,ogol:4320316,,*
+1924 LMDT-0059,1924 LMDT,Primeira fase,Série B,,1924-05-25,,Confiança-RJ,Fidalgo,0,1,,,,,,,RSSSF Brasil,ogol:4320317,,
+1924 LMDT-0060,1924 LMDT,Primeira fase,Série B,,1924-06-01,,Metropolitano-RJ,São Paulo-Rio,0,0,,,,,,,RSSSF Brasil,ogol:4320318,,"match awarded as win of Americano FC, Metropolitano e Confiança due to"
+1924 LMDT-0061,1924 LMDT,Primeira fase,Série B,,1924-06-01,,Bonsucesso,Americano FC Rio,2,1,,,,,,,RSSSF Brasil,ogol:4320319,,
+1924 LMDT-0062,1924 LMDT,Primeira fase,Série B,,1924-06-01,,Esperança-RJ,Progresso-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4320320,,
+1924 LMDT-0063,1924 LMDT,Primeira fase,Série B,,1924-06-08,,Bonsucesso,Progresso-RJ,3,1,,,,,,,RSSSF Brasil,ogol:4320321,,
+1924 LMDT-0064,1924 LMDT,Primeira fase,Série B,,1924-06-08,,Fidalgo,Esperança-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320322,,
+1924 LMDT-0065,1924 LMDT,Primeira fase,Série B,,1924-06-08,,São Paulo-Rio,Confiança-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4320323,,*
+1924 LMDT-0066,1924 LMDT,Primeira fase,Série B,,1924-06-15,,Bonsucesso,Fidalgo,3,2,,,,,,,RSSSF Brasil,ogol:4320324,,
+1924 LMDT-0067,1924 LMDT,Primeira fase,Série B,,1924-06-15,,Esperança-RJ,Americano FC Rio,4,2,,,,,,,RSSSF Brasil,ogol:4320325,,
+1924 LMDT-0068,1924 LMDT,Primeira fase,Série B,,1924-06-15,,Metropolitano-RJ,Progresso-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4320326,,
+1924 LMDT-0069,1924 LMDT,Primeira fase,Série B,,1924-06-22,,Metropolitano-RJ,Americano FC Rio,3,1,,,,,,,RSSSF Brasil,ogol:4320327,,
+1924 LMDT-0070,1924 LMDT,Primeira fase,Série B,,1924-06-22,,Bonsucesso,Confiança-RJ,3,3,,,,,,,RSSSF Brasil,ogol:4320328,,
+1924 LMDT-0071,1924 LMDT,Primeira fase,Série B,,1924-06-22,,São Paulo-Rio,Fidalgo,1,0,,,,,,,RSSSF Brasil,ogol:4320329,,
+1924 LMDT-0072,1924 LMDT,Primeira fase,Série B,,1924-06-29,,Metropolitano-RJ,Esperança-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4320330,,
+1924 LMDT-0073,1924 LMDT,Primeira fase,Série B,,1924-06-29,,Progresso-RJ,Americano FC Rio,0,2,,,,,,,RSSSF Brasil,ogol:4320331,,
+1924 LMDT-0074,1924 LMDT,Primeira fase,Série B,,1924-06-29,,Bonsucesso,São Paulo-Rio,1,2,,,,,,,RSSSF Brasil,ogol:4320332,,
+1924 LMDT-0075,1924 LMDT,Primeira fase,Série B,,1924-07-06,,Progresso-RJ,Fidalgo,3,4,,,,,,,RSSSF Brasil,ogol:4320333,,
+1924 LMDT-0076,1924 LMDT,Primeira fase,Série B,,1924-07-06,,Esperança-RJ,Confiança-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4320334,,
+1924 LMDT-0077,1924 LMDT,Primeira fase,Série B,,1924-07-13,,São Paulo-Rio,Progresso-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4320335,,
+1924 LMDT-0078,1924 LMDT,Primeira fase,Série B,,1924-07-13,,Metropolitano-RJ,Fidalgo,1,4,,,,,,,RSSSF Brasil,ogol:4320336,,
+1924 LMDT-0079,1924 LMDT,Primeira fase,Série B,,1924-07-13,,Americano FC Rio,Confiança-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4320337,,
+1924 LMDT-0080,1924 LMDT,Primeira fase,Série B,,1924-07-20,,São Paulo-Rio,Esperança-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4320338,,
+1924 LMDT-0081,1924 LMDT,Primeira fase,Série B,,1924-07-20,,Confiança-RJ,Progresso-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4320339,,
+1924 LMDT-0082,1924 LMDT,Primeira fase,Série B,,1924-07-20,,Americano FC Rio,Fidalgo,2,3,,,,,,,RSSSF Brasil,ogol:4320340,,
+1924 LMDT-0083,1924 LMDT,Primeira fase,Série B,,1924-07-27,,Esperança-RJ,Bonsucesso,1,2,,,,,,,RSSSF Brasil,ogol:4320341,,
+1924 LMDT-0084,1924 LMDT,Primeira fase,Série B,,1924-07-27,,Confiança-RJ,Metropolitano-RJ,5,3,,,,,,,RSSSF Brasil,ogol:4320342,,
+1924 LMDT-0085,1924 LMDT,Primeira fase,Série B,,1924-08-03,,Fidalgo,Confiança-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4320343,,
+1924 LMDT-0086,1924 LMDT,Primeira fase,Série B,,1924-08-03,,Esperança-RJ,Metropolitano-RJ,2,3,,,,,,,RSSSF Brasil,ogol:4320344,,
+1924 LMDT-0087,1924 LMDT,Primeira fase,Série B,,1924-08-03,,São Paulo-Rio,Americano FC Rio,2,1,,,,,,,RSSSF Brasil,ogol:4320345,,
+1924 LMDT-0088,1924 LMDT,Primeira fase,Série B,,1924-08-10,,Progresso-RJ,Metropolitano-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4320346,,
+1924 LMDT-0089,1924 LMDT,Primeira fase,Série B,,1924-08-10,,Confiança-RJ,São Paulo-Rio,1,2,,,,,,,RSSSF Brasil,ogol:4320347,,
+1924 LMDT-0090,1924 LMDT,Primeira fase,Série B,,1924-08-17,,Confiança-RJ,Bonsucesso,4,5,,,,,,,RSSSF Brasil,ogol:4320348,,
+1924 LMDT-0091,1924 LMDT,Primeira fase,Série B,,1924-08-17,,São Paulo-Rio,Metropolitano-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4320349,,
+1924 LMDT-0092,1924 LMDT,Primeira fase,Série B,,1924-08-17,,Americano FC Rio,Esperança-RJ,4,1,,,,,,,RSSSF Brasil,ogol:4320350,,
+1924 LMDT-0093,1924 LMDT,Primeira fase,Série B,,1924-08-24,,Progresso-RJ,Esperança-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4320351,,
+1924 LMDT-0094,1924 LMDT,Primeira fase,Série B,,1924-08-24,,Fidalgo,Bonsucesso,0,3,,,,,,,RSSSF Brasil,ogol:4320352,,
+1924 LMDT-0095,1924 LMDT,Primeira fase,Série B,,1924-08-31,,Progresso-RJ,Confiança-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4320353,,
+1924 LMDT-0096,1924 LMDT,Primeira fase,Série B,,1924-08-31,,Americano FC Rio,Metropolitano-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4320354,,
+1924 LMDT-0097,1924 LMDT,Primeira fase,Série B,,1924-09-07,,Fidalgo,São Paulo-Rio,1,1,,,,,,,RSSSF Brasil,ogol:4320355,,
+1924 LMDT-0098,1924 LMDT,Primeira fase,Série B,,1924-09-07,,Progresso-RJ,Bonsucesso,1,1,,,,,,,RSSSF Brasil,ogol:4320356,,
+1924 LMDT-0099,1924 LMDT,Primeira fase,Série B,,1924-09-14,,São Paulo-Rio,Bonsucesso,1,5,,,,,,,RSSSF Brasil,ogol:4320357,,
+1924 LMDT-0100,1924 LMDT,Primeira fase,Série B,,1924-09-14,,Esperança-RJ,Fidalgo,1,0,,,,,,,RSSSF Brasil,ogol:4320358,,
+1924 LMDT-0101,1924 LMDT,Primeira fase,Série B,,1924-09-14,,Americano FC Rio,Progresso-RJ,3,0,,,,,,,RSSSF Brasil,ogol:4320359,,
+1924 LMDT-0102,1924 LMDT,Primeira fase,Série B,,1924-10-05,,Fidalgo,Metropolitano-RJ,0,0,,,,,,,RSSSF Brasil,ogol:4320360,,
+1924 LMDT-0103,1924 LMDT,Primeira fase,Série B,,1924-10-05,,Bonsucesso,Esperança-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4320361,,
+1924 LMDT-0104,1924 LMDT,Primeira fase,Série B,,1924-10-12,,Metropolitano-RJ,Confiança-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4320362,,
+1924 LMDT-0105,1924 LMDT,Primeira fase,Série B,,1924-10-12,,Fidalgo,Americano FC Rio,1,0,,,,,,,RSSSF Brasil,ogol:4320363,,
+1924 LMDT-0106,1924 LMDT,Primeira fase,Série B,,1924-10-19,,Confiança-RJ,Esperança-RJ,4,0,,,,,,,RSSSF Brasil,ogol:4320364,,
+1924 LMDT-0107,1924 LMDT,Primeira fase,Série B,,1924-10-19,,Americano FC Rio,Bonsucesso,0,3,,,,,,,RSSSF Brasil,ogol:4320365,,
+1924 LMDT-0108,1924 LMDT,Primeira fase,Série B,,1924-10-26,,Metropolitano-RJ,Bonsucesso,1,3,,,,,,,RSSSF Brasil,ogol:4320366,,
+1924 LMDT-0109,1924 LMDT,Primeira fase,Série B,,1924-10-26,,Fidalgo,Progresso-RJ,4,0,,,,,,,RSSSF Brasil,ogol:4320367,,
+1924 LMDT-0110,1924 LMDT,Primeira fase,Série B,,1924-10-26,,Esperança-RJ,São Paulo-Rio,2,3,,,,,,,RSSSF Brasil,ogol:4320368,,
+1924 LMDT-0111,1924 LMDT,Primeira fase,Série B,,1924-10-26,,Confiança-RJ,Americano FC Rio,,,,,awd,,,,RSSSF Brasil,ogol:4320369,,W.O.: vitória do Confiança-RJ
+1924 LMDT-0112,1924 LMDT,Primeira fase,Série B,,1924-11-02,,Progresso-RJ,São Paulo-Rio,,,,,awd,,,,RSSSF Brasil,ogol:4320370,,W.O.: vitória do São Paulo-Rio
+1924 LMDT-0113,1924 LMDT,Primeira fase,Série C,,1924-05-25,,Engenho de Dentro,Modesto,2,1,,,,,,,RSSSF Brasil,ogol:4320371,,
+1924 LMDT-0114,1924 LMDT,Primeira fase,Série C,,1924-05-25,,SC Everest-RJ,Independência-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320372,,
+1924 LMDT-0115,1924 LMDT,Primeira fase,Série C,,1924-06-01,,Modesto,Ramos,5,0,,,,,,,RSSSF Brasil,ogol:4320373,,
+1924 LMDT-0116,1924 LMDT,Primeira fase,Série C,,1924-06-01,,Campo Grande-RJ,Olaria,1,0,,,,,,,RSSSF Brasil,ogol:4320374,,
+1924 LMDT-0117,1924 LMDT,Primeira fase,Série C,,1924-06-08,,Ramos,Engenho de Dentro,0,5,,,,,,,RSSSF Brasil,ogol:4320375,,
+1924 LMDT-0118,1924 LMDT,Primeira fase,Série C,,1924-06-08,,Independência-RJ,Campo Grande-RJ,0,1,,,,,,,RSSSF Brasil,ogol:4320376,,
+1924 LMDT-0119,1924 LMDT,Primeira fase,Série C,,1924-06-15,,Olaria,Independência-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4320377,,
+1924 LMDT-0120,1924 LMDT,Primeira fase,Série C,,1924-06-15,,Modesto,SC Everest-RJ,2,3,,,,,,,RSSSF Brasil,ogol:4320378,,
+1924 LMDT-0121,1924 LMDT,Primeira fase,Série C,,1924-06-22,,Campo Grande-RJ,Modesto,0,2,,,,,,,RSSSF Brasil,ogol:4320379,,
+1924 LMDT-0122,1924 LMDT,Primeira fase,Série C,,1924-06-22,,SC Everest-RJ,Ramos,5,0,,,,,,,RSSSF Brasil,ogol:4320380,,
+1924 LMDT-0123,1924 LMDT,Primeira fase,Série C,,1924-06-29,,Campo Grande-RJ,Ramos,1,2,,,,,,,RSSSF Brasil,ogol:4320381,,
+1924 LMDT-0124,1924 LMDT,Primeira fase,Série C,,1924-06-29,,Independência-RJ,Modesto,0,6,,,,,,,RSSSF Brasil,ogol:4320382,,
+1924 LMDT-0125,1924 LMDT,Primeira fase,Série C,,1924-07-06,,Engenho de Dentro,Olaria,3,1,,,,,,,RSSSF Brasil,ogol:4320383,,
+1924 LMDT-0126,1924 LMDT,Primeira fase,Série C,,1924-07-06,,Ramos,Independência-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4320384,,
+1924 LMDT-0127,1924 LMDT,Primeira fase,Série C,,1924-07-13,,SC Everest-RJ,Engenho de Dentro,2,2,,,,,,,RSSSF Brasil,ogol:4320385,,
+1924 LMDT-0128,1924 LMDT,Primeira fase,Série C,,1924-07-13,,Olaria,Modesto,2,2,,,,,,,RSSSF Brasil,ogol:4320386,,
+1924 LMDT-0129,1924 LMDT,Primeira fase,Série C,,1924-07-20,,Engenho de Dentro,Campo Grande-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4320387,,
+1924 LMDT-0130,1924 LMDT,Primeira fase,Série C,,1924-07-20,,Olaria,SC Everest-RJ,3,3,,,,,,,RSSSF Brasil,ogol:4320388,,
+1924 LMDT-0131,1924 LMDT,Primeira fase,Série C,,1924-07-27,,Engenho de Dentro,Independência-RJ,,,,,awd,,,,ogol,ogol:4320390,,W.O.: vitória do Engenho de Dentro (o ogol não diz o vencedor; vencedor pela tabela publicada)
+1924 LMDT-0132,1924 LMDT,Primeira fase,Série C,,1924-07-27,,Ramos,Olaria,1,2,,,,,,,RSSSF Brasil,ogol:4320389,,*
+1924 LMDT-0133,1924 LMDT,Primeira fase,Série C,,1924-07-27,,Campo Grande-RJ,SC Everest-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4320391,,
+1924 LMDT-0134,1924 LMDT,Primeira fase,Série C,,1924-08-03,,Independência-RJ,Ramos,4,2,,,,,,,RSSSF Brasil,ogol:4320392,,
+1924 LMDT-0135,1924 LMDT,Primeira fase,Série C,,1924-08-03,,Olaria,Campo Grande-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4320393,,
+1924 LMDT-0136,1924 LMDT,Primeira fase,Série C,,1924-08-10,,Independência-RJ,SC Everest-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4320394,,
+1924 LMDT-0137,1924 LMDT,Primeira fase,Série C,,1924-08-10,,Ramos,Modesto,0,7,,,,,,,RSSSF Brasil,ogol:4320395,,
+1924 LMDT-0138,1924 LMDT,Primeira fase,Série C,,1924-08-17,,Olaria,Ramos,4,2,,,,,,,RSSSF Brasil,ogol:4320396,,
+1924 LMDT-0139,1924 LMDT,Primeira fase,Série C,,1924-08-17,,Campo Grande-RJ,Engenho de Dentro,0,1,,,,,,,RSSSF Brasil,ogol:4320397,,
+1924 LMDT-0140,1924 LMDT,Primeira fase,Série C,,1924-08-31,,Modesto,Campo Grande-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4320398,,**
+1924 LMDT-0141,1924 LMDT,Primeira fase,Série C,,1924-08-31,,Olaria,Engenho de Dentro,0,3,,,,,,,RSSSF Brasil,ogol:4320399,,
+1924 LMDT-0142,1924 LMDT,Primeira fase,Série C,,1924-09-07,,Ramos,Campo Grande-RJ,0,2,,,,,,,RSSSF Brasil,ogol:4320400,,
+1924 LMDT-0143,1924 LMDT,Primeira fase,Série C,,1924-09-14,,Modesto,Independência-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320401,,
+1924 LMDT-0144,1924 LMDT,Primeira fase,Série C,,1924-09-14,,Ramos,SC Everest-RJ,0,2,,,,,,,RSSSF Brasil,ogol:4320402,,
+1924 LMDT-0145,1924 LMDT,Primeira fase,Série C,,1924-10-05,,Independência-RJ,Olaria,7,0,,,,,,,RSSSF Brasil,ogol:4320403,,
+1924 LMDT-0146,1924 LMDT,Primeira fase,Série C,,1924-10-05,,Engenho de Dentro,SC Everest-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320404,,
+1924 LMDT-0147,1924 LMDT,Primeira fase,Série C,,1924-10-12,,Modesto,Olaria,,,,,awd,,,,ogol,ogol:4320405,,W.O.: vitória do Modesto (o ogol não diz o vencedor; vencedor pela tabela publicada)
+1924 LMDT-0148,1924 LMDT,Primeira fase,Série C,,1924-10-12,,Independência-RJ,Engenho de Dentro,2,4,,,,,,,RSSSF Brasil,ogol:4320406,,
+1924 LMDT-0149,1924 LMDT,Primeira fase,Série C,,1924-10-12,,SC Everest-RJ,Campo Grande-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320407,,
+1924 LMDT-0150,1924 LMDT,Primeira fase,Série C,,1924-10-19,,SC Everest-RJ,Olaria,,,,,awd,,,,ogol,ogol:4320408,,W.O.: vitória do SC Everest-RJ (o ogol não diz o vencedor; vencedor pela tabela publicada)
+1924 LMDT-0151,1924 LMDT,Primeira fase,Série C,,1924-10-19,,Engenho de Dentro,Ramos,14,1,,,,,,,RSSSF Brasil,ogol:4320409,,
+1924 LMDT-0152,1924 LMDT,Primeira fase,Série C,,1924-10-26,,Campo Grande-RJ,Independência-RJ,,,,,awd,,,,ogol,ogol:4320411,,W.O.: vitória do Campo Grande-RJ (o ogol não diz o vencedor; vencedor pela tabela publicada)
+1924 LMDT-0153,1924 LMDT,Primeira fase,Série C,,1924-10-26,,SC Everest-RJ,Modesto,0,2,,,,,,,RSSSF Brasil,ogol:4320410,,
+1924 LMDT-0154,1924 LMDT,Primeira fase,Série C,,1924-11-02,,Modesto,Engenho de Dentro,2,2,,,,,,,RSSSF Brasil,ogol:4320412,,
+1924 LMDT-0155,1924 LMDT,Fase final,,1,1924-11-23,,Vasco,Engenho de Dentro,5,0,,,,,,,RSSSF Brasil,ogol:4320413,,
+1924 LMDT-0156,1924 LMDT,Fase final,,2,1924-11-30,,Vasco,Bonsucesso,1,0,,,,,,,RSSSF Brasil,ogol:4320414,,
 1924 AMEA-0001,1924 AMEA,Fase única,,,1924-05-04,,SC Brasil-RJ,América-RJ,1,3,,,,,,,RSSSF Brasil,ogol:4320012,,
 1924 AMEA-0002,1924 AMEA,Fase única,,,1924-05-04,,Botafogo,São Cristóvão,0,1,,,,,,,RSSSF Brasil,ogol:4320014,,
 1924 AMEA-0003,1924 AMEA,Fase única,,,1924-05-04,,Hellênico,Flamengo,0,1,,,,,,,RSSSF Brasil,ogol:4320015,,
@@ -1354,7 +1357,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1925-0062,1925,Fase única,,,1925-10-18,15:40,Bangu,Syrio e Libanez,1,1,,,,,,,RSSSF Brasil,ogol:4318899,,
 1925-0063,1925,Fase única,,,1925-10-25,,Fluminense,São Cristóvão,4,2,,,,,,,RSSSF Brasil,ogol:4318896,,
 1925-0064,1925,Fase única,,,1925-10-25,,Botafogo,Flamengo,2,3,,,,,,,RSSSF Brasil,ogol:4318897,,
-1925-0065,1925,Fase única,,,1925-10-25,,SC Brasil-RJ,Syrio e Libanez,2,0,,,,,,,RSSSF Brasil,ogol:4318895,,América didn´t play due to his president´s death
+1925-0065,1925,Fase única,,,1925-10-25,,SC Brasil-RJ,Syrio e Libanez,2,0,,,,,,,RSSSF Brasil,ogol:4318895,,
 1925-0066,1925,Fase única,,,1925-11-01,,Fluminense,América-RJ,,,,,awd,,,,ogol,ogol:4318891,,"W.O.: vitória do Fluminense (a página dá 2-0); Futebol Nacional (WO-0: América não compareceu devido a morte de seu presidente (em acidente de trem); D-59 A, BRARJ1-010)"
 1925-0067,1925,Fase única,,,1925-11-01,,Flamengo,Syrio e Libanez,2,0,,,,,,,RSSSF Brasil,ogol:4318892,,
 1925-0068,1925,Fase única,,,1925-11-01,,São Cristóvão,Hellênico,5,1,,,,,,,RSSSF Brasil,ogol:4318893,,
@@ -1380,7 +1383,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1925-0088,1925,Fase única,,,1925-12-13,,São Cristóvão,Botafogo,3,1,,,,,,,RSSSF Brasil,ogol:4318873,,
 1925-0089,1925,Fase única,,,1925-12-13,15:50,SC Brasil-RJ,Bangu,3,2,,,,,,,RSSSF Brasil,ogol:4318874,,
 1925-0090,1925,Fase única,,,1925-12-20,,Botafogo,Bangu,,,,,awd,,,,ogol,ogol:4318871,,"W.O.: vitória do Botafogo (a página dá 2-0); Futebol Nacional (WO-0: Bangu não compareceu; D-59 A, BRARJ1-010)"
-1925-0091,1925,Fase única,,,1925-12-20,,Fluminense,Hellênico,4,1,,,,,,,RSSSF Brasil,ogol:4318870,[Dec 20] Botafogo 0-wo Bangu,
+1925-0091,1925,Fase única,,,1925-12-20,,Fluminense,Hellênico,4,1,,,,,,,RSSSF Brasil,ogol:4318870,,
 1926-0001,1926,Fase única,,,1926-04-04,,Villa Isabel,Vasco,0,5,,,,,,,RSSSF Brasil,ogol:4318866,,
 1926-0002,1926,Fase única,,,1926-04-04,,São Cristóvão,Botafogo,6,3,,,,,,,RSSSF Brasil,ogol:4318867,,
 1926-0003,1926,Fase única,,,1926-04-04,,Fluminense,América-RJ,2,3,,,,,,,RSSSF Brasil,ogol:4318868,,
@@ -1623,7 +1626,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1928-0059,1928,2º Turno,,,1928-08-05,,América-RJ,Villa Isabel,5,1,,,,,,,RSSSF Brasil,ogol:4317057,,
 1928-0060,1928,2º Turno,,,1928-08-05,,Fluminense,Botafogo,3,2,,,,,,,RSSSF Brasil,ogol:4317058,,
 1928-0061,1928,2º Turno,,,1928-08-12,,Fluminense,SC Brasil-RJ,,,,,awd,,,,ogol,ogol:4317053,,"W.O.: vitória do Fluminense (a página dá 1-0); Futebol Nacional (WO-0; D-59 A, BRARJ1-010)"
-1928-0062,1928,2º Turno,,,1928-08-12,,Vasco,América-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4317052,[Aug 12] Fluminense 0-wo SC Brasil,
+1928-0062,1928,2º Turno,,,1928-08-12,,Vasco,América-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4317052,,
 1928-0063,1928,2º Turno,,,1928-08-12,,Andarahy,Flamengo,1,5,,,,,,,RSSSF Brasil,ogol:4317054,,
 1928-0064,1928,2º Turno,,,1928-08-12,,São Cristóvão,Villa Isabel,3,1,,,,,,,RSSSF Brasil,ogol:4317055,,
 1928-0065,1928,2º Turno,,,1928-08-19,,Flamengo,Botafogo,4,2,,,,,,,RSSSF Brasil,ogol:4317051,,
@@ -2221,14 +2224,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1933 AMEA-0086,1933 AMEA,Fase única,,,1933-10-29,,Andarahy,Portuguesa-RJ,4,3,,,,,,,RSSSF Brasil,ogol:4316207,,
 1933 AMEA-0087,1933 AMEA,Fase única,,,1933-11-05,,Engenho de Dentro,SC Brasil-RJ,2,3,,,,,,,RSSSF Brasil,ogol:4316208,,
 1933 AMEA-0088,1933 AMEA,Fase única,,,1933-11-05,,Botafogo,Olaria,1,1,,,,,,,RSSSF Brasil,ogol:4316209,,
-1933 AMEA-0089,1933 AMEA,Fase única,,,1933-11-05,,Andarahy,Mavilis,2,2,,,,,,,RSSSF Brasil,ogol:4316210,[Nov 12] River 0-wo Cocotá,
+1933 AMEA-0089,1933 AMEA,Fase única,,,1933-11-05,,Andarahy,Mavilis,2,2,,,,,,,RSSSF Brasil,ogol:4316210,,
 1933 AMEA-0090,1933 AMEA,Fase única,,,1933-11-12,,Olaria,Engenho de Dentro,5,2,,,,,,,RSSSF Brasil,ogol:4316212,,
 1933 AMEA-0091,1933 AMEA,Fase única,,,1933-11-12,,Mavilis,Portuguesa-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4316213,,
 1933 AMEA-0092,1933 AMEA,Fase única,,,1933-11-15,,River-RJ,SC Brasil-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4316214,,
 1933 AMEA-0093,1933 AMEA,Fase única,,,1933-11-19,,Portuguesa-RJ,Andarahy,2,5,,,,,,,RSSSF Brasil,ogol:4316215,,
 1933 AMEA-0094,1933 AMEA,Fase única,,,1933-11-19,,Confiança-RJ,Mavilis,4,2,,,,,,,RSSSF Brasil,ogol:4316216,,
-1933 AMEA-0095,1933 AMEA,Fase única,,,1933-11-19,,Cocotá,Botafogo,1,1,,,,,,,RSSSF Brasil,ogol:4316217,[Nov 19] SC Brasil 0-wo River,
-1933 AMEA-0096,1933 AMEA,Fase única,,,1933-11-26,,Mavilis,SC Brasil-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316219,[Dec 03] Cocotá 0-wo Mavilis,
+1933 AMEA-0095,1933 AMEA,Fase única,,,1933-11-19,,Cocotá,Botafogo,1,1,,,,,,,RSSSF Brasil,ogol:4316217,,
+1933 AMEA-0096,1933 AMEA,Fase única,,,1933-11-26,,Mavilis,SC Brasil-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316219,,
 1933 AMEA-0097,1933 AMEA,Fase única,,,1933-12-03,,Cocotá,Mavilis,,,,,awd,,,,ogol,ogol:4316220,,W.O.: vitória do Cocotá (o ogol não diz o vencedor; vencedor pela tabela publicada)
 1933 LCF-0001,1933 LCF,Fase única,,,1933-05-07,,Fluminense,Vasco,3,1,,,,,,,RSSSF Brasil,ogol:4316092,,
 1933 LCF-0002,1933 LCF,Fase única,,,1933-05-07,,América-RJ,Bangu,2,6,,,,,,,RSSSF Brasil,ogol:4316093,,
@@ -2265,7 +2268,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1934 AMEA-0003,1934 AMEA,Fase única,,,1934-04-08,,Cocotá,Olaria,1,3,,,,,,,RSSSF Brasil,ogol:4316412,,
 1934 AMEA-0004,1934 AMEA,Fase única,,,1934-04-15,,Mavilis,Engenho de Dentro,2,1,,,,,,,RSSSF Brasil,ogol:4316413,,
 1934 AMEA-0005,1934 AMEA,Fase única,,,1934-04-15,,River-RJ,Botafogo,4,4,,,,,,,RSSSF Brasil,ogol:4316414,,
-1934 AMEA-0006,1934 AMEA,Fase única,,,1934-04-15,,Olaria,Confiança-RJ,6,3,,,,,,,RSSSF Brasil,ogol:4316415,[Apr 15] SC Brasil 0-wo Cocotá,
+1934 AMEA-0006,1934 AMEA,Fase única,,,1934-04-15,,Olaria,Confiança-RJ,6,3,,,,,,,RSSSF Brasil,ogol:4316415,,
 1934 AMEA-0007,1934 AMEA,Fase única,,,1934-04-22,,Andarahy,SC Brasil-RJ,4,0,,,,,,,RSSSF Brasil,ogol:4316417,,
 1934 AMEA-0008,1934 AMEA,Fase única,,,1934-04-22,,Portuguesa-RJ,River-RJ,3,3,,,,,,,RSSSF Brasil,ogol:4316418,,
 1934 AMEA-0009,1934 AMEA,Fase única,,,1934-04-22,,Botafogo,Mavilis,4,2,,,,,,,RSSSF Brasil,ogol:4316419,,
@@ -2286,7 +2289,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1934 AMEA-0024,1934 AMEA,Fase única,,,1934-05-27,,SC Brasil-RJ,Portuguesa-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4316434,,
 1934 AMEA-0025,1934 AMEA,Fase única,,,1934-06-03,,Botafogo,Olaria,3,2,,,,,,,RSSSF Brasil,ogol:4316435,,
 1934 AMEA-0026,1934 AMEA,Fase única,,,1934-06-03,,Portuguesa-RJ,Mavilis,1,3,,,,,,,RSSSF Brasil,ogol:4316436,,
-1934 AMEA-0027,1934 AMEA,Fase única,,,1934-06-10,,Botafogo,Portuguesa-RJ,6,0,,,,,,,RSSSF Brasil,ogol:4316437,[Jun 10] Mavilis 0-wo River,
+1934 AMEA-0027,1934 AMEA,Fase única,,,1934-06-10,,Botafogo,Portuguesa-RJ,6,0,,,,,,,RSSSF Brasil,ogol:4316437,,
 1934 AMEA-0028,1934 AMEA,Fase única,,,1934-06-17,,Portuguesa-RJ,Andarahy,3,2,,,,,,,RSSSF Brasil,ogol:4316439,,
 1934 AMEA-0029,1934 AMEA,Fase única,,,1934-07-01,,Andarahy,Botafogo,2,2,,,,,,,RSSSF Brasil,ogol:4316440,,
 1934 AMEA-0030,1934 AMEA,Fase única,,,1934-07-22,,Mavilis,Botafogo,2,0,,,,,,,RSSSF Brasil,ogol:4316441,,
@@ -3541,7 +3544,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1945-0087,1945,Fase única,,,1945-11-17,,Bangu,Madureira,4,0,,,,,,,RSSSF Brasil,ogol:4311279,,
 1945-0088,1945,Fase única,,,1945-11-18,,São Cristóvão,Bonsucesso,3,1,,,,,,,RSSSF Brasil,ogol:4311277,,
 1945-0089,1945,Fase única,,,1945-11-18,,América-RJ,Botafogo,4,1,,,,,,,RSSSF Brasil,ogol:4311275,,
-1945-0090,1945,Fase única,,,1945-11-18,,Flamengo,Vasco,2,2,,,,,,,RSSSF Brasil,ogol:4311276,"Jogo suspenso no dia 18 (Gávea), aos 26 minutos do 2° tempo (2 a 2). Faltam, assim, 19 minutos de jogo. Desentendimento do half Biguá do rubro-negro, com o árbitro, agravado com invasão de campo por dirigentes do Flamengo e posteriormente uma briga generalizada nas arquibancadas, as pessoas invadiram o campo. O policiamento foi deficiente não conseguindo afastar do gramado os torcedores. A partida reiniciou no dia 20 (Laranjeiras) às 18 horas e 45 minutos e terminou sem alteração do placar. Logo após, jogaram às 19 horas e 20 minutos,",match finished at 20/Nov
+1945-0090,1945,Fase única,,,1945-11-18,,Flamengo,Vasco,2,2,,,,,,,RSSSF Brasil,ogol:4311276,"[Jogo suspenso no dia 18 (Gávea), aos 26 minutos do 2° tempo (2 a 2). Faltam, assim, 19 minutos de jogo. Desentendimento do half Biguá do rubro-negro, com o árbitro, agravado com invasão de campo por dirigentes do Flamengo e posteriormente uma briga generalizada nas arquibancadas, as pessoas invadiram o campo. O policiamento foi deficiente não conseguindo afastar do gramado os torcedores. A partida reiniciou no dia 20 (Laranjeiras) às 18 horas e 45 minutos e terminou sem alteração do placar. Logo após, jogaram às 19 horas e 20 minutos,",match finished at 20/Nov
 1946-0001,1946,Fase única,,,1946-07-06,15:30,Bangu,Flamengo,0,4,,,,,,,RSSSF Brasil,ogol:4311037,,
 1946-0002,1946,Fase única,,,1946-07-07,,Fluminense,Bonsucesso,5,1,,,,,,,RSSSF Brasil,ogol:4311033,,
 1946-0003,1946,Fase única,,,1946-07-07,,São Cristóvão,Madureira,,,,,awd,,,,RSSSF Brasil,ogol:4311034,,W.O.: vitória do São Cristóvão; pontos dados fora de campo; placar de campo 1-1; points awarded to São Cristóvão - Obs: O São Cristóvão ganhou os pontos porque o Madureira colocou em campo o jogador Geraldino Esteves (atacante) que estava irregular (sem exame médico) na Federação Metropolitana. Fontes: A Noite e Jornal dos Sports de 12 / 07 / 1946
@@ -4395,7 +4398,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1953-0087,1953,2º Turno,,,1953-10-18,,São Cristóvão,América-RJ,0,0,,,,,,,RSSSF Brasil,ogol:4304684,,
 1953-0088,1953,2º Turno,,,1953-10-18,,Botafogo,Madureira,3,1,,,,,,,RSSSF Brasil,ogol:4304685,[Jaime-2 e Garrincha; Calixto],
 1953-0089,1953,2º Turno,,,1953-10-18,,Flamengo,Bonsucesso,3,1,,,,,,,RSSSF Brasil,ogol:4304686,,
-1953-0090,1953,2º Turno,,,1953-10-18,,Vasco,Canto do Rio,6,1,,,,,,,RSSSF Brasil,ogol:4304712,"[Garrincha-3, Vinícius-2 e Nilton Santos]",
+1953-0090,1953,2º Turno,,,1953-10-18,,Vasco,Canto do Rio,6,1,,,,,,,RSSSF Brasil,ogol:4304712,"[Pinga-3, Vavá-2 e Alvinho; Haroldo-contra]",
 1953-0091,1953,2º Turno,,,1953-10-18,15:30,Bangu,Olaria,1,0,,,,,,,RSSSF Brasil,ogol:4304711,,
 1953-0092,1953,2º Turno,,,1953-10-24,,Bangu,Botafogo,0,6,,,,,,,ogol,ogol:4304710,,
 1953-0093,1953,2º Turno,,,1953-10-25,,Madureira,Canto do Rio,2,0,,,,,,,RSSSF Brasil,ogol:4304705,,
@@ -6628,8 +6631,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-0088,1971,Fase final,,,1971-06-22,,Bonsucesso,Olaria,0,1,,,,,,,RSSSF Brasil,ogol:4294731,,
 1971-0089,1971,Fase final,,,1971-06-26,,Olaria,Flamengo,0,1,,,,,,,RSSSF Brasil,ogol:4294728,,
 1971-0090,1971,Fase final,,,1971-06-26,,Bonsucesso,Vasco,1,0,,,,,,,RSSSF Brasil,ogol:4294729,,
-1971-0091,1971,Fase final,,,1971-06-27,,Bangu,América-RJ,0,0,,,,,,,ogol,ogol:4294727,,
-1971-0092,1971,Fase final,,,1971-06-27,,Botafogo,Fluminense,0,1,,,,,,,RSSSF Brasil,ogol:4294726,,"Both teams forfeited protesting against Olaria, which sponsored by an firm, bought all tickets of Olaria - Flamengo, classifying Olaria to the Brazilian Championship."
+1971-0091,1971,Fase final,,,1971-06-27,,Botafogo,Fluminense,0,1,,,,,,,RSSSF Brasil,ogol:4294726,,
 1972-0001,1972,1º Turno,,,1972-02-23,,Olaria,Flamengo,1,1,,,,,,,RSSSF Brasil,ogol:4294628,,
 1972-0002,1972,1º Turno,,,1972-02-26,,Campo Grande-RJ,Botafogo,0,4,,,,,,,RSSSF Brasil,ogol:4294626,,
 1972-0003,1972,1º Turno,,,1972-02-26,,Portuguesa-RJ,Fluminense,1,2,,,,,,,RSSSF Brasil,ogol:4294627,,
@@ -6853,22 +6855,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1973-0096,1973,2º Turno,,,1973-08-10,,Bangu,Bonsucesso,0,0,,,,,,,RSSSF Brasil,ogol:4292792,,
 1973-0097,1973,2º Turno,,,1973-08-11,,Botafogo,Flamengo,2,0,,,,,,,RSSSF Brasil,ogol:4292791,,
 1973-0098,1973,2º Turno,,,1973-08-12,,Vasco,Fluminense,1,0,,,,,,,RSSSF Brasil,ogol:4292790,,
-1973-0099,1973,2º Turno,,,1973-08-14,,Bonsucesso,Flamengo,0,0,,,,,,,RSSSF Brasil,ogol:4292788,[Aug 15] Olaria - América [not played],
-1973-0100,1973,2º Turno,,,1973-08-15,,Olaria,América-RJ,0,0,,,,,,,ogol,ogol:4292789,,
-1973-0101,1973,2º Turno,Grupo A,,1973-05-13,,América-RJ,Flamengo,1,2,,,,,,,RSSSF Brasil,ogol:4292784,,
-1973-0102,1973,2º Turno,Grupo A,,1973-05-13,,Bangu,Vasco,0,3,,,,,,,RSSSF Brasil,ogol:4292785,,
-1973-0103,1973,2º Turno,Grupo A,,1973-07-18,,América-RJ,Vasco,1,1,,,,,,,RSSSF Brasil,ogol:4292765,,
-1973-0104,1973,2º Turno,Grupo A,,1973-07-19,,Bangu,Flamengo,0,8,,,,,,,RSSSF Brasil,ogol:4292764,,
-1973-0105,1973,2º Turno,Grupo A,,1973-07-22,,Bangu,América-RJ,0,0,,,,,,,RSSSF Brasil,ogol:4292760,,
-1973-0106,1973,2º Turno,Grupo A,,1973-07-23,,Flamengo,Vasco,1,2,,,,,,,RSSSF Brasil,ogol:4292759,,
-1973-0107,1973,2º Turno,Grupo B,,1973-05-12,,Bonsucesso,Fluminense,1,3,,,,,,,RSSSF Brasil,ogol:4292786,,
-1973-0108,1973,2º Turno,Grupo B,,1973-05-12,,Botafogo,Olaria,3,1,,,,,,,RSSSF Brasil,ogol:4292692,,
-1973-0109,1973,2º Turno,Grupo B,,1973-07-18,,Bonsucesso,Botafogo,0,0,,,,,,,RSSSF Brasil,ogol:4292766,,
-1973-0110,1973,2º Turno,Grupo B,,1973-07-19,,Fluminense,Olaria,2,1,,,,,,,RSSSF Brasil,ogol:4292763,,
-1973-0111,1973,2º Turno,Grupo B,,1973-07-21,,Botafogo,Fluminense,0,2,,,,,,,RSSSF Brasil,ogol:4292761,,
-1973-0112,1973,2º Turno,Grupo B,,1973-07-21,,Bonsucesso,Olaria,1,1,,,,,,,RSSSF Brasil,ogol:4292762,,
-1973-0113,1973,2º Turno,Grupo B,,1973-08-15,,Fluminense,Botafogo,1,0,,,,,,,RSSSF Brasil,ogol:4292807,,
-1973-0114,1973,Final,,,1973-08-22,,Fluminense,Flamengo,4,2,,,,,,,RSSSF Brasil,ogol:4292805,,
+1973-0099,1973,2º Turno,,,1973-08-14,,Bonsucesso,Flamengo,0,0,,,,,,,RSSSF Brasil,ogol:4292788,,
+1973-0100,1973,2º Turno,Grupo A,,1973-05-13,,América-RJ,Flamengo,1,2,,,,,,,RSSSF Brasil,ogol:4292784,,
+1973-0101,1973,2º Turno,Grupo A,,1973-05-13,,Bangu,Vasco,0,3,,,,,,,RSSSF Brasil,ogol:4292785,,
+1973-0102,1973,2º Turno,Grupo A,,1973-07-18,,América-RJ,Vasco,1,1,,,,,,,RSSSF Brasil,ogol:4292765,,
+1973-0103,1973,2º Turno,Grupo A,,1973-07-19,,Bangu,Flamengo,0,8,,,,,,,RSSSF Brasil,ogol:4292764,,
+1973-0104,1973,2º Turno,Grupo A,,1973-07-22,,Bangu,América-RJ,0,0,,,,,,,RSSSF Brasil,ogol:4292760,,
+1973-0105,1973,2º Turno,Grupo A,,1973-07-23,,Flamengo,Vasco,1,2,,,,,,,RSSSF Brasil,ogol:4292759,,
+1973-0106,1973,2º Turno,Grupo B,,1973-05-12,,Bonsucesso,Fluminense,1,3,,,,,,,RSSSF Brasil,ogol:4292786,,
+1973-0107,1973,2º Turno,Grupo B,,1973-05-12,,Botafogo,Olaria,3,1,,,,,,,RSSSF Brasil,ogol:4292692,,
+1973-0108,1973,2º Turno,Grupo B,,1973-07-18,,Bonsucesso,Botafogo,0,0,,,,,,,RSSSF Brasil,ogol:4292766,,
+1973-0109,1973,2º Turno,Grupo B,,1973-07-19,,Fluminense,Olaria,2,1,,,,,,,RSSSF Brasil,ogol:4292763,,
+1973-0110,1973,2º Turno,Grupo B,,1973-07-21,,Botafogo,Fluminense,0,2,,,,,,,RSSSF Brasil,ogol:4292761,,
+1973-0111,1973,2º Turno,Grupo B,,1973-07-21,,Bonsucesso,Olaria,1,1,,,,,,,RSSSF Brasil,ogol:4292762,,
+1973-0112,1973,2º Turno,Grupo B,,1973-08-15,,Fluminense,Botafogo,1,0,,,,,,,RSSSF Brasil,ogol:4292807,,
+1973-0113,1973,Final,,,1973-08-22,,Fluminense,Flamengo,4,2,,,,,,,RSSSF Brasil,ogol:4292805,,
 1974-0001,1974,Primeira fase,,,1974-08-03,,Botafogo,Bonsucesso,0,0,,,,,,,RSSSF Brasil,ogol:4292621,,
 1974-0002,1974,Primeira fase,,,1974-08-03,,Fluminense,Campo Grande-RJ,0,0,,,,,,,RSSSF Brasil,ogol:4292622,,
 1974-0003,1974,Primeira fase,,,1974-08-03,,Flamengo,Bangu,1,1,,,,,,,RSSSF Brasil,ogol:4292623,,
@@ -8413,7 +8414,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1981-0191,1981,3º Turno,,,1981-11-18,,Madureira,Bangu,0,1,,,,,,,RSSSF Brasil,ogol:3460191,,
 1981-0192,1981,3º Turno,,,1981-11-18,,Campo Grande-RJ,América-RJ,0,0,,,,,,,RSSSF Brasil,ogol:3460192,,
 1981-0193,1981,3º Turno,,,1981-11-21,,Fluminense,Botafogo,1,3,,,,,,,RSSSF Brasil,ogol:3460189,,
-1981-0194,1981,3º Turno,,,1981-11-21,,Bangu,América-RJ,1,4,,,,,,,RSSSF Brasil,ogol:3460190,[Nov 22] Vasco - Flamengo [not realized],
+1981-0194,1981,3º Turno,,,1981-11-21,,Bangu,América-RJ,1,4,,,,,,,RSSSF Brasil,ogol:3460190,,
 1981-0195,1981,3º Turno,,,1981-11-22,,Volta Redonda,Olaria,1,0,,,,,,,RSSSF Brasil,ogol:3460186,,
 1981-0196,1981,3º Turno,,,1981-11-22,,Serrano,Americano-RJ,0,1,,,,,,,RSSSF Brasil,ogol:3460187,,
 1981-0197,1981,3º Turno,,,1981-11-22,,Madureira,Campo Grande-RJ,0,1,,,,,,,RSSSF Brasil,ogol:3460188,,
@@ -9050,7 +9051,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-0083,1986,2º Turno,,,1986-05-11,,Botafogo,Flamengo,2,1,,,,,,,RSSSF Brasil,ogol:3450644,,
 1986-0084,1986,2º Turno,,,1986-05-11,,Americano-RJ,Olaria,0,0,,,,,,,RSSSF Brasil,ogol:3450641,,
 1986-0085,1986,2º Turno,,,1986-05-11,,Fluminense,Mesquita,1,1,,,,,,,RSSSF Brasil,ogol:3450642,,
-1986-0086,1986,2º Turno,,,1986-05-18,,Flamengo,Portuguesa-RJ,5,0,,,,,,,RSSSF Brasil,ogol:3450635,[May 18] Americano 0-wo Fluminense,
+1986-0086,1986,2º Turno,,,1986-05-18,,Flamengo,Portuguesa-RJ,5,0,,,,,,,RSSSF Brasil,ogol:3450635,,
 1986-0087,1986,2º Turno,,,1986-05-18,,Campo Grande-RJ,Goytacaz,0,4,,,,,,,RSSSF Brasil,ogol:3450637,,
 1986-0088,1986,2º Turno,,,1986-05-18,,América-RJ,Vasco,2,1,,,,,,,RSSSF Brasil,ogol:3450636,,
 1986-0089,1986,2º Turno,,,1986-05-18,,Botafogo,Olaria,0,1,,,,,,,RSSSF Brasil,ogol:3450639,,
@@ -9958,7 +9959,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-0257,1991,2º Turno,Grupo B,,,,Olaria,Miguel Couto,4,1,,,,,,,RSSSF Brasil,,,
 1991-0258,1991,Desempate do vice,,,1991-10-02,,Goytacaz,Mesquita,0,0,,,,,,,RSSSF Brasil,,,
 1991-0259,1991,Final,,,1991-12-15,,Flamengo,Fluminense,1,1,,,,,,,RSSSF Brasil,ogol:3508679,[24' Paulo Nunes; 22' Ezio pen.],
-1991-0260,1991,Final,,,1991-12-19,,Flamengo,Fluminense,4,2,,,,,,,RSSSF Brasil,ogol:3508680,,
+1991-0260,1991,Final,,,1991-12-19,,Flamengo,Fluminense,4,2,,,,,,,RSSSF Brasil,ogol:3508680,"[1-1 Uidemar, 2-1 Gaucho, 3-1 Zinho, 4-1 Junior; 0-1 and 4-2 Ezio]",
 1992-0001,1992,1º Turno,Grupo A,,1992-08-23,,Americano-RJ,Itaperuna,1,1,,,,,,,RSSSF Brasil,ogol:3508422,,
 1992-0002,1992,1º Turno,Grupo A,,1992-08-23,16:00,Bangu,Botafogo,0,0,,,,,,,RSSSF Brasil,ogol:3508421,,
 1992-0003,1992,1º Turno,Grupo A,,1992-08-24,,Fluminense,América de Três Rios,4,0,,,,,,,RSSSF Brasil,ogol:3508420,,
@@ -11026,7 +11027,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0103,1997,Terceira fase,,4,1997-05-25,,Fluminense,Americano-RJ,1,1,,,,,,,RSSSF Brasil,ogol:3482801,,
 1997-0104,1997,Terceira fase,,4,1997-05-25,,Bangu,Flamengo,0,1,,,,,,,RSSSF Brasil,ogol:3482800,,
 1997-0105,1997,Terceira fase,,4,1997-05-25,,Botafogo,Vasco,0,2,,,,,,,RSSSF Brasil,ogol:3482802,,
-1997-0106,1997,Terceira fase,,5,1997-05-31,17:00,Americano-RJ,Bangu,2,1,,,,,,,RSSSF Brasil,ogol:3482798,,
+1997-0106,1997,Terceira fase,,5,1997-05-31,17:00,Americano-RJ,Bangu,2,1,,,,,,,RSSSF Brasil,ogol:3482798,,"May 31; Due to the postponement of this round, on request of Vasco who had 4 players called for international duty, Flamengo has  withdrawn from the championship; their remaining two matches were awarded 0-1 against them."
 1997-0107,1997,Terceira fase,,2,1997-07-01,,Americano-RJ,Flamengo,,,,,awd,,,,RSSSF Brasil,,,"rescheduled to Jul 1; Flamengo did't play; awarded 1-0; W.O.: vitória do Americano-RJ (a página dá 1-0); RSSSF e Futebol Nacional (""rescheduled to Jul 1; Flamengo didn't play""; D-59 A, BRARJ1-010)"
 1997-0108,1997,Terceira fase,,5,1997-07-02,,Fluminense,Botafogo,2,1,,,,,,,RSSSF Brasil,ogol:3482797,,
 1997-0109,1997,Terceira fase,,5,1997-07-03,,Flamengo,Vasco,,,,,awd,,,,RSSSF Brasil,,,"Jul 3; Flamengo did't play; awarded 1-0; W.O.: vitória do Vasco (a página dá 1-0); RSSSF e Futebol Nacional (""Jul 3; Flamengo didn't play""; Vasco campeão do 3º turno; o pacote dava o 1-0 ao Flamengo; D-59 A, BRARJ1-010)"
@@ -11721,7 +11722,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0057,2003,1º Turno,,10,2003-02-26,20:30,Olaria,Flamengo,2,0,,,,,,,RSSSF Brasil,ogol:3376852,,
 2003-0058,2003,1º Turno,,10,2003-02-26,20:30,Cabofriense,Botafogo,1,2,,,,,,,RSSSF Brasil,ogol:3376854,,
 2003-0059,2003,1º Turno,,10,2003-02-26,20:30,América-RJ,Bangu,0,1,,,,,,,RSSSF Brasil,ogol:3376850,,
-2003-0060,2003,1º Turno,,11,2003-03-01,,Bangu,Olaria,,,,,awd,,,,RSSSF Brasil,ogol:3376857,[Mar 5],"abandoned at 81', Olaria protested against a penalty,; all players from Olaria were sent off, victory awarded"
+2003-0060,2003,1º Turno,,11,2003-03-01,,Bangu,Olaria,,,,,awd,,,,RSSSF Brasil,ogol:3376857,,"abandoned at 81', Olaria protested against a penalty,"
 2003-0061,2003,1º Turno,,11,2003-03-01,16:00,Vasco,Flamengo,1,1,,,,,,,RSSSF Brasil,ogol:3376855,,
 2003-0062,2003,1º Turno,,11,2003-03-01,16:00,Madureira,Volta Redonda,2,0,,,,,,,RSSSF Brasil,ogol:3376858,,
 2003-0063,2003,1º Turno,,11,2003-03-01,16:00,Cabofriense,Fluminense,0,2,,,,,,,RSSSF Brasil,ogol:3376856,,

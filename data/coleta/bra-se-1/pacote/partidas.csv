@@ -3267,7 +3267,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0040,1988,1º Turno - Fase final,,,1988-04-24,,Lagarto EC,Estanciano,0,0,,,,,,,RSSSF Brasil,,,
 1988-0041,1988,2º Turno,,,1988-04-30,,Pirambu,Lagarto EC,0,1,,,,,,,RSSSF Brasil,,,
 1988-0042,1988,2º Turno,,,1988-04-30,,Estanciano,Itabaiana,0,1,,,,,,,RSSSF Brasil,,,
-1988-0043,1988,2º Turno,,,1988-05-01,,Vasco-SE,Confiança,1,1,,,,,,,RSSSF Brasil,,[May 1] Maruinense - Sergipe,postponed due to rain
+1988-0043,1988,2º Turno,,,1988-05-01,,Vasco-SE,Confiança,1,1,,,,,,,RSSSF Brasil,,,
 1988-0044,1988,2º Turno,,,1988-05-04,,Pirambu,Confiança,1,3,,,,,,,RSSSF Brasil,,,
 1988-0045,1988,2º Turno,,,1988-05-04,,Lagarto EC,Sergipe,0,0,,,,,,,RSSSF Brasil,,,
 1988-0046,1988,2º Turno,,,1988-05-05,,Vasco-SE,Maruinense,0,0,,,,,,,RSSSF Brasil,,,
@@ -3302,7 +3302,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0075,1988,2º Turno - Fase final,,,1988-06-19,,Maruinense,Lagarto EC,3,1,,,,,,,RSSSF Brasil,,,
 1988-0076,1988,2º Turno - Fase final,,,1988-06-26,,Maruinense,Sergipe,1,0,,,,,,,RSSSF Brasil,,,
 1988-0077,1988,2º Turno - Fase final,,,1988-06-26,,Confiança,Lagarto EC,2,1,,,,,,,RSSSF Brasil,,,
-1988-0078,1988,2º Turno - Fase final,,,1988-06-29,,Confiança,Maruinense,0,2,,,,,,,RSSSF Brasil,,[Jun 29] Lagarto - Sergipe,postponed due to rain
+1988-0078,1988,2º Turno - Fase final,,,1988-06-29,,Confiança,Maruinense,0,2,,,,,,,RSSSF Brasil,,,
 1988-0079,1988,2º Turno - Fase final,,,1988-07-03,,Sergipe,Confiança,1,0,,,,,,,RSSSF Brasil,,,
 1988-0080,1988,2º Turno - Fase final,,,1988-07-03,,Lagarto EC,Maruinense,1,0,,,,,,,RSSSF Brasil,,,
 1988-0081,1988,2º Turno - Fase final,,,1988-07-06,,Lagarto EC,Sergipe,1,0,,,,,,,RSSSF Brasil,,,postponed from fifth round
@@ -3485,7 +3485,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-0069,1990,Fase única,,,1990-05-20,,Lagarto EC,Guarany-SE,4,0,,,,,,,RSSSF Brasil,,,
 1990-0070,1990,Fase única,,,1990-05-27,,Santa Cruz-SE,Maruinense,4,1,,,,,,,RSSSF Brasil,,,
 1990-0071,1990,Fase única,,,1990-05-27,,Amadense,Estanciano,2,0,,,,,,,RSSSF Brasil,,,
-1990-0072,1990,Fase única,,,1990-05-27,,Sergipe,Confiança,1,1,,,,,,,RSSSF Brasil,,"[Um pênalti foi marcado para o Confiança aos 89', mas os jogadores do Sergipe não permitiram a cobrança. Partida interrompida]","A penalty was awarded to Confiança at 89', but the Sergipe players did not allow the shot. Match interrupted"
+1990-0072,1990,Fase única,,,1990-05-27,,Sergipe,Confiança,1,1,,,,,,,RSSSF Brasil,,,"A penalty was awarded to Confiança at 89', but the Sergipe players did not allow the shot. Match interrupted; Um pênalti foi marcado para o Confiança aos 89', mas os jogadores do Sergipe não permitiram a cobrança. Partida interrompida"
 1991-0001,1991,1º Turno,,1,1991-03-17,,Pirambu,Itabaiana,0,0,,,,,,,RSSSF Brasil,,,
 1991-0002,1991,1º Turno,,1,1991-03-17,,Amadense,Maruinense,0,1,,,,,,,RSSSF Brasil,,,
 1991-0003,1991,1º Turno,,1,1991-03-17,,Sergipe,União-SE,5,0,,,,,,,RSSSF Brasil,,,
@@ -4435,7 +4435,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-0079,1996,2º Turno,Grupo A,,1996-06-23,,Propriá,Maruinense,0,2,,,,,,,RSSSF Brasil,,,
 1996-0080,1996,2º Turno,Grupo A,,1996-06-26,,Cotinguiba,Propriá,2,1,,,,,,,RSSSF Brasil,,,
 1996-0081,1996,2º Turno,Grupo A,,1996-06-29,,Sergipe,Maruinense,3,0,,,,,,,RSSSF Brasil,,,
-1996-0082,1996,2º Turno,Grupo A,,1996-06-30,,Olímpico-SE,Propriá,,,,,awd,,,,RSSSF Brasil,,[Jul 3] to Olímpico,"Propriá alleged that the club bus broke on the way to the stadium, victory awarded"
+1996-0082,1996,2º Turno,Grupo A,,1996-06-30,,Olímpico-SE,Propriá,,,,,awd,,,,RSSSF Brasil,,,"Propriá alleged that the club bus broke on the way to the stadium, victory awarded"
 1996-0083,1996,2º Turno,Grupo A,,1996-07-06,,Sergipe,Propriá,14,0,,,,,,,RSSSF Brasil,,,
 1996-0084,1996,2º Turno,Grupo A,,1996-07-07,,Maruinense,Cotinguiba,0,1,,,,,,,RSSSF Brasil,,,
 1996-0085,1996,2º Turno,Grupo A,,1996-07-10,,Cotinguiba,Olímpico-SE,0,1,,,,,,,RSSSF Brasil,,,
@@ -5591,7 +5591,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0054,2006,Fase única,,11,2006-03-09,,Lagartense,Sergipe,0,0,,,,,,,RSSSF Brasil,,,
 2006-0055,2006,Fase única,,11,2006-03-09,,Riachuelo-SE,Olímpico-SE,1,2,,,,,,,RSSSF Brasil,,,
 2006-0056,2006,Fase única,,12,2006-03-12,,Itabaiana,Confiança,2,1,,,,,,,RSSSF Brasil,,,
-2006-0057,2006,Fase única,,12,2006-03-12,,Lagartense,Pirambu,1,1,,,,,,,RSSSF Brasil,,,*Devido aos incidentes do jogo o Pirambu foi declarado vencedor
+2006-0057,2006,Fase única,,12,2006-03-12,,Lagartense,Pirambu,,,,,awd,,,,RSSSF Brasil,,[Jadson 31´; Fabian 74´],W.O.: vitória do Pirambu; em campo 1-1; Devido aos incidentes do jogo o Pirambu foi declarado vencedor
 2006-0058,2006,Fase única,,12,2006-03-12,,Boca Júnior-SE,Riachuelo-SE,0,2,,,,,,,RSSSF Brasil,,,
 2006-0059,2006,Fase única,,12,2006-03-12,,Guarany-SE,Olímpico-SE,1,2,,,,,,,RSSSF Brasil,,,
 2006-0060,2006,Fase única,,12,2006-03-12,,Sergipe,Amadense,1,0,,,,,,,RSSSF Brasil,,,
@@ -7097,7 +7097,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0037,2024,Primeira fase,,8,2024-02-25,15:30,América-SE,Olímpico-SE,0,1,,,,,,,RSSSF Brasil,ogol:9830329,,
 2024-0038,2024,Primeira fase,,8,2024-02-25,16:00,AD Carmópolis,Dorense,2,3,,,,,,,RSSSF Brasil,ogol:9830330,[ 52 Felipinho 54 Elicarlos;  Aderlan Capela  41 Candinho  61 Reny  83],
 2024-0039,2024,Primeira fase,,9,2024-03-02,16:00,Atlético Gloriense,América-SE,0,4,,,,,,,RSSSF Brasil,ogol:9830331,,
-2024-0040,2024,Primeira fase,,9,2024-03-02,16:00,Falcon FC,AD Carmópolis,0,0,,,,,,,RSSSF Brasil,ogol:9830332,[mar 13] 15h30,
+2024-0040,2024,Primeira fase,,9,2024-03-02,16:00,Falcon FC,AD Carmópolis,0,0,,,,,,,RSSSF Brasil,ogol:9830332,,
 2024-0041,2024,Primeira fase,,7,2024-03-03,17:00,Confiança,Itabaiana,0,1,,,,,,,RSSSF Brasil,ogol:9830321,,
 2024-0042,2024,Primeira fase,,8,2024-03-09,16:00,Itabaiana,Lagarto,2,2,,,,,,,RSSSF Brasil,ogol:9830328,"[55 Vitão, 90+5 Schutz;  Miller Dias 13, Thiaguinho 36 (pk)]",
 2024-0043,2024,Primeira fase,,9,2024-03-13,15:30,Dorense,Itabaiana,0,0,,,,,,,RSSSF Brasil,ogol:9830334,,

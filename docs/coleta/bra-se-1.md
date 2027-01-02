@@ -48,7 +48,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1950 | RSSSF | 14 | 28 (0) | 121 | 0 | 1 / 0 | Passagem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1951 | RSSSF | 13 | 62 (0) | 262 | 0 | 1 / 0 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 | RSSSF | 10 | 59 (0) | 215 | 0 | 1 / 0 | Cotinguiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1953 | RSSSF | 14 | 74 (0) | 241 | 0 | 2 / 2 | Vasco-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 14 | 74 (0) | 241 | 0 | 2 / 2 | Vasco-SE | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1954 | RSSSF | 10 | 64 (0) | 132 | 19 | 0 / 1 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1955 | RSSSF | 2 | 3 (0) | 9 | 9 | 0 / 0 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1956 | RSSSF | 14 | 64 (0) | 216 | 0 | 0 / 3 | Santa Cruz-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -90,7 +90,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1992 | RSSSF | 9 | 111 (0) | 258 | 0 | 6 / 2 | Sergipe | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1993 | RSSSF | 10 | 216 (0) | 424 | 0 | 6 / 0 | Sergipe | RSSSF (classificação geral publicada) |
 | 1994 | RSSSF | 10 | 216 (0) | 534 | 0 | 5 / 1 | Sergipe | RSSSF (classificação geral publicada) |
-| 1995 | RSSSF | 10 | 206 (0) | 505 | 0 | 3 / 1 | Sergipe | RSSSF (classificação geral publicada) |
+| 1995 | RSSSF | 10 | 206 (0) | 505 | 0 | 3 / 1 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 10 | 114 (0) | 250 | 0 | 3 / 3 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 10 | 175 (0) | 430 | 0 | 3 / 6 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 8 | 66 (0) | 163 | 0 | 1 / 1 | Lagartense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -101,14 +101,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2003 | RSSSF + ogol | 14 | 213 (213) | 631 | 78 | 2 / 3 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 10 | 122 (122) | 325 | 165 | 0 / 6 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 10 | 90 (90) | 273 | 14 | 0 / 1 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF | 10 | 90 (0) | 251 | 246 | 0 / 1 | Pirambu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF | 10 | 90 (0) | 249 | 244 | 0 / 1 | Pirambu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 102 (102) | 260 | 0 | 3 / 0 | América-SE | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 10 | 102 (102) | 300 | 0 | 0 / 3 | Confiança | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 10 | 104 (104) | 276 | 270 | 1 / 2 | Confiança | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 102 (102) | 275 | 275 | 3 / 0 | River Plate-SE | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 104 (104) | 256 | 253 | 0 / 5 | River Plate-SE | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 104 (104) | 228 | 0 | 0 / 2 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 10 | 124 (124) | 285 | 94 | 4 / 0 | Sergipe | RSSSF (classificação geral publicada) |
+| 2013 | RSSSF + ogol | 10 | 124 (124) | 285 | 94 | 4 / 0 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 10 | 124 (124) | 280 | 270 | 1 / 2 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 64 (64) | 161 | 130 | 3 / 0 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 10 | 89 (89) | 226 | 95 | 1 / 0 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1277,15 +1277,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2006
 
-- tabela publicada x jogos — Fase única / -: Pirambu tabela [18, 12, 2, 4, 37, 18] jogos [18, 11, 3, 4, 37, 19] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Lagartense tabela [18, 7, 6, 5, 22, 17] jogos [18, 7, 7, 4, 23, 17] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Pirambu tabela [18, 12, 2, 4, 37, 18] jogos [18, 12, 2, 4, 36, 18] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Lagartense tabela [18, 7, 6, 5, 22, 17] jogos [18, 7, 6, 5, 22, 16] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Olimpico
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Olímpico
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pirambu
 - Olimpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SE)
 - Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SE)
 - Pirambu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pirambu)
-- campeão pela lista oficial, Pirambu; o 1º pela soma dos jogos da última fase é Confiança (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 2007
 

@@ -102,7 +102,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1977-0167,Iguaçu,Taco,,,normal,RSSSF
 1977-0171,Rio Branco-PR,Schavalla,46,,normal,RSSSF
 1977-0171,Grêmio Maringá,Ferreirinha,81,,normal,RSSSF
-1981-0119,Colorado-PR,anulado,,,normal,RSSSF
+1981-0131,Colorado-PR,anulado,,,normal,RSSSF
 1982-0204,Athletico-PR,Lino,,,normal,RSSSF
 1982-0204,Athletico-PR,Washington,,,normal,RSSSF
 1982-0204,Athletico-PR,Washington,,,normal,RSSSF
@@ -122,8 +122,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0177,Cascavel,Biro-Biro,,,normal,RSSSF
 1992-0177,Cascavel,Naldo,,,normal,RSSSF
 1992-0177,Goioerê,,,,normal,RSSSF
-1992-0189,Londrina,"a] O livro ""Futebol do Paraná -",100,,normal,RSSSF
-1992-0189,Londrina,Levi Mulford Chrestenzen,,,normal,RSSSF
 1992-0190,Cascavel,Lela,,,normal,RSSSF
 1992-0190,Batel,,,,normal,RSSSF
 2005-0011,Coritiba,Marciano,,,normal,RSSSF

@@ -416,6 +416,26 @@ def _varias_colunas(t: str) -> str:
 
 
 # correções de cada página, com o motivo (a mesma página pode estar em mais de um grupo: as listas se somam)
+def _sc1995_grupo_c(t: str) -> str:
+    """1995: o "Group C" de cada turno é o grupo de rebaixamento (RC5-580); vira "Relegation Tournament", com o grupo de
+    cada turno (C1 e C2: na mesma fase e sem grupo, o segundo era tomado pelo primeiro)."""
+    n = [0]
+    def troca(m) -> str:
+        n[0] += 1
+        return f"Relegation Tournament\n\nGroup C{n[0]}"
+    t = re.sub(r"(?m)^Group C[ \t]*$", troca, t)
+    # as semifinais e a final de cada turno são do turno: só as da terceira fase são da edição (3º e 4º: Figueirense e
+    # Joaçaba, RC5-580)
+    i = t.find("THIRD PHASE")
+    turnos, resto = t[:i], t[i:]
+    k = [0, 0]
+    def turno(m) -> str:
+        j = 0 if m.group(1).lower().startswith("semi") else 1
+        k[j] += 1
+        return ("First" if k[j] == 1 else "Second") + " stage - " + m.group(1).lower()
+    return re.sub(r"(?m)^(Semifinals|Final)[ \t]*$", turno, turnos) + resto
+
+
 _POR_PAGINA: list[tuple[str, list]] = [
     ("sc1937.htm", [(_varias_colunas, None, "jogos em colunas")]),
     ("sc1938.htm", [(_varias_colunas, None, "jogos em colunas")]),
@@ -428,7 +448,10 @@ _POR_PAGINA: list[tuple[str, list]] = [
                      "resultado do tribunal (nota (*) da página)"),
                     # (**) "The Tribunal of Sport Justice canceled the match because the referee had [ended it] 4 minutes [early]":
                     # refeito em 01/06 (Avaí 3-2 Hercílio Luz)
-                    (r"^([ \t]*Avaí 0-3 Hercílio Luz) \(0-1 aet\)\(\*\*\)[ \t]*$", r"\1 (cancelled)", "jogo anulado pelo tribunal")]),
+                    (r"^([ \t]*Avaí 0-3 Hercílio Luz) \(0-1 aet\)\(\*\*\)[ \t]*$", r"\1 (cancelled)", "jogo anulado pelo tribunal"),
+                    # "First Stage" / "Second Stage" são a ida e a volta da fase preliminar e das semifinais: viravam a 1ª e a
+                    # 2ª fase, e as semifinais ficavam abaixo das quartas (RC5-581)
+                    (r"(?m)^[ \t]*(?:First|Second) Stage[ \t]*\n", "", "ida e volta com cara de fase")]),
     ("sc1952.htm", [(_ida_volta_em_colunas, None, "ida e volta em duas colunas")]),
     # 1999: a volta da final (o jogo do título) só está na súmula ("Date:25.07.1999" / "FIGUEIRENSE 2-1 AVAÍ (0-0), 0-0 in
     # extra-time") e faltava no pacote (achado ao ligar a parada nas linhas não lidas, 23/12/2026)
@@ -457,6 +480,9 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # 2022: colchetes de autores sem o "]" ("[Rodriguinho (Chape) 20 (2T), Ruy (Concórdia) 38 (2T)"): a continuação da nota
     # engolia o título "SEMIFINAIS", e as semifinais ficavam nas quartas (o Hercílio Luz, das quartas, ficava 3º; RC5-489)
     ("sc2022.htm", [(r"(?m)^([ \t]*\[[^\]\n]*?)[ \t]*$", r"\1]", "colchete de autores sem o \"]\"")]),
+    # 1995: o "Group C" de cada turno é o grupo de rebaixamento; o do 2º turno caía na "Final" e ficava acima das semifinais
+    # (o Imbituba, rebaixado, ficava 3º; RC5-580)
+    ("sc1995.htm", [(_sc1995_grupo_c, None, "o grupo C de cada turno é o grupo de rebaixamento")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
@@ -776,6 +802,8 @@ def _grupos_pelas_tabelas(jogos: list, tabelas: list) -> None:
     """Fase com tabelas de grupo e os jogos misturados: os dois clubes no mesmo grupo -> esse grupo; em grupos diferentes ->
     sem grupo. Mata-mata: "grupo" de dois clubes não é grupo."""
     for fase in {j.fase for j in jogos}:
+        if re.search(r"(?i)relegation", fase):   # os grupos do rebaixamento vêm do título (SC 1995, C1 e C2: RC5-580)
+            continue
         tabs = [tb for tb in tabelas if tb.fase == fase and re.match(r"(group|grupo|s[ée]rie)\b", tb.grupo, re.I)]
         if len({tb.grupo for tb in tabs}) < 2:
             continue

@@ -160,6 +160,10 @@ rsssf.CORRECOES.setdefault("sp2002.htm", []).append(
      "a nota sobre o Supercampeonato, logo abaixo de \"First Phase\", não é título de fase"))
 rsssf.CORRECOES.setdefault("sp2023.htm", []).append((r"(?m)^Group L$", "Group D", "o grupo D da 1ª fase vem como \"Group L\""))
 rsssf.CORRECOES.setdefault("sp2014.htm", []).append((_nomes_quebrados, None, "nomes de clube quebrados em duas linhas"))
+# 2014: "Gian (own goal]" e "Mirita (own goal]" sem o ")": os autores dos jogos de baixo (Mogi Mirim 3-3 Atlético
+# Sorocaba, Oeste 1-1 Comercial, Portuguesa 4-0 Linense) entravam nos do jogo de cima, que ficava sem gols (RC5-570,
+# RC5-571)
+rsssf.CORRECOES["sp2014.htm"].insert(0, (r"\(own goal\]", "(own goal)]", "gol contra sem o \")\""))
 rsssf.CORRECOES.setdefault("sp1910.htm", []).append((_sem_trecho("Qualifying Tournament:", "3.Savóia"), None,
                                                       "a página começa com a seletiva (Ypiranga, Vila Buarque e Savóia), que não é o campeonato"))
 rsssf.CORRECOES.setdefault("sp1951.htm", []).append(

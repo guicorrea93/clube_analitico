@@ -86,7 +86,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1958 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1959 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1960 | RSSSF | 10 | 51 (0) | 242 | 0 | 3 / 0 | River-PI | RSSSF (classificação geral publicada) |
-| 1961 | RSSSF | 10 | 60 (0) | 179 | 0 | 1 / 2 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1961 | RSSSF | 10 | 60 (0) | 179 | 0 | 1 / 2 | River-PI | RSSSF (classificação geral publicada) |
 | 1962 | RSSSF | 7 | 48 (0) | 152 | 0 | 3 / 0 | River-PI | RSSSF (classificação geral publicada) |
 | 1963 | RSSSF | 7 | 59 (0) | 177 | 3 | 0 / 3 | River-PI | RSSSF (classificação geral publicada) |
 | 1964 | RSSSF | 7 | 58 (0) | 169 | 0 | 5 / 1 | Flamengo-PI | RSSSF (classificação geral publicada) |
@@ -129,13 +129,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2001 | RSSSF + ogol | 7 | 57 (57) | 182 | 0 | 0 / 3 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 71 (71) | 200 | 170 | 1 / 1 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 91 (90) | 267 | 216 | 0 / 2 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 8 | 68 (68) | 179 | 151 | 4 / 0 | Parnaíba | RSSSF (classificação geral publicada) |
+| 2004 | RSSSF + ogol | 8 | 68 (68) | 179 | 152 | 4 / 0 | Parnaíba | RSSSF (classificação geral publicada) |
 | 2005 | RSSSF + ogol | 8 | 70 (70) | 185 | 60 | 2 / 1 | Parnaíba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 70 (70) | 155 | 21 | 4 / 0 | Parnaíba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 8 | 62 (62) | 157 | 0 | 2 / 0 | River-PI | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 8 | 62 (62) | 157 | 0 | 0 / 2 | Barras | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 12 | 100 (100) | 291 | 0 | 6 / 1 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 9 | 84 (84) | 224 | 183 | 2 / 1 | Comercial-PI | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF + ogol | 9 | 84 (84) | 224 | 183 | 2 / 1 | Comercial-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF + ogol | 9 | 86 (86) | 223 | 0 | 3 / 0 | 4 de Julho | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 8 | 62 (62) | 174 | 0 | 2 / 0 | Parnaíba | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 8 | 62 (62) | 181 | 0 | 2 / 0 | Parnaíba | RSSSF (classificação geral publicada) |
@@ -411,6 +411,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Botafogo-PI tabela [9, 2, 2, 5, 10, 20] jogos [9, 3, 2, 4, 7, 15] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Rio Negro-PI tabela [9, 1, 1, 7, 6, 26] jogos [9, 2, 1, 6, 5, 21] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Caiçara tabela [9, 2, 2, 5, 13, 16] jogos [9, 1, 2, 6, 8, 15] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: River-PI tabela [14, 10, 2, 2, 44, 11] jogos [14, 10, 2, 2, 39, 8] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Botafogo-PI tabela [9, 2, 2, 5, 10, 20] jogos [9, 3, 2, 4, 7, 15] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Rio Negro-PI tabela [9, 1, 1, 7, 6, 26] jogos [9, 2, 1, 6, 5, 21] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Caiçara tabela [9, 2, 2, 5, 13, 16] jogos [9, 1, 2, 6, 8, 15] — há jogo do clube sem conferência no ogol

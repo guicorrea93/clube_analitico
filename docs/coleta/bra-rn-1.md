@@ -52,7 +52,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1950 | RSSSF | 8 | 49 (0) | 166 | 0 | 0 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1951 | RSSSF | 7 | 33 (0) | 131 | 0 | 0 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 | RSSSF | 6 | 29 (0) | 99 | 0 | 0 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1953 | RSSSF | 7 | 45 (0) | 179 | 0 | 1 / 0 | ABC | RSSSF (classificação geral publicada) |
+| 1953 | RSSSF | 7 | 45 (0) | 179 | 0 | 1 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 6 | 42 (0) | 171 | 0 | 3 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 1955 | RSSSF | 6 | 41 (0) | 158 | 155 | 3 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 1956 | RSSSF | 8 | 56 (0) | 202 | 0 | 2 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -82,10 +82,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1980 | RSSSF | 6 | 82 (0) | 186 | 0 | 4 / 3 | América-RN | RSSSF (classificação geral publicada) |
 | 1981 | RSSSF | 8 | 68 (0) | 199 | 0 | 6 / 6 | América-RN | RSSSF (classificação geral publicada) |
 | 1982 | RSSSF | 8 | 89 (0) | 208 | 0 | 2 / 3 | América-RN | RSSSF (classificação geral publicada) |
-| 1983 | RSSSF | 8 | 123 (0) | 349 | 1 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 8 | 123 (0) | 349 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 8 | 123 (0) | 275 | 0 | 5 / 2 | ABC | RSSSF (classificação geral publicada) |
 | 1985 | RSSSF | 7 | 72 (0) | 155 | 0 | 10 / 0 | Alecrim | RSSSF (classificação geral publicada) |
-| 1986 | RSSSF | 7 | 74 (0) | 149 | 0 | 6 / 3 | Alecrim | RSSSF (classificação geral publicada) |
+| 1986 | RSSSF | 7 | 73 (0) | 149 | 0 | 6 / 3 | Alecrim | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 7 | 80 (0) | 148 | 0 | 4 / 8 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 7 | 111 (0) | 245 | 0 | 6 / 3 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 6 | 67 (0) | 118 | 0 | 6 / 3 | América-RN | RSSSF (classificação geral publicada) |
@@ -96,7 +96,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1994 | RSSSF | 10 | 138 (0) | 356 | 277 | 4 / 4 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 12 | 144 (0) | 354 | 0 | 6 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 12 | 121 (0) | 315 | 0 | 6 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 9 | 96 (0) | 308 | 0 | 2 / 2 | ABC | RSSSF (classificação geral publicada) |
+| 1997 | RSSSF | 9 | 96 (0) | 308 | 0 | 2 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 6 | 60 (0) | 164 | 0 | 3 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 1999 | RSSSF | 8 | 73 (0) | 239 | 0 | 1 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 10 | 116 (0) | 322 | 0 | 3 / 5 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -651,13 +651,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno - Segunda fase / -: Alecrim tabela [6, 3, 2, 1, 7, 4] jogos [6, 3, 2, 1, 6, 4] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno - Segunda fase / -: Potiguar tabela [6, 2, 0, 4, 6, 10] jogos [6, 2, 0, 4, 6, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Standings - First and second stage / -: Alecrim tabela [22, 13, 6, 3, 36, 14] jogos [22, 13, 6, 3, 35, 14] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Standings - First and second stage / -: ABC tabela [23, 10, 9, 4, 22, 13] jogos [24, 10, 10, 4, 22, 13] — a tabela conta 23 jogos e as fontes trazem 24
-- tabela publicada x jogos — Standings - First and second stage / -: América-RN tabela [19, 7, 4, 8, 22, 21] jogos [20, 7, 5, 8, 22, 21] — a tabela conta 19 jogos e as fontes trazem 20
 - tabela publicada x jogos — Standings - First and second stage / -: Potiguar tabela [20, 6, 3, 11, 22, 30] jogos [20, 6, 3, 11, 22, 29] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Alecrim tabela [31, 18, 9, 4, 47, 18] jogos [31, 18, 9, 4, 46, 18] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: ABC tabela [32, 12, 12, 8, 28, 18] jogos [33, 12, 13, 8, 28, 18] — a tabela conta 32 jogos e as fontes trazem 33
-- tabela publicada x jogos — Fase final / -: América-RN tabela [27, 12, 6, 9, 31, 25] jogos [28, 12, 7, 9, 31, 25] — a tabela conta 27 jogos e as fontes trazem 28
 - tabela publicada x jogos — Fase final / -: Potiguar tabela [28, 8, 4, 16, 27, 41] jogos [28, 8, 4, 16, 27, 40] — há jogo do clube sem conferência no ogol
+- jogo anulado ou cancelado fica de fora: América 0-0 ABC (1986-04-02) [0-0 a.e.t., 4-5 pen.; Match annulled in May 22 because Alecrim won the points of a match against 1. Turno - Potiguar and qualified to the final instead of América]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Riachuelo
 - Riachuelo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Riachuelo-RN)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Alecrim

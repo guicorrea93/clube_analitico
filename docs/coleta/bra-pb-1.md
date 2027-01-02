@@ -111,7 +111,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2010 | RSSSF + ogol | 10 | 102 (102) | 294 | 0 | 3 / 0 | Treze | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 96 (96) | 302 | 292 | 1 / 1 | Treze | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 98 (98) | 309 | 0 | 2 / 0 | Campinense | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 10 | 118 (118) | 328 | 104 | 3 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
+| 2013 | RSSSF + ogol | 10 | 118 (118) | 328 | 104 | 3 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 10 | 118 (118) | 353 | 349 | 2 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 102 (102) | 282 | 278 | 2 / 0 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 10 | 74 (74) | 165 | 162 | 6 / 0 | Campinense | RSSSF (classificação geral publicada) |

@@ -570,6 +570,10 @@ def trofeu(temporada: str) -> list:
 # jogos anulados ou cancelados que a página traz ("[annulled]", "[cancelled]"): ficam fora; temporada -> jogos tirados
 # (o importador registra no relatório e tira os mesmos do ogol)
 ANULADO = re.compile(r"\bannul|\bcancel|\banulad", re.I)
+# 2009: "[Ewerton(36p, 60p; Alex Santos 16]" sem o ")": os autores do jogo de baixo (Madre de Deus 2-2 Poções) entravam
+# no Poções 2-1 Colo Colo (RC5-509)
+rsssf.CORRECOES.setdefault("ba2009.htm", []).insert(0, (r"Ewerton\(36p, 60p;", "Ewerton (36p, 60p);",
+                                                          "minutos do Ewerton sem o \")\""))
 ANULADOS: dict[str, list] = {}
 
 

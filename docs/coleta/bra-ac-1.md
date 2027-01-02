@@ -99,7 +99,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1998 | RSSSF | 6 | 33 (0) | 91 | 0 | 3 / 0 | Independência | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 6 | 32 (0) | 121 | 0 | 2 / 0 | Vasco da Gama-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 6 | 32 (0) | 86 | 0 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF | 6 | 33 (0) | 107 | 0 | 2 / 1 | Vasco da Gama-AC | RSSSF (classificação geral publicada) |
+| 2001 | RSSSF | 6 | 33 (0) | 107 | 0 | 2 / 1 | Vasco da Gama-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 6 | 30 (30) | 80 | 0 | 1 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
 | 2003 | RSSSF + ogol | 7 | 43 (43) | 146 | 0 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 7 | 44 (44) | 139 | 125 | 0 / 2 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

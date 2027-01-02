@@ -156,18 +156,18 @@ como na RSSSF.
 | 2011 | RSSSF + ogol | 20 | 198 (202) | 506 | 498 | 1 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 20 | 198 (202) | 609 | 595 | 1 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 20 | 198 (202) | 546 | 546 | 1 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 20 | 158 (158) | 422 | 396 | 0 / 0 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 20 | 158 (158) | 422 | 415 | 0 / 0 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 20 | 158 (158) | 374 | 364 | 4 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 20 | 158 (158) | 411 | 405 | 5 / 1 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 16 | 110 (121) | 280 | 273 | 11 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 16 | 110 (121) | 219 | 78 | 12 / 0 | Corinthians | RSSSF (classificação geral publicada) |
+| 2018 | RSSSF + ogol | 16 | 110 (121) | 219 | 82 | 12 / 0 | Corinthians | RSSSF (classificação geral publicada) |
 | 2019 | RSSSF + ogol | 16 | 110 (121) | 232 | 227 | 11 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 16 | 104 (110) | 227 | 224 | 5 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 16 | 104 (109) | 235 | 232 | 5 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 16 | 104 (109) | 246 | 240 | 6 / 1 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 16 | 104 (109) | 230 | 222 | 5 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 16 | 104 (104) | 230 | 219 | 4 / 2 | Palmeiras | RSSSF (classificação geral publicada) |
-| 2025 | RSSSF + ogol | 16 | 104 (104) | 252 | 116 | 0 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2025 | RSSSF + ogol | 16 | 104 (104) | 252 | 119 | 0 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2026 | ogol | 16 | 72 (72) | 168 | 0 | 0 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
@@ -1978,11 +1978,8 @@ como na RSSSF.
 
 - placar diferente no ogol — XV de Piracicaba x São Paulo (2014-02-26): RSSSF 1-2, ogol 1-3; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ponte Preta 1-3 Ituano: RSSSF 2014-01-19, ogol 2014-02-12; fica a da RSSSF
-- jogo só no ogol, incluído em First Phase: Mogi Mirim 3-3 Atlético Sorocaba (2014-01-29)
-- jogo só no ogol, incluído em First Phase: Oeste 1-1 Comercial-RP (2014-01-29)
-- jogo só no ogol, incluído em First Phase: Portuguesa 4-0 Linense (2014-02-09)
 - placar corrigido — XV de Piracicaba 1-2 -> 1-3 São Paulo (2014-02-26): FN, ogol e FPF (jogo 103); os 3 autores do São Paulo já estão na página (QS-012)
-- data da FPF (oficial) em 5 jogos (QS-008): Paulista x Penapolense 2014-02-09 -> 2014-02-11; São Bernardo x Atlético Sorocaba 2014-02-09 -> 2014-02-11; Santos x Comercial-RP 2014-02-09 -> 2014-02-11; Osasco Audax x Penapolense 2014-03-09 -> 2014-03-11; Portuguesa x Bragantino 2014-03-09 -> 2014-03-12
+- data da FPF (oficial) em 2 jogos (QS-008): Osasco Audax x Penapolense 2014-03-09 -> 2014-03-11; Portuguesa x Bragantino 2014-03-09 -> 2014-03-12
 - 1 jogos da FPF sem par no pacote (ex.: Ponte Preta x Ituano SAF, 12/02/2014, fase 1         )
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Ponte Preta x Ituano 2014-01-19 -> 2014-02-12, ogol e Futebol Nacional (a data de antes da parte 5; RC5-275))
 
@@ -2087,8 +2084,6 @@ como na RSSSF.
 - jogo do Troféu do Interior no ogol (torneio à parte), fica de fora: Botafogo-SP 0-3 Ituano (2022-03-31)
 - data da FPF (oficial) em 7 jogos (QS-008): Ferroviária-SP x Santos 2022-03-13 -> 2022-03-16; EC Água Santa x Santo André 2022-03-11 -> 2022-03-12; Guarani x Ferroviária-SP 2022-03-11 -> 2022-03-12; Corinthians x Ponte Preta 2022-03-11 -> 2022-03-12; Inter de Limeira x São Bernardo 2022-03-11 -> 2022-03-12; Palmeiras x Ituano 2022-03-24 -> 2022-03-23; São Paulo x Palmeiras 2022-03-31 -> 2022-03-30
 - 5 jogos da FPF sem par no pacote (ex.: Mirassol x Água Santa, 25/03/2022, fase Quartas de Final)
-- observação ainda em inglês: - posteponed match
-- observação ainda em inglês: - postponed match
 
 ### 2023
 

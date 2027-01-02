@@ -4432,3 +4432,64 @@ Nenhum campeão ou vice muda nesta parte.
 **partida_id que mudam de jogo (contra 26f48fa12):** SC 2015 (40: o quadrangular com fase própria). Teste de carga: OK nas 27.
 
 **Agente 1:** recarregar as ligas depois da reconferência das três partes (b77996571, 26f48fa12 e o desta parte).
+
+## Parecer da revisão de 02/01/2027 (Brasil): reconferência do 596e7d9d7 — 02/01/2027
+
+Nenhum campeão ou vice muda. Tudo num commit só (os altos, as tabelas e o isento, os jogos e os baixos).
+
+### Os altos
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-570 | feito | o filtro do texto dos autores (`rsssf.separar_notas_dos_autores`) não mexe em colchete aninhado nem sem "]" e, sem nota a tirar, devolve o texto intacto: a Série C 2021 e 2022, o SP 2018 e 2025, a BA 2013 e o PI 2004 têm os gols do 8e11eb4a8. SP 2014 e A2 2014: "Gian (own goal]", "Mirita (own goal]" e "De Lazzari (own goal]" sem o ")" na página (correção da página): os 3 jogos e os 3 de baixo com os seus gols |
+| RC5-580 (SC 1995) | feito | o "Group C" de cada turno é o torneio de rebaixamento (C1 e C2) e as semifinais e finais de cada turno são do turno ("1º/2º Turno - Semifinal/Final"): 3º Figueirense, 4º Joaçaba; Imbituba, Tupy e Sombrio rebaixados (18º a 20º) |
+| RC5-585 | feito | no ramo da classificação geral, a tabela marcada que vem antes do último jogo só vale quando os jogos de cada clube são os da campanha (80% das linhas): RJ 2022 Botafogo 3º, Vasco 4º; RN 1997 Parnamirim 5º |
+| RC5-587 (BA 2006) | feito | tabela da página só vale com o campeão em 1º: a "Classificação Geral" de soma de pontos (campeão em 2º) não vale (D-296); 3º Bahia |
+| RC5-517 (PA 2021, RJ 2022) | feito | PA 2021 Castanhal 4º (a "FIRST STAGE" vem antes do último jogo e não tem os jogos da campanha); RJ 2022 pelo RC5-585 |
+
+### O isento e as tabelas
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-579 | feito | o isento se marca só pela fase, sem o rótulo de grupo, e os desempates (jogos extras de alguns) não contam como fase pulada: CE 2024 Ferroviário-CE 3º, RO 1997 Vilhena 3º, AP 1976 Amapá 3º (pela campanha, D-295). PB 1999: as quartas de cada turno ("First/Second Stage - Quarterfinals") eram a 1ª e a 2ª fase; agora "1º/2º Turno - Quartas de final" (o Sousa não se classificou, não foi isento): Nacional-PB 3º; do 7º para baixo vale a campanha (Vila Branca e Atlético-PB à frente de Sociedade e Serrano). Das 33 da lista grupo_misto, as que não estão citadas aqui ficam iguais ao 596e7d9d7: a diferença delas contra o site é a D-295 (sem isento, a campanha toda), já reconferida |
+| RC5-578 (RS 2001) | feito | a 1ª fase da página (de que Grêmio, Internacional, Juventude e Caxias foram dispensados, "byes") é a "Fase classificatória" (FASE_ANO): Caxias 3º, Internacional 4º, Pelotas 5º, como o site. O mesmo no RS 2000 (o isento de verdade que o rótulo de grupo marcava): Internacional 3º, como o site |
+| RC5-586 (BA 2011, MA 2013) e D-296 | feito | a tabela do modelo "PTS M W D L GP GA GD AVG" nunca vale (`rsssf.Tabela.soma`, pela linha do cabeçalho) e a tabela da página só vale com o campeão em 1º: BA 2011 e MA 2013 do 4º para baixo como o site. O mesmo modelo, fora da lista da D-296, em PA 2007, PB 2013, PE 2010 e SE 2013: fica a ordem calculada (PA 2007 Ananindeua 3º, isento da fase preliminar; PB 2013 Campinense e SE 2013 Confiança 3º, isentos da 1ª fase, D-295; PE 2010 Santa Cruz 3º, como o site) |
+| RC5-588, RC5-439, BRPI1-018, RC5-482 | feito | a tabela final volta a valer: AL 2007 ("Overall Table" no alto da página, com os jogos da campanha) ASA 3º; PI 1961 (a linha do Ríver com 11 V, 3 E e 1 D em 14 jogos, corrigida pelos jogos: 10, 2 e 2) Comercial 3º; RO 1975 (a linha do Flamengo com 3 D, corrigida: 5) Cruzeiro 3º; SE 1953 (a tabela da Divisão Principal antes das finais estaduais) Sergipe 3º; MA 1986 ("Vitória Do Mar" liga pela grafia igual fora a maiúscula, `rsssf.casar`) Imperatriz 3º |
+| RC5-490 | feito | a tabela final da página ordena os clubes que traz; o clube que ela não traz e foi mais longe que todos os dela fica acima deles (PR 1941: a tabela da liga de Curitiba vem antes das finais estaduais; Jacarezinho, semifinalista, fica 3º) |
+| RC5-581 (SC 1951) | feito | "First Stage"/"Second Stage" eram a ida e a volta da fase preliminar e das semifinais: agora "Fase preliminar" e "Semifinal"; a "Final classification" da página, em texto, dá a ordem do 3º para baixo (`CLASSIFICACAO_PAGINA`): Olímpico 3º, Hercílio Luz 4º |
+| RC5-582 (PR 1981) | feito | o quadrangular do fim de cada turno é "1º/2º Turno - Fase final": Athletico-PR 3º, como o site |
+| D-307 | feito | os 4 anulados de fato saem da conta (MG 1920-0031, MG 1955-0039, MG 1933-0060, RN 1986-0026; `NOTAS_D307` + a regra dos anulados); os 8 ficam e contam, sem a nota no texto dos autores (GO 1985-0153, MG 1958-0177, PB 1931-0026, PB 1932-0019, 0023, 0025, 0037, PE 1986-0071) |
+| D-306, RC5-584 (ES 1977) | feito | dentro do bloco do grupo dos perdedores vale a campanha toda, com a Repescagem como a última fase de quem a jogou: Santos de Barra 10º, Leão de São Marcos 11º |
+
+### Os jogos
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-509, RC5-571 | feito | o texto de outro jogo colado sai com tudo o que vem depois dele (a rodada, a data de outro jogo "[28-03]"/"[Jul 14]"/"24.10.1953", o placar entre dois nomes com maiúscula; "0-1 and 4-2 Ezio" não é outro jogo) e o colchete que a página deixou aberto fecha: CE 2002-0128, MG 2004-0007, PR 2005-0018 e 0094, RJ 1953-0090 só com os seus autores; BA 2009-0101 e MG 1957-0012 com os gols (as páginas corrigidas: "Ewerton(36p, 60p;" e "Aires (20,"); RJ 1991-0260 e PR 2024-0050/0062 com os autores de volta no texto; SP 2018 com os seus autores (como no 8e11eb4a8) |
+| RC5-572 | feito | as notas de rodapé por letra ("[a] 1st leg played in ...", Copa do Brasil) saem do jogo de cima; a nota de rodapé "[2]"/"[*]" vai para o jogo marcado com o mesmo sinal (RS 2008 Grêmio 2-3 Juventude; PE 1979 Náutico 2-0 Central de 20/06; CE 2000 Itapipoca 1-1 Ceará); Copa 2002: a nota do Vasco x CSA na volta do Vasco x CSA; RJ 1971 e PI 1989: a nota do outro jogo saiu. Na Copa, as observações ficam iguais às do 8e11eb4a8, fora essa |
+| RC5-574 | feito | PR 1941: a volta da final da cidade (Coritiba 1-0 Athletico-PR, 26/10, Neno) entra; RJ 1971 Bangu x América (27/06) e RJ 1973 Olaria x América (15/08) saem (OGOL_IGNORAR: a página os dá como não jogados, e a tabela da fase de 1971 dá 13 jogos aos dois) |
+
+### Os baixos
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-573 | feito | PB 1992-0211 e RJ 1997-0106 com a nota; MA 2007-0096 (a frase em português: o filtro reconhece "jogo", "encerrado", "decidir"...) com a nota; ES 2014: a nota "Botafogo ... lost 6 points" vai para a observação da edição (a do jogo não leva nota de pontos perdidos) |
+| RC5-575 (RO 2005) | feito | Pimentense x Cruzeiro-RO de 26/05: W.O. do Cruzeiro, sem gols |
+| RC5-576 (SE 2006) | feito | Lagartense x Pirambu de 12/03: vitória do Pirambu fora de campo, sem gols (em campo 1-1, na observação), como o Juazeiro x Guarany do CE 2001 |
+| RC5-577 | feito em parte | as datas soltas e os W.O. de outro jogo saem do texto dos autores (pelo corte de outro jogo); MG 1928-0072: a nota dentro do colchete aberto dos autores vai para a observação. RJ 1924 LMDT: os três W.O. da página que não entravam (Confiança x Americano FC, Carioca x Villa Isabel, Progresso x São Paulo-Rio). **Não feito:** ES 1980 "Aor?" e RR 2006 "Le?s" (a própria página traz o "?"; não há outra fonte com os autores: o ogol do RR começa em 2008 e o Futebol Nacional do ES não tem 1980); MA 1988 Tocantins x Expressinho ("won ... [postponed to ??/07]") e MS 1988 EASA x Aquidauana ("drew ... [EASA won?]"): a própria página tem dúvida, ficam fora |
+| RC5-583 (PA 2016) | não feito | os jogos do 2º turno vêm do ogol todos como "Semifinal" (8 jogos, quase todos 1-1) e "Primeira fase/Grupo A2"; separar os turnos pede conferir os placares do ogol em outra fonte. O 3º segue São Raimundo (o site, Remo) |
+
+Fora dos ids: CE 2001 Juazeiro x Guarany segue W.O. do Juazeiro (a nota da página partida pela data de baixo foi juntada). PR 1992-0189
+e outros 8 jogos (AM 2022, BA 1959, CE 2000, MG 1988, RJ 1924, 1925 e 1993, RN 1983) perdem "gols" que eram datas ou rodapés lidos
+como autor ("Feb 3", "Dec 12", "a] O livro ..."). Textos "[cancelled]" que ficam como estavam (não são da D-307): GO 1982-0131,
+PB 1932-0015 e 0017, PB 1933-0043, PB 1983-0199.
+
+**Outras ordens que mudam (sem mudar o 3º):** MG 1954 (o desempate do Asas criava isento falso: Siderúrgica 4º), MG 1958 e ES 1995
+(o rótulo de grupo: Democrata-SL 5º; Alfredo Chaves 11º), MS 2017 (igual ao site), PE 2010 (Central, semifinalista do título, 4º; o
+torneio do campeão do interior fica fora do alcance), PR 1941 (do 6º para baixo a tabela da página), RJ 1924 LMDT (os W.O.:
+Confiança 11º), RJ 1973 (sem o Olaria x América: Bonsucesso 6º).
+
+**partida_id que mudam de jogo (contra 596e7d9d7):** MG 1920 (1), 1933 (12), 1955 (53), 1957 (2), 3 a menos (D-307); PB 1997 (136:
+as quartas de cada turno); PE 2010 (144: o torneio do interior); PR 1941 (2; 1 novo), 1981 (79), 1996 (158: o quadrangular de cada
+turno); RJ 1924 LMDT (98; 3 novos), 1971 (1), 1973 (14), 2 a menos; RN 1986 (48; 1 a menos, D-307); RS 2000 (112: a fase
+classificatória); SC 1951 (14), 1995 (175); SP 2014 (4) e A2 2014 (2). Teste de carga: OK nas 27.

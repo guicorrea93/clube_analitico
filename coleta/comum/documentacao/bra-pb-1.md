@@ -188,7 +188,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2022: 2 grupos + mata-mata
 - 2023 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): 2º Turno (56); 1º Turno (55); Final (45); Primeira fase (27); 2º Turno - Final (22); 1º Turno - Final (19); Fase única (17); Segunda fase (17); 3º Turno (14); Semifinal (14); 1º Turno - Semifinal (12); 2º Turno - Semifinal (12); 2º Turno - Fase final (8); 3º Turno - Final (7); 1º Turno - Fase final (7); Fase final (6); Desempate (4); Desempate do 2º turno (3); 1º Turno - Desempate (3); Terceira fase (3); 2º Turno - Segunda fase (3); 3º Turno - Fase final (3); Fase classificatória (2); 1º Turno - Segunda fase (2); 3º Turno - Segunda fase (2); Desempate do 2º lugar (1); 4º Turno (1); Quarta fase (1); Torneio de rebaixamento (1).
+**Fases que aparecem** (número de temporadas): 2º Turno (56); 1º Turno (55); Final (45); Primeira fase (26); 2º Turno - Final (22); 1º Turno - Final (19); Fase única (17); Segunda fase (16); 3º Turno (14); Semifinal (14); 1º Turno - Semifinal (12); 2º Turno - Semifinal (12); 2º Turno - Fase final (8); 3º Turno - Final (7); 1º Turno - Fase final (7); Fase final (6); Desempate (4); Desempate do 2º turno (3); 1º Turno - Desempate (3); Terceira fase (3); 2º Turno - Segunda fase (3); 3º Turno - Fase final (3); Fase classificatória (2); 1º Turno - Segunda fase (2); 3º Turno - Segunda fase (2); 1º Turno - Quartas de final (2); 2º Turno - Quartas de final (2); Desempate do 2º lugar (1); 4º Turno (1); Quarta fase (1); Torneio de rebaixamento (1).
 
 **Observações das edições:**
 

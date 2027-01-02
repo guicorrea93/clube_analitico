@@ -351,7 +351,14 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # 2-1 Amadense ("[Cebi 8´, Bimba 36´; Adroaldo 9´;") continua na mesma linha com o Riachuelo 3-0 Guarany da rodada 17:
     # 40 dos 90 jogos ficavam de fora (RC5-505)
     ("se2006.htm", [(r"(\d)[ \t]*[\x96\u2013][ \t]*(\d)", r"\1-\2", "placar com o travessão do Windows-1252"),
-                    (r"(Adroaldo 9´;)[ \t]*$", r"\1]", "colchete dos autores sem o \"]\" antes do jogo de baixo")]),
+                    (r"(Adroaldo 9´;)[ \t]*$", r"\1]", "colchete dos autores sem o \"]\" antes do jogo de baixo"),
+                    # o Lagartense 1-1 Pirambu de 12/03: "*Devido aos incidentes do jogo o Pirambu foi declarado vencedor"
+                    # (a tabela da página conta a vitória do Pirambu): vitória dada fora de campo, sem gols (D-15, D-59;
+                    # RC5-576), como o Juazeiro x Guarany do CE 2001
+                    (r"(?m)^(Lagartense)[ \t]+1-1[ \t]+(Pirambu)[ \t]+\*(Devido aos incidentes do jogo o Pirambu foi "
+                     r"declarado vencedor)[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Pirambu; em campo 1-1; \3]",
+                     "vitória do Pirambu dada fora de campo")]),
     # 1999: o Sergipe 1-0 Itabaiana Coritiba de 02/05 aparece duas vezes, como final da 2ª fase e como ida da final do 1º
     # estágio, as duas sem data ("May 2nd:", que o leitor não lê): o jogo é um só, na final do estágio (D-265, RC5-450)
     ("se1999.htm", [(r"(?m)^Final:[ \t]*\r?\nMay 2nd:[ \t]*\r?\nSergipe 1-0 Itabaiana Coritiba[ \t]*\r?\n", "Final:\n",

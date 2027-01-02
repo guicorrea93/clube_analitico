@@ -45,12 +45,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1979 | RSSSF | 6 | 47 (0) | 113 | 112 | 3 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF | 9 | 109 (0) | 275 | 275 | 1 / 0 | Brasília | RSSSF (classificação geral publicada) |
 | 1981 | RSSSF | 6 | 59 (0) | 105 | 104 | 0 / 1 | Taguatinga | RSSSF (classificação geral publicada) |
-| 1982 | RSSSF | 7 | 83 (0) | 147 | 0 | 7 / 0 | Brasília | RSSSF (classificação geral publicada) |
+| 1982 | RSSSF | 7 | 83 (0) | 147 | 0 | 7 / 0 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1984 | RSSSF | 8 | 123 (0) | 258 | 0 | 9 / 0 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1986 | RSSSF | 8 | 69 (0) | 162 | 0 | 0 / 2 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF | 8 | 92 (0) | 173 | 0 | 2 / 3 | Brasília | RSSSF (classificação geral publicada) |
+| 1987 | RSSSF | 8 | 92 (0) | 173 | 0 | 2 / 3 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 8 | 115 (0) | 215 | 0 | 0 / 2 | Tiradentes-DF | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 8 | 102 (0) | 202 | 0 | 2 / 6 | Taguatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -58,7 +58,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1994 | RSSSF | 10 | 94 (0) | 205 | 0 | 3 / 0 | Gama | RSSSF (classificação geral publicada) |
-| 1995 | RSSSF | 10 | 108 (0) | 225 | 0 | 2 / 1 | Gama | RSSSF (classificação geral publicada) |
+| 1995 | RSSSF | 10 | 108 (0) | 225 | 0 | 2 / 1 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 14 | 134 (0) | 352 | 0 | 3 / 1 | Guará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 10 | 96 (0) | 273 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 10 | 102 (0) | 243 | 0 | 0 / 4 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

@@ -376,6 +376,10 @@ _ANULADO_1975 = [
     (r"\(awd 0-1, later anulled\)", "[W.O. awarded 0-1 to Flamengo, later annulled]",
      "Vasco da Gama x Flamengo (01/10): W.O. dado ao Flamengo e anulado depois (a tabela do 2º turno não o conta)"),
     (r"\(rematch\)/\(novo jogo\)", "[novo jogo]", "\"(rematch)/(novo jogo)\" depois do jogo de 06/07: entrava no nome do Cruzeiro"),
+    # a "Final standings" dá ao Flamengo 18 jogos com 6 V, 7 E e 3 D (são 16; os 19 pontos e os jogos dão 5 D): o leitor
+    # recusava a linha e a tabela se partia, com o pedaço de baixo sem o campeão (RC5-439, RC5-588: Cruzeiro 3º)
+    (r"(?m)^([ \t]*2\.Flamengo[ \t]+18[ \t]+6[ \t]+7[ \t]+)3([ \t]+30-17[ \t]+19)", r"\g<1>5\2",
+     "derrotas do Flamengo na tabela final (3 com 18 jogos, 6 V e 7 E)"),
 ]
 
 # correções de todas as páginas do Rondoniense (as listas da mesma página se somam)
@@ -408,7 +412,12 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # 2005: "[Thiago, Keid (2), Andrade (2), Saulo)": o colchete dos autores fecha com ")", e o Pimentense 1-1 Ji-Paraná de
     # 04/06, logo abaixo, entrava nos autores (RC5-507)
     ("ro2005.htm", [(r"\[Thiago, Keid \(2\), Andrade \(2\), Saulo\)", "[Thiago, Keid (2), Andrade (2), Saulo]",
-                     "colchete dos autores fechado com parêntese")]),
+                     "colchete dos autores fechado com parêntese"),
+                    # o Pimentense x Cruzeiro de 26/05 não foi jogado ("due to lack of ambulance; awd 0-1"): W.O. do Cruzeiro,
+                    # sem gols (D-15, D-59); a tabela da página o conta (RC5-575)
+                    (r"(?m)^(Pimentense)[ \t]+n/p[ \t]+(Cruzeiro)[ \t]+\(due to lack of ambulance; awd 0-1\)[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Cruzeiro; due to lack of ambulance]",
+                     "W.O. do Cruzeiro (o n/p com \"awd 0-1\")")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)

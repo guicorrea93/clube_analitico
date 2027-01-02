@@ -108,7 +108,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1999 | RSSSF | 10 | 168 (0) | 490 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 10 | 132 (0) | 340 | 0 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 102 (102) | 315 | 0 | 1 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 10 | 151 (151) | 490 | 476 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 10 | 151 (151) | 490 | 481 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 96 (95) | 300 | 7 | 2 / 1 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2004 | RSSSF + ogol | 10 | 102 (102) | 312 | 304 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 10 | 102 (102) | 303 | 298 | 3 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
@@ -1398,6 +1398,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Final / -: Juazeiro-CE tabela [18, 5, 5, 8, 18, 29] jogos [18, 5, 5, 8, 17, 28] — placar diverge entre RSSSF e ogol em Juazeiro-CE x Guarany (None-None x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - placar diferente no ogol — Atlético Cearense x Ceará (2001-06-30): RSSSF 1-6, ogol 1-4; fica o da RSSSF
 - placar diferente no ogol — Fortaleza x Itapajé (2001-07-01): RSSSF 8-0, ogol 5-0; fica o da RSSSF
+- datas_corrigidas.csv: Ceará x Itapajé achado pelo confronto e o placar (data no pacote 2001-05-30, na linha 2001-05-27) -> 2001-05-30
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Ceará x Itapajé 2001-05-27 -> 2001-05-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2002

@@ -32,7 +32,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1917 | RSSSF + ogol | 5 | 20 (20) | 36 | 17 | 1 / 0 | América-MG | RSSSF (classificação geral publicada) |
 | 1918 | RSSSF + ogol | 5 | 17 (17) | 50 | 39 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1919 | RSSSF + ogol | 4 | 12 (11) | 39 | 8 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1920 | RSSSF + ogol | 6 | 32 (32) | 141 | 81 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1920 | RSSSF + ogol | 6 | 31 (31) | 130 | 81 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1921 | RSSSF + ogol | 12 | 48 (42) | 180 | 97 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF + ogol | 7 | 43 (43) | 129 | 62 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1923 | RSSSF + ogol | 7 | 19 (21) | 70 | 24 | 0 / 2 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -46,7 +46,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1931 | RSSSF + ogol | 5 | 22 (55) | 124 | 110 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 LMDT | RSSSF + ogol | 8 | 56 (56) | 249 | 220 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 AMEG | RSSSF + ogol | 6 | 30 (30) | 126 | 0 | 0 / 1 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1933 | RSSSF + ogol | 9 | 72 (68) | 291 | 275 | 0 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1933 | RSSSF + ogol | 9 | 71 (68) | 287 | 275 | 0 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1934 | RSSSF + ogol | 8 | 43 (43) | 174 | 148 | 1 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1935 | RSSSF + ogol | 6 | 30 (30) | 141 | 129 | 1 / 0 | Villa Nova-MG | RSSSF (classificação geral publicada) |
 | 1936 | RSSSF + ogol | 3 | 9 (36) | 57 | 57 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -68,10 +68,10 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1952 | RSSSF + ogol | 9 | 74 (73) | 268 | 268 | 2 / 1 | Atlético-MG | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1953 | RSSSF + ogol | 10 | 93 (93) | 328 | 314 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF + ogol | 9 | 98 (97) | 310 | 293 | 3 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1955 | RSSSF + ogol | 9 | 92 (92) | 308 | 286 | 3 / 3 | Atlético-MG | RSSSF (classificação geral publicada) |
+| 1955 | RSSSF + ogol | 9 | 91 (92) | 307 | 286 | 3 / 3 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1956 | RSSSF + ogol | 10 | 96 (96) | 322 | 320 | 2 / 1 | Atlético-MG | RSSSF (classificação final publicada, do 3º para baixo) |
-| 1957 | RSSSF + ogol | 10 | 96 (96) | 312 | 253 | 1 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1958 | RSSSF + ogol | 16 | 182 (182) | 629 | 603 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1957 | RSSSF + ogol | 10 | 96 (96) | 312 | 258 | 1 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1958 | RSSSF + ogol | 16 | 182 (182) | 629 | 606 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1959 | RSSSF + ogol | 17 | 194 (194) | 636 | 625 | 4 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1960 | RSSSF + ogol | 16 | 240 (240) | 771 | 757 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1961 | RSSSF + ogol | 14 | 185 (185) | 552 | 550 | 0 / 2 | Cruzeiro | RSSSF (classificação geral publicada) |
@@ -190,7 +190,9 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - jogo anulado ou cancelado fica de fora: Guarany 2-0 Alves Nogueira (1920-06-27) [annulled]
 - jogo anulado ou cancelado fica de fora: Yale 6-0 Alves Nogueira (1920-07-25) [annulled]
 - jogo anulado ou cancelado fica de fora: Luzitano 3-2 Alves Nogueira (1920-09-19) [annulled]
+- jogo anulado ou cancelado fica de fora: Yale 5-6 Sete de Setembro (1921-01-16) [Match cancelled by LMDT and rescheduled to Feb 20]
 - 1 jogos de repescagem contra clube de fora da divisão ficam fora (D-04): Guarany 3-2 Ipanema (13/03/1921)
+- jogo do ogol tirado junto com o da RSSSF: Yale-MG 5-6 Sete de Setembro-MG (1921-01-16)
 - campeão pela lista oficial, América-MG; o 1º pela soma dos jogos da última fase é Sete de Setembro-MG (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1921
@@ -431,6 +433,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 1933
 
+- jogo anulado ou cancelado fica de fora: Tupynambás 2-2 Tupi (1933-11-05) [Match annuled by Court of Sports in Jan 04 of 1934, no one won the points]
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Atlético-MG x Retiro na Fase única sempre na mesma ordem) — ogol Retiro 1-3 Atlético-MG (1933-06-25)
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Cruzeiro x Atlético-MG na Fase única sempre na mesma ordem) — ogol Atlético-MG 2-3 Cruzeiro (1933-10-22)
 - placar diferente no ogol — Retiro x América-MG (1933-07-02): RSSSF 3-2, ogol 3-0; fica o da RSSSF
@@ -613,15 +616,15 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Primeira fase / -: Siderúrgica tabela [8, 3, 4, 1, 15, 14] jogos [8, 2, 4, 2, 14, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: América-MG tabela [8, 3, 2, 3, 10, 12] jogos [8, 3, 2, 3, 10, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Democrata-SL tabela [16, 12, 3, 1, 37, 15] jogos [16, 12, 3, 1, 38, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Atlético-MG tabela [16, 10, 4, 2, 30, 15] jogos [20, 11, 5, 4, 34, 24] — a tabela conta 16 jogos e as fontes trazem 20
+- tabela publicada x jogos — Segunda fase / -: Atlético-MG tabela [16, 10, 4, 2, 30, 15] jogos [19, 10, 5, 4, 33, 24] — a tabela conta 16 jogos e as fontes trazem 19
 - tabela publicada x jogos — Segunda fase / -: Siderúrgica tabela [16, 7, 6, 3, 30, 26] jogos [16, 6, 6, 4, 29, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: América-MG tabela [16, 7, 4, 5, 22, 19] jogos [16, 7, 4, 5, 22, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Villa Nova-MG tabela [16, 6, 4, 6, 31, 30] jogos [20, 9, 5, 6, 41, 34] — a tabela conta 16 jogos e as fontes trazem 20
+- tabela publicada x jogos — Segunda fase / -: Villa Nova-MG tabela [16, 6, 4, 6, 31, 30] jogos [19, 9, 5, 5, 41, 33] — a tabela conta 16 jogos e as fontes trazem 19
 - tabela publicada x jogos — Segunda fase / -: Asas tabela [16, 4, 4, 8, 28, 29] jogos [16, 4, 4, 8, 28, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase final / -: Atlético-MG tabela [27, 16, 7, 4, 55, 32] jogos [28, 17, 7, 4, 55, 31] — a tabela conta 27 jogos e as fontes trazem 28
-- tabela publicada x jogos — Fase final / -: Villa Nova-MG tabela [27, 9, 7, 11, 49, 52] jogos [28, 9, 7, 12, 49, 53] — a tabela conta 27 jogos e as fontes trazem 28
+- tabela publicada x jogos — Fase final / -: Atlético-MG tabela [27, 16, 7, 4, 55, 32] jogos [27, 16, 7, 4, 54, 31] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: América-MG tabela [20, 8, 7, 5, 27, 22] jogos [20, 8, 7, 5, 27, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Siderúrgica tabela [20, 7, 7, 6, 35, 35] jogos [20, 7, 7, 6, 34, 35] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- jogo anulado ou cancelado fica de fora: Atlético 1-0 Villa Nova (1955-09-25) [Match interrupted after 21 players were expelled from the game. The Sports' Court cancelled it and a new match was programmed only for 1956.]
 - mando invertido no ogol — RSSSF Villa Nova-MG 6-2 Atlético-MG, ogol Atlético-MG 2-6 Villa Nova-MG (1956-04-15); fica a RSSSF
 - mando invertido no ogol — RSSSF Democrata-SL 0-1 Atlético-MG, ogol Atlético-MG 1-0 Democrata-SL (1956-05-13); fica a RSSSF
 
@@ -645,7 +648,6 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - placar diferente no ogol — América-MG x Villa Nova-MG (1957-10-06): RSSSF 1-0, ogol 2-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sete de Setembro-MG 1-3 Democrata-SL: RSSSF 1957-11-12, ogol 1957-10-12; fica a da RSSSF
 - jogo só no ogol, incluído em FIRST STAGE:: Meridional 0-4 Democrata-SL (1957-07-07)
-- jogo só no ogol, incluído em FIRST STAGE:: Asas 3-4 Atlético-MG (1957-07-14)
 - jogo só no ogol, incluído em FIRST STAGE:: Meridional 3-1 Sete de Setembro-MG (1957-07-21)
 - jogo só no ogol, incluído em FIRST STAGE:: Meridional 2-1 Siderúrgica (1957-08-11)
 - jogo só no ogol, incluído em SECOND STAGE:: Democrata-SL 4-1 Metalusina (1957-10-06)

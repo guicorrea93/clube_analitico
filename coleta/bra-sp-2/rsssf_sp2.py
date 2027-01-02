@@ -221,6 +221,9 @@ for _a in (2014, 2022, 2023, 2024):
     rsssf.CORRECOES.setdefault(f"sp{_a}l2.htm", []).append((_nomes_quebrados, None, "nomes de clube quebrados em duas linhas"))
 rsssf.CORRECOES["sp2014l2.htm"].insert(-1, (r"(?m)^(Guarani\s+2-3\s+Rio)[ \t]*\n[ \t]*Branco\b", r"\1 Branco",
                                             "nome do Rio Branco quebrado, com a nota na mesma linha"))
+# 2014: "De Lazzari (own goal]" sem o ")": os autores do jogo de baixo entravam nos do Guaratinguetá 4-0 Batatais, que
+# ficava sem gols (RC5-570)
+rsssf.CORRECOES["sp2014l2.htm"].insert(0, (r"\(own goal\]", "(own goal)]", "gol contra sem o \")\""))
 rsssf.CORRECOES["sp2022l2.htm"].insert(-1, (r"(?m)^(Oeste\s+1-1\s+São)\s*\n(Bento)\s+\[Pênaltis: (\d+)-(\d+)\]", r"\1 \2 [pen \3-\4]",
                                             "nome do São Bento quebrado, com os pênaltis na mesma linha"))
 

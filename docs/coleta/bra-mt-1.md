@@ -79,7 +79,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1995 | RSSSF | 10 | 99 (0) | 241 | 0 | 2 / 0 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 9 | 67 (0) | 159 | 0 | 2 / 3 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 8 | 62 (0) | 164 | 0 | 2 / 0 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 6 | 36 (0) | 99 | 0 | 1 / 2 | Sinop | RSSSF (classificação geral publicada) |
+| 1998 | RSSSF | 6 | 36 (0) | 99 | 0 | 1 / 2 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 12 | 112 (0) | 277 | 0 | 0 / 0 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 9 | 99 (0) | 295 | 0 | 0 / 4 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF | 10 | 83 (0) | 232 | 0 | 0 / 2 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -94,7 +94,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2010 | RSSSF + ogol | 15 | 112 (112) | 364 | 0 | 3 / 0 | União-MT | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 12 | 74 (74) | 207 | 0 | 2 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 10 | 96 (96) | 236 | 0 | 1 / 1 | Luverdense | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 9 | 78 (78) | 176 | 29 | 0 / 2 | Cuiabá | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2013 | RSSSF + ogol | 9 | 78 (78) | 176 | 29 | 0 / 2 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 9 | 46 (46) | 89 | 89 | 8 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 64 (64) | 153 | 153 | 5 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 11 | 78 (78) | 206 | 204 | 5 / 0 | Luverdense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

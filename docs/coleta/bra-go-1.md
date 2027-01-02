@@ -96,10 +96,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2018 | RSSSF + ogol | 10 | 76 (75) | 170 | 60 | 2 / 0 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 12 | 86 (86) | 210 | 201 | 9 / 0 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 12 | 79 (79) | 187 | 179 | 1 / 1 | Atlético-GO | RSSSF (classificação geral publicada) |
-| 2021 | RSSSF + ogol | 12 | 74 (74) | 151 | 141 | 2 / 1 | Grêmio Anápolis | RSSSF (classificação geral publicada) |
+| 2021 | RSSSF + ogol | 12 | 74 (74) | 151 | 142 | 2 / 1 | Grêmio Anápolis | RSSSF (classificação geral publicada) |
 | 2022 | RSSSF + ogol | 12 | 74 (74) | 177 | 177 | 3 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
 | 2023 | RSSSF + ogol | 12 | 80 (80) | 208 | 208 | 2 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
-| 2024 | RSSSF + ogol | 12 | 80 (80) | 187 | 186 | 1 / 1 | Atlético-GO | RSSSF (classificação geral publicada) |
+| 2024 | RSSSF + ogol | 12 | 80 (80) | 187 | 187 | 1 / 1 | Atlético-GO | RSSSF (classificação geral publicada) |
 | 2025 | RSSSF + ogol | 12 | 80 (80) | 153 | 153 | 2 / 0 | Vila Nova-GO | RSSSF (classificação geral publicada) |
 | 2026 | ogol | 12 | 70 (70) | 176 | 0 | 0 / 0 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 

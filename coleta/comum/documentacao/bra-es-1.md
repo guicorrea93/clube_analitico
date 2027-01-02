@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 110, de 1917 a 2026; sem nenhum jogo: 1918, 1920, 1922, 1923, 1924, 1925, 1928, 1930, 1931, 1933, 1934, 1935, 1937, 1938, 1939, 1941, 1943, 1946, 1949, 1952, 1961, 1962, 1963, 1965, 1966, 1967, 1968.
-- **Jogos:** 5527; **gols:** 13328; **gols com autor:** 3344 (25%); **cartões:** 0.
+- **Jogos:** 5527; **gols:** 13328; **gols com autor:** 3348 (25%); **cartões:** 0.
 - **Clubes:** 90; **artilheiros:** 51 temporadas com artilheiro (61 linhas, com empates).
 - **Classificação final:** 83 temporadas; **rodada a rodada:** 36 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1267 linhas.
@@ -262,7 +262,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1985: vice a Desportiva (Wikipédia e Futebol Nacional); a tabela do quadrangular final da página põe o Estrela do Norte em 2º, mas está incompleta (a Desportiva tem 5 jogos)
 - 1990: jogos do Futebol Nacional (D-60): a RSSSF Brasil tem 79 jogos com placar; o Futebol Nacional tem 88 (89,8%; D-60)
 - 2009: campeão o São Mateus: a final contra o Rio Branco foi encerrada por falta de jogadores (a página dá "2-2 (awd 2-0)"; as três listas)
-- 2014: o Aracruz desistiu depois da divulgação da tabela e foi rebaixado: os 18 W.O. dele (Futebol Nacional) ficam de fora, como na página da RSSSF, que traz a tabela de 9 clubes (decisão do Guilherme, 22/12/2026)
+- 2014: o Aracruz desistiu depois da divulgação da tabela e foi rebaixado: os 18 W.O. dele (Futebol Nacional) ficam de fora, como na página da RSSSF, que traz a tabela de 9 clubes (decisão do Guilherme, 22/12/2026); nota da página da RSSSF no Botafogo 1-0 Desportiva da 1ª rodada (o Botafogo é o Conilon do pacote): "Botafogo fielded two irregular players and lost 6 points"
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -370,7 +370,7 @@ Registradas nos módulos de `coleta/bra-es-1/`; cada uma também aparece no rela
 - **1971:** campeão o Rio Branco, declarado campeão depois que a Desportiva escalou dois jogadores irregulares e não aceitou novo jogo (as três listas) / jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página (o site responde 404, e a lista de campeões a liga); o Futebol Nacional tem 3 jogos com placar ("Turno Desconhecido", completude de 59,7%; decisão do Guilherme (22/12/2026): entram os jogos do Futebol Nacional)
 - **1985:** vice a Desportiva (Wikipédia e Futebol Nacional); a tabela do quadrangular final da página põe o Estrela do Norte em 2º, mas está incompleta (a Desportiva tem 5 jogos)
 - **2009:** campeão o São Mateus: a final contra o Rio Branco foi encerrada por falta de jogadores (a página dá "2-2 (awd 2-0)"; as três listas)
-- **2014:** o Aracruz desistiu depois da divulgação da tabela e foi rebaixado: os 18 W.O. dele (Futebol Nacional) ficam de fora, como na página da RSSSF, que traz a tabela de 9 clubes (decisão do Guilherme, 22/12/2026)
+- **2014:** o Aracruz desistiu depois da divulgação da tabela e foi rebaixado: os 18 W.O. dele (Futebol Nacional) ficam de fora, como na página da RSSSF, que traz a tabela de 9 clubes (decisão do Guilherme, 22/12/2026) / nota da página da RSSSF no Botafogo 1-0 Desportiva da 1ª rodada (o Botafogo é o Conilon do pacote): "Botafogo fielded two irregular players and lost 6 points"
 - **1982:** datas da página da RSSSF, com clubes em dois jogos no mesmo dia (22/07); sem 2ª fonte (o Futebol Nacional tem 3 jogos de 1982 e nenhum de 1983)
 - **1983:** datas da página da RSSSF, com clubes em dois jogos no mesmo dia (15/05, 29/05, 19/06 e 07/08); sem 2ª fonte (o Futebol Nacional tem 3 jogos de 1982 e nenhum de 1983)
 - **1964:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página; o Futebol Nacional tem 22 jogos com placar

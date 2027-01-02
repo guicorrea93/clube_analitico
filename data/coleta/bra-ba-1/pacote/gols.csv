@@ -218,9 +218,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0016,Bahia,Carlito,,,normal,RSSSF
 1954-0033,Bahia,Naninho,,,normal,RSSSF
 1954-0033,Bahia,Naninho,,,normal,RSSSF
-1959-0044,Ypiranga-BA,Dec,12,,normal,RSSSF
-1959-0044,Ypiranga-BA,Dec,959,,normal,RSSSF
-1959-0044,Ypiranga-BA,Dec,0,,normal,RSSSF
 1961-0003,Bahia,Agnaldo,,,normal,RSSSF
 1961-0003,Bahia,Agnaldo,,,normal,RSSSF
 1961-0003,Bahia,Marito,,,normal,RSSSF
@@ -789,6 +786,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0010,Fluminense-BA,Crio,16,,normal,RSSSF
 2009-0010,Fluminense-BA,Harley,37,,penalti,RSSSF
 2009-0010,Fluminense-BA,Dudu,41,,normal,RSSSF
+2009-0011,Vitória da Conquista,Diogo,64,,penalti,RSSSF
+2009-0011,Vitória da Conquista,Fernando Belém,88,,normal,RSSSF
 2009-0012,Bahia,Elton,35,,normal,RSSSF
 2009-0012,Bahia,Helton Luiz,43,,normal,RSSSF
 2009-0012,Bahia,Helton Luiz,65,,normal,RSSSF
@@ -966,6 +965,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0099,Vitória da Conquista,Islony,84,,normal,RSSSF
 2009-0100,Ipitanga,Leilson,25,,normal,RSSSF
 2009-0100,Camaçari,Ermínio,21,,normal,RSSSF
+2009-0101,Poções,Ewerton,36,,penalti,RSSSF
+2009-0101,Poções,Ewerton,60,,penalti,RSSSF
+2009-0101,Colo Colo-BA,Alex Santos,16,,normal,RSSSF
+2009-0102,Madre de Deus,Claudemir,29,,normal,RSSSF
+2009-0102,Madre de Deus,Val,45,,normal,RSSSF
+2009-0102,Poções,Alan,27,,normal,RSSSF
+2009-0102,Poções,Ewerton,34,,penalti,RSSSF
 2009-0104,Feirense,Diogo,35,,normal,RSSSF
 2009-0104,Feirense,Ricardinho,86,,normal,RSSSF
 2009-0104,Vitória,Neto Baiano,13,,normal,RSSSF
@@ -979,6 +985,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0107,Ipitanga,Átila,84,,normal,RSSSF
 2009-0107,Itabuna-BA,Lei,42,,normal,RSSSF
 2009-0107,Itabuna-BA,Nem,90,2,penalti,RSSSF
+2009-0108,Vitória,Jackson,3,,normal,RSSSF
+2009-0108,Vitória,Jackson,43,,normal,RSSSF
+2009-0108,Vitória,Neto Baiano,14,,penalti,RSSSF
+2009-0108,Vitória,Washington,76,,normal,RSSSF
 2009-0109,Bahia,Nem,42,,normal,RSSSF
 2009-0110,Atlético-BA,Edson,74,,normal,RSSSF
 2009-0111,Itabuna-BA,Nem,28,,normal,RSSSF
@@ -1686,6 +1696,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0046,Juazeiro,Humberto,38,,normal,RSSSF
 2013-0046,Juazeiro,Márcio,87,,penalti,RSSSF
 2013-0046,Juazeiro,Leandro,90,2,normal,RSSSF
+2013-0047,Bahia de Feira,Rômulo,24,,normal,RSSSF
+2013-0047,Bahia de Feira,Rômulo,29,,normal,RSSSF
+2013-0047,Bahia,Obina,47,,normal,RSSSF
+2013-0047,Bahia,Obina,90,4,normal,RSSSF
 2013-0048,Vitória,Luis Alberto,5,,normal,RSSSF
 2013-0048,Vitória,Maxi Biancucchi,8,,normal,RSSSF
 2013-0048,Vitória,Renato Cajá,85,,normal,RSSSF

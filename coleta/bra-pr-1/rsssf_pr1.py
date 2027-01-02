@@ -205,6 +205,24 @@ def _sem_copia_1963(t: str) -> str:
 rsssf.CORRECOES["pr1963.htm"].insert(0, (_guarani_norte("TURNO NORTE VELHO", "TURNO NORTE NOVO"), None,
                                          "o Guarani da Zona Norte Velho é o de Bandeirantes (RC5-102)"))
 rsssf.CORRECOES["pr1963.htm"].insert(0, (_sem_copia_1963, None, "cópia dos jogos do Norte Velho no Norte Novo"))
+
+
+def _quadrangulares_1981(t: str) -> str:
+    """1981: o "Quadrangular" do fim de cada turno é do turno (FASE_ANO: "1º Turno - Fase final" e "2º Turno - Fase
+    final"); juntos numa "Fase final", ficavam como a fase do título e o Matsubara passava o Athletico (RC5-582)."""
+    n = [0]
+    def troca(m) -> str:
+        n[0] += 1
+        return f"Quadrangular do {n[0]}º Turno"
+    return re.sub(r"(?m)^[ \t]*Quadrangular[ \t]*$", troca, t)
+
+
+rsssf.CORRECOES.setdefault("pr1981.htm", []).insert(0, (_quadrangulares_1981, None, "o quadrangular de cada turno"))
+# 1941: a data da volta da final sem o "]" ("[Out 26" / "Belfort Duarte" / "Coritiba 1-0 Atlético" / "Gol: Neno"): o
+# jogo entrava no texto dos autores da ida e sumia (RC5-574)
+rsssf.CORRECOES.setdefault("pr1941.htm", []).insert(0, (r"(?m)^\[Out 26[ \t]*$", "[Out 26]", "data da volta da final sem o \"]\""))
+rsssf.CORRECOES["pr1941.htm"].insert(1, (r"(?m)^(Coritiba[ \t]+1-0[ \t]+Atl\S*tico)[ \t]*\n[ \t]*Gol:[ \t]*(Neno)[ \t]*$", r"\1  [\2]",
+                                         "o autor do gol da volta da final (\"Gol: Neno\")"))
 # 1961 e 1962: o "Operario (Cambara)" da Zona Norte Velho é o CER Operário de Cambará, não o Operário Ferroviário de Ponta
 # Grossa da Zona Sul; o leitor tirava a cidade dos parênteses e juntava os dois (RC5-009). Vira "Operário Cambará"
 # (importar.NOME_ANO)
@@ -428,7 +446,8 @@ FASE_ANO: dict[str, dict[str, str]] = {
              "Repescagem Decision": "Repescagem", "Final Phase - First Stage": "Fase final",
              "Final Phase - Second Stage": "Fase final"},
     "1981": {"Decisão do Ponto extra": "Desempate do ponto extra", "Decisão da 4ª Vaga": "Desempate da vaga",
-             "Play-off to define a vacant in 82": "Desempate da vaga em 1982"},
+             "Play-off to define a vacant in 82": "Desempate da vaga em 1982",
+             "Quadrangular do 1º Turno": "1º Turno - Fase final", "Quadrangular do 2º Turno": "2º Turno - Fase final"},
     "1984": {"Third Round": "Terceira fase"},
     "1986": {"Quadrangular do 1º Turno": "Segunda fase"},
     "1989": {"3. Turno": "3º Turno", "Tie-Break Matches": "Quartas de final"},

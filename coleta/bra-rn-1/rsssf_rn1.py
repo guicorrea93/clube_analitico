@@ -645,6 +645,11 @@ def trofeu(temporada: str) -> list:
 # jogos anulados ou cancelados que a página traz ("[annulled]", "[cancelled]"): ficam fora; temporada -> jogos tirados
 # (o importador registra no relatório e tira os mesmos do ogol)
 ANULADO = re.compile(r"\bannul|\bcancel|\banulad", re.I)
+# D-307 (02/01/2027): a nota com "cancelled" / "annulled" que ficou no texto dos autores, caso a caso (rsssf.notas_d307):
+# "anulado" (anulado de fato: sai da conta, D-59) ou "fora" (a palavra é de outra linha da página: o jogo fica e conta)
+NOTAS_D307: dict[str, list[tuple[str, str]]] = {
+    "1986": [(r"\[Match annulled in May 22[^\]]*\]?", "anulado")],   # sem novo jogo
+}
 ANULADOS: dict[str, list] = {}
 
 
@@ -744,6 +749,7 @@ def ler(temporada: str):
     import edicoes
     if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
         rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
+    rsssf.notas_d307(jogos, NOTAS_D307.get(temporada, []))   # D-307, antes da regra dos anulados
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase) and not JOGO_FORA.match(j.fase)]
     jogos = [j for j in jogos if not (FORA_DO_CAMPEONATO.search(j.mandante.strip()) or FORA_DO_CAMPEONATO.search(j.visitante.strip()))]

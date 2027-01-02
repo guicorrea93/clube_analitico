@@ -1,8 +1,4 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-1924 LMDT-0150,Modesto,Oct,26,,normal,RSSSF
-1924 LMDT-0150,Modesto,Oct,0,,normal,RSSSF
-1925-0065,SC Brasil-RJ,Nov,1,,normal,RSSSF
-1925-0065,SC Brasil-RJ,Nov,0,,normal,RSSSF
 1952-0003,Flamengo,Esquerdinha,,,normal,RSSSF
 1952-0003,Flamengo,Benítez,,,normal,RSSSF
 1952-0003,Bonsucesso,Hélio,,,normal,RSSSF
@@ -365,7 +361,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1953-0146,Bangu,Lucas,,,normal,RSSSF
 1953-0146,América-RJ,Ramos,,,normal,RSSSF
 1953-0147,Flamengo,Rubens,,,normal,RSSSF
-1971-0092,Fluminense,Jun,27,,normal,RSSSF
 1980-0046,Flamengo,Júlio César,27,,normal,RSSSF
 1980-0046,Fluminense,Gilberto,73,,normal,RSSSF
 1980-0156,Vasco,Roberto Dinamite,15,,normal,RSSSF
@@ -382,7 +377,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1980-0158,Volta Redonda,Amauri,89,,normal,RSSSF
 1980-0158,Volta Redonda,Marreta,90,,normal,RSSSF
 1980-0159,Fluminense,Edinho,67,,falta,RSSSF
-1993-0262,Madureira,Jun,27,,normal,RSSSF
 1995-0029,Flamengo,Romario,7,,penalti,RSSSF
 1995-0029,Flamengo,Romario,22,,normal,RSSSF
 1995-0029,Flamengo,Romario,82,,normal,RSSSF

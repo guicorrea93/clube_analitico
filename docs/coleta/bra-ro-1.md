@@ -53,7 +53,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1972 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1973 | RSSSF | 2 | 1 (0) | 0 | 0 | 0 / 0 | São Domingos-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1975 | RSSSF | 9 | 65 (0) | 169 | 0 | 2 / 3 | Moto Clube-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1975 | RSSSF | 9 | 65 (0) | 169 | 0 | 2 / 2 | Moto Clube-RO | RSSSF (classificação geral publicada) |
 | 1976 | RSSSF | 9 | 56 (0) | 157 | 0 | 4 / 2 | Moto Clube-RO | RSSSF (classificação geral publicada) |
 | 1977 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1978 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -88,7 +88,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2007 | RSSSF + ogol | 7 | 48 (48) | 155 | 0 | 1 / 1 | Ulbra-RO | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 8 | 62 (62) | 164 | 0 | 2 / 0 | Ulbra-RO | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 8 | 62 (62) | 255 | 0 | 2 / 0 | Vilhena | RSSSF (classificação geral publicada) |
-| 2010 | RSSSF + ogol | 8 | 62 (62) | 224 | 147 | 0 / 2 | Vilhena | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2010 | RSSSF + ogol | 8 | 62 (62) | 224 | 147 | 0 / 2 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF + ogol | 6 | 36 (36) | 93 | 0 | 2 / 0 | Espigão | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 8 | 62 (62) | 196 | 0 | 0 / 2 | Ji-Paraná | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 7 | 48 (48) | 139 | 0 | 2 / 0 | Vilhena | RSSSF (classificação geral publicada) |
@@ -238,6 +238,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: São Domingos-RO tabela [6, 1, 0, 5, 5, 12] jogos [6, 1, 0, 5, 5, 11] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: EC Rondônia tabela [6, 0, 2, 4, 2, 13] jogos [6, 0, 2, 4, 2, 12] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Moto Clube-RO tabela [19, 10, 9, 0, 31, 15] jogos [19, 10, 9, 0, 30, 15] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Flamengo-RO tabela [18, 6, 7, 5, 30, 17] jogos [18, 6, 7, 5, 28, 17] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Ypiranga-RO tabela [16, 5, 7, 4, 18, 13] jogos [17, 6, 7, 4, 18, 13] — a tabela conta 16 jogos e as fontes trazem 17
 - tabela publicada x jogos — Fase final / -: Botafogo-RO tabela [13, 4, 6, 3, 19, 14] jogos [13, 4, 6, 3, 19, 13] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: São Domingos-RO tabela [14, 3, 4, 7, 18, 24] jogos [14, 3, 4, 7, 18, 23] — há jogo do clube sem conferência no ogol
@@ -440,8 +441,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2005
 
 - tabela publicada x jogos — Primeira fase / -: Ji-Paraná tabela [12, 7, 3, 2, 33, 9] jogos [12, 7, 3, 2, 33, 10] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Pimentense tabela [12, 2, 2, 8, 9, 23] jogos [11, 2, 2, 7, 9, 23] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Primeira fase / -: Cruzeiro-RO tabela [12, 2, 1, 9, 6, 45] jogos [11, 1, 1, 9, 6, 45] — a tabela conta 12 jogos e as fontes trazem 11
 
 ### 2006
 

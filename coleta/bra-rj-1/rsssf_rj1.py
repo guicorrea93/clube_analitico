@@ -331,6 +331,14 @@ _POR_PAGINA: list[tuple[str, list]] = [
                      r"\1\nRiachuelo  awd  Rio Cricket  [W.O.: victory awarded to Riachuelo; \2]", "W.O. com a data na frente"),
                     (r"(?m)^[ \t]*(\[Oct 30\])[ \t]+Rio Cricket 0-wo Riachuelo[ \t]+\[([^\]\n]*)\][ \t]*$",
                      r"\1\nRio Cricket  awd  Riachuelo  [W.O.: victory awarded to Rio Cricket; \2]", "W.O. com a data na frente")]),
+    # 1924 (LMDT): três W.O. da 1ª divisão com a data na frente, que o ogol não tem e não entravam no pacote ("[Oct 26]
+    # Confiança 0-wo Americano FC" ficava no texto dos autores do jogo de cima; RC5-577). O "wo" marca quem faltou
+    ("rj1924.htm", [(r"(?m)^[ \t]*(\[Oct 26\])[ \t]+Confiança 0-wo Americano FC[ \t]*$",
+                     r"\1\nConfiança  awd  Americano FC  [W.O.: victory awarded to Confiança]", "W.O. com a data na frente"),
+                    (r"(?m)^[ \t]*(\[Nov 02\])[ \t]+Carioca 0-wo Villa Isabel[ \t]*$",
+                     r"\1\nCarioca  awd  Villa Isabel  [W.O.: victory awarded to Carioca]", "W.O. com a data na frente"),
+                    (r"(?m)^[ \t]*(\[Nov 02\])[ \t]+Progresso wo-0 São Paulo-Rio[ \t]*$",
+                     r"\1\nProgresso  awd  São Paulo-Rio  [W.O.: victory awarded to São Paulo-Rio]", "W.O. com a data na frente")]),
     # revisão de 23/12, item 1: jogos que não eram lidos e faltavam. 1923: o local e o começo da observação ("Obs: ...")
     # depois do jogo; 1928: a explicação dos pontos entre parênteses, com outro parêntese dentro; 1936: o desempate na linha do
     # título

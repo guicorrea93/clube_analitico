@@ -269,6 +269,11 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # Ceará 5-2 Fluminense de cima (RC5-506)
     ("ce1928.htm", [(r"(?m)^(?:---[ \t]*\?[ \t]*---|\[unknown\])[ \t]+(?=\S[^\n]*\d-\d)", "[unknown]\n",
                      "data desconhecida na linha do jogo")]),
+    # 2001: a nota do Juazeiro awd Guarany de 27/05 continua na linha da data de baixo ("[May 30]   favor of Juazeiro,
+    # victory awarded to Juazeiro]"): a nota fica inteira no jogo e a data, sozinha na linha dela (o W.O. do Juazeiro,
+    # RC5-577)
+    ("ce2001.htm", [(r"(penalty execution in)[ \t]*\n([ \t]*\[May 30\])[ \t]+(favor of Juazeiro, victory awarded to "
+                     r"Juazeiro\])", r"\1 \3\n\2", "a nota do W.O. do Juazeiro partida pela data de baixo")]),
     # 1994: a "Overall Table" dá ao Icasa 29 jogos com 9 V, 10 E e 11 D (são 30; os 28 pontos fecham com 30): o leitor recusava a
     # linha e a tabela se partia em duas, sem o Icasa (RC5-490: a página dá Guarany 3º e Fortaleza 4º)
     ("ce1994.htm", [(r"(?m)^([ \t]*7\.Icasa[ \t]+)29([ \t]+9[ \t]+10[ \t]+11[ \t]+23-31[ \t]+28)", r"\g<1>30\2",

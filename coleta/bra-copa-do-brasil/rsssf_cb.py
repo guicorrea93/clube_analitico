@@ -163,8 +163,21 @@ for _a in range(1989, 2026):
     rsssf.CORRECOES[f"cbr{_a}.htm"] = [(r"(?<=[A-Za-zÀ-ú.]) \(([A-Z]{2})\)", r"(\1)", "espaço antes do '(UF)' tirado")] + \
         rsssf.CORRECOES.get(f"cbr{_a}.htm", [])
 
+def _nota_vasco_csa(t: str) -> str:
+    """2002: a nota "[*] In the first leg against CSA, Vasco da Gama fielded ..." vem depois do último confronto das oitavas
+    e entrava no Cruzeiro 2-3 Corinthians; vai para a volta do Vasco x CSA, o confronto dela (RC5-572)."""
+    m = re.search(r"(?ms)^\[\*\] (In the first leg against CSA.*?)\n[ \t]*\n", t)
+    if not m:
+        return t
+    nota = re.sub(r"\s+", " ", m[1]).strip()
+    t = t[:m.start()] + t[m.end():]
+    # (o marcador "[*]" está no fim da linha do confronto: "54 CSA - Vasco  2-1 (27/03)  0-4 (03/04) [*]")
+    return re.sub(r"(?m)^([ \t]*\d+[ \t]+CSA[ \t]+-[ \t]+Vasco\b[^\n]*?)\[\*\][ \t]*$", lambda x: f"{x[1]}[{nota}]", t, count=1)
+
+
 # correções de uma página só: vão antes das gerais da mesma página
 for _arq, _lista in {
+    "cbr2002.htm": [(_nota_vasco_csa, None, "a nota do Vasco x CSA depois do último confronto das oitavas")],
     "cbr1989.htm": [(r"^Semifinals(?=\S)", "Semifinals\n", "título 'Semifinals' colado no primeiro confronto da fase")],
     "cbr2000.htm": [(r"^(\s*)[A-H] (?=\S.*\d+-\d+)", r"\1", "oitavas com uma letra na frente de cada jogo ('E ABC (RN)  3-3  Palmeiras (SP)')")],
     "cbr2001.htm": [(_sem_seletiva, None, "seletiva do Espírito Santo no começo da página (não é Copa do Brasil)")],

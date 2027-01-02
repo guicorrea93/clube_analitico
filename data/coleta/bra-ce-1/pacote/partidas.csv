@@ -6231,11 +6231,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0078,2000,Segunda fase,,7,2000-04-12,,Juazeiro-CE,Guarany,1,1,,,,,,,RSSSF Brasil,,,
 2000-0079,2000,Segunda fase,,7,2000-04-13,,Ceará,Quixadá,3,0,,,,,,,RSSSF Brasil,,,
 2000-0080,2000,Segunda fase,,7,2000-04-16,,Ferroviário-CE,Fortaleza,0,2,,,,,,,RSSSF Brasil,,,
-2000-0081,2000,Segunda fase,,8,2000-04-16,,Itapipoca,Ceará,1,1,,,,,,,RSSSF Brasil,,,*1
+2000-0081,2000,Segunda fase,,8,2000-04-16,,Itapipoca,Ceará,1,1,,,,,,,RSSSF Brasil,,,"interrupted during play, resumed in Apr 17"
 2000-0082,2000,Segunda fase,,8,2000-04-16,,Quixadá,Juazeiro-CE,2,0,,,,,,,RSSSF Brasil,,,
 2000-0083,2000,Segunda fase,,8,2000-04-16,,Crato,Atlético Cearense,1,1,,,,,,,RSSSF Brasil,,,
 2000-0084,2000,Segunda fase,,7,2000-04-23,,Itapipoca,Atlético Cearense,1,1,,,,,,,RSSSF Brasil,,,
-2000-0085,2000,Segunda fase,,8,2000-04-23,,Fortaleza,Guarany,0,2,,,,,,,RSSSF Brasil,,[*1],"interrupted during play, resumed in Apr 17"
+2000-0085,2000,Segunda fase,,8,2000-04-23,,Fortaleza,Guarany,0,2,,,,,,,RSSSF Brasil,,,
 2000-0086,2000,Segunda fase,,9,2000-04-26,,Tiradentes-CE,Itapipoca,3,2,,,,,,,RSSSF Brasil,,,
 2000-0087,2000,Segunda fase,,9,2000-04-26,,Crato,Ferroviário-CE,0,1,,,,,,,RSSSF Brasil,,,
 2000-0088,2000,Segunda fase,,9,2000-04-26,,Ceará,Atlético Cearense,1,1,,,,,,,RSSSF Brasil,,,
@@ -6346,7 +6346,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0061,2001,Segunda fase,,,2001-05-26,,Ferroviário-CE,Itapipoca,4,2,,,,,,,RSSSF Brasil,ogol:8268040,,
 2001-0062,2001,Segunda fase,,,2001-05-27,,Fortaleza,Tiradentes-CE,3,1,,,,,,,RSSSF Brasil,ogol:8268041,,
 2001-0063,2001,Segunda fase,,,2001-05-27,,Atlético Cearense,Itapajé,1,0,,,,,,,RSSSF Brasil,ogol:8268042,,
-2001-0064,2001,Segunda fase,,,2001-05-27,,Juazeiro-CE,Guarany,,,,,awd,,,,RSSSF Brasil,ogol:8268043,[May 30],"W.O.: vitória do Juazeiro-CE; abandoned at 75' at 1-1, when Guarany players refused to lef happen a penalty execution in; favor of Juazeiro,"
+2001-0064,2001,Segunda fase,,,2001-05-27,,Juazeiro-CE,Guarany,,,,,awd,,,,RSSSF Brasil,ogol:8268043,,"W.O.: vitória do Juazeiro-CE; abandoned at 75' at 1-1, when Guarany players refused to lef happen a penalty execution in favor of Juazeiro,"
 2001-0065,2001,Segunda fase,,,2001-05-30,,Ceará,Itapajé,2,2,,,,,,,RSSSF Brasil,ogol:8268044,,
 2001-0066,2001,Segunda fase,,,2001-05-31,,Fortaleza,Atlético Cearense,0,2,,,,,,,RSSSF Brasil,ogol:8268045,,
 2001-0067,2001,Segunda fase,,,2001-05-31,,Guarany,Boa Viagem,0,0,,,,,,,RSSSF Brasil,ogol:8268046,,
@@ -6512,7 +6512,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0125,2002,Terceira fase,,4,2002-07-14,,Ceará,Ferroviário-CE,1,2,,,,,,,RSSSF Brasil,ogol:8267952,,
 2002-0126,2002,Terceira fase,,,2002-07-16,,Ceará,Boa Viagem,4,2,,,,,,,ogol,ogol:8267955,,
 2002-0127,2002,Terceira fase,,5,2002-07-16,,Fortaleza,Ferroviário-CE,1,0,,,,,,,RSSSF Brasil,ogol:8267953,,
-2002-0128,2002,Terceira fase,,5,2002-07-16,,Maranguape,Limoeiro,4,1,,,,,,,RSSSF Brasil,ogol:8267954,"[Mota, Cléber, Lica, Wagner Mancini; Thompson, Fabrício]",
+2002-0128,2002,Terceira fase,,5,2002-07-16,,Maranguape,Limoeiro,4,1,,,,,,,RSSSF Brasil,ogol:8267954,,
 2002-0129,2002,Terceira fase,,6,2002-07-18,,Boa Viagem,Fortaleza,1,3,,,,,,,RSSSF Brasil,ogol:8267956,,
 2002-0130,2002,Terceira fase,,6,2002-07-18,,Ceará,Maranguape,5,0,,,,,,,RSSSF Brasil,ogol:8267957,,
 2002-0131,2002,Terceira fase,,6,2002-07-18,,Ferroviário-CE,Limoeiro,4,0,,,,,,,RSSSF Brasil,ogol:8267958,,

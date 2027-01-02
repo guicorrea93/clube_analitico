@@ -83,7 +83,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1983 | RSSSF | 10 | 102 (0) | 287 | 2 | 7 / 3 | Moto Club | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 10 | 86 (0) | 219 | 0 | 3 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 10 | 81 (0) | 203 | 0 | 8 / 1 | Sampaio Corrêa | RSSSF (classificação geral publicada) |
-| 1986 | RSSSF | 10 | 74 (0) | 129 | 0 | 3 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 10 | 74 (0) | 129 | 0 | 3 / 3 | Sampaio Corrêa | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 10 | 63 (0) | 158 | 0 | 3 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 77 (0) | 159 | 0 | 4 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 10 | 126 (0) | 331 | 2 | 2 / 5 | Moto Club | RSSSF (classificação geral publicada) |
@@ -104,13 +104,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF + ogol | 10 | 102 (102) | 237 | 225 | 2 / 3 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 8 | 70 (70) | 193 | 141 | 3 / 1 | Imperatriz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 105 (105) | 294 | 78 | 3 / 0 | Moto Club | RSSSF (classificação geral publicada) |
-| 2007 | RSSSF + ogol | 10 | 104 (104) | 290 | 228 | 3 / 0 | Maranhão | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2007 | RSSSF + ogol | 10 | 104 (104) | 290 | 228 | 3 / 0 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 10 | 104 (104) | 264 | 257 | 2 / 2 | Moto Club | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 10 | 66 (66) | 173 | 173 | 0 / 7 | JV Lideral | RSSSF (classificação geral publicada) |
-| 2010 | RSSSF + ogol | 9 | 72 (72) | 203 | 171 | 0 / 2 | Sampaio Corrêa | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF + ogol | 9 | 72 (72) | 203 | 171 | 0 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | ogol | 10 | 73 (73) | 253 | 0 | 0 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 10 | 104 (104) | 298 | 13 | 2 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 9 | 86 (86) | 253 | 82 | 3 / 1 | Maranhão | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2013 | RSSSF + ogol | 9 | 86 (86) | 253 | 82 | 3 / 1 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 10 | 57 (57) | 153 | 153 | 2 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 9 | 42 (42) | 117 | 117 | 0 / 1 | Imperatriz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 8 | 52 (52) | 157 | 41 | 2 / 0 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -588,7 +588,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
 - 2º Turno / Grupo A: Tupan +1 ponto(s) (tabela da página: 3 pontos com 1 V e 0 E; punição ou bônus)
 - 2º Turno - Final: Sampaio Corrêa +2 ponto(s) (tabela da página: 12 pontos com 4 V e 2 E; a página fala em pontos de bônus)
-- AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada
 
 ### 1987
 

@@ -1224,7 +1224,7 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
     # final. O expulso que parou antes não é isento (RO 1975)
     fases_clube: dict[str, set] = defaultdict(set)   # fases de liga com alcance
     fora_clube: dict[str, set] = defaultdict(set)   # o torneio de rebaixamento de cada clube
-    sinal: dict[str, set] = defaultdict(set)   # (fase, com grupo) das fases com alcance que o clube jogou, sem as de turno
+    sinal: dict[str, set] = defaultdict(set)   # (fase, False) das fases com alcance que o clube jogou, sem as de turno
     jogou: dict[str, set] = defaultdict(set)   # todas as fases com alcance que o clube jogou (o mata-mata da D-292)
     for p in partidas:
         o = ordem_fase.get(p.fase, 0)
@@ -1233,8 +1233,11 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
                 fases_clube[c].add(p.fase)
             elif p.fase in fases_liga:
                 fora_clube[c].add(p.fase)
-            if o > 0 and "Turno" not in p.fase:   # (sem as fases de dentro de um turno: o mata-mata de turno não é
-                sinal[c].add((p.fase, bool(p.grupo)))   # isenção; AP 2000)
+            # (sem as fases de dentro de um turno: o mata-mata de turno não é isenção, AP 2000; sem os desempates, que só
+            # alguns jogam: PR 1981, RC5-582; e só a fase, sem o grupo: o rótulo de grupo partido não é isenção, CE 2024,
+            # RO 1997, AP 1976, RC5-579)
+            if o > 0 and "Turno" not in p.fase and "Desempate" not in p.fase:
+                sinal[c].add((p.fase, False))
             if o > 0:
                 jogou[c].add(p.fase)
     nivel: dict = defaultdict(list)
@@ -1331,27 +1334,43 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         # Standings" é a soma dos pontos, com o Juazeirense em 1º)
         # ... e a classificação final que a página publica ("Final standings", "Classificação final") vale mesmo quando
         # os números não fecham com os jogos (D-263 e D-74; RC5-014: CE 2009 Ferroviário 3º, CE 2011 Fortaleza 3º)
-        final_pag = getattr(tb, "classificacao_final", False)   # no título ou no lugar da fase (rsssf.Tabela)
-        if (bate >= 0.9 * len(camp) or final_pag) and (not campeao or topo[0] == campeao) and \
-                (not vice or topo[1:] == [vice] or co):
+        # ... mas a marcada que vem antes do último jogo (a de uma fase: a "Final table" da Taça Guanabara, RJ 2022; a da 1ª
+        # fase do 2º turno, RN 1997) só vale quando os jogos de cada clube são os da campanha toda (RC5-585; a do alto da
+        # página, igual à do fim, vale: GO 1999); e a de soma de pontos nunca (D-296)
+        ultimo_jogo = max((p.linha or 0 for p in partidas), default=0)
+        jogos = sum(camp.get(c, [None])[0] == v[0] for c, v in linhas.items())
+        final_pag = getattr(tb, "classificacao_final", False) and (tb.linha > ultimo_jogo or jogos >= 0.8 * len(linhas))
+        if ((bate >= 0.9 * len(camp) or final_pag) and not getattr(tb, "soma", False)
+                and (not campeao or topo[0] == campeao) and (not vice or topo[1:] == [vice] or co)):
             ordem = list(linhas) + [c for c in ordem if c not in linhas]
             fonte = "RSSSF (classificação geral publicada)"
     # a classificação final que a página publica vale do 3º para baixo também quando o 2º dela não é o vice do pacote ou
     # quando faltam clubes nela (D-263 item 4 e D-74; RC5-490: CE 1994 "Overall Table", RO 1975, PI 1961), mas só a da
     # EDIÇÃO (RC5-517 a 519, D-296): depois do último jogo da página (não a tabela de uma fase, nem a do rebaixamento), com
-    # o campeão entre os dois primeiros (não a de soma de pontos, com o campeão em 4º ou 5º) e com todos os nomes ligados
-    # a clubes (senão fica de fora, com aviso). Campeão, co-campeões e vice ficam em cima; os que ela não traz vão depois
+    # o campeão em 1º (a de soma de pontos não vale, esteja o campeão onde estiver: D-296, RC5-586 e 587; nem a do modelo
+    # "PTS M W D L GP GA GD AVG", rsssf.Tabela.soma) e com todos os nomes ligados a clubes (senão fica de fora, com aviso);
+    # a do alto da página, antes dos jogos, vale quando os jogos de cada clube são os da campanha (AL 2007 "Overall
+    # Table", RC5-588).
+    # Campeão, co-campeões e vice ficam em cima; os que ela não traz vão depois
     if fonte.startswith("calculada"):
         ultimo_jogo = max((p.linha or 0 for p in partidas), default=0)
         finais = [(tb, linhas) for tb, linhas, _ in tabs
-                  if getattr(tb, "classificacao_final", False) and len(linhas) >= 0.5 * len(camp) and tb.linha > ultimo_jogo
-                  and (campeao in list(linhas)[:2] or any(c in co for c in list(linhas)[:2]))]
+                  if getattr(tb, "classificacao_final", False) and not getattr(tb, "soma", False)
+                  and len(linhas) >= 0.5 * len(camp) and list(linhas)[:1] in ([campeao], *[[c] for c in co])
+                  and (tb.linha > ultimo_jogo
+                       or sum(camp.get(c, [None])[0] == v[0] for c, v in linhas.items()) >= 0.8 * len(linhas))]
         if finais and len(finais[-1][1]) < len(finais[-1][0].linhas):
             log.append(f"{ano}: AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada")
         elif finais:
             tb, linhas = finais[-1]
             topo_c = [c for c in ordem if c == campeao or c in co or c == vice]
-            ordem = topo_c + [c for c in linhas if c not in topo_c] + [c for c in ordem if c not in topo_c and c not in linhas]
+            # (o clube que ela não traz e foi mais longe que todos os dela fica acima deles: a tabela da liga da capital,
+            # antes das finais estaduais, não passa o semifinalista do interior, PR 1941 Jacarezinho; D-02. Quem parou numa
+            # fase que os dela também jogaram fica depois, como antes: GO 1959 Ipiranga e Ceres)
+            meio = [c for c in linhas if c not in topo_c]
+            teto = max((alcance[x] for x in meio), default=0)
+            fora = [c for c in ordem if c not in topo_c and c not in linhas]
+            ordem = topo_c + [c for c in fora if alcance[c] > teto] + meio + [c for c in fora if alcance[c] <= teto]
             fonte = "RSSSF (classificação final publicada, do 3º para baixo)"
     # clube com os jogos anulados pela federação depois do campeonato: vai para o fim da classificação (NO_FIM)
     fim = [c for c in ordem if nome(c) in NO_FIM.get(str(ano), {})]
@@ -1380,6 +1399,8 @@ ORDEM = {"Fase única": 1, "Primeira fase": 1, "Segunda fase": 2, "Terceira fase
          # Gaúcho até 1960: as decisões de zona e região vêm antes da fase estadual; 2009-2013: quartas de cada turno
          "Fase regional": 0.4, "1º Turno - Quartas de final": 1.2, "2º Turno - Quartas de final": 2.2,
          "Repescagem": 2.7, "Terceira fase - Desempate": 3.5,
+         # 1981: o quadrangular do fim de cada turno (RC5-582)
+         "1º Turno - Fase final": 1.5, "2º Turno - Fase final": 2.5,
          # desempate do 2º lugar, fora da tabela (plano de coleta, 2.2: o nome começa por "Desempate")
          "Desempate do vice": 9.5, "Desempate da vaga": 1.5,
          # Paranaense: 4º turno (1973), torneio extra dos eliminados (1995) e os desempates fora da tabela
@@ -1395,7 +1416,9 @@ TURNO_ALCANCE = {"1º Turno": 1, "1º Turno - Semifinal": 1, "1º Turno - Final"
                  "Fase regional": 0.4, "1º Turno - Quartas de final": 1, "2º Turno - Quartas de final": 1,
                  "Terceira fase - Desempate": 3, "Desempate do vice": 9, "Desempate da vaga": 1,
                  "4º Turno": 1, "Desempate do 7º lugar": 1, "Desempate do 2º turno": 1, "Desempate": 2,
-                 "Desempate do ponto extra": 1}
+                 "Desempate do ponto extra": 1,
+                 # 1981: o quadrangular do fim de cada turno (RC5-582)
+                 "1º Turno - Fase final": 1, "2º Turno - Fase final": 1}
 
 
 # --------------------------------------------------------------------------------------------- uma edição

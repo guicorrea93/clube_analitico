@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 182 tabelas fecham com os jogos e 124 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 185 tabelas fecham com os jogos e 121 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1963, 1964, 1966, 1967, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1980, 1981, 1982, 1983, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2003, 2007, 2009, 2010, 2011, 2012, 2024.
 - Temporadas sem tabela para conferir: 1918, 1919, 1920, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1970, 1978, 1979, 2013, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 2011 (135 de 136).
@@ -188,7 +188,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2025: 2 grupos + mata-mata
 - 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (67); Final (56); Semifinal (51); 2º Turno (27); 1º Turno (26); Segunda fase (25); Fase final (23); Fase regional (18); Quartas de final (13); Fase única (7); 1º Turno - Final (6); 1º Turno - Semifinal (6); 2º Turno - Semifinal (6); Fase preliminar (5); Torneio de rebaixamento (5); 1º Turno - Quartas de final (5); 2º Turno - Quartas de final (5); 2º Turno - Final (5); Primeira fase - Final (2); Terceira fase (2); Repescagem (2); Desempate da vaga (2); Disputa do 3º lugar (1); Fase classificatória (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1); 3º Turno (1); Primeira fase - Desempate (1); Desempate do vice (1); Copa ACEG (1); Mata-mata (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (67); Final (56); Semifinal (51); 2º Turno (27); 1º Turno (26); Segunda fase (25); Fase final (23); Fase regional (18); Quartas de final (13); Fase única (7); 1º Turno - Final (6); 1º Turno - Semifinal (6); 2º Turno - Semifinal (6); Fase preliminar (5); Torneio de rebaixamento (5); 1º Turno - Quartas de final (5); 2º Turno - Quartas de final (5); 2º Turno - Final (5); Fase classificatória (3); Primeira fase - Final (2); Terceira fase (2); Repescagem (2); Desempate da vaga (2); Disputa do 3º lugar (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1); 3º Turno (1); Primeira fase - Desempate (1); Desempate do vice (1); Copa ACEG (1); Mata-mata (1).
 
 **Observações das edições:**
 
@@ -296,6 +296,8 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 ### Fases da página renomeadas (por temporada) (`rsssf_rs1.FASE_ANO`)
 
 - **1984:** First Round - First Phase → Copa ACEG; First Round - Second Phase → Copa ACEG; Second Round - First Phase → 1º Turno; Second Round - Second Phase → 2º Turno; Final Phase → Fase final
+- **2000:** FIRST STAGE → Fase classificatória; FINAL TABLE → Fase classificatória
+- **2001:** First Phase → Fase classificatória
 
 ### Clube do ogol casado à mão com o nome do banco (`clubes_rs1.MANUAL_DB`)
 

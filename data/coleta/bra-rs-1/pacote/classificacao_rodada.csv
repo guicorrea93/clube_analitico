@@ -507,6 +507,62 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1996,Primeira fase,7,Grêmio Santanense,12,7,7,2,1,4,7,13,meio
 1996,Primeira fase,7,Atlético-RS,13,5,7,1,2,4,6,11,meio
 1996,Primeira fase,7,Guarani V. Aires,14,3,7,1,0,6,4,17,meio
+2000,Primeira fase,1,Caxias,1,3,1,1,0,0,4,0,meio
+2000,Primeira fase,1,Internacional,2,3,1,1,0,0,2,0,meio
+2000,Primeira fase,1,Grêmio,3,3,1,1,0,0,1,0,meio
+2000,Primeira fase,1,Juventude,4,1,1,0,1,0,0,0,meio
+2000,Primeira fase,1,Santa Cruz-RS,5,1,1,0,1,0,0,0,meio
+2000,Primeira fase,1,Esportivo-RS,6,0,1,0,0,1,0,1,meio
+2000,Primeira fase,1,15 de Novembro,7,0,1,0,0,1,0,2,meio
+2000,Primeira fase,1,Passo Fundo,8,0,1,0,0,1,0,4,meio
+2000,Primeira fase,2,Caxias,1,6,2,2,0,0,5,0,meio
+2000,Primeira fase,2,Grêmio,2,6,2,2,0,0,3,1,meio
+2000,Primeira fase,2,Internacional,3,4,2,1,1,0,5,3,meio
+2000,Primeira fase,2,Santa Cruz-RS,4,1,2,0,1,1,1,2,meio
+2000,Primeira fase,2,Esportivo-RS,5,1,2,0,1,1,0,1,meio
+2000,Primeira fase,2,Juventude,6,1,2,0,1,1,0,1,meio
+2000,Primeira fase,2,15 de Novembro,7,1,2,0,1,1,0,2,meio
+2000,Primeira fase,2,Passo Fundo,8,1,2,0,1,1,3,7,meio
+2000,Primeira fase,3,Caxias,1,7,3,2,1,0,5,0,meio
+2000,Primeira fase,3,Internacional,2,7,3,2,1,0,7,3,meio
+2000,Primeira fase,3,Grêmio,3,7,3,2,1,0,5,3,meio
+2000,Primeira fase,3,Juventude,4,4,3,1,1,1,4,1,meio
+2000,Primeira fase,3,Esportivo-RS,5,2,3,0,2,1,0,1,meio
+2000,Primeira fase,3,15 de Novembro,6,2,3,0,2,1,2,4,meio
+2000,Primeira fase,3,Santa Cruz-RS,7,1,3,0,1,2,1,4,meio
+2000,Primeira fase,3,Passo Fundo,8,1,3,0,1,2,3,11,meio
+2000,Primeira fase,4,Caxias,1,10,4,3,1,0,7,0,meio
+2000,Primeira fase,4,Grêmio,2,10,4,3,1,0,8,3,meio
+2000,Primeira fase,4,Juventude,3,7,4,2,1,1,7,3,meio
+2000,Primeira fase,4,Internacional,4,7,4,2,1,1,7,5,meio
+2000,Primeira fase,4,15 de Novembro,5,5,4,1,2,1,3,4,meio
+2000,Primeira fase,4,Esportivo-RS,6,2,4,0,2,2,2,4,meio
+2000,Primeira fase,4,Santa Cruz-RS,7,1,4,0,1,3,1,5,meio
+2000,Primeira fase,4,Passo Fundo,8,1,4,0,1,3,3,14,meio
+2000,Primeira fase,5,Grêmio,1,11,5,3,2,0,8,3,meio
+2000,Primeira fase,5,Caxias,2,10,5,3,1,1,7,2,meio
+2000,Primeira fase,5,Internacional,3,10,5,3,1,1,11,7,meio
+2000,Primeira fase,5,Juventude,4,8,5,2,2,1,7,3,meio
+2000,Primeira fase,5,15 de Novembro,5,8,5,2,2,1,5,4,meio
+2000,Primeira fase,5,Santa Cruz-RS,6,4,5,1,1,3,5,7,meio
+2000,Primeira fase,5,Esportivo-RS,7,2,5,0,2,3,4,8,meio
+2000,Primeira fase,5,Passo Fundo,8,1,5,0,1,4,5,18,meio
+2000,Primeira fase,6,Caxias,1,13,6,4,1,1,11,5,meio
+2000,Primeira fase,6,Grêmio,2,12,6,3,3,0,9,4,meio
+2000,Primeira fase,6,Juventude,3,11,6,3,2,1,11,6,meio
+2000,Primeira fase,6,Internacional,4,11,6,3,2,1,12,8,meio
+2000,Primeira fase,6,15 de Novembro,5,8,6,2,2,2,8,8,meio
+2000,Primeira fase,6,Esportivo-RS,6,5,6,1,2,3,6,8,meio
+2000,Primeira fase,6,Santa Cruz-RS,7,4,6,1,1,4,8,11,meio
+2000,Primeira fase,6,Passo Fundo,8,1,6,0,1,5,5,20,meio
+2000,Primeira fase,7,Caxias,1,16,7,5,1,1,13,6,meio
+2000,Primeira fase,7,Juventude,2,12,7,3,3,1,13,8,meio
+2000,Primeira fase,7,Internacional,3,12,7,3,3,1,14,10,meio
+2000,Primeira fase,7,Grêmio,4,12,7,3,3,1,10,6,meio
+2000,Primeira fase,7,15 de Novembro,5,9,7,2,3,2,8,8,meio
+2000,Primeira fase,7,Santa Cruz-RS,6,7,7,2,1,4,9,11,meio
+2000,Primeira fase,7,Esportivo-RS,7,5,7,1,2,4,6,9,meio
+2000,Primeira fase,7,Passo Fundo,8,2,7,0,2,5,5,20,meio
 2000,Segunda fase,1,Juventude,1,3,1,1,0,0,5,1,meio
 2000,Segunda fase,1,Internacional,2,3,1,1,0,0,3,0,meio
 2000,Segunda fase,1,Passo Fundo,3,3,1,1,0,0,1,0,meio
@@ -563,6 +619,231 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,Segunda fase,7,Passo Fundo,6,7,7,2,1,4,8,12,meio
 2000,Segunda fase,7,Esportivo-RS,7,5,7,1,2,4,8,15,meio
 2000,Segunda fase,7,Santa Cruz-RS,8,2,7,0,2,5,7,16,meio
+2001,Fase classificatória,1,Esportivo-RS,1,3,1,1,0,0,6,1,meio
+2001,Fase classificatória,1,15 de Novembro,2,3,1,1,0,0,3,1,meio
+2001,Fase classificatória,1,Pelotas,3,3,1,1,0,0,2,0,meio
+2001,Fase classificatória,1,São José-RS,4,3,1,1,0,0,3,2,meio
+2001,Fase classificatória,1,Avenida,5,3,1,1,0,0,1,0,meio
+2001,Fase classificatória,1,Novo Hamburgo,6,1,1,0,1,0,2,2,meio
+2001,Fase classificatória,1,São Paulo-RS,7,1,1,0,1,0,2,2,meio
+2001,Fase classificatória,1,Guarani V. Aires,8,0,0,0,0,0,0,0,meio
+2001,Fase classificatória,1,Veranópolis,9,0,1,0,0,1,2,3,meio
+2001,Fase classificatória,1,Santo Ângelo,10,0,1,0,0,1,0,1,meio
+2001,Fase classificatória,1,Passo Fundo,11,0,1,0,0,1,1,3,meio
+2001,Fase classificatória,1,Santa Cruz-RS,12,0,1,0,0,1,0,2,meio
+2001,Fase classificatória,1,São Luiz,13,0,1,0,0,1,1,6,meio
+2001,Fase classificatória,2,Pelotas,1,6,2,2,0,0,3,0,meio
+2001,Fase classificatória,2,Esportivo-RS,2,4,2,1,1,0,7,2,meio
+2001,Fase classificatória,2,15 de Novembro,3,4,2,1,1,0,5,3,meio
+2001,Fase classificatória,2,Avenida,4,4,2,1,1,0,3,2,meio
+2001,Fase classificatória,2,São José-RS,5,3,2,1,0,1,3,3,meio
+2001,Fase classificatória,2,São Luiz,6,3,2,1,0,1,3,6,meio
+2001,Fase classificatória,2,Novo Hamburgo,7,2,2,0,2,0,4,4,meio
+2001,Fase classificatória,2,São Paulo-RS,8,2,2,0,2,0,2,2,meio
+2001,Fase classificatória,2,Guarani V. Aires,9,1,1,0,1,0,2,2,meio
+2001,Fase classificatória,2,Santo Ângelo,10,1,2,0,1,1,0,1,meio
+2001,Fase classificatória,2,Passo Fundo,11,1,2,0,1,1,2,4,meio
+2001,Fase classificatória,2,Santa Cruz-RS,12,0,1,0,0,1,0,2,meio
+2001,Fase classificatória,2,Veranópolis,13,0,2,0,0,2,2,5,meio
+2001,Fase classificatória,3,Pelotas,1,9,3,3,0,0,5,0,meio
+2001,Fase classificatória,3,15 de Novembro,2,7,3,2,1,0,10,5,meio
+2001,Fase classificatória,3,Esportivo-RS,3,5,3,1,2,0,7,2,meio
+2001,Fase classificatória,3,Avenida,4,4,2,1,1,0,3,2,meio
+2001,Fase classificatória,3,Passo Fundo,5,4,3,1,1,1,4,5,meio
+2001,Fase classificatória,3,São José-RS,6,3,3,1,0,2,4,5,meio
+2001,Fase classificatória,3,Santa Cruz-RS,7,3,2,1,0,1,2,3,meio
+2001,Fase classificatória,3,São Luiz,8,3,3,1,0,2,3,8,meio
+2001,Fase classificatória,3,Novo Hamburgo,9,3,3,0,3,0,4,4,meio
+2001,Fase classificatória,3,São Paulo-RS,10,3,3,0,3,0,3,3,meio
+2001,Fase classificatória,3,Guarani V. Aires,11,2,2,0,2,0,3,3,meio
+2001,Fase classificatória,3,Santo Ângelo,12,1,3,0,1,2,2,6,meio
+2001,Fase classificatória,3,Veranópolis,13,0,3,0,0,3,3,7,meio
+2001,Fase classificatória,4,15 de Novembro,1,10,4,3,1,0,12,6,meio
+2001,Fase classificatória,4,Pelotas,2,10,4,3,1,0,6,1,meio
+2001,Fase classificatória,4,Esportivo-RS,3,8,4,2,2,0,10,4,meio
+2001,Fase classificatória,4,Avenida,4,5,3,1,2,0,4,3,meio
+2001,Fase classificatória,4,Passo Fundo,5,5,4,1,2,1,5,6,meio
+2001,Fase classificatória,4,Santa Cruz-RS,6,4,3,1,1,1,2,3,meio
+2001,Fase classificatória,4,São Luiz,7,4,4,1,1,2,3,8,meio
+2001,Fase classificatória,4,São Paulo-RS,8,4,4,0,4,0,4,4,meio
+2001,Fase classificatória,4,São José-RS,9,3,3,1,0,2,4,5,meio
+2001,Fase classificatória,4,Veranópolis,10,3,4,1,0,3,5,7,meio
+2001,Fase classificatória,4,Novo Hamburgo,11,3,4,0,3,1,4,6,meio
+2001,Fase classificatória,4,Guarani V. Aires,12,2,3,0,2,1,4,5,meio
+2001,Fase classificatória,4,Santo Ângelo,13,1,4,0,1,3,4,9,meio
+2001,Fase classificatória,5,Pelotas,1,13,5,4,1,0,10,3,meio
+2001,Fase classificatória,5,15 de Novembro,2,11,5,3,2,0,14,8,meio
+2001,Fase classificatória,5,Esportivo-RS,3,9,5,2,3,0,12,6,meio
+2001,Fase classificatória,5,Santa Cruz-RS,4,7,4,2,1,1,4,4,meio
+2001,Fase classificatória,5,São José-RS,5,6,4,2,0,2,7,5,meio
+2001,Fase classificatória,5,Avenida,6,6,4,1,3,0,6,5,meio
+2001,Fase classificatória,5,Passo Fundo,7,5,5,1,2,2,6,8,meio
+2001,Fase classificatória,5,Santo Ângelo,8,4,5,1,1,3,5,9,meio
+2001,Fase classificatória,5,São Luiz,9,4,5,1,1,3,3,11,meio
+2001,Fase classificatória,5,São Paulo-RS,10,4,4,0,4,0,4,4,meio
+2001,Fase classificatória,5,Veranópolis,11,3,5,1,0,4,5,8,meio
+2001,Fase classificatória,5,Guarani V. Aires,12,3,4,0,3,1,6,7,meio
+2001,Fase classificatória,5,Novo Hamburgo,13,3,5,0,3,2,6,10,meio
+2001,Fase classificatória,6,Pelotas,1,16,6,5,1,0,15,3,meio
+2001,Fase classificatória,6,15 de Novembro,2,12,6,3,3,0,15,9,meio
+2001,Fase classificatória,6,Santa Cruz-RS,3,10,5,3,1,1,5,4,meio
+2001,Fase classificatória,6,São José-RS,4,9,5,3,0,2,8,5,meio
+2001,Fase classificatória,6,Esportivo-RS,5,9,6,2,3,1,14,9,meio
+2001,Fase classificatória,6,Avenida,6,9,5,2,3,0,9,7,meio
+2001,Fase classificatória,6,Guarani V. Aires,7,6,5,1,3,1,8,8,meio
+2001,Fase classificatória,6,Passo Fundo,8,5,6,1,2,3,6,9,meio
+2001,Fase classificatória,6,São Paulo-RS,9,5,5,0,5,0,5,5,meio
+2001,Fase classificatória,6,São Luiz,10,4,5,1,1,3,3,11,meio
+2001,Fase classificatória,6,Santo Ângelo,11,4,6,1,1,4,5,14,meio
+2001,Fase classificatória,6,Veranópolis,12,3,6,1,0,5,6,10,meio
+2001,Fase classificatória,6,Novo Hamburgo,13,3,6,0,3,3,6,11,meio
+2001,Fase classificatória,7,Pelotas,1,16,7,5,1,1,15,4,meio
+2001,Fase classificatória,7,Santa Cruz-RS,2,13,6,4,1,1,9,6,meio
+2001,Fase classificatória,7,São José-RS,3,12,6,4,0,2,14,6,meio
+2001,Fase classificatória,7,Esportivo-RS,4,12,7,3,3,1,17,9,meio
+2001,Fase classificatória,7,15 de Novembro,5,12,6,3,3,0,15,9,meio
+2001,Fase classificatória,7,Guarani V. Aires,6,9,6,2,3,1,9,8,meio
+2001,Fase classificatória,7,Avenida,7,9,6,2,3,1,10,10,meio
+2001,Fase classificatória,7,São Luiz,8,7,6,2,1,3,5,12,meio
+2001,Fase classificatória,7,Veranópolis,9,6,7,2,0,5,9,11,meio
+2001,Fase classificatória,7,Passo Fundo,10,5,7,1,2,4,7,11,meio
+2001,Fase classificatória,7,São Paulo-RS,11,5,6,0,5,1,5,8,meio
+2001,Fase classificatória,7,Santo Ângelo,12,4,7,1,1,5,7,18,meio
+2001,Fase classificatória,7,Novo Hamburgo,13,3,7,0,3,4,7,17,meio
+2001,Fase classificatória,8,Pelotas,1,19,8,6,1,1,17,4,meio
+2001,Fase classificatória,8,15 de Novembro,2,15,7,4,3,0,19,9,meio
+2001,Fase classificatória,8,Santa Cruz-RS,3,14,7,4,2,1,9,6,meio
+2001,Fase classificatória,8,São José-RS,4,12,7,4,0,3,14,7,meio
+2001,Fase classificatória,8,Esportivo-RS,5,12,8,3,3,2,17,13,meio
+2001,Fase classificatória,8,Guarani V. Aires,6,10,7,2,4,1,9,8,meio
+2001,Fase classificatória,8,Avenida,7,9,7,2,3,2,10,12,meio
+2001,Fase classificatória,8,São Luiz,8,8,7,2,2,3,9,16,meio
+2001,Fase classificatória,8,São Paulo-RS,9,8,7,1,5,1,7,8,meio
+2001,Fase classificatória,8,Santo Ângelo,10,7,8,2,1,5,8,18,meio
+2001,Fase classificatória,8,Veranópolis,11,6,8,2,0,6,9,13,meio
+2001,Fase classificatória,8,Passo Fundo,12,5,7,1,2,4,7,11,meio
+2001,Fase classificatória,8,Novo Hamburgo,13,4,8,0,4,4,11,21,meio
+2001,Fase classificatória,9,Pelotas,1,20,9,6,2,1,18,5,meio
+2001,Fase classificatória,9,Santa Cruz-RS,2,17,8,5,2,1,10,6,meio
+2001,Fase classificatória,9,15 de Novembro,3,15,8,4,3,1,21,12,meio
+2001,Fase classificatória,9,Guarani V. Aires,4,13,8,3,4,1,10,8,meio
+2001,Fase classificatória,9,São José-RS,5,12,8,4,0,4,14,8,meio
+2001,Fase classificatória,9,Esportivo-RS,6,12,8,3,3,2,17,13,meio
+2001,Fase classificatória,9,Veranópolis,7,9,9,3,0,6,12,15,meio
+2001,Fase classificatória,9,Avenida,8,9,8,2,3,3,10,13,meio
+2001,Fase classificatória,9,São Luiz,9,9,8,2,3,3,11,18,meio
+2001,Fase classificatória,9,São Paulo-RS,10,9,8,1,6,1,8,9,meio
+2001,Fase classificatória,9,Santo Ângelo,11,8,9,2,2,5,10,20,meio
+2001,Fase classificatória,9,Passo Fundo,12,6,8,1,3,4,9,13,meio
+2001,Fase classificatória,9,Novo Hamburgo,13,5,9,0,5,4,13,23,meio
+2001,Fase classificatória,10,Pelotas,1,23,10,7,2,1,20,6,meio
+2001,Fase classificatória,10,Santa Cruz-RS,2,20,9,6,2,1,12,7,meio
+2001,Fase classificatória,10,São José-RS,3,15,9,5,0,4,17,9,meio
+2001,Fase classificatória,10,Esportivo-RS,4,15,9,4,3,2,22,13,meio
+2001,Fase classificatória,10,15 de Novembro,5,15,9,4,3,2,22,14,meio
+2001,Fase classificatória,10,Guarani V. Aires,6,14,9,3,5,1,11,9,meio
+2001,Fase classificatória,10,São Luiz,7,10,9,2,4,3,12,19,meio
+2001,Fase classificatória,10,Veranópolis,8,9,10,3,0,7,12,20,meio
+2001,Fase classificatória,10,Passo Fundo,9,9,9,2,3,4,12,15,meio
+2001,Fase classificatória,10,Avenida,10,9,9,2,3,4,11,16,meio
+2001,Fase classificatória,10,São Paulo-RS,11,9,9,1,6,2,9,11,meio
+2001,Fase classificatória,10,Santo Ângelo,12,8,10,2,2,6,12,23,meio
+2001,Fase classificatória,10,Novo Hamburgo,13,5,9,0,5,4,13,23,meio
+2001,Fase classificatória,11,Pelotas,1,24,11,7,3,1,22,8,meio
+2001,Fase classificatória,11,Santa Cruz-RS,2,23,10,7,2,1,15,9,meio
+2001,Fase classificatória,11,São José-RS,3,18,10,6,0,4,18,9,meio
+2001,Fase classificatória,11,Esportivo-RS,4,16,10,4,4,2,24,15,meio
+2001,Fase classificatória,11,15 de Novembro,5,15,10,4,3,3,24,17,meio
+2001,Fase classificatória,11,Guarani V. Aires,6,14,10,3,5,2,11,10,meio
+2001,Fase classificatória,11,São Luiz,7,13,10,3,4,3,13,19,meio
+2001,Fase classificatória,11,Passo Fundo,8,12,10,3,3,4,13,15,meio
+2001,Fase classificatória,11,Veranópolis,9,9,10,3,0,7,12,20,meio
+2001,Fase classificatória,11,Avenida,10,9,10,2,3,5,11,17,meio
+2001,Fase classificatória,11,São Paulo-RS,11,9,10,1,6,3,9,12,meio
+2001,Fase classificatória,11,Santo Ângelo,12,8,11,2,2,7,15,27,meio
+2001,Fase classificatória,11,Novo Hamburgo,13,8,10,1,5,4,17,26,meio
+2001,Fase classificatória,12,Pelotas,1,24,12,7,3,2,23,11,meio
+2001,Fase classificatória,12,Santa Cruz-RS,2,23,11,7,2,2,16,11,meio
+2001,Fase classificatória,12,São José-RS,3,21,11,7,0,4,23,10,meio
+2001,Fase classificatória,12,Esportivo-RS,4,19,11,5,4,2,26,16,meio
+2001,Fase classificatória,12,Guarani V. Aires,5,17,11,4,5,2,14,11,meio
+2001,Fase classificatória,12,15 de Novembro,6,15,11,4,3,4,25,22,meio
+2001,Fase classificatória,12,Passo Fundo,7,13,11,3,4,4,15,17,meio
+2001,Fase classificatória,12,São Luiz,8,13,11,3,4,4,14,21,meio
+2001,Fase classificatória,12,Veranópolis,9,12,11,4,0,7,15,21,meio
+2001,Fase classificatória,12,São Paulo-RS,10,12,11,2,6,3,11,13,meio
+2001,Fase classificatória,12,Avenida,11,10,11,2,4,5,13,19,meio
+2001,Fase classificatória,12,Santo Ângelo,12,8,11,2,2,7,15,27,meio
+2001,Fase classificatória,12,Novo Hamburgo,13,8,11,1,5,5,18,29,meio
+2001,Fase classificatória,13,Pelotas,1,24,12,7,3,2,23,11,meio
+2001,Fase classificatória,13,Santa Cruz-RS,2,24,12,7,3,2,18,13,meio
+2001,Fase classificatória,13,São José-RS,3,22,12,7,1,4,24,11,meio
+2001,Fase classificatória,13,Esportivo-RS,4,20,12,5,5,2,27,17,meio
+2001,Fase classificatória,13,Guarani V. Aires,5,17,12,4,5,3,14,13,meio
+2001,Fase classificatória,13,15 de Novembro,6,16,12,4,4,4,26,23,meio
+2001,Fase classificatória,13,Passo Fundo,7,16,12,4,4,4,17,18,meio
+2001,Fase classificatória,13,São Luiz,8,14,12,3,5,4,15,22,meio
+2001,Fase classificatória,13,Veranópolis,9,13,12,4,1,7,17,23,meio
+2001,Fase classificatória,13,São Paulo-RS,10,12,12,2,6,4,12,15,meio
+2001,Fase classificatória,13,Santo Ângelo,11,11,12,3,2,7,17,27,meio
+2001,Fase classificatória,13,Novo Hamburgo,12,11,12,2,5,5,24,30,meio
+2001,Fase classificatória,13,Avenida,13,10,12,2,4,6,14,25,meio
+2001,Primeira fase,1,Grêmio,1,3,1,1,0,0,3,1,meio
+2001,Primeira fase,1,São José-RS,2,3,1,1,0,0,3,1,meio
+2001,Primeira fase,1,Internacional,3,3,1,1,0,0,3,2,meio
+2001,Primeira fase,1,Caxias,4,3,1,1,0,0,1,0,meio
+2001,Primeira fase,1,Pelotas,5,0,1,0,0,1,2,3,meio
+2001,Primeira fase,1,Esportivo-RS,6,0,1,0,0,1,0,1,meio
+2001,Primeira fase,1,Juventude,7,0,1,0,0,1,1,3,meio
+2001,Primeira fase,1,Santa Cruz-RS,8,0,1,0,0,1,1,3,meio
+2001,Primeira fase,2,São José-RS,1,6,2,2,0,0,5,2,meio
+2001,Primeira fase,2,Internacional,2,6,2,2,0,0,5,3,meio
+2001,Primeira fase,2,Grêmio,3,4,2,1,1,0,3,1,meio
+2001,Primeira fase,2,Juventude,4,3,2,1,0,1,3,3,meio
+2001,Primeira fase,2,Caxias,5,3,2,1,0,1,2,2,meio
+2001,Primeira fase,2,Santa Cruz-RS,6,1,2,0,1,1,1,3,meio
+2001,Primeira fase,2,Esportivo-RS,7,0,2,0,0,2,1,3,meio
+2001,Primeira fase,2,Pelotas,8,0,2,0,0,2,2,5,meio
+2001,Primeira fase,3,São José-RS,1,9,3,3,0,0,6,2,meio
+2001,Primeira fase,3,Grêmio,2,7,3,2,1,0,6,1,meio
+2001,Primeira fase,3,Internacional,3,7,3,2,1,0,6,4,meio
+2001,Primeira fase,3,Juventude,4,4,3,1,1,1,3,3,meio
+2001,Primeira fase,3,Caxias,5,3,3,1,0,2,2,3,meio
+2001,Primeira fase,3,Santa Cruz-RS,6,2,3,0,2,1,2,4,meio
+2001,Primeira fase,3,Esportivo-RS,7,1,3,0,1,2,1,3,meio
+2001,Primeira fase,3,Pelotas,8,0,3,0,0,3,2,8,meio
+2001,Primeira fase,4,Grêmio,1,10,4,3,1,0,8,1,meio
+2001,Primeira fase,4,Internacional,2,10,4,3,1,0,10,5,meio
+2001,Primeira fase,4,São José-RS,3,10,4,3,1,0,7,3,meio
+2001,Primeira fase,4,Juventude,4,5,4,1,2,1,4,4,meio
+2001,Primeira fase,4,Caxias,5,3,4,1,0,3,2,5,meio
+2001,Primeira fase,4,Pelotas,6,3,4,1,0,3,4,8,meio
+2001,Primeira fase,4,Santa Cruz-RS,7,2,4,0,2,2,2,6,meio
+2001,Primeira fase,4,Esportivo-RS,8,1,4,0,1,3,2,7,meio
+2001,Primeira fase,5,Grêmio,1,13,5,4,1,0,9,1,meio
+2001,Primeira fase,5,Internacional,2,10,5,3,1,1,12,9,meio
+2001,Primeira fase,5,São José-RS,3,10,5,3,1,1,7,4,meio
+2001,Primeira fase,5,Juventude,4,8,5,2,2,1,8,6,meio
+2001,Primeira fase,5,Pelotas,5,6,5,2,0,3,6,8,meio
+2001,Primeira fase,5,Santa Cruz-RS,6,5,5,1,2,2,4,7,meio
+2001,Primeira fase,5,Caxias,7,3,5,1,0,4,3,7,meio
+2001,Primeira fase,5,Esportivo-RS,8,1,5,0,1,4,2,9,meio
+2001,Primeira fase,6,Grêmio,1,16,6,5,1,0,13,3,meio
+2001,Primeira fase,6,São José-RS,2,10,6,3,1,2,8,6,meio
+2001,Primeira fase,6,Internacional,3,10,6,3,1,2,14,13,meio
+2001,Primeira fase,6,Pelotas,4,9,6,3,0,3,8,9,meio
+2001,Primeira fase,6,Juventude,5,8,6,2,2,2,9,8,meio
+2001,Primeira fase,6,Santa Cruz-RS,6,8,6,2,2,2,6,7,meio
+2001,Primeira fase,6,Caxias,7,6,6,2,0,4,5,8,meio
+2001,Primeira fase,6,Esportivo-RS,8,1,6,0,1,5,2,11,meio
+2001,Primeira fase,7,Grêmio,1,19,7,6,1,0,18,6,meio
+2001,Primeira fase,7,Pelotas,2,12,7,4,0,3,9,9,meio
+2001,Primeira fase,7,Juventude,3,11,7,3,2,2,11,9,meio
+2001,Primeira fase,7,São José-RS,4,11,7,3,2,2,8,6,meio
+2001,Primeira fase,7,Internacional,5,11,7,3,2,2,14,13,meio
+2001,Primeira fase,7,Santa Cruz-RS,6,8,7,2,2,3,7,9,meio
+2001,Primeira fase,7,Caxias,7,6,7,2,0,5,5,9,meio
+2001,Primeira fase,7,Esportivo-RS,8,1,7,0,1,6,5,16,meio
 2001,Segunda fase,1,Caxias,1,3,1,1,0,0,1,0,meio
 2001,Segunda fase,1,Juventude,2,3,1,1,0,0,1,0,meio
 2001,Segunda fase,1,Internacional,3,1,1,0,1,0,1,1,meio

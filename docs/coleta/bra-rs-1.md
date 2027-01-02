@@ -101,8 +101,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1997 | RSSSF + ogol | 28 | 275 (245) | 820 | 0 | 5 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 27 | 189 (189) | 487 | 0 | 6 / 1 | Juventude | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 30 | 226 (225) | 582 | 0 | 11 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 17 | 142 (142) | 410 | 0 | 4 / 3 | Caxias | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 17 | 136 (136) | 389 | 0 | 0 / 4 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 17 | 142 (142) | 410 | 0 | 6 / 1 | Caxias | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 17 | 136 (136) | 389 | 0 | 1 / 3 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 17 | 174 (170) | 507 | 0 | 8 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 18 | 200 (200) | 566 | 0 | 1 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 18 | 222 (222) | 624 | 624 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -2569,22 +2569,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2000
 
-- tabela publicada x jogos — Primeira fase / -: Santa Cruz-RS tabela [12, 6, 3, 3, 21, 16] jogos [12, 6, 3, 3, 22, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Avenida tabela [12, 1, 2, 9, 14, 24] jogos [12, 1, 2, 9, 14, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Caxias tabela [7, 5, 1, 1, 13, 6] jogos [19, 10, 4, 5, 32, 21] — a tabela conta 7 jogos e as fontes trazem 19
-- tabela publicada x jogos — Primeira fase / -: Santa Cruz-RS tabela [7, 2, 1, 4, 9, 11] jogos [26, 8, 6, 12, 38, 42] — a tabela conta 7 jogos e as fontes trazem 26
-- tabela publicada x jogos — Primeira fase / -: Esportivo-RS tabela [7, 1, 2, 4, 6, 9] jogos [26, 9, 9, 8, 32, 31] — a tabela conta 7 jogos e as fontes trazem 26
-- tabela publicada x jogos — Primeira fase / -: Passo Fundo tabela [7, 0, 2, 5, 5, 20] jogos [26, 8, 7, 11, 34, 53] — a tabela conta 7 jogos e as fontes trazem 26
+- tabela publicada x jogos — Fase classificatória / -: Santa Cruz-RS tabela [12, 6, 3, 3, 21, 16] jogos [12, 6, 3, 3, 22, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase classificatória / -: Avenida tabela [12, 1, 2, 9, 14, 24] jogos [12, 1, 2, 9, 14, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 
 ### 2001
 
-- tabela publicada x jogos — Primeira fase / -: Santa Cruz-RS tabela [12, 7, 3, 2, 18, 12] jogos [12, 7, 3, 2, 18, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: São José-RS tabela [12, 7, 1, 4, 19, 11] jogos [12, 7, 1, 4, 24, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Veranópolis tabela [12, 4, 1, 7, 17, 21] jogos [12, 4, 1, 7, 17, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Pelotas tabela [7, 4, 0, 3, 9, 9] jogos [19, 11, 3, 5, 32, 20] — a tabela conta 7 jogos e as fontes trazem 19
-- tabela publicada x jogos — Primeira fase / -: São José-RS tabela [7, 3, 2, 2, 8, 6] jogos [19, 10, 3, 6, 32, 17] — a tabela conta 7 jogos e as fontes trazem 19
-- tabela publicada x jogos — Primeira fase / -: Santa Cruz-RS tabela [7, 2, 2, 3, 7, 9] jogos [19, 9, 5, 5, 25, 22] — a tabela conta 7 jogos e as fontes trazem 19
-- tabela publicada x jogos — Primeira fase / -: Esportivo-RS tabela [7, 0, 1, 6, 5, 16] jogos [19, 5, 6, 8, 32, 33] — a tabela conta 7 jogos e as fontes trazem 19
+- tabela publicada x jogos — Fase classificatória / -: Santa Cruz-RS tabela [12, 7, 3, 2, 18, 12] jogos [12, 7, 3, 2, 18, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase classificatória / -: São José-RS tabela [12, 7, 1, 4, 19, 11] jogos [12, 7, 1, 4, 24, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase classificatória / -: Veranópolis tabela [12, 4, 1, 7, 17, 21] jogos [12, 4, 1, 7, 17, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Pelotas tabela [7, 2, 3, 2, 6, 10] jogos [7, 2, 3, 2, 8, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Grêmio 2-0 São José-RS, ogol São José-RS 0-2 Grêmio (2001-05-18); fica a RSSSF
 

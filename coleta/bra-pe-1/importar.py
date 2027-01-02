@@ -837,6 +837,10 @@ def juntar_espn(ano: int, partidas: list[Partida], log: list[str]) -> None:
 FASES_PT = [
     # turnos (com as grafias das páginas) e fases com outro nome (vindos do Paulista; os do Mineiro, abaixo)
     (r"^final table", "Primeira fase"),   # 1996: os jogos do 1º turno vêm sob o título da tabela final
+    # 2010: o torneio do campeão do interior (os de 3º a 6º da 1ª fase fora do G4): não é avanço (FORA_DO_ALCANCE); como
+    # "Semifinal" e "Fase final", o Ypiranga passava o Santa Cruz, semifinalista do título
+    (r"^campe[ãa]o (do )?interior\s*-\s*semi", "Campeão do Interior - Semifinal"),
+    (r"^campe[ãa]o (do )?interior\s*-\s*final", "Campeão do Interior - Final"),
     (r"^finais$", "Final"), (r"^campeonato estadual$", "Fase final"),   # títulos em português (Paranaense)
     # Pernambucano: fase final em pontos corridos (1945-1946), o turno eliminatório antes dos turnos (1938-1947), o 5º
     # turno (1942), o 1º e o 2º turno juntos (1955), as fases de 1975 e 1976
@@ -1190,7 +1194,7 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
     # final. O expulso que parou antes não é isento (RO 1975)
     fases_clube: dict[str, set] = defaultdict(set)   # fases de liga com alcance
     fora_clube: dict[str, set] = defaultdict(set)   # o torneio de rebaixamento de cada clube
-    sinal: dict[str, set] = defaultdict(set)   # (fase, com grupo) das fases com alcance que o clube jogou, sem as de turno
+    sinal: dict[str, set] = defaultdict(set)   # (fase, False) das fases com alcance que o clube jogou, sem as de turno
     jogou: dict[str, set] = defaultdict(set)   # todas as fases com alcance que o clube jogou (o mata-mata da D-292)
     for p in partidas:
         o = ordem_fase.get(p.fase, 0)
@@ -1199,8 +1203,11 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
                 fases_clube[c].add(p.fase)
             elif p.fase in fases_liga:
                 fora_clube[c].add(p.fase)
-            if o > 0 and "Turno" not in p.fase:   # (sem as fases de dentro de um turno: o mata-mata de turno não é
-                sinal[c].add((p.fase, bool(p.grupo)))   # isenção; AP 2000)
+            # (sem as fases de dentro de um turno: o mata-mata de turno não é isenção, AP 2000; sem os desempates, que só
+            # alguns jogam: PR 1981, RC5-582; e só a fase, sem o grupo: o rótulo de grupo partido não é isenção, CE 2024,
+            # RO 1997, AP 1976, RC5-579)
+            if o > 0 and "Turno" not in p.fase and "Desempate" not in p.fase:
+                sinal[c].add((p.fase, False))
             if o > 0:
                 jogou[c].add(p.fase)
     nivel: dict = defaultdict(list)
@@ -1297,27 +1304,43 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         # Standings" é a soma dos pontos, com o Juazeirense em 1º)
         # ... e a classificação final que a página publica ("Final standings", "Classificação final") vale mesmo quando
         # os números não fecham com os jogos (D-263 e D-74; RC5-014: CE 2009 Ferroviário 3º, CE 2011 Fortaleza 3º)
-        final_pag = getattr(tb, "classificacao_final", False)   # no título ou no lugar da fase (rsssf.Tabela)
-        if (bate >= 0.9 * len(camp) or final_pag) and (not campeao or topo[0] == campeao) and \
-                (not vice or topo[1:] == [vice] or co):
+        # ... mas a marcada que vem antes do último jogo (a de uma fase: a "Final table" da Taça Guanabara, RJ 2022; a da 1ª
+        # fase do 2º turno, RN 1997) só vale quando os jogos de cada clube são os da campanha toda (RC5-585; a do alto da
+        # página, igual à do fim, vale: GO 1999); e a de soma de pontos nunca (D-296)
+        ultimo_jogo = max((p.linha or 0 for p in partidas), default=0)
+        jogos = sum(camp.get(c, [None])[0] == v[0] for c, v in linhas.items())
+        final_pag = getattr(tb, "classificacao_final", False) and (tb.linha > ultimo_jogo or jogos >= 0.8 * len(linhas))
+        if ((bate >= 0.9 * len(camp) or final_pag) and not getattr(tb, "soma", False)
+                and (not campeao or topo[0] == campeao) and (not vice or topo[1:] == [vice] or co)):
             ordem = list(linhas) + [c for c in ordem if c not in linhas]
             fonte = "RSSSF (classificação geral publicada)"
     # a classificação final que a página publica vale do 3º para baixo também quando o 2º dela não é o vice do pacote ou
     # quando faltam clubes nela (D-263 item 4 e D-74; RC5-490: CE 1994 "Overall Table", RO 1975, PI 1961), mas só a da
     # EDIÇÃO (RC5-517 a 519, D-296): depois do último jogo da página (não a tabela de uma fase, nem a do rebaixamento), com
-    # o campeão entre os dois primeiros (não a de soma de pontos, com o campeão em 4º ou 5º) e com todos os nomes ligados
-    # a clubes (senão fica de fora, com aviso). Campeão, co-campeões e vice ficam em cima; os que ela não traz vão depois
+    # o campeão em 1º (a de soma de pontos não vale, esteja o campeão onde estiver: D-296, RC5-586 e 587; nem a do modelo
+    # "PTS M W D L GP GA GD AVG", rsssf.Tabela.soma) e com todos os nomes ligados a clubes (senão fica de fora, com aviso);
+    # a do alto da página, antes dos jogos, vale quando os jogos de cada clube são os da campanha (AL 2007 "Overall
+    # Table", RC5-588).
+    # Campeão, co-campeões e vice ficam em cima; os que ela não traz vão depois
     if fonte.startswith("calculada"):
         ultimo_jogo = max((p.linha or 0 for p in partidas), default=0)
         finais = [(tb, linhas) for tb, linhas, _ in tabs
-                  if getattr(tb, "classificacao_final", False) and len(linhas) >= 0.5 * len(camp) and tb.linha > ultimo_jogo
-                  and (campeao in list(linhas)[:2] or any(c in co for c in list(linhas)[:2]))]
+                  if getattr(tb, "classificacao_final", False) and not getattr(tb, "soma", False)
+                  and len(linhas) >= 0.5 * len(camp) and list(linhas)[:1] in ([campeao], *[[c] for c in co])
+                  and (tb.linha > ultimo_jogo
+                       or sum(camp.get(c, [None])[0] == v[0] for c, v in linhas.items()) >= 0.8 * len(linhas))]
         if finais and len(finais[-1][1]) < len(finais[-1][0].linhas):
             log.append(f"{ano}: AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada")
         elif finais:
             tb, linhas = finais[-1]
             topo_c = [c for c in ordem if c == campeao or c in co or c == vice]
-            ordem = topo_c + [c for c in linhas if c not in topo_c] + [c for c in ordem if c not in topo_c and c not in linhas]
+            # (o clube que ela não traz e foi mais longe que todos os dela fica acima deles: a tabela da liga da capital,
+            # antes das finais estaduais, não passa o semifinalista do interior, PR 1941 Jacarezinho; D-02. Quem parou numa
+            # fase que os dela também jogaram fica depois, como antes: GO 1959 Ipiranga e Ceres)
+            meio = [c for c in linhas if c not in topo_c]
+            teto = max((alcance[x] for x in meio), default=0)
+            fora = [c for c in ordem if c not in topo_c and c not in linhas]
+            ordem = topo_c + [c for c in fora if alcance[c] > teto] + meio + [c for c in fora if alcance[c] <= teto]
             fonte = "RSSSF (classificação final publicada, do 3º para baixo)"
     # clube com os jogos anulados pela federação depois do campeonato: vai para o fim da classificação (NO_FIM)
     fim = [c for c in ordem if nome(c) in NO_FIM.get(str(ano), {})]
@@ -1365,7 +1388,7 @@ for _n in range(1, 6):
         ORDEM.setdefault(f"{_n}º Turno{_suf}", _n + _d)
 # fases que não são avanço na classificação: quem as joga fica com a fase anterior (o torneio de rebaixamento)
 FORA_DO_ALCANCE = {"Torneio de rebaixamento", "Repescagem", "Torneio extra", "Desempate do rebaixamento",
-                   "Desempate da vaga em 1982"}
+                   "Desempate da vaga em 1982", "Campeão do Interior - Semifinal", "Campeão do Interior - Final"}
 # turnos: valem como a 1ª fase para a fase alcançada (a ordem entre eles sai dos pontos)
 TURNO_ALCANCE = {"1º Turno": 1, "1º Turno - Semifinal": 1, "1º Turno - Final": 1, "2º Turno": 1, "2º Turno - Semifinal": 1,
                  "2º Turno - Final": 1, "3º Turno": 1, "Primeira fase - Desempate": 1,

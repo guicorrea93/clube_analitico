@@ -44,7 +44,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1948 | RSSSF | 4 | 13 (0) | 61 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 | RSSSF | 6 | 10 (0) | 57 | 0 | 0 / 0 | Olímpico-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1950 | RSSSF | 4 | 5 (0) | 19 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 10 | 18 (0) | 73 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1951 | RSSSF | 10 | 18 (0) | 73 | 0 | 0 / 0 | América-SC | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1952 | RSSSF | 10 | 18 (0) | 76 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1953 | RSSSF | 10 | 18 (0) | 93 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 10 | 19 (0) | 94 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -91,7 +91,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1995 | RSSSF | 20 | 290 (0) | 804 | 0 | 6 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 10 | 105 (0) | 267 | 0 | 2 / 4 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 10 | 108 (0) | 312 | 0 | 1 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 10 | 115 (0) | 282 | 2 | 2 / 2 | Criciúma | RSSSF (classificação geral publicada) |
+| 1998 | RSSSF | 10 | 115 (0) | 282 | 2 | 2 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 12 | 164 (0) | 529 | 0 | 2 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 12 | 138 (0) | 397 | 0 | 1 / 2 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 13 | 162 (104) | 489 | 0 | 1 / 4 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1575,22 +1575,22 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1995
 
-- tabela publicada x jogos — 2º Turno / -: Chapecoense tabela [14, 9, 5, 0, 24, 11] jogos [46, 29, 11, 6, 78, 33] — a tabela conta 14 jogos e as fontes trazem 46
-- tabela publicada x jogos — 2º Turno / -: Criciúma tabela [14, 7, 4, 3, 25, 13] jogos [46, 27, 12, 7, 79, 34] — a tabela conta 14 jogos e as fontes trazem 46
-- tabela publicada x jogos — 2º Turno / -: Marcílio Dias tabela [14, 6, 2, 6, 25, 20] jogos [34, 14, 6, 14, 54, 52] — a tabela conta 14 jogos e as fontes trazem 34
-- tabela publicada x jogos — 2º Turno / -: Concórdia tabela [14, 5, 4, 5, 25, 24] jogos [34, 10, 10, 14, 51, 57] — a tabela conta 14 jogos e as fontes trazem 34
-- tabela publicada x jogos — 2º Turno / -: Tubarão FC tabela [14, 4, 6, 4, 18, 21] jogos [34, 11, 10, 13, 40, 49] — a tabela conta 14 jogos e as fontes trazem 34
-- tabela publicada x jogos — 2º Turno / -: Avaí tabela [14, 4, 3, 7, 28, 28] jogos [28, 10, 6, 12, 45, 44] — a tabela conta 14 jogos e as fontes trazem 28
-- tabela publicada x jogos — 2º Turno / -: Joinville tabela [14, 3, 6, 5, 17, 22] jogos [30, 10, 8, 12, 36, 43] — a tabela conta 14 jogos e as fontes trazem 30
-- tabela publicada x jogos — 2º Turno / -: Atlético Alto Vale tabela [14, 1, 4, 9, 9, 32] jogos [30, 7, 9, 14, 35, 63] — a tabela conta 14 jogos e as fontes trazem 30
-- tabela publicada x jogos — 2º Turno / -: Figueirense tabela [14, 8, 5, 1, 21, 10] jogos [38, 15, 14, 9, 47, 38] — a tabela conta 14 jogos e as fontes trazem 38
-- tabela publicada x jogos — 2º Turno / -: Blumenau tabela [14, 7, 2, 5, 22, 17] jogos [36, 9, 12, 15, 42, 52] — a tabela conta 14 jogos e as fontes trazem 36
-- tabela publicada x jogos — 2º Turno / -: Araranguá tabela [14, 5, 7, 2, 16, 12] jogos [28, 9, 12, 7, 31, 27] — a tabela conta 14 jogos e as fontes trazem 28
-- tabela publicada x jogos — 2º Turno / -: Juventus Jaraguá tabela [14, 4, 5, 5, 14, 16] jogos [28, 5, 9, 14, 29, 44] — a tabela conta 14 jogos e as fontes trazem 28
-- tabela publicada x jogos — 2º Turno / -: Brusque tabela [14, 4, 4, 6, 18, 16] jogos [20, 9, 5, 6, 44, 23] — a tabela conta 14 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Hercílio Luz tabela [14, 3, 6, 5, 16, 21] jogos [28, 7, 14, 7, 40, 40] — a tabela conta 14 jogos e as fontes trazem 28
-- tabela publicada x jogos — 2º Turno / -: Internacional-SC tabela [14, 4, 2, 8, 16, 22] jogos [28, 8, 5, 15, 35, 46] — a tabela conta 14 jogos e as fontes trazem 28
-- tabela publicada x jogos — 2º Turno / -: Caçadorense tabela [14, 2, 7, 5, 9, 18] jogos [28, 4, 14, 10, 24, 39] — a tabela conta 14 jogos e as fontes trazem 28
+- tabela publicada x jogos — 2º Turno / Grupo A: Chapecoense tabela [14, 9, 5, 0, 24, 11] jogos [9, 8, 1, 0, 19, 9] — a tabela conta 14 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / Grupo A: Criciúma tabela [14, 7, 4, 3, 25, 13] jogos [11, 5, 1, 5, 18, 17] — a tabela conta 14 jogos e as fontes trazem 11
+- tabela publicada x jogos — 2º Turno / Grupo A: Marcílio Dias tabela [14, 6, 2, 6, 25, 20] jogos [11, 7, 0, 4, 16, 10] — a tabela conta 14 jogos e as fontes trazem 11
+- tabela publicada x jogos — 2º Turno / Grupo A: Concórdia tabela [14, 5, 4, 5, 25, 24] jogos [9, 2, 2, 5, 14, 17] — a tabela conta 14 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / Grupo A: Tubarão FC tabela [14, 4, 6, 4, 18, 21] jogos [11, 5, 3, 3, 14, 13] — a tabela conta 14 jogos e as fontes trazem 11
+- tabela publicada x jogos — 2º Turno / Grupo A: Avaí tabela [14, 4, 3, 7, 28, 28] jogos [11, 3, 1, 7, 21, 20] — a tabela conta 14 jogos e as fontes trazem 11
+- tabela publicada x jogos — 2º Turno / Grupo A: Joinville tabela [14, 3, 6, 5, 17, 22] jogos [11, 2, 4, 5, 9, 13] — a tabela conta 14 jogos e as fontes trazem 11
+- tabela publicada x jogos — 2º Turno / Grupo A: Atlético Alto Vale tabela [14, 1, 4, 9, 9, 32] jogos [9, 2, 2, 5, 10, 22] — a tabela conta 14 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / Grupo B: Figueirense tabela [14, 8, 5, 1, 21, 10] jogos [9, 3, 5, 1, 11, 9] — a tabela conta 14 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / Grupo B: Blumenau tabela [14, 7, 2, 5, 22, 17] jogos [9, 4, 3, 2, 12, 8] — a tabela conta 14 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / Grupo B: Araranguá tabela [14, 5, 7, 2, 16, 12] jogos [11, 2, 6, 3, 14, 16] — a tabela conta 14 jogos e as fontes trazem 11
+- tabela publicada x jogos — 2º Turno / Grupo B: Juventus Jaraguá tabela [14, 4, 5, 5, 14, 16] jogos [9, 1, 4, 4, 8, 13] — a tabela conta 14 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / Grupo B: Brusque tabela [14, 4, 4, 6, 18, 16] jogos [7, 2, 1, 4, 8, 7] — a tabela conta 14 jogos e as fontes trazem 7
+- tabela publicada x jogos — 2º Turno / Grupo B: Hercílio Luz tabela [14, 3, 6, 5, 16, 21] jogos [11, 5, 4, 2, 18, 12] — a tabela conta 14 jogos e as fontes trazem 11
+- tabela publicada x jogos — 2º Turno / Grupo B: Internacional-SC tabela [14, 4, 2, 8, 16, 22] jogos [11, 5, 3, 3, 18, 16] — a tabela conta 14 jogos e as fontes trazem 11
+- tabela publicada x jogos — 2º Turno / Grupo B: Caçadorense tabela [14, 2, 7, 5, 9, 18] jogos [11, 2, 5, 4, 10, 16] — a tabela conta 14 jogos e as fontes trazem 11
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Araranguá
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brusque
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
@@ -1617,8 +1617,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Sombrio — clube que o ogol não tem; entra só pela RSSSF
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
 - Tupy — clube que o ogol não tem; entra só pela RSSSF
-- vencedor da final pelos jogos (Joaçaba EC) diferente do campeão oficial (Criciúma); fica o oficial
-- vice pela Wikipédia: Chapecoense (Futebol Nacional (Chapecoense) e Wikipédia (Chapecoense); o 2º da tabela é o Joaçaba EC)
+- vencedor da final pelos jogos (Chapecoense) diferente do campeão oficial (Criciúma); fica o oficial
 
 ### 1996
 

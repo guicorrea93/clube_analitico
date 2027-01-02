@@ -188,6 +188,11 @@ FASE_ANO: dict[str, dict[str, str]] = {
     # (como o Futebol Nacional chama os turnos; BRARS1-004)
     "1984": {"First Round - First Phase": "Copa ACEG", "First Round - Second Phase": "Copa ACEG",
              "Second Round - First Phase": "1º Turno", "Second Round - Second Phase": "2º Turno", "Final Phase": "Fase final"},
+    # 2000 e 2001: a 1ª fase da página é a classificatória, de que Grêmio, Internacional, Juventude e Caxias (2001; "byes")
+    # ou Grêmio, Internacional e Juventude (2000) foram dispensados; junta com a fase de 8 ("Primeira fase"), o isento não
+    # aparecia e a D-268 / D-295 não valia (RC5-578: RS 2001 Caxias 3º, Internacional 4º; RS 2000 Internacional 3º)
+    "2000": {"FIRST STAGE": "Fase classificatória", "FINAL TABLE": "Fase classificatória"},
+    "2001": {"First Phase": "Fase classificatória"},
 }
 
 # grafias erradas da página (as páginas dos anos 1960-1990 vêm de texto escaneado): nome na página -> nome certo

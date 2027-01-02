@@ -379,6 +379,10 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # "River 4-2 (Pro.) Comercial"), não os gols dela; os gols da prorrogação são 1-1 (BRPI1-003, revisão de 23/12)
     ("pi2005.htm", [(r"(Comercial[ \t]+4-0[ \t]+1-3[ \t]+Ríver[ \t]+)\[aet 2-4\]", r"\1[aet 1-1]",
                      "o placar depois da prorrogação no lugar dos gols dela")]),
+    # 1961: a "Final Standings" dá ao Ríver, campeão, 14 jogos com 11 V, 3 E e 1 D (são 15; os 22 pontos e os jogos dão 10
+    # V, 2 E e 2 D): o leitor recusava a linha e a tabela ficava sem o campeão (BRPI1-018, RC5-588: Comercial 3º)
+    ("pi1961.htm", [(r"(?m)^([ \t]*1\.Ríver[ \t]+14[ \t]+)11([ \t]+)3([ \t]+)1([ \t]+44-11[ \t]+22)", r"\g<1>10\g<2>2\g<3>2\4",
+                     "vitórias, empates e derrotas do Ríver na tabela final (11, 3 e 1 com 14 jogos)")]),
     # 1955: só os jogos do Ríver, sem título de fase (sem ele o leitor não lia nenhum)
     ("pi1955.htm", [(r"(?m)^(Ríver[ \t]+5-1[ \t]+Cruzeiro)", r"First Phase:\n\1",
                      "os 10 jogos do Ríver sem título de fase: entram como a fase única")]),

@@ -103,6 +103,9 @@ class Tabela:
     # a classificação final que a página publica ("Final standings:" no título ou no lugar da fase, CE 2009): o importador
     # dá a ordem da página (D-263 e D-74; RC5-014); a fase é traduzida depois
     classificacao_final: bool = False
+    # a tabela de soma de pontos com média ("Team PTS M W D L GP GA GD AVG", BA 2011, MA 2013): não é a classificação da
+    # edição (D-296, RC5-586)
+    soma: bool = False
 
     def __post_init__(self):
         self.classificacao_final = bool(_CLASSIFICACAO_FINAL.search(f"{self.fase or ''} | {self.titulo or ''}"))
@@ -813,6 +816,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
                 tab = Tabela(fase, grupo, "Table", linha=n)
                 # (a linha de cima "Overall Table" / "Final standings" não vira título de fase: marca a tabela; RC5-490)
                 tab.classificacao_final = tab.classificacao_final or bool(_CLASSIFICACAO_FINAL.search(acima))
+                tab.soma = bool(re.search(r"(?i)\bPTS\b.*\bAVG\b", acima))
                 tabelas.append(tab)
             tab.linhas.append(lt)
             ultimo = None
@@ -988,6 +992,24 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
                   and linhas_de[i] <= linhas_de[j] and (linhas_de[i] < linhas_de[j] or j < i)]
         if not dentro:
             unicas.append(tb)
+    # a nota de rodapé ("[2] Juventude qualify on away goals") lida como autores do jogo de cima vai para o jogo marcado com
+    # o mesmo sinal logo acima ("Grêmio 2-3 Juventude  [2]", RS 2008; RC5-572); sem jogo marcado, fica onde está
+    for k, j in enumerate(jogos):
+        m = re.match(r"\[(\*?\d+|\*+)\]\s*(?=\S)", j.gols or "")
+        if not m:
+            # (ou lida como a nota do jogo: "* points awarded to Central ...", PE 1979)
+            mn = re.match(r"(\*+|\*?\d+)\s+(?=[A-Za-z])", j.nota or "")
+            alvo = mn and next((x for x in reversed(jogos[max(0, k - 30):k]) if (x.nota or "").strip() == mn[1]), None)
+            if alvo:
+                alvo.nota, j.nota = j.nota[mn.end():].strip(), ""
+            continue
+        # (o sinal do jogo marcado fica no texto dos autores, "[2]", ou na nota dele, "2")
+        alvo = next((x for x in reversed(jogos[max(0, k - 30):k])
+                     if (x.gols or "").strip() == m[0].strip() or (x.nota or "").strip() == m[1]), None)
+        if alvo is not None:
+            if (alvo.nota or "").strip() == m[1]:
+                alvo.nota = ""
+            alvo.gols, j.gols = j.gols, ""
     for j in jogos:   # no texto dos autores, só os autores (RC5-509)
         if j.gols:
             j.gols, notas = separar_notas_dos_autores(j.gols)
@@ -1000,34 +1022,111 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
 # after 77' ...]", "[Equador was excluded ...]")
 _FRASE_NOTA = re.compile(r"(?i)\b(?:match(?:es)?|walked over|was|were|excluded|deducted|suspended|originally|scheduled|"
                          r"interrupted|abandoned|quit|league|points?|forfeit\w*|replayed|did not|awarded|because|due to|"
-                         r"played in|stopped|valid|postponed)\b")
-# texto de outro jogo colado no colchete ("... Rodada 18 [28-03] Madre de Deus 2-2 Poções [...]", BA 2009)
-_OUTRO_JOGO = re.compile(r"(?i)\b(?:rodada|round)\s+\d+|[A-Za-zÀ-ú.)]\s+\d{1,2}\s*-\s*\d{1,2}\s+[A-ZÀ-Ý]")
+                         r"played in|stopped|valid|postponed|"
+                         # (em português: "[Esse jogo foi encerrado aos 10 minutos ... A FMF decidir dar vitória ao Bacabal
+                         # por 1-0.]", MA 2007; RC5-573)
+                         r"jogo|partida|encerrad[oa]|interrompid[oa]|adiad[oa]|declarad[oa]|decidiu|decidir)\b")
+# texto de outro jogo colado no colchete (a linha da página que não fechou o colchete engole as de baixo): a rodada, a
+# data de outro jogo ("[28-03]", "[Jul 14]", "[Fev 27", "24.10.1953") ou o placar entre dois nomes ("Ceará 4-2 Boa
+# Viagem", "BOTAFOGO 6-0 BANGU"). O nome antes do placar começa com maiúscula: "0-1 and 4-2 Ezio" (o placar parcial dos
+# autores, RJ 1991) não é outro jogo (RC5-571)
+_RODADA = re.compile(r"\b(?i:rodada|round)\s+\d+\b")
+_DATA_OUTRO = re.compile(r"\[\s*\d{2}[-/.]\d{2}(?:[-/.]\d{2,4})?\s*\]|\b\d{1,2}\.\d{1,2}\.\d{4}\b|"
+                         # (o mês inteiro ou abreviado: "[Junior 18'" e "[Marcelinho 40'" são autores)
+                         r"(?i:\[\s*(?:jan(?:uary|eiro)?|feb(?:ruary)?|fev(?:ereiro)?|mar(?:ch|ço|co)?|apr(?:il)?|abr(?:il)?|"
+                         r"may|mai(?:o)?|jun(?:e|ho)?|jul(?:y|ho)?|aug(?:ust)?|ago(?:sto)?|sep(?:t(?:ember)?)?|set(?:embro)?|"
+                         r"oct(?:ober)?|out(?:ubro)?|nov(?:ember|embro)?|dec(?:ember)?|dez(?:embro)?)\.?\s+\d{1,2}\b)")
+_RODAPE_LETRA = re.compile(r"\[[a-z]\]\s*\S")
+_PLACAR_OUTRO = re.compile(r"\b[A-ZÀ-Ý][\wÀ-ú.'-]*\s+\d{1,2}\s*-\s*\d{1,2}\s+[A-ZÀ-Ý]")
+_OUTRO_JOGO = re.compile(f"{_RODADA.pattern}|{_DATA_OUTRO.pattern}|{_PLACAR_OUTRO.pattern}")
+
+
+def _corte_outro_jogo(t: str) -> int | None:
+    """Onde começa o texto de outro jogo colado no texto dos autores (None: não há). No placar, o corte vai ao começo do
+    nome do mandante ("Rio Branco 0-2 Paraná", não "Branco")."""
+    achados = []
+    # (as notas de rodapé da rodada por letra, "[a] 1st leg played in Maceió ... [b] ...", vêm depois dos autores do último
+    # jogo e são dos confrontos marcados: Copa do Brasil, RC5-572)
+    for rx in (_RODADA, _DATA_OUTRO, _RODAPE_LETRA):
+        if (m := rx.search(t)):
+            achados.append(m.start())
+    if (m := _PLACAR_OUTRO.search(t)):
+        i = m.start()
+        mm = re.search(r"(?:\b(?:[A-ZÀ-Ý][\wÀ-ú.'-]*|d[aeo]s?)\s+)+$", t[:i])
+        achados.append(mm.start() if mm else i)
+    return min(achados) if achados else None
+
+
+def _fechar_colchete(t: str) -> str:
+    """O colchete dos autores que a página não fechou ("[Cafu, Pael, Ronis;") ou fechou com ")" ("[...; Wilsinho)")."""
+    if t.count("[") > t.count("]"):
+        if t.endswith(")") and t.count(")") > t.count("("):
+            return t[:-1] + "]"
+        return t.rstrip(" ,|") + "]"
+    return t
+
+
+def notas_d307(jogos: list, regras: list[tuple[str, str]]) -> None:
+    """D-307: a nota com "cancelled" / "annulled" que ficou no texto dos autores (separar_notas_dos_autores não a tira),
+    caso a caso. regras: [(padrão da nota, destino)]; "anulado": a nota vai para a nota do jogo, e a regra dos anulados
+    de cada estado o tira da conta (os anulados de fato); "fora": a nota sai do texto dos autores e o jogo fica e conta
+    (a palavra é de outra linha da página)."""
+    for j in jogos:
+        for padrao, destino in regras:
+            m = re.search(padrao, j.gols or "")
+            if not m:
+                continue
+            j.gols = re.sub(r"\s+", " ", j.gols[:m.start()] + " " + j.gols[m.end():]).strip()
+            if destino == "anulado":
+                j.nota = "; ".join(x for x in (j.nota, m[0].strip("[] ")) if x)
 
 
 def separar_notas_dos_autores(texto: str) -> tuple[str, str]:
     """O texto dos autores sem as notas da página (RC5-509): (autores, notas). A nota numerada ("[2] Match interrupted ...
-    Felipeia won.", PB 1935) e a frase da página entre colchetes vão para as notas do jogo; o texto de outro jogo colado
-    (BA 2009, CE 2002, MG 1957) sai. Os autores ficam como estão."""
+    Felipeia won.", PB 1935) e a frase da página entre colchetes vão para as notas do jogo. O texto de outro jogo colado
+    (BA 2009, CE 2002, MG 1957, RJ 1953) sai com tudo o que vem depois dele, que é dos jogos de baixo (os autores e as
+    notas deles não ficam neste jogo: RC5-571, RC5-572); o colchete que a página deixou aberto fecha. Os autores ficam
+    como estão. Fora isso, só mexe quando os colchetes estão bem formados (um nível, todos fechados): o colchete aninhado
+    ("[Fulano [og] 30']") ou sem o "]" fica como veio (RC5-570: 79 gols sumiam); e, sem nota a tirar, o texto volta
+    intacto."""
     t = texto.strip()
-    # (a nota com "cancelled" / "annulled" fica onde está: na nota do jogo, a regra dos anulados tiraria o jogo)
+    cortou = False
+    if (i := _corte_outro_jogo(t)) is not None:
+        t, cortou = _fechar_colchete(t[:i].rstrip()), True
+    # o colchete dos autores aberto com a nota dentro ("[Mário de Castro (4), Orlando Vaz;  [This match has been started
+    # ...]."): fecha antes da nota (MG 1928; RC5-577)
+    if t.count("[") == t.count("]") + 1:
+        t2 = re.sub(r"^\[([^\[\]]*?)\s+\[([^\[\]]*)\]\s*\.?\s*$", r"[\1] [\2]", t)
+        if t2 != t:
+            t, cortou = t2, True
+    # (a nota com "cancelled" / "annulled" fica onde está: na nota do jogo, a regra dos anulados tiraria o jogo; D-307)
     if re.search(r"(?i)cancel|annul|anulad", t):
-        return texto, ""
-    if re.match(r"^\[(?:\d+|\*+)\]", t):   # nota numerada ou com asterisco: o texto todo é nota
-        return "", re.sub(r"\s*\[(?:\d+|\*+)\]\s*", " ", t).strip()
-    autores, notas = [], []
+        return (t, "") if cortou else (texto, "")
+    nivel, maior = 0, 0
+    for ch in t:
+        nivel += 1 if ch == "[" else -1 if ch == "]" else 0
+        maior = max(maior, nivel)
+        if nivel < 0:
+            break
+    if nivel != 0 or maior > 1:
+        return (t, "") if cortou else (texto, "")
+    if re.match(r"^\[(?:\*?\d+|\*+)\]", t):   # nota numerada ou com asterisco ("[2]", "[*]", "[*1]"): o texto todo é nota
+        return "", re.sub(r"\s*\[(?:\*?\d+|\*+)\]\s*", " ", t).strip()
+    autores, notas, tirou = [], [], cortou
     for parte in re.findall(r"\[[^\[\]]*\]|[^\[\]]+", t):
         miolo = parte.strip().strip("[]").strip()
         if not miolo:
             continue
-        if re.match(r"^\d+\]?$", miolo):   # o "[3]" de uma nota numerada no meio
-            continue
-        if _OUTRO_JOGO.search(miolo):
+        if re.match(r"^\*?\d+\]?$", miolo):   # o "[3]" (ou "[*1]") de uma nota numerada no meio
+            tirou = True
             continue
         if _FRASE_NOTA.search(miolo):
             notas.append(miolo)
+            tirou = True
             continue
         autores.append(parte.strip())
+    if not tirou:
+        return texto, ""
     return " ".join(autores), "; ".join(notas)
 
 
@@ -1160,6 +1259,8 @@ def casar(nomes_tabela: list[str], nomes_jogos: set[str]) -> dict[str, str]:
         cands = [nj for nj in livres if chave(nj) == k] or \
                 [nj for nj in livres if chave(nj).startswith(k) or k.startswith(chave(nj)) or k.split()[0] == chave(nj).split()[0]] or \
                 [nj for nj in livres if abreviado(k, chave(nj))] or                 [nj for nj in livres if difflib.SequenceMatcher(None, k, chave(nj)).ratio() >= 0.85]
+        if len(cands) > 1:   # duas grafias nos jogos ("Vitória do Mar" e "Vitoria do Mar"): vale a igual, fora a maiúscula
+            cands = [nj for nj in cands if nj.casefold() == nt.casefold()] or cands   # ("Vitória Do Mar", MA 1986; RC5-588)
         if len(cands) == 1:
             saida[nt] = cands[0]; livres.discard(cands[0])
     return saida

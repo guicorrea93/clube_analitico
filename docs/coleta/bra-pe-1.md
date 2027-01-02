@@ -114,7 +114,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 2007 | RSSSF + ogol | 10 | 90 (90) | 266 | 0 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 12 | 132 (102) | 384 | 0 | 2 / 3 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 12 | 132 (132) | 373 | 0 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
-| 2010 | RSSSF + ogol | 12 | 144 (144) | 409 | 284 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF + ogol | 12 | 144 (144) | 409 | 284 | 3 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF + ogol | 12 | 144 (144) | 378 | 0 | 2 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 12 | 138 (138) | 357 | 0 | 1 / 1 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 12 | 138 (138) | 380 | 242 | 2 / 6 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1849,7 +1849,9 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2010
 
-- vencedor da final pelos jogos (Salgueiro) diferente do campeão oficial (Sport); fica o oficial
+- AVISO fase sem ordem (importar.ORDEM): Campeão do Interior - Final
+- AVISO fase sem ordem (importar.ORDEM): Campeão do Interior - Semifinal
+- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Sport
 
 ### 2011
 

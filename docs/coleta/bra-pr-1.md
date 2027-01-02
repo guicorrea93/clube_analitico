@@ -45,7 +45,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1938 | RSSSF | 11 | 43 (0) | 186 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF | 8 | 46 (0) | 210 | 0 | 2 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1940 | RSSSF | 7 | 41 (0) | 172 | 0 | 1 / 2 | Athletico-PR | RSSSF (classificação geral publicada) |
-| 1941 | RSSSF | 9 | 43 (0) | 179 | 0 | 1 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1941 | RSSSF | 9 | 44 (0) | 180 | 0 | 2 / 1 | Coritiba | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1942 | RSSSF | 7 | 65 (0) | 298 | 0 | 0 / 3 | Coritiba | RSSSF (classificação geral publicada) |
 | 1943 | RSSSF | 7 | 43 (0) | 174 | 0 | 4 / 0 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1944 | RSSSF | 6 | 29 (0) | 144 | 0 | 1 / 0 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -85,7 +85,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1978 | RSSSF | 14 | 123 (0) | 253 | 0 | 6 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF | 18 | 348 (0) | 704 | 0 | 2 / 9 | Coritiba | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1980 | Futebol Nacional | 20 | 390 (0) | 836 | 0 | 0 / 0 | Colorado-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF | 13 | 165 (0) | 313 | 1 | 1 / 4 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1981 | RSSSF | 13 | 165 (0) | 313 | 1 | 3 / 2 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 13 | 204 (0) | 408 | 5 | 2 / 5 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 12 | 224 (0) | 378 | 0 | 2 / 9 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 12 | 208 (0) | 403 | 0 | 2 / 2 | Pinheiros-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -96,7 +96,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1989 | RSSSF | 18 | 233 (0) | 486 | 0 | 1 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 22 | 273 (0) | 583 | 0 | 3 / 5 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF | 24 | 369 (0) | 751 | 0 | 3 / 7 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 20 | 233 (0) | 534 | 18 | 6 / 2 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 20 | 233 (0) | 534 | 16 | 6 / 2 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 20 | 281 (0) | 620 | 0 | 7 / 1 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 20 | 213 (0) | 505 | 0 | 0 / 0 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 21 | 297 (0) | 734 | 0 | 1 / 2 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -555,8 +555,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1941
 
 - tabela publicada x jogos — Primeira fase / -: Ferroviário-PR tabela [6, 1, 1, 4, 8, 18] jogos [6, 1, 1, 4, 8, 16] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Coritiba tabela [14, 10, 3, 1, 39, 18] jogos [15, 11, 3, 1, 54, 21] — a tabela conta 14 jogos e as fontes trazem 15
-- tabela publicada x jogos — Primeira fase / -: Athletico-PR tabela [14, 8, 1, 5, 29, 17] jogos [13, 8, 1, 4, 29, 16] — a tabela conta 14 jogos e as fontes trazem 13
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Antoninense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
@@ -2377,13 +2375,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1981
 
-- tabela publicada x jogos — Fase final / -: Grêmio Maringá tabela [6, 2, 4, 0, 8, 3] jogos [12, 4, 4, 4, 12, 10] — a tabela conta 6 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / -: Londrina tabela [6, 2, 3, 1, 7, 5] jogos [12, 6, 4, 2, 16, 10] — a tabela conta 6 jogos e as fontes trazem 12
 - tabela publicada x jogos — Segunda fase / -: Cascavel tabela [11, 3, 4, 4, 1, 15] jogos [11, 3, 4, 4, 14, 15] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Colorado-PR tabela [11, 3, 4, 4, 7, 8] jogos [12, 4, 4, 4, 8, 8] — a tabela conta 11 jogos e as fontes trazem 12
 - tabela publicada x jogos — Segunda fase / -: Toledo FC tabela [11, 3, 4, 4, 7, 12] jogos [12, 3, 4, 5, 7, 13] — a tabela conta 11 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / -: Londrina tabela [6, 4, 1, 1, 9, 5] jogos [12, 6, 4, 2, 16, 10] — a tabela conta 6 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / -: Grêmio Maringá tabela [6, 2, 0, 4, 4, 7] jogos [12, 4, 4, 4, 12, 10] — a tabela conta 6 jogos e as fontes trazem 12
 - tabela publicada x jogos — Final / -: Londrina tabela [38, 20, 9, 9, 30, 49] jogos [38, 20, 9, 9, 53, 30] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Final / -: Matsubara tabela [28, 9, 7, 12, 24, 28] jogos [28, 9, 8, 11, 24, 28] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Final / -: Colorado-PR tabela [23, 7, 9, 7, 18, 17] jogos [24, 8, 9, 7, 19, 17] — a tabela conta 23 jogos e as fontes trazem 24

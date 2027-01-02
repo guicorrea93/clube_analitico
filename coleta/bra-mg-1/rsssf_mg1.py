@@ -194,6 +194,17 @@ def trofeu(temporada: str) -> list:
 # jogos anulados ou cancelados que a página traz ("[annulled]", "[cancelled]": refeitos depois, ou de clube que desistiu):
 # ficam fora; temporada -> jogos tirados (o importador registra no relatório e tira os mesmos do ogol)
 ANULADO = re.compile(r"\bannul|\bcancel", re.I)
+# 1957: "[Márcio; Aires (20, Jair, Venâncio]" (o "(2)," digitado "(20,"): os autores do jogo de baixo entravam no Sete de
+# Setembro 1-4 Cruzeiro (RC5-509)
+rsssf.CORRECOES.setdefault("mg1957.htm", []).insert(0, (r"Aires \(20, Jair", "Aires (2), Jair", "\"(2),\" digitado \"(20,\""))
+# D-307 (02/01/2027): a nota com "cancelled" / "annulled" que ficou no texto dos autores, caso a caso (rsssf.notas_d307):
+# "anulado" (anulado de fato: sai da conta, D-59) ou "fora" (a palavra é de outra linha da página: o jogo fica e conta)
+NOTAS_D307: dict[str, list[tuple[str, str]]] = {
+    "1920": [(r"\[Match cancelled by LMDT and rescheduled to Feb 20\]", "anulado")],   # jogado de novo em 20/02
+    "1933": [(r"\[Match annuled by Court of Sports[^\]]*\]?", "anulado")],   # sem novo jogo
+    "1955": [(r"\[Match interrupted after 21 players.*$", "anulado")],   # jogado de novo
+    "1958": [(r"\[match played originally in March 1st.*$", "fora")],   # o jogo refeito: fica e conta
+}
 ANULADOS: dict[str, list] = {}
 
 
@@ -282,6 +293,7 @@ def ler(temporada: str):
     import edicoes
     if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
         rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
+    rsssf.notas_d307(jogos, NOTAS_D307.get(temporada, []))   # D-307, antes da regra dos anulados
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase)]
     tabelas = [tb for tb in tabelas if not A_PARTE.match(tb.fase)]
