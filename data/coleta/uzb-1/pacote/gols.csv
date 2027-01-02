@@ -2147,9 +2147,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1996-0240,Navbahor Namangan,Zafar Musaboyev,37,,normal,RSSSF
 1999-0002,Nasaf,A. Berdyev,81,,normal,RSSSF
 1999-0002,Khorazm,Baranov,70,,normal,RSSSF
-1999-0002,Khorazm,Chichelnitsky,81,,normal,RSSSF
+1999-0002,Khorazm,Chichel'nitsky,81,,normal,RSSSF
 1999-0003,Zarafshon Navoiy,Shishelov,7,,normal,RSSSF
-1999-0003,Bukhara,G. Sharipov,35,,normal,RSSSF
+1999-0003,Bukhara,G.Sharipov,35,,normal,RSSSF
 1999-0004,Andijon,Zah. Akbarov,80,,normal,RSSSF
 1999-0004,Sogdiana Jizzakh,Jdanov,3,,normal,RSSSF
 1999-0004,Sogdiana Jizzakh,Klikunov,17,,normal,RSSSF
@@ -2259,7 +2259,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0036,Surkhon Termez,Berdymuradov,69,,normal,RSSSF
 1999-0036,Zarafshon Navoiy,Shishelov,75,,normal,RSSSF
 1999-0037,Traktor Tashkent,Kadyrov,49,,normal,RSSSF
-1999-0037,Traktor Tashkent,Shulga,63,,normal,RSSSF
+1999-0037,Traktor Tashkent,Shul'ga,63,,normal,RSSSF
 1999-0037,Bukhara,Fayziev,9,,normal,RSSSF
 1999-0037,Bukhara,Sharipov,30,,normal,RSSSF
 1999-0037,Bukhara,Bakaev,71,,normal,RSSSF
@@ -3374,7 +3374,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0267,Andijon,Kilichev,28,,normal,RSSSF
 2000-0267,Andijon,Khasenov,87,,normal,RSSSF
 2000-0268,Dinamo Samarqand,Mukhamadiyev,23,,normal,RSSSF
-2000-0270,Bukhara,Kel'dyyev,7,,normal,RSSSF
+2000-0270,Bukhara,Keldyyev,7,,normal,RSSSF
 2000-0271,Navbahor Namangan,Mirkholdirshayev,64,,normal,RSSSF
 2000-0271,Navbahor Namangan,Mirkholdirshayev,82,,normal,RSSSF
 2000-0272,Kokand,Abduvaliyev,30,,normal,RSSSF
@@ -4058,7 +4058,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0206,Qizilqum,Iskanderov,75,,normal,RSSSF
 2002-0206,Qizilqum,Iskanderov,85,,normal,RSSSF
 2002-0206,Neftchi Fergana,Kovalenko,26,,normal,RSSSF
-2002-0207,Pakhtakor,G.Ochkuliyev,21,,normal,RSSSF
+2002-0207,Pakhtakor,Gochkuliyev,21,,normal,RSSSF
 2002-0207,Pakhtakor,Soliyev,38,,normal,RSSSF
 2002-0208,Qizilqum,Idiatulin,76,,normal,RSSSF
 2002-0208,Pakhtakor,Utabayev,57,,normal,RSSSF
@@ -5339,7 +5339,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0022,Navbahor Namangan,Dilmurod Nazarov,6,,normal,RSSSF
 2006-0022,Navbahor Namangan,Dilmurod Nazarov,40,,normal,RSSSF
 2006-0022,Navbahor Namangan,Dilshod Jabborov,7,,normal,RSSSF
-2006-0022,Navbahor Namangan,Arif Mirzoýew,36,,normal,RSSSF
+2006-0022,Navbahor Namangan,Arif Mirzoyew,36,,normal,RSSSF
 2006-0022,Navbahor Namangan,Döwletmyrat Ataýew,90,,normal,RSSSF
 2006-0023,Pakhtakor,Aleksandr Kletskov,2,,normal,RSSSF
 2006-0023,Pakhtakor,Zayniddin Tojiyev,47,,normal,RSSSF
@@ -5516,7 +5516,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0089,Neftchi Fergana,Ilya Kovalenko,47,,normal,RSSSF
 2006-0090,Andijon,Bahrom Haydarov,90,3,normal,RSSSF
 2006-0090,Bukhara,Alisher Holiqov,56,,normal,RSSSF
-2006-0091,Nasaf,Witaliy Alekperow,4,,normal,RSSSF
+2006-0091,Nasaf,Witaliý Alekperow,4,,normal,RSSSF
 2006-0092,Pakhtakor,Timur Kapadze,4,,normal,RSSSF
 2006-0093,To'palang Sariosiyo,Alisher Bozorov,43,,normal,RSSSF
 2006-0094,Mash'al Mubarek,Dilyaver Vaniyev,30,,normal,RSSSF
@@ -5650,8 +5650,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0136,To'palang Sariosiyo,Baxriddin Vahobov,37,,normal,RSSSF
 2006-0137,Pakhtakor,Server Jeparov,52,,normal,RSSSF
 2006-0137,Pakhtakor,Server Jeparov,58,,normal,RSSSF
-2006-0138,Nasaf,Witaliy Alekperow,2,,normal,RSSSF
-2006-0138,Nasaf,Witaliy Alekperow,15,,normal,RSSSF
+2006-0138,Nasaf,Witaliý Alekperow,2,,normal,RSSSF
+2006-0138,Nasaf,Witaliý Alekperow,15,,normal,RSSSF
 2006-0138,Nasaf,Dilshod Mavlonov,24,,normal,RSSSF
 2006-0138,Nasaf,Dilshod Mavlonov,30,,normal,RSSSF
 2006-0138,Nasaf,Vali Keldiyev,39,,normal,RSSSF
@@ -5726,7 +5726,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0158,Shurtan Guzar,Muhammad Inog'omov,42,,normal,RSSSF
 2006-0158,Shurtan Guzar,Muhammad Inog'omov,53,,normal,RSSSF
 2006-0158,Nasaf,Zafar Xolmurodov,10,,normal,RSSSF
-2006-0158,Nasaf,Witaliy Alekperow,31,,normal,RSSSF
+2006-0158,Nasaf,Witaliý Alekperow,31,,normal,RSSSF
 2006-0158,Nasaf,Xurshid Uzoqboyev,83,,normal,RSSSF
 2006-0159,Neftchi Fergana,Anvar Berdiyev,13,,normal,RSSSF
 2006-0160,Pakhtakor,Zayniddin Tojiyev,21,,normal,RSSSF
@@ -5784,7 +5784,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0177,Shurtan Guzar,Ihor Taran,87,,normal,RSSSF
 2006-0178,Nasaf,Zafar Xolmurodov,12,,normal,RSSSF
 2006-0178,Nasaf,Zafar Xolmurodov,67,,normal,RSSSF
-2006-0178,Nasaf,Witaliy Alekperow,38,,normal,RSSSF
+2006-0178,Nasaf,Witaliý Alekperow,38,,normal,RSSSF
 2006-0178,Nasaf,Ro'ziqul Berdiyev,64,,normal,RSSSF
 2006-0178,Sogdiana Jizzakh,Dayancglyc Orazow,74,,normal,RSSSF
 2006-0178,Sogdiana Jizzakh,Sunnatulla Yoqubov,82,,penalti,RSSSF
@@ -5855,7 +5855,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0197,Shurtan Guzar,Ihor Taran,74,,normal,RSSSF
 2006-0197,Shurtan Guzar,Ihor Taran,80,,normal,RSSSF
 2006-0198,Nasaf,Zafar Xolmurodov,45,,normal,RSSSF
-2006-0198,Nasaf,Witaliy Alekperow,51,,penalti,RSSSF
+2006-0198,Nasaf,Witaliý Alekperow,51,,penalti,RSSSF
 2006-0198,Nasaf,Vali Keldiyev,85,,normal,RSSSF
 2006-0198,To'palang Sariosiyo,Baxriddin Vahobov,78,,normal,RSSSF
 2006-0198,To'palang Sariosiyo,Umid Abdurahmonov,83,,normal,RSSSF
@@ -13691,7 +13691,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0167,Nasaf,Andrija Kaludjerovic,38,,normal,transfermarkt
 2021-0167,Nasaf,Bahrom Abdurahimov,51,,normal,transfermarkt
 2021-0167,Surkhon Termez,Nuriddin Xasanov,58,,normal,transfermarkt
-2021-0167,Surkhon Termez,Abdulaziz Yusupov,64,,normal,transfermarkt
+2021-0167,Surkhon Termez,Abdul Aziz Yusupov,64,,normal,transfermarkt
 2021-0168,Nasaf,Husayn Norchaev,10,,normal,site da liga (pfl.uz)
 2021-0168,Nasaf,Bahrom Abdurahimov,56,,normal,site da liga (pfl.uz)
 2021-0168,Nasaf,Alibek Davronov,67,,normal,site da liga (pfl.uz)
@@ -13754,7 +13754,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0012,Qizilqum,Temurxo'ja Abduxoliqov,47,,normal,RSSSF
 2022-0012,Qizilqum,Aleksandar Stanisavljević,75,,normal,RSSSF
 2022-0012,Bunyodkor,Dilshod Jo'rayev,90,2,penalti,RSSSF
-2022-0013,Lokomotiv Tashkent,G'ulom-Haydar G'ulomov,42,,normal,RSSSF
+2022-0013,Lokomotiv Tashkent,Gulom Haydar Gulomov,42,,normal,RSSSF
 2022-0013,Lokomotiv Tashkent,Sanjar Qodirqulov,70,,normal,RSSSF
 2022-0013,OKMK,Xurshid G'iyosov,41,,normal,RSSSF
 2022-0014,Sogdiana Jizzakh,Shohruz Norxonov,66,,normal,RSSSF
@@ -13782,7 +13782,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0026,Nasaf,Suxrob Nurulloyev,59,,normal,RSSSF
 2022-0027,Sogdiana Jizzakh,Shohruz Norxonov,90,3,penalti,RSSSF
 2022-0027,Olympic Tashkent,Otabek Jo'raqo'ziyev,78,,normal,RSSSF
-2022-0028,Neftchi Fergana,Aleksandar Ješić,51,,normal,RSSSF
+2022-0028,Neftchi Fergana,Aleksandar Jesic,51,,normal,RSSSF
 2022-0028,Bunyodkor,Francis Narh,56,,normal,RSSSF
 2022-0028,Bunyodkor,Umarali Rahmonaliyev,63,,normal,RSSSF
 2022-0028,Bunyodkor,Usmonali Ismonaliyev,70,,normal,RSSSF
@@ -13798,7 +13798,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0032,OKMK,San'at Shixov,49,,contra,RSSSF
 2022-0032,OKMK,Siavash Haghnazari,90,2,normal,RSSSF
 2022-0033,Bunyodkor,Ibrahim Tomiwa,40,,normal,RSSSF
-2022-0033,Olympic Tashkent,Abdurauf Bo'riyev,9,,normal,RSSSF
+2022-0033,Olympic Tashkent,Abdurauf Boriyev,9,,normal,RSSSF
 2022-0033,Olympic Tashkent,Ruslanbek Jiyanov,29,,normal,RSSSF
 2022-0033,Olympic Tashkent,Alisher Odilov,37,,normal,RSSSF
 2022-0033,Olympic Tashkent,Davron Anvarov,73,,normal,RSSSF
@@ -13902,7 +13902,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0073,Kokand 1912,Ivan Josović,90,,penalti,RSSSF
 2022-0075,Neftchi Fergana,Sirojiddin Qo'ziyev,26,,penalti,RSSSF
 2022-0075,Nasaf,Akmal Mozgovoy,32,,normal,RSSSF
-2022-0076,Olympic Tashkent,Muhammadali G'iyosov,50,,normal,RSSSF
+2022-0076,Olympic Tashkent,Muhammadali G‘iyosov,50,,normal,RSSSF
 2022-0077,Pakhtakor,Sardor Rashidov,69,,normal,RSSSF
 2022-0077,Pakhtakor,Dragan Ćeran,90,2,penalti,RSSSF
 2022-0078,OKMK,Siavash Haghnazari,66,,normal,RSSSF
@@ -13964,7 +13964,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0098,Nasaf,Alen Mašović,30,,normal,RSSSF
 2022-0098,Nasaf,Husayin Norchayev,45,,penalti,RSSSF
 2022-0098,Nasaf,Dilshod Saitov,52,,normal,RSSSF
-2022-0098,Nasaf,G'olib G'aybullayev,79,,normal,RSSSF
+2022-0098,Nasaf,Golib Gaybullayev,79,,normal,RSSSF
 2022-0099,OKMK,Siavash Haghnazari,3,,normal,RSSSF
 2022-0099,OKMK,Anzur Ismoilov,13,,normal,RSSSF
 2022-0099,OKMK,Mirjahon Mirahmadov,47,,normal,RSSSF
@@ -14113,7 +14113,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0164,Pakhtakor,Dostonbek Hamdamov,5,,normal,RSSSF
 2022-0164,Pakhtakor,Hojiakbar Alijonov,48,,normal,RSSSF
 2022-0165,Olympic Tashkent,Bektemir Abdumannonov,46,,contra,RSSSF
-2022-0165,Olympic Tashkent,Muhammadali G'iyosov,83,,normal,RSSSF
+2022-0165,Olympic Tashkent,Muhammadali G‘iyosov,83,,normal,RSSSF
 2022-0165,Metallurg Bekabad,Bektemir Abdumannonov,89,,normal,RSSSF
 2022-0166,Bunyodkor,Usmonali Ismonaliyev,12,,normal,RSSSF
 2022-0166,Bunyodkor,Farrux Ikromov,70,,normal,RSSSF
@@ -14211,15 +14211,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0017,Pakhtakor,Dragan Ćeran,68,,normal,RSSSF
 2023-0017,Navbahor Namangan,Temurxo'ja Abduxoliqov,22,,penalti,RSSSF
 2023-0018,Neftchi Fergana,Nurillo To'xtasinov,5,,normal,RSSSF
-2023-0018,Neftchi Fergana,Ulug'bek Hoshimov,39,,normal,RSSSF
+2023-0018,Neftchi Fergana,Ulugbek Hoshimov,39,,normal,RSSSF
 2023-0019,Bunyodkor,Doniyor Abdumannopov,22,,normal,RSSSF
 2023-0019,Bunyodkor,Igor Ivanović,37,,penalti,RSSSF
 2023-0019,Bunyodkor,Usmonali Ismonaliyev,65,,normal,RSSSF
-2023-0020,Metallurg Bekabad,Shahzodbek G'ofurbekov,58,,normal,RSSSF
+2023-0020,Metallurg Bekabad,Shahzodbek Gofurbekov,58,,normal,RSSSF
 2023-0021,Turon Yaypan,Shohnazar Norbekov,39,,normal,RSSSF
 2023-0021,Surkhon Termez,Tamerlan Cämaläddinov,89,,penalti,RSSSF
 2023-0022,Surkhon Termez,Sylvanus Nimely,50,,normal,RSSSF
-2023-0022,Surkhon Termez,Humoyun Sherbo'tayev,90,,normal,RSSSF
+2023-0022,Surkhon Termez,Humoyun Sherbotayev,90,,normal,RSSSF
 2023-0023,Neftchi Fergana,Olexiy Larin,31,,normal,RSSSF
 2023-0023,Neftchi Fergana,Nurillo To'xtasinov,66,,normal,RSSSF
 2023-0023,OKMK,Martin Boakye,15,,normal,RSSSF
@@ -14244,7 +14244,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0032,Neftchi Fergana,Diyorjon Turopov,9,,normal,RSSSF
 2023-0032,Neftchi Fergana,Nurillo To'xtasinov,20,,normal,RSSSF
 2023-0033,OKMK,Shahboz Jo'rabekov,64,,contra,RSSSF
-2023-0033,OKMK,Rubén Sánchez,75,,normal,RSSSF
+2023-0033,OKMK,Ruben Sanchez,75,,normal,RSSSF
 2023-0033,Navbahor Namangan,Jamshid Iskanderov,57,,penalti,RSSSF
 2023-0034,Nasaf,Mateus Cruz,29,,normal,RSSSF
 2023-0034,Nasaf,Artiom Potapov,67,,contra,RSSSF
@@ -14262,14 +14262,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0039,Olympic Tashkent,Temur Mamasidiqov,13,,normal,RSSSF
 2023-0040,Metallurg Bekabad,Ibrohim Ibrohimov,55,,normal,RSSSF
 2023-0040,Metallurg Bekabad,Shahzodjon Ne'matjonov,63,,normal,RSSSF
-2023-0041,Neftchi Fergana,Ulug'bek Hoshimov,50,,normal,RSSSF
+2023-0041,Neftchi Fergana,Ulugbek Hoshimov,50,,normal,RSSSF
 2023-0041,Turon Yaypan,Ngu Abega Enyang,90,,normal,RSSSF
 2023-0042,Bunyodkor,Aliaxiej Nasko,90,7,normal,RSSSF
-2023-0042,Nasaf,G'olib G'aybullayev,40,,normal,RSSSF
+2023-0042,Nasaf,Golib Gaybullayev,40,,normal,RSSSF
 2023-0043,Surkhon Termez,Asilbek Jumayev,52,,normal,RSSSF
 2023-0044,Bukhara,Aleksandar Stanisavljević,52,,normal,RSSSF
 2023-0044,Bukhara,Aleksandar Stanisavljević,90,3,normal,RSSSF
-2023-0044,Neftchi Fergana,Ulug'bek Hoshimov,32,,normal,RSSSF
+2023-0044,Neftchi Fergana,Ulugbek Hoshimov,32,,normal,RSSSF
 2023-0044,Neftchi Fergana,Izzatilla Abdullayev,82,,normal,RSSSF
 2023-0045,Sogdiana Jizzakh,Dženan Zajmović,73,,normal,RSSSF
 2023-0046,OKMK,Xurshid G'iyosov,49,,normal,RSSSF
@@ -14299,7 +14299,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0056,OKMK,Sanjar Tursunov,23,,penalti,RSSSF
 2023-0056,OKMK,Shohrux Gadoyev,51,,normal,RSSSF
 2023-0056,OKMK,Xurshid G'iyosov,81,,penalti,RSSSF
-2023-0056,OKMK,Rubén Sánchez,90,3,normal,RSSSF
+2023-0056,OKMK,Ruben Sanchez,90,3,normal,RSSSF
 2023-0057,Olympic Tashkent,Alisher Odilov,48,,normal,RSSSF
 2023-0058,Pakhtakor,Azizbek Turg'unboyev,46,,normal,RSSSF
 2023-0059,Sogdiana Jizzakh,Dženan Zajmović,57,,normal,RSSSF
@@ -14380,7 +14380,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0094,Surkhon Termez,Sylvanus Nimely,19,,normal,RSSSF
 2023-0094,Surkhon Termez,Asadbek Karimov,48,,normal,RSSSF
 2023-0094,Surkhon Termez,Asadbek Karimov,82,,normal,RSSSF
-2023-0095,Neftchi Fergana,Abbos G'ulomov,72,,normal,RSSSF
+2023-0095,Neftchi Fergana,Abbos Gulomov,72,,normal,RSSSF
 2023-0096,Sogdiana Jizzakh,Javohir Qahramonov,12,,normal,RSSSF
 2023-0096,Sogdiana Jizzakh,Dženan Zajmović,44,,normal,RSSSF
 2023-0097,Qizilqum,Islom Kenjaboyev,10,,penalti,RSSSF
@@ -14404,7 +14404,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0105,Pakhtakor,Muhammadqodir Hamraliyev,44,,normal,RSSSF
 2023-0106,Nasaf,Alibek Davronov,74,,normal,RSSSF
 2023-0108,OKMK,Xurshid G'iyosov,15,,penalti,RSSSF
-2023-0108,OKMK,Rubén Sánchez,57,,normal,RSSSF
+2023-0108,OKMK,Ruben Sanchez,57,,normal,RSSSF
 2023-0108,Olympic Tashkent,Saidazamat Mirsaidov,7,,normal,RSSSF
 2023-0109,Bunyodkor,Jasurbek Hakimov,21,,normal,RSSSF
 2023-0109,Bunyodkor,Aliaxiej Nasko,67,,normal,RSSSF
@@ -14442,7 +14442,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0125,Metallurg Bekabad,Zabihillo O'rinboyev,16,,penalti,RSSSF
 2023-0125,Metallurg Bekabad,Zabihillo O'rinboyev,55,,normal,RSSSF
 2023-0125,Metallurg Bekabad,Kerim Palić,58,,normal,RSSSF
-2023-0125,Sogdiana Jizzakh,Tarik Isić,79,,normal,RSSSF
+2023-0125,Sogdiana Jizzakh,Tarik Isic,79,,normal,RSSSF
 2023-0127,Surkhon Termez,Sylvanus Nimely,62,,normal,RSSSF
 2023-0127,Qizilqum,Akaki Shulaia,43,,normal,RSSSF
 2023-0127,Qizilqum,Islom Kenjaboyev,72,,normal,RSSSF
@@ -14471,7 +14471,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0135,Pakhtakor,Azizbek Turg'unboyev,63,,normal,RSSSF
 2023-0135,OKMK,Mirjahon Mirahmadov,22,,normal,RSSSF
 2023-0135,OKMK,Dilshod Ahmadaliyev,39,,normal,RSSSF
-2023-0136,Navbahor Namangan,Filip Ivanović,23,,normal,RSSSF
+2023-0136,Navbahor Namangan,Filip Ivanovic,23,,normal,RSSSF
 2023-0136,Navbahor Namangan,Jasurbek Yaxshiboyev,48,,normal,RSSSF
 2023-0136,Navbahor Namangan,Oston O'runov,51,,penalti,RSSSF
 2023-0136,Navbahor Namangan,Oston O'runov,66,,penalti,RSSSF
@@ -14479,16 +14479,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0137,Surkhon Termez,Bobur Asqarov,85,,normal,RSSSF
 2023-0138,Qizilqum,Ifeanyi Ifeanyi,19,,normal,RSSSF
 2023-0138,Qizilqum,Ifeanyi Ifeanyi,42,,normal,RSSSF
-2023-0138,Qizilqum,Muhammadali G'iyosov,57,,normal,RSSSF
+2023-0138,Qizilqum,Muhammadali G‘iyosov,57,,normal,RSSSF
 2023-0138,Qizilqum,Islom Kenjaboyev,85,,normal,RSSSF
-2023-0138,Sogdiana Jizzakh,Tarik Isić,34,,normal,RSSSF
+2023-0138,Sogdiana Jizzakh,Tarik Isic,34,,normal,RSSSF
 2023-0138,Sogdiana Jizzakh,Javohir Qahramonov,51,,normal,RSSSF
 2023-0139,Turon Yaypan,Humoyun Murtozayev,36,,normal,RSSSF
 2023-0139,Metallurg Bekabad,Shahzodbek Ubaydullayev,53,,normal,RSSSF
 2023-0140,Bunyodkor,Avazbek O'lmasaliyev,58,,normal,RSSSF
 2023-0140,Bunyodkor,Umid Sultonov,82,,normal,RSSSF
 2023-0140,Qizilqum,Islom Kenjaboyev,50,,normal,RSSSF
-2023-0140,Qizilqum,Muhammadali G'iyosov,75,,normal,RSSSF
+2023-0140,Qizilqum,Muhammadali G‘iyosov,75,,normal,RSSSF
 2023-0141,OKMK,Marko Kolakovic,38,,contra,RSSSF
 2023-0141,OKMK,Martin Boakye,47,,normal,RSSSF
 2023-0141,OKMK,Stanislav Andreyev,90,1,contra,RSSSF
@@ -14501,7 +14501,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0144,Navbahor Namangan,Asad Sobirjonov,88,,normal,RSSSF
 2023-0144,Navbahor Namangan,Temurxo'ja Abduxoliqov,90,3,normal,RSSSF
 2023-0145,Qizilqum,Islom Kenjaboyev,28,,normal,RSSSF
-2023-0145,OKMK,Rubén Sánchez,50,,penalti,RSSSF
+2023-0145,OKMK,Ruben Sanchez,50,,penalti,RSSSF
 2023-0145,OKMK,Muhammadanas Hasanov,68,,normal,RSSSF
 2023-0147,Pakhtakor,Dilshod Saitov,15,,normal,RSSSF
 2023-0147,Pakhtakor,Hojimat Erkinov,71,,normal,RSSSF
@@ -14529,14 +14529,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0159,OKMK,Murod Ermatov,47,,normal,RSSSF
 2023-0159,Turon Yaypan,Rustamxon Azimov,6,,normal,RSSSF
 2023-0160,Qizilqum,Akaki Shulaia,12,,penalti,RSSSF
-2023-0160,Qizilqum,Muhammadali G'iyosov,33,,normal,RSSSF
-2023-0160,Qizilqum,Muhammadali G'iyosov,70,,normal,RSSSF
+2023-0160,Qizilqum,Muhammadali G‘iyosov,33,,normal,RSSSF
+2023-0160,Qizilqum,Muhammadali G‘iyosov,70,,normal,RSSSF
 2023-0161,Pakhtakor,Hojimat Erkinov,79,,normal,RSSSF
 2023-0161,Nasaf,Sherzod Nasrullayev,27,,normal,RSSSF
 2023-0162,Olympic Tashkent,Alisher Odilov,78,,normal,RSSSF
 2023-0163,Surkhon Termez,Tamerlan Cämaläddinov,55,,normal,RSSSF
 2023-0164,Sogdiana Jizzakh,Ljupčo Doriev,67,,normal,RSSSF
-2023-0165,Neftchi Fergana,Abbos G'ulomov,29,,normal,RSSSF
+2023-0165,Neftchi Fergana,Abbos Gulomov,29,,normal,RSSSF
 2023-0165,Neftchi Fergana,Sharof Muhitdinov,56,,penalti,RSSSF
 2023-0165,Neftchi Fergana,Izzatilla Abdullayev,90,1,normal,RSSSF
 2023-0166,Olympic Tashkent,Jasurbek Jaloliddinov,90,13,penalti,RSSSF
@@ -14593,7 +14593,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0007,Pakhtakor,Dragan Ćeran,3,,normal,RSSSF
 2024-0007,Pakhtakor,Dragan Ćeran,70,,normal,RSSSF
 2024-0007,Pakhtakor,Dostonbek Hamdamov,52,,normal,RSSSF
-2024-0010,Lokomotiv Tashkent,Damjan Krajišnik,42,,penalti,RSSSF
+2024-0010,Lokomotiv Tashkent,Damjan Krajisnik,42,,penalti,RSSSF
 2024-0011,Navbahor Namangan,Toma Tabatadze,11,,normal,RSSSF
 2024-0011,OKMK,Sardor Rahmonov,19,,normal,RSSSF
 2024-0012,Andijon,Luka Zgurskij,7,,normal,RSSSF
@@ -14602,20 +14602,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0012,Andijon,Muhammadkarim Toirov,85,,normal,RSSSF
 2024-0012,Andijon,Armin Bošnjak,89,,normal,RSSSF
 2024-0012,Bunyodkor,Samir Zeljković,32,,normal,RSSSF
-2024-0013,Neftchi Fergana,Abbos G'ulomov,51,,normal,RSSSF
+2024-0013,Neftchi Fergana,Abbos Gulomov,51,,normal,RSSSF
 2024-0014,Qizilqum,Giorgi Kukhianidze,23,,normal,RSSSF
 2024-0014,Qizilqum,Akaki Shulaia,44,,penalti,RSSSF
 2024-0014,Surkhon Termez,Jahongirbek Abdusalomov,70,,penalti,RSSSF
 2024-0015,Lokomotiv Tashkent,Sardor Abdunabiyev,21,,normal,RSSSF
-2024-0015,Lokomotiv Tashkent,Damjan Krajišnik,38,,penalti,RSSSF
-2024-0015,Lokomotiv Tashkent,Ivan Bulatović,47,,normal,RSSSF
+2024-0015,Lokomotiv Tashkent,Damjan Krajisnik,38,,penalti,RSSSF
+2024-0015,Lokomotiv Tashkent,Ivan Bulatovic,47,,normal,RSSSF
 2024-0016,Neftchi Fergana,Cătălin Carp,89,,normal,RSSSF
 2024-0017,Sogdiana Jizzakh,Shohruxbek Abdurahmonov,3,,normal,RSSSF
 2024-0017,Sogdiana Jizzakh,Oleg Zoteyev,44,,normal,RSSSF
 2024-0017,Olympic Tashkent,Aleksandr Zevadinov,50,,normal,RSSSF
 2024-0017,Olympic Tashkent,Alisher Odilov,53,,penalti,RSSSF
-2024-0018,Surkhon Termez,Muhammad-Ali Abdurahmonov,83,,normal,RSSSF
-2024-0018,Surkhon Termez,Humoyun Sherbo'tayev,90,4,normal,RSSSF
+2024-0018,Surkhon Termez,Muhammadali Abdurahmonov,83,,normal,RSSSF
+2024-0018,Surkhon Termez,Humoyun Sherbotayev,90,4,normal,RSSSF
 2024-0018,Andijon,Sherzod Esanov,36,,penalti,RSSSF
 2024-0018,Andijon,Farhod Sohibjonov,50,,normal,RSSSF
 2024-0018,Andijon,Azizbek Pirmuhamedov,73,,contra,RSSSF
@@ -14658,8 +14658,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0034,Navbahor Namangan,Odiljon Hamrobekov,50,,normal,RSSSF
 2024-0034,Navbahor Namangan,Jovan Đokić,62,,normal,RSSSF
 2024-0034,Navbahor Namangan,Siavash Haghnazari,90,4,normal,RSSSF
-2024-0035,Surkhon Termez,Muhammad-Ali Abdurahmonov,3,,normal,RSSSF
-2024-0035,Surkhon Termez,Muhammad-Ali Abdurahmonov,31,,normal,RSSSF
+2024-0035,Surkhon Termez,Muhammadali Abdurahmonov,3,,normal,RSSSF
+2024-0035,Surkhon Termez,Muhammadali Abdurahmonov,31,,normal,RSSSF
 2024-0036,Qizilqum,Shahboz Jo'rabekov,90,3,normal,RSSSF
 2024-0036,Neftchi Fergana,Shohruz Norxonov,23,,normal,RSSSF
 2024-0037,Pakhtakor,Behruzbek Asqarov,8,,normal,RSSSF
@@ -14686,11 +14686,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0042,Neftchi Fergana,Jasurbek Jaloliddinov,90,4,penalti,RSSSF
 2024-0042,Andijon,Bektemir Abdumannonov,16,,normal,RSSSF
 2024-0042,Andijon,Farhod Sohibjonov,53,,normal,RSSSF
-2024-0044,Surkhon Termez,Ulug'bek Hoshimov,49,,normal,RSSSF
+2024-0044,Surkhon Termez,Ulugbek Hoshimov,49,,normal,RSSSF
 2024-0044,Dinamo Samarqand,Anvar Hojimirzayev,90,11,penalti,RSSSF
 2024-0045,OKMK,Mirjamol Qosimov,84,,normal,RSSSF
 2024-0045,OKMK,Xurshid G'iyosov,88,,normal,RSSSF
-2024-0046,Qizilqum,Fayzullobek Jumanqo'ziyev,13,,normal,RSSSF
+2024-0046,Qizilqum,Fayzullobek Jumanqo‘ziyev,13,,normal,RSSSF
 2024-0046,Qizilqum,Giorgi Kuxianidze,83,,penalti,RSSSF
 2024-0046,Olympic Tashkent,Ahmadullo Muqimjonov,53,,normal,RSSSF
 2024-0046,Olympic Tashkent,Otabek Jo'raqo'ziyev,56,,normal,RSSSF
@@ -14698,7 +14698,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0046,Olympic Tashkent,Muhsin Bozorov,88,,normal,RSSSF
 2024-0047,Andijon,Vladimir Bubanja,75,,normal,RSSSF
 2024-0047,Metallurg Bekabad,Daler Sharipov,68,,normal,RSSSF
-2024-0048,Navbahor Namangan,Filip Ivanović,90,4,normal,RSSSF
+2024-0048,Navbahor Namangan,Filip Ivanovic,90,4,normal,RSSSF
 2024-0049,OKMK,Sardor Qulmatov,10,,contra,RSSSF
 2024-0049,OKMK,Xurshid G'iyosov,15,,normal,RSSSF
 2024-0049,OKMK,Ali Abdurahmonov,75,,normal,RSSSF
@@ -14706,7 +14706,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0049,OKMK,Irakli Ruxadze,90,10,normal,RSSSF
 2024-0049,Sogdiana Jizzakh,Ljupčo Doriev,21,,normal,RSSSF
 2024-0049,Sogdiana Jizzakh,Ljupčo Doriev,72,,penalti,RSSSF
-2024-0049,Sogdiana Jizzakh,Zoran Petrović,41,,normal,RSSSF
+2024-0049,Sogdiana Jizzakh,Zoran Petrovic,41,,normal,RSSSF
 2024-0050,Dinamo Samarqand,Joel Kojo,85,,normal,RSSSF
 2024-0050,Pakhtakor,Dragan Ćeran,16,,penalti,RSSSF
 2024-0051,Nasaf,Zoran Marušić,21,,normal,RSSSF
@@ -14752,7 +14752,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0070,Andijon,Rustam Turdimurodov,78,,normal,RSSSF
 2024-0070,Andijon,Levan Arveladze,90,8,normal,RSSSF
 2024-0072,Sogdiana Jizzakh,Ljupčo Doriev,18,,normal,RSSSF
-2024-0073,Dinamo Samarqand,Ulug'bek Abdullayev,15,,normal,RSSSF
+2024-0073,Dinamo Samarqand,Ulugbek Abdullayev,15,,normal,RSSSF
 2024-0073,Dinamo Samarqand,Anvar Hojimirzayev,37,,normal,RSSSF
 2024-0074,OKMK,Xurshid G'iyosov,82,,penalti,RSSSF
 2024-0075,Surkhon Termez,Jahongir Abdusalomov,86,,penalti,RSSSF
@@ -14780,7 +14780,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0085,Neftchi Fergana,Husayn Norchayev,49,,normal,RSSSF
 2024-0085,Lokomotiv Tashkent,Sardor Abdunabiyev,74,,normal,RSSSF
 2024-0086,Pakhtakor,Dragan Ćeran,8,,normal,RSSSF
-2024-0087,Sogdiana Jizzakh,Vladimir Jovović,8,,normal,RSSSF
+2024-0087,Sogdiana Jizzakh,Vladimir Jovovic,8,,normal,RSSSF
 2024-0087,Sogdiana Jizzakh,Shohruxbek Abdurahmonov,18,,normal,RSSSF
 2024-0087,Sogdiana Jizzakh,Xondamir Mustafoqulov,65,,normal,RSSSF
 2024-0087,Sogdiana Jizzakh,Samandar Sindorov,90,5,normal,RSSSF
@@ -14794,7 +14794,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0089,Olympic Tashkent,Otabek Jo'raqo'ziyev,10,,normal,RSSSF
 2024-0090,Nasaf,Bobur Abduxoliqov,9,,normal,RSSSF
 2024-0090,Nasaf,Sherzod Nasrullayev,34,,normal,RSSSF
-2024-0090,Nasaf,Abduvohid Ne'matov,65,,penalti,RSSSF
+2024-0090,Nasaf,Abduvohid Nematov,65,,penalti,RSSSF
 2024-0090,Navbahor Namangan,Giorgi Nikabadze,4,,normal,RSSSF
 2024-0090,Navbahor Namangan,Farrux Sayfiyev,13,,normal,RSSSF
 2024-0091,Pakhtakor,Dostonbek Hamdamov,16,,normal,RSSSF
@@ -14822,7 +14822,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0099,Bunyodkor,Muzaffar Olimjonov,47,,normal,site da liga (pfl.uz)
 2024-0099,Bunyodkor,Boburbek Yoldoshev,82,,normal,site da liga (pfl.uz)
 2024-0100,OKMK,Daci Klejdi,18,,normal,site da liga (pfl.uz)
-2024-0100,Navbahor Namangan,Filip Ivanović,74,,normal,site da liga (pfl.uz)
+2024-0100,Navbahor Namangan,Filip Ivanovic,74,,normal,site da liga (pfl.uz)
 2024-0100,OKMK,Mihael Klepac,90,8,normal,site da liga (pfl.uz)
 2024-0101,Surkhon Termez,Dmitriy Pletnyov,62,,normal,site da liga (pfl.uz)
 2024-0103,Sogdiana Jizzakh,Vladimir Jovovic,64,,normal,site da liga (pfl.uz)
@@ -14940,7 +14940,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0147,Sogdiana Jizzakh,Islom Toxtaxojayev,88,,contra,site da liga (pfl.uz)
 2024-0148,Lokomotiv Tashkent,Abdulazizxon Abdurashidov,40,,normal,site da liga (pfl.uz)
 2024-0148,Surkhon Termez,Abdugafur Haydarov,77,,normal,site da liga (pfl.uz)
-2024-0148,Surkhon Termez,Muhammad-Ali Abdurahmonov,89,,normal,site da liga (pfl.uz)
+2024-0148,Surkhon Termez,Muhammadali Abdurahmonov,89,,normal,site da liga (pfl.uz)
 2024-0149,Navbahor Namangan,Jovan Đokić,80,,normal,site da liga (pfl.uz)
 2024-0150,Qizilqum,Elguja Lobjanidze,10,,normal,site da liga (pfl.uz)
 2024-0150,Qizilqum,Muhammadali G‘iyosov,85,,normal,site da liga (pfl.uz)
@@ -14952,7 +14952,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0153,OKMK,Dilshodbek Ahmadaliyev,90,2,normal,site da liga (pfl.uz)
 2024-0154,Dinamo Samarqand,Xislat Halilov,55,,normal,site da liga (pfl.uz)
 2024-0154,Nasaf,Murodbek Rahmatov,88,,normal,site da liga (pfl.uz)
-2024-0154,Nasaf,Abduvohid Ne'matov,90,10,penalti,site da liga (pfl.uz)
+2024-0154,Nasaf,Abduvohid Nematov,90,10,penalti,site da liga (pfl.uz)
 2024-0155,Pakhtakor,Ulugbek Hoshimov,15,,normal,site da liga (pfl.uz)
 2024-0155,Andijon,Bektemir Abdumannonov,35,,normal,site da liga (pfl.uz)
 2024-0155,Pakhtakor,Muhammadali Urinboyev,61,,normal,site da liga (pfl.uz)
@@ -15017,7 +15017,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0177,Andijon,Islombek Mamatkazin,71,,normal,site da liga (pfl.uz)
 2024-0177,Navbahor Namangan,Ruslanbek Jiyanov,90,7,normal,site da liga (pfl.uz)
 2024-0178,OKMK,Oybek Rustamov,78,,normal,site da liga (pfl.uz)
-2024-0179,Surkhon Termez,Muhammad-Ali Abdurahmonov,35,,normal,site da liga (pfl.uz)
+2024-0179,Surkhon Termez,Muhammadali Abdurahmonov,35,,normal,site da liga (pfl.uz)
 2024-0179,Surkhon Termez,Behruz Shaydulov,61,,normal,site da liga (pfl.uz)
 2024-0179,Surkhon Termez,Abdugafur Haydarov,90,3,normal,site da liga (pfl.uz)
 2024-0180,Bunyodkor,Andriya Filipovic,35,,normal,site da liga (pfl.uz)
@@ -15027,7 +15027,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0181,Metallurg Bekabad,Daler Sharipov,54,,normal,site da liga (pfl.uz)
 2024-0182,Lokomotiv Tashkent,Ivan Rogač,12,,normal,site da liga (pfl.uz)
 2024-0182,Lokomotiv Tashkent,Sardor Abdunabiyev,30,,normal,site da liga (pfl.uz)
-2024-0182,Neftchi Fergana,Abbos G'ulomov,39,,normal,site da liga (pfl.uz)
+2024-0182,Neftchi Fergana,Abbos Gulomov,39,,normal,site da liga (pfl.uz)
 2024-0182,Neftchi Fergana,Bilolxon Toshmirzayev,40,,normal,site da liga (pfl.uz)
 2024-0182,Neftchi Fergana,Sanjar Kodirkulov,90,2,normal,site da liga (pfl.uz)
 2025-0001,OKMK,Xurshid G'iyosov,11,,normal,RSSSF
@@ -15066,7 +15066,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0016,Bukhara,Dominik Begić,63,,normal,RSSSF
 2025-0016,Bukhara,Bilol Tupliyev,90,8,normal,RSSSF
 2025-0018,Qizilqum,Elguja Lobjanidze,40,,normal,RSSSF
-2025-0018,OKMK,Islom To'xtaxo'jayev,12,,normal,RSSSF
+2025-0018,OKMK,Islom Toxtaxojayev,12,,normal,RSSSF
 2025-0018,OKMK,Giorgi Papava,51,,normal,RSSSF
 2025-0018,OKMK,Nodirbek Abdurazzoqov,75,,normal,RSSSF
 2025-0019,Navbahor Namangan,Zabihillo O'rinboyev,2,,normal,RSSSF
@@ -15085,7 +15085,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0024,Pakhtakor,Otabek Jo'raqo'ziyev,58,,normal,RSSSF
 2025-0024,Pakhtakor,Dilshod Rahmatullayev,75,,contra,RSSSF
 2025-0025,Bunyodkor,Ikich Frane,78,,contra,RSSSF
-2025-0025,Bunyodkor,Boburbek Yo'ldoshev,87,,normal,RSSSF
+2025-0025,Bunyodkor,Boburbek Yoldoshev,87,,normal,RSSSF
 2025-0026,Surkhon Termez,Muhammadali Abdurahmonov,37,,normal,RSSSF
 2025-0026,Surkhon Termez,Diyor Ramazonov,90,3,normal,RSSSF
 2025-0026,Surkhon Termez,Asadbek Karimov,90,7,normal,RSSSF
@@ -15100,7 +15100,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0028,Nasaf,Oybek Bozorov,26,,normal,RSSSF
 2025-0028,Nasaf,Sharof Muhiddinov,70,,normal,RSSSF
 2025-0028,Nasaf,Sharof Muhiddinov,86,,normal,RSSSF
-2025-0029,Andijon,Ilhom Abdug'aniyev,7,,normal,RSSSF
+2025-0029,Andijon,Ilhom Abduganiyev,7,,normal,RSSSF
 2025-0030,Sogdiana Jizzakh,Lyupcho Doriyev,46,,normal,RSSSF
 2025-0030,Sogdiana Jizzakh,Luka Jorjevich,52,,normal,RSSSF
 2025-0032,Mash'al Mubarek,Sardor Abduraimov,49,,normal,RSSSF
@@ -15124,14 +15124,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0042,Mash'al Mubarek,Sardor Abduraimov,77,,normal,RSSSF
 2025-0043,Bukhara,Sardor Qulmatov,90,6,normal,RSSSF
 2025-0043,Nasaf,Igor Golban,54,,normal,RSSSF
-2025-0043,Nasaf,Stefan Čolović,85,,normal,RSSSF
+2025-0043,Nasaf,Stefan Colovic,85,,normal,RSSSF
 2025-0043,Nasaf,Murodbek Rahmatov,88,,normal,RSSSF
 2025-0044,Pakhtakor,Umar Adhamzoda,23,,normal,RSSSF
 2025-0044,Pakhtakor,Umar Adhamzoda,51,,normal,RSSSF
 2025-0044,Pakhtakor,Brayan Riascos,42,,normal,RSSSF
 2025-0044,Pakhtakor,Igor Sergeyev,46,,normal,RSSSF
 2025-0045,Andijon,Luka Uskoković,81,,normal,RSSSF
-2025-0045,Dinamo Samarqand,Ulug'bek Abdullayev,66,,normal,RSSSF
+2025-0045,Dinamo Samarqand,Ulugbek Abdullayev,66,,normal,RSSSF
 2025-0045,Dinamo Samarqand,Firdavs Abdurahmonov,81,,normal,RSSSF
 2025-0046,OKMK,Ali Abdurahmonov,52,,normal,RSSSF
 2025-0046,OKMK,Xurshid G'iyosov,74,,normal,RSSSF
@@ -15176,7 +15176,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0061,Qizilqum,Elguja Lobjanidze,90,12,normal,RSSSF
 2025-0061,Navbahor Namangan,Abbos G'ulomov,4,,normal,RSSSF
 2025-0061,Navbahor Namangan,Alisher Odilov,44,,normal,RSSSF
-2025-0062,Shurtan Guzar,Ulug'bek Xudayberdiyev,90,8,normal,RSSSF
+2025-0062,Shurtan Guzar,Ulugbek Xudayberdiyev,90,8,normal,RSSSF
 2025-0062,Dinamo Samarqand,Mirjahon Mirahmadov,49,,normal,RSSSF
 2025-0062,Dinamo Samarqand,Xislat Halilov,90,,normal,RSSSF
 2025-0062,Dinamo Samarqand,Oybek O'rmonjonov,90,4,normal,RSSSF
@@ -15211,7 +15211,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0072,Bukhara,Frane Ikić,74,,normal,RSSSF
 2025-0072,Dinamo Samarqand,Anvarjon Hojimirzayev,34,,normal,RSSSF
 2025-0072,Dinamo Samarqand,Xislat Halilov,87,,normal,RSSSF
-2025-0073,Nasaf,Stefan Čolović,35,,normal,RSSSF
+2025-0073,Nasaf,Stefan Colovic,35,,normal,RSSSF
 2025-0073,Nasaf,Husayn Norchayev,51,,normal,RSSSF
 2025-0074,Shurtan Guzar,Doniyor Narzullayev,33,,normal,RSSSF
 2025-0075,Bunyodkor,Imeda Ashortia,10,,normal,RSSSF
@@ -15226,7 +15226,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0077,Pakhtakor,Muhammadali O'rinboyev,73,,normal,RSSSF
 2025-0077,Pakhtakor,Dostonbek Hamdamov,86,,normal,RSSSF
 2025-0078,OKMK,Asadbek Sobirjonov,22,,normal,RSSSF
-2025-0078,OKMK,Islom To'xtaxo'jayev,82,,normal,RSSSF
+2025-0078,OKMK,Islom Toxtaxojayev,82,,normal,RSSSF
 2025-0078,Neftchi Fergana,Abrorbek Ismoilov,64,,normal,RSSSF
 2025-0078,Neftchi Fergana,Abrorbek Ismoilov,66,,normal,RSSSF
 2025-0079,Andijon,Bektemir Abdumannonov,48,,normal,RSSSF
@@ -15284,7 +15284,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0101,Pakhtakor,Brayan Riascos,90,5,normal,RSSSF
 2025-0102,Shurtan Guzar,G'anisher Qodirov,49,,normal,RSSSF
 2025-0102,Shurtan Guzar,Abrorbek Toshqo'ziyev,65,,normal,RSSSF
-2025-0102,Surkhon Termez,Humoyun Sherbo'tayev,7,,normal,RSSSF
+2025-0102,Surkhon Termez,Humoyun Sherbotayev,7,,normal,RSSSF
 2025-0103,Bunyodkor,Temurxo'ja Abduxoliqov,11,,normal,RSSSF
 2025-0103,Bunyodkor,Temurxo'ja Abduxoliqov,46,,normal,RSSSF
 2025-0103,Bunyodkor,Nosirjon Abdusalomov,47,,normal,RSSSF
@@ -15328,8 +15328,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0114,Sogdiana Jizzakh,Ljupčo Doriev,35,,normal,RSSSF
 2025-0114,Sogdiana Jizzakh,Ljupčo Doriev,41,,normal,RSSSF
 2025-0114,Kokand 1912,Muhammadanas Hasanov,47,,normal,RSSSF
-2025-0116,Bunyodkor,Luis Kaçorri,38,,normal,RSSSF
-2025-0116,Bunyodkor,Luis Kaçorri,76,,normal,RSSSF
+2025-0116,Bunyodkor,Luis Kacorri,38,,normal,RSSSF
+2025-0116,Bunyodkor,Luis Kacorri,76,,normal,RSSSF
 2025-0117,OKMK,Avazbek O'lmasaliyev,4,,normal,RSSSF
 2025-0118,Dinamo Samarqand,Anvarjon Hojimirzayev,26,,normal,RSSSF
 2025-0118,Dinamo Samarqand,Marko Stanojević,49,,normal,RSSSF
@@ -15363,7 +15363,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0129,OKMK,Rubén Sánchez Pérez,17,,normal,RSSSF
 2025-0129,OKMK,Rubén Sánchez Pérez,81,,normal,RSSSF
 2025-0130,Navbahor Namangan,Zabihillo O'rinboyev,7,,normal,RSSSF
-2025-0130,Sogdiana Jizzakh,Zoir Juraboyev,51,,normal,RSSSF
+2025-0130,Sogdiana Jizzakh,Zoir Jūraboyev,51,,normal,RSSSF
 2025-0131,Mash'al Mubarek,Sherzod Fayziyev,2,,normal,RSSSF
 2025-0131,Mash'al Mubarek,Sardor Abduraimov,5,,normal,RSSSF
 2025-0131,Dinamo Samarqand,Ulug'bek Hoshimov,24,,normal,RSSSF
@@ -15462,7 +15462,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0169,OKMK,Xurshid G'iyosov,41,,normal,RSSSF
 2025-0169,OKMK,Xurshid G'iyosov,64,,normal,RSSSF
 2025-0169,OKMK,Nodirbek Abdurazzoqov,57,,normal,RSSSF
-2025-0169,OKMK,Rubén Sánchez,76,,normal,RSSSF
+2025-0169,OKMK,Ruben Sanchez,76,,normal,RSSSF
 2025-0169,OKMK,Avazbek O'lmasaliyev,83,,normal,RSSSF
 2025-0169,Bunyodkor,Najmiddin Normurodov,48,,normal,RSSSF
 2025-0172,Bukhara,Dominik Begić,3,,normal,RSSSF
@@ -15566,7 +15566,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0210,OKMK,Xurshid G'iyosov,40,,normal,RSSSF
 2025-0210,OKMK,Ali Abdurahmonov,84,,normal,RSSSF
 2025-0210,OKMK,Naoaki Senaga,90,3,normal,RSSSF
-2025-0211,Andijon,Abdulvohid G'ulomov,68,,normal,RSSSF
+2025-0211,Andijon,Abdulvohid Gulomov,68,,normal,RSSSF
 2025-0211,Bukhara,Dominik Begić,57,,normal,RSSSF
 2025-0212,Neftchi Fergana,Zoran Marušić,21,,normal,RSSSF
 2025-0212,Neftchi Fergana,Zoran Marušić,58,,normal,RSSSF
@@ -15584,7 +15584,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0216,Bukhara,Dominik Begić,82,,normal,RSSSF
 2025-0216,Neftchi Fergana,Vladimir Jovović,51,,normal,RSSSF
 2025-0217,OKMK,Ali Abdurahmonov,27,,normal,RSSSF
-2025-0217,OKMK,Rubén Sánchez,28,,normal,RSSSF
+2025-0217,OKMK,Ruben Sanchez,28,,normal,RSSSF
 2025-0217,OKMK,Nodirbek Abdurazzoqov,40,,normal,RSSSF
 2025-0217,Navbahor Namangan,Zabihillo O'rinboyev,81,,normal,RSSSF
 2025-0219,Bunyodkor,Imeda Ashortia,42,,normal,RSSSF
@@ -15607,7 +15607,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0227,Pakhtakor,Igor Sergeyev,49,,normal,RSSSF
 2025-0229,Andijon,Doniyor Abdumannopov,25,,normal,RSSSF
 2025-0229,Andijon,Ismaheel Akinade,28,,normal,RSSSF
-2025-0229,Andijon,Abdulvohid G'ulomov,43,,normal,RSSSF
+2025-0229,Andijon,Abdulvohid Gulomov,43,,normal,RSSSF
 2025-0229,Khorazm,Asadbek Saidxonov,45,,normal,RSSSF
 2025-0229,Khorazm,Hazratjon Tursunqulov,65,,normal,RSSSF
 2025-0231,Bunyodkor,Asadbek Rahimjonov,45,,normal,RSSSF
@@ -15705,7 +15705,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0030,Neftchi Fergana,Alisher Odilov,88,,normal,RSSSF
 2026-0030,Lokomotiv Tashkent,Temurxo'ja Abduxoliqov,36,,normal,RSSSF
 2026-0031,Surkhon Termez,Tornike Dzebniauri,90,1,normal,RSSSF
-2026-0032,Sogdiana Jizzakh,Filip Ivanović,3,,normal,RSSSF
+2026-0032,Sogdiana Jizzakh,Filip Ivanovic,3,,normal,RSSSF
 2026-0032,Sogdiana Jizzakh,Fejsal Mulić,90,5,normal,RSSSF
 2026-0032,Pakhtakor,Flamarion Jovino,37,,normal,RSSSF
 2026-0032,Pakhtakor,Rustam Turdimurodov,50,,normal,RSSSF
@@ -15715,7 +15715,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0033,Sogdiana Jizzakh,Ljupčo Doriev,40,,normal,RSSSF
 2026-0033,Kokand 1912,Shohruh Gadoyev,49,,normal,RSSSF
 2026-0033,Kokand 1912,Shota Gvazava,89,,normal,RSSSF
-2026-0034,Bunyodkor,Boburbek Yo'ldoshev,14,,normal,RSSSF
+2026-0034,Bunyodkor,Boburbek Yoldoshev,14,,normal,RSSSF
 2026-0034,Bunyodkor,Marko Bugarin,44,,normal,RSSSF
 2026-0035,Khorazm,Azizbek Pirmuhammadov,44,,normal,RSSSF
 2026-0035,Khorazm,Ravshanbek Yagudin,75,,contra,RSSSF
@@ -15831,7 +15831,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0076,Sogdiana Jizzakh,Zoir Jūraboyev,53,,normal,RSSSF
 2026-0076,Sogdiana Jizzakh,Fejsal Mulić,61,,normal,RSSSF
 2026-0076,Sogdiana Jizzakh,Aleksandar Boljević,89,,normal,RSSSF
-2026-0076,Surkhon Termez,Humoyun Sherbo'tayev,73,,normal,RSSSF
+2026-0076,Surkhon Termez,Humoyun Sherbotayev,73,,normal,RSSSF
 2026-0076,Surkhon Termez,Stephen Chinedu,76,,normal,RSSSF
 2026-0077,Pakhtakor,Hojiakbar Alijonov,42,,normal,RSSSF
 2026-0077,Pakhtakor,Flamarion Jovino,90,2,normal,RSSSF
@@ -15975,7 +15975,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0130,Neftchi Fergana,Koffi Kouao,90,2,normal,RSSSF
 2026-0131,Bukhara,Sherzod Esanov,47,,normal,RSSSF
 2026-0131,Bukhara,Vladimir Rodić,90,6,normal,RSSSF
-2026-0132,Navbahor Namangan,Muhammadali G'iyosov,5,,normal,RSSSF
+2026-0132,Navbahor Namangan,Muhammadali G‘iyosov,5,,normal,RSSSF
 2026-0132,Navbahor Namangan,Husayn Norchayev,19,,penalti,RSSSF
 2026-0132,Navbahor Namangan,Diyor Xolmatov,63,,normal,RSSSF
 2026-0132,Navbahor Namangan,Ruslanbek Jiyanov,89,,penalti,RSSSF
@@ -16001,7 +16001,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0138,Bukhara,Sherzod Esanov,46,,normal,RSSSF
 2026-0138,Bukhara,Temur Mamasiddiqov,73,,normal,RSSSF
 2026-0138,Bukhara,Vladimir Rodić,90,2,normal,RSSSF
-2026-0138,Neftchi Fergana,Nurmuhammad Abdug'aniyev,48,,normal,RSSSF
+2026-0138,Neftchi Fergana,Nurmuhammad Abdug`aniyev,48,,normal,RSSSF
 2026-0139,Dinamo Samarqand,Firdavs Abdurahmonov,48,,normal,RSSSF
 2026-0140,Andijon,Po'latxo'ja Xoldorxonov,53,,normal,RSSSF
 2026-0141,Kokand 1912,Shota Gvazava,3,,normal,RSSSF
@@ -16025,7 +16025,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0151,Lokomotiv Tashkent,Jasurbek Yaxshiboyev,43,,normal,RSSSF
 2026-0151,Lokomotiv Tashkent,Suhrob Nurulloyev,70,,normal,RSSSF
 2026-0151,Bunyodkor,Sardor Rahmonov,61,,penalti,RSSSF
-2026-0152,Qizilqum,Nodirxon Ne'matxonov,43,,normal,RSSSF
+2026-0152,Qizilqum,Nodirxon Nematxonov,43,,normal,RSSSF
 2026-0153,OKMK,Siavash Haghnazari,14,,normal,RSSSF
 2026-0154,Surkhon Termez,Tornike Dzebniauri,77,,normal,RSSSF
 2026-0155,Nasaf,Umarbek Eshmurodov,7,,normal,RSSSF
@@ -16043,7 +16043,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0157,Pakhtakor,Muhammadrasul Abdumajidov,69,,normal,RSSSF
 2026-0158,Sogdiana Jizzakh,Zabihillo O'rinboyev,4,,normal,RSSSF
 2026-0158,Sogdiana Jizzakh,Zabihillo O'rinboyev,40,,normal,RSSSF
-2026-0158,Sogdiana Jizzakh,Filip Ivanović,33,,normal,RSSSF
+2026-0158,Sogdiana Jizzakh,Filip Ivanovic,33,,normal,RSSSF
 2026-0158,Sogdiana Jizzakh,Ljupčo Doriev,52,,normal,RSSSF
 2026-0158,Sogdiana Jizzakh,Jamshid Boltaboyev,66,,normal,RSSSF
 2026-0158,Mash'al Mubarek,Mahmud Jo'raboyev,42,,normal,RSSSF
@@ -16062,7 +16062,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0162,Neftchi Fergana,Vladimir Jovović,12,,normal,RSSSF
 2026-0162,Neftchi Fergana,Stipe Perica,31,,penalti,RSSSF
 2026-0162,Surkhon Termez,Kamronbek Yusupov,47,,normal,RSSSF
-2026-0163,Nasaf,Abbos G'ulomov,14,,normal,RSSSF
+2026-0163,Nasaf,Abbos Gulomov,14,,normal,RSSSF
 2026-0163,Nasaf,Bekjon Rahmatov,37,,normal,RSSSF
 2026-0163,Nasaf,Sharof Muhiddinov,87,,normal,RSSSF
 2026-0164,Andijon,Rustam Turdimurodov,76,,normal,RSSSF
@@ -16085,16 +16085,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0170,Mash'al Mubarek,Humoyun Murtozayev,90,12,penalti,RSSSF
 2026-0170,Pakhtakor,Flamarion Jovino,51,,normal,RSSSF
 2026-0170,Pakhtakor,Flamarion Jovino,77,,normal,RSSSF
-2026-0171,Bunyodkor,Shahzodjon Ne'matjonov,8,,normal,RSSSF
+2026-0171,Bunyodkor,Shahzodjon Nematjonov,8,,normal,RSSSF
 2026-0171,Bunyodkor,Abdulhamid Ikromov,46,,normal,RSSSF
 2026-0171,Bukhara,Temur Mamasiddiqov,34,,normal,RSSSF
 2026-0172,Andijon,Rustam Turdimurodov,21,,penalti,RSSSF
 2026-0172,Nasaf,Adenis Shala,38,,normal,RSSSF
-2026-0172,Nasaf,Abbos G'ulomov,53,,normal,RSSSF
-2026-0172,Nasaf,Abduvohid Ne'matov,81,,penalti,RSSSF
+2026-0172,Nasaf,Abbos Gulomov,53,,normal,RSSSF
+2026-0172,Nasaf,Abduvohid Nematov,81,,penalti,RSSSF
 2026-0172,Nasaf,Yusuf Otubanjo,88,,normal,RSSSF
 2026-0173,Surkhon Termez,Tornike Dzebniauri,8,,normal,RSSSF
-2026-0174,Sogdiana Jizzakh,Filip Ivanović,25,,normal,RSSSF
+2026-0174,Sogdiana Jizzakh,Filip Ivanovic,25,,normal,RSSSF
 2026-0174,OKMK,Giorgi Papava,83,,normal,RSSSF
 2026-0174,OKMK,Nodirbek Abdurazzoqov,86,,normal,RSSSF
 2026-0175,Neftchi Fergana,Zoran Marušić,62,,normal,RSSSF
@@ -16138,7 +16138,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0189,Kokand 1912,Shahzod Akromov,50,,normal,RSSSF
 2026-0189,Neftchi Fergana,Zoran Marušić,14,,normal,RSSSF
 2026-0189,Neftchi Fergana,Zoran Marušić,57,,normal,RSSSF
-2026-0189,Neftchi Fergana,Nurmuhammad Abdug'aniyev,48,,normal,RSSSF
+2026-0189,Neftchi Fergana,Nurmuhammad Abdug`aniyev,48,,normal,RSSSF
 2026-0189,Neftchi Fergana,Koffi Kouao,86,,normal,RSSSF
 2026-0191,Dinamo Samarqand,Anvarjon Hojimirzayev,6,,normal,RSSSF
 2026-0191,Bukhara,Asadbek Jo'raboyev,60,,normal,RSSSF
@@ -16160,7 +16160,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0197,Kokand 1912,Shohruh Gadoyev,86,,normal,RSSSF
 2026-0198,Qizilqum,Shahzod Rahmatullayev,3,,normal,RSSSF
 2026-0198,Lokomotiv Tashkent,Bilol Tupliyev,40,,normal,RSSSF
-2026-0199,Dinamo Samarqand,Ulug'bek Abdullayev,85,,normal,RSSSF
+2026-0199,Dinamo Samarqand,Ulugbek Abdullayev,85,,normal,RSSSF
 2026-0199,Andijon,Odilbek Abdumajidov,90,2,normal,RSSSF
 2026-0200,Khorazm,Rafael Tavares dos Santos,57,,normal,RSSSF
 2026-0200,Navbahor Namangan,Abror Xo'sinov,3,,contra,RSSSF
@@ -16250,7 +16250,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0236,Dinamo Samarqand,Amadou Doumbouya II,34,,normal,RSSSF
 2026-0236,Surkhon Termez,Sunnatulla Abdullajonov,5,,normal,RSSSF
 2026-0237,Nasaf,Bobur Abduxoliqov,37,,normal,RSSSF
-2026-0237,Nasaf,Abbos G'ulomov,41,,normal,RSSSF
+2026-0237,Nasaf,Abbos Gulomov,41,,normal,RSSSF
 2026-0238,Lokomotiv Tashkent,Jasurbek Yaxshiboyev,44,,normal,RSSSF
 2026-0238,Lokomotiv Tashkent,Sardor Mirzayev,52,,normal,RSSSF
 2026-0238,Lokomotiv Tashkent,Sardor Mirzayev,80,,normal,RSSSF

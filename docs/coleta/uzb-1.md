@@ -176,6 +176,7 @@ decisão do Guilherme de 24/12/2026.
 - Jogos: RSSSF e Wikipédia ru.
 - nenhum rebaixado (RSSSF oez99: "No teams were relegated"); a liga passou a 20 clubes em 2000.
 - 1 jogo(s) da matriz de resultados da Wikipédia ru, sem data (a RSSSF não tem; D-136): com ele a tabela dos jogos fecha com a da RSSSF nos 16 clubes.
+- grafias do mesmo jogador juntadas (RC5-611, D-313): Chichelnitsky -> Chichel'nitsky (1), G. Sharipov -> G.Sharipov (1), Shulga -> Shul'ga (1).
 
 ### 2000
 
@@ -183,6 +184,7 @@ decisão do Guilherme de 24/12/2026.
 - Jogos: RSSSF e Wikipédia ru.
 - página da RSSSF corrigida: "Sogdiana 3-2 Bukhoro [Alikulov" vira "Sogdiana 3-2 Zarafshon [Alikulov" (rodada 26: a RSSSF dá "Sogdiana 3-2 Bukhoro", o 3º Sogdiana x Bukhoro (os outros são 0-1 na rodada 16 e Bukhoro 3-2 Sogdiana na 23); o Kasymov, que marca no jogo, é do Zarafshon (rodadas 20, 24 e 30 da página) e a matriz de resultados da Wikipédia ru tem Sogdiana 3:2 Zarafshon).
 - 10 jogo(s) da matriz de resultados da Wikipédia ru, sem data (a RSSSF não tem; D-136): com eles a tabela dos jogos fecha com a da RSSSF em pontos, vitórias, empates e derrotas nos 20 clubes; ficam 5 diferenças de 1 gol (Bukhara, Pakhtakor, Andijon, Khorazm e Kokand) entre a tabela da RSSSF e os jogos da própria RSSSF, que a matriz da Wikipédia ru também tem.
+- grafias do mesmo jogador juntadas (RC5-611, D-313): Kel'dyyev -> Keldyyev (1).
 - Diferenças: tabela, Bukhara: RSSSF {'jogos': 38, 'vitorias': 20, 'empates': 5, 'derrotas': 13, 'gols_pro': 73, 'gols_contra': 60}, jogos {'jogos': 38, 'vitorias': 20, 'empates': 5, 'derrotas': 13, 'gols_pro': 74, 'gols_contra': 60}; tabela, Pakhtakor: RSSSF {'jogos': 38, 'vitorias': 17, 'empates': 9, 'derrotas': 12, 'gols_pro': 67, 'gols_contra': 51}, jogos {'jogos': 38, 'vitorias': 17, 'empates': 9, 'derrotas': 12, 'gols_pro': 68, 'gols_contra': 52}; tabela, Andijon: RSSSF {'jogos': 38, 'vitorias': 15, 'empates': 10, 'derrotas': 13, 'gols_pro': 82, 'gols_contra': 62}, jogos {'jogos': 38, 'vitorias': 15, 'empates': 10, 'derrotas': 13, 'gols_pro': 82, 'gols_contra': 63}; tabela, Khorazm: RSSSF {'jogos': 38, 'vitorias': 8, 'empates': 6, 'derrotas': 24, 'gols_pro': 38, 'gols_contra': 67}, jogos {'jogos': 38, 'vitorias': 8, 'empates': 6, 'derrotas': 24, 'gols_pro': 37, 'gols_contra': 67}; tabela, Kokand: RSSSF {'jogos': 38, 'vitorias': 8, 'empates': 5, 'derrotas': 25, 'gols_pro': 53, 'gols_contra': 104}, jogos {'jogos': 38, 'vitorias': 8, 'empates': 5, 'derrotas': 25, 'gols_pro': 54, 'gols_contra': 104}.
 - Artilheiro: Ja'far Irismetov (Dustlik), 45.
 
@@ -210,6 +212,7 @@ decisão do Guilherme de 24/12/2026.
 - página da RSSSF corrigida: "Qyzylqum 1-2 Qoqon" vira "Qoqon 2-1 Qyzylqum" (rodada 30: a RSSSF dá "Qyzylqum 1-2 Qoqon" e "Qyzylqum 3-0 Temiryulchi" na rodada 1; a matriz de resultados da Wikipédia ru tem Kokand 2:1 Qizilqum).
 - Mash'al Mubarek x Zarafshon Navoiy (2002-04-06): divergência: a matriz e a tabela da Wikipédia ru dão 1:0; fica o 0-1 da RSSSF, com o qual os jogos fecham com a tabela dela, até uma 3ª fonte.
 - Nasaf x Traktor Tashkent (2002-04-27): divergência: a matriz e a tabela da Wikipédia ru dão 3:0; fica o 2-0 da RSSSF, com o qual os jogos fecham com a tabela dela, até uma 3ª fonte.
+- grafias do mesmo jogador juntadas (RC5-611, D-313): G.Ochkuliyev -> Gochkuliyev (1).
 
 ### 2003
 
@@ -238,6 +241,7 @@ decisão do Guilherme de 24/12/2026.
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: RSSSF.
+- grafias do mesmo jogador juntadas (RC5-611, D-313): Arif Mirzoýew -> Arif Mirzoyew (1), Witaliy Alekperow -> Witaliý Alekperow (6).
 - Artilheiro: Pavel Solomin (Traktor Tashkent), 21.
 
 ### 2007
@@ -404,7 +408,7 @@ decisão do Guilherme de 24/12/2026.
 - Pakhtakor x Andijon: placar da RSSSF (o ogol dá 5-0).
 - Bunyodkor x Bukhara: placar da RSSSF (o ogol dá 2-1).
 - Andijon x Qizilqum: placar da RSSSF (o ogol dá 0-0).
-- 8 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
+- 7 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
 - site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 179 (em 3 o site dá outro dia), estádio em 182, público em 182, 711 cartões e os autores de 166 jogos.
 - hora de início pelo site da liga (pfl.uz) em 152 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 27 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
 - gols com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (23), Igor Sergeev -> Igor Sergeyev (17).
@@ -443,6 +447,7 @@ decisão do Guilherme de 24/12/2026.
 - autores dos gols de 7 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - gols com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (16).
 - cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (7).
+- grafias do mesmo jogador juntadas (RC5-611, D-313): Abdulaziz Yusupov -> Abdul Aziz Yusupov (1).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
 - site da liga: 175 placares iguais, 0 diferentes.
@@ -456,6 +461,7 @@ decisão do Guilherme de 24/12/2026.
 - site da liga (pfl.uz): 181 jogos com o mesmo placar (0 com outro); mesmo dia em 178 (em 3 o site dá outro dia), estádio em 177, público em 0, 791 cartões (4 repetido(s) no site fora: o mesmo jogador, cor e minuto) e os autores de 1 jogos.
 - hora de início pelo site da liga (pfl.uz) em 118 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 60 em que os dois discordam, em 1 sem a hora do transfermarkt para conferir.
 - cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (1).
+- grafias do mesmo jogador juntadas (RC5-611, D-313): Abdurauf Bo'riyev -> Abdurauf Boriyev (1), Aleksandar Ješić -> Aleksandar Jesic (1), G'olib G'aybullayev -> Golib Gaybullayev (1), G'ulom-Haydar G'ulomov -> Gulom Haydar Gulomov (1), Miroslav Markovic -> Miroslav Marković (2), Muhammadali G'iyosov -> Muhammadali G‘iyosov (2), Oliver Sarkic -> Oliver Šarkić (2), Ruben Sanchez -> Rubén Sánchez (1), Ulugbek Abdullayev -> Ulug'bek Abdullayev (1), Xurshid Giyosov -> Xurshid G'iyosov (2).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
 - site da liga: 181 placares iguais, 0 diferentes.
@@ -471,6 +477,7 @@ decisão do Guilherme de 24/12/2026.
 - site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 182 (em 0 o site dá outro dia), estádio em 180, público em 0, 772 cartões (1 repetido(s) no site fora: o mesmo jogador, cor e minuto) e os autores de 1 jogos.
 - hora de início pelo site da liga (pfl.uz) em 119 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 63 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
 - cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (5).
+- grafias do mesmo jogador juntadas (RC5-611, D-313): Abbos G'ulomov -> Abbos Gulomov (2), Fayzullobek Jumanqo‘ziyev -> Fayzullobek Jumanqo'ziyev (1), Filip Ivanović -> Filip Ivanovic (1), G'olib G'aybullayev -> Golib Gaybullayev (1), Humoyun Sherbo'tayev -> Humoyun Sherbotayev (1), Milan Marcic -> Milan Marčić (1), Muhammadali G'iyosov -> Muhammadali G‘iyosov (4), Rubén Sánchez -> Ruben Sanchez (4), Shahzodbek G'ofurbekov -> Shahzodbek Gofurbekov (1), Tarik Isić -> Tarik Isic (2), Ulug'bek Hoshimov -> Ulugbek Hoshimov (3), Xurshid Giyosov -> Xurshid G'iyosov (4).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
 - site da liga: 182 placares iguais, 0 diferentes.
@@ -487,6 +494,7 @@ decisão do Guilherme de 24/12/2026.
 - site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 182 (em 0 o site dá outro dia), estádio em 182, público em 91, 714 cartões e os autores de 85 jogos.
 - hora de início pelo site da liga (pfl.uz) em 169 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 13 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
 - cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (3).
+- grafias do mesmo jogador juntadas (RC5-611, D-313): Abbos G'ulomov -> Abbos Gulomov (2), Abduvohid Ne'matov -> Abduvohid Nematov (2), Damjan Krajišnik -> Damjan Krajisnik (2), Fayzullobek Jumanqo'ziyev -> Fayzullobek Jumanqo‘ziyev (1), Filip Ivanović -> Filip Ivanovic (2), Humoyun Sherbo'tayev -> Humoyun Sherbotayev (1), Ivan Bulatović -> Ivan Bulatovic (1), Marko Milickovic -> Marko Milićković (2), Miljan Skrbic -> Miljan Škrbić (1), Muhammad-Ali Abdurahmonov -> Muhammadali Abdurahmonov (5), Shahzodjon Nematjonov -> Shahzodjon Ne'matjonov (2), Ulug'bek Abdullayev -> Ulugbek Abdullayev (1), Ulug'bek Hoshimov -> Ulugbek Hoshimov (1), Vladimir Jovović -> Vladimir Jovovic (1), Xurshid Giyosov -> Xurshid G'iyosov (1), Zoran Petrović -> Zoran Petrovic (1).
 - RSSSF: 181 placares iguais, 0 diferentes.
 - Wikipédia: 157 placares iguais, 0 diferentes.
 - site da liga: 182 placares iguais, 0 diferentes.
@@ -502,6 +510,7 @@ decisão do Guilherme de 24/12/2026.
 - site da liga (pfl.uz): 240 jogos com o mesmo placar (0 com outro); mesmo dia em 240 (em 0 o site dá outro dia), estádio em 240, público em 0, 804 cartões e os autores de 1 jogos.
 - hora de início pelo site da liga (pfl.uz) em 221 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 19 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
 - cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (3), Igor Sergeev -> Igor Sergeyev (1).
+- grafias do mesmo jogador juntadas (RC5-611, D-313): Abbos Gulomov -> Abbos G'ulomov (2), Abdugafur Haydarov -> Abdug'afur Haydarov (2), Abdulvohid G'ulomov -> Abdulvohid Gulomov (2), Abubakr Rizo Turdialiyev -> Abubakr-Rizo Turdialiyev (1), Alen Masovic -> Alen Mašović (1), Boburbek Yo'ldoshev -> Boburbek Yoldoshev (1), Dominik Begic -> Dominik Begić (4), Ganisher Qodirov -> G'anisher Qodirov (1), Humoyun Sherbo'tayev -> Humoyun Sherbotayev (1), Ilhom Abdug'aniyev -> Ilhom Abduganiyev (1), Islom To'xtaxo'jayev -> Islom Toxtaxojayev (2), Luis Kaçorri -> Luis Kacorri (2), Martin Sroler -> Martin Šroler (2), Rubén Sánchez -> Ruben Sanchez (2), Stefan Čolović -> Stefan Colovic (2), Ulug'bek Abdullayev -> Ulugbek Abdullayev (1), Ulug'bek Xudayberdiyev -> Ulugbek Xudayberdiyev (1), Vladimir Jovovic -> Vladimir Jovović (1), Xurshid Giyosov -> Xurshid G'iyosov (1), Zoir Juraboyev -> Zoir Jūraboyev (1).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 239 placares iguais, 1 diferentes.
 - site da liga: 240 placares iguais, 0 diferentes.
@@ -517,6 +526,7 @@ decisão do Guilherme de 24/12/2026.
 - site da liga (pfl.uz): 239 jogos com o mesmo placar (0 com outro); mesmo dia em 239 (em 0 o site dá outro dia), estádio em 238, público em 0, 838 cartões e os autores de 0 jogos.
 - hora de início pelo site da liga (pfl.uz) em 239 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 0 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
 - cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (1).
+- grafias do mesmo jogador juntadas (RC5-611, D-313): Abbos G'ulomov -> Abbos Gulomov (3), Abdugafur Haydarov -> Abdug'afur Haydarov (1), Abduvohid Ne'matov -> Abduvohid Nematov (1), Boburbek Yo'ldoshev -> Boburbek Yoldoshev (1), Dominik Begic -> Dominik Begić (3), Filip Ivanović -> Filip Ivanovic (3), Humoyun Sherbo'tayev -> Humoyun Sherbotayev (1), Muhammadali G'iyosov -> Muhammadali G‘iyosov (1), Nodirxon Ne'matxonov -> Nodirxon Nematxonov (1), Nurmuhammad Abdug'aniyev -> Nurmuhammad Abdug`aniyev (2), Shahzodjon Ne'matjonov -> Shahzodjon Nematjonov (1), Ulug'bek Abdullayev -> Ulugbek Abdullayev (1), Ulugbek Hoshimov -> Ulug'bek Hoshimov (2), Vladimir Jovovic -> Vladimir Jovović (4), Xurshid Giyosov -> Xurshid G'iyosov (3).
 - RSSSF: 239 placares iguais, 0 diferentes.
 - Wikipédia: 236 placares iguais, 4 diferentes.
 - site da liga: 239 placares iguais, 0 diferentes.

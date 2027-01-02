@@ -34,6 +34,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 from functools import lru_cache
@@ -310,7 +311,8 @@ def edicao(of: dict) -> dict:
             if x["data"] in t:
                 j["obs"].append(f"data da RSSSF e do transfermarkt (o ogol dá {j['data']})")
                 j["data"] = x["data"]
-                pelo_tm += 1
+                # RC5-613: o suspenso e completado depois fica com a data do início (D-259, no main): não conta aqui
+                pelo_tm += (tp, j["data"], j["mandante"], j["visitante"]) not in SUSPENSOS
                 continue
             if j["data"] in t:   # o transfermarkt confirma a do ogol
                 continue
@@ -319,7 +321,7 @@ def edicao(of: dict) -> dict:
             if dias == 1 or (fora and dias <= 366):
                 j["obs"].append(f"data da RSSSF (o ogol dá {j['data']})")
                 j["data"] = x["data"]
-                trocadas += 1
+                trocadas += (tp, j["data"], j["mandante"], j["visitante"]) not in SUSPENSOS   # RC5-613
         if pelo_tm:
             r["obs"].append(f"{pelo_tm} data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)")
         if trocadas:
@@ -342,7 +344,7 @@ def edicao(of: dict) -> dict:
                     dias_do_clube[(c, x["data"])] += 1
                 j["obs"].append(f"data da RSSSF (o ogol dá {j['data']}, quando um dos clubes tem outro jogo)")
                 j["data"] = x["data"]
-                trocadas += 1
+                trocadas += (tp, j["data"], j["mandante"], j["visitante"]) not in SUSPENSOS   # RC5-613
         if trocadas:
             r["obs"].append(f"{trocadas} data(s) da RSSSF no lugar das do ogol (jogo adiado que o ogol põe no dia de outro "
                             "jogo do clube)")
@@ -817,12 +819,66 @@ def nome_oficial(tp: str, titulos: dict[str, str]) -> str:
     return f"{nome} {tp}"
 
 
+def _chave_nome(n: str) -> str:
+    """O nome sem acento, apóstrofo, hífen, ponto, espaço e maiúscula, para achar as grafias do mesmo jogador."""
+    n = "".join(c for c in unicodedata.normalize("NFKD", n) if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]", "", n.lower().replace("ı", "i"))
+
+
+def juntar_grafias(res: list[dict]) -> None:
+    """RC5-611 e D-313 (02/01/2027): um nome só por jogador nos gols e nos cartões. As grafias que só diferem por acento,
+    apóstrofo, hífen, ponto, espaço ou maiúscula ("Kel'dyyev" e "Keldyyev", "Witaliý" e "Witaliy Alekperow") se juntam
+    no mesmo clube e temporada e, entre temporadas, só no mesmo clube em temporadas seguidas do pacote; fica a grafia
+    mais usada no trecho (gols e cartões juntos; no empate, a com os sinais, a mais fiel ao original). Na dúvida (outro
+    clube, temporada pulada, iniciais, transliteração diferente), ficam separados."""
+    ordem = {r["tp"]: k for k, r in enumerate(res)}
+    uso: dict[tuple, dict[str, Counter]] = defaultdict(lambda: defaultdict(Counter))
+    for r in res:
+        for j in r["jogos"]:
+            for x in (j.get("gols") or []) + (j.get("cartoes") or []):
+                if x.get("jogador"):
+                    uso[(x["clube"], _chave_nome(x["jogador"]))][r["tp"]][x["jogador"]] += 1
+    troca: dict[tuple, str] = {}   # (temporada, clube, grafia) -> grafia única
+    for (cl, _), por_t in uso.items():
+        ts = sorted(por_t, key=ordem.get)
+        trechos, atual = [], [ts[0]]
+        for a, b in zip(ts, ts[1:]):
+            if ordem[b] == ordem[a] + 1:
+                atual.append(b)
+            else:
+                trechos.append(atual)
+                atual = [b]
+        trechos.append(atual)
+        for tr in trechos:
+            soma = sum((por_t[t] for t in tr), Counter())
+            if len(soma) < 2:
+                continue
+            certo = max(soma, key=lambda n: (soma[n], sum(not (c.isascii() and c.isalnum()) and c != " " for c in n), n))
+            for t in tr:
+                for n in por_t[t]:
+                    if n != certo:
+                        troca[(t, cl, n)] = certo
+    for r in res:
+        feito = Counter()
+        for j in r["jogos"]:
+            for x in (j.get("gols") or []) + (j.get("cartoes") or []):
+                novo = troca.get((r["tp"], x["clube"], x.get("jogador")))
+                if novo:
+                    feito[(x["jogador"], novo)] += 1
+                    x["jogador"] = novo
+        if feito:
+            r["obs"].append("grafias do mesmo jogador juntadas (RC5-611, D-313): "
+                            + ", ".join(f"{a} -> {b} ({n})" for (a, b), n in sorted(feito.items())))
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
     so = set(sys.argv[1:])
     titulos: dict[str, str] = {}
     res = [edicao(o) for o in lista() if not so or o["temporada"] in so]
+    if not so:   # entre temporadas precisa de todas
+        juntar_grafias(res)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l, ca_l = [], [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
