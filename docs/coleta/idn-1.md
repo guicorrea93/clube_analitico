@@ -52,11 +52,17 @@ páginas da RSSSF da liga, nenhum jogo sob cabeçalho de vários dias (o "Playof
 fase, cada jogo tem a sua data); o site da liga, o transfermarkt e o ogol dão um dia só. Temporadas em fases: as fases da página da RSSSF (`coleta/idn-1/parte2.py`), com a tabela
 de confrontos completando as rodadas (1998/99). Correções com prova em `coleta/idn-1/explicacoes.py`. Classificação: a
 tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a final, o 3º lugar e as semifinais e depois cada
-fase, da última para a primeira, pela posição no grupo e pelos pontos (os números somam as tabelas das fases de grupos).
+fase, da última para a primeira: entre os eliminados na mesma fase e entre os semifinalistas sem a disputa do 3º lugar,
+pela campanha toda (D-295: as tabelas das fases de grupos somadas e os jogos do mata-mata; por jogo quando vêm de grupos
+de tamanhos diferentes), o saldo e os gols pró, a ordem da tabela do grupo só desempata; com isento, pelos pontos da
+última fase que todos jogaram (D-268); a fase de liga de tabela única (1993/94, 2023/24) na ordem da tabela (D-02 A); os
+números somam as tabelas das fases de grupos.
 Pontos por vitória tirados da tabela (2 até 1993/94, menos 1986/87 e 1987/88, e a fase final de 1993/94; 3 depois).
 Rebaixado: o marcado na tabela. Artilheiro: o que a RSSSF publica (o de todas as fases, `explicacoes.ARTILHEIRO_RSSSF`;
 1982/83, 1993/94 a 1997/98, 1999/00 a 2005, 2007 e 2008/09); nas outras, a soma dos gols com autor quando ao menos 95% dos
-gols têm autor.
+gols têm autor; em 1979/80 a 1992/93 (fora 1982/83) e em 2013, 2017 a 2019, 2021/22, 2022/23, 2024/25 e 2025/26, os de fonte nova que
+duas fontes dão iguais (D-75, `explicacoes.ARTILHEIRO_FONTE_NOVA`: a Wikipédia en com o Arsip na Galatama, com o
+transfermarkt depois).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia (também as dos
 grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
@@ -121,6 +127,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - a lista da RSSSF não diz o mando: os dois Sari Bumi Raya x Jayakarta vêm com o Sari Bumi Raya em casa (0-2 em 28/10/1979 e em 20/01/1980) e outros cinco jogos, com o mando trocado; fica o mando da matriz de resultados da Wikipédia, que bate com a RSSSF nos 169 placares.
 - 6 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
 - Wikipédia: 169 placares iguais, 0 diferentes.
+- Artilheiro: Hadi Ismanto (Indonesia Muda), 22.
 
 ### 1980/82
 
@@ -128,6 +135,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Jogos: RSSSF.
 - de 11/10/1980 a 13/03/1982; a RSSSF só tem os jogos do Cahaya Kita (fonte: o jornal Pikiran Rakyat).
 - Bintang Timur: -1 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Artilheiro: Syamsul Arifin (Mitra Kukar), 30.
 
 ### 1982/83
 
@@ -142,19 +150,22 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - dois grupos regionais de 9 (Wilayah Barat e Timur), dois grupos de 4 no "8 Besar", semifinais, 3º lugar e final; a RSSSF só tem os jogos do mata-mata.
 - primeira fase: a RSSSF só tem a lista dos clubes de cada grupo (sem resultados nem ordem; o "*" marca os classificados).
 - segunda fase: a RSSSF só tem a lista dos clubes de cada grupo (sem resultados nem ordem; o "*" marca os classificados).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); sem os resultados da fase (primeira fase, segunda fase): os classificados primeiro, na ordem da lista da página; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); sem os resultados da fase (primeira fase, segunda fase): os classificados primeiro, na ordem da lista da página; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- Artilheiro: Bambang Nurdiansyah (Yanita Utama), 16.
 
 ### 1984
 
 - Formato: pontos corridos, 12 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
 - o Yanita Utama foi dissolvido depois da temporada e substituído pelo Krama Yudha Tiga Berlian.
+- Artilheiro: Bambang Nurdiansyah (Yanita Utama), 13.
 
 ### 1985
 
 - Formato: pontos corridos, 8 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
 - o Krama Yudha Tiga Berlian entrou no lugar do Yanita Utama, dissolvido.
+- Artilheiro: Bambang Nurdiansyah (Krama Yudha Tiga Berlian), 9.
 
 ### 1986/87
 
@@ -166,23 +177,27 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Makassar Utama: +2 ponto(s) na tabela (RSSSF; punição ou bônus).
 - Semen Padang: +1 ponto(s) na tabela (RSSSF; punição ou bônus).
 - Warna Agung: +3 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Artilheiro: Ricky Yacobi (Arseto), 9.
 
 ### 1987/88
 
 - Formato: pontos corridos, 14 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
 - Bandung Raya: -1 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Artilheiro: Nasrul Koto (Arseto), 16.
 
 ### 1988/89
 
 - Formato: pontos corridos, 18 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
+- Artilheiro: Mecky Tata (Arema), 18; Dadang Kurnia (Bandung Raya), 18.
 
 ### 1990
 
 - Formato: pontos corridos, 18 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
 - de 7 de janeiro a 4 de agosto de 1990.
+- Artilheiro: Bambang Nurdiansyah (Pelita Jaya), 15.
 
 ### 1990/92
 
@@ -190,6 +205,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Jogos: RSSSF.
 - de 11/11/1990 a fevereiro de 1992; o Krama Yudha Tiga Berlian foi suspenso por três anos em 27/06/1991 e dissolvido em 08/07/1991, depois de 19 jogos (fica na tabela com eles).
 - cinco pares com os dois jogos no mesmo mando na lista da RSSSF (BPD Jateng x Mataram Putra, Bentoel Galatama x Gresik United, Bontang x Gresik United, Deltras x Mitra Kukar, Gajah Mungkur Muria Tama x Arseto): um deles deve ter o mando trocado ou ter sido em campo neutro; sem outra fonte, ficam como na RSSSF (a tabela fecha com os jogos); o Barito Putra joga duas vezes em 24/02/1991 (Pelita Jaya 0-0 e Bandung Raya 0-1): uma das datas está errada, sem fonte que diga qual.
+- Artilheiro: Singgih Pitono (Arema), 21.
 
 ### 1992/93
 
@@ -197,6 +213,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Jogos: nenhuma.
 - Semen Padang: -2 ponto(s) na tabela (RSSSF; punição ou bônus).
 - Putra Samarinda: -2 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Artilheiro: Singgih Pitono (Arema), 16.
 
 ### 1993/94
 
@@ -206,7 +223,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - primeira fase, grupo oeste: só a tabela (a RSSSF não tem os jogos).
 - primeira fase, grupo leste: só a tabela (a RSSSF não tem os jogos).
 - Bontang: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a fase de liga de tabela única, na ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Artilheiro: Ansyari Lubis (Pelita Jaya), 19.
 
 ### 1994/95
@@ -218,7 +235,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - primeira fase, grupo oeste: 271 dos 272 jogos na RSSSF.
 - Persija Jakarta: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - PSIR Rembang: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase e entre os semifinalistas, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 3 tabela(s) conferida(s), 2 linha(s) diferente(s).
 - Diferenças: tabela RSSSF x Wikipédia, Primeira fase Grupo Leste, PSIR Rembang: 32 5-9-18 26-53 x 32 5-9-18 26-52; tabela RSSSF x Wikipédia, Primeira fase Grupo Leste, PSIM Yogyakarta: 32 2-12-18 15-48 x 32 2-12-18 14-48.
 - Artilheiro: Peri Sandria (Bandung Raya), 34.
@@ -233,7 +250,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Bontang: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Persma Manado: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Barito Putera: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase e entre os semifinalistas, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
 - Artilheiro: Dejan Gluscevic (Bandung Raya), 30.
 
@@ -247,7 +264,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - primeira fase, grupo leste: só a tabela (a RSSSF não tem os jogos).
 - PSB Bogor: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Persija Jakarta: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase e entre os semifinalistas, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 6 tabela(s) conferida(s), 0 linha(s) diferente(s).
 - Artilheiro: Jacksen F. Tiago (Persebaya Surabaya), 26.
 
@@ -272,7 +289,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - grupo A: o PSP x Persiraja foi dado ao PSP por 3-0 ("PSP awd Persiraja [awarded 3-0; Persiraja deducted 3 points]"); a tabela da RSSSF (igual à da Wikipédia) conta os gols do 3-0, mas põe o jogo como empate (PSP 1-5-4 e 8 pontos, Persiraja 1-4-5): fica o placar dado, e a classificação é a da tabela; o PSM joga duas vezes em 29/11/1998 (Persipura 2-1 e Persiba 2-1): uma das datas está errada, sem fonte que diga qual.
 - Persikab Bandung: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Persiraja Banda Aceh: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase e entre os semifinalistas, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 7 tabela(s) conferida(s), 0 linha(s) diferente(s).
 - Diferenças: tabela, Primeira fase Grupo A, PSP Padang: RSSSF {'jogos': 10, 'vitorias': 1, 'empates': 5, 'derrotas': 4, 'gols_pro': 10, 'gols_contra': 11}, jogos {'jogos': 10, 'vitorias': 2, 'empates': 4, 'derrotas': 4, 'gols_pro': 10, 'gols_contra': 11}; tabela, Primeira fase Grupo A, Persiraja Banda Aceh: RSSSF {'jogos': 10, 'vitorias': 1, 'empates': 4, 'derrotas': 5, 'gols_pro': 8, 'gols_contra': 16}, jogos {'jogos': 10, 'vitorias': 1, 'empates': 3, 'derrotas': 6, 'gols_pro': 8, 'gols_contra': 16}.
 
@@ -282,7 +299,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Jogos: RSSSF.
 - os jogos da RSSSF não fechavam a tabela dela em 10 clubes, sempre por 1 gol (a tabela da Wikipédia é igual à da RSSSF): 4 placares corrigidos pelo Arsip Sepakbola Indonesia, que dá os autores (RSSSF_CORRIGE; fecham o Persijatim, o PSPS, o Semen Padang e o Putra Samarinda); ficam 6 clubes com 1 gol de diferença (gols contra do Medan Jaya, gols pró do Persiraja, Pelita Jaya, gols contra do Persipura, Barito Putera, Gresik United), sem fonte que diga o jogo (o ogol não tem os jogos, a Wikipédia não tem a matriz, o Arsip dá o mesmo placar da RSSSF nos outros); ficam os jogos e a tabela da RSSSF.
 - Bontang: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase e entre os semifinalistas, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
 - Diferenças: tabela, Primeira fase Grupo Oeste, Persiraja Banda Aceh: RSSSF {'jogos': 26, 'vitorias': 12, 'empates': 2, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 33}, jogos {'jogos': 26, 'vitorias': 12, 'empates': 2, 'derrotas': 12, 'gols_pro': 32, 'gols_contra': 33}; tabela, Primeira fase Grupo Oeste, Medan Jaya: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 4, 'derrotas': 18, 'gols_pro': 19, 'gols_contra': 59}, jogos {'jogos': 26, 'vitorias': 4, 'empates': 4, 'derrotas': 18, 'gols_pro': 19, 'gols_contra': 60}; tabela, Primeira fase Grupo Leste, Pelita Jaya: RSSSF {'jogos': 26, 'vitorias': 12, 'empates': 9, 'derrotas': 5, 'gols_pro': 31, 'gols_contra': 18}, jogos {'jogos': 26, 'vitorias': 12, 'empates': 9, 'derrotas': 5, 'gols_pro': 30, 'gols_contra': 17}; tabela, Primeira fase Grupo Leste, Persipura Jayapura: RSSSF {'jogos': 26, 'vitorias': 11, 'empates': 7, 'derrotas': 8, 'gols_pro': 37, 'gols_contra': 24}, jogos {'jogos': 26, 'vitorias': 11, 'empates': 7, 'derrotas': 8, 'gols_pro': 37, 'gols_contra': 25}; tabela, Primeira fase Grupo Leste, Barito Putera: RSSSF {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 22, 'gols_contra': 35}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 22, 'gols_contra': 34}; tabela, Primeira fase Grupo Leste, Gresik United: RSSSF {'jogos': 26, 'vitorias': 8, 'empates': 7, 'derrotas': 11, 'gols_pro': 27, 'gols_contra': 38}, jogos {'jogos': 26, 'vitorias': 8, 'empates': 7, 'derrotas': 11, 'gols_pro': 26, 'gols_contra': 37}.
 - Artilheiro: Bambang Pamungkas (Persija Jakarta), 24.
@@ -293,7 +310,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Jogos: RSSSF.
 - o Putra Samarinda desistiu depois de 22 jogos e os resultados do segundo turno dele foram anulados (fica na tabela com os 13 jogos do primeiro turno); o Gelora Dewata mudou de Denpasar para Sidoarjo depois de 5 rodadas (Gelora Delta Putra, depois Deltras); o Persema jogou o segundo turno como Malang United.
 - Persma Manado: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase e entre os semifinalistas, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
 - Artilheiro: Bako Sadissou (Barito Putera), 22.
 
@@ -302,7 +319,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Formato: primeira fase (2 grupos), segunda fase (2 grupos), semifinais, final.
 - Jogos: RSSSF.
 - Persebaya Surabaya: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase e entre os semifinalistas, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
 - Artilheiro: Ilham Jayakesuma (Persita Tangerang), 26.
 
@@ -326,7 +343,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Jogos: RSSSF.
 - primeira fase, grupo leste: 181 dos 182 jogos na RSSSF.
 - Persibom Bolaang Mongondow: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
 - Artilheiro: Cristian Gonzales (Persik Kediri), 25.
 
@@ -334,7 +351,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 
 - Formato: primeira fase (2 grupos), segunda fase (2 grupos), semifinais, final.
 - Jogos: RSSSF.
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase e entre os semifinalistas, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
 
 ### 2007
@@ -342,7 +359,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Formato: primeira fase (2 grupos), segunda fase (2 grupos), semifinais, final.
 - Jogos: RSSSF.
 - de fevereiro de 2007 a fevereiro de 2008 (a Wikipédia chama de 2007-08); as semifinais e a final foram adiadas pela morte do ex-presidente Soeharto, e a final foi jogada de portões fechados em Soreang; a temporada de transição para a Indonesia Super League (2008/09): os 9 primeiros de cada grupo iam para ela, e os 18 que ficaram fora (os 16 de baixo e o Persiter e o Persmin, que desistiram ou foram excluídos; entraram o PSIS e o PKT) contam como rebaixados (D-290), porque a Divisi Utama passou a ser a 2ª divisão.
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase e entre os semifinalistas, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
 - Artilheiro: Cristian Gonzales (Persik Kediri), 32.
 
@@ -410,7 +427,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Formato: primeira fase (2 grupos), segunda fase (2 grupos), semifinais, final.
 - Jogos: RSSSF.
 - Bhayangkara: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase e entre os semifinalistas, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
 
 ### 2015
@@ -496,7 +513,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Jogos: RSSSF.
 - fase regular em turno e returno e a "Championship Series" com os 4 primeiros (semifinais e 3º lugar em ida e volta, final em ida e volta).
 - a tabela da Wikipédia da fase regular dá 1 gol a menos ao Borneo Samarinda e 1 a menos contra o Bhayangkara do que a da RSSSF, que fecha com os jogos.
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a fase de liga de tabela única, na ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 1 tabela(s) conferida(s), 2 linha(s) diferente(s).
 - Diferenças: tabela RSSSF x Wikipédia, Primeira fase, Borneo Samarinda: 34 21-7-6 53-31 x 34 21-7-6 52-31; tabela RSSSF x Wikipédia, Primeira fase, Bhayangkara: 34 5-11-18 42-57 x 34 5-11-18 42-56.
 

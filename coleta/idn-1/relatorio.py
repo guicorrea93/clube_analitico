@@ -70,11 +70,17 @@ páginas da RSSSF da liga, nenhum jogo sob cabeçalho de vários dias (o "Playof
 fase, cada jogo tem a sua data); o site da liga, o transfermarkt e o ogol dão um dia só. Temporadas em fases: as fases da página da RSSSF (`coleta/idn-1/parte2.py`), com a tabela
 de confrontos completando as rodadas (1998/99). Correções com prova em `coleta/idn-1/explicacoes.py`. Classificação: a
 tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a final, o 3º lugar e as semifinais e depois cada
-fase, da última para a primeira, pela posição no grupo e pelos pontos (os números somam as tabelas das fases de grupos).
+fase, da última para a primeira: entre os eliminados na mesma fase e entre os semifinalistas sem a disputa do 3º lugar,
+pela campanha toda (D-295: as tabelas das fases de grupos somadas e os jogos do mata-mata; por jogo quando vêm de grupos
+de tamanhos diferentes), o saldo e os gols pró, a ordem da tabela do grupo só desempata; com isento, pelos pontos da
+última fase que todos jogaram (D-268); a fase de liga de tabela única (1993/94, 2023/24) na ordem da tabela (D-02 A); os
+números somam as tabelas das fases de grupos.
 Pontos por vitória tirados da tabela (2 até 1993/94, menos 1986/87 e 1987/88, e a fase final de 1993/94; 3 depois).
 Rebaixado: o marcado na tabela. Artilheiro: o que a RSSSF publica (o de todas as fases, `explicacoes.ARTILHEIRO_RSSSF`;
 1982/83, 1993/94 a 1997/98, 1999/00 a 2005, 2007 e 2008/09); nas outras, a soma dos gols com autor quando ao menos 95% dos
-gols têm autor.
+gols têm autor; em 1979/80 a 1992/93 (fora 1982/83) e em 2013, 2017 a 2019, 2021/22, 2022/23, 2024/25 e 2025/26, os de fonte nova que
+duas fontes dão iguais (D-75, `explicacoes.ARTILHEIRO_FONTE_NOVA`: a Wikipédia en com o Arsip na Galatama, com o
+transfermarkt depois).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia (também as dos
 grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.

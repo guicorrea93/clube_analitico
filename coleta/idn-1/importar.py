@@ -18,7 +18,8 @@
 - D-228 (25/12/2026, data com intervalo na página): procurada em 26/12/2026 nas páginas da RSSSF da liga (os trechos de
   edicoes.TRECHO e de parte2.FASES): nenhum jogo sob cabeçalho de vários dias (o único, "Playoffs [Mar 16-Apr 9]" de
   1998/99, é o título da fase, e cada jogo tem a sua data logo abaixo); o site da liga e o transfermarkt dão um dia só.
-- Regras comuns (30/12/2026): a ordem da classificação nas temporadas em fases (parte2.py, D-263, D-268, D-247); D-259
+- Regras comuns (30/12/2026; D-295 em 02/01/2027, RC5-597: sem isento, a campanha toda): a ordem da classificação nas
+  temporadas em fases (parte2.py, D-263, D-268, D-247, D-295); D-259
   (explicacoes.SUSPENSO: o jogo suspenso e completado depois é um jogo só, com o placar final, a data do início e
   "suspenso em ... e completado em ..."; 22 jogos de 1979/80 a 2022/23; a ordem e o id pela data de antes); D-246 (o dia
   com "?" no cabeçalho de data): nenhum caso nos trechos da liga; D-258: nenhum caso.
@@ -26,7 +27,8 @@
   fora da tabela; explicacoes.REBAIXADOS) e os anulados (2004; NAO_REBAIXADO), com a nota da prova (D-290: 2007, os 18 fora
   da ISL nova); placares, pênaltis e datas da RSSSF corrigidos com prova e o jogo que faltava em 2002 (RSSSF_CORRIGE; a
   data corrigida não muda a ordem nem o id, e o jogo novo vai para o fim da temporada); as grafias do mesmo jogador
-  (NOME_JOGADOR) e os artilheiros que a Wikipédia en e o transfermarkt dão iguais (ARTILHEIRO_FONTE_NOVA, D-75).
+  (NOME_JOGADOR) e os artilheiros que a Wikipédia en e o transfermarkt dão iguais (ARTILHEIRO_FONTE_NOVA, D-75; na
+  Galatama, 02/01/2027, a Wikipédia en e o Arsip, com a Wikipédia id onde bate, D-312).
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
 

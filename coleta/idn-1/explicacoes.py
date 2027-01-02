@@ -13,7 +13,8 @@
 - SUSPENSO: D-259, o jogo suspenso e completado depois.
 - 2º parecer da revisão (30/12/2026): REBAIXADOS e NAO_REBAIXADO (os rebaixados que a tabela não marca e os anulados,
   D-290), RSSSF_CORRIGE (placares, pênaltis e datas da RSSSF corrigidos com prova e o jogo que faltava), NOME_JOGADOR (as
-  grafias do mesmo jogador) e ARTILHEIRO_FONTE_NOVA (os artilheiros da Wikipédia en que o transfermarkt confirma).
+  grafias do mesmo jogador) e ARTILHEIRO_FONTE_NOVA (os artilheiros da Wikipédia en que o transfermarkt confirma; na
+  Galatama, reconferência de 02/01/2027, os que o Arsip confirma, com a Wikipédia id onde ela bate).
 """
 from __future__ import annotations
 
@@ -297,3 +298,29 @@ ARTILHEIRO_FONTE_NOVA: dict = {
     "2024/25": (_TM.format(2024), [("Alex Martins", "Dewa United", 26)]),
     "2025/26": (_TM.format(2025), [("David da Silva", "Malut United", 23)]),
 }
+# a Galatama (IDN1-017, reconferência de 02/01/2027; D-75, D-312): a lista de campeões da Wikipédia en e a página da
+# temporada do Arsip Sepakbola Indonesia ("Top Skor"; data/coleta/idn-1/arsip/), que batem no nome, no clube e nos gols
+# em todas as temporadas de 1979/80 a 1992/93 (fora o clube de 1983/84, abaixo); o artigo da temporada da Wikipédia id
+# (o "league topscorer"; data/coleta/idn-1/wikipedia/temporadas/id_<temporada>_galatama.txt) bate também em 1979/80,
+# 1980/82, 1984, 1987/88, 1988/89, 1990 e 1990/92 e diverge em 1982/83 (27 gols), 1983/84, 1985 (13) e 1986/87 (8), prova
+# de que não copia a en (D-312); 1992/93 não tem artigo na id. 1982/83 fica com o da RSSSF (o mesmo Dede Sulaiman, 17).
+# 1983/84: Bambang Nurdiansyah, 16 gols na en e no Arsip; o clube é o Yanita Utama (o Arsip, no "Top Skor" e no elenco do
+# campeão, e a carreira do jogador nas Wikipédias en e id: Yanita Utama de 1983 a 1985); a lista da en dá Mercu Buana.
+_GAL = "Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia ({})"
+_GAL_ID = _GAL[:-1] + "; a Wikipédia id, Galatama {}, bate)"
+ARTILHEIRO_FONTE_NOVA.update({
+    "1979/80": (_GAL_ID.format("galatama-1979-1980", "1979–80"), [("Hadi Ismanto", "Indonesia Muda", 22)]),
+    "1980/82": (_GAL_ID.format("galatama-1980-1982", "1980–82"), [("Syamsul Arifin", "Mitra Kukar", 30)]),
+    "1983/84": (_GAL.format("galatama-1983-1984; o clube pelo Arsip e pela carreira do jogador nas Wikipédias en e id, "
+                            "Yanita Utama de 1983 a 1985: a lista da en dá Mercu Buana"),
+                [("Bambang Nurdiansyah", "Yanita Utama", 16)]),
+    "1984": (_GAL_ID.format("galatama-1984", "1984"), [("Bambang Nurdiansyah", "Yanita Utama", 13)]),
+    "1985": (_GAL.format("galatama-1985"), [("Bambang Nurdiansyah", "Krama Yudha Tiga Berlian", 9)]),
+    "1986/87": (_GAL.format("galatama-1986"), [("Ricky Yacobi", "Arseto", 9)]),
+    "1987/88": (_GAL_ID.format("galatama-1987-1988", "1987–88"), [("Nasrul Koto", "Arseto", 16)]),
+    "1988/89": (_GAL_ID.format("galatama-1988-1989", "1988–89"), [("Mecky Tata", "Arema", 18),
+                                                                  ("Dadang Kurnia", "Bandung Raya", 18)]),
+    "1990": (_GAL_ID.format("galatama-1990", "1990"), [("Bambang Nurdiansyah", "Pelita Jaya", 15)]),
+    "1990/92": (_GAL_ID.format("galatama-1990-1992", "1990–1992"), [("Singgih Pitono", "Arema", 21)]),
+    "1992/93": (_GAL.format("galatama-1992-1993"), [("Singgih Pitono", "Arema", 16)]),
+})
