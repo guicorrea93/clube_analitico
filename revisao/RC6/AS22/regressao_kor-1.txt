@@ -1,0 +1,48 @@
+# kor-1: base bf9fb8f96 -> novo 579d7606b
+linhas edicoes: 44 -> 44
+linhas partidas: 7391 -> 7391
+linhas classificacao_final: 463 -> 463
+linhas gols: 18659 -> 18659
+linhas cartoes: 25492 -> 25492
+linhas artilheiros: 44 -> 44
+linhas clubes: 26 -> 26
+linhas fases: 90 -> 90
+linhas tabelas_publicadas: 0 -> 0
+linhas conferencia: 44 -> 44
+linhas classificacao_rodada: 10091 -> 10091
+
+## edicoes: 44 -> 44; sumiram []; novas []
+
+## classificacao_final
+
+## partidas 7391 -> 7391
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo data: 1 jogos mudaram
+      1987-0017 Pohang Steelers x Jeju United: '1987-04-22' -> '1987-04-25'
+  campo observacao: 1 jogos mudaram
+      1987-0017: 'árbitro: Park Gyeong-in' -> 'o portal dá 22/04; 25/04 na RSSSF (skor87.html: "1987/04/25 POSCO Atoms 1-5 Yukong Elephants [Pohang]") e na Wikipédia em coreano (1987년 K리그의 경기 결과, 9라운드, 4월 25일); no 22/04 o Pohang jogou em Seul (FC Seoul 1-0 Pohang); árbitro: Park Gyeong-in'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 1
+      ('1987', 'Pohang Steelers', 'Jeju United', '1987-04-22', '1', '5')
+
+## gols: 18659 -> 18659; partidas com contagem diferente 0; linhas só na base 1, só no novo 1
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 25492 -> 25492; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 44 -> 44; sumiram []; novos []
+
+## clubes 26 -> 26; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

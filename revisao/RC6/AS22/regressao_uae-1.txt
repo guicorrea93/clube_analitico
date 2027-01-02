@@ -1,0 +1,77 @@
+# uae-1: base 0f77fe8f9 -> novo 9f1d55125
+linhas edicoes: 53 -> 53
+linhas partidas: 4581 -> 4581
+linhas classificacao_final: 528 -> 528
+linhas gols: 11693 -> 11693
+linhas cartoes: 5209 -> 5209
+linhas artilheiros: 21 -> 21
+linhas clubes: 23 -> 23
+linhas fases: 51 -> 52
+linhas tabelas_publicadas: 522 -> 528
+linhas conferencia: 53 -> 53
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 53 -> 53; sumiram []; novas []
+  1996/97 formato: 'pontos corridos, 10 clubes (sem jogos: só a tabela final)' -> 'duas fases de pontos corridos (10 clubes e depois 6, com bônus; sem jogos: só as tabelas)'
+  1996/97 observacao mudou
+
+## classificacao_final
+ 1996/97:
+  ordem muda (10->10 clubes): 4:Sharjah->Al-Shabab de Dubai; 6:Al-Shabab de Dubai->Sharjah
+  números Al-Wasl: jogos:18->10, empates:4->1, derrotas:8->3, gols_pro:25->14, gols_contra:23->7, pontos:22->19
+  números Al-Nasr de Dubai: jogos:18->10, vitorias:11->4, derrotas:3->2, gols_pro:28->12, gols_contra:14->7, pontos:37->16
+  números Al-Wahda de Abu Dhabi: jogos:18->10, vitorias:11->4, empates:6->1, derrotas:1->5, gols_pro:28->12, pontos:39->16, ajuste_pontos:->3
+  números Al-Shabab de Dubai: jogos:18->10, vitorias:7->4, empates:6->2, derrotas:5->4, gols_pro:20->11, gols_contra:19->11, pontos:27->14
+  números Al-Ain: jogos:18->10, vitorias:8->2, empates:6->5, derrotas:4->3, gols_pro:29->11, gols_contra:19->12, pontos:30->11
+  números Sharjah: jogos:18->10, vitorias:9->3, empates:4->1, derrotas:5->6, gols_pro:25->9, gols_contra:21->16, pontos:31->10
+
+## partidas 4581 -> 4581
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 11693 -> 11693; partidas com contagem diferente 0; linhas só na base 43, só no novo 43
+    trocas de nome (mesmo jogo e minuto): 43 em 15 pares
+      'Jassem al-Howaidi' -> 'Jassem Al-Howaidi' (6)
+      'Ridha al-Riyahi' -> 'Ridha Al-Riyahi' (6)
+      'Adnan al-Talyani' -> 'Adnan Al-Talyani' (5)
+      'Fahad al-Noways' -> 'Fahad Al-Noways' (5)
+      'Saeed al-Kas' -> 'Saeed Al-Kas' (4)
+      'Jassem al-Doukhi' -> 'Jassem Al-Doukhi' (3)
+      'Eissa Jumaa' -> "Eissa Juma'a" (2)
+      'Jumaa Moussa' -> "Juma'a Moussa" (2)
+      'Majed al-Owayyes' -> 'Majed Al-Owayyes' (2)
+      'Ammar al-Doukhi' -> 'Ammar Al-Doukhi' (2)
+      "Ma'atouq Saeed" -> 'Maatouq Saeed' (2)
+      'Abdulrahman al-Haddad' -> 'Abdulrahman Al-Haddad' (1)
+      'Abdulaziz al-Anbari' -> 'Abdulaziz Al-Anbari' (1)
+      'Abdulsalam Jumaa' -> "Abdulsalam Juma'a" (1)
+      'Fabio de Lima' -> 'Fabio De Lima' (1)
+
+## cartoes: 5209 -> 5209; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 21 -> 21; sumiram []; novos []
+
+## clubes 23 -> 23; sumiram []; novos []
+
+## fases: linhas só na base 1, só no novo 2
+    - {'temporada': '1996/97', 'ordem': '1', 'fase': 'Liga', 'tipo': 'liga', 'num_grupos': '', 'formato_serie': 'pontos_corridos', 'criterio': 'pontos, saldo de gols, gols pró'}
+    + {'temporada': '1996/97', 'ordem': '1', 'fase': 'Primeira fase', 'tipo': 'liga', 'num_grupos': '', 'formato_serie': 'pontos_corridos', 'criterio': 'pontos, saldo de gols, gols pró'}
+    + {'temporada': '1996/97', 'ordem': '2', 'fase': 'Segunda fase', 'tipo': 'liga', 'num_grupos': '', 'formato_serie': 'pontos_corridos', 'criterio': 'pontos, saldo de gols, gols pró'}
+
+## tabelas_publicadas: linhas só na base 0, só no novo 6
+    + {'temporada': '1996/97', 'fase': 'Liga', 'grupo': '', 'posicao': '1', 'nome_fonte': 'Al-Wasl', 'clube': 'Al-Wasl', 'jogos': '10', 'vitorias': '6', 'empates': '1', 'derrotas': '3', 'gols_pro': '14', 'gols_contra': '7', 'pontos': '19', 'fonte': 'RSSSF (uae1997: Second Phase)'}
+    + {'temporada': '1996/97', 'fase': 'Liga', 'grupo': '', 'posicao': '2', 'nome_fonte': 'Al-Nasr', 'clube': 'Al-Nasr de Dubai', 'jogos': '10', 'vitorias': '4', 'empates': '4', 'derrotas': '2', 'gols_pro': '12', 'gols_contra': '7', 'pontos': '16', 'fonte': 'RSSSF (uae1997: Second Phase)'}
+    + {'temporada': '1996/97', 'fase': 'Liga', 'grupo': '', 'posicao': '3', 'nome_fonte': 'Al-Wahda', 'clube': 'Al-Wahda de Abu Dhabi', 'jogos': '10', 'vitorias': '4', 'empates': '1', 'derrotas': '5', 'gols_pro': '12', 'gols_contra': '16', 'pontos': '16', 'fonte': 'RSSSF (uae1997: Second Phase)'}
+    + {'temporada': '1996/97', 'fase': 'Liga', 'grupo': '', 'posicao': '4', 'nome_fonte': 'Al-Shabab', 'clube': 'Al-Shabab de Dubai', 'jogos': '10', 'vitorias': '4', 'empates': '2', 'derrotas': '4', 'gols_pro': '11', 'gols_contra': '11', 'pontos': '14', 'fonte': 'RSSSF (uae1997: Second Phase)'}
+    + {'temporada': '1996/97', 'fase': 'Liga', 'grupo': '', 'posicao': '5', 'nome_fonte': 'Al-Ain', 'clube': 'Al-Ain', 'jogos': '10', 'vitorias': '2', 'empates': '5', 'derrotas': '3', 'gols_pro': '11', 'gols_contra': '12', 'pontos': '11', 'fonte': 'RSSSF (uae1997: Second Phase)'}
+    + {'temporada': '1996/97', 'fase': 'Liga', 'grupo': '', 'posicao': '6', 'nome_fonte': 'Sharjah', 'clube': 'Sharjah', 'jogos': '10', 'vitorias': '3', 'empates': '1', 'derrotas': '6', 'gols_pro': '9', 'gols_contra': '16', 'pontos': '10', 'fonte': 'RSSSF (uae1997: Second Phase)'}
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

@@ -1,0 +1,24 @@
+### vie-1: 3b733cb9c -> e705f364c
+  1986 ordem mudou em 11 linhas: [('7', 'Đà Nẵng'), ('8', 'Than Quảng Ninh (1956)'), ('11', 'Công An Hà Nội (1956)'), ('12', 'Cảng Hải Phòng'), ('13', 'Bình Định'), ('14', 'Khánh Hòa (1976)'), ('15', 'Hải Phòng'), ('16', 'Sông Lam Nghệ An'), ('18', 'Công An Thanh Hóa'), ('19', 'Lương Thực Thực Phẩm'), ('20', 'Quân Khu 3')]
+  1987 ordem mudou em 10 linhas: [('5', 'Sở Công nghiệp TP Hồ Chí Minh'), ('7', 'Hải Quan'), ('8', 'Lâm Đồng'), ('14', 'Dệt Nam Định'), ('15', 'Tiền Giang'), ('16', 'Quân Khu Thủ Đô'), ('17', 'Than Quảng Ninh (1956)'), ('19', 'Công An Thanh Hóa'), ('21', 'Sông Lam Nghệ An'), ('22', 'Nam Định')]
+  1989 ordem mudou em 18 linhas: [('5', 'Thành phố Hồ Chí Minh'), ('7', 'Long An'), ('9', 'Tiền Giang'), ('10', 'Hải Phòng'), ('11', 'Công An Thanh Hóa'), ('12', 'Hải Quan'), ('14', 'Công Nhân Xây Dựng Hà Nội'), ('15', 'Bình Định'), ('16', 'Đồng Nai'), ('17', 'Lâm Đồng'), ('18', 'Công An TP Hồ Chí Minh (1979)'), ('19', 'Khánh Hòa (1976)')]
+  1991 terceiro: 'Hải Phòng' -> 'Thành phố Hồ Chí Minh'
+  1991 ordem mudou em 16 linhas: [('3', 'Thành phố Hồ Chí Minh'), ('4', 'Hải Phòng'), ('5', 'Công An TP Hồ Chí Minh (1979)'), ('6', 'An Giang'), ('7', 'Tiền Giang'), ('8', 'Điện Hải Phòng'), ('9', 'Bình Định'), ('10', 'Thể Công-Viettel'), ('11', 'Long An'), ('12', 'Hà Nội (1956)'), ('14', 'Lâm Đồng'), ('15', 'Đồng Tháp')]
+  1997 ordem mudou em 8 linhas: [('4', 'Công An TP Hồ Chí Minh (1979)'), ('5', 'Hải Phòng'), ('7', 'Công An Hà Nội (1956)'), ('8', 'Đồng Tháp'), ('9', 'Thể Công-Viettel'), ('10', 'Khánh Hòa (1976)'), ('11', 'Vĩnh Long'), ('12', 'An Giang')]
+  1999/00 ordem mudou em 2 linhas: [('5', 'Nam Định'), ('6', 'Đồng Tháp')]
+  2000/01 rebaixados: -[] +['Khánh Hòa (1976)', 'Đồng Tháp']
+      + Khánh Hòa (1976): rebaixado: abaixo da linha de corte ("------") depois do 8º na tabela final da RSSSF (viet01); a Wikipédia vi dá "xuống hạng"; não está na 1ª divisão de 2001/02
+      + Đồng Tháp: rebaixado: abaixo da linha de corte ("------") depois do 8º na tabela final da RSSSF (viet01); a Wikipédia vi dá "xuống hạng"; não está na 1ª divisão de 2001/02
+  2001/02 rebaixados: -[] +['Huế']
+      + Huế: rebaixado: perdeu a repescagem para o ACB, 0-1 (fim de maio de 2002; RSSSF viet02: "ACB (TP Ho Chi Minh) promoted, Thua Thien (Hue) relegated"; a Wikipédia vi dá o gol de ouro de Takács aos 104', no e
+  2006 rebaixados: -[] +['Hải Phòng']
+      + Hải Phòng: rebaixado: 12º, foi à repescagem (RSSSF viet06: "Relegation Playoff"; a página não dá o jogo) e perdeu para o Huda Huế, 1-1 e 3-4 nos pênaltis (30/08/2006, estádio Thiên Trường, Nam Định; Wikipédia vi
+  2007 ordem mudou em 2 linhas: [('9', 'Thanh Hóa'), ('10', 'Khánh Hòa (1976)')]
+  2008 rebaixados: -[] +['Bình Định']
+      + Bình Định: rebaixado: perdeu a repescagem para o Đồng Tháp, 0-1 (27/08/2008, Thống Nhất, TP Hồ Chí Minh; RSSSF viet08: "NB: B.Binh Dinh relegated, TDCS.Dong Thap promoted")
+  2008 ordem mudou em 3 linhas: [('5', 'Thành phố Hồ Chí Minh'), ('6', 'Khánh Hòa (1976)'), ('7', 'Hoàng Anh Gia Lai')]
+  2014 rebaixados: -[] +['An Giang']
+      + An Giang: rebaixado: perdeu a repescagem para o Cần Thơ, 0-3 (16/08/2014; RSSSF viet2014: "NB: An Giang relegated, Cần Thơ promoted")
+  2023/24 ordem mudou em 2 linhas: [('8', 'Thanh Hóa'), ('9', 'Bình Dương')]
+  2025/26 rebaixados: -[] +['PVF-CAND']
+      + PVF-CAND: rebaixado: perdeu a repescagem para o Bắc Ninh, 1-1 e 4-5 nos pênaltis (12/06/2026; RSSSF viet2026: "NB: Bắc Ninh promoted, PVF-Công An Nhân Dân relegated"; a Wikipédia vi igual)

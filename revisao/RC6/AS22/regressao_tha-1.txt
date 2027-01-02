@@ -1,0 +1,51 @@
+# tha-1: base 10d57db5e -> novo df4383a96
+linhas edicoes: 29 -> 29
+linhas partidas: 5867 -> 5867
+linhas classificacao_final: 441 -> 441
+linhas gols: 10334 -> 10334
+linhas cartoes: 0 -> 0
+linhas artilheiros: 32 -> 32
+linhas clubes: 54 -> 54
+linhas fases: 31 -> 31
+linhas tabelas_publicadas: 441 -> 441
+linhas conferencia: 29 -> 29
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 29 -> 29; sumiram []; novas []
+  2022/23 observacao mudou
+
+## classificacao_final
+
+## partidas 5867 -> 5867
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo data: 1 jogos mudaram
+      202223-0046 Police Tero x Port: '2022-09-28' -> '2022-09-04'
+  campo hora: 1 jogos mudaram
+      202223-0046 Police Tero x Port: '18:30' -> ''
+  campo observacao: 1 jogos mudaram
+      202223-0046: '' -> 'suspenso em 04/09/2022 e completado em 28/09/2022 (RSSSF: "abandoned at 1-0 in 39\'", "remaining 51\'"); o placar é o final; a hora da fonte (18:30) é a do fim: fica sem hora'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 1
+      ('2022/23', 'Police Tero', 'Port', '2022-09-28', '2', '2')
+
+## gols: 10334 -> 10334; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 32 -> 32; sumiram []; novos []
+
+## clubes 54 -> 54; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

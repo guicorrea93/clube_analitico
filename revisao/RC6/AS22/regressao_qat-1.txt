@@ -1,0 +1,64 @@
+# qat-1: base 3d0db7663 -> novo 8b67f159c
+linhas edicoes: 62 -> 62
+linhas partidas: 3606 -> 3606
+linhas classificacao_final: 398 -> 398
+linhas gols: 8751 -> 8751
+linhas cartoes: 0 -> 0
+linhas artilheiros: 49 -> 49
+linhas clubes: 20 -> 20
+linhas fases: 38 -> 38
+linhas tabelas_publicadas: 370 -> 370
+linhas conferencia: 62 -> 62
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 62 -> 62; sumiram []; novas []
+  2010/11 observacao mudou
+
+## classificacao_final
+
+## partidas 3606 -> 3606
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo data: 2 jogos mudaram
+      2011-0077 Qatar SC x Al-Khor: '2011-02-13' -> '2011-03-13'
+      2022-0076 Al-Rayyan x Al-Wakrah: '2022-01-10' -> '2022-01-08'
+  campo hora: 2 jogos mudaram
+      2011-0077 Qatar SC x Al-Khor: '' -> '18:00'
+      2022-0076 Al-Rayyan x Al-Wakrah: '17:30' -> ''
+  campo observacao: 2 jogos mudaram
+      2011-0077: 'o qsl.qa dá 2011-03-13 (jogo adiado?): fica a do ogol' -> 'corrigido: o ogol dá 13/02/2011, a data da rodada 13; o site da liga (qsl.qa, arquivo 2010/2011, Week 13: 2011-03-13 18:00 Qatar SC 3-1 Al Khor, listado entre os jogos de 12/03 e de 18/03) dá 13/03/2011 (jogo adiado?); sem 3ª fonte, fica a do site da liga'
+      2022-0076: '' -> "suspenso em 08/01/2022 (aos 45') e completado em 10/01/2022; a hora do ogol (17:30) é a do recomeço"
+  campo estadio: 1 jogos mudaram
+      2011-0077 Qatar SC x Al-Khor: '' -> 'Suhaim Bin Hamad Stadium'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 2
+      ('2010/11', 'Qatar SC', 'Al-Khor', '2011-02-13', '3', '1')
+      ('2021/22', 'Al-Rayyan', 'Al-Wakrah', '2022-01-10', '3', '0')
+
+## gols: 8751 -> 8751; partidas com contagem diferente 0; linhas só na base 30, só no novo 30
+    trocas de nome (mesmo jogo e minuto): 30 em 7 pares
+      "Carlos Pedro 'Calo" -> 'Carlos Pedro (Calo)' (11)
+      'Carlos Pedro' -> 'Carlos Pedro (Calo)' (10)
+      "Aboubacer 'Titi' Camara" -> 'Titi Camara' (3)
+      'Carlos Pedro Silva Morais (Calo)' -> 'Carlos Pedro (Calo)' (3)
+      'Bouchaib El-Moubarki' -> 'Boushaib Lembarki' (1)
+      'Youmes Mahmood' -> 'Younes Mahmoud' (1)
+      'Ali Rahmeh' -> 'Ali Rahma' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 49 -> 49; sumiram []; novos []
+
+## clubes 20 -> 20; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

@@ -1,0 +1,454 @@
+### irq-1: 163fa383c -> 8f7115acd
+  edicoes: 53 -> 53
+  partidas: 14244 -> 14254
+  classificacao_final: 1015 -> 1015
+  gols: 6746 -> 6757
+  artilheiros: 5 -> 34
+  clubes: 80 -> 80
+  cartoes: 0 -> 0
+  fases: 86 -> 86
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+  1994/95 formato: 'pontos corridos, 24 clubes (jogos incompletos)' -> 'pontos corridos, 24 clubes'
+  2025/26 formato: 'pontos corridos, 20 clubes (jogos incompletos)' -> 'pontos corridos, 20 clubes'
+
+## classificação mudada
+  1979/80:
+    - ('7', 'Al-Sinaa', '22', '6', '10', '6', '16', '27', '22', '', '')
+    + ('7', 'Al-Sinaa', '22', '7', '8', '7', '16', '27', '22', '', '')
+  1985/86:
+    - ('14', 'Al-Minaa', '15', '3', '3', '9', '13', '22', '9', '', '')
+    - ('11', 'Al-Sulaikh', '15', '3', '6', '6', '13', '14', '12', '', '')
+    - ('12', 'Amanat Baghdad', '15', '3', '6', '6', '15', '22', '12', '', '')
+    - ('13', 'Kirkuk', '15', '2', '7', '6', '12', '23', '11', '', '')
+    - ('16', 'Al-Tijara', '15', '1', '2', '12', '7', '33', '4', '', '')
+    + ('14', 'Al-Minaa', '15', '3', '3', '9', '13', '22', '9', '', 'rebaixado')
+    + ('13', 'Kirkuk', '15', '2', '7', '6', '12', '23', '11', '', 'rebaixado')
+    + ('11', 'Al-Sulaikh', '15', '3', '6', '6', '13', '14', '12', '', 'rebaixado')
+    + ('12', 'Amanat Baghdad', '15', '3', '6', '6', '15', '22', '12', '', 'rebaixado')
+    + ('16', 'Al-Tijara', '15', '1', '2', '12', '7', '33', '4', '', 'rebaixado')
+  1991/92:
+    - ('19', 'Al-Sulaikh', '38', '3', '13', '22', '12', '51', '19', '', '')
+    + ('19', 'Al-Sulaikh', '38', '3', '13', '22', '12', '51', '19', '', 'rebaixado')
+  1992/93: só observação mudou
+  1993/94: só observação mudou
+  2004/05:
+    - ('17', 'Diyala', '16', '6', '7', '3', '18', '16', '25', '', '')
+    - ('32', 'Basra', '14', '1', '5', '8', '11', '30', '8', '', 'rebaixado')
+    - ('15', 'Zakho', '16', '6', '6', '4', '14', '15', '24', '', '')
+    - ('20', 'Al-Jaish', '16', '5', '3', '8', '20', '24', '18', '', '')
+    - ('23', 'Al-Kadhimiya', '16', '3', '7', '6', '15', '24', '16', '', '')
+    - ('28', 'Al-Nasiriya', '14', '2', '3', '9', '15', '27', '9', '', 'rebaixado')
+    - ('29', 'Al-Ramadi', '16', '4', '4', '8', '15', '23', '16', '', 'rebaixado')
+    - ('18', 'Maysan', '14', '4', '8', '2', '14', '12', '20', '', '')
+    - ('19', 'Sirwan', '16', '4', '7', '5', '13', '16', '19', '', '')
+    - ('31', 'Al-Shuala', '16', '3', '1', '12', '14', '37', '10', '', 'rebaixado')
+    - ('24', 'Naft Al-Basra', '14', '4', '4', '6', '14', '24', '16', '', '')
+    - ('27', 'Al-Difaa Al-Jawi', '16', '4', '4', '8', '13', '25', '16', '', 'rebaixado')
+    - ('16', 'Al-Samawa', '14', '6', '3', '5', '19', '12', '21', '', '')
+    - ('21', 'Samarra', '16', '6', '5', '5', '9', '13', '23', '', '')
+    - ('33', 'Al-Mosul', '16', '2', '4', '10', '13', '24', '10', '', 'rebaixado')
+    - ('34', 'Babil', '16', '2', '4', '10', '13', '37', '10', '', 'rebaixado')
+    - ('14', 'Al-Sinaa', '16', '7', '3', '6', '23', '19', '24', '', '')
+    - ('25', 'Balad', '16', '6', '3', '7', '15', '19', '21', '', 'rebaixado')
+    - ('26', 'Pires', '16', '4', '6', '6', '15', '16', '18', '', 'rebaixado')
+    - ('30', 'Sulaymaniya', '16', '3', '6', '7', '12', '24', '15', '', 'rebaixado')
+    + ('23', 'Naft Al-Basra', '14', '4', '4', '6', '14', '24', '16', '', '')
+    + ('16', 'Al-Sinaa', '16', '7', '3', '6', '23', '19', '24', '', '')
+    + ('32', 'Al-Shuala', '16', '3', '1', '12', '14', '37', '10', '', 'rebaixado')
+    + ('26', 'Al-Ramadi', '16', '4', '4', '8', '15', '23', '16', '', 'rebaixado')
+    + ('27', 'Al-Kadhimiya', '16', '3', '7', '6', '15', '24', '16', '', '')
+    + ('20', 'Balad', '16', '6', '3', '7', '15', '19', '21', '', 'rebaixado')
+    + ('24', 'Pires', '16', '4', '6', '6', '15', '16', '18', '', 'rebaixado')
+    + ('30', 'Al-Nasiriya', '14', '2', '3', '9', '15', '27', '9', '', 'rebaixado')
+    + ('21', 'Sirwan', '16', '4', '7', '5', '13', '16', '19', '', '')
+    + ('15', 'Al-Samawa', '14', '6', '3', '5', '19', '12', '21', '', '')
+    + ('14', 'Diyala', '16', '6', '7', '3', '18', '16', '25', '', '')
+    + ('31', 'Al-Mosul', '16', '2', '4', '10', '13', '24', '10', '', 'rebaixado')
+    + ('25', 'Al-Jaish', '16', '5', '3', '8', '20', '24', '18', '', '')
+    + ('29', 'Sulaymaniya', '16', '3', '6', '7', '12', '24', '15', '', 'rebaixado')
+    + ('34', 'Basra', '14', '1', '5', '8', '11', '30', '8', '', 'rebaixado')
+    + ('33', 'Babil', '16', '2', '4', '10', '13', '37', '10', '', 'rebaixado')
+    + ('17', 'Zakho', '16', '6', '6', '4', '14', '15', '24', '', '')
+    + ('18', 'Samarra', '16', '6', '5', '5', '9', '13', '23', '', '')
+    + ('19', 'Maysan', '14', '4', '8', '2', '14', '12', '20', '', '')
+    + ('28', 'Al-Difaa Al-Jawi', '16', '4', '4', '8', '13', '25', '16', '', 'rebaixado')
+  2005/06:
+    - ('9', 'Al-Shorta', '16', '10', '4', '2', '26', '9', '34', '', '')
+    - ('16', 'Al-Sinaa', '12', '3', '5', '4', '7', '10', '14', '', '')
+    - ('23', 'Al-Samawa', '12', '1', '6', '5', '11', '13', '9', '', 'rebaixado')
+    - ('8', 'Duhok', '16', '6', '6', '4', '13', '10', '24', '', '')
+    - ('24', 'Al-Kadhimiya', '12', '0', '7', '5', '6', '15', '7', '', 'rebaixado')
+    - ('25', 'Zakho', '12', '2', '4', '6', '6', '12', '10', '', 'rebaixado')
+    - ('15', 'Naft Al-Basra', '12', '4', '2', '6', '11', '13', '14', '', '')
+    - ('17', 'Al-Kahrabaa', '12', '3', '6', '3', '14', '12', '15', '', '')
+    + ('25', 'Al-Kadhimiya', '12', '0', '7', '5', '6', '15', '7', '', 'rebaixado')
+    + ('8', 'Al-Shorta', '16', '10', '4', '2', '26', '9', '34', '', '')
+    + ('24', 'Al-Samawa', '12', '1', '6', '5', '11', '13', '9', '', 'rebaixado')
+    + ('9', 'Duhok', '16', '6', '6', '4', '13', '10', '24', '', '')
+    + ('17', 'Al-Sinaa', '12', '3', '5', '4', '7', '10', '14', '', '')
+    + ('16', 'Naft Al-Basra', '12', '4', '2', '6', '11', '13', '14', '', '')
+    + ('23', 'Zakho', '12', '2', '4', '6', '6', '12', '10', '', 'rebaixado')
+    + ('15', 'Al-Kahrabaa', '12', '3', '6', '3', '14', '12', '15', '', '')
+  2006/07:
+    - ('15', 'Al-Kahrabaa', '8', '2', '3', '3', '6', '9', '9', '', '')
+    - ('16', 'Al-Jaish', '6', '0', '1', '5', '1', '14', '1', '', '')
+    - ('17', 'Samarra', '12', '2', '5', '5', '11', '16', '11', '', '')
+    - ('22', 'Al-Furat', '12', '2', '1', '9', '7', '26', '7', '', 'rebaixado')
+    - ('21', 'Al-Shatra', '12', '2', '2', '8', '10', '19', '8', '', '')
+    - ('14', 'Naft Al-Basra', '12', '3', '4', '5', '12', '12', '13', '', '')
+    - ('23', 'Kirkuk', '12', '1', '2', '9', '6', '15', '5', '', 'rebaixado')
+    - ('19', 'Al-Adala', '8', '1', '3', '4', '1', '7', '6', '', 'rebaixado')
+    - ('11', 'Al-Shorta', '11', '7', '1', '3', '14', '8', '22', '', '')
+    - ('10', 'Duhok', '17', '6', '6', '5', '18', '21', '24', '', '')
+    - ('20', 'Al-Mosul', '12', '1', '5', '6', '7', '12', '8', '', '')
+    + ('23', 'Al-Jaish', '6', '0', '1', '5', '1', '14', '1', '', '')
+    + ('22', 'Kirkuk', '12', '1', '2', '9', '6', '15', '5', '', '')
+    + ('19', 'Al-Mosul', '12', '1', '5', '6', '7', '12', '8', '', '')
+    + ('20', 'Al-Shatra', '12', '2', '2', '8', '10', '19', '8', '', '')
+    + ('14', 'Al-Kahrabaa', '8', '2', '3', '3', '6', '9', '9', '', '')
+    + ('17', 'Al-Adala', '8', '1', '3', '4', '1', '7', '6', '', '')
+    + ('15', 'Naft Al-Basra', '12', '3', '4', '5', '12', '12', '13', '', '')
+    + ('11', 'Duhok', '17', '6', '6', '5', '18', '21', '24', '', '')
+    + ('16', 'Samarra', '12', '2', '5', '5', '11', '16', '11', '', '')
+    + ('10', 'Al-Shorta', '11', '7', '1', '3', '14', '8', '22', '', '')
+    + ('21', 'Al-Furat', '12', '2', '1', '9', '7', '26', '7', '', '')
+  2007/08:
+    - ('13', 'Al-Sinaa', '30', '11', '11', '8', '28', '23', '44', '', '')
+    - ('14', 'Al-Kahrabaa', '30', '11', '10', '9', '40', '26', '43', '', '')
+    - ('21', 'Sirwan', '14', '2', '4', '8', '9', '14', '10', '', 'rebaixado')
+    - ('17', 'Al-Kufa', '16', '4', '5', '7', '13', '15', '17', '', '')
+    - ('12', 'Pires', '20', '6', '7', '7', '21', '22', '25', '', '')
+    - ('26', 'Al-Shatra', '16', '2', '2', '12', '12', '26', '8', '', 'rebaixado')
+    - ('9', 'Al-Shorta', '28', '14', '10', '4', '45', '23', '52', '', '')
+    - ('22', 'Al-Naft', '22', '6', '9', '7', '18', '24', '27', '', '')
+    - ('15', 'Maysan', '16', '4', '7', '5', '16', '17', '19', '', '')
+    - ('18', 'Samarra', '14', '3', '5', '6', '10', '16', '14', '', '')
+    - ('10', 'Al-Minaa', '24', '10', '9', '5', '25', '18', '39', '', '')
+    - ('28', 'Al-Shuala', '22', '3', '4', '15', '14', '44', '13', '', 'rebaixado')
+    - ('24', 'Zakho', '14', '0', '4', '10', '5', '24', '4', '', 'rebaixado')
+    - ('29', 'Al-Adala', '22', '3', '3', '16', '11', '33', '12', '', 'rebaixado')
+    - ('20', 'Al-Samawa', '16', '3', '7', '6', '11', '18', '16', '', '')
+    - ('8', 'Al-Talaba', '30', '10', '13', '7', '29', '24', '43', '', '')
+    - ('19', 'Al-Etisalat', '22', '8', '6', '8', '25', '29', '30', '', '')
+    - ('25', 'Al-Ramadi', '22', '5', '6', '11', '26', '42', '21', '', '')
+    - ('27', 'Al-Jaish', '22', '3', '6', '13', '14', '39', '15', '', 'rebaixado')
+    + ('27', 'Al-Adala', '22', '3', '3', '16', '11', '33', '12', '', 'rebaixado')
+    + ('14', 'Pires', '20', '6', '7', '7', '21', '22', '25', '', '')
+    + ('25', 'Al-Jaish', '22', '3', '6', '13', '14', '39', '15', '', 'rebaixado')
+    + ('21', 'Al-Samawa', '16', '3', '7', '6', '11', '18', '16', '', '')
+    + ('9', 'Al-Sinaa', '30', '11', '11', '8', '28', '23', '44', '', '')
+    + ('29', 'Zakho', '14', '0', '4', '10', '5', '24', '4', '', 'rebaixado')
+    + ('19', 'Al-Kufa', '16', '4', '5', '7', '13', '15', '17', '', '')
+    + ('13', 'Al-Kahrabaa', '30', '11', '10', '9', '40', '26', '43', '', '')
+    + ('20', 'Samarra', '14', '3', '5', '6', '10', '16', '14', '', '')
+    + ('17', 'Al-Naft', '22', '6', '9', '7', '18', '24', '27', '', '')
+    + ('10', 'Al-Talaba', '30', '10', '13', '7', '29', '24', '43', '', '')
+    + ('26', 'Al-Shuala', '22', '3', '4', '15', '14', '44', '13', '', 'rebaixado')
+    + ('22', 'Al-Ramadi', '22', '5', '6', '11', '26', '42', '21', '', '')
+    + ('12', 'Al-Shorta', '28', '14', '10', '4', '45', '23', '52', '', '')
+    + ('18', 'Maysan', '16', '4', '7', '5', '16', '17', '19', '', '')
+    + ('24', 'Sirwan', '14', '2', '4', '8', '9', '14', '10', '', 'rebaixado')
+    + ('15', 'Al-Etisalat', '22', '8', '6', '8', '25', '29', '30', '', '')
+    + ('8', 'Al-Minaa', '24', '10', '9', '5', '25', '18', '39', '', '')
+    + ('28', 'Al-Shatra', '16', '2', '2', '12', '12', '26', '8', '', 'rebaixado')
+  2008/09:
+    - ('11', 'Al-Ramadi', '26', '10', '7', '9', '29', '30', '37', '', '')
+    - ('9', 'Pires', '26', '9', '10', '7', '27', '26', '37', '', '')
+    - ('16', 'Al-Sinaa', '24', '4', '15', '5', '17', '18', '27', '', '')
+    - ('22', 'Karbalaa', '24', '5', '5', '14', '18', '30', '20', '', 'rebaixado')
+    - ('25', 'Al-Hudood', '26', '4', '7', '15', '15', '33', '19', '', 'rebaixado')
+    - ('24', 'Al-Etisalat', '24', '3', '6', '15', '11', '30', '15', '', 'rebaixado')
+    - ('23', 'Sulaymaniya', '26', '6', '9', '11', '26', '34', '27', '', '')
+    - ('8', 'Al-Zawraa', '24', '9', '9', '6', '30', '24', '36', '', '')
+    - ('14', 'Al-Kufa', '24', '7', '11', '6', '24', '24', '32', '', '')
+    - ('7', 'Al-Naft', '26', '11', '6', '9', '23', '26', '39', '', '')
+    - ('27', 'Diyala', '26', '1', '6', '19', '9', '47', '9', '', 'rebaixado')
+    - ('17', 'Salahaddin', '26', '8', '9', '9', '24', '27', '33', '', '')
+    - ('10', 'Naft Al-Basra', '24', '9', '9', '6', '27', '23', '36', '', '')
+    - ('18', 'Al-Nasiriya', '24', '6', '7', '11', '23', '28', '25', '', '')
+    - ('20', 'Al-Samawa', '24', '5', '9', '10', '15', '25', '24', '', '')
+    - ('12', 'Al-Minaa', '24', '10', '6', '8', '20', '24', '36', '', '')
+    - ('13', 'Samarra', '26', '9', '7', '10', '27', '23', '34', '', '')
+    - ('19', 'Al-Kahrabaa', '26', '7', '9', '10', '22', '34', '30', '', '')
+    - ('26', 'Maysan', '24', '2', '8', '14', '20', '45', '14', '', 'rebaixado')
+    - ('21', 'Kirkuk', '26', '6', '9', '11', '18', '25', '27', '', '')
+    + ('7', 'Al-Zawraa', '24', '9', '9', '6', '30', '24', '36', '', '')
+    + ('24', 'Al-Hudood', '26', '4', '7', '15', '15', '33', '19', '', '')
+    + ('27', 'Diyala', '26', '1', '6', '19', '9', '47', '9', '', '')
+    + ('22', 'Al-Samawa', '24', '5', '9', '10', '15', '25', '24', '', '')
+    + ('21', 'Sulaymaniya', '26', '6', '9', '11', '26', '34', '27', '', '')
+    + ('17', 'Al-Kahrabaa', '26', '7', '9', '10', '22', '34', '30', '', '')
+    + ('25', 'Al-Etisalat', '24', '3', '6', '15', '11', '30', '15', '', '')
+    + ('18', 'Al-Sinaa', '24', '4', '15', '5', '17', '18', '27', '', '')
+    + ('8', 'Naft Al-Basra', '24', '9', '9', '6', '27', '23', '36', '', '')
+    + ('9', 'Al-Naft', '26', '11', '6', '9', '23', '26', '39', '', '')
+    + ('26', 'Maysan', '24', '2', '8', '14', '20', '45', '14', '', '')
+    + ('10', 'Al-Minaa', '24', '10', '6', '8', '20', '24', '36', '', '')
+    + ('16', 'Salahaddin', '26', '8', '9', '9', '24', '27', '33', '', '')
+    + ('13', 'Al-Kufa', '24', '7', '11', '6', '24', '24', '32', '', '')
+    + ('11', 'Pires', '26', '9', '10', '7', '27', '26', '37', '', '')
+    + ('23', 'Karbalaa', '24', '5', '5', '14', '18', '30', '20', '', '')
+    + ('20', 'Kirkuk', '26', '6', '9', '11', '18', '25', '27', '', '')
+    + ('12', 'Al-Ramadi', '26', '10', '7', '9', '29', '30', '37', '', '')
+    + ('14', 'Samarra', '26', '9', '7', '10', '27', '23', '34', '', '')
+    + ('19', 'Al-Nasiriya', '24', '6', '7', '11', '23', '28', '25', '', '')
+  2009/10:
+    - ('14', 'Masafi Al-Wasat', '33', '12', '12', '9', '40', '38', '48', '', '')
+    - ('21', 'Al-Karkh', '34', '9', '14', '11', '31', '35', '41', '', '')
+    - ('16', 'Zakho', '33', '12', '9', '12', '33', '31', '45', '', '')
+    - ('22', 'Al-Hindiya', '33', '7', '13', '13', '33', '49', '34', '', '')
+    - ('29', 'Al-Hudood', '34', '6', '14', '14', '19', '39', '32', '', 'rebaixado')
+    - ('15', 'Al-Naft', '34', '14', '6', '14', '39', '34', '48', '', '')
+    - ('23', 'Al-Nasiriya', '34', '7', '17', '10', '34', '39', '38', '', '')
+    - ('17', 'Naft Maysan', '34', '12', '11', '11', '44', '37', '47', '', '')
+    - ('26', 'Samarra', '33', '6', '13', '14', '24', '37', '31', '', '')
+    - ('28', 'Kirkuk', '33', '7', '8', '18', '37', '56', '29', '', 'rebaixado')
+    - ('18', 'Al-Ramadi', '33', '9', '13', '11', '31', '33', '40', '', '')
+    - ('34', 'Masafi Al-Janoob', '33', '2', '8', '23', '20', '76', '14', '', 'rebaixado')
+    - ('25', 'Al-Hasanain', '34', '9', '11', '14', '32', '46', '38', '', '')
+    - ('35', 'Maysan', '34', '2', '8', '24', '17', '58', '14', '', 'rebaixado')
+    - ('20', 'Al-Mosul', '33', '9', '11', '13', '24', '32', '38', '', '')
+    - ('24', 'Diyala', '33', '8', '8', '17', '27', '49', '32', '', '')
+    - ('27', 'Al-Kufa', '34', '8', '10', '16', '32', '41', '34', '', 'rebaixado')
+    - ('19', 'Al-Diwaniya', '34', '12', '7', '15', '37', '44', '43', '', '')
+    + ('17', 'Zakho', '33', '12', '9', '12', '33', '31', '45', '', '')
+    + ('14', 'Al-Naft', '34', '14', '6', '14', '39', '34', '48', '', '')
+    + ('16', 'Naft Maysan', '34', '12', '11', '11', '44', '37', '47', '', '')
+    + ('22', 'Al-Mosul', '33', '9', '11', '13', '24', '32', '38', '', '')
+    + ('27', 'Diyala', '33', '8', '8', '17', '27', '49', '32', '', '')
+    + ('25', 'Al-Hindiya', '33', '7', '13', '13', '33', '49', '34', '', '')
+    + ('26', 'Al-Hudood', '34', '6', '14', '14', '19', '39', '32', '', 'rebaixado')
+    + ('35', 'Masafi Al-Janoob', '33', '2', '8', '23', '20', '76', '14', '', 'rebaixado')
+    + ('19', 'Al-Karkh', '34', '9', '14', '11', '31', '35', '41', '', '')
+    + ('34', 'Maysan', '34', '2', '8', '24', '17', '58', '14', '', 'rebaixado')
+    + ('28', 'Samarra', '33', '6', '13', '14', '24', '37', '31', '', '')
+    + ('18', 'Al-Diwaniya', '34', '12', '7', '15', '37', '44', '43', '', '')
+    + ('15', 'Masafi Al-Wasat', '33', '12', '12', '9', '40', '38', '48', '', '')
+    + ('20', 'Al-Ramadi', '33', '9', '13', '11', '31', '33', '40', '', '')
+    + ('23', 'Al-Hasanain', '34', '9', '11', '14', '32', '46', '38', '', '')
+    + ('21', 'Al-Nasiriya', '34', '7', '17', '10', '34', '39', '38', '', '')
+    + ('24', 'Al-Kufa', '34', '8', '10', '16', '32', '41', '34', '', 'rebaixado')
+    + ('29', 'Kirkuk', '33', '7', '8', '18', '37', '56', '29', '', 'rebaixado')
+  2010/11:
+    - ('11', 'Al-Najaf', '26', '11', '9', '6', '34', '20', '42', '', '')
+    - ('16', 'Al-Shorta', '26', '8', '11', '7', '28', '23', '35', '', '')
+    - ('13', 'Masafi Al-Wasat', '26', '12', '5', '9', '22', '28', '41', '', '')
+    - ('8', 'Al-Kahrabaa', '26', '12', '7', '7', '32', '22', '43', '', '')
+    - ('17', 'Naft Al-Basra', '26', '9', '10', '7', '28', '24', '37', '', 'rebaixado')
+    - ('12', 'Duhok', '26', '12', '4', '10', '36', '28', '40', '', '')
+    - ('24', 'Al-Nasiriya', '26', '3', '5', '18', '13', '38', '14', '', 'rebaixado')
+    - ('9', 'Karbalaa', '26', '13', '6', '7', '23', '17', '45', '', '')
+    - ('25', 'Samarra', '26', '4', '6', '16', '24', '44', '18', '', 'rebaixado')
+    - ('10', 'Al-Karkh', '26', '10', '11', '5', '35', '27', '41', '', '')
+    + ('16', 'Naft Al-Basra', '26', '9', '10', '7', '28', '24', '37', '', 'rebaixado')
+    + ('11', 'Al-Karkh', '26', '10', '11', '5', '35', '27', '41', '', '')
+    + ('24', 'Samarra', '26', '4', '6', '16', '24', '44', '18', '', 'rebaixado')
+    + ('8', 'Karbalaa', '26', '13', '6', '7', '23', '17', '45', '', '')
+    + ('13', 'Duhok', '26', '12', '4', '10', '36', '28', '40', '', '')
+    + ('10', 'Al-Najaf', '26', '11', '9', '6', '34', '20', '42', '', '')
+    + ('12', 'Masafi Al-Wasat', '26', '12', '5', '9', '22', '28', '41', '', '')
+    + ('9', 'Al-Kahrabaa', '26', '12', '7', '7', '32', '22', '43', '', '')
+    + ('25', 'Al-Nasiriya', '26', '3', '5', '18', '13', '38', '14', '', 'rebaixado')
+    + ('17', 'Al-Shorta', '26', '8', '11', '7', '28', '23', '35', '', '')
+  2014/15:
+    - ('15', 'Karbalaa', '18', '4', '7', '7', '12', '18', '19', '', '')
+    - ('13', 'Zakho', '18', '5', '5', '8', '14', '22', '20', '', '')
+    - ('11', 'Erbil', '18', '5', '10', '3', '21', '17', '25', '', '')
+    - ('12', 'Naft Maysan', '16', '3', '8', '5', '14', '20', '17', '', '')
+    - ('14', 'Al-Hudood', '16', '3', '7', '6', '14', '21', '16', '', '')
+    - ('17', 'Al-Kahrabaa', '18', '4', '4', '10', '18', '23', '16', '', '')
+    - ('10', 'Al-Talaba', '16', '4', '5', '7', '18', '18', '17', '', '')
+    - ('18', 'Al-Najaf', '16', '3', '6', '7', '10', '20', '15', '', '')
+    + ('17', 'Al-Najaf', '16', '3', '6', '7', '10', '20', '15', '', '')
+    + ('18', 'Al-Kahrabaa', '18', '4', '4', '10', '18', '23', '16', '', '')
+    + ('12', 'Al-Talaba', '16', '4', '5', '7', '18', '18', '17', '', '')
+    + ('11', 'Zakho', '18', '5', '5', '8', '14', '22', '20', '', '')
+    + ('13', 'Naft Maysan', '16', '3', '8', '5', '14', '20', '17', '', '')
+    + ('10', 'Erbil', '18', '5', '10', '3', '21', '17', '25', '', '')
+    + ('14', 'Karbalaa', '18', '4', '7', '7', '12', '18', '19', '', '')
+    + ('15', 'Al-Hudood', '16', '3', '7', '6', '14', '21', '16', '', '')
+  2015/16:
+    - ('14', 'Al-Kahrabaa', '17', '3', '7', '7', '9', '17', '16', '', '')
+    - ('12', 'Naft Al-Basra', '17', '3', '6', '8', '15', '20', '15', '', '')
+    - ('13', 'Al-Najaf', '18', '7', '2', '9', '13', '22', '23', '', '')
+    - ('15', 'Karbalaa', '18', '5', '7', '6', '17', '16', '22', '', '')
+    - ('17', 'Al-Karkh', '17', '2', '6', '9', '11', '20', '12', '', '')
+    - ('16', 'Al-Samawa', '17', '2', '4', '11', '14', '26', '10', '', '')
+    - ('18', 'Al-Hudood', '18', '2', '6', '10', '11', '23', '12', '', '')
+    + ('17', 'Al-Samawa', '17', '2', '4', '11', '14', '26', '10', '', '')
+    + ('13', 'Karbalaa', '18', '5', '7', '6', '17', '16', '22', '', '')
+    + ('18', 'Al-Karkh', '17', '2', '6', '9', '11', '20', '12', '', '')
+    + ('12', 'Al-Najaf', '18', '7', '2', '9', '13', '22', '23', '', '')
+    + ('15', 'Al-Kahrabaa', '17', '3', '7', '7', '9', '17', '16', '', '')
+    + ('16', 'Al-Hudood', '18', '2', '6', '10', '11', '23', '12', '', '')
+    + ('14', 'Naft Al-Basra', '17', '3', '6', '8', '15', '20', '15', '', '')
+  2020/21:
+    - ('18', 'Al-Sinaat Al-Kahrabaiya', '38', '7', '16', '15', '27', '39', '37', '', '')
+    + ('18', 'Al-Sinaat Al-Kahrabaiya', '38', '7', '16', '15', '27', '39', '37', '', 'rebaixado')
+  2024/25:
+    - ('18', 'Naft Al-Basra', '38', '8', '8', '22', '32', '58', '32', '', '')
+    + ('18', 'Naft Al-Basra', '38', '8', '8', '22', '32', '58', '32', '', 'rebaixado')
+  2025/26:
+    - ('18', 'Amanat Baghdad', '38', '10', '7', '21', '47', '68', '37', '', '')
+    + ('18', 'Amanat Baghdad', '38', '10', '7', '21', '47', '68', '37', '', 'rebaixado')
+
+## partidas: ids sumidos 0, ids novos 10
+   novo  199495-0552  Al-Ramadi 0 x 1 Al-Diwaniya | RSSSF
+   novo  202526-0372 2025-09-25 Al-Naft 3 x 0 Al-Talaba | ogol
+   novo  202526-0373 2025-10-05 Al-Mosul 0 x 3 Diyala | ogol
+   novo  202526-0374 2026-01-31 Amanat Baghdad 3 x 0 Erbil | ogol
+   novo  202526-0375 2026-02-05 Al-Najaf 3 x 0 Al-Qasim | ogol
+   novo  202526-0376 2026-04-03 Amanat Baghdad 3 x 0 Zakho | ogol
+   novo  202526-0377 2026-04-17 Al-Kahrabaa 1 x 3 Naft Maysan | ogol
+   novo  202526-0378 2026-05-02 Al-Kahrabaa 3 x 0 Al-Najaf | ogol
+   novo  202526-0379 2026-06-01 Al-Mosul 3 x 0 Al-Qasim | ogol
+   novo  202526-0380 2026-06-02 Al-Kahrabaa 0 x 3 Al-Karma | ogol
+  campos mudados nos ids comuns:
+   data: 72   ex: 201213-0001: '2012-08-05' -> '2013-08-05'; 201213-0002: '2012-08-05' -> '2013-08-05'; 201213-0003: '2012-08-06' -> '2013-08-06'
+   observacao: 58   ex: 197475-0046: '' -> 'mando pela matriz de resultados da Wikipédia (a lista da RSS'; 197475-0054: '' -> 'mando pela matriz de resultados da Wikipédia (a lista da RSS'; 197475-0074: '' -> 'mando pela matriz de resultados da Wikipédia (a lista da RSS'
+   gols_visitante: 35   ex: 197475-0046: '0' -> '3'; 197475-0054: '0' -> '1'; 197475-0074: '0' -> '2'
+   gols_mandante: 35   ex: 197475-0046: '3' -> '0'; 197475-0054: '1' -> '0'; 197475-0074: '2' -> '0'
+   mandante: 26   ex: 197475-0046: 'Al-Quwa Al-Jawiya' -> 'Babil'; 197475-0054: 'Al-Muwasalat' -> 'Babil'; 197475-0074: 'Al-Sinaa' -> 'Al-Jaish'
+   visitante: 26   ex: 197475-0046: 'Babil' -> 'Al-Quwa Al-Jawiya'; 197475-0054: 'Babil' -> 'Al-Muwasalat'; 197475-0074: 'Al-Jaish' -> 'Al-Sinaa'
+   resultado_especial: 4   ex: 199293-0100: 'awd' -> ''; 199293-0275: 'awd' -> ''; 202425-0094: 'awd' -> ''
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 26
+    197475-0046  Al-Quwa Al-Jawiya 3 x 0 Babil ->  Babil 0 x 3 Al-Quwa Al-Jawiya
+    197475-0054  Al-Muwasalat 1 x 0 Babil ->  Babil 0 x 1 Al-Muwasalat
+    197475-0074  Al-Sinaa 2 x 0 Al-Jaish ->  Al-Jaish 0 x 2 Al-Sinaa
+    197475-0086  Al-Quwa Al-Jawiya 3 x 0 Al-Rafidain ->  Al-Rafidain 0 x 3 Al-Quwa Al-Jawiya
+    197576-0073  Al-Zawraa 2 x 1 Amanat Baghdad ->  Amanat Baghdad 1 x 2 Al-Zawraa
+    197576-0076  Diyala 2 x 1 Al-Samawa ->  Al-Samawa 1 x 2 Diyala
+    197576-0079  Al-Tijara 1 x 0 Al-Talaba ->  Al-Talaba 0 x 1 Al-Tijara
+    197576-0086  Al-Shorta 0 x 0 Al-Tijara ->  Al-Tijara 0 x 0 Al-Shorta
+    197576-0090  Al-Minaa 1 x 0 Al-Samawa ->  Al-Samawa 0 x 1 Al-Minaa
+    197576-0099  Al-Shorta 5 x 0 Al-Samawa ->  Al-Samawa 0 x 5 Al-Shorta
+    197576-0113  Al-Tijara 2 x 1 Al-Samawa ->  Al-Samawa 1 x 2 Al-Tijara
+    197576-0140 1976-06-24 Al-Zawraa 3 x 0 Al-Tijara -> 1976-06-24 Al-Tijara 0 x 3 Al-Zawraa
+    197576-0142 1976-06-24 Al-Jaish 2 x 0 Amanat Baghdad -> 1976-06-24 Amanat Baghdad 0 x 2 Al-Jaish
+    200102-0190 2002-02-13 Erbil 1 x 1 Al-Difaa Al-Jawi -> 2002-02-13 Al-Difaa Al-Jawi 1 x 1 Erbil
+    200102-0219 2002-02-22 Al-Najaf 1 x 0 Al-Samawa -> 2002-02-22 Al-Samawa 0 x 1 Al-Najaf
+    200102-0277 2002-03-22 Al-Talaba 3 x 0 Samarra -> 2002-03-22 Samarra 0 x 3 Al-Talaba
+    200102-0310 2002-04-04 Al-Ramadi 1 x 0 Al-Naft -> 2002-04-04 Al-Naft 0 x 1 Al-Ramadi
+    200203-0207 2003-01-31 Al-Quwa Al-Jawiya 2 x 1 Al-Jaish -> 2003-01-31 Al-Jaish 1 x 2 Al-Quwa Al-Jawiya
+    200203-0216 2003-02-07 Al-Naft 1 x 0 Basra -> 2003-02-07 Basra 0 x 1 Al-Naft
+    200203-0243 2003-02-28 Al-Jaish 0 x 0 Kirkuk -> 2003-02-28 Kirkuk 0 x 0 Al-Jaish
+    201213-0237 2013-05-10 Al-Naft 1 x 2 Al-Kahrabaa -> 2013-05-10 Al-Kahrabaa 2 x 1 Al-Naft
+    201617-0196 2017-02-24 Amanat Baghdad 1 x 0 Al-Samawa -> 2017-02-24 Al-Samawa 0 x 1 Amanat Baghdad
+    202425-0093 2024-12-10 Al-Minaa 0 x 0 Al-Qasim -> 2024-12-10 Al-Qasim 0 x 0 Al-Minaa
+    202425-0094 2024-12-10 Naft Al-Basra 0 x 3 Al-Najaf -> 2024-12-10 Al-Najaf 0 x 0 Naft Al-Basra
+    202425-0180 2025-02-08 Diyala 1 x 3 Al-Karkh -> 2025-02-08 Al-Karkh 3 x 1 Diyala
+    202526-0012 2025-09-20 Newroz 1 x 2 Naft Maysan -> 2025-09-20 Naft Maysan 2 x 1 Newroz
+  placares mudados (sem inversão): 21
+    199192-0373 Al-Minaa 0 x 1 Al-Salam -> 1 x 0
+    199293-0100 Al-Jaish 3 x 0 Samarra -> 2 x 0
+    199293-0275 Al-Khutoot 3 x 0 Kirkuk -> 2 x 0
+    199495-0275 Al-Ramadi 1 x 0 Kirkuk -> 11 x 0
+    199697-0221 Al-Shorta 2 x 0 Samarra -> 5 x 0
+    199697-0227 Al-Mosul 2 x 1 Al-Sinaa -> 1 x 0
+    199900-0470 Haifa 0 x 0 Al-Nasiriya -> 1 x 1
+    199900-0485 Salahaddin 2 x 0 Al-Kadhimiya -> 2 x 1
+    199900-0494 Al-Zawraa 3 x 2 Diyala -> 3 x 0
+    199900-0516 Al-Zawraa 2 x 0 Samarra -> 2 x 1
+    199900-0524 Al-Nasiriya 0 x 0 Al-Difaa Al-Jawi -> 0 x 1
+    199900-0527 Diyala 0 x 0 Al-Kut -> 0 x 1
+    199900-0529 Erbil 0 x 2 Al-Zawraa -> 1 x 2
+    199900-0550 Diyala 2 x 1 Maysan -> 0 x 0
+    199900-0561 Salahaddin 3 x 1 Al-Samawa -> 2 x 1
+    199900-0563 Al-Kut 2 x 0 Maysan -> 3 x 0
+    199900-0564 Al-Difaa Al-Jawi 3 x 0 Haifa -> 2 x 1
+    199900-0611 Haifa 1 x 0 Al-Diwaniya -> 2 x 0
+    199900-0640 Al-Talaba 2 x 2 Haifa -> 2 x 0
+    202526-0223 Al-Shorta 1 x 0 Al-Naft -> 1 x 1
+    202526-0294 Naft Maysan 2 x 2 Al-Shorta -> 0 x 3
+  datas: perderam 0, mudaram 72, ganharam 0
+    mudou 201213-0001 2012-08-05 -> 2013-08-05 Al-Minaa x Kirkuk
+    mudou 201213-0002 2012-08-05 -> 2013-08-05 Naft Al-Basra x Karbalaa
+    mudou 201213-0003 2012-08-06 -> 2013-08-06 Al-Naft x Amanat Baghdad
+    mudou 201213-0004 2012-08-06 -> 2013-08-06 Zakho x Sulaymaniya
+    mudou 201213-0005 2012-08-07 -> 2013-08-07 Masafi Al-Wasat x Al-Sinaa
+    mudou 201213-0006 2012-08-07 -> 2013-08-07 Al-Quwa Al-Jawiya x Al-Najaf
+    mudou 201213-0007 2012-08-07 -> 2013-08-07 Al-Shorta x Duhok
+    mudou 201213-0008 2012-08-07 -> 2013-08-07 Erbil x Al-Zawraa
+    mudou 201213-0009 2012-08-07 -> 2013-08-07 Al-Kahrabaa x Al-Talaba
+    mudou 201213-0010 2012-08-11 -> 2013-08-11 Duhok x Al-Sinaa
+    mudou 201213-0011 2012-08-11 -> 2013-08-11 Al-Naft x Erbil
+    mudou 201213-0012 2012-08-11 -> 2013-08-11 Karbalaa x Al-Kahrabaa
+    mudou 201213-0013 2012-08-11 -> 2013-08-11 Al-Zawraa x Al-Quwa Al-Jawiya
+    mudou 201213-0014 2012-08-13 -> 2013-08-13 Erbil x Masafi Al-Wasat
+    mudou 201213-0015 2012-08-13 -> 2013-08-13 Duhok x Al-Quwa Al-Jawiya
+    mudou 201213-0016 2012-08-18 -> 2013-08-18 Al-Quwa Al-Jawiya x Zakho
+    mudou 201213-0017 2012-08-18 -> 2013-08-18 Al-Sinaa x Al-Kahrabaa
+    mudou 201213-0018 2012-08-18 -> 2013-08-18 Al-Talaba x Erbil
+    mudou 201213-0019 2012-08-18 -> 2013-08-18 Al-Zawraa x Al-Naft
+    mudou 201213-0020 2012-08-18 -> 2013-08-18 Amanat Baghdad x Al-Shorta
+    mudou 201213-0021 2012-08-18 -> 2013-08-18 Duhok x Al-Minaa
+    mudou 201213-0022 2012-08-18 -> 2013-08-18 Karbalaa x Sulaymaniya
+    mudou 201213-0023 2012-08-18 -> 2013-08-18 Kirkuk x Naft Al-Basra
+    mudou 201213-0024 2012-08-18 -> 2013-08-18 Al-Najaf x Masafi Al-Wasat
+    mudou 201213-0025 2012-08-22 -> 2013-08-22 Al-Shorta x Erbil
+    mudou 201213-0026 2012-08-22 -> 2013-08-22 Karbalaa x Al-Naft
+    mudou 201213-0027 2012-08-23 -> 2013-08-23 Al-Quwa Al-Jawiya x Amanat Baghdad
+    mudou 201213-0028 2012-08-26 -> 2013-08-26 Erbil x Karbalaa
+    mudou 201213-0029 2012-08-31 -> 2013-08-31 Al-Naft x Al-Talaba
+    mudou 201213-0030 2012-08-31 -> 2013-08-31 Kirkuk x Karbalaa
+    mudou 201213-0031 2012-08-31 -> 2013-08-31 Sulaymaniya x Al-Quwa Al-Jawiya
+    mudou 201213-0032 2012-08-31 -> 2013-08-31 Erbil x Al-Sinaa
+    mudou 201213-0033 2012-08-31 -> 2013-08-31 Al-Minaa x Amanat Baghdad
+    mudou 201213-0034 2012-08-31 -> 2013-08-31 Al-Kahrabaa x Al-Najaf
+    mudou 201213-0035 2012-08-31 -> 2013-08-31 Naft Al-Basra x Duhok
+    mudou 201213-0036 2012-08-31 -> 2013-08-31 Masafi Al-Wasat x Zakho
+    mudou 201213-0037 2012-08-31 -> 2013-08-31 Al-Shorta x Al-Zawraa
+    mudou 201213-0038 2012-09-03 -> 2013-09-03 Al-Sinaa x Al-Naft
+    mudou 201213-0039 2012-09-03 -> 2013-09-03 Naft Al-Basra x Amanat Baghdad
+    mudou 201213-0040 2012-09-04 -> 2013-09-04 Al-Talaba x Al-Shorta
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+  1992/93: gols 1841->1839
+  1994/95: jogos 551->552 | gols 1528->1539 | semdata 551->552
+  1996/97: gols 596->597
+  1999/00: gols 1619->1620
+  2024/25: gols 866->863 | autor 847->851
+  2025/26: jogos 371->380 | gols 904->932 | autor 868->875 | hora 371->380
+
+## artilheiros
+  + ('1975/76', 'Thamer Yousif') Al-Zawraa 13 | lista de artilheiros da RSSSF ("Thamir Yosif") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1976/77', 'Zahrawi Jaber') Al-Shorta 6 | lista de artilheiros da RSSSF ("Zahrawi Jabir") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1977/78', 'Jalil Hanoon') Al-Minaa 11 | lista de artilheiros da RSSSF ("Jalil Hanoon") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1978/79', 'Falah Hassan') Al-Zawraa 7 | lista de artilheiros da RSSSF ("Falah Hassan") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1979/80', 'Ali Hussein Mahmoud') Al-Shorta 18 | lista de artilheiros da RSSSF ("Ali Husain Mahmud") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1980/81', 'Hussein Saeed') Al-Talaba 11 | lista de artilheiros da RSSSF ("Husain Saeed") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1981/82', 'Thamer Yousif') Al-Zawraa 14 | lista de artilheiros da RSSSF ("Thamir Yousef") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1982/83', 'Hussein Saeed') Al-Talaba 17 | lista de artilheiros da RSSSF ("Husain Saeed") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1985/86', 'Ahmed Radhi') Al-Rasheed 9 | lista de artilheiros da RSSSF ("Ahmed Radi") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1985/86', 'Hussein Saeed') Al-Talaba 9 | lista de artilheiros da RSSSF ("Husain Saeed") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1985/86', 'Rahim Hameed') Al-Jaish 9 | lista de artilheiros da RSSSF ("Raheem Hameed") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1986/87', 'Rahim Hameed') Al-Jaish 14 | lista de artilheiros da RSSSF ("Raheem Hameed") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1988/89', 'Karim Saddam') Al-Zawraa 22 | lista de artilheiros da RSSSF ("Kareem Saddam") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1989/90', 'Karim Saddam') Al-Zawraa 13 | lista de artilheiros da RSSSF ("Kareem Saddam") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1989/90', 'Majeed Abdul-Ridha') Al-Shabab de Baghdad 13 | lista de artilheiros da RSSSF ("Majeed Abdul Rida") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1990/91', 'Karim Saddam') Al-Zawraa 20 | lista de artilheiros da RSSSF ("Kareem Saddam") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1991/92', 'Ahmed Radhi') Al-Zawraa 34 | lista de artilheiros da RSSSF ("Ahmed Radi") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1993/94', 'Younis Abid Ali') Al-Shorta 36 | lista de artilheiros da RSSSF ("Yonis Abid Ali") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1994/95', 'Muayad Judi') Al-Karkh 30 | lista de artilheiros da RSSSF ("Muaid Judi") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1995/96', 'Ali Hassan') Al-Karkh 11 | lista de artilheiros da RSSSF ("Ali Hassan") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1995/96', 'Hussam Fawzi') Al-Zawraa 11 | lista de artilheiros da RSSSF ("Husam Fauzi") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1996/97', 'Ali Hashim') Al-Najaf 19 | lista de artilheiros da RSSSF ("Ali Hashim") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1997/98', 'Mahmoud Majeed') Al-Shorta 22 | lista de artilheiros da RSSSF ("Mahmud Majeed") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1998/99', 'Ahmed Khudhair') Al-Quwa Al-Jawiya 19 | lista de artilheiros da RSSSF ("Ahmed Khudhair") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1998/99', 'Hashim Ridha') Al-Shorta 19 | lista de artilheiros da RSSSF ("Hashim Ridha") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('1999/00', 'Haidar Ayed') Al-Nasiriya 28 | lista de artilheiros da RSSSF ("Haider Aid") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('2000/01', 'Hussein Abdullah') Duhok 21 | lista de artilheiros da RSSSF ("Husain Abdulla") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('2001/02', 'Hashim Ridha') Al-Shorta 32 | lista de artilheiros da RSSSF ("Hashim Ridha") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  + ('2004/05', 'Mustafa Karim') Al-Kahrabaa 16 | lista de artilheiros da RSSSF ("Mustafa Karim") e Wikipédia en (artigo da temporada): o mesmo jogador e os mesmos gols (D-75)
+  ~ ('2005/06', 'Sahib Abbas') {'temporada': '2005/06', 'jogador': 'Sahib Abbas', 'clube': 'Karbalaa', 'gols': '17', 'fonte': 'soma dos gols com autor (403 de 423)'} -> {'temporada': '2005/06', 'jogador': 'Sahib Abbas', 'clube': 'Karbalaa', 'gols': '17', 'fonte': 'soma dos gols com autor (403 de 417, fora os dos jogos dados); igual ao 1º da lista de artilheiros da RSSSF'}
+  ~ ('2009/10', 'Amjad Radhi') {'temporada': '2009/10', 'jogador': 'Amjad Radhi', 'clube': 'Al-Quwa Al-Jawiya', 'gols': '31', 'fonte': 'soma dos gols com autor (1263 de 1376); igual ao 1º da lista de artilheiros da RSSSF'} -> {'temporada': '2009/10', 'jogador': 'Amjad Radhi', 'clube': 'Al-Quwa Al-Jawiya', 'gols': '31', 'fonte': 'soma dos gols com autor (1263 de 1301, fora os dos jogos dados); igual ao 1º da lista de artilheiros da RSSSF'}
+  ~ ('2010/11', 'Loay Salah') {'temporada': '2010/11', 'jogador': 'Loay Salah', 'clube': 'Erbil', 'gols': '17', 'fonte': 'soma dos gols com autor (743 de 785); igual ao 1º da lista de artilheiros da RSSSF'} -> {'temporada': '2010/11', 'jogador': 'Loay Salah', 'clube': 'Erbil', 'gols': '17', 'fonte': 'soma dos gols com autor (743 de 779, fora os dos jogos dados); igual ao 1º da lista de artilheiros da RSSSF'}
+  ~ ('2024/25', 'Mohanad Ali') {'temporada': '2024/25', 'jogador': 'Mohanad Ali', 'clube': 'Al-Shorta', 'gols': '27', 'fonte': 'soma dos gols com autor (847 de 866)'} -> {'temporada': '2024/25', 'jogador': 'Mohanad Ali', 'clube': 'Al-Shorta', 'gols': '27', 'fonte': 'soma dos gols com autor (851 de 857, fora os dos jogos dados); igual ao artilheiro do artigo da temporada na Wikipédia en (D-75)'}
+  ~ ('2025/26', 'Sherzod Temirov') {'temporada': '2025/26', 'jogador': 'Sherzod Temirov', 'clube': 'Erbil', 'gols': '28', 'fonte': 'soma dos gols com autor (868 de 904)'} -> {'temporada': '2025/26', 'jogador': 'Sherzod Temirov', 'clube': 'Erbil', 'gols': '28', 'fonte': 'soma dos gols com autor (875 de 905, fora os dos jogos dados); igual ao artilheiro do artigo da temporada na Wikipédia en (D-75)'}
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

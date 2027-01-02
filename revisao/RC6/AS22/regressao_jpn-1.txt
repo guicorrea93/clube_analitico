@@ -1,0 +1,43 @@
+# jpn-1: base 5e73b3118 -> novo 5e73b3118
+linhas edicoes: 61 -> 61
+linhas partidas: 12390 -> 12390
+linhas classificacao_final: 855 -> 855
+linhas gols: 28086 -> 28086
+linhas cartoes: 31790 -> 31790
+linhas artilheiros: 72 -> 72
+linhas clubes: 41 -> 41
+linhas fases: 97 -> 97
+linhas tabelas_publicadas: 1058 -> 1058
+linhas conferencia: 61 -> 61
+linhas classificacao_rodada: 12072 -> 12072
+
+## edicoes: 61 -> 61; sumiram []; novas []
+
+## classificacao_final
+
+## partidas 12390 -> 12390
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 28086 -> 28086; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 31790 -> 31790; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 72 -> 72; sumiram []; novos []
+
+## clubes 41 -> 41; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

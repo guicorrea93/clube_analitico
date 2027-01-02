@@ -1,0 +1,108 @@
+### kuw-1: 38c81fa11 -> 98d61c848
+  edicoes: 64 -> 64
+  partidas: 3885 -> 3885
+  classificacao_final: 630 -> 630
+  gols: 1602 -> 1602
+  artilheiros: 3 -> 3
+  clubes: 19 -> 19
+  cartoes: 0 -> 0
+  fases: 96 -> 96
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+  2017/18 vice: 'Al-Salmiya' -> 'Al-Qadsia de Kuwait City'
+
+## classificação mudada
+  1980/81:
+    - ('14', 'Al-Sulaibikhat', '13', '3', '3', '7', '21', '24', '9', '', '')
+    - ('13', 'Al-Tadamon de Farwaniya', '13', '6', '3', '4', '19', '14', '15', '', '')
+    + ('', 'Al-Tadamon de Farwaniya', '13', '6', '3', '4', '19', '14', '15', '', '')
+    + ('', 'Al-Sulaibikhat', '13', '3', '3', '7', '21', '24', '9', '', '')
+  1984/85:
+    - ('14', 'Al-Sulaibikhat', '26', '2', '2', '22', '14', '79', '8', '', '')
+    - ('13', 'Khaitan', '26', '3', '7', '16', '24', '57', '16', '', '')
+    - ('6', 'Al-Tadamon de Farwaniya', '26', '11', '7', '8', '35', '33', '40', '', '')
+    - ('12', 'Al-Nasr de Jleeb Al-Shuyoukh', '26', '4', '5', '17', '30', '57', '17', '', '')
+    - ('10', 'Al-Shabab de Ahmadi', '26', '8', '6', '12', '35', '42', '30', '', '')
+    - ('7', 'Al-Jahra', '26', '10', '7', '9', '37', '33', '37', '', '')
+    - ('11', 'Al-Sahel de Abu Halifa', '26', '6', '4', '16', '21', '45', '22', '', '')
+    + ('6', 'Al-Tadamon de Farwaniya', '26', '11', '7', '8', '35', '33', '40', '', 'rebaixado')
+    + ('12', 'Al-Nasr de Jleeb Al-Shuyoukh', '26', '4', '5', '17', '30', '57', '17', '', 'rebaixado')
+    + ('10', 'Al-Shabab de Ahmadi', '26', '8', '6', '12', '35', '42', '30', '', 'rebaixado')
+    + ('13', 'Khaitan', '26', '3', '7', '16', '24', '57', '16', '', 'rebaixado')
+    + ('11', 'Al-Sahel de Abu Halifa', '26', '6', '4', '16', '21', '45', '22', '', 'rebaixado')
+    + ('7', 'Al-Jahra', '26', '10', '7', '9', '37', '33', '37', '', 'rebaixado')
+    + ('14', 'Al-Sulaibikhat', '26', '2', '2', '22', '14', '79', '8', '', 'rebaixado')
+  1991/92:
+    - ('6', 'Al-Shabab de Ahmadi', '12', '5', '1', '6', '16', '17', '16', '', 'rebaixado')
+    - ('7', 'Kazma', '12', '5', '4', '3', '8', '7', '19', '', '')
+    + ('6', 'Kazma', '12', '5', '4', '3', '8', '7', '19', '', '')
+    + ('7', 'Al-Shabab de Ahmadi', '12', '5', '1', '6', '16', '17', '16', '', 'rebaixado')
+  1998/99:
+    - ('7', 'Al-Yarmouk de Mishref', '21', '10', '3', '8', '29', '28', '34', '1', '')
+    - ('6', 'Al-Sahel de Abu Halifa', '21', '8', '8', '5', '32', '24', '34', '2', '')
+    + ('6', 'Al-Yarmouk de Mishref', '21', '10', '3', '8', '29', '28', '34', '1', '')
+    + ('7', 'Al-Sahel de Abu Halifa', '21', '8', '8', '5', '32', '24', '34', '2', '')
+  1999/00:
+    - ('11', 'Khaitan', '27', '6', '10', '11', '33', '41', '28', '', '')
+    - ('13', 'Al-Fahaheel', '27', '6', '9', '12', '35', '47', '27', '', '')
+    - ('9', 'Al-Shabab de Ahmadi', '27', '10', '6', '11', '33', '37', '36', '', '')
+    - ('10', 'Al-Sahel de Abu Halifa', '27', '6', '7', '14', '29', '47', '25', '', '')
+    - ('14', 'Al-Sulaibikhat', '27', '2', '6', '19', '26', '80', '12', '', '')
+    - ('12', 'Al-Yarmouk de Mishref', '27', '9', '8', '10', '29', '36', '35', '', '')
+    + ('13', 'Al-Fahaheel', '27', '6', '9', '12', '35', '47', '27', '', 'rebaixado')
+    + ('10', 'Al-Sahel de Abu Halifa', '27', '6', '7', '14', '29', '47', '25', '', 'rebaixado')
+    + ('14', 'Al-Sulaibikhat', '27', '2', '6', '19', '26', '80', '12', '', 'rebaixado')
+    + ('9', 'Al-Shabab de Ahmadi', '27', '10', '6', '11', '33', '37', '36', '', 'rebaixado')
+    + ('12', 'Al-Yarmouk de Mishref', '27', '9', '8', '10', '29', '36', '35', '', 'rebaixado')
+    + ('11', 'Khaitan', '27', '6', '10', '11', '33', '41', '28', '', 'rebaixado')
+  2009/10:
+    - ('7', 'Al-Tadamon de Farwaniya', '21', '2', '2', '17', '13', '45', '8', '', '')
+    + ('7', 'Al-Tadamon de Farwaniya', '21', '2', '2', '17', '13', '45', '8', '', 'rebaixado')
+  2017/18:
+    - ('2', 'Al-Salmiya', '21', '10', '3', '8', '31', '32', '33', '', '')
+    - ('3', 'Al-Qadsia de Kuwait City', '21', '9', '6', '6', '37', '25', '33', '', '')
+    + ('2', 'Al-Qadsia de Kuwait City', '21', '9', '6', '6', '37', '25', '33', '', '')
+    + ('3', 'Al-Salmiya', '21', '10', '3', '8', '31', '32', '30', '-3', '')
+  2020/21:
+    - ('12', 'Al-Jahra', '14', '2', '5', '7', '13', '20', '11', '', '')
+    - ('11', 'Burgan', '14', '4', '5', '5', '13', '16', '17', '', '')
+    - ('15', 'Al-Sulaibikhat', '14', '1', '2', '11', '9', '33', '5', '', '')
+    + ('15', 'Al-Sulaibikhat', '14', '1', '2', '11', '9', '33', '5', '', 'rebaixado')
+    + ('11', 'Burgan', '14', '4', '5', '5', '13', '16', '17', '', 'rebaixado')
+    + ('12', 'Al-Jahra', '14', '2', '5', '7', '13', '20', '11', '', 'rebaixado')
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+   observacao: 15   ex: 198081-0001: '' -> 'a Wikipédia ar (1980-81) dá "نادي السالمية × النادي العربي ('; 199900-0108: '' -> 'data incerta (a página: 15/05?)'; 199900-0109: '' -> 'data incerta (a página: 15/05?)'
+   data: 7   ex: 200809-0028: '2008-11-27' -> '2008-11-24'; 201819-0045: '2018-11-24' -> '2018-11-09'; 201920-0001: '2019-09-03' -> '2020-09-03'
+   gols_mandante: 3   ex: 200304-0095: '3' -> ''; 200809-0024: '1' -> '0'; 200809-0071: '3' -> '0'
+   gols_visitante: 3   ex: 200304-0095: '0' -> ''; 200809-0024: '0' -> '1'; 200809-0071: '0' -> '3'
+   mandante: 2   ex: 200809-0024: 'Al-Qadsia de Kuwait City' -> 'Al-Nasr de Jleeb Al-Shuyoukh'; 200809-0071: 'Al-Arabi de Kuwait City' -> 'Al-Qadsia de Kuwait City'
+   visitante: 2   ex: 200809-0024: 'Al-Nasr de Jleeb Al-Shuyoukh' -> 'Al-Qadsia de Kuwait City'; 200809-0071: 'Al-Qadsia de Kuwait City' -> 'Al-Arabi de Kuwait City'
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 2
+    200809-0024 2008-11-10 Al-Qadsia de Kuwait City 1 x 0 Al-Nasr de Jleeb Al-Shuyoukh -> 2008-11-10 Al-Nasr de Jleeb Al-Shuyoukh 0 x 1 Al-Qadsia de Kuwait City
+    200809-0071 2009-04-11 Al-Arabi de Kuwait City 3 x 0 Al-Qadsia de Kuwait City -> 2009-04-11 Al-Qadsia de Kuwait City 0 x 3 Al-Arabi de Kuwait City
+  placares mudados (sem inversão): 1
+    200304-0095 Al-Shabab de Ahmadi 3 x 0 Al-Tadamon de Farwaniya ->  x 
+  datas: perderam 0, mudaram 7, ganharam 0
+    mudou 200809-0028 2008-11-27 -> 2008-11-24 Al-Kuwait x Al-Qadsia de Kuwait City
+    mudou 201819-0045 2018-11-24 -> 2018-11-09 Al-Shabab de Ahmadi x Al-Qadsia de Kuwait City
+    mudou 201920-0001 2019-09-03 -> 2020-09-03 Al-Arabi de Kuwait City x Al-Tadamon de Farwaniya
+    mudou 201920-0002 2019-09-03 -> 2020-09-03 Al-Yarmouk de Mishref x Al-Salmiya
+    mudou 201920-0003 2019-09-03 -> 2020-09-03 Al-Shabab de Ahmadi x Al-Kuwait
+    mudou 201920-0004 2019-09-03 -> 2020-09-03 Al-Qadsia de Kuwait City x Al-Nasr de Jleeb Al-Shuyoukh
+    mudou 201920-0005 2019-09-03 -> 2020-09-03 Al-Sahel de Abu Halifa x Kazma
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+  2003/04: gols 272->269
+
+## artilheiros
+  ~ ('2000/01', 'Bashar Abdullah') {'temporada': '2000/01', 'jogador': 'Bashar Abdullah', 'clube': 'Al-Salmiya', 'gols': '10', 'fonte': 'soma dos gols com autor (131 de 131)'} -> {'temporada': '2000/01', 'jogador': 'Bashar Abdullah', 'clube': 'Al-Salmiya', 'gols': '10', 'fonte': 'soma dos gols com autor (131 de 131); confere com a Wikipédia ar (10 gols)'}
+  ~ ('2000/01', 'Faraj Laheeb') {'temporada': '2000/01', 'jogador': 'Faraj Laheeb', 'clube': 'Al-Kuwait', 'gols': '10', 'fonte': 'soma dos gols com autor (131 de 131)'} -> {'temporada': '2000/01', 'jogador': 'Faraj Laheeb', 'clube': 'Al-Kuwait', 'gols': '10', 'fonte': 'soma dos gols com autor (131 de 131); só a RSSSF (a soma e a lista "Topscorers" da mesma página); a Wikipédia ar dá só o Bashar Abdullah'}
+  ~ ('2001/02', 'Malek John') {'temporada': '2001/02', 'jogador': 'Malek John', 'clube': 'Kazma', 'gols': '10', 'fonte': 'soma dos gols com autor (156 de 161)'} -> {'temporada': '2001/02', 'jogador': 'Malek John', 'clube': 'Kazma', 'gols': '10', 'fonte': 'soma dos gols com autor (156 de 161); confere com a Wikipédia ar (10 gols)'}
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

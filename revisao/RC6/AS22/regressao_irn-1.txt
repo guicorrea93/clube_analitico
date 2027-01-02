@@ -1,0 +1,78 @@
+# irn-1: base 435fed5b6 -> novo 25eecb3d8
+linhas edicoes: 44 -> 44
+linhas partidas: 6756 -> 6756
+linhas classificacao_final: 722 -> 722
+linhas gols: 13465 -> 13468
+linhas cartoes: 0 -> 0
+linhas artilheiros: 23 -> 23
+linhas clubes: 108 -> 108
+linhas fases: 61 -> 61
+linhas tabelas_publicadas: 737 -> 737
+linhas conferencia: 44 -> 44
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 44 -> 44; sumiram []; novas []
+  1970/71 observacao mudou
+  1971/72 observacao mudou
+  1989/90 observacao mudou
+  1992/93 observacao mudou
+  1994/95 observacao mudou
+
+## classificacao_final
+ 1970/71:
+  ordem muda (24->24 clubes): 16:Pas Mashhad->Khane Javanan Isfahan; 17:Perspolis Rezaiyeh->Pas Mashhad; 18:Sahand Tabriz->Perspolis Rezaiyeh; 19:Taj Tabriz->Sahand Tabriz; 20:Khane Javanan Isfahan->Pas Hamedan (1970); 21:Pas Hamedan (1970)->Taj Tabriz; 23:Taj Kohgiluyeh->Arash Bandar Anzali; 24:Arash Bandar Anzali->Taj Kohgiluyeh
+ 1971/72:
+  ordem muda (27->27 clubes): 21:Pas Hamedan (1970)->Sam Lahijan; 22:Pas Mashhad->Nassaji Mazandaran; 23:Pas Borujerd->Pas Hamedan (1970); 24:Taj Sanandaj->Pas Mashhad; 25:Sam Lahijan->Pas Borujerd; 26:Nassaji Mazandaran->Pas Bandar Abbas; 27:Pas Bandar Abbas->Taj Sanandaj
+ 1989/90:
+  !! top3 ['Esteghlal', 'Persepolis', 'Daraei'] -> ['Esteghlal', 'Persepolis', 'Malavan']
+  ordem muda (22->22 clubes): 3:Daraei->Malavan; 4:Malavan->Daraei; 8:Tractor->Bank Sepah; 9:Bank Sepah->Tractor; 14:Pas Bushehr->Koma Shiraz; 15:Koma Shiraz->Pas Bushehr
+ 1992/93:
+  !! top3 ['Pas Tehran', 'Persepolis', 'Keshavarz'] -> ['Pas Tehran', 'Persepolis', 'Tractor']
+  ordem muda (16->16 clubes): 3:Keshavarz->Tractor; 4:Tractor->Keshavarz; 6:Polyacryl->Jonoob Ahvaz; 8:Malavan->Polyacryl; 9:Jonoob Ahvaz->Malavan; 12:Koma Shiraz->Nassaji Mazandaran; 13:Nassaji Mazandaran->Koma Shiraz
+ 1994/95:
+  ordem muda (24->24 clubes): 6:Machine Sazi->Esteghlal Ahvaz; 7:Esteghlal Ahvaz->Ararat; 8:Shahrdari Tabriz->Pas Tehran; 9:Ararat->Machine Sazi; 10:Jonoob Ahvaz->Malavan; 11:Pas Tehran->Shahrdari Tabriz; 12:Sepahan->Jonoob Ahvaz; 13:Malavan->Zob Ahan; 14:Naft Qaem Shahr->Sepahan; 15:Zob Ahan->Naft Qaem Shahr; 20:Nassaji Mazandaran->Sanat Naft; 22:Qods Sari->Nassaji Mazandaran; 23:Sanat Naft->Qods Sari
+
+## partidas 6756 -> 6756
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo publico: 1 jogos mudaram
+      2000-0149 Foolad x Tractor: '' -> '2000'
+  campo gols_texto: 1 jogos mudaram
+      2000-0149 Foolad x Tractor: "Naim Sa'davi (pen) 53; Alireza Pejman 69, Abdullah Riahi 88 - att 2,000" -> ''
+  campo data: 1 jogos mudaram
+      2021-0016 Paykan x Shahr Khodro: '2020-11-22' -> '2020-11-21'
+  campo observacao: 1 jogos mudaram
+      2021-0016: 'o ogol não tem o placar deste jogo: entra pela RSSSF' -> 'o ogol não tem o placar deste jogo: entra pela RSSSF; suspenso em 21/11/2020 e completado em 22/11/2020 (RSSSF iran2021: "Peykan abd Shahr Khodro [abandoned at 0-0]" em 21/11 e "Peykan 1-0 Shahr Khodro [remaining time]" em 22/11)'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 1
+      ('2020/21', 'Paykan', 'Shahr Khodro', '2020-11-22', '1', '0')
+
+## gols: 13465 -> 13468; partidas com contagem diferente 1; linhas só na base 8, só no novo 11
+    ('2000-0149', 0, 3)
+    trocas de nome (mesmo jogo e minuto): 8 em 6 pares
+      'bayatinia' -> 'Bayatinia' (2)
+      'Anis Me\x9aanovic' -> 'Anis Mešanovic' (2)
+      'Behnam Abolghasempur' -> 'Behnam Abolghasempour' (1)
+      'Behnam Abolghasempoor' -> 'Behnam Abolghasempour' (1)
+      'Behnam ABolghasempoor' -> 'Behnam Abolghasempour' (1)
+      'mansouri' -> 'Mansouri' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 23 -> 23; sumiram []; novos []
+
+## clubes 108 -> 108; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 1, só no novo 1
+    - {'temporada': '1999/00', 'jogos': '182', 'jogos_esperados': '182', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '425', 'gols_com_autor': '133', 'observacao': ''}
+    + {'temporada': '1999/00', 'jogos': '182', 'jogos_esperados': '182', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '425', 'gols_com_autor': '136', 'observacao': ''}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

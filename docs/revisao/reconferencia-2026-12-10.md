@@ -848,3 +848,18 @@ Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-br
 
 `achados.csv` em 02/01 (3): 3847 achados: 418 abertos (39 altos, 144 médios, 235 baixos), 2900 corrigidos, 527 `nao-e-erro`, 2 `sem-prova`.
 Abertos por dono: coleta-europa 141, coleta-asia 84, banco-painel 72, coleta-brasil 70, coleta-sulamerica 24, coleta-africa 20, coleta-concacaf 6, inventario 1.
+
+## 51. Ásia: reconferência do lote 1 (AS20) e das ligas do site e do bloco (AS22), 02/01/2027
+
+- **AS20 (idn, kuw, irq, vie, cam):** 48 corrigidos (todos os altos), 4 `sem-prova`, 1 `nao-e-erro`, 5 abertos; sobem irq-1,
+  vie-1, kuw-1 e cam-1; a idn-1 espera o RC5-596 (dois 3º sem base). Novo RC5-597: o bloco usa a D-268 sem isento (contra a D-295).
+- **AS22 (as 11 do site e a chn-1):** 18 corrigidos (os altos da chn-1), 4 abertos baixos; a chn-1 sobe pelo 41d747dda; recarregam
+  qat, ksa, uae, irn, tha, mas, uzb, kor (aus-1 pelo 2e90693bb: o 1e0f2837c tem a regressão RC5-604). Novos RC5-600 a 603 (altos de
+  rebaixamento, já no ar iguais) e RC5-604 a 615.
+- **Decisões:** D-309 (uae-1 2003/04 vice Shabab Al-Ahli), D-310 (chn-1 1961 os 19 pela D-263), D-311 (vie-1 1987 Wikipédia),
+  D-312 (duas Wikipédias como duas fontes), D-313 (grafias entre temporadas), D-314 (recarga com os altos já no ar).
+- **A coleta Ásia fica com 33 abertos, 4 altos.** 1ª revisão das 26 dos lotes 4 a 7 começou (AS23 a AS27; roteiro
+  `revisao/RC6/brutos/brief-as-1b-02-01.md`). Recados: 02/01 à Ásia e ao agente 1 (15º).
+
+`achados.csv` em 02/01 (4): 3867 achados: 367 abertos (27 altos, 125 médios, 215 baixos), 2966 corrigidos, 528 `nao-e-erro`, 6 `sem-prova`.
+Abertos por dono: coleta-europa 141, banco-painel 72, coleta-brasil 70, coleta-asia 33, coleta-sulamerica 24, coleta-africa 20, coleta-concacaf 6, inventario 1.

@@ -1,0 +1,78 @@
+# mas-1: base a13bc84eb -> novo 54add6fab
+linhas edicoes: 44 -> 44
+linhas partidas: 4427 -> 4427
+linhas classificacao_final: 550 -> 550
+linhas gols: 6741 -> 6741
+linhas cartoes: 0 -> 0
+linhas artilheiros: 18 -> 18
+linhas clubes: 42 -> 42
+linhas fases: 44 -> 44
+linhas tabelas_publicadas: 550 -> 550
+linhas conferencia: 44 -> 44
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 44 -> 44; sumiram []; novas []
+  2009 observacao mudou
+  2012 observacao mudou
+  2016 observacao mudou
+
+## classificacao_final
+
+## partidas 4427 -> 4427
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo data: 3 jogos mudaram
+      2023-0070 Negeri Sembilan x Kuala Lumpur City: '2023-05-14' -> '2023-03-11'
+      202425-0128 Sri Pahang x Kuching City: '2025-03-04' -> '2024-11-02'
+      202425-0134 Kuching City x Kedah Darul Aman: '2025-03-12' -> '2025-01-24'
+  campo observacao: 3 jogos mudaram
+      2023-0070: 'o ogol não tem o placar deste jogo: entra pela RSSSF' -> 'o ogol não tem o placar deste jogo: entra pela RSSSF; suspenso em 11/03/2023 e completado em 14/05/2023 (RSSSF malay2023: "abandoned at 0-0 in first half due to inclement weather" em 11/03 e "2-1 [remaining time]" em 14/05)'
+      202425-0128: '' -> 'suspenso em 02/11/2024 e completado em 04/03/2025 (RSSSF malay2025: "abandoned at 0-1 in 31\' due to heavy rain" em 02/11 e "0-2 [remaining 59\']" em 04/03; a hora do ogol, 22:00, é a do complemento)'
+      202425-0134: '' -> 'suspenso em 24/01/2025 e completado em 12/03/2025 (RSSSF malay2025: "abandoned at 0-0 in 16\' due to heavy rain" em 24/01 e "3-0 [remaining 74\']" em 12/03; a hora do ogol, 21:15, é a do complemento)'
+  campo hora: 2 jogos mudaram
+      202425-0128 Sri Pahang x Kuching City: '22:00' -> ''
+      202425-0134 Kuching City x Kedah Darul Aman: '21:15' -> ''
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 3
+      ('2023', 'Negeri Sembilan', 'Kuala Lumpur City', '2023-05-14', '2', '1')
+      ('2024/25', 'Sri Pahang', 'Kuching City', '2025-03-04', '0', '2')
+      ('2024/25', 'Kuching City', 'Kedah Darul Aman', '2025-03-12', '3', '0')
+
+## gols: 6741 -> 6741; partidas com contagem diferente 0; linhas só na base 53, só no novo 53
+    trocas de nome (mesmo jogo e minuto): 53 em 18 pares
+      'Ashaari Shamsuddin' -> 'Mohd Ashaari Shamsuddin' (16)
+      'Amri Yahyah' -> 'Mohd Amri Yahyah' (9)
+      'Francis Doe' -> 'Francis Doe Forkey' (8)
+      'Fazrul Hazli Kadri' -> 'Fazrul Hazli' (3)
+      'Shukor Adan Shukor Adan' -> 'Shukor Adan' (2)
+      'Mohd Fazrul Hazli Mohd Kadri' -> 'Fazrul Hazli Kadri' (2)
+      'Safiq Rahim' -> 'Mohd Safiq Rahim' (2)
+      'Nazrin Nawi' -> 'Mohd Nazrin Nawi' (1)
+      'Raimi Mohd Nor' -> 'Mohd Raimi Mohd Nor' (1)
+      "Riduwan M'aon" -> "Mohd Riduwan M'aon" (1)
+      'Mohd Farderin Kadir' -> 'Farderin Kadir' (1)
+      'Muhammad Afiq Azmi' -> 'Afiq Azmi' (1)
+      'Forkey Doe' -> 'Francis Forkey Doe' (1)
+      'Mohd Badhri Mohd Radzi' -> 'Badhri Radzi' (1)
+      'Muhammad Safawi Rasid' -> 'Safawi Rasid' (1)
+      'Muhammad Hadin Azman' -> 'Hadin Azman' (1)
+      'Amirul Hadi Zainal' -> 'Mohd Amirul Hadi Zainal' (1)
+      'Wan Zack Haikal Wan Noor' -> 'Wan Zack Haikal' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 18 -> 18; sumiram []; novos []
+
+## clubes 42 -> 42; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

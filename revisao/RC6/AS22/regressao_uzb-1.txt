@@ -1,0 +1,81 @@
+# uzb-1: base 7951df409 -> novo 04285b903
+linhas edicoes: 35 -> 35
+linhas partidas: 7902 -> 7902
+linhas classificacao_final: 539 -> 539
+linhas gols: 16264 -> 16264
+linhas cartoes: 6095 -> 6095
+linhas artilheiros: 27 -> 27
+linhas clubes: 42 -> 42
+linhas fases: 36 -> 36
+linhas tabelas_publicadas: 551 -> 551
+linhas conferencia: 35 -> 35
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 35 -> 35; sumiram []; novas []
+  2013 observacao mudou
+  2014 observacao mudou
+  2015 observacao mudou
+  2016 observacao mudou
+  2017 observacao mudou
+  2018 observacao mudou
+  2019 observacao mudou
+  2020 observacao mudou
+  2021 observacao mudou
+  2022 observacao mudou
+  2023 observacao mudou
+  2024 observacao mudou
+  2025 observacao mudou
+  2026 observacao mudou
+
+## classificacao_final
+
+## partidas 7902 -> 7902
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo hora: 7 jogos mudaram
+      2020-0133 Nasaf x OKMK: '' -> '18:00'
+      2020-0134 Mash'al Mubarek x Kokand 1912: '' -> '16:00'
+      2020-0135 Bunyodkor x Andijon: '' -> '18:00'
+      2020-0136 Metallurg Bekabad x Bukhara: '' -> '16:00'
+      2020-0137 Qizilqum x Lokomotiv Tashkent: '' -> '18:00'
+      2020-0138 Surkhon Termez x Pakhtakor: '' -> '15:30'
+      2020-0139 Sogdiana Jizzakh x Navbahor Namangan: '' -> '17:30'
+  campo observacao: 3 jogos mudaram
+      2019-0181: 'placar da RSSSF (1-0; o ogol dá 0-0): a tabela da RSSSF fecha com ele; data da RSSSF e do transfermarkt (o ogol dá 2019-11-30)' -> 'placar da RSSSF (1-0; o ogol dá 0-0): a tabela da RSSSF fecha com ele; suspenso em 30/11/2019 e completado em 01/12/2019'
+      2019-0182: '' -> 'suspenso em 30/11/2019 e completado em 01/12/2019'
+      2020-0164: 'data da RSSSF e do transfermarkt (o ogol dá 2020-11-25)' -> 'data da RSSSF e do transfermarkt (o ogol dá 2020-11-25); hora: o site da liga e o transfermarkt discordam (site 17:00, transfermarkt 15:15, hora de Tashkent; D-251)'
+  campo data: 2 jogos mudaram
+      2019-0181 Andijon x Qizilqum: '2019-12-01' -> '2019-11-30'
+      2019-0182 Kokand 1912 x Navbahor Namangan: '2019-12-01' -> '2019-11-30'
+  campo gols_texto: 1 jogos mudaram
+      2019-0182 Kokand 1912 x Navbahor Namangan: 'second half' -> ''
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 2
+      ('2019', 'Andijon', 'Qizilqum', '2019-12-01', '1', '0')
+      ('2019', 'Kokand 1912', 'Navbahor Namangan', '2019-12-01', '1', '1')
+
+## gols: 16264 -> 16264; partidas com contagem diferente 0; linhas só na base 189, só no novo 189
+    trocas de nome (mesmo jogo e minuto): 189 em 3 pares
+      'Igor Sergeev' -> 'Igor Sergeyev' (97)
+      'Dragan Cheran' -> 'Dragan Ćeran' (59)
+      'Dragan Ceran' -> 'Dragan Ćeran' (33)
+
+## cartoes: 6095 -> 6095; partidas com contagem diferente 0; linhas só na base 25, só no novo 25
+    trocas de nome (mesmo jogo e minuto): 25 em 2 pares
+      'Dragan Cheran' -> 'Dragan Ćeran' (24)
+      'Igor Sergeev' -> 'Igor Sergeyev' (1)
+
+## artilheiros 27 -> 27; sumiram []; novos []
+
+## clubes 42 -> 42; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

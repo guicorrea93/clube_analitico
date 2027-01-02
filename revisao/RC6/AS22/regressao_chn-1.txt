@@ -1,0 +1,146 @@
+# chn-1: base 153726db0 -> novo 41d747dda
+linhas edicoes: 67 -> 67
+linhas partidas: 8099 -> 8099
+linhas classificacao_final: 987 -> 989
+linhas gols: 15957 -> 15957
+linhas cartoes: 0 -> 0
+linhas artilheiros: 27 -> 27
+linhas clubes: 133 -> 133
+linhas fases: 81 -> 81
+linhas tabelas_publicadas: 1386 -> 1386
+linhas conferencia: 67 -> 67
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 67 -> 67; sumiram []; novas []
+
+## classificacao_final
+ 1963:
+  situacao Bayi Youth: '' -> 'rebaixado'
+  situacao Beijing Sports Teachers: '' -> 'rebaixado'
+  situacao Guangdong Meixian: '' -> 'rebaixado'
+  situacao Guangzhou FC: '' -> 'rebaixado'
+  situacao Heilongjiang: '' -> 'rebaixado'
+  situacao Liaoning B: '' -> 'rebaixado'
+  situacao Nanjing Army Unit: '' -> 'rebaixado'
+  situacao Shaanxi: '' -> 'rebaixado'
+  situacao Shanghai Yangpu: '' -> 'rebaixado'
+  situacao Shenyang Army Unit: '' -> 'rebaixado'
+  situacao Sichuan First City: '' -> 'rebaixado'
+  situacao Sichuan Youth: '' -> 'rebaixado'
+  situacao Wuhan Optics Valley: '' -> 'rebaixado'
+  situacao Yanbian Funde: '' -> 'rebaixado'
+  obs Beijing Sports Teachers: 'T.=Teachers' -> 'T.=Teachers; rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Nanjing Army Unit: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Bayi Youth: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Yanbian Funde: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Sichuan Youth: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Shaanxi: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Wuhan Optics Valley: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Heilongjiang: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Guangzhou FC: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Liaoning B: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Shenyang Army Unit: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Shanghai Yangpu: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Sichuan First City: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+  obs Guangdong Meixian: '' -> 'rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute (RSSSF chinahist: "top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964"; zuqiuziliao 1963a: "1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队")'
+ 1964:
+  situacao Shanghai Youth: '' -> 'rebaixado'
+  situacao Shenyang Youth: '' -> 'rebaixado'
+  obs Shenyang Youth: '' -> 'rebaixado: um dos 2 últimos (zuqiuziliao 1964a: "排名最后的两支球队降为次年乙级队"); na Division 2 de 1965 (RSSSF chinahist; subiram o Nanjing Army Unit e o Jilin)'
+  obs Shanghai Youth: '' -> 'rebaixado: um dos 2 últimos (zuqiuziliao 1964a: "排名最后的两支球队降为次年乙级队"); na Division 2 de 1965 (RSSSF chinahist; subiram o Nanjing Army Unit e o Jilin)'
+ 1973:
+  ordem muda (38->39 clubes): 8:Shandong Taishan->Wuhan Optics Valley; 9:Yunnan->Shandong Taishan; 10:Jiangsu FC->Yunnan; 11:Guangzhou Army Unit->Jiangsu FC; 12:Hebei->Guangzhou Army Unit; 13:Gansu->Hebei; 14:Kunming Army Unit->Gansu; 15:Inner Mongolia->Kunming Army Unit; 16:Anhui->Inner Mongolia; 17:Sichuan First City->Anhui; 18:Heilongjiang->Sichuan First City; 19:Xinjiang->Heilongjiang; 20:Liaoning Youth->Xinjiang; 21:Beijing Army Unit->Liaoning Youth; 22:Guangdong Youth->Beijing Army Unit; 23:Henan FC->Guangdong Youth; 24:Shenyang Army Unit->Henan FC; 25:Jiangxi->Shenyang Army Unit; 26:Guizhou->Jiangxi; 27:Shanghai Youth->Guizhou; 28:Zhejiang->Shanghai Youth; 29:Navy de Beijing->Zhejiang; 30:Beijing Youth->Navy de Beijing; 31:Tibet->Beijing Youth; 32:Fujian->Tibet; 33:Shaanxi->Fujian; 34:Guangxi->Shaanxi; 35:Qinghai->Guangxi; 36:Ji'nan Army Unit->Qinghai; 37:Air Force de Beijing->Ji'nan Army Unit
+  clubes sumiram [] novos ['Wuhan Optics Valley']
+  situacao Wuhan Optics Valley: None -> ''
+ 1977:
+  ordem muda (39->40 clubes): 6:Liaoning Whowin->Tianjin Jinmen Tiger; 7:Wuhan Optics Valley->Liaoning Whowin; 8:Fujian->Wuhan Optics Valley; 9:Hebei->Fujian; 10:Shandong Taishan->Hebei; 11:Shanghai Shenhua->Shandong Taishan; 12:Beijing Army Unit->Shanghai Shenhua; 13:Shaanxi->Beijing Army Unit; 14:Jiangsu FC->Shaanxi; 15:Yunnan->Jiangsu FC; 16:Xinjiang->Yunnan; 17:Yanbian Funde->Xinjiang; 18:Jiangxi->Yanbian Funde; 19:Kunming Army Unit->Jiangxi; 20:Liaoning Youth->Kunming Army Unit; 21:Guangdong Youth A->Liaoning Youth; 22:Sichuan First City->Guangdong Youth A; 23:Anhui->Sichuan First City; 24:Heilongjiang->Anhui; 25:Air Force de Beijing->Heilongjiang; 26:Shanxi->Air Force de Beijing; 27:Guangxi->Shanxi; 28:Guangdong Youth B->Guangxi; 29:Gansu->Guangdong Youth B; 30:Hunan->Gansu; 31:Beijing Youth->Hunan; 32:Qinghai->Beijing Youth; 33:Nanjing Army Unit->Qinghai; 34:Inner Mongolia->Nanjing Army Unit; 35:Henan FC->Inner Mongolia
+  clubes sumiram [] novos ['Tianjin Jinmen Tiger']
+  situacao Air Force de Beijing: '' -> 'rebaixado'
+  situacao Anhui: '' -> 'rebaixado'
+  situacao Beijing Youth: '' -> 'rebaixado'
+  situacao Chengdu Army Unit: '' -> 'rebaixado'
+  situacao Gansu: '' -> 'rebaixado'
+  situacao Guangdong Youth A: '' -> 'rebaixado'
+  situacao Guangdong Youth B: '' -> 'rebaixado'
+  situacao Guangxi: '' -> 'rebaixado'
+  situacao Guizhou: '' -> 'rebaixado'
+  situacao Heilongjiang: '' -> 'rebaixado'
+  situacao Henan FC: '' -> 'rebaixado'
+  situacao Hunan: '' -> 'rebaixado'
+  situacao Inner Mongolia: '' -> 'rebaixado'
+  situacao Jiangxi: '' -> 'rebaixado'
+  situacao Kunming Army Unit: '' -> 'rebaixado'
+  situacao Liaoning Youth: '' -> 'rebaixado'
+  situacao Nanjing Army Unit: '' -> 'rebaixado'
+  situacao Ningxia: '' -> 'rebaixado'
+  situacao Qinghai: '' -> 'rebaixado'
+  situacao Shanxi: '' -> 'rebaixado'
+  situacao Sichuan First City: '' -> 'rebaixado'
+  situacao Tianjin Jinmen Tiger: None -> ''
+  situacao Tibet: '' -> 'rebaixado'
+  situacao Xinjiang: '' -> 'rebaixado'
+  situacao Yanbian Funde: '' -> 'rebaixado'
+  obs Xinjiang: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Yanbian Funde: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Jiangxi: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Kunming Army Unit: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Liaoning Youth: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; time de juventude, dos 4 primeiros do campeonato nacional de juventude, que o zuqiuziliao 1977a inclui: "其中包括全国青年联赛前四名"; não está na Division 2 de 1978 da RSSSF)'
+  obs Guangdong Youth A: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; time de juventude, dos 4 primeiros do campeonato nacional de juventude, que o zuqiuziliao 1977a inclui: "其中包括全国青年联赛前四名"; não está na Division 2 de 1978 da RSSSF)'
+  obs Sichuan First City: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Anhui: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Heilongjiang: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Air Force de Beijing: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Shanxi: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Guangxi: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Guangdong Youth B: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; time de juventude, dos 4 primeiros do campeonato nacional de juventude, que o zuqiuziliao 1977a inclui: "其中包括全国青年联赛前四名"; não está na Division 2 de 1978 da RSSSF)'
+  obs Gansu: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Hunan: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Beijing Youth: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; time de juventude, dos 4 primeiros do campeonato nacional de juventude, que o zuqiuziliao 1977a inclui: "其中包括全国青年联赛前四名"; não está na Division 2 de 1978 da RSSSF)'
+  obs Qinghai: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Nanjing Army Unit: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Inner Mongolia: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Henan FC: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Chengdu Army Unit: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Tibet: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Guizhou: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+  obs Ningxia: '' -> 'rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: "NB: top-16 to first division 1978"; zuqiuziliao 1977a: "打进前16名的为1978年的甲级队，其余为乙级队"; na Division 2 de 1978 da RSSSF)'
+ 1982:
+  obs Air Force de Beijing: 'rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1984 (1983 sem campeonato nacional))' -> 'rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final); não está na 1ª divisão de 1983, que teve campeonato sem campeão nacional ("No Overall Champion because of National Games"): na Division 2 de 1983, que não jogou (RSSSF: "Air Force and Guangzhou Army Unit did not play")'
+  obs Guangzhou FC: 'rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1984 (1983 sem campeonato nacional))' -> 'rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final); não está na 1ª divisão de 1983, que teve campeonato sem campeão nacional ("No Overall Champion because of National Games"): na Division 2 de 1983 (2º)'
+  obs Guangzhou Army Unit: 'rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final; não está na 1ª divisão de 1984 (1983 sem campeonato nacional))' -> 'rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final); não está na 1ª divisão de 1983, que teve campeonato sem campeão nacional ("No Overall Champion because of National Games"): na Division 2 de 1983, que não jogou (RSSSF: "Air Force and Guangzhou Army Unit did not play")'
+ 1984:
+  situacao Anhui: '' -> 'rebaixado'
+  situacao Kunming Army Unit: '' -> 'rebaixado'
+  situacao Sichuan First City: '' -> 'rebaixado'
+  obs Sichuan First City: '' -> 'rebaixado: a China Cup de 1984 decidiu a 1ª divisão de 1985 (RSSSF chinahist: "NB: group winners qualified for first level 1985 along with first 12 teams"; zuqiuziliao 1984a: "凡获前16名者，定为1985年甲级队"); perdeu o Group 1 das posições 13-16 para o Nanjing Army Unit'
+  obs Kunming Army Unit: '' -> 'rebaixado: a China Cup de 1984 decidiu a 1ª divisão de 1985 (RSSSF chinahist: "NB: group winners qualified for first level 1985 along with first 12 teams"; zuqiuziliao 1984a: "凡获前16名者，定为1985年甲级队"); perdeu o Group 4 das posições 13-16 para o Tianjin Youth'
+  obs Anhui: '' -> 'rebaixado: a China Cup de 1984 decidiu a 1ª divisão de 1985 (RSSSF chinahist: "NB: group winners qualified for first level 1985 along with first 12 teams"; zuqiuziliao 1984a: "凡获前16名者，定为1985年甲级队"); não jogou a fase das posições 13-16 (RSSSF: "unclear why Anhui and Fujian did not enter this stage")'
+ 1991:
+  obs Tianjin Jinmen Tiger: ' -; rebaixado para a Jia B: último (Wikipédia zh 中国足球甲级A组联赛, 1990: "赛制同前一年", a queda dos dois últimos de 1989; RSSSF china91: "China Olympic XI and Tianjin did not participate in 1992")' -> ' -; rebaixado: último, saiu da Jia A (Wikipédia zh 中国足球甲级A组联赛, 1990: "赛制同前一年", a queda dos dois últimos de 1989); não jogou a liga de 1992 e voltou na Jia B de 1993 (RSSSF china91: "China Olympic XI and Tianjin did not participate in 1992"; china92: "promoted to new Jia B 1993, in which also Tianjin and Tianjin B were included")'
+
+## partidas 8099 -> 8099
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 15957 -> 15957; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 27 -> 27; sumiram []; novos []
+
+## clubes 133 -> 133; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

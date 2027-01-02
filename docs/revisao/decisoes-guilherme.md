@@ -241,6 +241,12 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-306 (Brasil, ES 1977, 02/01/2027):** Dentro de cada bloco da D-294, vale a campanha toda (D-295, sem isento), como o pacote: Vitória 5º; o Santos fica à frente do Leão; nenhum pódio muda. Ids: BR30-D1, RC5-491.
 - **D-307 (Brasil, jogos "cancelled"/"annulled", 02/01/2027):** Caso a caso: os 4 anulados de fato saem da conta (MG 1920-0031 e MG 1955-0039, jogados de novo; MG 1933-0060 e RN 1986-0026, sem novo jogo; D-59); os 8 em que a palavra é de outra linha da página (GO 1985-0153, MG 1958-0177, PB 1931-0026, PB 1932-0019, 0023, 0025, 0037, PE 1986-0071) ficam e contam, só sem a nota no texto dos autores; nenhum campeão nem vice muda. Ids: BR29-D1, RC5-509.
 - **D-308 (América do Sul, per-1 1931 e 1933, 02/01/2027):** o bônus fracionário da liga de reservas (D-267) fica na observação de cada clube, com a ordem e o 3º pela tabela oficial, como o CO-016, até o agente 1 aceitar fração no banco. Ids: SA19-D1, RC5-476.
+- **D-309 (Ásia, uae-1 2003/04, 02/01/2027):** O vice é o Shabab Al-Ahli, pela tabela do grupo do título na RSSSF (13 pontos contra 7; D-74) e pela Wikipédia en da temporada (vagas da AFC), com nota; muda o vice. Ids: AS22-D1.
+- **D-310 (Ásia, chn-1 1961, 02/01/2027):** Os 19 clubes dos torneios de cidade entram abaixo dos 9 do grupo final, pela fase alcançada e pela D-263, com nota (não havia 2ª divisão). Ids: AS22-D2.
+- **D-311 (Ásia, vie-1 1987, 02/01/2027):** Grupos A e C: ficam as tabelas da Wikipédia, com a nota de que a impressa da VFF não fecha (a D-74 e a D-287 valem para tabela que fecha); não muda a classificação final. Ids: AS20-D1, VIE1-003.
+- **D-312 (regra comum, duas Wikipédias, 02/01/2027):** A Wikipédia de duas línguas conta como duas fontes para o artilheiro (D-75) quando elas batem naquela temporada e divergem em outras (prova de que uma não copia a outra); caso: bhr-1 2006/07, 2019/20, 2020/21 e 2021/22, com nota. Ids: AS21-D1, BHR1-005.
+- **D-313 (regra comum, grafias do mesmo jogador, 02/01/2027):** Juntar grafias do mesmo jogador também entre temporadas, só quando ele está no mesmo clube em temporadas seguidas ou uma fonte com id do jogador confirma; na dúvida, ficam separados. Ids: AS22-D3.
+- **D-314 (Ásia, recarga das ligas do site, 02/01/2027):** Recarregar já as ligas da Ásia do site pelo commit de hoje, mesmo com os altos novos de rebaixamento (RC5 do AS22) abertos: o erro já está no ar igual (como a D-293); a aus-1 pelo 2e90693bb, sem a regressão da ordem. Ids: AS22-D4.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4173,6 +4179,19 @@ Respondida em 02/01 pela recomendação. Prova: revisao/RC6/brutos/decisoes_SA19
 | D | Assunto | Resposta |
 |---|---|---|
 | D-308 | América do Sul, per-1 1931 e 1933 | O bônus fracionário (D-267) fica na observação, como o CO-016, até o banco aceitar fração |
+
+## Decisões novas (02/01/2027, Ásia: reconferência do lote 1 e das ligas do site)
+
+Respondidas em 02/01 pela recomendação da revisão. Provas: revisao/RC6/brutos/decisoes_AS20.md, decisoes_AS21.md e decisoes_AS22.md.
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-309 | Ásia, uae-1 2003/04 | o vice é o Shabab Al-Ahli, pela tabela do grupo do título na RSSSF (13 pontos contra 7; D-74) e pela Wikipédia en da temporada (vagas da AFC), com not... |
+| D-310 | Ásia, chn-1 1961 | os 19 clubes dos torneios de cidade entram abaixo dos 9 do grupo final, pela fase alcançada e pela D-263, com nota (não havia 2ª divisão) |
+| D-311 | Ásia, vie-1 1987 | grupos A e C: ficam as tabelas da Wikipédia, com a nota de que a impressa da VFF não fecha (a D-74 e a D-287 valem para tabela que fecha); não muda a ... |
+| D-312 | regra comum, duas Wikipédias | a Wikipédia de duas línguas conta como duas fontes para o artilheiro (D-75) quando elas batem naquela temporada e divergem em outras (prova de que uma... |
+| D-313 | regra comum, grafias do mesmo jogador | juntar grafias do mesmo jogador também entre temporadas, só quando ele está no mesmo clube em temporadas seguidas ou uma fonte com id do jogador confi... |
+| D-314 | Ásia, recarga das ligas do site | recarregar já as ligas da Ásia do site pelo commit de hoje, mesmo com os altos novos de rebaixamento (RC5 do AS22) abertos: o erro já está no ar igual... |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

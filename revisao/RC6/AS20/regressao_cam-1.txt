@@ -1,0 +1,60 @@
+### cam-1: 8cc9b2b6f -> d0c890a47
+  edicoes: 41 -> 41
+  partidas: 2219 -> 2219
+  classificacao_final: 236 -> 236
+  gols: 682 -> 682
+  artilheiros: 0 -> 6
+  clubes: 53 -> 53
+  cartoes: 0 -> 0
+  fases: 54 -> 54
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+  2000:
+    - ('6', 'Royal Navy', '18', '7', '5', '6', '40', '27', '26', '', '')
+    + ('6', 'Royal Navy (Camboja)', '18', '7', '5', '6', '40', '27', '26', '', '')
+  2005:
+    - ('8', 'Royal Navy', '', '', '', '', '', '', '', '', '')
+    + ('8', 'Royal Navy (Camboja)', '', '', '', '', '', '', '', '', '')
+  2006:
+    - ('9', 'Royal Navy', '', '', '', '', '', '', '', '', '')
+    + ('9', 'Royal Navy (Camboja)', '', '', '', '', '', '', '', '', '')
+  2008: só observação mudou
+  2011:
+    - ('9', 'Prek Pra Keila', '18', '4', '3', '11', '16', '42', '15', '', '')
+    - ('10', 'Rithy Sen', '18', '0', '2', '16', '12', '90', '2', '', '')
+    + ('9', 'Prek Pra Keila', '18', '4', '3', '11', '16', '42', '15', '', 'rebaixado')
+    + ('10', 'Rithy Sen', '18', '0', '2', '16', '12', '90', '2', '', 'rebaixado')
+  2015: só observação mudou
+  2019:
+    - ('13', 'Kampong Cham', '26', '2', '0', '24', '10', '180', '6', '', '')
+    + ('13', 'Kampong Cham', '26', '2', '0', '24', '10', '180', '6', '', 'rebaixado')
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+   visitante: 5   ex: 2005-0011: 'Royal Navy' -> 'Royal Navy (Camboja)'; 2005-0012: 'Royal Navy' -> 'Royal Navy (Camboja)'; 2006-0002: 'Royal Navy' -> 'Royal Navy (Camboja)'
+   data: 2   ex: 2015-0060: '2015-08-02' -> '2015-08-01'; 2020-0072: '2020-08-17' -> '2020-08-16'
+   observacao: 2   ex: 2015-0060: '' -> 'suspenso em 01/08/2015 e completado em 02/08/2015'; 2020-0072: '' -> 'suspenso em 16/08/2020 e completado em 17/08/2020'
+   mandante: 2   ex: 2005-0004: 'Royal Navy' -> 'Royal Navy (Camboja)'; 2005-0026: 'Royal Navy' -> 'Royal Navy (Camboja)'
+  ids que mudaram de jogo (clubes diferentes): 7 ['2005-0004', '2005-0011', '2005-0012', '2005-0026', '2006-0002', '2006-0013', '2006-0016']
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 2, ganharam 0
+    mudou 2015-0060 2015-08-02 -> 2015-08-01 MOI Kompong Dewa x Phnom Penh Crown
+    mudou 2020-0072 2020-08-17 -> 2020-08-16 Asia Euro United x Boeung Ket
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+  + ('2005', 'Hok Sochivorn') Phnom Penh Crown 22 | RSSSF cambod05 ("Topscorer: 22 Hok Sochivorn (Hello United)") e Wikipédia en ("Hok Sochivorn (22 goals)")
+  + ('2009', 'Justine Uche Prince') Wat Phnom 21 | RSSSF cambod09 ("21 Justine Uch Prince (Spark FC)") e Wikipédia en ("Justine Uche Prince", Spark FC, 21)
+  + ('2014', 'Dzarma Bata') Preah Khan Reach Svay Rieng 23 | RSSSF cambod2014 ("Topscorer: 23 Dzarma Bata (Svay Rieng)") e Wikipédia en ("Dzarma Bata (23 goals)")
+  + ('2024/25', 'Andrés Nieto') Phnom Penh Crown 21 | Wikipédia en ("Top scorers": Andres Nieto e Ramon Tanque, 21) e transfermarkt (KHM1 2024/25: Ramon Tanque e Andrés Nieto, 21)
+  + ('2024/25', 'Ramon Tanque') Visakha 21 | Wikipédia en ("Top scorers": Andres Nieto e Ramon Tanque, 21) e transfermarkt (KHM1 2024/25: Ramon Tanque e Andrés Nieto, 21)
+  + ('2025/26', 'Kwame Peprah') Preah Khan Reach Svay Rieng 24 | Wikipédia en ("Kwame Peprah (24 goals)", PKR Svay Rieng) e transfermarkt (KHM1 2025/26: Kwame Peprah, Svay Rieng, 24)
+
+## clubes: sumidos ['Royal Navy'] novos ['Royal Navy (Camboja)']
+
+## cartões 0 -> 0

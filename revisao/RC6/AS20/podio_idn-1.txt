@@ -1,0 +1,56 @@
+### idn-1: e025d6539 -> c1ee7ee73
+  1993/94 ordem mudou em 6 linhas: [('8', 'Mataram Putra'), ('9', 'Mitra Kukar'), ('11', 'Arema'), ('12', 'BPD Jateng'), ('13', 'Gresik United'), ('14', 'Aceh Putra')]
+  1994/95 ordem mudou em 6 linhas: [('16', 'Persebaya Surabaya'), ('17', 'Persita Tangerang'), ('18', 'PSM Makassar'), ('19', 'PSMS Medan'), ('24', 'PSIS Semarang'), ('25', 'Persiku Kudus')]
+  1995/96 terceiro: 'Persipura Jayapura' -> 'Mitra Kukar'
+  1995/96 rebaixados: -[] +['BPD Jateng', 'Persegres Gresik']
+      + BPD Jateng: primeira fase, grupo oeste, 15º; desistiu antes da repescagem do rebaixamento e caiu (Wikipédia en 1995-96: "BPD Jateng withdrew from the competition before the play-offs began", "relegated = Persegre
+      + Persegres Gresik: primeira fase, grupo leste, 16º; rebaixado na repescagem com a Divisi I (Wikipédia en 1995-96: "relegated = Persegres, BPD Jateng"; Arsip Sepakbola Indonesia: "Persegres Gresik (D1) (D)", degradasi)
+  1995/96 ordem mudou em 16 linhas: [('3', 'Mitra Kukar'), ('4', 'Persipura Jayapura'), ('16', 'Assyabaab'), ('17', 'PSIS Semarang'), ('18', 'Persma Manado'), ('19', 'PSDS Deli Serdang'), ('20', 'Arema'), ('21', 'Semen Padang'), ('22', 'Medan Jaya'), ('23', 'Persema Malang'), ('24', 'PSMS Medan'), ('25', 'Persiba Balikpapan')]
+  1996/97 ordem mudou em 14 linhas: [('15', 'Gresik United'), ('16', 'PSBL Bandar Lampung'), ('17', 'Bontang'), ('18', 'Semen Padang'), ('19', 'PSP Padang'), ('20', 'PSIS Semarang'), ('23', 'Medan Jaya'), ('24', 'PSB Bogor'), ('25', 'Persema Malang'), ('26', 'PSDS Deli Serdang'), ('29', 'Mataram Putra'), ('30', 'Assyabaab')]
+  1998/99 terceiro: 'PSMS Medan' -> 'Persija Jakarta'
+  1998/99 rebaixados: -[] +['Persiba Balikpapan', 'Persikabo Bogor', 'Persita Tangerang']
+      + Persiba Balikpapan: primeira fase, grupo e, 6º; rebaixado (RSSSF indo99: "Relegated: Persiba (Balikpapan)"; Wikipédia en 1998-99 e Arsip)
+      + Persikabo Bogor: primeira fase, grupo centro, 6º; rebaixado na repescagem (RSSSF indo99: "Relegated after Playoffs: Persita (Tangerang) and Persikabo (Bogor)"; perdeu para o Gelora Dewata, 1-5 e 4-2 dado)
+      + Persita Tangerang: primeira fase, grupo b, 5º; rebaixado na repescagem (RSSSF indo99: "Relegated after Playoffs: Persita (Tangerang) and Persikabo (Bogor)"; perdeu para o Persiraja, 4-1 e 0-3)
+  1998/99 ordem mudou em 11 linhas: [('3', 'Persija Jakarta'), ('4', 'PSMS Medan'), ('17', 'Persipura Jayapura'), ('18', 'Persiba Balikpapan'), ('20', 'Medan Jaya'), ('21', 'Persikab Bandung'), ('22', 'Deltras'), ('23', 'PSBL Bandar Lampung'), ('24', 'Persita Tangerang'), ('25', 'PSP Padang'), ('26', 'PSIM Yogyakarta')]
+  1999/00 terceiro: 'Persija Jakarta' -> 'Persikota Tangerang'
+  1999/00 ordem mudou em 10 linhas: [('3', 'Persikota Tangerang'), ('4', 'Persija Jakarta'), ('6', 'Pelita Jaya'), ('7', 'Persijatim'), ('10', 'Semen Padang'), ('11', 'Persipura Jayapura'), ('12', 'Persiraja Banda Aceh'), ('13', 'Persebaya Surabaya'), ('18', 'Gresik United'), ('19', 'PSBL Bandar Lampung')]
+  2001 ordem mudou em 14 linhas: [('10', 'PSPS Pekanbaru'), ('11', 'Bontang'), ('12', 'Semen Padang'), ('13', 'Gresik United'), ('14', 'Persijatim'), ('15', 'Persema Malang'), ('16', 'PSBL Bandar Lampung'), ('17', 'Persipura Jayapura'), ('18', 'PSDS Deli Serdang'), ('19', 'Persikab Bandung'), ('20', 'Deltras'), ('21', 'PSS Sleman')]
+  2002 terceiro: 'PSM Makassar' -> 'Semen Padang'
+  2002 ordem mudou em 10 linhas: [('3', 'Semen Padang'), ('4', 'PSM Makassar'), ('10', 'Persikota Tangerang'), ('11', 'Pelita Jaya'), ('12', 'Persib Bandung'), ('13', 'Deltras'), ('14', 'Bontang'), ('15', 'PSS Sleman'), ('18', 'Persema Malang'), ('19', 'PSDS Deli Serdang')]
+  2003 rebaixados: -[] +['Perseden Denpasar']
+      + Perseden Denpasar: rebaixado na repescagem (RSSSF indo03, "Promotion/Relegation Playoff [in Solo]": "4.Perseden (Denpasar) ... Relegated"; Arsip: "Perseden Denpasar (D1) (D)")
+  2004 rebaixados: -['Deltras', 'PSPS Pekanbaru', 'Pelita Jaya'] +[]
+  2005 rebaixados: -[] +['Gresik United', 'PSPS Pekanbaru', 'Pelita Jaya']
+      + Gresik United: primeira fase, grupo leste, 14º; rebaixado: perdeu a repescagem dos quatro rebaixados pela vaga do Persebaya (RSSSF indo05: "4.Gresik United ... Relegated"; Wikipédia en 2005: Petrokimia Putra)
+      + PSPS Pekanbaru: primeira fase, grupo oeste, 14º; rebaixado: perdeu a repescagem dos quatro rebaixados pela vaga do Persebaya (RSSSF indo05: "3.PSPS (Pekanbaru) ... Relegated"; Wikipédia en 2005)
+      + Pelita Jaya: primeira fase, grupo leste, 13º; rebaixado: perdeu a repescagem dos quatro rebaixados pela vaga do Persebaya (RSSSF indo05, "Playoff Divisi Satu": "2.Pelita Jaya ... Relegated"; Wikipédia en 2005; o D
+  2005 ordem mudou em 6 linhas: [('14', 'Persela Lamongan'), ('15', 'Persmin Minahasa'), ('16', 'Persegi'), ('17', 'PSS Sleman'), ('18', 'Persita Tangerang'), ('19', 'Sriwijaya')]
+  2006 terceiro: 'Persmin Minahasa' -> 'Persekabpas Pasuruan'
+  2006 ordem mudou em 16 linhas: [('3', 'Persekabpas Pasuruan'), ('4', 'Persmin Minahasa'), ('12', 'Persema Malang'), ('13', 'Persipura Jayapura'), ('14', 'Persiter Ternate'), ('15', 'Bontang'), ('16', 'Sriwijaya'), ('17', 'Persikota Tangerang'), ('18', 'Persitara Jakarta Utara'), ('19', 'Persijap Jepara'), ('20', 'Persibom Bolaang Mongondow'), ('21', 'Deltras')]
+  2007 rebaixados: -[] +['PSDS Deli Serdang', 'PSIM Yogyakarta', 'PSS Sleman', 'PSSB Bireuen', 'Persebaya Surabaya', 'Persegi', 'Persekabpas Pasuruan', 'Persema Malang', 'Perseman Manokwari', 'Persibom Bolaang Mongondow', 'Persikabo Bogor', 'Persikota Tangerang', 'Persiraja Banda Aceh', 'Persis Solo', 'Persiter Ternate', 'Persma Manado', 'Persmin Minahasa', 'Semen Padang']
+      + PSDS Deli Serdang: primeira fase, grupo oeste, 14º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + PSIM Yogyakarta: primeira fase, grupo leste, 15º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + PSS Sleman: primeira fase, grupo oeste, 12º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + PSSB Bireuen: primeira fase, grupo oeste, 18º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + Persebaya Surabaya: primeira fase, grupo leste, 14º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + Persegi: primeira fase, grupo leste, 18º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + Persekabpas Pasuruan: primeira fase, grupo leste, 16º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + Persema Malang: primeira fase, grupo oeste, 13º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + Perseman Manokwari: primeira fase, grupo leste, 17º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + Persibom Bolaang Mongondow: primeira fase, grupo leste, 10º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + Persikabo Bogor: primeira fase, grupo oeste, 11º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + Persikota Tangerang: primeira fase, grupo oeste, 15º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + Persiraja Banda Aceh: primeira fase, grupo oeste, 17º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + Persis Solo: primeira fase, grupo leste, 11º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + Persiter Ternate: primeira fase, grupo leste, 6º; classificado para a Indonesia Super League nova (2008/09), desistiu ou foi excluído antes dela (RSSSF indo07: "Persiter and Persmin withdrew or were disqualified"; os l
+      + Persma Manado: primeira fase, grupo leste, 12º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+      + Persmin Minahasa: primeira fase, grupo leste, 8º; classificado para a Indonesia Super League nova (2008/09), desistiu ou foi excluído antes dela (RSSSF indo07: "Persiter and Persmin withdrew or were disqualified"; os l
+      + Semen Padang: primeira fase, grupo oeste, 16º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: "relegated = 18
+  2007 ordem mudou em 20 linhas: [('10', 'Persiter Ternate'), ('11', 'Persiba Balikpapan'), ('12', 'Persib Bandung'), ('13', 'Persela Lamongan'), ('14', 'Persmin Minahasa'), ('15', 'Persitara Jakarta Utara'), ('20', 'Persikabo Bogor'), ('21', 'PSS Sleman'), ('22', 'Persibom Bolaang Mongondow'), ('23', 'Persema Malang'), ('24', 'PSDS Deli Serdang'), ('25', 'Persis Solo')]
+  2008/09 rebaixados: -[] +['PSMS Medan']
+      + PSMS Medan: rebaixado na repescagem (RSSSF indo08: "Persebaya 1-1 PSMS [6-5 pen] ... NB: Persebaya promoted, PSMS relegated"; Wikipédia id 2008-09: R)
+  2010/11 rebaixados: -[] +['Bontang']
+      + Bontang: rebaixado na repescagem (RSSSF indo2011: "Bontang 2-3 Persidafon ... NB: Persidafon promoted, Bontang relegated"; Wikipédia id 2010-11: R)
+  2014 terceiro: 'Pelita Jaya' -> 'Arema'
+  2014 ordem mudou em 10 linhas: [('3', 'Arema'), ('4', 'Pelita Jaya'), ('12', 'PSM Makassar'), ('13', 'Sriwijaya'), ('14', 'Badak Lampung'), ('15', 'Persiram Raja Ampat'), ('16', 'Persepam Madura Utama'), ('17', 'Barito Putera'), ('18', 'Persik Kediri'), ('19', 'Gresik United')]

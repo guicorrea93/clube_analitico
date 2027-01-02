@@ -1,0 +1,72 @@
+# aus-1: base 8a0cad34d -> novo 2e90693bb
+linhas edicoes: 49 -> 49
+linhas partidas: 8384 -> 8384
+linhas classificacao_final: 643 -> 643
+linhas gols: 19001 -> 19001
+linhas cartoes: 11400 -> 11396
+linhas artilheiros: 44 -> 44
+linhas clubes: 55 -> 55
+linhas fases: 221 -> 221
+linhas tabelas_publicadas: 648 -> 648
+linhas conferencia: 49 -> 49
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 49 -> 49; sumiram []; novas []
+  2006/07 observacao mudou
+  2007/08 observacao mudou
+  2009/10 observacao mudou
+  2010/11 observacao mudou
+  2011/12 observacao mudou
+  2014/15 observacao mudou
+
+## classificacao_final
+
+## partidas 8384 -> 8384
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo observacao: 8 jogos mudaram
+      200607-0082: '' -> 'cartões: o sfcstatistics.com dá a expulsão de Ufuk Talay pelo 2º amarelo (amarelos aos 14 e aos 81); a ESPN dá amarelo aos 82 e vermelho aos 84: entra o 1º amarelo, sem minuto (o 14 só no sfcstatistics.com)'
+      200708-0042: '' -> 'cartões: o relato do jogo do ultimatenzsoccer.com dá 1 amarelo de Richard Johnson, aos 78, e nenhuma expulsão: o amarelo aos 81 da ESPN sai'
+      200910-0083: '' -> 'cartões: o sfcstatistics.com (aos 54) e o transfermarkt dão 1 amarelo de Matthew Smith e nenhum vermelho: o amarelo aos 57 da ESPN sai'
+      200910-0116: '' -> 'cartões: o ultimatenzsoccer.com (aos 60) e o transfermarkt dão 1 amarelo de Manny Muscat e nenhum vermelho: o amarelo aos 8 da ESPN sai (o ultimatenzsoccer.com dá aos 8 o de Tim Brown)'
+      200910-0142: 'com prorrogação; Sydney FC venceu nos pênaltis por 4-2' -> 'cartões: o sfcstatistics.com e a Wikipédia en (2010 A-League Grand Final) dão 1 amarelo de Sebastian Ryall, aos 26, e nenhum vermelho: o amarelo aos 82 da ESPN sai; com prorrogação; Sydney FC venceu nos pênaltis por 4-2'
+      201011-0020: '' -> 'cartões: a ficha do jogo do perthglory.com.au (Srhoj 52, Thompson 82) e o transfermarkt dão 1 amarelo de Matt Thompson e nenhum vermelho: o amarelo aos 52 da ESPN sai'
+      201112-0101: '' -> 'cartões: o transfermarkt dá a expulsão de Curtis Good pelo 2º amarelo (aos 90): entra o vermelho no minuto do 2º amarelo da ESPN (90+4)'
+      201415-0086: '' -> 'cartões: o ultimatenzsoccer.com dá 1 amarelo de Edson Montano (aos 17) e nenhum vermelho (o transfermarkt não dá cartão dele): o amarelo do minuto 0 da ESPN sai e fica o dos 13'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 19001 -> 19001; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 11400 -> 11396; partidas com contagem diferente 8; linhas só na base 6, só no novo 2
+    ('200607-0082', 5, 6)
+    ('200708-0042', 7, 6)
+    ('200910-0083', 4, 3)
+    ('200910-0116', 6, 5)
+    ('200910-0142', 7, 6)
+    ('201011-0020', 5, 4)
+    ('201112-0101', 5, 6)
+    ('201415-0086', 8, 7)
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 44 -> 44; sumiram []; novos []
+
+## clubes 55 -> 55; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 3, só no novo 3
+    - {'temporada': '1984', 'jogos': '350', 'jogos_esperados': '336', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '969', 'gols_com_autor': '869', 'observacao': ''}
+    - {'temporada': '1992/93', 'jogos': '191', 'jogos_esperados': '182', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '554', 'gols_com_autor': '552', 'observacao': ''}
+    - {'temporada': '1993/94', 'jogos': '191', 'jogos_esperados': '182', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '515', 'gols_com_autor': '509', 'observacao': ''}
+    + {'temporada': '1984', 'jogos': '350', 'jogos_esperados': '336', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '969', 'gols_com_autor': '867', 'observacao': ''}
+    + {'temporada': '1992/93', 'jogos': '191', 'jogos_esperados': '182', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '554', 'gols_com_autor': '551', 'observacao': ''}
+    + {'temporada': '1993/94', 'jogos': '191', 'jogos_esperados': '182', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '515', 'gols_com_autor': '508', 'observacao': ''}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

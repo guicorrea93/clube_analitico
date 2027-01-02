@@ -1,0 +1,95 @@
+# ksa-1: base 494ec3636 -> novo 7130102d8
+linhas edicoes: 69 -> 69
+linhas partidas: 5968 -> 5968
+linhas classificacao_final: 698 -> 698
+linhas gols: 15474 -> 15474
+linhas cartoes: 4801 -> 4801
+linhas artilheiros: 29 -> 29
+linhas clubes: 43 -> 43
+linhas fases: 114 -> 114
+linhas tabelas_publicadas: 670 -> 670
+linhas conferencia: 69 -> 69
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 69 -> 69; sumiram []; novas []
+
+## classificacao_final
+ 1981/82:
+  !! top3 ['Al-Ittihad', 'Al-Shabab', 'Al-Nassr'] -> ['Al-Ittihad', 'Al-Shabab', 'Al-Hilal']
+  ordem muda (20->20 clubes): 3:Al-Nassr->Al-Hilal; 4:Al-Ettifaq->Al-Nassr; 5:Al-Hilal->Al-Ettifaq
+  obs Al-Hilal: 'grupo B' -> 'grupo B; 3º pela disputa do 3º lugar (venceu o Al-Nassr; D-02)'
+  obs Al-Nassr: 'grupo A' -> 'grupo A; 4º pela disputa do 3º lugar (perdeu para o Al-Hilal; D-02)'
+ 1994/95:
+  !! top3 ['Al-Nassr', 'Al-Hilal', 'Al-Ettifaq'] -> ['Al-Nassr', 'Al-Hilal', 'Al-Riyadh']
+  ordem muda (12->12 clubes): 3:Al-Ettifaq->Al-Riyadh; 4:Al-Riyadh->Al-Ettifaq
+  obs Al-Riyadh: '' -> '3º pela disputa do 3º lugar (venceu o Al-Ettifaq; D-02)'
+  obs Al-Ettifaq: '' -> '4º pela disputa do 3º lugar (perdeu para o Al-Riyadh; D-02)'
+ 1997/98:
+  !! top3 ['Al-Hilal', 'Al-Shabab', 'Al-Najma de Unaizah'] -> ['Al-Hilal', 'Al-Shabab', 'Al-Ahli de Jeddah']
+  ordem muda (12->12 clubes): 3:Al-Najma de Unaizah->Al-Ahli de Jeddah; 4:Al-Ahli de Jeddah->Al-Najma de Unaizah
+  obs Al-Ahli de Jeddah: '' -> '3º pela disputa do 3º lugar (venceu o Al-Najma de Unaizah; D-02)'
+  obs Al-Najma de Unaizah: '' -> '4º pela disputa do 3º lugar (perdeu para o Al-Ahli de Jeddah; D-02)'
+ 2002/03:
+  !! top3 ['Al-Ittihad', 'Al-Ahli de Jeddah', 'Al-Nassr'] -> ['Al-Ittihad', 'Al-Ahli de Jeddah', 'Al-Qadsiah de Khobar']
+  ordem muda (12->12 clubes): 3:Al-Nassr->Al-Qadsiah de Khobar; 4:Al-Qadsiah de Khobar->Al-Nassr
+  obs Al-Qadsiah de Khobar: '' -> 'eliminado na 2ª fase do playoff, acima do eliminado na 1ª (fase alcançada, D-02)'
+  obs Al-Nassr: '' -> 'eliminado na 1ª fase do playoff (fase alcançada, D-02)'
+ 2003/04:
+  !! top3 ['Al-Shabab', 'Al-Ittihad', 'Al-Hilal'] -> ['Al-Shabab', 'Al-Ittihad', 'Al-Ahli de Jeddah']
+  ordem muda (12->12 clubes): 3:Al-Hilal->Al-Ahli de Jeddah; 4:Al-Ahli de Jeddah->Al-Hilal
+  obs Al-Ahli de Jeddah: '' -> 'eliminado na 2ª fase do playoff, acima do eliminado na 1ª (fase alcançada, D-02)'
+  obs Al-Hilal: '' -> 'eliminado na 1ª fase do playoff (fase alcançada, D-02)'
+
+## partidas 5968 -> 5968
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo observacao: 1 jogos mudaram
+      2002-0048: '' -> 'data incerta (a página: 11/12?; dia do ogol, 22/11/2001)'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 15474 -> 15474; partidas com contagem diferente 0; linhas só na base 205, só no novo 205
+    trocas de nome (mesmo jogo e minuto): 205 em 98 pares
+      'Obaid al-Dossari' -> 'Obaid Al-Dossari' (19)
+      'Saeed al-Owairan' -> 'Saeed Al-Owairan' (11)
+      'Nawwaf al-Temiat' -> 'Nawwaf Al-Temiat' (7)
+      'Sami al-Jaber' -> 'Sami Al-Jaber' (6)
+      'Ali al-Fheid' -> 'Ali Al-Fheid' (5)
+      'Fahad al-Khatib' -> 'Fahad Al-Khatib' (5)
+      'Abdulaziz al-Dossari' -> 'Abdulaziz Al-Dossari' (4)
+      'Mansour al-Moussa' -> 'Mansour Al-Moussa' (4)
+      'Marzouq al-Otaibi' -> 'Marzouq Al-Otaibi' (4)
+      'Youssouf al-Thunayyan' -> 'Youssouf Al-Thunayyan' (4)
+      'Ibrahim al-Suwayyed' -> 'Ibrahim Al-Suwayyed' (4)
+      'Abdulaziz Al-Saaran' -> "Abdulaziz Al-Sa'aran" (4)
+      'Suleyman al-Hadithi' -> 'Suleyman Al-Hadithi' (3)
+      'Fahad al-Hrifi' -> 'Fahad Al-Hrifi' (3)
+      'Ibrahim al-Eissa' -> 'Ibrahim Al-Eissa' (3)
+      'Saoud al-Qanat' -> 'Saoud Al-Qanat' (3)
+      'Khaled al-Sowaylem' -> 'Khaled Al-Sowaylem' (3)
+      'Fahad al-Hamdan' -> 'Fahad Al-Hamdan' (3)
+      'Fawwaz al-Qabalan' -> 'Fawwaz Al-Qabalan' (3)
+      "Nawwaf al-Sa'adoun" -> "Nawwaf Al-Sa'adoun" (3)
+      'Nawaf Al-Daajani' -> "Nawaf Al-Da'ajani" (3)
+      'al-Tayyeb Salem' -> 'Al-Tayyeb Salem' (2)
+      'Mubarak al-Saqri' -> 'Mubarak Al-Saqri' (2)
+      'Mansour al-Mowayneh' -> 'Mansour Al-Mowayneh' (2)
+      'Khaled al-Timawi' -> 'Khaled Al-Timawi' (2)
+
+## cartoes: 4801 -> 4801; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 29 -> 29; sumiram [('1998/99', 'Obaid al-Dossari', 'Al-Wehda de Meca')]; novos [('1998/99', 'Obaid Al-Dossari', 'Al-Wehda de Meca')]
+
+## clubes 43 -> 43; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

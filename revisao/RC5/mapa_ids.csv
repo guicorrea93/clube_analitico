@@ -594,3 +594,23 @@ RC5-592,SA19-N02,per-1,baixa,coleta-sulamerica
 RC5-593,AS21-N01,jor-1,baixa,coleta-asia
 RC5-594,AS21-N02,sgp-1,baixa,coleta-asia
 RC5-595,AS21-N03,tkm-1,baixa,coleta-asia
+RC5-596,AS20-N01,idn-1,media,coleta-asia
+RC5-597,AS20-N02,idn-1; irq-1; vie-1; kuw-1,media,coleta-asia
+RC5-598,AS20-N03,vie-1,baixa,coleta-asia
+RC5-599,AS20-N04,vie-1,baixa,coleta-asia
+RC5-600,AS22-N01,ksa-1,alta,coleta-asia
+RC5-601,AS22-N02,uae-1,alta,coleta-asia
+RC5-602,AS22-N03,aus-1,alta,coleta-asia
+RC5-603,AS22-N04,irn-1,alta,coleta-asia
+RC5-604,AS22-N05,aus-1,media,coleta-asia
+RC5-605,AS22-N06,uae-1,media,coleta-asia
+RC5-606,AS22-N07,jpn-1,baixa,coleta-asia
+RC5-607,AS22-N08,irn-1,baixa,coleta-asia
+RC5-608,AS22-N09,ksa-1,baixa,coleta-asia
+RC5-609,AS22-N10,uae-1,baixa,coleta-asia
+RC5-610,AS22-N11,irn-1,baixa,coleta-asia
+RC5-611,AS22-N12,uzb-1,baixa,coleta-asia
+RC5-612,AS22-N13,mas-1,baixa,coleta-asia
+RC5-613,AS22-N14,uzb-1,baixa,coleta-asia
+RC5-614,AS22-N15,chn-1,baixa,coleta-asia
+RC5-615,AS22-N16,qat-1,baixa,coleta-asia
