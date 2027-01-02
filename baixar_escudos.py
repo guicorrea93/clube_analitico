@@ -56,6 +56,10 @@ ERRADOS = {"Espírito Santo FC",            # era "Rive A.C.": escudo do Gálata
            "Chemie Leipzig",               # escudos de depois de 1990 em clubes da DDR, fora da época (CL-023, RC5-374)
            "Motor Suhl", "Stahl Eisenhüttenstadt", "Fortschritt Bischofswerda",
            "VSS Košice",                   # o do FC VSS Košice de hoje (RC5-374)
+           "Harimau Muda B",               # ogol: o do Harimau Muda A (RC5-617)
+           "Ninh Bình",                    # o clube de 2025 com o do Vissai Ninh Bình (RC5-617)
+           "Wat Phnom",                    # o do Chhlam Samuth (RC5-617)
+           "Navibank Sài Gòn",             # o do Quân Khu 4 (RC5-617)
            "Sanjoanense",                  # a de SP, com o da AD Sanjoanense de Portugal (CL4-030)
            "Universidad",                  # Honduras, com o do UCR da Costa Rica (CL4-031)
            "São Caetano EC",               # escudo do São Caetano futsal (CL4-034)

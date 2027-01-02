@@ -1560,3 +1560,34 @@ do main. Todas "-> OK".
 
 **Teste:** testar_telas com 646 telas, 0 erro (todas as abas das 7 que mudaram e das 5 novas, e duas telas de cada uma
 das outras 209).
+
+## Agente 1 (02/01/2027): RC5-616, RC5-617 e nome de grupo com escudo (16º recado da revisão)
+
+Nenhuma recarga; só o gerador, o baixar_escudos e os dados que eles mudam.
+
+- **Nome de grupo ou de jogador com escudo:**
+  - O mapa de escudos e cores (ESC/COR) de cada competição pegava todo texto entre aspas igual ao nome de um clube.
+  - Agora pega só os que estão em lugar de clube (`clubes_dos_dados`): participantes, tabelas, jogos (também
+    desempates e sem placar), artilheiros, pódio, acesso e rebaixados.
+  - Saem, por exemplo: "Sur" (chi-copa, per-1), "Peres" (sgp-1, bra-sp-1), "Santos" (vie-1 e vários estaduais),
+    "Everton", "Santa Cruz", "Central", "Córdoba". São nomes de grupo, cidade, estado ou jogador.
+  - Nenhum clube que aparece na competição perdeu escudo ou cor: por construção, o nome que sai não está em lugar de
+    clube naquela competição.
+- **RC5-616:**
+  - Na nota "Sem campeão", o pedaço "sem campeão: ..." do meio da observação sai quando o motivo (até o primeiro
+    parêntese ou dois-pontos) já foi dito antes. Quando o motivo é novo, fica sem o "sem campeão:".
+  - 57 notas mudam em 6 competições: nzl-2 48, chn-1 4, irq-1 2, jor-1 1, oma-1 1 e vie-1 1. Ex.: chn-1 1966 fica só
+    "Sem campeão: campeonato parado na primeira fase pela Revolução Cultural: a classificação é a tabela no momento da
+    suspensão."
+  - **Fica uma repetição parecida na chn-1 1983:** "sem campeão nacional (Jogos Nacionais): grupo norte (Tianjin) e
+    grupo sul (Guangdong)..." e "sem campeão nacional por causa dos Jogos Nacionais: Tianjin venceu o grupo norte e
+    Guangdong o grupo sul...". O texto é diferente, e a regra não tira: é do pacote.
+- **RC5-617:** em ERRADOS, com os arquivos apagados de data/escudos e do painel:
+  - Harimau Muda B (estava o do Harimau Muda A);
+  - Ninh Bình, o clube de 2025 (estava o do Vissai Ninh Bình, que fica);
+  - Wat Phnom (estava o do Chhlam Samuth);
+  - Navibank Sài Gòn (estava o do Quân Khu 4).
+- **Dois detalhes do recado do 15º:** anotados. O Singapore FA (8832, sgp-1 1995) também casou com a mas-1. chi-copa e
+  per-1 mudaram no 04a6f8bf9 pelo escudo e pela cor do "Sur"; esse caso é o primeiro item acima.
+- **Teste:** testar_telas com 595 telas, 0 erro (todas as abas das 9 com nota ou escudo mudados e duas telas de cada
+  uma das outras 212).

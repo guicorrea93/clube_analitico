@@ -109,6 +109,22 @@ CONTINENTE = {"CONMEBOL": "América do Sul", "UEFA": "Europa", "CONCACAF": "Amé
 GRUPO = {"liga": "Ligas", "copa": "Copas", "estadual": "Estaduais"}
 
 
+def clubes_dos_dados(d: dict) -> set[str]:
+    """Nomes que estão em lugar de clube nos dados de uma competição: participantes, tabelas, jogos (também os de
+    desempate e os sem placar), artilheiros, pódio e rebaixados."""
+    n = set(d.get("PART", {})) | set(d.get("ARTC", {})) | set(d.get("VIT", {}) if isinstance(d.get("VIT"), dict) else ())
+    for x in d.get("VIT", []) if isinstance(d.get("VIT"), list) else ():
+        n.add(x[0])
+    for e in d.get("ED", []):
+        n |= {e.get(k) for k in ("campeao", "vice", "terceiro", "cov")} | set(e.get("co") or [])
+    for e in d.get("EDS", []):
+        n |= {r[0] for r in e.get("tab", [])} | set(e.get("rb") or []) | set(e.get("ac") or [])
+        n |= {x for j in (e.get("xj") or []) + (e.get("sp") or []) for x in j[1:3]}
+        n |= {a[1] for a in (e.get("art") or []) + (e.get("artof") or []) if len(a) > 1 and isinstance(a[1], str)}
+    n.discard(None)
+    return n
+
+
 def catalogo(dados: dict) -> list[dict]:
     """Uma entrada por competição do seletor: slug, nome, rótulo dentro do país ("Série A", "1ª divisão", "Paulista"),
     país, bandeira, continente, grupo (Ligas, Copas, Estaduais) e período. Copia as bandeiras para painel/bandeiras/."""
@@ -1218,8 +1234,23 @@ def sem_ids(x: str | None) -> str | None:
 
 def nota_sem_campeao(obs: str) -> str:
     """"Sem campeão: ..." (D-31), sem repetir o "edição sem campeão" com que a observação do pacote às vezes começa
-    (nzl-1 2021: "Sem campeão: edição sem campeão: fase nacional cancelada")."""
-    t = re.sub(r"(?i)^\s*(edi[çc][ãa]o\s+)?sem\s+campe[ãa]o\s*[:;,.]\s*", "", obs).strip().rstrip(".")
+    (nzl-1 2021: "Sem campeão: edição sem campeão: fase nacional cancelada"), nem o motivo que a observação repete mais
+    adiante num pedaço "sem campeão: ..." (jor-1 1998, chn-1 1966: RC5-616). Esse pedaço sai quando o motivo (o texto
+    até o primeiro parêntese ou dois-pontos) já foi dito antes; senão fica, sem o "sem campeão:"."""
+    prefixo = re.compile(r"(?i)^\s*(edi[çc][ãa]o\s+)?sem\s+campe[ãa]o\s*[:;,.]\s*")
+    partes = []
+    for p in _partes(obs):
+        p = p.strip()
+        if not p:
+            continue
+        if prefixo.match(p):
+            p = prefixo.sub("", p).strip()
+            motivo = re.split(r"[(:]", p, maxsplit=1)[0].strip().rstrip(".").lower()
+            if partes and motivo and motivo in "; ".join(partes).lower():
+                continue
+        if p:
+            partes.append(p)
+    t = "; ".join(partes).strip().rstrip(".")
     return "Sem campeão: " + (t or "título não atribuído") + "."
 
 
@@ -3545,7 +3576,9 @@ def main() -> None:
     for slug, d in dados.items():   # só regrava o arquivo que mudou
         f = PAINEL / "dados" / f"{slug}.js"
         texto = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
-        nomes = sorted({no_json[s] for s in set(aspas.findall(texto)) if s in no_json})
+        # só os textos que estão em lugar de clube: nome de grupo ("Sur", vie-1 "Santos") ou de jogador ("Peres") igual ao de
+        # um clube não leva escudo nem cor (revisão de 02/01/2027)
+        nomes = sorted({no_json[s] for s in set(aspas.findall(texto)) if s in no_json} & clubes_dos_dados(d))
         texto = (texto[:-1] + ',"ESC":' + json.dumps({n: esc_todos[n] for n in nomes if n in esc_todos}, ensure_ascii=False, separators=(",", ":"))
                  + ',"COR":' + json.dumps({n: cor_todos[n] for n in nomes if n in cor_todos}, ensure_ascii=False, separators=(",", ":")) + "}")
         novo = ("window.DADOS_COMP = " + texto + ";" + os.linesep).encode("utf-8")   # como write_text
