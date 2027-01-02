@@ -1,0 +1,35 @@
+### oma-1: 43947e98e -> 797e123ca
+  edicoes: 51 -> 51
+  partidas: 4087 -> 4087
+  classificacao_final: 431 -> 431
+  gols: 680 -> 680
+  artilheiros: 0 -> 0
+  clubes: 40 -> 40
+  cartoes: 0 -> 0
+  fases: 42 -> 42
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+  2019/20:
+    - ('12', 'Oman Club', '26', '7', '6', '13', '21', '38', '27', '', '')
+    + ('12', 'Oman Club', '26', '7', '6', '13', '21', '38', '27', '', 'rebaixado')
+  2023/24:
+    - ('11', 'Bahla', '22', '4', '6', '12', '12', '25', '18', '', '')
+    + ('11', 'Bahla', '22', '4', '6', '12', '12', '25', '18', '', 'rebaixado')
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

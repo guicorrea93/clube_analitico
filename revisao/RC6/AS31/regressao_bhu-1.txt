@@ -1,0 +1,78 @@
+# bhu-1: base bbc09381 -> novo f4497fbfe
+linhas edicoes: 32 -> 32
+linhas partidas: 1077 -> 1084
+linhas classificacao_final: 186 -> 186
+linhas gols: 31 -> 31
+linhas cartoes: 0 -> 0
+linhas artilheiros: 8 -> 2
+linhas clubes: 50 -> 50
+linhas fases: 28 -> 28
+linhas tabelas_publicadas: 178 -> 178
+linhas conferencia: 32 -> 32
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 32 -> 32; sumiram []; novas []
+  2003 observacao mudou
+  2007 observacao mudou
+  2008 observacao mudou
+  2015 observacao mudou
+  2017 observacao mudou
+  2019 observacao mudou
+  2021 observacao mudou
+  2022 observacao mudou
+
+## classificacao_final
+ 2019:
+  situacao Phuentsholing United: '' -> 'rebaixado'
+  obs Phuentsholing United: '' -> 'rebaixado (Wikipédia en, 2019 Bhutan Premier League: "REL", "Relegated to 2020 Bhutan Super League"); não jogou o qualificatório (Super League) de 2020 nem a liga de 2020 (RSSSF bhutan2020)'
+ 2021:
+  situacao FC Gelephu: '' -> 'rebaixado'
+  situacao Gomo: '' -> 'rebaixado'
+  obs Gomo: '' -> 'rebaixado: sem a vaga automática (RSSSF: "bottom-5 not automatically qualified for 2022 season") e fora do qualificatório de 2022 (RSSSF bhutan2022, "Premier League Qualifiers 2022"); não está na liga de 2022'
+  obs FC Gelephu: '' -> 'rebaixado: sem a vaga automática (RSSSF: "bottom-5 not automatically qualified for 2022 season") e 7º no qualificatório de 2022 (RSSSF bhutan2022, "Gel-Sar United FC"), abaixo das 6 vagas; não está na liga de 2022'
+ 2022:
+  situacao FC Takin: '' -> 'rebaixado'
+  situacao Paro Rinpung: '' -> 'rebaixado'
+  obs FC Takin: '' -> 'rebaixado: sem a vaga automática (RSSSF: "bottom-4 not automatically qualified for 2023 season") e fora do qualificatório de 2023 (RSSSF bhutan2023, "Premier League Qualifiers 2023"); não está na liga de 2023'
+  obs Paro Rinpung: '' -> 'rebaixado: sem a vaga automática (RSSSF: "bottom-4 not automatically qualified for 2023 season") e fora do qualificatório de 2023 (RSSSF bhutan2023, "Premier League Qualifiers 2023"); não está na liga de 2023'
+
+## partidas 1077 -> 1084
+  ids sumiram (0): []
+  ids novos (7): ['2003-0006', '2007-0010', '2008-0011', '2008-0012', '2008-0013', '2008-0014', '2008-0015']
+    novo 2003-0006 2003-05-29 Druk United - Tensung fase=Liga
+    novo 2007-0010 2007-07-26 Transport United - Druk Stars fase=Liga
+    novo 2008-0011 2008-06-21 Druk Stars - Transport United fase=Liga
+    novo 2008-0012 2008-06-21 Tensung - Yeedzin fase=Liga
+    novo 2008-0013 2008-07-13 Yeedzin - Druk Stars fase=Liga
+    novo 2008-0014 2008-07-13 Druk Pol - Rigzung fase=Liga
+    novo 2008-0015 2008-08-02 Transport United - Druk Pol fase=Liga
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 31 -> 31; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 8 -> 2; sumiram [('2007', 'Passang Tshering', 'Transport United'), ('2015', 'Chencho Gyeltshen', ''), ('2017', 'Chencho Gyeltshen', ''), ('2019', 'Ellon Maxwell', ''), ('2021', 'Yeshi Dorji', ''), ('2022', 'Kazuo Homma', '')]; novos []
+    gols ('2024', 'Richard Gadze', ''): 27 -> 
+
+## clubes 50 -> 50; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 3, só no novo 3
+    - {'temporada': '2003', 'jogos': '5', 'jogos_esperados': '36', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '33', 'gols_com_autor': '0', 'observacao': ''}
+    - {'temporada': '2007', 'jogos': '9', 'jogos_esperados': '', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '63', 'gols_com_autor': '20', 'observacao': ''}
+    - {'temporada': '2008', 'jogos': '10', 'jogos_esperados': '21', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '72', 'gols_com_autor': '0', 'observacao': ''}
+    + {'temporada': '2003', 'jogos': '6', 'jogos_esperados': '36', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '33', 'gols_com_autor': '0', 'observacao': ''}
+    + {'temporada': '2007', 'jogos': '10', 'jogos_esperados': '', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '63', 'gols_com_autor': '20', 'observacao': ''}
+    + {'temporada': '2008', 'jogos': '15', 'jogos_esperados': '21', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '72', 'gols_com_autor': '0', 'observacao': ''}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

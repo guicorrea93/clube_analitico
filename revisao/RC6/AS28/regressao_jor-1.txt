@@ -1,0 +1,29 @@
+### jor-1: 36334c853 -> 330ac2616
+  edicoes: 74 -> 74
+  partidas: 4121 -> 4121
+  classificacao_final: 525 -> 525
+  gols: 1836 -> 1836
+  artilheiros: 15 -> 15
+  clubes: 40 -> 40
+  cartoes: 0 -> 0
+  fases: 59 -> 59
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

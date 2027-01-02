@@ -1,0 +1,63 @@
+# kor-1: base 579d7606b -> novo e3706d735
+linhas edicoes: 44 -> 44
+linhas partidas: 7391 -> 7391
+linhas classificacao_final: 463 -> 463
+linhas gols: 18659 -> 18659
+linhas cartoes: 25492 -> 25492
+linhas artilheiros: 44 -> 44
+linhas clubes: 26 -> 26
+linhas fases: 90 -> 90
+linhas tabelas_publicadas: 0 -> 0
+linhas conferencia: 44 -> 44
+linhas classificacao_rodada: 10091 -> 10091
+
+## edicoes: 44 -> 44; sumiram []; novas []
+
+## classificacao_final
+ 2026:
+  situacao Gimcheon Sangmu: '' -> 'rebaixado'
+  obs Gimcheon Sangmu: 'grupo B depois da divisão' -> 'grupo B depois da divisão; rebaixado por decisão da liga, fora da tabela: o acordo do time do Exército com Gimcheon acabou em 2026 e o clube recomeça na K League 2 em 2027 (Wikipédia en, 2026 K League 1: "They were relegated to the K League 2 regardless of the league table"; ko, 2026년 K리그1: "순위에 상관 없이 K리그2(2027년 시즌)로 자동강등")'
+  obs Gwangju FC: 'grupo B depois da divisão' -> 'grupo B depois da divisão; 12º; ganhou a repescagem contra o Seoul E-Land (2º da repescagem da K League 2): 1-1 em 09/12 e 2-1 na prorrogação em 12/12/2026, e ficou na K League 1 (Wikipédia en, 2026 K League 1, e ko, 2026년 K리그1)'
+
+## partidas 7391 -> 7391
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 18659 -> 18659; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 25492 -> 25492; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 44 -> 44; sumiram []; novos []
+
+## clubes 26 -> 26; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 38, só no novo 38
+    - {'temporada': '2026', 'rodada': '1', 'clube': 'Gangwon FC', 'posicao': '12', 'pontos': '0', 'jogos': '1', 'vitorias': '0', 'empates': '0', 'derrotas': '1', 'gols_pro': '1', 'gols_contra': '3', 'zona': 'meio'}
+    - {'temporada': '2026', 'rodada': '2', 'clube': 'Gangwon FC', 'posicao': '12', 'pontos': '0', 'jogos': '2', 'vitorias': '0', 'empates': '0', 'derrotas': '2', 'gols_pro': '1', 'gols_contra': '4', 'zona': 'meio'}
+    - {'temporada': '2026', 'rodada': '3', 'clube': 'Gangwon FC', 'posicao': '12', 'pontos': '1', 'jogos': '3', 'vitorias': '0', 'empates': '1', 'derrotas': '2', 'gols_pro': '2', 'gols_contra': '5', 'zona': 'meio'}
+    - {'temporada': '2026', 'rodada': '4', 'clube': 'Jeju United', 'posicao': '12', 'pontos': '1', 'jogos': '4', 'vitorias': '0', 'empates': '1', 'derrotas': '3', 'gols_pro': '2', 'gols_contra': '6', 'zona': 'meio'}
+    - {'temporada': '2026', 'rodada': '5', 'clube': 'Jeju United', 'posicao': '12', 'pontos': '2', 'jogos': '5', 'vitorias': '0', 'empates': '2', 'derrotas': '3', 'gols_pro': '3', 'gols_contra': '7', 'zona': 'meio'}
+    - {'temporada': '2026', 'rodada': '6', 'clube': 'Jeju United', 'posicao': '12', 'pontos': '5', 'jogos': '6', 'vitorias': '1', 'empates': '2', 'derrotas': '3', 'gols_pro': '4', 'gols_contra': '7', 'zona': 'meio'}
+    - {'temporada': '2026', 'rodada': '7', 'clube': 'Gwangju FC', 'posicao': '12', 'pontos': '6', 'jogos': '7', 'vitorias': '1', 'empates': '3', 'derrotas': '3', 'gols_pro': '4', 'gols_contra': '12', 'zona': 'meio'}
+    - {'temporada': '2026', 'rodada': '8', 'clube': 'Gwangju FC', 'posicao': '12', 'pontos': '6', 'jogos': '8', 'vitorias': '1', 'empates': '3', 'derrotas': '4', 'gols_pro': '5', 'gols_contra': '17', 'zona': 'meio'}
+    + {'temporada': '2026', 'rodada': '1', 'clube': 'Gangwon FC', 'posicao': '12', 'pontos': '0', 'jogos': '1', 'vitorias': '0', 'empates': '0', 'derrotas': '1', 'gols_pro': '1', 'gols_contra': '3', 'zona': 'rebaixamento'}
+    + {'temporada': '2026', 'rodada': '2', 'clube': 'Gangwon FC', 'posicao': '12', 'pontos': '0', 'jogos': '2', 'vitorias': '0', 'empates': '0', 'derrotas': '2', 'gols_pro': '1', 'gols_contra': '4', 'zona': 'rebaixamento'}
+    + {'temporada': '2026', 'rodada': '3', 'clube': 'Gangwon FC', 'posicao': '12', 'pontos': '1', 'jogos': '3', 'vitorias': '0', 'empates': '1', 'derrotas': '2', 'gols_pro': '2', 'gols_contra': '5', 'zona': 'rebaixamento'}
+    + {'temporada': '2026', 'rodada': '4', 'clube': 'Jeju United', 'posicao': '12', 'pontos': '1', 'jogos': '4', 'vitorias': '0', 'empates': '1', 'derrotas': '3', 'gols_pro': '2', 'gols_contra': '6', 'zona': 'rebaixamento'}
+    + {'temporada': '2026', 'rodada': '5', 'clube': 'Jeju United', 'posicao': '12', 'pontos': '2', 'jogos': '5', 'vitorias': '0', 'empates': '2', 'derrotas': '3', 'gols_pro': '3', 'gols_contra': '7', 'zona': 'rebaixamento'}
+    + {'temporada': '2026', 'rodada': '6', 'clube': 'Jeju United', 'posicao': '12', 'pontos': '5', 'jogos': '6', 'vitorias': '1', 'empates': '2', 'derrotas': '3', 'gols_pro': '4', 'gols_contra': '7', 'zona': 'rebaixamento'}
+    + {'temporada': '2026', 'rodada': '7', 'clube': 'Gwangju FC', 'posicao': '12', 'pontos': '6', 'jogos': '7', 'vitorias': '1', 'empates': '3', 'derrotas': '3', 'gols_pro': '4', 'gols_contra': '12', 'zona': 'rebaixamento'}
+    + {'temporada': '2026', 'rodada': '8', 'clube': 'Gwangju FC', 'posicao': '12', 'pontos': '6', 'jogos': '8', 'vitorias': '1', 'empates': '3', 'derrotas': '4', 'gols_pro': '5', 'gols_contra': '17', 'zona': 'rebaixamento'}
+
+## varreduras (novo)
+  0 achados

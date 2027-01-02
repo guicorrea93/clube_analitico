@@ -1,0 +1,150 @@
+### idn-1: c1ee7ee73 -> e8874797f
+  edicoes: 43 -> 43
+  partidas: 8909 -> 8909
+  classificacao_final: 872 -> 872
+  gols: 6637 -> 6637
+  artilheiros: 23 -> 35
+  clubes: 101 -> 101
+  cartoes: 0 -> 0
+  fases: 85 -> 85
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+  1994/95:
+    - ('5', 'Bandung Raya', '35', '20', '11', '4', '72', '29', '71', '', '')
+    - ('7', 'Pelita Jaya', '35', '24', '6', '5', '80', '30', '78', '', '')
+    - ('6', 'Assyabaab', '35', '18', '7', '10', '61', '51', '61', '', '')
+    + ('7', 'Assyabaab', '35', '18', '7', '10', '61', '51', '61', '', '')
+    + ('5', 'Pelita Jaya', '35', '24', '6', '5', '80', '30', '78', '', '')
+    + ('6', 'Bandung Raya', '35', '20', '11', '4', '72', '29', '71', '', '')
+  1995/96:
+    - ('5', 'Deltras', '33', '15', '10', '8', '51', '30', '55', '', '')
+    - ('11', 'Persita Tangerang', '31', '13', '9', '9', '43', '33', '48', '', '')
+    - ('9', 'Bontang', '33', '17', '7', '9', '57', '35', '55', '-3', '')
+    - ('10', 'Putra Samarinda', '33', '14', '7', '12', '46', '46', '49', '', '')
+    - ('7', 'Pelita Jaya', '31', '17', '7', '7', '53', '27', '58', '', '')
+    - ('6', 'Persikab Bandung', '31', '14', '7', '10', '45', '31', '49', '', '')
+    - ('8', 'Persib Bandung', '31', '14', '11', '6', '34', '18', '53', '', '')
+    + ('7', 'Bontang', '33', '17', '7', '9', '57', '35', '55', '-3', '')
+    + ('9', 'Persikab Bandung', '31', '14', '7', '10', '45', '31', '49', '', '')
+    + ('5', 'Pelita Jaya', '31', '17', '7', '7', '53', '27', '58', '', '')
+    + ('6', 'Persib Bandung', '31', '14', '11', '6', '34', '18', '53', '', '')
+    + ('11', 'Putra Samarinda', '33', '14', '7', '12', '46', '46', '49', '', '')
+    + ('10', 'Persita Tangerang', '31', '13', '9', '9', '43', '33', '48', '', '')
+    + ('8', 'Deltras', '33', '15', '10', '8', '51', '30', '55', '', '')
+  1996/97:
+    - ('12', 'Deltras', '23', '12', '2', '9', '40', '37', '38', '', '')
+    - ('8', 'Persiraja Banda Aceh', '23', '11', '2', '10', '27', '25', '35', '', '')
+    - ('9', 'Persma Manado', '23', '11', '5', '7', '35', '26', '38', '', '')
+    - ('10', 'Barito Putera', '23', '8', '6', '9', '25', '29', '30', '', '')
+    - ('11', 'Persipura Jayapura', '23', '11', '2', '10', '34', '28', '35', '', '')
+    - ('7', 'Arema', '23', '11', '5', '7', '30', '25', '38', '', '')
+    + ('7', 'Persma Manado', '23', '11', '5', '7', '35', '26', '38', '', '')
+    + ('11', 'Persiraja Banda Aceh', '23', '11', '2', '10', '27', '25', '35', '', '')
+    + ('12', 'Barito Putera', '23', '8', '6', '9', '25', '29', '30', '', '')
+    + ('9', 'Deltras', '23', '12', '2', '9', '40', '37', '38', '', '')
+    + ('10', 'Persipura Jayapura', '23', '11', '2', '10', '34', '28', '35', '', '')
+    + ('8', 'Arema', '23', '11', '5', '7', '30', '25', '38', '', '')
+  1998/99:
+    - ('3', 'Persija Jakarta', '12', '6', '5', '1', '19', '8', '23', '', '')
+    - ('5', 'Semen Padang', '14', '6', '6', '2', '26', '13', '24', '', '')
+    - ('6', 'Pelita Jaya', '14', '7', '4', '3', '18', '10', '25', '', '')
+    - ('7', 'Bontang', '14', '6', '3', '5', '14', '15', '21', '', '')
+    - ('4', 'PSMS Medan', '14', '7', '5', '2', '20', '16', '26', '', '')
+    - ('8', 'Persikota Tangerang', '14', '6', '4', '4', '17', '12', '22', '', '')
+    + ('7', 'Persikota Tangerang', '14', '6', '4', '4', '17', '12', '22', '', '')
+    + ('8', 'Bontang', '14', '6', '3', '5', '14', '15', '21', '', '')
+    + ('4', 'Persija Jakarta', '12', '6', '5', '1', '19', '8', '23', '', '')
+    + ('5', 'Pelita Jaya', '14', '7', '4', '3', '18', '10', '25', '', '')
+    + ('3', 'PSMS Medan', '14', '7', '5', '2', '20', '16', '26', '', '')
+    + ('6', 'Semen Padang', '14', '6', '6', '2', '26', '13', '24', '', '')
+  1999/00:
+    - ('6', 'Pelita Jaya', '29', '13', '9', '7', '35', '21', '48', '', '')
+    - ('7', 'Persijatim', '29', '14', '6', '9', '52', '32', '48', '', '')
+    - ('3', 'Persikota Tangerang', '29', '14', '8', '7', '43', '23', '50', '', '')
+    - ('4', 'Persija Jakarta', '29', '15', '10', '4', '52', '31', '55', '', '')
+    + ('3', 'Persija Jakarta', '29', '15', '10', '4', '52', '31', '55', '', '')
+    + ('7', 'Pelita Jaya', '29', '13', '9', '7', '35', '21', '48', '', '')
+    + ('6', 'Persijatim', '29', '14', '6', '9', '52', '32', '48', '', '')
+    + ('4', 'Persikota Tangerang', '29', '14', '8', '7', '43', '23', '50', '', '')
+  2001:
+    - ('5', 'Persita Tangerang', '29', '14', '4', '11', '45', '32', '46', '', '')
+    - ('15', 'Persema Malang', '25', '8', '9', '8', '23', '24', '33', '', '')
+    - ('17', 'Persipura Jayapura', '25', '10', '2', '13', '30', '37', '32', '', '')
+    - ('16', 'PSBL Bandar Lampung', '26', '8', '8', '10', '28', '30', '32', '', '')
+    - ('7', 'Barito Putera', '28', '12', '7', '9', '34', '27', '43', '', '')
+    - ('8', 'Arema', '28', '14', '4', '10', '31', '32', '46', '', '')
+    - ('14', 'Persijatim', '26', '9', '7', '10', '30', '36', '34', '', '')
+    - ('6', 'Persib Bandung', '29', '16', '2', '11', '25', '21', '50', '', '')
+    + ('5', 'Persib Bandung', '29', '16', '2', '11', '25', '21', '50', '', '')
+    + ('15', 'Persijatim', '26', '9', '7', '10', '30', '36', '34', '', '')
+    + ('7', 'Persita Tangerang', '29', '14', '4', '11', '45', '32', '46', '', '')
+    + ('17', 'PSBL Bandar Lampung', '26', '8', '8', '10', '28', '30', '32', '', '')
+    + ('16', 'Persipura Jayapura', '25', '10', '2', '13', '30', '37', '32', '', '')
+    + ('6', 'Arema', '28', '14', '4', '10', '31', '32', '46', '', '')
+    + ('8', 'Barito Putera', '28', '12', '7', '9', '34', '27', '43', '', '')
+    + ('14', 'Persema Malang', '25', '8', '9', '8', '23', '24', '33', '', '')
+  2002:
+    - ('8', 'Barito Putera', '25', '11', '6', '8', '32', '31', '39', '', '')
+    - ('7', 'Arema', '25', '12', '5', '8', '32', '29', '41', '', '')
+    - ('5', 'Persipura Jayapura', '25', '11', '4', '10', '45', '28', '37', '', '')
+    + ('5', 'Arema', '25', '12', '5', '8', '32', '29', '41', '', '')
+    + ('7', 'Barito Putera', '25', '11', '6', '8', '32', '31', '39', '', '')
+    + ('8', 'Persipura Jayapura', '25', '11', '4', '10', '45', '28', '37', '', '')
+  2005:
+    - ('7', 'Arema', '29', '13', '8', '8', '42', '23', '47', '', '')
+    - ('5', 'Persik Kediri', '29', '14', '4', '11', '47', '31', '46', '', '')
+    + ('5', 'Arema', '29', '13', '8', '8', '42', '23', '47', '', '')
+    + ('7', 'Persik Kediri', '29', '14', '4', '11', '47', '31', '46', '', '')
+  2006:
+    - ('3', 'Persekabpas Pasuruan', '29', '14', '7', '8', '45', '31', '49', '', '')
+    - ('4', 'Persmin Minahasa', '29', '16', '5', '8', '41', '30', '53', '', '')
+    + ('4', 'Persekabpas Pasuruan', '29', '14', '7', '8', '45', '31', '49', '', '')
+    + ('3', 'Persmin Minahasa', '29', '16', '5', '8', '41', '30', '53', '', '')
+  2007:
+    - ('6', 'Persik Kediri', '37', '18', '6', '13', '65', '57', '60', '', '')
+    - ('19', 'PSIS Semarang', '34', '13', '10', '11', '44', '34', '49', '', '')
+    - ('7', 'Persiwa Wamena', '37', '18', '7', '12', '59', '34', '61', '', '')
+    - ('27', 'Bontang', '34', '10', '9', '15', '33', '42', '39', '', '')
+    - ('5', 'Arema', '37', '16', '13', '8', '48', '32', '61', '', '')
+    + ('5', 'Persiwa Wamena', '37', '18', '7', '12', '59', '34', '61', '', '')
+    + ('7', 'Persik Kediri', '37', '18', '6', '13', '65', '57', '60', '', '')
+    + ('27', 'Bontang', '34', '10', '9', '15', '33', '42', '39', '', 'rebaixado')
+    + ('6', 'Arema', '37', '16', '13', '8', '48', '32', '61', '', '')
+    + ('19', 'PSIS Semarang', '34', '13', '10', '11', '44', '34', '49', '', 'rebaixado')
+  2014:
+    - ('6', 'Mitra Kukar', '26', '12', '6', '8', '42', '28', '42', '', '')
+    - ('5', 'Semen Padang', '26', '14', '6', '6', '40', '25', '48', '', '')
+    - ('7', 'Bhayangkara', '26', '14', '9', '3', '54', '22', '48', '-3', '')
+    + ('6', 'Semen Padang', '26', '14', '6', '6', '40', '25', '48', '', '')
+    + ('7', 'Mitra Kukar', '26', '12', '6', '8', '42', '28', '42', '', '')
+    + ('5', 'Bhayangkara', '26', '14', '9', '3', '54', '22', '48', '-3', '')
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+  + ('1979/80', 'Hadi Ismanto') Indonesia Muda 22 | Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia (galatama-1979-1980; a Wikipédia id, Galatama 1979–80, bate)
+  + ('1980/82', 'Syamsul Arifin') Mitra Kukar 30 | Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia (galatama-1980-1982; a Wikipédia id, Galatama 1980–82, bate)
+  + ('1983/84', 'Bambang Nurdiansyah') Yanita Utama 16 | Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia (galatama-1983-1984; o clube pelo Arsip e pela carreira do jogador nas Wikipédias en e id, Yanita Utama de 1983 a 1985: a lista da en dá Mercu Buana)
+  + ('1984', 'Bambang Nurdiansyah') Yanita Utama 13 | Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia (galatama-1984; a Wikipédia id, Galatama 1984, bate)
+  + ('1985', 'Bambang Nurdiansyah') Krama Yudha Tiga Berlian 9 | Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia (galatama-1985)
+  + ('1986/87', 'Ricky Yacobi') Arseto 9 | Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia (galatama-1986)
+  + ('1987/88', 'Nasrul Koto') Arseto 16 | Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia (galatama-1987-1988; a Wikipédia id, Galatama 1987–88, bate)
+  + ('1988/89', 'Dadang Kurnia') Bandung Raya 18 | Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia (galatama-1988-1989; a Wikipédia id, Galatama 1988–89, bate)
+  + ('1988/89', 'Mecky Tata') Arema 18 | Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia (galatama-1988-1989; a Wikipédia id, Galatama 1988–89, bate)
+  + ('1990', 'Bambang Nurdiansyah') Pelita Jaya 15 | Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia (galatama-1990; a Wikipédia id, Galatama 1990, bate)
+  + ('1990/92', 'Singgih Pitono') Arema 21 | Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia (galatama-1990-1992; a Wikipédia id, Galatama 1990–1992, bate)
+  + ('1992/93', 'Singgih Pitono') Arema 16 | Wikipédia en (List of Indonesian football champions) e Arsip Sepakbola Indonesia (galatama-1992-1993)
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

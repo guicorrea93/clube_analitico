@@ -1,0 +1,57 @@
+# mas-1: base 54add6fab -> novo 52999cf74
+linhas edicoes: 44 -> 44
+linhas partidas: 4427 -> 4427
+linhas classificacao_final: 550 -> 550
+linhas gols: 6741 -> 6741
+linhas cartoes: 0 -> 0
+linhas artilheiros: 18 -> 18
+linhas clubes: 42 -> 42
+linhas fases: 44 -> 44
+linhas tabelas_publicadas: 550 -> 550
+linhas conferencia: 44 -> 44
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 44 -> 44; sumiram []; novas []
+  1997 observacao mudou
+  2003 observacao mudou
+  2005 observacao mudou
+  2009 observacao mudou
+  2012 observacao mudou
+  2016 observacao mudou
+
+## classificacao_final
+ 2009:
+  situacao Sri Pahang: '' -> 'rebaixado'
+  obs Sri Pahang: 'rebaixado em campo (13º) e readmitido pelas desistências do Kuala Muda Naza e do UPB-MyTeam (RSSSF malay09: "Pahang later reprieved from relegation")' -> 'rebaixado em campo (13º; RSSSF malay09: "Relegated"); ficou na liga de 2010 pelas desistências do Kuala Muda Naza e do UPB-MyTeam ("Pahang later reprieved from relegation due to withdrawals of Kuala Muda and UPB-MyTeam for 2010"; D-319)'
+
+## partidas 4427 -> 4427
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 6741 -> 6741; partidas com contagem diferente 0; linhas só na base 12, só no novo 12
+    trocas de nome (mesmo jogo e minuto): 12 em 5 pares
+      'Rapasi' -> 'Laszlo Repasi' (4)
+      'Repasi' -> 'Laszlo Repasi' (3)
+      'Nizaruddin Yusoff' -> 'Nizaruddin Yusof' (2)
+      "Saufi Sa'adi" -> 'Saufi Saadi' (2)
+      'K.Nanthakumar' -> 'K.Nantha Kumar' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 18 -> 18; sumiram []; novos []
+
+## clubes 42 -> 42; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

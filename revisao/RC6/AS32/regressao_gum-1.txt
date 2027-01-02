@@ -1,0 +1,117 @@
+# gum-1: base b2778463 -> novo 2f7f5c9fe
+linhas edicoes: 35 -> 35
+linhas partidas: 1328 -> 1386
+linhas classificacao_final: 205 -> 205
+linhas gols: 12 -> 12
+linhas cartoes: 0 -> 0
+linhas artilheiros: 12 -> 12
+linhas clubes: 59 -> 59
+linhas fases: 77 -> 82
+linhas tabelas_publicadas: 302 -> 302
+linhas conferencia: 35 -> 35
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 35 -> 35; sumiram []; novas []
+  2002 observacao mudou
+  2003 observacao mudou
+  2004 observacao mudou
+  2005 observacao mudou
+  2006 observacao mudou
+
+## classificacao_final
+
+## partidas 1328 -> 1386
+  ids sumiram (0): []
+  ids novos (58): ['2002-0042', '2002-0043', '2002-0044', '2002-0045', '2002-0046', '2002-0047', '2002-0048', '2002-0049', '2002-0050', '2002-0051', '2003-0063', '2003-0064', '2003-0065', '2003-0066', '2003-0067', '2003-0068', '2003-0069', '2003-0070', '2003-0071', '2003-0072', '2003-0073', '2004-0043', '2004-0044', '2004-0045', '2004-0046', '2004-0047', '2004-0048', '2004-0049', '2004-0050', '2004-0051', '2004-0052', '2004-0053', '2004-0054', '2004-0055', '2004-0056', '2004-0057', '2005-0024', '2005-0025', '2005-0026', '2005-0027']
+    novo 2002-0042 2002-05-05 Quality Distributors - Carpet Masters fase=Spring League: disputa do 7º lugar
+    novo 2002-0043 2002-09-15 Toyota 4-Runners - Carpet Masters fase=Fall League: fase regular
+    novo 2002-0044 2002-10-27 Guam Insurance Adjusters - Toyota 4-Runners fase=Fall League: fase regular
+    novo 2002-0045 2002-11-03 Toyota 4-Runners - Pumas (Guam) fase=Fall League: fase regular
+    novo 2002-0046  Guam Shipyard - Guam Insurance Adjusters fase=Fall League: fase regular
+    novo 2002-0047  Pumas (Guam) - Quality Distributors fase=Fall League: fase regular
+    novo 2002-0048  Crushers FC - Toyota 4-Runners fase=Fall League: fase regular
+    novo 2002-0049  Carpet Masters - Blue Dragons fase=Fall League: fase regular
+    novo 2002-0050 2002-11-17 Blue Dragons - Tigers FC (Guam) fase=Fall League: repescagem
+    novo 2002-0051 2002-12-01 Crushers FC - Guam Shipyard fase=Fall League: semifinais
+    novo 2003-0063 2003-03-16 Tigers FC (Guam) - Crushers FC fase=Spring League: fase regular
+    novo 2003-0064 2003-03-16 Pumas (Guam) - Blue Dragons B fase=Spring League: fase regular
+    novo 2003-0065 2003-05-25 Quality Distributors - Frank Cable fase=Spring League: fase regular
+    novo 2003-0066 2003-06-01 Dededo A - Blue Dragons fase=Spring League: fase regular
+    novo 2003-0067 2003-06-01 Blue Dragons B - Frank Cable fase=Spring League: fase regular
+    novo 2003-0068 2003-06-08 Dededo B - Quality Distributors fase=Spring League: fase regular
+    novo 2003-0069 2003-06-22 Tigers FC (Guam) - Blue Dragons fase=Spring League: fase regular
+    novo 2003-0070 2003-08-10 Guam Shipyard - Crushers FC fase=Spring League: semifinais
+    novo 2003-0071 2003-12-07 Tigers FC (Guam) - Carpet Masters fase=Fall League: fase regular
+    novo 2003-0072 2003-12-28 Pumas (Guam) - Tigers FC (Guam) fase=Fall League: fase regular
+    novo 2003-0073 2003-12-28 Guam U-19 - Toyota 4-Runners fase=Fall League: fase regular
+    novo 2004-0043 2004-04-18 Guam Korea TV - Carpet Masters fase=Spring League: fase regular
+    novo 2004-0044 2004-04-25 Quality Distributors - Carpet Masters fase=Spring League: fase regular
+    novo 2004-0045 2004-05-02 Guam U-18 - Crushers FC fase=Spring League: fase regular
+    novo 2004-0046 2004-05-02 Pumas (Guam) - Guam Korea TV fase=Spring League: fase regular
+    novo 2004-0047 2004-05-02 Carpet Masters - Guam Shipyard fase=Spring League: fase regular
+    novo 2004-0048 2004-05-09 Guam Korea TV - Crushers FC fase=Spring League: fase regular
+    novo 2004-0049 2004-05-09 Guam Shipyard - Pumas (Guam) fase=Spring League: fase regular
+    novo 2004-0050 2004-05-16 Guam Korea TV - Quality Distributors fase=Spring League: fase regular
+    novo 2004-0051 2004-05-16 Pumas (Guam) - Carpet Masters fase=Spring League: fase regular
+    novo 2004-0052 2004-05-16 Guam Shipyard - Crushers FC fase=Spring League: fase regular
+    novo 2004-0053 2004-05-23 Guam Korea TV - Guam Shipyard fase=Spring League: fase regular
+    novo 2004-0054 2004-06-13 Crushers FC - Carpet Masters fase=Spring League: fase regular
+    novo 2004-0055 2004-07-04 Quality Distributors - Carpet Masters fase=Spring League: quartas de final
+    novo 2004-0056 2004-07-04 Guam U-18 - Crushers FC fase=Spring League: quartas de final
+    novo 2004-0057 2004-07-11 Pumas (Guam) - Quality Distributors fase=Spring League: semifinais
+    novo 2005-0024 2005-04-15 Quality Distributors - Military United fase=Spring League: fase regular
+    novo 2005-0025 2005-04-17 Crushers FC - Pumas (Guam) fase=Spring League: fase regular
+    novo 2005-0026 2005-04-17 Big Blue - Guam Shipyard fase=Spring League: fase regular
+    novo 2005-0027 2005-04-23 FSM Recycling - Military United fase=Spring League: fase regular
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 12 -> 12; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 12 -> 12; sumiram []; novos []
+
+## clubes 59 -> 59; sumiram []; novos []
+
+## fases: linhas só na base 19, só no novo 24
+    - {'temporada': '2002', 'ordem': '3', 'fase': 'Spring League: disputa do 5º lugar', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    - {'temporada': '2002', 'ordem': '4', 'fase': 'Spring League: disputa do 3º lugar', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    - {'temporada': '2002', 'ordem': '5', 'fase': 'Spring League: final', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    - {'temporada': '2002', 'ordem': '6', 'fase': 'Fall League: fase regular', 'tipo': 'liga', 'num_grupos': '', 'formato_serie': 'pontos_corridos', 'criterio': 'pontos, confronto direto, saldo de gols'}
+    - {'temporada': '2002', 'ordem': '7', 'fase': 'Fall League: quartas de final', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    - {'temporada': '2002', 'ordem': '8', 'fase': 'Fall League: semifinais', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    - {'temporada': '2002', 'ordem': '9', 'fase': 'Fall League: disputa do 3º lugar', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    - {'temporada': '2002', 'ordem': '10', 'fase': 'Fall League: final', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    + {'temporada': '2002', 'ordem': '3', 'fase': 'Spring League: disputa do 7º lugar', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    + {'temporada': '2002', 'ordem': '4', 'fase': 'Spring League: disputa do 5º lugar', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    + {'temporada': '2002', 'ordem': '5', 'fase': 'Spring League: disputa do 3º lugar', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    + {'temporada': '2002', 'ordem': '6', 'fase': 'Spring League: final', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    + {'temporada': '2002', 'ordem': '7', 'fase': 'Fall League: fase regular', 'tipo': 'liga', 'num_grupos': '', 'formato_serie': 'pontos_corridos', 'criterio': 'pontos, confronto direto, saldo de gols'}
+    + {'temporada': '2002', 'ordem': '8', 'fase': 'Fall League: repescagem', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    + {'temporada': '2002', 'ordem': '9', 'fase': 'Fall League: quartas de final', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+    + {'temporada': '2002', 'ordem': '10', 'fase': 'Fall League: semifinais', 'tipo': 'mata_mata', 'num_grupos': '', 'formato_serie': 'jogo_unico', 'criterio': ''}
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 5, só no novo 5
+    - {'temporada': '2002', 'jogos': '41', 'jogos_esperados': '', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '230', 'gols_com_autor': '0', 'observacao': ''}
+    - {'temporada': '2003', 'jogos': '62', 'jogos_esperados': '', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '471', 'gols_com_autor': '0', 'observacao': ''}
+    - {'temporada': '2004', 'jogos': '42', 'jogos_esperados': '', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '228', 'gols_com_autor': '0', 'observacao': ''}
+    - {'temporada': '2005', 'jogos': '23', 'jogos_esperados': '', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '175', 'gols_com_autor': '0', 'observacao': ''}
+    - {'temporada': '2006', 'jogos': '80', 'jogos_esperados': '', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '544', 'gols_com_autor': '0', 'observacao': ''}
+    + {'temporada': '2002', 'jogos': '51', 'jogos_esperados': '', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '230', 'gols_com_autor': '0', 'observacao': ''}
+    + {'temporada': '2003', 'jogos': '73', 'jogos_esperados': '', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '471', 'gols_com_autor': '0', 'observacao': ''}
+    + {'temporada': '2004', 'jogos': '57', 'jogos_esperados': '', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '228', 'gols_com_autor': '0', 'observacao': ''}
+    + {'temporada': '2005', 'jogos': '35', 'jogos_esperados': '', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '175', 'gols_com_autor': '0', 'observacao': ''}
+    + {'temporada': '2006', 'jogos': '90', 'jogos_esperados': '', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '544', 'gols_com_autor': '0', 'observacao': ''}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  3 achados
+   jogo repetido ('2006-06-01', 'Samurai Restaurant', 'Crushers FC') x2
+   clube com 2 jogos no dia ('2006-06-01', 'Samurai Restaurant')
+   clube com 2 jogos no dia ('2006-06-01', 'Crushers FC')

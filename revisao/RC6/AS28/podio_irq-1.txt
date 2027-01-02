@@ -1,0 +1,8 @@
+### irq-1: 8f7115acd -> 6732e4038
+  2004/05 ordem mudou em 10 linhas: [('5', 'Al-Najaf'), ('6', 'Al-Naft'), ('7', 'Erbil'), ('8', 'Duhok'), ('9', 'Karbalaa'), ('10', 'Al-Kut'), ('11', 'Al-Karkh'), ('12', 'Al-Shorta'), ('21', 'Kirkuk'), ('22', 'Sirwan')]
+  2005/06 ordem mudou em 6 linhas: [('5', 'Al-Shorta'), ('6', 'Karbalaa'), ('7', 'Al-Talaba'), ('8', 'Al-Minaa'), ('9', 'Samarra'), ('10', 'Duhok')]
+  2006/07 ordem mudou em 7 linhas: [('5', 'Al-Minaa'), ('6', 'Al-Shorta'), ('7', 'Karbalaa'), ('9', 'Duhok'), ('10', 'Sirwan'), ('11', 'Al-Sinaa'), ('12', 'Al-Naft')]
+  2007/08 ordem mudou em 8 linhas: [('5', 'Karbalaa'), ('6', 'Al-Najaf'), ('7', 'Al-Shorta'), ('10', 'Al-Kahrabaa'), ('11', 'Al-Talaba'), ('12', 'Kirkuk'), ('13', 'Pires'), ('14', 'Naft Al-Basra')]
+  2009/10 ordem mudou em 6 linhas: [('6', 'Al-Sinaa'), ('7', 'Karbalaa'), ('8', 'Al-Shorta'), ('9', 'Al-Najaf'), ('11', 'Naft Al-Basra'), ('12', 'Al-Kahrabaa')]
+  2014/15 ordem mudou em 4 linhas: [('5', 'Naft Al-Basra'), ('6', 'Al-Zawraa'), ('7', 'Amanat Baghdad'), ('8', 'Duhok')]
+  2015/16 ordem mudou em 5 linhas: [('14', 'Al-Kahrabaa'), ('15', 'Naft Al-Basra'), ('16', 'Al-Karkh'), ('17', 'Al-Hudood'), ('18', 'Al-Samawa')]

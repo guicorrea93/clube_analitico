@@ -1,0 +1,49 @@
+### kuw-1: 98d61c848 -> 246ac1a65
+  edicoes: 64 -> 64
+  partidas: 3885 -> 3885
+  classificacao_final: 630 -> 630
+  gols: 1602 -> 1602
+  artilheiros: 3 -> 2
+  clubes: 19 -> 19
+  cartoes: 0 -> 0
+  fases: 96 -> 96
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+  1998/99:
+    - ('13', 'Al-Sulaibikhat', '21', '7', '1', '13', '23', '47', '22', '', '')
+    - ('5', 'Al-Arabi de Kuwait City', '21', '9', '5', '7', '31', '22', '34', '2', '')
+    - ('12', 'Al-Fahaheel', '21', '4', '4', '13', '24', '47', '15', '-1', '')
+    - ('6', 'Al-Yarmouk de Mishref', '21', '10', '3', '8', '29', '28', '34', '1', '')
+    + ('12', 'Al-Sulaibikhat', '21', '7', '1', '13', '23', '47', '22', '', '')
+    + ('5', 'Al-Yarmouk de Mishref', '21', '10', '3', '8', '29', '28', '34', '1', '')
+    + ('13', 'Al-Fahaheel', '21', '4', '4', '13', '24', '47', '15', '-1', '')
+    + ('6', 'Al-Arabi de Kuwait City', '21', '9', '5', '7', '31', '22', '34', '2', '')
+  2012/13: só observação mudou
+  2017/18: só observação mudou
+  2019/20: só observação mudou
+  2020/21:
+    - ('13', 'Al-Yarmouk de Mishref', '14', '2', '2', '10', '22', '36', '8', '', '')
+    - ('14', 'Al-Tadamon de Farwaniya', '14', '2', '2', '10', '14', '31', '8', '', '')
+    + ('13', 'Al-Yarmouk de Mishref', '14', '2', '2', '10', '22', '36', '8', '', 'rebaixado')
+    + ('14', 'Al-Tadamon de Farwaniya', '14', '2', '2', '10', '14', '31', '8', '', 'rebaixado')
+  2025/26: só observação mudou
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+  - ('2000/01', 'Faraj Laheeb') 10
+  ~ ('2000/01', 'Bashar Abdullah') {'temporada': '2000/01', 'jogador': 'Bashar Abdullah', 'clube': 'Al-Salmiya', 'gols': '10', 'fonte': 'soma dos gols com autor (131 de 131); confere com a Wikipédia ar (10 gols)'} -> {'temporada': '2000/01', 'jogador': 'Bashar Abdullah', 'clube': 'Al-Salmiya', 'gols': '10', 'fonte': 'soma dos gols com autor (131 de 131); confere com a Wikipédia ar (10 gols); a RSSSF dá também Faraj Laheeb (Al-Kuwait), 10 (fica fora: uma fonte só, D-75)'}
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

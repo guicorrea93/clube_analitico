@@ -1,0 +1,87 @@
+# mng-1: base e67674a0 -> novo 1fd86ade5
+linhas edicoes: 58 -> 58
+linhas partidas: 1725 -> 1725
+linhas classificacao_final: 269 -> 269
+linhas gols: 195 -> 195
+linhas cartoes: 0 -> 0
+linhas artilheiros: 1 -> 1
+linhas clubes: 57 -> 57
+linhas fases: 67 -> 67
+linhas tabelas_publicadas: 241 -> 241
+linhas conferencia: 58 -> 58
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 58 -> 58; sumiram []; novas []
+  2006 observacao mudou
+  2009 observacao mudou
+  2010 observacao mudou
+  2024/25 observacao mudou
+
+## classificacao_final
+ 2006:
+  ordem muda (12->12 clubes): 7:Ulaanbaataryn Mazaalaynuud->SP Falcons; 8:SP Falcons->Ulaanbaataryn Mazaalaynuud
+ 2015:
+  situacao Soyombiin Barsuud: '' -> 'rebaixado'
+  obs Soyombiin Barsuud: '' -> 'rebaixado: a tabela da 2ª divisão (1st League) de 2016 da RSSSF o marca "[R]" ("3.Soëmbyn Barsuud 17 10 1 6 47-27 31 [R]"), e a liga de 2016 não o tem'
+ 2021/22:
+  situacao BCH Lions: '' -> 'rebaixado'
+  obs BCH Lions: '' -> 'último em campo; ficou na 1ª divisão pela desistência ou exclusão do Athletic 220 (RSSSF: "BCH Lions reprieved from relegation due to withdrawal or exclusion Athletic 220 FC"); com a marca de rebaixado pela D-319'
+
+## partidas 1725 -> 1725
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo observacao: 7 jogos mudaram
+      2007-0034: '' -> 'a página dá dois jogos do UB United no mesmo dia (um dos dois deve ser de outro dia, que não se sabe)'
+      2007-0036: '' -> 'a página dá dois jogos do UB United no mesmo dia (um dos dois deve ser de outro dia, que não se sabe)'
+      2007-0070: 'mando trocado: a lista da RSSSF dá Ulaanbaataryn Unaganuud 10-0 UB United, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá UB United 0-10 Ulaanbaataryn Unaganuud' -> 'mando trocado: a lista da RSSSF dá Ulaanbaataryn Unaganuud 10-0 UB United, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá UB United 0-10 Ulaanbaataryn Unaganuud; a página dá dois jogos do UB United no mesmo dia (um dos dois deve ser de outro dia, que não se sabe)'
+      2007-0072: 'mando trocado: a lista da RSSSF dá Khoromkhon 6-1 UB United, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá UB United 1-6 Khoromkhon' -> 'mando trocado: a lista da RSSSF dá Khoromkhon 6-1 UB United, com o mesmo mando do outro jogo do par; a matriz de resultados da Wikipédia dá UB United 1-6 Khoromkhon; a página dá dois jogos do UB United no mesmo dia (um dos dois deve ser de outro dia, que não se sabe)'
+      202425-0047: '' -> 'mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro)'
+      202425-0048: '' -> 'mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro)'
+      202425-0049: '' -> 'mando pelo ogol e pelo Soccerway (a lista da RSSSF dá o outro)'
+  campo mandante: 3 jogos mudaram
+      202425-0047 SP Falcons x FC Ulaanbaatar: 'FC Ulaanbaatar' -> 'SP Falcons'
+      202425-0048 Khoromkhon x Brera Ilch: 'Brera Ilch' -> 'Khoromkhon'
+      202425-0049 Khovdyn Khuleguud x Khangarid: 'Khangarid' -> 'Khovdyn Khuleguud'
+  campo visitante: 3 jogos mudaram
+      202425-0047 SP Falcons x FC Ulaanbaatar: 'SP Falcons' -> 'FC Ulaanbaatar'
+      202425-0048 Khoromkhon x Brera Ilch: 'Khoromkhon' -> 'Brera Ilch'
+      202425-0049 Khovdyn Khuleguud x Khangarid: 'Khovdyn Khuleguud' -> 'Khangarid'
+  campo gols_mandante: 2 jogos mudaram
+      202425-0048 Khoromkhon x Brera Ilch: '0' -> '3'
+      202425-0049 Khovdyn Khuleguud x Khangarid: '3' -> '1'
+  campo gols_visitante: 2 jogos mudaram
+      202425-0048 Khoromkhon x Brera Ilch: '3' -> '0'
+      202425-0049 Khovdyn Khuleguud x Khangarid: '1' -> '3'
+  campo resultado_especial: 1 jogos mudaram
+      2010-0020 Ulaanbaataryn Unaganuud x Erchim: '' -> 'vit_v'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 3
+      ('2024/25', 'FC Ulaanbaatar', 'SP Falcons', '2025-03-15', '0', '0')
+      ('2024/25', 'Brera Ilch', 'Khoromkhon', '2025-03-15', '0', '3')
+      ('2024/25', 'Khangarid', 'Khovdyn Khuleguud', '2025-03-16', '3', '1')
+
+## gols: 195 -> 195; partidas com contagem diferente 0; linhas só na base 1, só no novo 1
+    trocas de nome (mesmo jogo e minuto): 1 em 1 pares
+      'Garmagnaj' -> 'Gardmagnaj' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 1 -> 1; sumiram []; novos []
+
+## clubes 57 -> 57; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 1, só no novo 1
+    - {'temporada': '2024/25', 'jogos': '135', 'jogos_esperados': '135', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '614', 'gols_com_autor': '0', 'observacao': '2024-08-18 Khoromkhon 2-0 Brera Ilch (ogol 0-2); 2025-03-15 FC Ulaanbaatar 0-0 SP Falcons (ogol 0-1); 2025-03-15 Brera Ilch 0-3 Khoromkhon (ogol 0-2)'}
+    + {'temporada': '2024/25', 'jogos': '135', 'jogos_esperados': '135', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '614', 'gols_com_autor': '0', 'observacao': '2024-08-18 Khoromkhon 2-0 Brera Ilch (ogol 0-2); tabela RSSSF x Wikipédia, Khovdyn Khuleguud: 27 9-5-13 72-61 x 27 9-5-13 69-61'}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  2 achados
+   clube com 2 jogos no dia ('2007-07-28', 'UB United')
+   clube com 2 jogos no dia ('2007-08-24', 'UB United')

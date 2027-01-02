@@ -1,0 +1,87 @@
+# tpe-1: base b62d87ac -> novo c0e60da89
+linhas edicoes: 41 -> 41
+linhas partidas: 1229 -> 1229
+linhas classificacao_final: 288 -> 288
+linhas gols: 1511 -> 1511
+linhas cartoes: 1344 -> 1344
+linhas artilheiros: 1 -> 5
+linhas clubes: 37 -> 37
+linhas fases: 46 -> 46
+linhas tabelas_publicadas: 217 -> 217
+linhas conferencia: 41 -> 41
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 41 -> 41; sumiram []; novas []
+
+## classificacao_final
+ 1993:
+  obs Maritime College: 'outro participante, sem a ordem (a RSSSF só tem a lista)' -> 'outro participante, sem a ordem (a RSSSF só tem a lista); rebaixado pela RSSSF (taiwan8693: "Maritime College [relegated]"), e não está em 1994; a tabela "Promotions and relegations" da Wikipédia en (Enterprise Football League) dá "Relegations: None" em 1993: fica a RSSSF'
+ 1994:
+  obs Ming Chuan University: 'a ordem da tabela da RSSSF' -> 'a ordem da tabela da RSSSF; rebaixado pela RSSSF (taiwan94: "7.Ming Chuan ... Relegated"); a tabela "Promotions and relegations" da Wikipédia en dá "Jing-feng, Thunderbird" em 1994 (a Wikipédia trata o Jing-feng como o Ming Chuan, que a decisão de 24/12/2026 separou): fica a RSSSF'
+
+## partidas 1229 -> 1229
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo observacao: 16 jogos mudaram
+      2005-0001: '' -> 'nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Chen Chi-feng = 陳啟峰, Hsu Ming-feng = 徐明楓'
+      2005-0002: '' -> 'nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Wang Chien-hsiang = 王建祥'
+      2005-0003: '' -> 'nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Ko Hung-chi = 柯宏奇, Li Chin-tsung = 李金聰'
+      2005-0004: 'RSSSF: "inferred; reported 1-4"' -> 'RSSSF: "inferred; reported 1-4"; nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Juan Chun-shan = 阮俊杉'
+      2005-0005: '' -> 'nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Wang Cheng-ming = 王政銘'
+      2005-0007: '' -> 'nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Lai Wen-chi = 賴文啟'
+      2005-0008: '' -> 'nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Li Kuan-i = 李冠毅'
+      2005-0009: '' -> 'nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Ko Hung-chi = 柯宏奇, Huang Jui-ying = 黃瑞瑩'
+      2005-0011: '' -> 'nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Huang Wei = 黃瑋, Chou Yun-ta = 周昀達, Chin Chih-cheng = 金志城'
+      2005-0053: '' -> 'nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Hung Tzu-cheng = 洪賜丞, Lin Cheng-pang = 林正邦'
+      2005-0054: '' -> 'nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Tsai Chih-chieh = 蔡志傑, Li Chin-tsung = 李金聰, Hsu Hsiang-yu = 徐祥育, Chang Wu-yeh = 張武業'
+      2005-0055: '' -> 'nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Kuo Chun-yi = 郭俊億'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 1511 -> 1511; partidas com contagem diferente 0; linhas só na base 17, só no novo 17
+    trocas de nome (mesmo jogo e minuto): 17 em 17 pares
+      '陳啟峰' -> 'Chen Chi-feng' (1)
+      '王建祥' -> 'Wang Chien-hsiang' (1)
+      '柯宏奇' -> 'Ko Hung-chi' (1)
+      '王政銘' -> 'Wang Cheng-ming' (1)
+      '賴文啟' -> 'Lai Wen-chi' (1)
+      '黃瑋' -> 'Huang Wei' (1)
+      '周昀達' -> 'Chou Yun-ta' (1)
+      '金志城' -> 'Chin Chih-cheng' (1)
+      '洪賜丞' -> 'Hung Tzu-cheng' (1)
+      '蔡志傑' -> 'Tsai Chih-chieh' (1)
+      '李金聰' -> 'Li Chin-tsung' (1)
+      '徐祥育' -> 'Hsu Hsiang-yu' (1)
+      '郭俊億' -> 'Kuo Chun-yi' (1)
+      'Pan Kuao-kai' -> 'Pan Kuao-Kai' (1)
+      'Huang Wen-cheng (黃文成)' -> 'Huang Wen-cheng' (1)
+      'Huang Tzu-jung (黃子榮)' -> 'Huang Tzu-jung' (1)
+      'Hung Chung-yu (洪仲宇)' -> 'Hung Chung-yu' (1)
+
+## cartoes: 1344 -> 1344; partidas com contagem diferente 0; linhas só na base 10, só no novo 10
+    trocas de nome (mesmo jogo e minuto): 10 em 10 pares
+      '徐明楓' -> 'Hsu Ming-feng' (1)
+      '李金聰' -> 'Li Chin-tsung' (1)
+      '阮俊杉' -> 'Juan Chun-shan' (1)
+      '王政銘' -> 'Wang Cheng-ming' (1)
+      '李冠毅' -> 'Li Kuan-i' (1)
+      '柯宏奇' -> 'Ko Hung-chi' (1)
+      '黃瑞瑩' -> 'Huang Jui-ying' (1)
+      '林正邦' -> 'Lin Cheng-pang' (1)
+      'Chang Wu-yeh (張武業)' -> 'Chang Wu-yeh' (1)
+      'Huang Tzu-jung (黃子榮)' -> 'Huang Tzu-jung' (1)
+
+## artilheiros 1 -> 5; sumiram []; novos [('2020', 'Ange Kouamé', 'Tatung'), ('2021', 'Marc Fenelus', 'Tainan City'), ('2023', 'Wei-Chieh Huang', 'AC Taipei'), ('2024', 'Mauricio Cortés', 'Tainan City')]
+
+## clubes 37 -> 37; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

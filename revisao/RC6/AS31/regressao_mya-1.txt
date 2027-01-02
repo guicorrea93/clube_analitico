@@ -1,0 +1,90 @@
+# mya-1: base c7316093 -> novo 05cf28f99
+linhas edicoes: 30 -> 30
+linhas partidas: 2192 -> 2192
+linhas classificacao_final: 292 -> 292
+linhas gols: 4052 -> 4052
+linhas cartoes: 0 -> 0
+linhas artilheiros: 1 -> 5
+linhas clubes: 45 -> 45
+linhas fases: 24 -> 24
+linhas tabelas_publicadas: 301 -> 301
+linhas conferencia: 30 -> 30
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 30 -> 30; sumiram []; novas []
+  2017 observacao mudou
+  2018 observacao mudou
+  2019 observacao mudou
+  2020 observacao mudou
+  2022 observacao mudou
+
+## classificacao_final
+ 2004/05:
+  obs Shan United: '' -> 'cidade da época: Yangon (o Kanbawza, fundado em Yangon em 2003 e levado para Taunggyi na criação da MNL (2009), com o mesmo dono; RSSSF myanfound: "Shan United FC (Taunggyi) [founded as Kanbazwa FC (Taunggyi)]"; Wikipédia en, Shan United F.C.: "changed its home base from Yangon to Taunggyi")'
+ 2005/06:
+  obs Shan United: '' -> 'cidade da época: Yangon (o Kanbawza, fundado em Yangon em 2003 e levado para Taunggyi na criação da MNL (2009), com o mesmo dono; RSSSF myanfound: "Shan United FC (Taunggyi) [founded as Kanbazwa FC (Taunggyi)]"; Wikipédia en, Shan United F.C.: "changed its home base from Yangon to Taunggyi")'
+ 2006/07:
+  obs Shan United: 'participante (a RSSSF só tem a lista dos clubes)' -> 'participante (a RSSSF só tem a lista dos clubes); cidade da época: Yangon (o Kanbawza, fundado em Yangon em 2003 e levado para Taunggyi na criação da MNL (2009), com o mesmo dono; RSSSF myanfound: "Shan United FC (Taunggyi) [founded as Kanbazwa FC (Taunggyi)]"; Wikipédia en, Shan United F.C.: "changed its home base from Yangon to Taunggyi")'
+ 2007/08:
+  obs Shan United: '' -> 'cidade da época: Yangon (o Kanbawza, fundado em Yangon em 2003 e levado para Taunggyi na criação da MNL (2009), com o mesmo dono; RSSSF myanfound: "Shan United FC (Taunggyi) [founded as Kanbazwa FC (Taunggyi)]"; Wikipédia en, Shan United F.C.: "changed its home base from Yangon to Taunggyi")'
+ 2016:
+  situacao Southern Myanmar: '' -> 'rebaixado'
+  obs Southern Myanmar: '' -> '11º, abaixo da linha de corte; ficou na 1ª divisão porque o Zeyar Shwe Myay desistiu da temporada de 2017 (RSSSF: "as Zeyar Shwe Myay withdrew for the 2017 season, Southern Myanmar escaped relegation"); com a marca pela D-319'
+ 2018:
+  situacao Chinland: '' -> 'rebaixado'
+  obs Chinland: '' -> '11º, abaixo da linha de corte; ficou na 1ª divisão (como Chinland FC) porque o Royal Thanlyin renunciou à promoção (RSSSF: "GFA remained at top level (under new name Chinland FC) because Royal ThanLyin renounced on promotion"); com a marca pela D-319'
+ 2024/25:
+  situacao Rakhine United: '' -> 'rebaixado'
+  obs Rakhine United: '' -> '11º, abaixo da linha de corte; ficou na 1ª divisão porque só um clube subiu (RSSSF: "Rakhine United eventually reprieved from relegation as only Yarmanya United were promoted"); com a marca pela D-319 (não é ampliação da liga nem rebaixamento revogado)'
+
+## partidas 2192 -> 2192
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 4052 -> 4052; partidas com contagem diferente 0; linhas só na base 341, só no novo 341
+    trocas de nome (mesmo jogo e minuto): 340 em 146 pares
+      'Patrick' -> 'Patrick Edubat' (26)
+      'Sylla Sekou' -> 'Sekou Sylla' (22)
+      'Patrick' -> 'Edubat Patrick' (11)
+      'Christopher' -> 'Christopher Chizoba' (10)
+      'Bello' -> 'Racheen Bello' (10)
+      'Traore' -> 'Alassane Traore' (10)
+      'Edubat Patrick' -> 'Patrick Edubat' (8)
+      'Friday' -> 'Akanmidu Friday' (7)
+      'Barfo' -> 'Ernest Barfo' (7)
+      'Mogou' -> 'Mogou Constantin' (7)
+      'Rintaro' -> 'Efrain Rintaro' (7)
+      'Michel' -> 'Guy Michel' (7)
+      'Ivan' -> 'Ivan Carlos' (6)
+      'Patrick' -> 'Patrick Asare' (6)
+      'Friday' -> 'Barnas Friday' (6)
+      'Myo Satt Paing' -> 'Myo Sett Paing' (6)
+      'Emerson' -> 'Emerson Reis Luiz' (5)
+      'Nyi Nyi Aung (2)' -> 'Nyi Nyi Aung (Hantharwady, n. 2)' (5)
+      'Emerson' -> 'Emerson Luiz' (4)
+      'Madengue' -> 'Madengue Emmenuel' (4)
+      'Emmanuel' -> 'Omololu Emmanuel' (4)
+      'Emeka' -> 'Francis Emeka' (4)
+      'Ti Nyain Min' -> 'Ti Nyein Min' (4)
+      'Assalé' -> 'Molo Assalé' (3)
+      'Marcio Gomes' -> 'Marcio Gomez' (3)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 1 -> 5; sumiram []; novos [('2017', 'Christopher Chizoba', 'Shan United'), ('2017', 'Keith Martu Nah', 'Ayeyawady United'), ('2019', 'Win Naing Soe', 'Yadanarbon'), ('2025/26', 'Sa Aung Pyae Ko', 'Shan United')]
+
+## clubes 45 -> 45; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

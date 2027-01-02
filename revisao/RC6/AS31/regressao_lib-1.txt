@@ -1,0 +1,136 @@
+# lib-1: base 90bd6377 -> novo 4e610670c
+linhas edicoes: 66 -> 66
+linhas partidas: 5119 -> 5119
+linhas classificacao_final: 490 -> 490
+linhas gols: 3008 -> 3008
+linhas cartoes: 0 -> 0
+linhas artilheiros: 16 -> 16
+linhas clubes: 43 -> 42
+linhas fases: 51 -> 51
+linhas tabelas_publicadas: 563 -> 563
+linhas conferencia: 66 -> 66
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 66 -> 66; sumiram []; novas []
+  1998/99 observacao mudou
+  1999/00 observacao mudou
+  2001/02 observacao mudou
+  !! 2002/03 campeao: 'Olympic Beirut' -> 'Tripoli SC'
+  2003/04 observacao mudou
+  2004/05 observacao mudou
+  2007/08 observacao mudou
+
+## classificacao_final
+ 1974/75:
+  obs Riyada Wal Adab: '' -> 'rebaixado (RSSSF leb75: "Relegated"); a liga parou pela guerra civil e o clube jogou a 1ª divisão na volta, em 1987/88 (RSSSF leb88: "NB: first league season after 13 years of war")'
+  obs Salam Zgharta: '' -> 'rebaixado (RSSSF leb75: "Relegated"); a liga parou pela guerra civil e o clube jogou a 1ª divisão na volta, em 1987/88 (RSSSF leb88: "NB: first league season after 13 years of war")'
+ 1992/93:
+  ordem muda (17->17 clubes): 16:Olympic Beirut->Tripoli SC
+  clubes sumiram ['Olympic Beirut'] novos ['Tripoli SC']
+  situacao Olympic Beirut: 'rebaixado' -> None
+  situacao Tripoli SC: None -> 'rebaixado'
+ 1999/00:
+  ordem muda (12->12 clubes): 12:Olympic Beirut->Tripoli SC
+  clubes sumiram ['Olympic Beirut'] novos ['Tripoli SC']
+  situacao Olympic Beirut: 'rebaixado' -> None
+  situacao Tripoli SC: None -> 'rebaixado'
+ 2002/03:
+  !! top3 ['Olympic Beirut', 'Nejmeh', 'Al-Ahed'] -> ['Tripoli SC', 'Nejmeh', 'Al-Ahed']
+  ordem muda (12->12 clubes): 1:Olympic Beirut->Tripoli SC
+  clubes sumiram ['Olympic Beirut'] novos ['Tripoli SC']
+  situacao Olympic Beirut: 'campeao' -> None
+  situacao Tripoli SC: None -> 'campeao'
+ 2003/04:
+  !! top3 ['Nejmeh', 'Al-Ahed', 'Olympic Beirut'] -> ['Nejmeh', 'Al-Ahed', 'Tripoli SC']
+  ordem muda (12->12 clubes): 3:Olympic Beirut->Tripoli SC
+  clubes sumiram ['Olympic Beirut'] novos ['Tripoli SC']
+  situacao Olympic Beirut: '' -> None
+  situacao Tripoli SC: None -> ''
+ 2004/05:
+  ordem muda (11->11 clubes): 4:Olympic Beirut->Tripoli SC
+  clubes sumiram ['Olympic Beirut'] novos ['Tripoli SC']
+  situacao Olympic Beirut: '' -> None
+  situacao Tripoli SC: None -> ''
+
+## partidas 5119 -> 5119
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (121): ['199293-0008', '199293-0015', '199293-0018', '199293-0032', '199293-0040', '199293-0042', '199293-0049', '199293-0055', '199293-0076', '199293-0082', '199293-0090', '199293-0098', '199293-0105', '199293-0113', '199293-0118', '199293-0129', '199293-0142', '199293-0151', '199293-0158', '199293-0167', '199293-0172', '199293-0181', '199293-0191', '199293-0207', '199293-0211', '199293-0221', '199293-0227', '199293-0237', '199293-0245', '199293-0253', '199293-0260', '199293-0271', '199900-0004', '199900-0011', '199900-0017', '199900-0020', '199900-0028', '199900-0034', '199900-0037', '199900-0047']
+  campo observacao: 5 jogos mudaram
+      201213-0045: '' -> 'data da RSSSF e do Soccerway; o transfermarkt dá 07/12/2012'
+      201213-0046: '' -> 'data da RSSSF e do Soccerway; o transfermarkt dá 06/12/2012'
+      201213-0128: '' -> 'data do transfermarkt e do Soccerway (02/06/2013); a RSSSF põe os seis jogos da 22ª rodada sob "Round 22 [Jun 16]", e os outros três foram mesmo em 16/06'
+      201213-0130: '' -> 'data do transfermarkt e do Soccerway (02/06/2013); a RSSSF põe os seis jogos da 22ª rodada sob "Round 22 [Jun 16]", e os outros três foram mesmo em 16/06'
+      201213-0132: '' -> 'data do transfermarkt e do Soccerway (02/06/2013); a RSSSF põe os seis jogos da 22ª rodada sob "Round 22 [Jun 16]", e os outros três foram mesmo em 16/06'
+  campo data: 3 jogos mudaram
+      201213-0128 Racing Beirut x Al-Tadamon de Tiro: '2013-06-16' -> '2013-06-02'
+      201213-0130 Shabab Al-Ghazieh x Al-Salam de Tiro: '2013-06-16' -> '2013-06-02'
+      201213-0132 Tripoli SC x Al-Ijtimai: '2013-06-16' -> '2013-06-02'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 124
+      ('1992/93', 'Riyada Wal Adab', 'Olympic Beirut', '1992-09-09', '1', '0')
+      ('1992/93', 'Olympic Beirut', 'Harakat Al-Shabab', '1992-09-13', '0', '0')
+      ('1992/93', 'Olympic Beirut', 'Homenmen de Beirute', '1992-09-18', '2', '4')
+      ('1992/93', 'Al-Tadamon de Tiro', 'Olympic Beirut', '1992-09-27', '2', '1')
+      ('1992/93', 'Olympic Beirut', 'Salam Zgharta', '1992-10-03', '0', '1')
+      ('1992/93', 'Al-Tadamon de Beirute', 'Olympic Beirut', '1992-10-10', '1', '1')
+      ('1992/93', 'Olympic Beirut', 'Al-Ahli de Sarba', '1992-10-13', '0', '1')
+      ('1992/93', 'Al-Bourj', 'Olympic Beirut', '1992-10-17', '2', '2')
+      ('1992/93', 'Olympic Beirut', 'Safa', '1992-10-29', '0', '1')
+      ('1992/93', 'Homenetmen de Beirute', 'Olympic Beirut', '1992-11-01', '1', '1')
+      ('1992/93', 'Olympic Beirut', 'Shabab Al-Sahel', '1992-11-07', '1', '1')
+      ('1992/93', 'Al-Ansar de Beirute', 'Olympic Beirut', '1992-11-11', '3', '0')
+      ('1992/93', 'Olympic Beirut', 'Racing Beirut', '1992-11-15', '1', '2')
+      ('1992/93', 'Al-Ahli de Saida', 'Olympic Beirut', '1992-11-22', '0', '2')
+      ('1992/93', 'Olympic Beirut', 'Nejmeh', '1992-11-25', '2', '3')
+      ('1992/93', 'Al-Ijtimai', 'Olympic Beirut', '1992-11-30', '1', '3')
+      ('1992/93', 'Olympic Beirut', 'Riyada Wal Adab', '1992-12-27', '0', '1')
+      ('1992/93', 'Harakat Al-Shabab', 'Olympic Beirut', '1993-01-03', '0', '3')
+      ('1992/93', 'Olympic Beirut', 'Al-Tadamon de Tiro', '1993-01-12', '1', '1')
+      ('1992/93', 'Salam Zgharta', 'Olympic Beirut', '1993-01-16', '1', '0')
+
+## gols: 3008 -> 3008; partidas com contagem diferente 0; linhas só na base 108, só no novo 108
+    trocas de nome (mesmo jogo e minuto): 15 em 13 pares
+      'Nabih al-Jurdi' -> 'Nabih Al-Jurdi' (2)
+      'Eerol McPharlane' -> 'Erol McPharlane' (2)
+      'Hassan Nashabe' -> 'Hassan Nashabé' (1)
+      'Abdullatif al-Hélou' -> 'Abdullatif al-Helou' (1)
+      'Wissam al-Hakim' -> 'Wissam Al-Hakim' (1)
+      'Salim Hamze' -> 'Salim Hamzé' (1)
+      'Ali al Attar' -> 'Ali Al-Attar' (1)
+      'Walid Al-Miri' -> 'Walid al Miri' (1)
+      'wAlid Al-Miri' -> 'Walid Al-Miri' (1)
+      'Ali Assaad' -> "Ali Assa'ad" (1)
+      "Hassan Ma'atouq" -> 'Hassan Maatouq' (1)
+      'Ahmed Al-Naamani' -> "Ahmed Al-Na'amani" (1)
+      'Mohammad kassas' -> 'Mohammad Kassas' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 16 -> 16; sumiram []; novos []
+
+## clubes 43 -> 42; sumiram ['Olympic Beirut']; novos []
+    Tripoli SC: mudou ['nomes_fonte']
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 6, só no novo 6
+    - {'temporada': '1992/93', 'fase': 'Liga', 'grupo': '', 'posicao': '16', 'nome_fonte': 'Al-Majd', 'clube': 'Olympic Beirut', 'jogos': '32', 'vitorias': '3', 'empates': '12', 'derrotas': '17', 'gols_pro': '34', 'gols_contra': '54', 'pontos': '18', 'fonte': 'RSSSF (leb93: Final Table:)'}
+    - {'temporada': '1999/00', 'fase': 'Liga', 'grupo': '', 'posicao': '12', 'nome_fonte': 'Al-Majd', 'clube': 'Olympic Beirut', 'jogos': '22', 'vitorias': '2', 'empates': '7', 'derrotas': '13', 'gols_pro': '20', 'gols_contra': '44', 'pontos': '13', 'fonte': 'RSSSF (leb00: Final Table:)'}
+    - {'temporada': '2002/03', 'fase': 'Primeira fase', 'grupo': '', 'posicao': '1', 'nome_fonte': 'Olympic Beirut', 'clube': 'Olympic Beirut', 'jogos': '22', 'vitorias': '16', 'empates': '2', 'derrotas': '4', 'gols_pro': '39', 'gols_contra': '12', 'pontos': '50', 'fonte': 'RSSSF (leb03: Primeira fase)'}
+    - {'temporada': '2002/03', 'fase': 'Segunda fase', 'grupo': 'Grupo do título', 'posicao': '1', 'nome_fonte': 'Olympic Beirut', 'clube': 'Olympic Beirut', 'jogos': '25', 'vitorias': '17', 'empates': '3', 'derrotas': '5', 'gols_pro': '40', 'gols_contra': '14', 'pontos': '54', 'fonte': 'RSSSF (leb03: Segunda fase, Grupo do título)'}
+    - {'temporada': '2003/04', 'fase': 'Liga', 'grupo': '', 'posicao': '3', 'nome_fonte': 'Olympic Beirut', 'clube': 'Olympic Beirut', 'jogos': '22', 'vitorias': '10', 'empates': '5', 'derrotas': '7', 'gols_pro': '32', 'gols_contra': '27', 'pontos': '35', 'fonte': 'RSSSF (leb04: Final Table:)'}
+    - {'temporada': '2004/05', 'fase': 'Liga', 'grupo': '', 'posicao': '4', 'nome_fonte': 'Olympic Beirut', 'clube': 'Olympic Beirut', 'jogos': '20', 'vitorias': '9', 'empates': '6', 'derrotas': '5', 'gols_pro': '33', 'gols_contra': '22', 'pontos': '33', 'fonte': 'RSSSF (leb05: Final Table:)'}
+    + {'temporada': '1992/93', 'fase': 'Liga', 'grupo': '', 'posicao': '16', 'nome_fonte': 'Al-Majd', 'clube': 'Tripoli SC', 'jogos': '32', 'vitorias': '3', 'empates': '12', 'derrotas': '17', 'gols_pro': '34', 'gols_contra': '54', 'pontos': '18', 'fonte': 'RSSSF (leb93: Final Table:)'}
+    + {'temporada': '1999/00', 'fase': 'Liga', 'grupo': '', 'posicao': '12', 'nome_fonte': 'Al-Majd', 'clube': 'Tripoli SC', 'jogos': '22', 'vitorias': '2', 'empates': '7', 'derrotas': '13', 'gols_pro': '20', 'gols_contra': '44', 'pontos': '13', 'fonte': 'RSSSF (leb00: Final Table:)'}
+    + {'temporada': '2002/03', 'fase': 'Primeira fase', 'grupo': '', 'posicao': '1', 'nome_fonte': 'Olympic Beirut', 'clube': 'Tripoli SC', 'jogos': '22', 'vitorias': '16', 'empates': '2', 'derrotas': '4', 'gols_pro': '39', 'gols_contra': '12', 'pontos': '50', 'fonte': 'RSSSF (leb03: Primeira fase)'}
+    + {'temporada': '2002/03', 'fase': 'Segunda fase', 'grupo': 'Grupo do título', 'posicao': '1', 'nome_fonte': 'Olympic Beirut', 'clube': 'Tripoli SC', 'jogos': '25', 'vitorias': '17', 'empates': '3', 'derrotas': '5', 'gols_pro': '40', 'gols_contra': '14', 'pontos': '54', 'fonte': 'RSSSF (leb03: Segunda fase, Grupo do título)'}
+    + {'temporada': '2003/04', 'fase': 'Liga', 'grupo': '', 'posicao': '3', 'nome_fonte': 'Olympic Beirut', 'clube': 'Tripoli SC', 'jogos': '22', 'vitorias': '10', 'empates': '5', 'derrotas': '7', 'gols_pro': '32', 'gols_contra': '27', 'pontos': '35', 'fonte': 'RSSSF (leb04: Final Table:)'}
+    + {'temporada': '2004/05', 'fase': 'Liga', 'grupo': '', 'posicao': '4', 'nome_fonte': 'Olympic Beirut', 'clube': 'Tripoli SC', 'jogos': '20', 'vitorias': '9', 'empates': '6', 'derrotas': '5', 'gols_pro': '33', 'gols_contra': '22', 'pontos': '33', 'fonte': 'RSSSF (leb05: Final Table:)'}
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

@@ -1,0 +1,152 @@
+# uae-1: base 9f1d55125 -> novo 9b8f6fc46
+linhas edicoes: 53 -> 53
+linhas partidas: 4581 -> 4701
+linhas classificacao_final: 528 -> 528
+linhas gols: 11693 -> 11693
+linhas cartoes: 5209 -> 5209
+linhas artilheiros: 21 -> 21
+linhas clubes: 23 -> 23
+linhas fases: 52 -> 52
+linhas tabelas_publicadas: 528 -> 528
+linhas conferencia: 53 -> 53
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 53 -> 53; sumiram []; novas []
+  1996/97 formato: 'duas fases de pontos corridos (10 clubes e depois 6, com bônus; sem jogos: só as tabelas)' -> 'duas fases de pontos corridos (10 clubes e depois 6, com bônus)'
+  1996/97 fontes: 'lista de campeões (Wikipédia e RSSSF); tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: RSSSF; tabela: RSSSF'
+  !! 2003/04 vice: 'Al-Shabab de Dubai' -> 'Shabab Al-Ahli'
+  2003/04 observacao mudou
+
+## classificacao_final
+ 1991/92:
+  situacao Ittihad Kalba: 'rebaixado' -> ''
+  obs Emirates Club: '' -> 'rebaixado: perdeu a repescagem (RSSSF uae92: "Relegation Playoff: Kalba Utd. 1-1 Al Emirates [aet, 5-4 pen]"); fora de 1992/93'
+  obs Ittihad Kalba: '' -> 'não rebaixado: ganhou a repescagem (RSSSF uae92: "Relegation Playoff: Kalba Utd. 1-1 Al Emirates [aet, 5-4 pen]"); joga 1992/93'
+ 1993/94:
+  situacao Baniyas: '' -> 'rebaixado'
+  obs Baniyas: '' -> 'rebaixado: último da tabela (RSSSF uae94); fora da tabela de 1994/95 e "Promoted: Bani Yas" depois dela (uae95: estava na 2ª divisão em 1994/95)'
+ 1996/97:
+  situacao Al-Shaab: '' -> 'rebaixado'
+  situacao Khor Fakkan: '' -> 'rebaixado'
+  obs Khor Fakkan: '' -> 'rebaixado: foi à 2ª fase da 2ª divisão (RSSSF uae97: "Bottom-4 enter second phase second division") e ficou em 5º, abaixo da linha dos 4 que sobem ("5.Khaleej 18 8 5 5 18-17 29"; "Promoted: Kalba Union, Al-Ahli, Jazeera, and Bani Yas"); fora de 1997/98'
+  obs Baniyas: '' -> 'foi à 2ª fase da 2ª divisão (RSSSF uae97: "Bottom-4 enter second phase second division") e voltou em 4º ("Promoted: Kalba Union, Al-Ahli, Jazeera, and Bani Yas"): joga 1997/98'
+  obs Ittihad Kalba: '' -> 'foi à 2ª fase da 2ª divisão (RSSSF uae97: "Bottom-4 enter second phase second division") e voltou em 1º ("Promoted: Kalba Union, Al-Ahli, Jazeera, and Bani Yas"): joga 1997/98'
+  obs Al-Shaab: '' -> 'rebaixado: foi à 2ª fase da 2ª divisão (RSSSF uae97: "Bottom-4 enter second phase second division") e ficou em 6º, abaixo da linha dos 4 que sobem ("6.Al-Sha\'ab 18 6 6 6 24-27 24"; "Promoted: Kalba Union, Al-Ahli, Jazeera, and Bani Yas"); fora de 1997/98'
+ 1997/98:
+  situacao Baniyas: 'rebaixado' -> ''
+  obs Baniyas: '' -> 'não rebaixado: a marca "Relegated" da 1ª fase levou à "Promotion/Relegation League", que ele ganhou (RSSSF uae98: "1.Bani Yas 16 10 5 1 31-13 35" e "Promoted: Al-Khaleej, Bani Yas (remain in first division)"; "Relegated: Kalba Union."); joga 1998/99'
+ 1999/00:
+  situacao Emirates Club: 'rebaixado' -> ''
+  obs Emirates Club: '' -> 'não rebaixado: ganhou a repescagem (RSSSF uae00: Emirates e Bani Yas na "Relegation Playoff"; Wikipédia en 1999–2000: relegated Baniyas e Al Khaleej); joga 2000/01'
+  obs Baniyas: '' -> 'rebaixado: perdeu a repescagem (RSSSF uae00: Emirates e Bani Yas na "Relegation Playoff", o Bani Yas abaixo da linha de corte; Wikipédia en 1999–2000: relegated Baniyas e Al Khaleej); fora de 2000/01, e o Emirates joga 2000/01'
+ 2000/01:
+  situacao Emirates Club: '' -> 'rebaixado'
+  obs Emirates Club: '' -> 'rebaixado: perdeu a repescagem (RSSSF uae01: "Relegation Playoff [Mar 20] Sharjah 1-1 Emirates [6-5 pen]" e "Al-Emirates relegated"); fora de 2001/02'
+ 2003/04:
+  !! top3 ['Al-Ain', 'Al-Shabab de Dubai', 'Shabab Al-Ahli'] -> ['Al-Ain', 'Shabab Al-Ahli', 'Al-Shabab de Dubai']
+  ordem muda (12->12 clubes): 2:Al-Shabab de Dubai->Shabab Al-Ahli; 3:Shabab Al-Ahli->Al-Shabab de Dubai
+  obs Shabab Al-Ahli: '' -> 'vice: Shabab Al-Ahli (D-309, 02/01/2027), 2º da tabela do grupo do título na RSSSF (uae04: 13 pontos contra 7 do Al-Shabab; D-74) e um dos dois clubes da vaga na Liga dos Campeões da AFC de 2005 na Wikipédia en (2003–04 UAE Football League), com o Al-Ain; a lista de campeões da Wikipédia en dá o Al-Shabab'
+ 2004/05:
+  obs Dubai CSC: '' -> 'rebaixado: perdeu a repescagem (RSSSF uae05: "Promotion/Relegation Playoff [May 26] Dibba Al-H. 1-1 Dubai"; o Dibba Al-Hisn joga a 1ª divisão em 2005/06 e o Dubai a 2ª: uae06, "3.Dubai ... Promotion Playoff" na 2ª divisão)'
+ 2011/12:
+  obs Emirates Club: '' -> 'rebaixado: 4º da repescagem com a 2ª divisão (RSSSF uae2012: "Promotion/Relegation Playoff", "4.Emirates 3 0 0 3 3- 9 0 Relegated"); fora de 2012/13'
+  obs Sharjah: '' -> 'rebaixado: 3º da repescagem com a 2ª divisão (RSSSF uae2012: "Promotion/Relegation Playoff", "3.Sharjah 3 2 0 1 3- 2 6 Relegated"); fora de 2012/13'
+ 2016/17:
+  obs Al-Shabab de Dubai: '' -> 'fora de 2017/18: fundiu-se com o Al-Ahli e o Dubai no Shabab Al-Ahli (RSSSF uae2018: "Al-Ahli, Al-Shabab Al-Arabi and Dubai merged into Shabab Al-Ahli Dubai")'
+
+## partidas 4581 -> 4701
+  ids sumiram (0): []
+  ids novos (120): ['1997-0001', '1997-0002', '1997-0003', '1997-0004', '1997-0005', '1997-0006', '1997-0007', '1997-0008', '1997-0009', '1997-0010', '1997-0011', '1997-0012', '1997-0013', '1997-0014', '1997-0015', '1997-0016', '1997-0017', '1997-0018', '1997-0019', '1997-0020', '1997-0021', '1997-0022', '1997-0023', '1997-0024', '1997-0025', '1997-0026', '1997-0027', '1997-0028', '1997-0029', '1997-0030', '1997-0031', '1997-0032', '1997-0033', '1997-0034', '1997-0035', '1997-0036', '1997-0037', '1997-0038', '1997-0039', '1997-0040']
+    novo 1997-0001  Ittihad Kalba 0-1 Al-Ain fase=Primeira fase
+    novo 1997-0002  Baniyas 1-0 Al-Shaab fase=Primeira fase
+    novo 1997-0003  Sharjah 2-1 Al-Wasl fase=Primeira fase
+    novo 1997-0004  Khor Fakkan 0-2 Al-Nasr de Dubai fase=Primeira fase
+    novo 1997-0005  Al-Shabab de Dubai 0-1 Al-Wahda de Abu Dhabi fase=Primeira fase
+    novo 1997-0006  Al-Shaab 1-1 Ittihad Kalba fase=Primeira fase
+    novo 1997-0007  Al-Ain 0-0 Al-Shabab de Dubai fase=Primeira fase
+    novo 1997-0008  Al-Wasl 2-2 Al-Nasr de Dubai fase=Primeira fase
+    novo 1997-0009  Al-Wahda de Abu Dhabi 3-2 Sharjah fase=Primeira fase
+    novo 1997-0010  Baniyas 2-2 Khor Fakkan fase=Primeira fase
+    novo 1997-0011  Al-Nasr de Dubai 0-1 Al-Wahda de Abu Dhabi fase=Primeira fase
+    novo 1997-0012  Sharjah 2-1 Al-Ain fase=Primeira fase
+    novo 1997-0013  Khor Fakkan 1-3 Al-Wasl fase=Primeira fase
+    novo 1997-0014  Al-Shabab de Dubai 3-1 Al-Shaab fase=Primeira fase
+    novo 1997-0015  Ittihad Kalba 1-0 Baniyas fase=Primeira fase
+    novo 1997-0016  Baniyas 0-1 Al-Shabab de Dubai fase=Primeira fase
+    novo 1997-0017  Ittihad Kalba 0-0 Khor Fakkan fase=Primeira fase
+    novo 1997-0018  Al-Wahda de Abu Dhabi 1-1 Al-Wasl fase=Primeira fase
+    novo 1997-0019  Sharjah 1-0 Al-Shaab fase=Primeira fase
+    novo 1997-0020  Al-Ain 0-1 Al-Nasr de Dubai fase=Primeira fase
+    novo 1997-0021  Al-Shabab de Dubai 2-1 Ittihad Kalba fase=Primeira fase
+    novo 1997-0022  Sharjah 0-1 Baniyas fase=Primeira fase
+    novo 1997-0023  Al-Wasl 2-1 Al-Ain fase=Primeira fase
+    novo 1997-0024  Khor Fakkan 1-1 Al-Wahda de Abu Dhabi fase=Primeira fase
+    novo 1997-0025  Al-Nasr de Dubai 1-1 Al-Shaab fase=Primeira fase
+    novo 1997-0026  Al-Ain 3-3 Al-Wahda de Abu Dhabi fase=Primeira fase
+    novo 1997-0027  Sharjah 1-0 Ittihad Kalba fase=Primeira fase
+    novo 1997-0028  Al-Shabab de Dubai 1-1 Khor Fakkan fase=Primeira fase
+    novo 1997-0029  Al-Shaab 2-0 Al-Wasl fase=Primeira fase
+    novo 1997-0030  Baniyas 3-2 Al-Nasr de Dubai fase=Primeira fase
+    novo 1997-0031  Sharjah 2-0 Al-Shabab de Dubai fase=Primeira fase
+    novo 1997-0032  Khor Fakkan 1-1 Al-Ain fase=Primeira fase
+    novo 1997-0033  Al-Nasr de Dubai 3-0 Ittihad Kalba fase=Primeira fase
+    novo 1997-0034  Al-Wahda de Abu Dhabi 3-1 Al-Shaab fase=Primeira fase
+    novo 1997-0035  Al-Wasl 2-1 Baniyas fase=Primeira fase
+    novo 1997-0036  Al-Shabab de Dubai 0-3 Al-Nasr de Dubai fase=Primeira fase
+    novo 1997-0037  Al-Wahda de Abu Dhabi 2-1 Baniyas fase=Primeira fase
+    novo 1997-0038  Al-Shaab 2-3 Al-Ain fase=Primeira fase
+    novo 1997-0039  Ittihad Kalba 1-1 Al-Wasl fase=Primeira fase
+    novo 1997-0040  Sharjah 3-1 Khor Fakkan fase=Primeira fase
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 11693 -> 11693; partidas com contagem diferente 0; linhas só na base 65, só no novo 65
+    trocas de nome (mesmo jogo e minuto): 65 em 18 pares
+      'Joel Tiehi' -> 'Joel Tiéhi' (15)
+      'Fabio de Lima' -> 'Fabio De Lima' (13)
+      'Joël Tiéhi' -> 'Joel Tiéhi' (12)
+      'Rashid Bin-Mahmoud' -> 'Rashid Bin Mahmoud' (4)
+      'Shéhab Abdullah' -> 'Shehab Abdullah' (4)
+      'Suhail Ahmed Al Noobi' -> 'Suhail Ahmed Alnoobi' (3)
+      'Khalifa Al Hammadi' -> 'Khalifa Alhammadi' (2)
+      'Zayed Al Ameri' -> 'Zayed Alameri' (2)
+      'Haider Alu-Ali' -> 'Haider Alu Ali' (1)
+      'Abdulla Traoré' -> 'Abdulla Traore' (1)
+      'Abdelaziz Al Anbari' -> 'Abdel Aziz Al Anbari' (1)
+      'Saeed Al Kas' -> 'Saeed Al-Kas' (1)
+      'Ahmed Al Akberi' -> 'Ahmed Al-Akberi' (1)
+      'Ahmed Al Naqbi' -> 'Ahmed Alnaqbi' (1)
+      'Ali Aldhanhani' -> 'Ali Al-Dhanhani' (1)
+      'Yahya AlGhassani' -> 'Yahya Alghassani' (1)
+      'João Pedro' -> 'Joao Pedro' (1)
+      'Álvaro de Oliveira' -> 'Alvaro De Oliveira' (1)
+
+## cartoes: 5209 -> 5209; partidas com contagem diferente 0; linhas só na base 20, só no novo 20
+    trocas de nome (mesmo jogo e minuto): 20 em 10 pares
+      'Ali Al-Dhanhani' -> 'Ali Aldhanhani' (4)
+      'Salem Al-Azizi' -> 'Salem Al Azizi' (3)
+      'Khalifa Al Hammadi' -> 'Khalifa Alhammadi' (3)
+      'Suhail Ahmed Al Noobi' -> 'Suhail Ahmed Alnoobi' (2)
+      'Khalaf Al Hosani' -> 'Khalaf Alhosani' (2)
+      'Hamdan Alkamali' -> 'Hamdan Al Kamali' (2)
+      'Hamad Almarzooqi' -> 'Hamad Al Marzooqi' (1)
+      'Mansor Al Harbi' -> 'Mansor Alharbi' (1)
+      'Fábio Martins' -> 'Fabio Martins' (1)
+      'Renato Júnior' -> 'Renato Junior' (1)
+
+## artilheiros 21 -> 21; sumiram []; novos []
+
+## clubes 23 -> 23; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 1, só no novo 1
+    - {'temporada': '1996/97', 'jogos': '0', 'jogos_esperados': '', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '0', 'gols_com_autor': '0', 'observacao': ''}
+    + {'temporada': '1996/97', 'jogos': '120', 'jogos_esperados': '90', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '290', 'gols_com_autor': '0', 'observacao': ''}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

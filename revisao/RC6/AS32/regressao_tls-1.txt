@@ -1,0 +1,65 @@
+# tls-1: base ada501ca -> novo 85fa62acd
+linhas edicoes: 8 -> 8
+linhas partidas: 371 -> 371
+linhas classificacao_final: 68 -> 68
+linhas gols: 52 -> 52
+linhas cartoes: 0 -> 0
+linhas artilheiros: 4 -> 6
+linhas clubes: 16 -> 16
+linhas fases: 8 -> 8
+linhas tabelas_publicadas: 68 -> 68
+linhas conferencia: 8 -> 8
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 8 -> 8; sumiram []; novas []
+  2016 observacao mudou
+  2019 observacao mudou
+  2023 observacao mudou
+  2025 observacao mudou
+  2026 observacao mudou
+
+## classificacao_final
+
+## partidas 371 -> 371
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo hora: 28 jogos mudaram
+      2026-0001 Karketu Dili x AS Marca: '' -> '17:00'
+      2026-0002 Benfica Laulara x Assalam: '' -> '16:00'
+      2026-0003 DIT x Santa Cruz de Dili: '' -> '19:00'
+      2026-0005 Emmanuel x Coração: '' -> '19:00'
+      2026-0006 Santa Cruz de Dili x Emmanuel: '' -> '17:00'
+      2026-0007 AS Marca x Assalam: '' -> '16:00'
+      2026-0008 Porto Taibesse x Benfica Laulara: '' -> '19:00'
+      2026-0009 DIT x Aitana: '' -> '16:00'
+      2026-0010 Coração x Karketu Dili: '' -> '19:00'
+      2026-0012 Aitana x AS Marca: '' -> '16:00'
+      2026-0013 Santa Cruz de Dili x Benfica Laulara: '' -> '19:00'
+      2026-0014 DIT x Emmanuel: '' -> '16:00'
+  campo observacao: 1 jogos mudaram
+      2026-0016: 'divergência: o ogol dá o mando ao Aitana (Aitana 1-1 Emmanuel, em 27/06); a RSSSF dá o mando ao Emmanuel, e o artigo da temporada na Wikipédia não tem a matriz de resultados; fica a RSSSF (a confirmar)' -> 'divergência: o ogol e o transfermarkt dão o mando ao Aitana (Aitana 1-1 Emmanuel, em 27/06); a RSSSF e a Wikipédia pt (o "footballbox" do jogo, com o relatório da LFTL no Facebook) dão o mando ao Emmanuel; o artigo da temporada na Wikipédia en não tem a matriz de resultados; fica a RSSSF (a confirmar; procurado de novo em 02/01/2027)'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 52 -> 52; partidas com contagem diferente 0; linhas só na base 2, só no novo 2
+    trocas de nome (mesmo jogo e minuto): 2 em 2 pares
+      'Husen Costa' -> 'Hasan Costa' (1)
+      'Augustu da Costa' -> 'Augusto da Costa' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 4 -> 6; sumiram []; novos [('2021', 'Hasan Costa', 'Assalam'), ('2026', 'Ítalo Pimentel', 'Benfica Laulara')]
+
+## clubes 16 -> 16; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

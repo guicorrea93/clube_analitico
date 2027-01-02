@@ -1,0 +1,55 @@
+### tkm-1: 4019502ac -> 95f720b53
+  edicoes: 34 -> 34
+  partidas: 3740 -> 3762
+  classificacao_final: 315 -> 315
+  gols: 2091 -> 2091
+  artilheiros: 3 -> 3
+  clubes: 33 -> 33
+  cartoes: 0 -> 0
+  fases: 36 -> 36
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+
+## partidas: ids sumidos 0, ids novos 22
+   novo  199899-0053  Şagadam  x  Köpetdag | RSSSF
+   novo  199899-0054  Turan Daşoguz  x  Dagdan | RSSSF
+   novo  199899-0055  Merw  x  Ahal | RSSSF
+   novo  199899-0056  Lebap  x  Şagadam | RSSSF
+   novo  199899-0057  Turan Daşoguz  x  Nebitçi | RSSSF
+   novo  2006-0081  Şagadam  x  Turan Daşoguz | RSSSF
+   novo  2006-0082  HTTU  x  Köpetdag | RSSSF
+   novo  2006-0083  Merw  x  Nisa | RSSSF
+   novo  2006-0084  Nebitçi  x  FK Aşgabat | RSSSF
+   novo  2006-0085  Merw  x  FK Aşgabat | RSSSF
+   novo  2006-0086  Şagadam  x  Köpetdag | RSSSF
+   novo  2006-0087  Nisa  x  Turan Daşoguz | RSSSF
+   novo  2006-0088  Nebitçi  x  HTTU | RSSSF
+   novo  2006-0089  Köpetdag  x  FK Aşgabat | RSSSF
+   novo  2006-0090  Turan Daşoguz  x  Merw | RSSSF
+   novo  2006-0091  HTTU  x  Nisa | RSSSF
+   novo  2006-0092  Şagadam  x  Nebitçi | RSSSF
+   novo  2006-0093  Turan Daşoguz  x  Şagadam | RSSSF
+   novo  2006-0094  Merw  x  Köpetdag | RSSSF
+   novo  2006-0095  Şagadam  x  HTTU | RSSSF
+   novo  2006-0096 2006-07-11 HTTU  x  FK Aşgabat | RSSSF
+   novo  2006-0097 2006-07-11 Şagadam  x  Merw | RSSSF
+  campos mudados nos ids comuns:
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+  1998/99: jogos 52->57 | semdata 52->57
+  2006: jogos 80->97 | semdata 23->38
+
+## artilheiros
+  - ('2005', 'Berdimyrat Samyradow') 30
+  + ('2005', 'Berdimyrat Şamyradow') HTTU 30 | RSSSF (turkm05, "Top scorers": 30 gols; a soma dos gols com autor dá 27, com a grafia de alguns jogos e 15 gols sem autor); confere com a Wikipédia en (artigo de 2005, top_goalscorer: Berdi Şamyradow, 30; revisão de 30/12/2026, TKM1-007: as duas fontes, D-75)
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

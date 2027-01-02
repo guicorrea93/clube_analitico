@@ -1,0 +1,54 @@
+# tha-1: base df4383a96 -> novo 70a046d1f
+linhas edicoes: 29 -> 29
+linhas partidas: 5867 -> 5867
+linhas classificacao_final: 441 -> 441
+linhas gols: 10334 -> 10334
+linhas cartoes: 0 -> 0
+linhas artilheiros: 32 -> 32
+linhas clubes: 54 -> 54
+linhas fases: 31 -> 31
+linhas tabelas_publicadas: 441 -> 441
+linhas conferencia: 29 -> 29
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 29 -> 29; sumiram []; novas []
+
+## classificacao_final
+ 2010:
+  obs Sisaket: 'jogava em Sisaket' -> '14º, abaixo da linha de corte da tabela da RSSSF (thai2010), sem a marca de rebaixado: salvo pela ampliação da liga a 18 clubes ("after the end of the season (sic!) it was decided to extend the top level to 18 clubs, thereby saving the bottom-3 from immediate relegation"), venceu o grupo A da repescagem; D-319; jogava em Sisaket'
+  obs Army United: '' -> '16º e último, abaixo da linha de corte da tabela da RSSSF (thai2010), sem a marca de rebaixado: salvo pela ampliação da liga a 18 clubes ("thereby saving the bottom-3 from immediate relegation"), venceu o grupo B da repescagem; D-319'
+ 2013:
+  obs Samut Songkhram: '' -> '16º, abaixo da linha de corte da tabela da RSSSF (thai2013), sem a marca de rebaixado: salvo pela ampliação da liga ("Samut Songkhram escaped relegation due to extension top level to 20 clubs"); D-319'
+ 2015:
+  situacao Police Tero: '' -> 'rebaixado'
+  obs Police Tero: '' -> '16º, caiu em campo (D-269) e ficou na 1ª divisão em 2016 pela saída do Saraburi, 14º (RSSSF thai2015: "due to the withdrawal of Saraburi from the 2016 season, BEC Tero Sasana remained at the top level"; Wikipédia en, 2016 Thai League: "sparing BEC Tero Sasana from relegation"); jogava como BEC Tero Sasana; D-319'
+ 2019:
+  situacao Suphanburi: '' -> 'rebaixado'
+  obs Suphanburi: '' -> '14º, caiu em campo (D-269) e ficou na 1ª divisão em 2020 pela saída do PTT Rayong, 11º e desfeito (RSSSF thai2019: "PTT Rayong withdraw after the season; because of this, Suphanburi remained at the top level"; Wikipédia en, 2020–21 Thai League 1: "sparing Suphanburi from relegation"); D-319'
+
+## partidas 5867 -> 5867
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 10334 -> 10334; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 32 -> 32; sumiram []; novos []
+
+## clubes 54 -> 54; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

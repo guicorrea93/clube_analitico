@@ -1,0 +1,47 @@
+# phi-1: base 2a055650 -> novo 28521e8fd
+linhas edicoes: 8 -> 8
+linhas partidas: 694 -> 694
+linhas classificacao_final: 70 -> 70
+linhas gols: 1795 -> 1795
+linhas cartoes: 1343 -> 1343
+linhas artilheiros: 5 -> 5
+linhas clubes: 21 -> 21
+linhas fases: 12 -> 12
+linhas tabelas_publicadas: 81 -> 81
+linhas conferencia: 8 -> 8
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 8 -> 8; sumiram []; novas []
+
+## classificacao_final
+
+## partidas 694 -> 694
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo observacao: 3 jogos mudaram
+      202223-0045: 'divergência: a matriz da Wikipédia dá o mando ao Kaya-Iloilo (Kaya-Iloilo 4-0 Mendiola 1991) e o 6-1 do returno ao Mendiola 1991 (Mendiola 1991 1-6 Kaya-Iloilo); o ogol não tem a temporada; fica a RSSSF (a confirmar)' -> 'divergência: a matriz da Wikipédia dá o mando ao Kaya-Iloilo (Kaya-Iloilo 4-0 Mendiola 1991) e o 6-1 do returno ao Mendiola 1991 (Mendiola 1991 1-6 Kaya-Iloilo); o ogol não tem a temporada, e o transfermarkt (PFL1, 2022) põe o Kaya-Iloilo em casa nos dois jogos e os dois em 30/04/2023, o que não desempata (num campeonato de quatro turnos cada clube recebe duas vezes); fica a RSSSF (fechado por falta de prova, D-266; PHI1-002)'
+      202223-0059: 'divergência: a matriz da Wikipédia dá Mendiola 1991 1-6 Kaya-Iloilo (o mando ao contrário); o ogol não tem a temporada; fica a RSSSF (a confirmar)' -> 'divergência: a matriz da Wikipédia dá Mendiola 1991 1-6 Kaya-Iloilo (o mando ao contrário); o ogol não tem a temporada, e o transfermarkt põe o Kaya-Iloilo em casa nos dois jogos, o que não desempata; fica a RSSSF (fechado por falta de prova, D-266; PHI1-002)'
+      202425-0027: '' -> 'divergência: o ogol e o transfermarkt (PFL1, 2024) dão o Cebu FC em casa (Cebu FC 1-0 Maharlika) e põem o Cebu em casa também no returno (16/03/2025, 3-0), o que não fecha num turno e returno; a RSSSF e a matriz da Wikipédia ("match_MAH_DHC=0–1", "match_DHC_MAH=3–0") dão o mando ao Maharlika: fica a RSSSF (PHI1-001)'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 1795 -> 1795; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 1343 -> 1343; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 5 -> 5; sumiram []; novos []
+
+## clubes 21 -> 21; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

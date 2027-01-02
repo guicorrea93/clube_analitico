@@ -255,6 +255,9 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-320 (Ásia, yem-1 2025/26, 02/01/2027):** A temporada suspensa desde 04/10/2026 continua fora; se a federação encerrar sem campeão, entra como a 2014/15 (D-31). Ids: YEM1-D1.
 - **D-321 (regra comum, desempate com isento, 02/01/2027):** Quando há isento (D-268/D-295) e dois clubes empatam nos pontos das fases que todos jogaram, o desempate é por vitórias e saldo SÓ nessas fases (D-263), sem voltar à campanha toda; casos: SE 2013 (Boca Júnior x Itabaiana), RS 2001 (São José x Esportivo); nenhum pódio muda. Ids: BR33-D1, BR33-N03.
 - **D-322 (Brasil, bra-se-1, 02/01/2027):** A bra-se-1 não é recarregada pelo 518a58421: espera o conserto da classificação por rodada do SE 2006 (BR34-N01, regressão); as outras ligas recarregam. Ids: BR34-N01.
+- **D-323 (Ásia, kuw-1 2020/21, 02/01/2027):** Al-Yarmouk e Al-Tadamon, que caíram para a First League na fase de classificação e subiram por ela na mesma temporada, ficam SEM a marca de rebaixado, com a nota (a D-319 não cobre: ninguém desistiu); como o Al-Arabi e o Al-Nasr de 1999/00. Ids: AS29-D1, AS29-N01.
+- **D-324 (regra comum, artilheiro, 02/01/2027):** A D-253 vale para todas as ligas: a soma dos gols jogo a jogo do pacote, conferida, mais uma lista que dá o mesmo número valem como as duas fontes da D-75, desde que a lista não seja a mesma página de onde vieram os jogos (ex.: hkg-1 2014/15 Giovane 17; tjk-1 2021 Manuchekhr Dzhalilov 18 pela en e a ru, a soma 19 na nota). Ids: AS28-D1, AS28-N05, AS31-N06.
+- **D-325 (Ásia, irn-1 rebaixados, 02/01/2027):** A D-312 (duas Wikipédias) vale só para artilheiro, não para rebaixamento: os 6 que só as Wikipédias en e fa dão como rebaixados (1976/77 Ararat e Aboomoslem, 1977/78 Sepahan e Rah Ahan, 1992/93 Polyacryl e Esteghlal) ficam sem a marca, com a nota. Ids: AS30-D1.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4222,6 +4225,16 @@ Respondidas em 02/01 pela recomendação. Prova: revisao/RC6/brutos/decisoes_BR3
 |---|---|---|
 | D-321 | regra comum, desempate com isento | quando há isento (D-268/D-295) e dois clubes empatam nos pontos das fases que todos jogaram, o desempate é por vitórias e saldo SÓ nessas fases (D-263... |
 | D-322 | Brasil, bra-se-1 | a bra-se-1 não é recarregada pelo 518a58421: espera o conserto da classificação por rodada do SE 2006 (BR34-N01, regressão); as outras ligas recarrega... |
+
+## Decisões novas (02/01/2027, Ásia: reconferência das 47)
+
+Respondidas em 02/01 pela recomendação. Provas: revisao/RC6/brutos/decisoes_AS28.md, decisoes_AS29.md e decisoes_AS30.md.
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-323 | Ásia, kuw-1 2020/21 | Al-Yarmouk e Al-Tadamon, que caíram para a First League na fase de classificação e subiram por ela na mesma temporada, ficam SEM a marca de rebaixado,... |
+| D-324 | regra comum, artilheiro | a D-253 vale para todas as ligas: a soma dos gols jogo a jogo do pacote, conferida, mais uma lista que dá o mesmo número valem como as duas fontes da ... |
+| D-325 | Ásia, irn-1 rebaixados | a D-312 (duas Wikipédias) vale só para artilheiro, não para rebaixamento: os 6 que só as Wikipédias en e fa dão como rebaixados (1976/77 Ararat e Aboo... |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

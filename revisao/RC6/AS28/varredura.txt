@@ -1,0 +1,15 @@
+== irq-1 6732e4038 achados: 7
+   jogo repetido: 2008-08-18 ['Al-Najaf', 'Al-Quwa Al-Jawiya'] x2
+   2 jogos no dia: ('1977-10-25', 'Salahaddin') x2
+   2 jogos no dia: ('2003-03-21', 'Al-Zawraa') x2
+   2 jogos no dia: ('2005-03-03', 'Al-Jaish') x2
+   2 jogos no dia: ('2005-03-03', 'Babil') x2
+   2 jogos no dia: ('2008-08-18', 'Al-Quwa Al-Jawiya') x2
+   2 jogos no dia: ('2008-08-18', 'Al-Najaf') x2
+== jor-1 330ac2616 achados: 0
+== vie-1 3d4b91ac4 achados: 0
+== sgp-1 0a05ebaa2 achados: 0
+== idn-1 e8874797f achados: 3
+   2 jogos no dia: ('1991-02-24', 'Barito Putera') x2
+   2 jogos no dia: ('1998-11-29', 'PSM Makassar') x2
+   nome com caractere ruim (gols.jogador): 'Hilton \x93Mauro Moreira' | 200910-0198

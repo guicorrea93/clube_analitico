@@ -1,0 +1,109 @@
+# syr-1: base 178c5f25 -> novo 627a12256
+linhas edicoes: 55 -> 55
+linhas partidas: 5995 -> 5995
+linhas classificacao_final: 706 -> 709
+linhas gols: 2762 -> 2762
+linhas cartoes: 0 -> 0
+linhas artilheiros: 11 -> 7
+linhas clubes: 36 -> 36
+linhas fases: 69 -> 69
+linhas tabelas_publicadas: 751 -> 751
+linhas conferencia: 55 -> 55
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 55 -> 55; sumiram []; novas []
+  1987/88 observacao mudou
+  1990/91 observacao mudou
+  1995/96 observacao mudou
+  1996/97 observacao mudou
+  2003/04 observacao mudou
+  2004/05 observacao mudou
+
+## classificacao_final
+ 1994/95:
+  !! top3 ['Al-Ittihad de Alepo', 'Al-Karama', 'Jabala'] -> ['Homs Al-Fidaa', 'Al-Jazira de Hasaka', 'Al-Ittihad de Alepo']
+  ordem muda (5->5 clubes): 1:Al-Ittihad de Alepo->Homs Al-Fidaa; 2:Al-Karama->Al-Jazira de Hasaka; 3:Jabala->Al-Ittihad de Alepo; 4:Homs Al-Fidaa->Al-Karama; 5:Al-Jazira de Hasaka->Jabala
+  obs Homs Al-Fidaa: 'rebaixado; posição não conhecida (a RSSSF só tem o campeão: "Relegated: Al Wathba and Al Jazira"); não está na liga de 1995/96' -> 'rebaixado; posição não conhecida (a RSSSF só dá o campeão e o rebaixamento: "Relegated: Al Wathba and Al Jazira"; a liga tinha 12 clubes); não está na liga de 1995/96'
+  obs Al-Jazira de Hasaka: 'rebaixado; posição não conhecida (a RSSSF só tem o campeão: "Relegated: Al Wathba and Al Jazira"); não está na liga de 1995/96' -> 'rebaixado; posição não conhecida (a RSSSF só dá o campeão e o rebaixamento: "Relegated: Al Wathba and Al Jazira"; a liga tinha 12 clubes); não está na liga de 1995/96'
+ 2001/02:
+  !! top3 ['Al-Jaish de Damasco', 'Al-Ittihad de Alepo', 'Al-Wahda de Damasco'] -> ['Al-Jihad', 'Teshrin', 'Al-Jaish de Damasco']
+  ordem muda (10->12 clubes): 1:Al-Jaish de Damasco->Al-Jihad; 2:Al-Ittihad de Alepo->Teshrin; 3:Al-Wahda de Damasco->Al-Jaish de Damasco; 4:Al-Karama->Al-Ittihad de Alepo; 5:Umayya->Al-Wahda de Damasco; 6:Hottin->Al-Karama; 7:Jabala->Umayya; 8:Homs Al-Fidaa->Hottin; 9:Al-Horriya->Jabala; 10:Al-Ahli de Damasco->Homs Al-Fidaa
+  clubes sumiram [] novos ['Al-Jihad', 'Teshrin']
+  situacao Al-Jihad: None -> 'rebaixado'
+  situacao Teshrin: None -> 'rebaixado'
+ 2009/10:
+  obs Al-Jazira de Hasaka: '' -> 'cidade da época: Damasco (RSSSF syr2010 e syr2011: "Al-Jazira ... [Damascus]")'
+ 2010/11:
+  obs Al-Jazira de Hasaka: '' -> 'cidade da época: Damasco (RSSSF syr2010 e syr2011: "Al-Jazira ... [Damascus]")'
+ 2011/12:
+  situacao Al-Nawair: '' -> 'rebaixado'
+  situacao Hottin: '' -> 'rebaixado'
+  situacao Teshrin: '' -> 'rebaixado'
+  obs Hottin: 'fase do rebaixamento, 13º; a tabela da fase do rebaixamento dá "Relegated", mas o clube ficou na 1ª divisão (RSSSF: "NB: Hottin, Nwa\'ir and Teshrin remained at top level while Foutoua and Horriya do not"); está na liga de 2013' -> 'fase do rebaixamento, 13º; rebaixado em campo ("Relegated" na tabela da fase do rebaixamento); ficou na 1ª divisão porque outros não entraram em 2013 (RSSSF: "NB: Hottin, Nwa\'ir and Teshrin remained at top level while Foutoua and Horriya do not enter the 2013 season due to the civil war in the country"); com a marca pela D-319'
+  obs Al-Nawair: 'fase do rebaixamento, 14º; a tabela da fase do rebaixamento dá "Relegated", mas o clube ficou na 1ª divisão (RSSSF: "NB: Hottin, Nwa\'ir and Teshrin remained at top level while Foutoua and Horriya do not"); está na liga de 2013' -> 'fase do rebaixamento, 14º; rebaixado em campo ("Relegated" na tabela da fase do rebaixamento); ficou na 1ª divisão porque outros não entraram em 2013 (RSSSF: "NB: Hottin, Nwa\'ir and Teshrin remained at top level while Foutoua and Horriya do not enter the 2013 season due to the civil war in the country"); com a marca pela D-319'
+  obs Teshrin: 'fase do rebaixamento, 15º; a tabela da fase do rebaixamento dá "Relegated", mas o clube ficou na 1ª divisão (RSSSF: "NB: Hottin, Nwa\'ir and Teshrin remained at top level while Foutoua and Horriya do not"); está na liga de 2013' -> 'fase do rebaixamento, 15º; rebaixado em campo ("Relegated" na tabela da fase do rebaixamento); ficou na 1ª divisão porque outros não entraram em 2013 (RSSSF: "NB: Hottin, Nwa\'ir and Teshrin remained at top level while Foutoua and Horriya do not enter the 2013 season due to the civil war in the country"); com a marca pela D-319'
+ 2015/16:
+  !! top3 ['Al-Jaish de Damasco', 'Al-Wahda de Damasco', 'Al-Ittihad de Alepo'] -> ['Umayya', 'Al-Jaish de Damasco', 'Al-Wahda de Damasco']
+  ordem muda (19->20 clubes): 1:Al-Jaish de Damasco->Umayya; 2:Al-Wahda de Damasco->Al-Jaish de Damasco; 3:Al-Ittihad de Alepo->Al-Wahda de Damasco; 4:Al-Karama->Al-Ittihad de Alepo; 5:Al-Shorta de Damasco->Al-Karama; 6:Al-Mouhafaza->Al-Shorta de Damasco; 7:Teshrin->Al-Mouhafaza; 8:Homs Al-Fidaa->Teshrin; 9:Al-Ahli de Damasco->Homs Al-Fidaa; 10:Jabala->Al-Ahli de Damasco; 11:Hottin->Jabala; 12:Al-Taliya->Hottin; 13:Al-Foutoua->Al-Taliya; 14:Al-Nawair->Al-Foutoua; 15:Al-Nidal->Al-Nawair; 16:Al-Horriya->Al-Nidal; 17:Al-Jazira de Hasaka->Al-Horriya; 18:Al-Jihad->Al-Jazira de Hasaka; 19:Musfat Baniyas->Al-Jihad
+  clubes sumiram [] novos ['Umayya']
+  situacao Umayya: None -> 'rebaixado'
+
+## partidas 5995 -> 5995
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo observacao: 7 jogos mudaram
+      199899-0001: 'data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)' -> 'data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)'
+      199899-0002: 'data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)' -> 'data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)'
+      199899-0003: 'data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)' -> 'data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)'
+      199899-0004: 'data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)' -> 'data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)'
+      199899-0005: 'data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)' -> 'data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)'
+      199899-0006: 'data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)' -> 'data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)'
+      199899-0007: 'data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)' -> 'data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 2762 -> 2762; partidas com contagem diferente 0; linhas só na base 152, só no novo 152
+    trocas de nome (mesmo jogo e minuto): 152 em 122 pares
+      "Raja Rafe'e" -> 'Raja Rafee' (5)
+      'Nabil Shahma' -> 'Nabil al-Shahma' (4)
+      "Raja Nafe'e" -> "Raja Rafe'e" (4)
+      'Hytham Kajjo' -> 'Haytham Kajjo' (3)
+      'Ali Al-Sheikh-Deeb' -> 'Ali Sheikh-Deeb' (3)
+      'Maher Melki' -> 'Maher Malki' (2)
+      'Saddam Rahmo' -> 'Saddam Al-Rahmo' (2)
+      'Nouhad Al-Hajj Mustapha' -> 'Nouhad Hajj-Mustapha' (2)
+      'Ahmed Azzam' -> 'Ahmad Azzam' (2)
+      'Abdulkarim Saleh' -> 'Abdulkarim Al-Saleh' (2)
+      'Ahmed Koussa' -> 'Ahmad Koussa' (2)
+      "Ahmad Daada'a" -> "Ahmad Da'ada'a" (2)
+      'Mohamed Hamidi' -> 'Mohamed Hammidi' (2)
+      'Ali Sheikh-Deeb' -> 'Ali Sheikh-Dib' (2)
+      'Mohamed Shaikhali' -> 'Mohamed Sheikhali' (2)
+      'Ayyad Mado' -> 'Ayyad Mando' (2)
+      "Raja Fafe'e" -> "Raja Rafe'e" (2)
+      'Ammar Shemali' -> 'Ammar Al-Shemali' (2)
+      'Ziad Shaabo' -> "Ziad Sha'abo" (2)
+      'Mohamed Zeyno' -> 'Mohamed Zeino' (2)
+      'Firas Qasoush' -> 'Firas Qashoush' (2)
+      "Ahmed Da'ada'a" -> "Ahmad Da'ada'a" (1)
+      'Dawood Yaaqoub' -> "Dawood Ya'aqoub" (1)
+      'Mahmoud Rahin' -> 'Mahmoud Rahim' (1)
+      'Ussama Zouzou' -> 'Oussama Zouzou' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 11 -> 7; sumiram [('1987/88', 'Mahmoud Al-Sayed', 'Al-Ittihad de Alepo'), ('1990/91', 'Osman Bawarshi', 'Al-Wahda de Damasco'), ('1995/96', 'Momen Khalaf', 'Al-Foutoua'), ('1996/97', 'Aref Agha', 'Hottin'), ('2003/04', 'Rajaa Rafe', 'Al-Ahli de Damasco')]; novos [('2004/05', 'Raja Rafee', 'Al-Ahli de Damasco')]
+
+## clubes 36 -> 36; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

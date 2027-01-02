@@ -1,0 +1,43 @@
+# nmi-1: base 0b347abd -> novo 0b347abd9
+linhas edicoes: 33 -> 33
+linhas partidas: 718 -> 718
+linhas classificacao_final: 174 -> 174
+linhas gols: 104 -> 104
+linhas cartoes: 0 -> 0
+linhas artilheiros: 3 -> 3
+linhas clubes: 35 -> 35
+linhas fases: 67 -> 67
+linhas tabelas_publicadas: 192 -> 192
+linhas conferencia: 33 -> 33
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 33 -> 33; sumiram []; novas []
+
+## classificacao_final
+
+## partidas 718 -> 718
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 104 -> 104; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 3 -> 3; sumiram []; novos []
+
+## clubes 35 -> 35; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

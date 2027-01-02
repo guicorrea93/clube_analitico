@@ -1,0 +1,124 @@
+# ban-1: base b8c666a8 -> novo b7e5bbaea
+linhas edicoes: 71 -> 71
+linhas partidas: 3420 -> 3421
+linhas classificacao_final: 516 -> 516
+linhas gols: 2878 -> 2878
+linhas cartoes: 0 -> 0
+linhas artilheiros: 2 -> 12
+linhas clubes: 55 -> 55
+linhas fases: 52 -> 52
+linhas tabelas_publicadas: 538 -> 538
+linhas conferencia: 71 -> 71
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 71 -> 71; sumiram []; novas []
+  1953 observacao mudou
+  1954 observacao mudou
+  1960 observacao mudou
+  1997/98 observacao mudou
+  2003/04 observacao mudou
+
+## classificacao_final
+ 1989/90:
+  obs Dhaka Wanderers: '' -> 'sem a marca de rebaixado: perdeu a repescagem para o BJMC (empate e pênaltis, "BJMC drw Dhaka Wanderers [4-3 pen]"), mas foi salvo pela ampliação da liga (RSSSF: "Dhaka Wanderers later reprieved from relegation; top level extended to 20 clubs"); D-319'
+ 1991/92:
+  situacao Adamjee SSC: '' -> 'rebaixado'
+  situacao BRTC SC: '' -> 'rebaixado'
+  situacao Bangladesh Police: '' -> 'rebaixado'
+  situacao Dhaka Wanderers: '' -> 'rebaixado'
+  situacao Dhanmondi SC: '' -> 'rebaixado'
+  situacao Eskaton Sabuj Sangha: '' -> 'rebaixado'
+  situacao Fakirerpool YMC: '' -> 'rebaixado'
+  situacao Farashganj SC: '' -> 'rebaixado'
+  situacao Sadharan Bima CSC: '' -> 'rebaixado'
+  situacao Team BJMC: '' -> 'rebaixado'
+  obs Fakirerpool YMC: '' -> 'rebaixado pela reforma de 1993: a Premier Division nova, o 1º nível, ficou com os 10 primeiros da 1991/92 e a First Division passou a ser o 2º nível (Wikipédia en, "Dhaka Premier Division Football League": "featured the ten highest-placed clubs from the 1991–92 First Division"; RSSSF: "Following the introduction of the Premier Division as the new top level league in 1993, the First Division became the second level"); D-113, D-290'
+  obs Farashganj SC: '' -> 'rebaixado pela reforma de 1993: a Premier Division nova, o 1º nível, ficou com os 10 primeiros da 1991/92 e a First Division passou a ser o 2º nível (Wikipédia en, "Dhaka Premier Division Football League": "featured the ten highest-placed clubs from the 1991–92 First Division"; RSSSF: "Following the introduction of the Premier Division as the new top level league in 1993, the First Division became the second level"); D-113, D-290'
+  obs Dhanmondi SC: '' -> 'rebaixado pela reforma de 1993: a Premier Division nova, o 1º nível, ficou com os 10 primeiros da 1991/92 e a First Division passou a ser o 2º nível (Wikipédia en, "Dhaka Premier Division Football League": "featured the ten highest-placed clubs from the 1991–92 First Division"; RSSSF: "Following the introduction of the Premier Division as the new top level league in 1993, the First Division became the second level"); D-113, D-290'
+  obs Dhaka Wanderers: '' -> 'rebaixado pela reforma de 1993: a Premier Division nova, o 1º nível, ficou com os 10 primeiros da 1991/92 e a First Division passou a ser o 2º nível (Wikipédia en, "Dhaka Premier Division Football League": "featured the ten highest-placed clubs from the 1991–92 First Division"; RSSSF: "Following the introduction of the Premier Division as the new top level league in 1993, the First Division became the second level"); D-113, D-290'
+  obs BRTC SC: '' -> 'rebaixado pela reforma de 1993: a Premier Division nova, o 1º nível, ficou com os 10 primeiros da 1991/92 e a First Division passou a ser o 2º nível (Wikipédia en, "Dhaka Premier Division Football League": "featured the ten highest-placed clubs from the 1991–92 First Division"; RSSSF: "Following the introduction of the Premier Division as the new top level league in 1993, the First Division became the second level"); D-113, D-290'
+  obs Eskaton Sabuj Sangha: '' -> 'rebaixado pela reforma de 1993: a Premier Division nova, o 1º nível, ficou com os 10 primeiros da 1991/92 e a First Division passou a ser o 2º nível (Wikipédia en, "Dhaka Premier Division Football League": "featured the ten highest-placed clubs from the 1991–92 First Division"; RSSSF: "Following the introduction of the Premier Division as the new top level league in 1993, the First Division became the second level"); D-113, D-290'
+  obs Adamjee SSC: '' -> 'rebaixado pela reforma de 1993: a Premier Division nova, o 1º nível, ficou com os 10 primeiros da 1991/92 e a First Division passou a ser o 2º nível (Wikipédia en, "Dhaka Premier Division Football League": "featured the ten highest-placed clubs from the 1991–92 First Division"; RSSSF: "Following the introduction of the Premier Division as the new top level league in 1993, the First Division became the second level"); D-113, D-290'
+  obs Sadharan Bima CSC: '' -> 'rebaixado pela reforma de 1993: a Premier Division nova, o 1º nível, ficou com os 10 primeiros da 1991/92 e a First Division passou a ser o 2º nível (Wikipédia en, "Dhaka Premier Division Football League": "featured the ten highest-placed clubs from the 1991–92 First Division"; RSSSF: "Following the introduction of the Premier Division as the new top level league in 1993, the First Division became the second level"); D-113, D-290'
+  obs Bangladesh Police: '' -> 'rebaixado pela reforma de 1993: a Premier Division nova, o 1º nível, ficou com os 10 primeiros da 1991/92 e a First Division passou a ser o 2º nível (Wikipédia en, "Dhaka Premier Division Football League": "featured the ten highest-placed clubs from the 1991–92 First Division"; RSSSF: "Following the introduction of the Premier Division as the new top level league in 1993, the First Division became the second level"); D-113, D-290'
+  obs Team BJMC: '' -> 'rebaixado pela reforma de 1993: a Premier Division nova, o 1º nível, ficou com os 10 primeiros da 1991/92 e a First Division passou a ser o 2º nível (Wikipédia en, "Dhaka Premier Division Football League": "featured the ten highest-placed clubs from the 1991–92 First Division"; RSSSF: "Following the introduction of the Premier Division as the new top level league in 1993, the First Division became the second level"); D-113, D-290'
+ 1999:
+  ordem muda (10->10 clubes): 8:Fakirerpool YMC->Brothers Union; 9:Brothers Union->Fakirerpool YMC
+  obs Brothers Union: 'segunda fase, grupo do rebaixamento' -> 'segunda fase, grupo do rebaixamento; a posição final da RSSSF, depois dos dois jogos de 18/09/1999 do Fakirerpool ("9.Fakirerpool SC 17 14", "10.Mirpur Chalantika SC 17 4", logo depois de "Fakirerpool SC and Mirpur Chalantika SC relegated."): o rebaixado fica abaixo de quem ficou; os números são os da tabela da 12ª rodada'
+  obs Fakirerpool YMC: 'segunda fase, grupo do rebaixamento; rebaixado: a RSSSF ("Fakirerpool SC and Mirpur Chalantika SC relegated.", depois da repescagem) e a Wikipédia ("relegated = Fakirerpool, Mirpur Chalantika"; "status_FYMC=R"); não está em 2000' -> 'segunda fase, grupo do rebaixamento; rebaixado: a RSSSF ("Fakirerpool SC and Mirpur Chalantika SC relegated.", depois da repescagem) e a Wikipédia ("relegated = Fakirerpool, Mirpur Chalantika"; "status_FYMC=R"); não está em 2000; a posição final da RSSSF, depois dos dois jogos de 18/09/1999 do Fakirerpool ("9.Fakirerpool SC 17 14", "10.Mirpur Chalantika SC 17 4", logo depois de "Fakirerpool SC and Mirpur Chalantika SC relegated."): o rebaixado fica abaixo de quem ficou; os números são os da tabela da 12ª rodada'
+
+## partidas 3420 -> 3421
+  ids sumiram (0): []
+  ids novos (1): ['199798-0106']
+    novo 199798-0106  Fakirerpool YMC - Agrani Bank SC fase=Segunda fase
+  partida_id que mudaram de jogo (0): []
+  campo resultado_especial: 9 jogos mudaram
+      1962-0030 BG Press x Bangladesh Railway: 'awd' -> 'wo_m'
+      1963-0109 Mohammedan de Dhaka x Ispahani Club: 'awd' -> 'wo_m'
+      1963-0112 Bangladesh Police x Bangladesh Railway: 'awd' -> 'wo_m'
+      1963-0117 Central Printing Press x Dhaka Central Jail: 'awd' -> 'wo_m'
+      1964-0079 PWD SC x Dhaka Central Jail: 'awd' -> 'wo_m'
+      1964-0087 Central Printing Press x Dhaka Central Jail: 'awd' -> 'wo_m'
+      2000-0046 Farashganj SC x Arambagh KS: '' -> 'emp'
+      2002-0052 Rahmatganj MFS x Farashganj SC: 'awd' -> 'vit_m'
+      200304-0036 Arambagh KS x Dhaka Wanderers: 'awd' -> 'vit_m'
+  campo observacao: 8 jogos mudaram
+      1962-0030: 'W.O. (Wikipédia: "The game was awarded to Press as their opponents failed to arrive"); vitória dada ao BG Press sem gols (RSSSF: ""); fica sem placar' -> 'W.O. (Wikipédia: "The game was awarded to Press as their opponents failed to arrive"); vitória do BG Press sem gols (o adversário não compareceu); a tabela conta a vitória'
+      1963-0109: 'W.O. (Wikipédia: "The game was awarded to Mohammedan as their opponents failed to arrive"); vitória dada ao Mohammedan de Dhaka sem gols (RSSSF: ""); fica sem placar' -> 'W.O. (Wikipédia: "The game was awarded to Mohammedan as their opponents failed to arrive"); vitória do Mohammedan de Dhaka sem gols (o adversário não compareceu); a tabela conta a vitória'
+      1963-0112: 'W.O. (Wikipédia: "The game was awarded to Police as their opponents failed to arrive"); vitória dada ao Bangladesh Police sem gols (RSSSF: ""); fica sem placar' -> 'W.O. (Wikipédia: "The game was awarded to Police as their opponents failed to arrive"); vitória do Bangladesh Police sem gols (o adversário não compareceu); a tabela conta a vitória'
+      1963-0117: 'W.O. (Wikipédia: "The game was awarded to Central Printing Stationary as their opponents failed to arrive"); vitória dada ao Central Printing Press sem gols (RSSSF: ""); fica sem placar' -> 'W.O. (Wikipédia: "The game was awarded to Central Printing Stationary as their opponents failed to arrive"); vitória do Central Printing Press sem gols (o adversário não compareceu); a tabela conta a vitória'
+      1964-0079: 'W.O. (Wikipédia: "The game was awarded to PWD as their opponents failed to arrive"); vitória dada ao PWD SC sem gols (RSSSF: ""); fica sem placar' -> 'W.O. (Wikipédia: "The game was awarded to PWD as their opponents failed to arrive"); vitória do PWD SC sem gols (o adversário não compareceu); a tabela conta a vitória'
+      1964-0087: 'W.O. (Wikipédia: "The game was awarded to Printing Stationary as their opponents failed to arrive"); vitória dada ao Central Printing Press sem gols (RSSSF: ""); fica sem placar' -> 'W.O. (Wikipédia: "The game was awarded to Printing Stationary as their opponents failed to arrive"); vitória do Central Printing Press sem gols (o adversário não compareceu); a tabela conta a vitória'
+      2002-0052: 'vitória dada ao Rahmatganj MFS sem gols (RSSSF: "bt"); fica sem placar' -> 'vitória do Rahmatganj MFS sem placar conhecido (RSSSF: "bt"; a página diz só quem venceu); a tabela conta a vitória sem os gols'
+      200304-0036: 'vitória dada ao Arambagh KS sem gols (RSSSF: "bt"); fica sem placar' -> 'vitória do Arambagh KS sem placar conhecido (RSSSF: "bt"; a página diz só quem venceu); a tabela conta a vitória sem os gols'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 2878 -> 2878; partidas com contagem diferente 0; linhas só na base 69, só no novo 69
+    trocas de nome (mesmo jogo e minuto): 67 em 39 pares
+      'Mahmood' -> 'Mahmud' (6)
+      'Hossain Ali' -> 'Hussain Ali' (6)
+      'Sakhawat Hossain Rony' -> 'Shakhawat Hossain Rony' (5)
+      'Anamul Haque' -> 'Enamul Haque' (5)
+      'Mohammed Rony' -> 'Mohammad Rony' (4)
+      'Ameen' -> 'Amin' (2)
+      'Abul Hossain' -> 'Abul Hussain' (2)
+      'Sarfuddin' -> 'Sharfuddin' (2)
+      'Youness Touati' -> 'Touati Youness' (2)
+      'Jakir Hossain' -> 'Zakir Hossain' (2)
+      'Awadu Ibrahim' -> 'Awudu Ibrahim' (2)
+      'Kalou Johnson' -> 'Kalu Johnson' (2)
+      'Shankar' -> 'Shanker' (1)
+      'Bistoo' -> 'Bishtoo' (1)
+      'Hasheem Deen' -> 'HashimDeen' (1)
+      'Gazi' -> 'Ghazi' (1)
+      'Muhammad Hussain' -> 'Mohammad Hussain' (1)
+      'Wasiur Rahman' -> 'Waisur Rahman' (1)
+      'Shibili' -> 'Shibli' (1)
+      'Kambil' -> 'Kamil' (1)
+      'Sova' -> 'Shova' (1)
+      'Subhash' -> 'Subash' (1)
+      'Shahabuddin' -> 'Sahabuddin' (1)
+      'Shubash' -> 'Subash' (1)
+      'Ghafur' -> 'Gafur' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 2 -> 12; sumiram []; novos [('1987', 'Sheikh Mohammad Aslam', 'Abahani de Dhaka'), ('1989/90', 'Sheikh Mohammad Aslam', 'Abahani de Dhaka'), ('1993', 'Oleg Zhivotnikov', 'Mohammedan de Dhaka'), ('1995', 'Imtiaz Ahmed Nakib', 'Muktijoddha Sangsad KC'), ('1997/98', 'Imtiaz Ahmed Nakib', 'Muktijoddha Sangsad KC'), ('2001', 'Emeka Ochilifu', 'Muktijoddha Sangsad KC'), ('2001', 'Rezaul Karim Liton', 'Arambagh KS'), ('2002', 'Colly Barnes', 'Abahani de Dhaka'), ('2003/04', 'Etigo', 'Mohammedan de Dhaka'), ('2007', 'Junior Obagbemiro', 'Brothers Union')]
+
+## clubes 55 -> 55; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 1, só no novo 1
+    - {'temporada': '1997/98', 'jogos': '105', 'jogos_esperados': '110', 'tabelas_conferidas': '0', 'tabelas_divergentes': '1', 'gols': '200', 'gols_com_autor': '0', 'observacao': "tabela, Primeira fase, Abahani de Dhaka: RSSSF {'jogos': 18, 'vitorias': 11, 'empates': 6, 'derrotas': 1, 'gols_pro': 19, 'gols_contra': 7}, jogos {'jogos': 18, 'vitorias': 11, 'empates': 6, 'derrotas': 1, 'gols_pro': 20, 'gols_contra': 7}; tabela, Primeira fase, Brothers Union: RSSSF {'jogos': 18, 'vitorias': 6, 'empates': 5, 'derrotas': 7, 'gols_pro': 13, 'gols_contra': 16}, jogos {'jogos': 18, 'vitorias': 6, 'empates': 5, 'derrotas': 7, 'gols_pro': 14, 'gols_contra': 16}; tabela, Primeira fase, Rahmatganj MFS: RSSSF {'jogos': 18, 'vitorias': 3, 'empates': 8, 'derrotas': 7, 'gols_pro': 16, 'gols_contra': 21}, jogos {'jogos': 18, 'vitorias': 3, 'empates': 8, 'derrotas': 7, 'gols_pro': 15, 'gols_contra': 23}"}
+    + {'temporada': '1997/98', 'jogos': '106', 'jogos_esperados': '110', 'tabelas_conferidas': '0', 'tabelas_divergentes': '1', 'gols': '200', 'gols_com_autor': '0', 'observacao': "tabela, Primeira fase, Abahani de Dhaka: RSSSF {'jogos': 18, 'vitorias': 11, 'empates': 6, 'derrotas': 1, 'gols_pro': 19, 'gols_contra': 7}, jogos {'jogos': 18, 'vitorias': 11, 'empates': 6, 'derrotas': 1, 'gols_pro': 20, 'gols_contra': 7}; tabela, Primeira fase, Brothers Union: RSSSF {'jogos': 18, 'vitorias': 6, 'empates': 5, 'derrotas': 7, 'gols_pro': 13, 'gols_contra': 16}, jogos {'jogos': 18, 'vitorias': 6, 'empates': 5, 'derrotas': 7, 'gols_pro': 14, 'gols_contra': 16}; tabela, Primeira fase, Rahmatganj MFS: RSSSF {'jogos': 18, 'vitorias': 3, 'empates': 8, 'derrotas': 7, 'gols_pro': 16, 'gols_contra': 21}, jogos {'jogos': 18, 'vitorias': 3, 'empates': 8, 'derrotas': 7, 'gols_pro': 15, 'gols_contra': 23}"}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  2 achados
+   clube com 2 jogos no dia ('1999-09-18', 'Fakirerpool YMC')
+   clube com 2 jogos no dia ('2000-09-06', 'Rahmatganj MFS')

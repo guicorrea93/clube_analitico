@@ -1,0 +1,27 @@
+### yem-1: 32 linhas só na base, 32 só no novo; 32 trocas de nome
+  2002/03 | Hassan Abyan | 'Ahmed al-Zary' -> 'Ahmad al-Zary' (1) sim=0.92 | ja existia no clube/temp
+  2002/03 | Al-Wahda de Sanaa | 'Ashraf Muhsim' -> 'Ashraf Muhsin' (1) sim=0.92 | ja existia no clube/temp
+  2002/03 | Al-Sha'ab Hadramaut | 'Khalid bin Braik' -> 'Khalid Bin Brik' (1) sim=0.97 | ja existia no clube/temp
+  2002/03 | Al-Saqr | 'Muhsin Abdul Raqeeb' -> 'Muhsim Abdul Raqeeb' (1) sim=0.95 | ja existia no clube/temp
+  2003/04 | Al-Shabab de Al-Bayda | 'Ahmad S. Amwas' -> 'Ahmad Amwas' (1) sim=0.88 | ja existia no clube/temp
+  2003/04 | Al-Sha'ab de Ibb | 'Fikri al-Habish' -> 'Fikri al-Habishi' (1) sim=0.97 | ja existia no clube/temp
+  2003/04 | Al-Sha'ab de Ibb | 'Ihad al-Nazili' -> 'Ihab al-Nazili' (1) sim=0.93 | ja existia no clube/temp
+  2003/04 | Al-Hilal de Hodeida | 'Jamal al-Aulaki' -> 'Jamal al-Awlaki' (1) sim=0.93 | ja existia no clube/temp
+  2003/04 | Al-Hilal de Hodeida | 'Jamal al-Ulaki' -> 'Jamal al-Awlaki' (3) sim=0.90 | ja existia no clube/temp
+  2003/04 | Al-Wahda de Sanaa | 'Mahda al-Taweel' -> 'Mahdi al-Taweel' (1) sim=0.93 | ja existia no clube/temp
+  2003/04 | 22 May | 'Saeed A. al-Hamikani' -> 'Saeed al-Hamikani' (1) sim=0.92 | ja existia no clube/temp
+  2003/04 | Al-Sha'ab Hadramaut | 'Salih bin Rabiya' -> 'Salih Bin Rabia' (1) sim=0.97 | ja existia no clube/temp
+  2005 | Al-Sha'ab de Sanaa | 'Abdul al-Idrisi' -> 'Abdu al-Idrisi' (1) sim=0.97 | ja existia no clube/temp
+  2005 | Al-Sha'ab de Sanaa | 'Aziz al-Zuraki' -> 'Aziz al-Zuraiki' (1) sim=0.97 | ja existia no clube/temp
+  2005 | Al-Wahda de Sanaa | 'Fuwad Ankad' -> 'Fuad Ankad' (3) sim=0.95 | ja existia no clube/temp
+  2005 | Al-Wahda de Sanaa | 'Haitham al-Asbah' -> 'Haitham al-Asbahi' (1) sim=0.97 | ja existia no clube/temp
+  2005 | 22 May | 'Himiar al-Masri' -> 'Hamiar al-Masri' (1) sim=0.93 | ja existia no clube/temp
+  2005 | Al-Sha'ab de Ibb | 'Ihad al-Nazili' -> 'Ihab al-Nazili' (1) sim=0.93 | ja existia no clube/temp
+  2005 | Al-Tilal | 'Jamil al-Surahi' -> 'Jamil al-Suraihi' (2) sim=0.97 | ja existia no clube/temp
+  2005 | Al-Shula | 'Mazin Abul Raqib' -> 'Mazin Abdul Raqib' (1) sim=0.97 | ja existia no clube/temp
+  2005 | Al-Hilal de Hodeida | 'Muhammad Ramada' -> 'Muhammad Ramadan' (1) sim=0.97 | ja existia no clube/temp
+  2005 | Al-Hilal de Hodeida | 'Nuhanad Rajih' -> 'Muhanad Rajih' (1) sim=0.92 | ja existia no clube/temp
+  2005 | Al-Ahli de Sanaa | 'Sami Jaim' -> 'Sami Juaim' (1) sim=0.95 | ja existia no clube/temp
+  2005 | 22 May | 'Talal Muhmmad' -> 'Talal Muhammad' (1) sim=0.96 | ja existia no clube/temp
+  2005 | Shabab Al-Jeel | 'Tarik Fauz' -> 'Tarik Fawz' (2) sim=0.90 | ja existia no clube/temp
+  2005 | Al-Wahda de Sanaa | 'Walid Sawaid' -> 'Walid Swaid' (1) sim=0.96 | ja existia no clube/temp

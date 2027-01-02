@@ -1,0 +1,120 @@
+# pak-1: base b26ceb0e -> novo f5d07a75f
+linhas edicoes: 62 -> 62
+linhas partidas: 2651 -> 2651
+linhas classificacao_final: 462 -> 464
+linhas gols: 2492 -> 2492
+linhas cartoes: 0 -> 0
+linhas artilheiros: 8 -> 8
+linhas clubes: 73 -> 74
+linhas fases: 77 -> 77
+linhas tabelas_publicadas: 336 -> 336
+linhas conferencia: 62 -> 62
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 62 -> 62; sumiram []; novas []
+  1957 observacao mudou
+  1960 observacao mudou
+  1961/62 observacao mudou
+  1975-2 observacao mudou
+  1981 observacao mudou
+  1983 observacao mudou
+  1984 observacao mudou
+  1985 observacao mudou
+  1991 observacao mudou
+  1994 observacao mudou
+  1997-1 observacao mudou
+  1997-2 observacao mudou
+  1999 observacao mudou
+  2000 observacao mudou
+  2001 observacao mudou
+  2003 observacao mudou
+  2004 observacao mudou
+  2005 observacao mudou
+  2006/07 observacao mudou
+  2007/08 observacao mudou
+  2008 observacao mudou
+  2009 observacao mudou
+  2011 observacao mudou
+  2013/14 observacao mudou
+  2014/15 observacao mudou
+  2018/19 observacao mudou
+
+## classificacao_final
+ 1957:
+  !! top3 ['Punjab', 'East Pakistan', 'Karachi'] -> ['Punjab', 'East Pakistan', 'Balochistan']
+  ordem muda (12->12 clubes): 3:Karachi->Balochistan; 4:Balochistan->Karachi; 6:Sindh->Pakistan Railways; 7:Pakistan Railways->NWFP; 8:NWFP->Sindh; 9:East Pakistan B->Bahawalpur Division; 11:Pakistan Air Force->East Pakistan B; 12:Bahawalpur Division->Pakistan Air Force
+ 1960:
+  ordem muda (13->13 clubes): 9:Hyderabad Division->Pakistan Air Force; 10:Pakistan Air Force->Pakistan Navy; 11:Bahawalpur Division->Punjab B; 12:Pakistan Navy->Bahawalpur Division; 13:Punjab B->Hyderabad Division
+ 1961/62:
+  ordem muda (20->20 clubes): 5:Lahore Division->Pakistan Air Force; 6:Pakistan Air Force->Pakistan Army; 7:Pakistan Railways->Lahore Division; 9:Pakistan Army->Pakistan Railways; 10:Rawalpindi Division->Hyderabad Division; 11:Rajshahi Division->West Pakistan Universities; 13:Hyderabad Division->Khulna Division; 14:West Pakistan Universities->Rawalpindi Division; 15:Chittagong Division->Rajshahi Division; 16:Khulna Division->Chittagong Division; 17:Bahawalpur Division->Pakistan Navy; 18:Pakistan Navy->Sargodha Division; 19:Sargodha Division->Bahawalpur Division
+ 1997-1:
+  ordem muda (9->9 clubes): 5:Punjab B->Pakistan Air Force; 6:Pakistan Air Force->Pakistan Railways; 7:Pakistan Railways->Habib Bank; 8:Habib Bank->Punjab B
+ 1999:
+  ordem muda (24->24 clubes): 5:Karachi Port Trust->Pakistan Railways; 6:National Bank of Pakistan->Karachi Port Trust; 7:Pakistan Railways->National Bank of Pakistan; 11:NWFP->Balochistan B; 12:WAPDA->NWFP; 13:PTCL->WAPDA; 14:Habib Bank->PTCL; 15:Balochistan B->Habib Bank
+ 2000:
+  ordem muda (24->24 clubes): 6:Karachi Port Trust->WAPDA; 7:WAPDA->Karachi Port Trust
+ 2003:
+  ordem muda (25->25 clubes): 7:FATA->Sindh; 8:Sindh->FATA
+ 2004:
+  situacao Panther Club: '' -> 'rebaixado'
+  obs Panther Club: 'não rebaixado: o 11º caía (6 rebaixados), mas ficou com a vaga do Allied Bank, que desistiu da liga de 2005 (RSSSF e Wikipédia)' -> 'rebaixado em campo (o 11º; 6 rebaixados, RSSSF: "6 teams to be relegated"), mas ficou na liga de 2005 com a vaga do Allied Bank, que desistiu (RSSSF: "Panther Club escaped relegation thanks to the withdrawal of ABL"; Wikipédia); a marca fica pela D-319'
+ 2018/19:
+  ordem muda (14->16 clubes): 
+  clubes sumiram [] novos ['Ashraf Sugar Mills', 'PIA']
+  situacao Ashraf Sugar Mills: None -> 'rebaixado'
+  situacao PIA: None -> 'rebaixado'
+
+## partidas 2651 -> 2651
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo resultado_especial: 2 jogos mudaram
+      2000-0037 Pakistan Navy x Habib Bank: 'awd' -> 'wo_v'
+      2005-0001 Afghan Chaman x Panther Club: '' -> 'vit_m'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 2492 -> 2492; partidas com contagem diferente 0; linhas só na base 81, só no novo 81
+    trocas de nome (mesmo jogo e minuto): 78 em 53 pares
+      'Khuda Bukhsh' -> 'Khuda Bakhsh' (7)
+      'Arif Mahmood' -> 'Arif Mehmood' (5)
+      'Khuda Buksh' -> 'Khuda Bakhsh' (4)
+      'Mohammad Essa' -> 'Muhammad Essa' (3)
+      'Nasr ullah Khan' -> 'Nasr Ullah Khan' (3)
+      'Haroon Yousuf' -> 'Haroon Yousof' (3)
+      'Muhammad Ijaz' -> 'Muhammad Ejaz' (2)
+      'Mahmood Khan' -> 'Mehmood Khan' (2)
+      'Tanveer-ul Hassnain' -> 'Tanveerul Hassnain' (2)
+      'Muzammal Hussain' -> 'Muzammil Hussain' (2)
+      'Tanveer Ul Hassnain' -> 'Tanveerul Hassnain' (2)
+      'Asmatullah' -> 'Asmat Ullah' (2)
+      'Khuda Bukhsh' -> 'Arif Mehmood' (1)
+      'Aamir Khan' -> 'Amir Khan' (1)
+      'Lal Buksh' -> 'Lal Bukhsh' (1)
+      'Khuda Bakpsh' -> 'Khuda Bakhsh' (1)
+      'Mohammad Ijaz' -> 'Muhammad Ejaz' (1)
+      'Abdul Qayyam' -> 'Abdul Qayyum' (1)
+      'Mohammad Ashraf' -> 'Muhammad Ashraf' (1)
+      'Basjir Ahmed' -> 'Bashir Ahmed' (1)
+      'Mohammad Jan' -> 'Muhammad Jan' (1)
+      'Mohammad Amin' -> 'Muhammad Amin' (1)
+      'Qurvan Ali' -> 'Qurban Ali' (1)
+      'Sitraj Uddin' -> 'Siraj Uddin' (1)
+      'Nomi Martin Gil' -> 'Nomi Martin Gill' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 8 -> 8; sumiram []; novos []
+
+## clubes 73 -> 74; sumiram []; novos ['Ashraf Sugar Mills']
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

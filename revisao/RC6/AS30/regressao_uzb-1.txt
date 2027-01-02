@@ -1,0 +1,118 @@
+# uzb-1: base 04285b903 -> novo 9dc0a77cf
+linhas edicoes: 35 -> 35
+linhas partidas: 7902 -> 7902
+linhas classificacao_final: 539 -> 539
+linhas gols: 16264 -> 16264
+linhas cartoes: 6095 -> 6095
+linhas artilheiros: 27 -> 27
+linhas clubes: 42 -> 42
+linhas fases: 36 -> 36
+linhas tabelas_publicadas: 551 -> 551
+linhas conferencia: 35 -> 35
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 35 -> 35; sumiram []; novas []
+  1999 observacao mudou
+  2000 observacao mudou
+  2002 observacao mudou
+  2006 observacao mudou
+  2019 observacao mudou
+  2021 observacao mudou
+  2022 observacao mudou
+  2023 observacao mudou
+  2024 observacao mudou
+  2025 observacao mudou
+  2026 observacao mudou
+
+## classificacao_final
+ 2001:
+  situacao Surkhon Termez: '' -> 'rebaixado'
+  obs Surkhon Termez: 'rebaixado em campo (15º) e readmitido para 2002 no lugar do Academia: "the open place is taken by Surkhon Termiz, presumably as the best relegated club 2001" (RSSSF oez02; D-18 d)' -> 'rebaixado em campo (15º); ficou na 1ª divisão de 2002 no lugar do Academia, que saiu da liga: "the open place is taken by Surkhon Termiz, presumably as the best relegated club 2001" (RSSSF oez02; D-319)'
+ 2004:
+  situacao Dinamo Samarqand: '' -> 'rebaixado'
+  obs Dinamo Samarqand: 'a RSSSF marca "Relegated", mas o clube jogou a Oliy Liga de 2005 (está na tabela de 2005) e quem caiu foi o Surkhon, 12º com os mesmos 20 pontos (oez05): rebaixado na tabela, ficou na 1ª divisão (D-18 d)' -> 'rebaixado em campo (13º; RSSSF oez04: "Relegated"; Wikipédia ru 2004: "выбывшие команды" Самарканд e Андижан); ficou na Oliy Liga de 2005 (está na tabela de 2005) e quem caiu no lugar dele foi o Surkhon, 12º com os mesmos 20 pontos (oez05); o motivo não está nas fontes (D-319)'
+ 2007:
+  situacao Metallurg Bekabad: '' -> 'rebaixado'
+  obs Metallurg Bekabad: '15º, ficou na liga pela desistência do Traktor e do To\'palang: "Metallurg remained at the top level" (RSSSF oez07)' -> 'rebaixado em campo (15º, abaixo da linha); ficou na liga pela desistência do Traktor e do To\'palang: "Metallurg remained at the top level" (RSSSF oez07; D-319)'
+ 2008:
+  situacao Bukhara: '' -> 'rebaixado'
+  obs Bukhara: '15º, escapou do rebaixamento pela desistência do Dostlik, promovido (RSSSF oez08)' -> 'rebaixado em campo (15º, abaixo da linha); ficou na liga pela desistência do Dostlik, promovido: "Buxoro escaped relegation due to the withdrawal of promoted club Dostlik" (RSSSF oez08; D-319)'
+ 2011:
+  situacao Qizilqum: '' -> 'rebaixado'
+  obs Qizilqum: '13º, ficou na liga porque o Guliston, promovido, teve a licença negada em janeiro de 2012 (RSSSF oez2011)' -> 'rebaixado em campo (13º, abaixo da linha); ficou na liga porque o Guliston, promovido, teve a licença negada em janeiro de 2012: "Qizilqum remained at the top level" (RSSSF oez2011; D-319)'
+ 2017:
+  situacao Neftchi Fergana: '' -> 'rebaixado'
+  situacao Sogdiana Jizzakh: '' -> 'rebaixado'
+  obs Sogdiana Jizzakh: "ficou na liga (12 clubes em 2018) porque o Mash'al e o Sementchi Quvasoy, campeão da 2ª divisão, tiveram a licença negada (RSSSF oez2017)" -> 'abaixo da linha (a liga de 2018 ficou com 12 clubes), ficou na liga porque o Mash\'al e o Sementchi Quvasoy, campeão da 2ª divisão, tiveram a licença negada (RSSSF oez2017: "... were denied a license, So\'g\'diyona Jizzax and Neftchi Farg\'on[a] remained at the top level"); rebaixado em campo (D-319)'
+  obs Neftchi Fergana: "ficou na liga (12 clubes em 2018) porque o Mash'al e o Sementchi Quvasoy, campeão da 2ª divisão, tiveram a licença negada (RSSSF oez2017)" -> 'abaixo da linha (a liga de 2018 ficou com 12 clubes), ficou na liga porque o Mash\'al e o Sementchi Quvasoy, campeão da 2ª divisão, tiveram a licença negada (RSSSF oez2017: "... were denied a license, So\'g\'diyona Jizzax and Neftchi Farg\'on[a] remained at the top level"); rebaixado em campo (D-319)'
+
+## partidas 7902 -> 7902
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 16264 -> 16264; partidas com contagem diferente 0; linhas só na base 89, só no novo 89
+    trocas de nome (mesmo jogo e minuto): 89 em 39 pares
+      "Muhammadali G'iyosov" -> 'Muhammadali G‘iyosov' (7)
+      "Abbos G'ulomov" -> 'Abbos Gulomov' (7)
+      'Witaliy Alekperow' -> 'Witaliý Alekperow' (6)
+      'Rubén Sánchez' -> 'Ruben Sanchez' (6)
+      'Filip Ivanović' -> 'Filip Ivanovic' (6)
+      'Muhammad-Ali Abdurahmonov' -> 'Muhammadali Abdurahmonov' (5)
+      "Ulug'bek Hoshimov" -> 'Ulugbek Hoshimov' (4)
+      "Humoyun Sherbo'tayev" -> 'Humoyun Sherbotayev' (4)
+      "Ulug'bek Abdullayev" -> 'Ulugbek Abdullayev' (3)
+      "Abduvohid Ne'matov" -> 'Abduvohid Nematov' (3)
+      "G'olib G'aybullayev" -> 'Golib Gaybullayev' (2)
+      'Tarik Isić' -> 'Tarik Isic' (2)
+      'Damjan Krajišnik' -> 'Damjan Krajisnik' (2)
+      "Islom To'xtaxo'jayev" -> 'Islom Toxtaxojayev' (2)
+      "Boburbek Yo'ldoshev" -> 'Boburbek Yoldoshev' (2)
+      'Stefan Čolović' -> 'Stefan Colovic' (2)
+      'Luis Kaçorri' -> 'Luis Kacorri' (2)
+      "Abdulvohid G'ulomov" -> 'Abdulvohid Gulomov' (2)
+      "Nurmuhammad Abdug'aniyev" -> 'Nurmuhammad Abdug`aniyev' (2)
+      'Chichelnitsky' -> "Chichel'nitsky" (1)
+      'G. Sharipov' -> 'G.Sharipov' (1)
+      'Shulga' -> "Shul'ga" (1)
+      "Kel'dyyev" -> 'Keldyyev' (1)
+      'G.Ochkuliyev' -> 'Gochkuliyev' (1)
+      'Arif Mirzoýew' -> 'Arif Mirzoyew' (1)
+
+## cartoes: 6095 -> 6095; partidas com contagem diferente 0; linhas só na base 48, só no novo 48
+    trocas de nome (mesmo jogo e minuto): 48 em 19 pares
+      'Xurshid Giyosov' -> "Xurshid G'iyosov" (11)
+      'Dominik Begic' -> 'Dominik Begić' (7)
+      'Vladimir Jovovic' -> 'Vladimir Jovović' (5)
+      'Abdugafur Haydarov' -> "Abdug'afur Haydarov" (3)
+      'Miroslav Markovic' -> 'Miroslav Marković' (2)
+      'Oliver Sarkic' -> 'Oliver Šarkić' (2)
+      'Shahzodjon Nematjonov' -> "Shahzodjon Ne'matjonov" (2)
+      'Marko Milickovic' -> 'Marko Milićković' (2)
+      'Martin Sroler' -> 'Martin Šroler' (2)
+      'Abbos Gulomov' -> "Abbos G'ulomov" (2)
+      'Ulugbek Hoshimov' -> "Ulug'bek Hoshimov" (2)
+      'Ulugbek Abdullayev' -> "Ulug'bek Abdullayev" (1)
+      'Ruben Sanchez' -> 'Rubén Sánchez' (1)
+      'Fayzullobek Jumanqo‘ziyev' -> "Fayzullobek Jumanqo'ziyev" (1)
+      'Milan Marcic' -> 'Milan Marčić' (1)
+      'Miljan Skrbic' -> 'Miljan Škrbić' (1)
+      'Alen Masovic' -> 'Alen Mašović' (1)
+      'Abubakr Rizo Turdialiyev' -> 'Abubakr-Rizo Turdialiyev' (1)
+      'Ganisher Qodirov' -> "G'anisher Qodirov" (1)
+
+## artilheiros 27 -> 27; sumiram []; novos []
+
+## clubes 42 -> 42; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

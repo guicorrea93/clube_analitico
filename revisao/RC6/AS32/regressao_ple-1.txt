@@ -1,0 +1,117 @@
+# ple-1: base 82833e40 -> novo 0b5f5f8b8
+linhas edicoes: 26 -> 26
+linhas partidas: 1902 -> 2097
+linhas classificacao_final: 253 -> 253
+linhas gols: 0 -> 0
+linhas cartoes: 0 -> 0
+linhas artilheiros: 0 -> 0
+linhas clubes: 34 -> 34
+linhas fases: 18 -> 18
+linhas tabelas_publicadas: 250 -> 250
+linhas conferencia: 26 -> 26
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 26 -> 26; sumiram []; novas []
+  2010/11 formato: 'pontos corridos, 12 clubes, dois turnos (sem jogos: só a tabela final)' -> 'pontos corridos, 12 clubes, dois turnos (jogos incompletos)'
+  2010/11 fontes: 'lista de campeões (RSSSF); tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: Soccerway; tabela: RSSSF'
+  2010/11 observacao mudou
+  2011/12 formato: 'pontos corridos, 10 clubes, dois turnos (sem jogos: só a tabela final)' -> 'pontos corridos, 10 clubes, dois turnos'
+  2011/12 fontes: 'lista de campeões (RSSSF); tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: Soccerway; tabela: RSSSF'
+  2011/12 observacao mudou
+  2021/22 observacao mudou
+
+## classificacao_final
+
+## partidas 1902 -> 2097
+  ids sumiram (0): []
+  ids novos (195): ['201011-0001', '201011-0002', '201011-0003', '201011-0004', '201011-0005', '201011-0006', '201011-0007', '201011-0008', '201011-0009', '201011-0010', '201011-0011', '201011-0012', '201011-0013', '201011-0014', '201011-0015', '201011-0016', '201011-0017', '201011-0018', '201011-0019', '201011-0020', '201011-0021', '201011-0022', '201011-0023', '201011-0024', '201011-0025', '201011-0026', '201011-0027', '201011-0028', '201011-0029', '201011-0030', '201011-0031', '201011-0032', '201011-0033', '201011-0034', '201011-0035', '201011-0036', '201011-0037', '201011-0038', '201011-0039', '201011-0040']
+    novo 201011-0001 2010-10-16 Hilal Ariha 0-1 Shabab Al-Khalil fase=Liga
+    novo 201011-0002 2010-10-16 Markaz Askar 0-3 Markaz Balata fase=Liga
+    novo 201011-0003 2010-10-16 Markaz Tulkarm 0-1 Hilal Al-Quds fase=Liga
+    novo 201011-0004 2010-10-21 Markaz Balata 1-0 Mosaset Al-Bireh fase=Liga
+    novo 201011-0005 2010-10-21 Markaz Shabab Al-Am'ari 2-2 Shabab Al-Dhahiriya fase=Liga
+    novo 201011-0006 2010-10-22 Markaz Tulkarm 1-3 Jabal Al-Mukaber fase=Liga
+    novo 201011-0007 2010-10-22 Shabab Al-Khalil 0-2 Hilal Al-Quds fase=Liga
+    novo 201011-0008 2010-10-22 Taraji Wadi Al-Nes 2-0 Markaz Askar fase=Liga
+    novo 201011-0009 2010-10-23 Thaqafi Tulkarm 1-2 Hilal Ariha fase=Liga
+    novo 201011-0010 2010-11-19 Hilal Al-Quds 3-0 Thaqafi Tulkarm fase=Liga
+    novo 201011-0011 2010-11-19 Jabal Al-Mukaber 3-4 Shabab Al-Khalil fase=Liga
+    novo 201011-0012 2010-11-19 Markaz Shabab Al-Am'ari 4-2 Markaz Balata fase=Liga
+    novo 201011-0013 2010-11-19 Markaz Tulkarm 2-4 Taraji Wadi Al-Nes fase=Liga
+    novo 201011-0014 2010-11-20 Hilal Ariha 1-3 Shabab Al-Dhahiriya fase=Liga
+    novo 201011-0015 2010-11-20 Mosaset Al-Bireh 0-3 Markaz Askar fase=Liga
+    novo 201011-0016 2010-11-26 Markaz Askar 1-2 Markaz Shabab Al-Am'ari fase=Liga
+    novo 201011-0017 2010-11-26 Shabab Al-Khalil 3-0 Markaz Tulkarm fase=Liga
+    novo 201011-0018 2010-11-26 Taraji Wadi Al-Nes 0-1 Mosaset Al-Bireh fase=Liga
+    novo 201011-0019 2010-11-27 Shabab Al-Dhahiriya 1-1 Hilal Al-Quds fase=Liga
+    novo 201011-0020 2010-11-27 Thaqafi Tulkarm 1-1 Jabal Al-Mukaber fase=Liga
+    novo 201011-0021 2010-11-28 Markaz Balata 2-1 Hilal Ariha fase=Liga
+    novo 201011-0022 2010-12-03 Shabab Al-Khalil 0-0 Taraji Wadi Al-Nes fase=Liga
+    novo 201011-0023 2010-12-04 Hilal Al-Quds 2-0 Markaz Balata fase=Liga
+    novo 201011-0024 2010-12-04 Hilal Ariha 0-0 Markaz Askar fase=Liga
+    novo 201011-0025 2010-12-04 Markaz Shabab Al-Am'ari 2-0 Mosaset Al-Bireh fase=Liga
+    novo 201011-0026 2010-12-04 Markaz Tulkarm 0-2 Thaqafi Tulkarm fase=Liga
+    novo 201011-0027 2010-12-05 Jabal Al-Mukaber 0-1 Shabab Al-Dhahiriya fase=Liga
+    novo 201011-0028 2010-12-09 Markaz Balata 1-5 Jabal Al-Mukaber fase=Liga
+    novo 201011-0029 2010-12-10 Markaz Askar 0-2 Hilal Al-Quds fase=Liga
+    novo 201011-0030 2010-12-10 Markaz Shabab Al-Am'ari 1-0 Taraji Wadi Al-Nes fase=Liga
+    novo 201011-0031 2010-12-10 Mosaset Al-Bireh 1-0 Hilal Ariha fase=Liga
+    novo 201011-0032 2010-12-10 Shabab Al-Dhahiriya 3-2 Markaz Tulkarm fase=Liga
+    novo 201011-0033 2010-12-11 Thaqafi Tulkarm 1-3 Shabab Al-Khalil fase=Liga
+    novo 201011-0034 2010-12-17 Hilal Al-Quds 1-0 Mosaset Al-Bireh fase=Liga
+    novo 201011-0035 2010-12-17 Hilal Ariha 1-1 Markaz Shabab Al-Am'ari fase=Liga
+    novo 201011-0036 2010-12-17 Markaz Tulkarm 0-2 Markaz Balata fase=Liga
+    novo 201011-0037 2010-12-18 Jabal Al-Mukaber 2-3 Markaz Askar fase=Liga
+    novo 201011-0038 2010-12-18 Shabab Al-Khalil 1-1 Shabab Al-Dhahiriya fase=Liga
+    novo 201011-0039 2010-12-18 Taraji Wadi Al-Nes 1-0 Thaqafi Tulkarm fase=Liga
+    novo 201011-0040 2011-01-31 Hilal Ariha 1-1 Hilal Al-Quds fase=Liga
+  partida_id que mudaram de jogo (0): []
+  campo data: 3 jogos mudaram
+      202122-0094 Hilal Al-Quds x Shabab Al-Khalil: '2022-02-28' -> '2022-01-28'
+      202122-0095 Thaqafi Tulkarm x Islami Qalqilya: '2022-02-28' -> '2022-01-28'
+      202122-0096 Markaz Balata x Mosaset Al-Bireh: '2022-02-28' -> '2022-01-28'
+  campo observacao: 3 jogos mudaram
+      202122-0094: '' -> 'data corrigida (a RSSSF dá 2022-02-28): a página dá "Round 12 [Feb 28]" e logo abaixo "[Jan 29]" para os outros 3 jogos da rodada: erro de digitação do mês (o ogol e o Soccerway dão 28/01/2022; 28/02 cai depois da 16ª rodada, de 25 e 26/02)'
+      202122-0095: '' -> 'data corrigida (a RSSSF dá 2022-02-28): a página dá "Round 12 [Feb 28]" e logo abaixo "[Jan 29]" para os outros 3 jogos da rodada: erro de digitação do mês (o ogol e o Soccerway dão 28/01/2022; 28/02 cai depois da 16ª rodada, de 25 e 26/02)'
+      202122-0096: '' -> 'data corrigida (a RSSSF dá 2022-02-28): a página dá "Round 12 [Feb 28]" e logo abaixo "[Jan 29]" para os outros 3 jogos da rodada: erro de digitação do mês (o ogol e o Soccerway dão 28/01/2022; 28/02 cai depois da 16ª rodada, de 25 e 26/02)'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 3
+      ('2021/22', 'Hilal Al-Quds', 'Shabab Al-Khalil', '2022-02-28', '1', '1')
+      ('2021/22', 'Thaqafi Tulkarm', 'Islami Qalqilya', '2022-02-28', '1', '1')
+      ('2021/22', 'Markaz Balata', 'Mosaset Al-Bireh', '2022-02-28', '3', '0')
+
+## gols: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 0 -> 0; sumiram []; novos []
+
+## clubes 34 -> 34; sumiram []; novos []
+    Hilal Al-Quds: mudou ['nomes_fonte']
+    Hilal Ariha: mudou ['nomes_fonte']
+    Jabal Al-Mukaber: mudou ['nomes_fonte']
+    Markaz Askar: mudou ['nomes_fonte']
+    Markaz Balata: mudou ['nomes_fonte']
+    Markaz Shabab Al-Am'ari: mudou ['nomes_fonte']
+    Markaz Tulkarm: mudou ['nomes_fonte']
+    Mosaset Al-Bireh: mudou ['nomes_fonte']
+    Shabab Al-Dhahiriya: mudou ['nomes_fonte']
+    Shabab Al-Khalil: mudou ['nomes_fonte']
+    Taraji Wadi Al-Nes: mudou ['nomes_fonte']
+    Thaqafi Tulkarm: mudou ['nomes_fonte']
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 2, só no novo 2
+    - {'temporada': '2010/11', 'jogos': '0', 'jogos_esperados': '', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '0', 'gols_com_autor': '0', 'observacao': ''}
+    - {'temporada': '2011/12', 'jogos': '0', 'jogos_esperados': '', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '0', 'gols_com_autor': '0', 'observacao': 'tabela RSSSF x Wikipédia, Jabal Al-Mukaber: 18 6-4-8 18-29 x 18 5-4-9 17-30; tabela RSSSF x Wikipédia, Thaqafi Tulkarm: 18 3-3-12 19-38 x 18 4-3-11 20-37'}
+    + {'temporada': '2010/11', 'jogos': '105', 'jogos_esperados': '132', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '272', 'gols_com_autor': '0', 'observacao': ''}
+    + {'temporada': '2011/12', 'jogos': '90', 'jogos_esperados': '90', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '260', 'gols_com_autor': '0', 'observacao': 'tabela RSSSF x Wikipédia, Jabal Al-Mukaber: 18 6-4-8 18-29 x 18 5-4-9 17-30; tabela RSSSF x Wikipédia, Thaqafi Tulkarm: 18 3-3-12 19-38 x 18 4-3-11 20-37'}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

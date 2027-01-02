@@ -1,0 +1,100 @@
+# irn-1: base 25eecb3d8 -> novo 072e8456b
+linhas edicoes: 44 -> 44
+linhas partidas: 6756 -> 6756
+linhas classificacao_final: 722 -> 722
+linhas gols: 13468 -> 13468
+linhas cartoes: 0 -> 0
+linhas artilheiros: 23 -> 23
+linhas clubes: 108 -> 108
+linhas fases: 61 -> 61
+linhas tabelas_publicadas: 737 -> 737
+linhas conferencia: 44 -> 44
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 44 -> 44; sumiram []; novas []
+  1970/71 observacao mudou
+  1971/72 observacao mudou
+  1989/90 observacao mudou
+  1992/93 observacao mudou
+  1994/95 observacao mudou
+
+## classificacao_final
+ 1971/72:
+  ordem muda (27->27 clubes): 14:Arya Mashhad->Tractor; 15:Tractor->Arya Mashhad
+ 1975/76:
+  situacao Rah Ahan: '' -> 'rebaixado'
+  situacao Tractor: '' -> 'rebaixado'
+  obs Rah Ahan: '' -> 'rebaixado (Wikipédia en: "relegated = Rah Ahan, Tractor Sazi"; Wikipédia fa; os 2 últimos, fora da 1976/77)'
+  obs Tractor: '' -> 'rebaixado (Wikipédia en: "relegated = Rah Ahan, Tractor Sazi"; Wikipédia fa; os 2 últimos, fora da 1976/77)'
+ 1991/92:
+  situacao Esteghlal Rasht: '' -> 'rebaixado'
+  situacao Sepahan: '' -> 'rebaixado'
+  obs Sepahan: '' -> 'rebaixado (RSSSF iran91: "Sepahan and Esteghlal Rasht were relegated; in the case of Sepahan presumably as a punishment"; Wikipédias en e fa)'
+  obs Esteghlal Rasht: '' -> 'rebaixado (RSSSF iran91: "Sepahan and Esteghlal Rasht were relegated; in the case of Sepahan presumably as a punishment"; Wikipédias en e fa)'
+ 1992/93:
+  situacao Aboomoslem: '' -> 'rebaixado'
+  situacao Koma Shiraz: '' -> 'rebaixado'
+  situacao Sepidrood: '' -> 'rebaixado'
+  situacao Vahdat Sari: '' -> 'rebaixado'
+  obs Koma Shiraz: '' -> 'rebaixado (Wikipédia en: "Relegated teams to 2nd Division: Koma Shiraz, Aboumoslem, Sepidrood, Vahdat Sari"; Wikipédia fa; os 2 últimos de cada grupo, fora da 1993/94)'
+  obs Vahdat Sari: '' -> 'rebaixado (Wikipédia en: "Relegated teams to 2nd Division: Koma Shiraz, Aboumoslem, Sepidrood, Vahdat Sari"; Wikipédia fa; os 2 últimos de cada grupo, fora da 1993/94)'
+  obs Aboomoslem: '' -> 'rebaixado (Wikipédia en: "Relegated teams to 2nd Division: Koma Shiraz, Aboumoslem, Sepidrood, Vahdat Sari"; Wikipédia fa; os 2 últimos de cada grupo, fora da 1993/94)'
+  obs Sepidrood: '' -> 'rebaixado (Wikipédia en: "Relegated teams to 2nd Division: Koma Shiraz, Aboumoslem, Sepidrood, Vahdat Sari"; Wikipédia fa; os 2 últimos de cada grupo, fora da 1993/94)'
+ 1995/96:
+  situacao Ararat: '' -> 'rebaixado'
+  situacao Jonoob Ahvaz: '' -> 'rebaixado'
+  situacao Saipa: '' -> 'rebaixado'
+  situacao Shahrdari Tabriz: '' -> 'rebaixado'
+  obs Jonoob Ahvaz: '' -> 'rebaixado (Wikipédias en e fa; RSSSF iran97: "Promoted: Fajr Sepasi, Saypa (Tehran), Foulad (Ahvaz; formerly Jonoob), Shahrdari (Tabriz)"; os 4 últimos)'
+  obs Ararat: '' -> 'rebaixado (Wikipédias en e fa; RSSSF iran97: "Promoted: Fajr Sepasi, Saypa (Tehran), Foulad (Ahvaz; formerly Jonoob), Shahrdari (Tabriz)"; os 4 últimos)'
+  obs Shahrdari Tabriz: '' -> 'rebaixado (Wikipédias en e fa; RSSSF iran97: "Promoted: Fajr Sepasi, Saypa (Tehran), Foulad (Ahvaz; formerly Jonoob), Shahrdari (Tabriz)"; os 4 últimos)'
+  obs Saipa: '' -> 'rebaixado (Wikipédias en e fa; RSSSF iran97: "Promoted: Fajr Sepasi, Saypa (Tehran), Foulad (Ahvaz; formerly Jonoob), Shahrdari (Tabriz)"; os 4 últimos)'
+ 2006/07:
+  situacao Foolad: '' -> 'rebaixado'
+  obs Foolad: '' -> 'rebaixado: perdeu a final da repescagem para o Rah Ahan, 0-1 na prorrogação (RSSSF iran07; Wikipédia en)'
+ 2013/14:
+  situacao Fajr Sepasi: '' -> 'rebaixado'
+  obs Fajr Sepasi: '' -> 'rebaixado: perdeu a repescagem para o Paykan (RSSSF iran2014: "Peykan (Tehran) promoted, Fajr-Sepasi (Shiraz) relegated"; Wikipédia en)'
+ 2025/26:
+  situacao Mes Rafsanjan: '' -> 'rebaixado'
+  obs Mes Rafsanjan: '' -> 'rebaixado: perdeu a repescagem para o Sanat Naft, 0-3 em 22/07/2026 (RSSSF iran2026: "Sanat-Naft (Abadan) promoted, Mes (Rafsanjan) relegated"; Wikipédia en)'
+
+## partidas 6756 -> 6756
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo observacao: 2 jogos mudaram
+      2006-0183: '' -> 'autor: Enes Mešanović (a RSSSF escreve "Anis Mešanovic"; Wikipédia en Enes Mešanović)'
+      2006-0212: '' -> 'autor: Enes Mešanović (a RSSSF escreve "Anis Mešanovic"; Wikipédia en Enes Mešanović)'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 13468 -> 13468; partidas com contagem diferente 0; linhas só na base 17, só no novo 17
+    trocas de nome (mesmo jogo e minuto): 17 em 10 pares
+      "Mohammad Mo'meni" -> 'Mohammad Momeni' (3)
+      'A.H.Salamibakhsh' -> 'Amir-Hosseyn Salamibakhsh' (2)
+      "Sa'eed Bayat" -> 'Saeed Bayat' (2)
+      'Ali-Asghar Modir-Roosta' -> 'Aliasghar Modirroosta' (2)
+      'Khalifeh Asl' -> 'Khalifehasl' (2)
+      'Anis Mešanovic' -> 'Enes Mešanović' (2)
+      'Amir-Hoseyn Salamibakhsh' -> 'Amir-Hosseyn Salamibakhsh' (1)
+      'Iman Mobali' -> "Iman Mob'ali" (1)
+      'Salami Bakhsh' -> 'Salamibakhsh' (1)
+      'Razaghi Rad' -> 'Razaghirad' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 23 -> 23; sumiram []; novos []
+
+## clubes 108 -> 108; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

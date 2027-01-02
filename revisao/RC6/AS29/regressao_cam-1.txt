@@ -1,0 +1,43 @@
+### cam-1: d0c890a47 -> 0febb2b5a
+  edicoes: 41 -> 41
+  partidas: 2219 -> 2230
+  classificacao_final: 236 -> 236
+  gols: 682 -> 682
+  artilheiros: 6 -> 6
+  clubes: 53 -> 53
+  cartoes: 0 -> 0
+  fases: 54 -> 54
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+  2013: só observação mudou
+  2016: só observação mudou
+
+## partidas: ids sumidos 0, ids novos 11
+   novo  2008-0076  Build Bright United  x  Royal Cambodian Armed Forces | RSSSF
+   novo  2008-0077  Phnom Penh Crown  x  Post Tel | RSSSF
+   novo  2008-0078  Preah Khan Reach Svay Rieng  x  Nagaworld | RSSSF
+   novo  2008-0079  Royal Cambodian Armed Forces  x  Moha Garuda | RSSSF
+   novo  2008-0080  Preah Khan Reach Svay Rieng  x  Phuchung Neak | RSSSF
+   novo  2008-0081  Nagaworld  x  Post Tel | RSSSF
+   novo  2008-0082  Moha Garuda  x  Build Bright United | RSSSF
+   novo  2008-0083  Phnom Penh Crown  x  Preah Khan Reach Svay Rieng | RSSSF
+   novo  2008-0084  Moha Garuda  x  Post Tel | RSSSF
+   novo  2008-0085 2008-07-16 Build Bright United  x  Kirivong Sok Sen Chey | RSSSF
+   novo  2008-0086 2008-07-22 Khemara Keila  x  Royal Cambodian Armed Forces | RSSSF
+  campos mudados nos ids comuns:
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+  2008: jogos 75->86 | semdata 12->21
+
+## artilheiros
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

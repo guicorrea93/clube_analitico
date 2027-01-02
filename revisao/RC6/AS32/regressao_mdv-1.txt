@@ -1,0 +1,156 @@
+# mdv-1: base 114110dc -> novo cceae99c1
+linhas edicoes: 24 -> 24
+linhas partidas: 1411 -> 1411
+linhas classificacao_final: 192 -> 192
+linhas gols: 2131 -> 2131
+linhas cartoes: 147 -> 147
+linhas artilheiros: 1 -> 2
+linhas clubes: 38 -> 38
+linhas fases: 36 -> 36
+linhas tabelas_publicadas: 264 -> 264
+linhas conferencia: 24 -> 24
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 24 -> 24; sumiram []; novas []
+  2001 observacao mudou
+  2002 observacao mudou
+  2004 observacao mudou
+  2007 observacao mudou
+  2008 observacao mudou
+  2009 observacao mudou
+  2012 observacao mudou
+  2014 observacao mudou
+  2015 observacao mudou
+  2017 observacao mudou
+  !! 2018 vice: 'Club Eagles' -> 'Maziya'
+  2018 observacao mudou
+  2019/20 observacao mudou
+  2023 observacao mudou
+  2025/26 observacao mudou
+
+## classificacao_final
+ 2008:
+  obs Thoddoo FC: '' -> 'cidade do clube nesta temporada: Kalhaidhoo (atol Laamu) (como Kalhaidhoo ZJ; a RSSSF de 2010: "Kalhaidhoo ZJ were renamed Thoddoo FC", e a Wikipédia dá o apelido "Kalhaidhoo ZJ" ao Thoddoo FC: o mesmo clube, D-29 a; em 2010, Thoddoo (atol Alif Alif))'
+ 2009:
+  obs Thoddoo FC: '' -> 'cidade do clube nesta temporada: Kalhaidhoo (atol Laamu) (como Kalhaidhoo ZJ; a RSSSF de 2010: "Kalhaidhoo ZJ were renamed Thoddoo FC", e a Wikipédia dá o apelido "Kalhaidhoo ZJ" ao Thoddoo FC: o mesmo clube, D-29 a; em 2010, Thoddoo (atol Alif Alif))'
+ 2018:
+  !! top3 ['TC Sports Club', 'Club Eagles', 'Maziya'] -> ['TC Sports Club', 'Maziya', 'Club Eagles']
+  ordem muda (10->10 clubes): 2:Club Eagles->Maziya; 3:Maziya->Club Eagles
+  números TC Sports Club: empates:0->1, derrotas:3->2, gols_pro:52->53, pontos:39->40
+  números Club Eagles: vitorias:12->11, empates:2->3, gols_contra:12->13, pontos:38->36
+
+## partidas 1411 -> 1411
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo gols_mandante: 10 jogos mudaram
+      2018-0073 TC Sports Club x Club Eagles: '3' -> '4'
+      2023-0031 Super United Sports x Buru Sports Club: '0' -> '2'
+      2023-0032 Maziya x Super United Sports: '0' -> '3'
+      2023-0033 Club Eagles x Buru Sports Club: '0' -> '5'
+      2023-0034 TC Sports Club x United Victory: '0' -> '3'
+      2023-0036 Club Eagles x Club Green Streets: '0' -> '8'
+      2023-0040 Club Eagles x United Victory: '1' -> '8'
+      2023-0041 Club Eagles x TC Sports Club: '1' -> '2'
+      2023-0042 Maziya x United Victory: '0' -> '11'
+      2023-0046 Maziya x Buru Sports Club: '0' -> '6'
+  campo observacao: 10 jogos mudaram
+      2018-0073: '' -> 'placar corrigido (3-4 na lista da RSSSF): D-315: 4-4 pelo relatório do raajje.mv de 01/12/2018 (raajje.mv/45571, "tying 4-4 in the last match with Club Eagles", gol a gol), pelo Soccerway e pela caixa de jogo da Wikipédia; RSSSF: 3-4'
+      2023-0031: '' -> 'mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: Buru Sports Club 0-2 Super United Sports)'
+      2023-0032: '' -> 'mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: Super United Sports 0-3 Maziya)'
+      2023-0033: '' -> 'mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: Buru Sports Club 0-5 Club Eagles)'
+      2023-0034: '' -> 'mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: United Victory 0-3 TC Sports Club)'
+      2023-0036: '' -> 'mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: Club Green Streets 0-8 Club Eagles)'
+      2023-0040: '' -> 'mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: United Victory 1-8 Club Eagles)'
+      2023-0041: '' -> 'mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: TC Sports Club 1-2 Club Eagles)'
+      2023-0042: '' -> 'mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: United Victory 0-11 Maziya)'
+      2023-0046: '' -> 'mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: Buru Sports Club 0-6 Maziya)'
+  campo mandante: 9 jogos mudaram
+      2023-0031 Super United Sports x Buru Sports Club: 'Buru Sports Club' -> 'Super United Sports'
+      2023-0032 Maziya x Super United Sports: 'Super United Sports' -> 'Maziya'
+      2023-0033 Club Eagles x Buru Sports Club: 'Buru Sports Club' -> 'Club Eagles'
+      2023-0034 TC Sports Club x United Victory: 'United Victory' -> 'TC Sports Club'
+      2023-0036 Club Eagles x Club Green Streets: 'Club Green Streets' -> 'Club Eagles'
+      2023-0040 Club Eagles x United Victory: 'United Victory' -> 'Club Eagles'
+      2023-0041 Club Eagles x TC Sports Club: 'TC Sports Club' -> 'Club Eagles'
+      2023-0042 Maziya x United Victory: 'United Victory' -> 'Maziya'
+      2023-0046 Maziya x Buru Sports Club: 'Buru Sports Club' -> 'Maziya'
+  campo visitante: 9 jogos mudaram
+      2023-0031 Super United Sports x Buru Sports Club: 'Super United Sports' -> 'Buru Sports Club'
+      2023-0032 Maziya x Super United Sports: 'Maziya' -> 'Super United Sports'
+      2023-0033 Club Eagles x Buru Sports Club: 'Club Eagles' -> 'Buru Sports Club'
+      2023-0034 TC Sports Club x United Victory: 'TC Sports Club' -> 'United Victory'
+      2023-0036 Club Eagles x Club Green Streets: 'Club Eagles' -> 'Club Green Streets'
+      2023-0040 Club Eagles x United Victory: 'Club Eagles' -> 'United Victory'
+      2023-0041 Club Eagles x TC Sports Club: 'Club Eagles' -> 'TC Sports Club'
+      2023-0042 Maziya x United Victory: 'Maziya' -> 'United Victory'
+      2023-0046 Maziya x Buru Sports Club: 'Maziya' -> 'Buru Sports Club'
+  campo gols_visitante: 9 jogos mudaram
+      2023-0031 Super United Sports x Buru Sports Club: '2' -> '0'
+      2023-0032 Maziya x Super United Sports: '3' -> '0'
+      2023-0033 Club Eagles x Buru Sports Club: '5' -> '0'
+      2023-0034 TC Sports Club x United Victory: '3' -> '0'
+      2023-0036 Club Eagles x Club Green Streets: '8' -> '0'
+      2023-0040 Club Eagles x United Victory: '8' -> '1'
+      2023-0041 Club Eagles x TC Sports Club: '2' -> '1'
+      2023-0042 Maziya x United Victory: '11' -> '0'
+      2023-0046 Maziya x Buru Sports Club: '6' -> '0'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 10
+      ('2018', 'TC Sports Club', 'Club Eagles', '2018-11-30', '3', '4')
+      ('2023', 'Buru Sports Club', 'Super United Sports', '2023-08-09', '0', '2')
+      ('2023', 'Super United Sports', 'Maziya', '2023-08-23', '0', '3')
+      ('2023', 'Buru Sports Club', 'Club Eagles', '2023-08-23', '0', '5')
+      ('2023', 'United Victory', 'TC Sports Club', '2023-08-24', '0', '3')
+      ('2023', 'Club Green Streets', 'Club Eagles', '2023-08-28', '0', '8')
+      ('2023', 'United Victory', 'Club Eagles', '2023-11-16', '1', '8')
+      ('2023', 'TC Sports Club', 'Club Eagles', '2023-11-19', '1', '2')
+      ('2023', 'United Victory', 'Maziya', '2023-11-19', '0', '11')
+      ('2023', 'Buru Sports Club', 'Maziya', '2023-12-05', '0', '6')
+
+## gols: 2131 -> 2131; partidas com contagem diferente 0; linhas só na base 41, só no novo 41
+    trocas de nome (mesmo jogo e minuto): 41 em 32 pares
+      'Ashfaag' -> 'Ashfaaq' (4)
+      'Asadhulla Abdhulla' -> 'Assadhulla Abdulla' (3)
+      'E.E.Efeanyi' -> 'E.E. Efeanyi' (2)
+      'Boykov Simeonov' -> 'Boykov Simeunov' (2)
+      'Abu Demsond Mansaray' -> 'Abu Desmond Mansaray' (2)
+      'Hissain Shimaz' -> 'Hussain Shimaz' (2)
+      'Fridayb Grebni' -> 'Friday Grebni' (1)
+      'Hassan Thaufeeg' -> 'Hassan Thaufeeq' (1)
+      'Adam Abdul Latheef' -> 'Adam Abdul Lathif' (1)
+      'Irahim Saqib' -> 'Ibrahim Saqib' (1)
+      'Oronji O.Patrick' -> 'Oronji O. Patrick' (1)
+      'Peter Ogbodogbo Onome Peter' -> 'Peter Ogbodogbo Onome' (1)
+      'Mukhuthar Naseer' -> 'Mukhthar Naseer' (1)
+      'Ahmed Lateef' -> 'Ahmed Latheef' (1)
+      'Ahmed Toriq' -> 'Ahmed Thoriq' (1)
+      'Mohamid Fasir' -> 'Mohamed Fasir' (1)
+      'Ismael Easa' -> 'Ismail Easa' (1)
+      'Ahmed Imaz' -> 'Ahmed Imaaz' (1)
+      'Yasfaad Habeeb' -> 'Yasfaadh Habeeb' (1)
+      'Ismail Naseer' -> 'Ismail Nazeer' (1)
+      'Rafael Betim Mart' -> 'Rafael Betim Marti' (1)
+      'Ahmed Rizuwan' -> 'Ahmed Rizuvan' (1)
+      'Alexander Hernandez Avila' -> 'Jose Alexander Hernandez Avila' (1)
+      'Mohamed Tashmeen' -> 'Mohamed Thashmeen' (1)
+      'Ibrahim Hamid' -> 'Ibrahim Hameed' (1)
+
+## cartoes: 147 -> 147; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 1 -> 2; sumiram []; novos [('2025/26', 'Sergio Mendigutxia', 'Maziya')]
+
+## clubes 38 -> 38; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 1, só no novo 1
+    - {'temporada': '2018', 'jogos': '73', 'jogos_esperados': '73', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '290', 'gols_com_autor': '0', 'observacao': '2018-10-16 Maziya 2-0 B. Fehendhoo (ogol 0-2); 2018-10-17 Club Eagles 7-2 Nilandhoo SC (ogol 2-7); tabela RSSSF x Wikipédia, Liga, TC Sports Club: 16 13-0-3 52-12 x 16 13-0-3 53-12'}
+    + {'temporada': '2018', 'jogos': '73', 'jogos_esperados': '73', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '291', 'gols_com_autor': '0', 'observacao': '2018-10-16 Maziya 2-0 B. Fehendhoo (ogol 0-2); 2018-10-17 Club Eagles 7-2 Nilandhoo SC (ogol 2-7); tabela RSSSF x Wikipédia, Liga, TC Sports Club: 16 13-1-2 53-12 x 16 13-0-3 53-12'}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

@@ -1,0 +1,71 @@
+# afg-1: base a93e93f2 -> novo fd110e047
+linhas edicoes: 37 -> 37
+linhas partidas: 481 -> 481
+linhas classificacao_final: 164 -> 166
+linhas gols: 221 -> 221
+linhas cartoes: 0 -> 0
+linhas artilheiros: 0 -> 0
+linhas clubes: 48 -> 48
+linhas fases: 41 -> 41
+linhas tabelas_publicadas: 139 -> 139
+linhas conferencia: 37 -> 37
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 37 -> 37; sumiram []; novas []
+  2012 observacao mudou
+  2013 observacao mudou
+  2014 observacao mudou
+  2015 observacao mudou
+  2016 observacao mudou
+  2017 observacao mudou
+  2018 observacao mudou
+  2019 observacao mudou
+  2020 observacao mudou
+  2024 observacao mudou
+
+## classificacao_final
+ 2018:
+  obs De Maiwand Atalan: 'semifinalista (sem disputa do 3º lugar: a ordem pela fase de grupos)' -> 'semifinalista (sem disputa do 3º lugar: a ordem pela campanha toda, D-295)'
+  obs De Abasin Sape: 'semifinalista (sem disputa do 3º lugar: a ordem pela fase de grupos)' -> 'semifinalista (sem disputa do 3º lugar: a ordem pela campanha toda, D-295)'
+ 2019:
+  obs De Spin Ghar Bazan: 'semifinalista (sem disputa do 3º lugar: a ordem pela fase de grupos)' -> 'semifinalista (sem disputa do 3º lugar: a ordem pela campanha toda, D-295)'
+  obs Simorgh Alborz: 'semifinalista (sem disputa do 3º lugar: a ordem pela fase de grupos)' -> 'semifinalista (sem disputa do 3º lugar: a ordem pela campanha toda, D-295)'
+ 2020:
+  obs Toofan Harirod: 'semifinalista (sem disputa do 3º lugar: a ordem pela fase de grupos)' -> 'semifinalista (sem disputa do 3º lugar: a ordem pela campanha toda, D-295)'
+  obs De Spin Ghar Bazan: 'semifinalista (sem disputa do 3º lugar: a ordem pela fase de grupos)' -> 'semifinalista (sem disputa do 3º lugar: a ordem pela campanha toda, D-295)'
+ 2021:
+  !! top3 ['Sorkh Poshan', 'Istiqlal'] -> ['Jabal Siraj', 'Jawanan de Laghman', 'Sorkh Poshan']
+  ordem muda (2->4 clubes): 1:Sorkh Poshan->Jabal Siraj; 2:Istiqlal->Jawanan de Laghman
+  clubes sumiram [] novos ['Jabal Siraj', 'Jawanan de Laghman']
+  situacao Jabal Siraj: None -> 'rebaixado'
+  situacao Jawanan de Laghman: None -> 'rebaixado'
+
+## partidas 481 -> 481
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 221 -> 221; partidas com contagem diferente 0; linhas só na base 3, só no novo 3
+    trocas de nome (mesmo jogo e minuto): 3 em 3 pares
+      'Faqeer Husain Himati' -> 'Faqeer Hussain Himati' (1)
+      'Esmat Hadfmand' -> 'Esmat Hadafmand' (1)
+      'Abdul Ali Wahedi' -> 'Abdul Ali Wahidi' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 0 -> 0; sumiram []; novos []
+
+## clubes 48 -> 48; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

@@ -1,0 +1,91 @@
+### bru-1: 93 linhas só na base, 460 só no novo; 93 trocas de nome
+  2007/08 | QAF | 'Adie Arsham Md Salleh' -> 'Adie Arsham Muhammad Salleh' (3) sim=0.88 | ja existia no clube/temp
+  2007/08 | NBT | 'Afindi Yati Hj Tuah' -> 'Afindiyati Hj Tuah' (2) sim=0.97 | ja existia no clube/temp
+  2007/08 | Indera | 'Ak Md Zulfadli Pg Hj Tajuddin' -> 'Ak Md Zulfadli Pg Hj Tajudin' (1) sim=0.98 | ja existia no clube/temp
+  2007/08 | Majra United | 'Ak Shahbudin Pg Hj Tejuddin' -> 'Awangku Shahbudin Pg Hj Tejuddin' (1) sim=0.92 | ja existia no clube/temp
+  2007/08 | MS ABDB | 'Amir Amal Md Tahir' -> 'Md Amir Ajmal Md Tahir' (1) sim=0.90 | ja existia no clube/temp
+  2007/08 | MS ABDB | 'Budiman Jumaat' -> 'Budiman Jumat' (1) sim=0.96 | ja existia no clube/temp
+  2007/08 | MS ABDB | 'Budiman bin Jumat' -> 'Budiman Jumat' (2) sim=0.87 | ja existia no clube/temp
+  2007/08 | NBT | 'Fazrin Jumat' -> 'Fazri Jumat' (1) sim=0.96 | ja existia no clube/temp
+  2007/08 | BSRC | 'Hilme Md Noor Azmi' -> 'Md Hilmie Mohd Noor Azmi' (1) sim=0.86 | ja existia no clube/temp
+  2007/08 | AH United | 'Hj Radiman Abd Rahman' -> 'Radiman Abd Rahman' (3) sim=0.92 | ja existia no clube/temp
+  2007/08 | AH United | 'Hj Rosaidi Kamis' -> 'Hj Rosaidi Hj Kamis' (1) sim=0.91 | ja existia no clube/temp
+  2007/08 | Jerudong | 'Jasri Nasri' -> 'Jasni Nasri' (4) sim=0.91 | ja existia no clube/temp
+  2007/08 | MS ABDB | 'Khayrun Salleh' -> 'Md Khayrun Salleh' (1) sim=0.90 | ja existia no clube/temp
+  2007/08 | Sengkurong | 'Mazran Haji Md Jamin' -> 'Mazran Hj Jamin' (2) sim=0.86 | ja existia no clube/temp
+  2007/08 | Sengkurong | 'Mazran Jamin' -> 'Mazran Hj Jamin' (1) sim=0.89 | ja existia no clube/temp
+  2007/08 | MS ABDB | 'Md Aliuddin Awg Hj Basar' -> 'Md Aliuddin Hj Basar' (1) sim=0.91 | ja existia no clube/temp
+  2007/08 | Jerudong | 'Md Arif Ali Rahman' -> 'Muhd Arif Ali Rahman' (1) sim=0.95 | ja existia no clube/temp
+  2007/08 | March United | 'Md Azril Ali' -> 'Md Azril Md Ali' (1) sim=0.89 | ja existia no clube/temp
+  2007/08 | NBT | 'Md Azuan Haji Metassim' -> 'Md Azuan Hj Metassim' (1) sim=0.95 | ja existia no clube/temp
+  2007/08 | NBT | 'Md Azuan Metassim' -> 'Md Azuan Hj Metassim' (1) sim=0.92 | ja existia no clube/temp
+  2007/08 | QAF | 'Md Hardyman Lamit' -> 'Md Hardyman Abdul Lamit' (1) sim=0.85 | ja existia no clube/temp
+  2007/08 | AH United | 'Md Helmi Zambrin' -> 'Md Helmi Zambin' (2) sim=0.97 | ja existia no clube/temp
+  2007/08 | AH United | 'Md Helmie Zambin' -> 'Md Helmi Zambin' (2) sim=0.97 | ja existia no clube/temp
+  2007/08 | Majra United | 'Md Hendra Azam Md' -> 'Md Hendra Azam' (1) sim=0.90 | ja existia no clube/temp
+  2007/08 | MS ABDB | 'Md Hirulazmi Jumat' -> 'Md Hairulazmi Jumat' (1) sim=0.97 | ja existia no clube/temp
+  2007/08 | March United | 'Md Khairol Annuar Suhaile' -> 'Md Khairul Annuar Suhailie' (2) sim=0.94 | ja existia no clube/temp
+  2007/08 | March United | 'Md Khairul Annuar Suhaile' -> 'Md Khairul Annuar Suhailie' (2) sim=0.98 | ja existia no clube/temp
+  2007/08 | MS ABDB | 'Md Khayrub Salleh' -> 'Md Khayrun Salleh' (1) sim=0.94 | ja existia no clube/temp
+  2007/08 | AH United | 'Md Maudidi Hilmi Kasmi' -> 'Md Maududi Hilmi Kasmi' (1) sim=0.95 | ja existia no clube/temp
+  2007/08 | NBT | 'Md Najib Hj Tarip' -> 'Md Najib Hj Tarif' (1) sim=0.94 | ja existia no clube/temp
+  2007/08 | March United | 'Md Sahrol Julaihe' -> 'Md Sharol Julaihe' (1) sim=0.94 | ja existia no clube/temp
+  2007/08 | Indera | 'Md Saifuddin Hj Abd Razak' -> 'Md Saifiddin Hj Abd Razak' (1) sim=0.96 | ja existia no clube/temp
+  2007/08 | MS ABDB | 'Md Saiful Aznee Zaini' -> 'Md Shaiful Aznee Zaini' (1) sim=0.98 | ja existia no clube/temp
+  2007/08 | MS ABDB | 'Md Sardillah Abdullah' -> 'Md Sardillah Hj Abdullah' (3) sim=0.93 | ja existia no clube/temp
+  2007/08 | Indera | 'Md Zulremi Hj Zaini' -> 'Md Julremi Hj Zaini' (1) sim=0.95 | ja existia no clube/temp
+  2007/08 | AH United | 'Mohd Helmi Zambin' -> 'Md Helmi Zambin' (1) sim=0.94 | ja existia no clube/temp
+  2007/08 | Sengkurong | 'Muhd Fahmi Haji Masri' -> 'Muhd Fahmi Haj Masri' (1) sim=0.98 | ja existia no clube/temp
+  2007/08 | QAF | 'Naasirudeen Abd Wahab' -> 'Naasiruddeen Abd Wahab' (1) sim=0.98 | ja existia no clube/temp
+  2007/08 | NBT | 'Sahrin Momin' -> 'Sharin Momin' (1) sim=0.92 | ja existia no clube/temp
+  2007/08 | BSRC | 'Sahruddin Sahri' -> 'Md Sahruddin Sahri' (1) sim=0.91 | ja existia no clube/temp
+  2007/08 | QAF | 'Sharul Sham Rizal Hj Awang' -> 'Sharul Sham Rizal bin Hj Awang' (1) sim=0.93 | ja existia no clube/temp
+  2007/08 | Jerudong | 'Sufri Mohaimin' -> 'Sufri Muhaimin' (1) sim=0.93 | ja existia no clube/temp
+  2009/10 | Indera | 'Abd Aziz Tamit' -> 'Abdul Aziz Tamit' (1) sim=0.93 | ja existia no clube/temp
+  2009/10 | Indera | 'Abd Muiz Sisa' -> "Abdul Mu'iz Sisa" (1) sim=0.90 | ja existia no clube/temp
+  2009/10 | AM Gunners | 'Ahmad Eimanuddin Hj Mahrub' -> 'Ahmad Eimaduddin Haji Mahrub' (1) sim=0.93 | ja existia no clube/temp
+  2009/10 | AM Gunners | 'Edi Ruslan Haji Abdul Samad' -> 'Edi Ruslan Abd Samad' (1) sim=0.85 | ja existia no clube/temp
+  2009/10 | AM Gunners | 'Hj Muhd Subhi Abdillah Hj Bakir' -> 'Hj Md Subhi Abdillah Hj Bakir' (1) sim=0.97 | ja existia no clube/temp
+  2009/10 | Wijaya | 'Jamrin Hj Johar' -> 'Jamrin Haji Johari' (1) sim=0.91 | ja existia no clube/temp
+  2009/10 | Indera | 'Khayrun Salleh' -> 'Mohd Khayrun Salleh' (1) sim=0.85 | ja existia no clube/temp
+  2009/10 | MS ABDB | 'Md Amalul Arrifin Said' -> 'Md Amalul Ariffin Shah Said' (1) sim=0.86 | ja existia no clube/temp
+  2009/10 | Jerudong | 'Md Azwan Ali Rahman' -> 'Azwan Ali Rahman' (2) sim=0.91 | ja existia no clube/temp
+  2009/10 | Jerudong | 'Md Esmendy Brahim' -> 'Esmendy Ibrahim' (1) sim=0.88 | ja existia no clube/temp
+  2009/10 | AM Gunners | 'Md Fahmi Masri' -> 'Fahmi Masri' (1) sim=0.88 | ja existia no clube/temp
+  2009/10 | Majra United | 'Md Faizal Mohd' -> 'Md Faizal Mohammad' (1) sim=0.88 | ja existia no clube/temp
+  2009/10 | Majra United | 'Md Julremi Hj Zaini' -> 'Md Julremi Haji Zaini' (1) sim=0.95 | ja existia no clube/temp
+  2009/10 | Majra United | 'Md Julremi Zaini' -> 'Md Julremi Haji Zaini' (2) sim=0.86 | ja existia no clube/temp
+  2009/10 | Indera | 'Md Khayrun Salleh' -> 'Mohd Khayrun Salleh' (1) sim=0.94 | ja existia no clube/temp
+  2009/10 | AM Gunners | 'Md Najib Tarif' -> 'Md Najib Hj Tarif' (1) sim=0.90 | ja existia no clube/temp
+  2009/10 | MS ABDB | 'Md Roy Suhardy Hanifah' -> 'Md Roy Suhardi Hanifah' (1) sim=0.95 | ja existia no clube/temp
+  2009/10 | NBT | 'Md Sufri Md Hussin' -> 'Md Sufri Md Husin' (2) sim=0.97 | ja existia no clube/temp
+  2009/10 | Majra United | 'Mohamad Faizal Mohammad' -> 'Md Faizal Mohammad' (3) sim=0.88 | ja existia no clube/temp
+  2009/10 | Jerudong | 'Mohd Azwan Ali Rahman' -> 'Azwan Ali Rahman' (3) sim=0.86 | ja existia no clube/temp
+  2009/10 | AM Gunners | 'Mohd Najib Tarif' -> 'Md Najib Hj Tarif' (1) sim=0.85 | ja existia no clube/temp
+  2009/10 | MS ABDB | 'Mohd Safari Wahit' -> 'Safari Wahit' (1) sim=0.83 | ja existia no clube/temp
+  2009/10 | MS ABDB | 'Rosmin Hj Kami' -> 'Rosmin Hj Md Khamis' (1) sim=0.85 | ja existia no clube/temp
+  2009/10 | MS ABDB | 'Rosmin Hj Md Kamis' -> 'Rosmin Hj Md Khamis' (1) sim=0.97 | ja existia no clube/temp
+  2009/10 | MS ABDB | 'Rosmin Hj Mohd Kamis' -> 'Rosmin Hj Md Khamis' (1) sim=0.92 | ja existia no clube/temp
+  2009/10 | Indera | 'Sahrin Zaini' -> 'Md Shahrin Zaini' (1) sim=0.86 | ja existia no clube/temp
+  2009/10 | Indera | 'Sairol Hj Sahri' -> 'Sairol Hj Sahari' (1) sim=0.97 | ja existia no clube/temp
+  2009/10 | QAF | 'Vivan Francis Bayong' -> 'Viban Francis Bayong' (1) sim=0.95 | ja existia no clube/temp
+  sem par (novo): {'acrescimo': '', 'clube': 'MS PPDB', 'fonte': 'transfermarkt', 'jogador': 'Alif Nazwan', 'minuto': '10', 'partida_id': '202526-0001', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'MS PPDB', 'fonte': 'transfermarkt', 'jogador': 'Alif Nazwan', 'minuto': '40', 'partida_id': '202526-0001', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'MS PPDB', 'fonte': 'transfermarkt', 'jogador': 'Abdul Azim Rasid', 'minuto': '57', 'partida_id': '202526-0001', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Indera', 'fonte': 'transfermarkt', 'jogador': 'Abdul Khair Basri', 'minuto': '9', 'partida_id': '202526-0002', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Indera', 'fonte': 'transfermarkt', 'jogador': 'Zineddine Rafik', 'minuto': '49', 'partida_id': '202526-0002', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Indera', 'fonte': 'transfermarkt', 'jogador': 'Amir Abada', 'minuto': '64', 'partida_id': '202526-0002', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Wijaya', 'fonte': 'transfermarkt', 'jogador': 'Bazli Aminuddin', 'minuto': '8', 'partida_id': '202526-0003', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Kasuka', 'fonte': 'transfermarkt', 'jogador': 'Hugo', 'minuto': '14', 'partida_id': '202526-0003', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Kasuka', 'fonte': 'transfermarkt', 'jogador': 'Pedrinho', 'minuto': '18', 'partida_id': '202526-0003', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Kasuka', 'fonte': 'transfermarkt', 'jogador': 'Pedrinho', 'minuto': '29', 'partida_id': '202526-0003', 'tipo': 'penalti'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Kasuka', 'fonte': 'transfermarkt', 'jogador': 'Pedrinho', 'minuto': '38', 'partida_id': '202526-0003', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Kasuka', 'fonte': 'transfermarkt', 'jogador': 'Alinur Rashimy Jufri', 'minuto': '44', 'partida_id': '202526-0003', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Kasuka', 'fonte': 'transfermarkt', 'jogador': 'Hugo', 'minuto': '48', 'partida_id': '202526-0003', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '4', 'clube': 'Kasuka', 'fonte': 'transfermarkt', 'jogador': 'Adi Said', 'minuto': '90', 'partida_id': '202526-0003', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Kuala Belait FC', 'fonte': 'transfermarkt', 'jogador': 'Syafiq Ghazali', 'minuto': '9', 'partida_id': '202526-0004', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Kuala Belait FC', 'fonte': 'transfermarkt', 'jogador': 'Azizul Syafiee', 'minuto': '26', 'partida_id': '202526-0004', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Kuala Belait FC', 'fonte': 'transfermarkt', 'jogador': 'Azizul Syafiee', 'minuto': '40', 'partida_id': '202526-0004', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Kuala Belait FC', 'fonte': 'transfermarkt', 'jogador': 'Jazimin Arbi', 'minuto': '68', 'partida_id': '202526-0004', 'tipo': 'penalti'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Kuala Belait FC', 'fonte': 'transfermarkt', 'jogador': 'Azizul Syafiee', 'minuto': '75', 'partida_id': '202526-0004', 'tipo': 'normal'}
+  sem par (novo): {'acrescimo': '', 'clube': 'Kuala Belait FC', 'fonte': 'transfermarkt', 'jogador': 'Amirul Hamrey', 'minuto': '80', 'partida_id': '202526-0004', 'tipo': 'normal'}

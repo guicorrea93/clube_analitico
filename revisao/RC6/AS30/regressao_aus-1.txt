@@ -1,0 +1,84 @@
+# aus-1: base 2e90693bb -> novo 54455f888
+linhas edicoes: 49 -> 49
+linhas partidas: 8384 -> 8384
+linhas classificacao_final: 643 -> 643
+linhas gols: 19001 -> 19001
+linhas cartoes: 11396 -> 11396
+linhas artilheiros: 44 -> 44
+linhas clubes: 55 -> 55
+linhas fases: 221 -> 221
+linhas tabelas_publicadas: 648 -> 648
+linhas conferencia: 49 -> 49
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 49 -> 49; sumiram []; novas []
+  1986 observacao mudou
+  1993/94 observacao mudou
+
+## classificacao_final
+ 1979:
+  obs Sydney Olympic: 'rebaixado (RSSSF aushist e ozfootball)' -> 'rebaixado (ozfootball; Wikipédia en 1979)'
+ 1984:
+  obs Parramatta FC: 'rebaixado (RSSSF aushist e ozfootball)' -> 'rebaixado (ozfootball; Wikipédia en 1984)'
+ 1985:
+  obs Penrith City: 'rebaixado (RSSSF aushist e ozfootball)' -> 'rebaixado (ozfootball; Wikipédia en 1985)'
+ 1986:
+  situacao Blacktown City: '' -> 'rebaixado'
+  situacao Brisbane City: '' -> 'rebaixado'
+  situacao Brisbane Lions: '' -> 'rebaixado'
+  situacao Canberra City: '' -> 'rebaixado'
+  situacao Canterbury-Marrickville: '' -> 'rebaixado'
+  situacao Green Gully: '' -> 'rebaixado'
+  situacao Inter Monaro: '' -> 'rebaixado'
+  situacao Newcastle Rosebud United: '' -> 'rebaixado'
+  situacao West Adelaide: '' -> 'rebaixado'
+  situacao Wollongong Wolves: '' -> 'rebaixado'
+  obs Newcastle Rosebud United: '' -> 'rebaixado: a NSL de 1987 voltou a uma liga só, de 14 clubes (Wikipédia en 1986 e 1987; ozfootball 1986)'
+  obs Wollongong Wolves: '' -> 'rebaixado: a NSL de 1987 voltou a uma liga só, de 14 clubes (Wikipédia en 1986 e 1987; ozfootball 1986)'
+  obs Blacktown City: '' -> 'rebaixado: a NSL de 1987 voltou a uma liga só, de 14 clubes (Wikipédia en 1986 e 1987; ozfootball 1986)'
+  obs Brisbane Lions: '' -> 'rebaixado: a NSL de 1987 voltou a uma liga só, de 14 clubes (Wikipédia en 1986 e 1987; ozfootball 1986)'
+  obs West Adelaide: '' -> 'rebaixado: a NSL de 1987 voltou a uma liga só, de 14 clubes (Wikipédia en 1986 e 1987; ozfootball 1986)'
+  obs Canberra City: '' -> 'rebaixado: a NSL de 1987 voltou a uma liga só, de 14 clubes (Wikipédia en 1986 e 1987; ozfootball 1986)'
+  obs Brisbane City: '' -> 'rebaixado: a NSL de 1987 voltou a uma liga só, de 14 clubes (Wikipédia en 1986 e 1987; ozfootball 1986)'
+  obs Canterbury-Marrickville: '' -> 'rebaixado: a NSL de 1987 voltou a uma liga só, de 14 clubes (Wikipédia en 1986 e 1987; ozfootball 1986)'
+  obs Inter Monaro: '' -> 'rebaixado: a NSL de 1987 voltou a uma liga só, de 14 clubes (Wikipédia en 1986 e 1987; ozfootball 1986)'
+  obs Green Gully: '' -> 'rebaixado: a NSL de 1987 voltou a uma liga só, de 14 clubes (Wikipédia en 1986 e 1987; ozfootball 1986)'
+ 1991/92:
+  obs APIA Leichhardt: 'rebaixado (RSSSF aushist e ozfootball)' -> 'rebaixado (ozfootball: "after having financial issues"; Wikipédia en 1991-92)'
+ 1992/93:
+  obs Preston Lions: '-4 ponto(s): 4 pontos tirados por punição disciplinar (briga de torcida; Wikipédia en: "Preston Makedonia deducted 4 points for crowd disturbances"; ozfootball); rebaixado (RSSSF aushist e ozfootball)' -> '-4 ponto(s): 4 pontos tirados por punição disciplinar (briga de torcida; Wikipédia en: "Preston Makedonia deducted 4 points for crowd disturbances"; ozfootball); rebaixado (ozfootball; Wikipédia en 1992-93)'
+ 1993/94:
+  situacao Newcastle Breakers: 'rebaixado' -> ''
+  obs Newcastle Breakers: 'rebaixado (RSSSF aushist e ozfootball)' -> ''
+
+## partidas 8384 -> 8384
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo data: 1 jogos mudaram
+      202223-0132 Melbourne City x Melbourne Victory: '2023-04-05' -> '2022-12-17'
+  campo observacao: 1 jogos mudaram
+      202223-0132: '' -> 'suspenso em 17/12/2022 e completado em 05/04/2023 (hora e público do complemento)'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 1
+      ('2022/23', 'Melbourne City', 'Melbourne Victory', '2023-04-05', '2', '1')
+
+## gols: 19001 -> 19001; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 11396 -> 11396; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 44 -> 44; sumiram []; novos []
+
+## clubes 55 -> 55; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

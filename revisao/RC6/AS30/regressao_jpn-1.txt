@@ -1,0 +1,62 @@
+# jpn-1: base 5e73b3118 -> novo bed3578d0
+linhas edicoes: 61 -> 61
+linhas partidas: 12390 -> 12390
+linhas classificacao_final: 855 -> 855
+linhas gols: 28086 -> 28086
+linhas cartoes: 31790 -> 31790
+linhas artilheiros: 72 -> 72
+linhas clubes: 41 -> 41
+linhas fases: 97 -> 97
+linhas tabelas_publicadas: 1058 -> 1058
+linhas conferencia: 61 -> 61
+linhas classificacao_rodada: 12072 -> 12072
+
+## edicoes: 61 -> 61; sumiram []; novas []
+
+## classificacao_final
+ 1976:
+  obs Eidai Industries: '' -> 'desfeito no fim de 1976; o Fujitsu ficou com a vaga (RSSSF jap76: "Disbanded: Eidai Industries; replaced by Fujitsu")'
+ 1991/92:
+  obs Júbilo Iwata: '' -> 'não entrou na J.League de 1993 e foi para a 1ª divisão da JFL (RSSSF jap92: "became Jubilo Iwata; to JFL1")'
+  obs Consadole Sapporo: '' -> 'não entrou na J.League de 1993 e foi para a 1ª divisão da JFL (RSSSF jap92: "later into Consadole Sapporo; to JFL1")'
+  obs Kashiwa Reysol: '' -> 'não entrou na J.League de 1993 e foi para a 1ª divisão da JFL (RSSSF jap92: "became Kashiwa Reysol; to JFL1")'
+  obs Honda FC: '' -> 'não entrou na J.League de 1993 e foi para a 1ª divisão da JFL (RSSSF jap92: "became Honda Giken Hamamatsu; to JFL1")'
+ 1998:
+  obs Yokohama Flügels: 'vitórias contam as da prorrogação e as dos pênaltis' -> 'vitórias contam as da prorrogação e as dos pênaltis; fechou no fim de 1998, na fusão com o Yokohama Marinos (RSSSF jap98: "at the end of the season Yokohama Marinos (former Nissan) will merge with Yokohama Flugels")'
+
+## partidas 12390 -> 12390
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo data: 2 jogos mudaram
+      2009-0252 Kashima Antlers x Kawasaki Frontale: '2009-10-07' -> '2009-09-12'
+      2024-0360 Urawa Reds x Kawasaki Frontale: '2024-11-22' -> '2024-08-24'
+  campo observacao: 2 jogos mudaram
+      2009-0252: 'árbitro: Masayoshi Okada' -> "suspenso em 12/09/2009 (1-3, parado aos 74' pela chuva) e completado em 07/10/2009; público do jogo de 12/09 (no complemento, 3.895) (Wikipédia ja, Jリーグの試合中止例; a en, 2009 J.League Division 1, igual); árbitro: Masayoshi Okada"
+      2024-0360: 'árbitro: Masuya Ueda' -> 'suspenso em 24/08/2024 (1-0 no intervalo, pelo temporal com raios) e completado em 22/11/2024 (o 2º tempo); público do jogo de 24/08 (no complemento, 20.214) (Wikipédia ja, Jリーグの試合中止例); árbitro: Masuya Ueda'
+  campo hora: 1 jogos mudaram
+      2024-0360 Urawa Reds x Kawasaki Frontale: '19:00' -> ''
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 2
+      ('2009', 'Kashima Antlers', 'Kawasaki Frontale', '2009-10-07', '2', '3')
+      ('2024', 'Urawa Reds', 'Kawasaki Frontale', '2024-11-22', '1', '1')
+
+## gols: 28086 -> 28086; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 31790 -> 31790; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 72 -> 72; sumiram []; novos []
+
+## clubes 41 -> 41; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

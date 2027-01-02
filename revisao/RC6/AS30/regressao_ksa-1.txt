@@ -1,0 +1,103 @@
+# ksa-1: base 7130102d8 -> novo fdd6edc9b
+linhas edicoes: 69 -> 69
+linhas partidas: 5968 -> 5968
+linhas classificacao_final: 698 -> 698
+linhas gols: 15474 -> 15474
+linhas cartoes: 4801 -> 4801
+linhas artilheiros: 29 -> 29
+linhas clubes: 43 -> 43
+linhas fases: 114 -> 114
+linhas tabelas_publicadas: 670 -> 670
+linhas conferencia: 69 -> 69
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 69 -> 69; sumiram []; novas []
+
+## classificacao_final
+ 1985/86:
+  situacao Al-Kawkab: '' -> 'rebaixado'
+  situacao Al-Riyadh: '' -> 'rebaixado'
+  obs Al-Kawkab: '' -> 'rebaixado: abaixo da linha de corte da RSSSF (sau86: "11.Al-Kawkab" e "12.Al-Riyadh" depois do "-----" do grupo do rebaixamento) e "Promoted: Al-Raed and Al-Ansar"; fora de 1986/87'
+  obs Al-Riyadh: '' -> 'rebaixado: abaixo da linha de corte da RSSSF (sau86: "11.Al-Kawkab" e "12.Al-Riyadh" depois do "-----" do grupo do rebaixamento) e "Promoted: Al-Raed and Al-Ansar"; fora de 1986/87'
+ 1992/93:
+  obs Al-Tai: '' -> 'rebaixado (RSSSF sau93: "Relegated: Al Nejmeh, Al Tai."; Wikipédia en 1992–93: relegated Al-Najma e Al-Tai); a tabela de 1993/94 da RSSSF (sau94) põe o "Al-Ta\'ee" em 12º, mas é o Ohod ("Promoted: Ouhod, Al Nahda" na sau93; Wikipédia en e ar de 1993–94 com os mesmos números para o Ohod)'
+ 1993/94:
+  ordem muda (12->12 clubes): 12:Al-Tai->Ohod
+  clubes sumiram ['Al-Tai'] novos ['Ohod']
+  situacao Al-Nahda de Dammam: '' -> 'rebaixado'
+  situacao Al-Tai: '' -> None
+  situacao Ohod: None -> 'rebaixado'
+  obs Al-Nahda de Dammam: '' -> 'rebaixado: abaixo da linha de corte da RSSSF (sau94: "11.Al-Nahda" depois do "-----") e "Promoted: Al-Nejmeh and Al-Rawda"; Wikipédia en e ar (1993–94): relegated Al-Nahda e Ohod; fora de 1994/95'
+ 1994/95:
+  situacao Al-Rawdhah: '' -> 'rebaixado'
+  situacao Al-Wehda de Meca: '' -> 'rebaixado'
+  obs Al-Wehda de Meca: '' -> 'rebaixado: Wikipédia en (1994–95 Saudi Premier League): relegated Al-Wehda e Al-Rawdhah; RSSSF sau96: "Promoted: Al Wahda, Al Ansar" (estava na 2ª divisão em 1995/96); fora de 1995/96 (a sau95 não marca o rebaixamento)'
+  obs Al-Rawdhah: '' -> 'rebaixado: Wikipédia en (1994–95 Saudi Premier League): relegated Al-Wehda e Al-Rawdhah; fora da tabela de 1995/96 da RSSSF (a sau95 não marca o rebaixamento)'
+ 1996/97:
+  situacao Al-Ansar de Medina: '' -> 'rebaixado'
+  situacao Al-Qadsiah de Khobar: '' -> 'rebaixado'
+  obs Al-Ansar de Medina: '' -> 'rebaixado: RSSSF sau97: "Relegated: Al-Ansar and Al-Qadeseya." (e a linha de corte depois do 10º); fora de 1997/98'
+  obs Al-Qadsiah de Khobar: '' -> 'rebaixado: RSSSF sau97: "Relegated: Al-Ansar and Al-Qadeseya." (e a linha de corte depois do 10º); fora de 1997/98'
+ 1998/99:
+  situacao Al-Wehda de Meca: 'rebaixado' -> ''
+  obs Al-Wehda de Meca: '' -> 'não rebaixado: ganhou a repescagem (RSSSF sau99: "Relegation Playoff [Apr 9, Dammam] Wahda 1-0 Ansar", "Ansar relegated."); joga 1999/00'
+  obs Al-Ansar de Medina: '' -> 'rebaixado: perdeu a repescagem (RSSSF sau99: "Relegation Playoff [Apr 9, Dammam] Wahda 1-0 Ansar" e "Ansar relegated."); fora de 1999/00'
+ 2008/09:
+  situacao Al-Raed: 'rebaixado' -> ''
+  obs Al-Raed: '' -> 'não rebaixado: ganhou a repescagem (RSSSF sau09: Abha 1-1 Ra\'ed e Ra\'ed 3-2 Abha, "NB: Abha relegated"); joga 2009/10'
+  obs Abha: '' -> 'rebaixado: perdeu a repescagem (RSSSF sau09: "Relegation Playoff" Abha 1-1 Ra\'ed e Ra\'ed 3-2 Abha, "NB: Abha relegated"); fora de 2009/10'
+ 2015/16:
+  situacao Al-Raed: 'rebaixado' -> ''
+  obs Al-Raed: '' -> 'não rebaixado: ganhou a repescagem (RSSSF sau2016: "Promotion/Relegation Playoff" Baten 2-1 Ra\'ed e Ra\'ed 4-1 Baten, "NB: both remain at former level"); joga 2016/17'
+ 2016/17:
+  situacao Al-Batin: 'rebaixado' -> ''
+  obs Al-Batin: '' -> 'não rebaixado: ganhou a repescagem (RSSSF sau2017: "Promotion/Relegation Playoff" Najran 0-1 Batin e Batin 2-2 Najran, "NB: both remain at former level"); joga 2017/18'
+ 2018/19:
+  situacao Al-Hazem: 'rebaixado' -> ''
+  obs Al-Hazem: '' -> 'não rebaixado: ganhou a repescagem (RSSSF sau2019: "Promotion/Relegation Playoff" Hazm 1-0 Khaleej e Khaleej 2-1 Hazm [aet, 3-4 pen], "NB: both remain at former level"); joga 2019/20'
+
+## partidas 5968 -> 5968
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 15474 -> 15474; partidas com contagem diferente 0; linhas só na base 31, só no novo 31
+    trocas de nome (mesmo jogo e minuto): 31 em 16 pares
+      'Yousef Al-Shammari' -> 'Yousef Al Shammari' (5)
+      'Alaa Al-Kowaykabi' -> "Ala'a Al-Kowaykabi" (4)
+      'Nawaf Al-Daajani' -> "Nawaf Al-Da'ajani" (3)
+      'Julio César Baldivieso' -> 'Julio Cesar Baldivieso' (3)
+      'Mohammed Al Kuwaykibi' -> 'Mohammed Al-Kuwaykibi' (3)
+      'Omar Traoré' -> 'Omar Traore' (2)
+      'Julio César Balivieso' -> 'Julio Cesar Baldivieso' (2)
+      'Delém' -> 'Delem' (1)
+      "Talal Al-Mesh'el" -> 'Talal Al-Meshel' (1)
+      'Claudio Nunez' -> 'Claudio Núñez' (1)
+      'Julio César' -> 'Julio Cesar' (1)
+      'Kleber' -> 'Kléber' (1)
+      "Nasha'at Akram" -> 'Nashaat Akram' (1)
+      'Sanousi Al-Hawsawi' -> 'Sanousi Al Hawsawi' (1)
+      'Youssoufou Niakaté' -> 'Youssoufou Niakate' (1)
+      'Hamdan Al Shamrani' -> 'Hamdan Al-Shamrani' (1)
+
+## cartoes: 4801 -> 4801; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 29 -> 29; sumiram []; novos []
+
+## clubes 43 -> 43; sumiram []; novos []
+    Ohod: mudou ['nomes_fonte']
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 1, só no novo 1
+    - {'temporada': '1993/94', 'fase': 'Liga', 'grupo': '', 'posicao': '12', 'nome_fonte': "Al-Ta'ee", 'clube': 'Al-Tai', 'jogos': '22', 'vitorias': '0', 'empates': '5', 'derrotas': '17', 'gols_pro': '12', 'gols_contra': '41', 'pontos': '5', 'fonte': 'RSSSF (sau1994)'}
+    + {'temporada': '1993/94', 'fase': 'Liga', 'grupo': '', 'posicao': '12', 'nome_fonte': "Al-Ta'ee", 'clube': 'Ohod', 'jogos': '22', 'vitorias': '0', 'empates': '5', 'derrotas': '17', 'gols_pro': '12', 'gols_contra': '41', 'pontos': '5', 'fonte': 'RSSSF (sau1994)'}
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

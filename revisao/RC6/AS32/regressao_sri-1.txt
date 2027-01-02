@@ -1,0 +1,101 @@
+# sri-1: base abf832e9 -> novo 591b94dec
+linhas edicoes: 35 -> 35
+linhas partidas: 2152 -> 2170
+linhas classificacao_final: 344 -> 351
+linhas gols: 140 -> 140
+linhas cartoes: 0 -> 0
+linhas artilheiros: 10 -> 8
+linhas clubes: 50 -> 50
+linhas fases: 43 -> 43
+linhas tabelas_publicadas: 363 -> 363
+linhas conferencia: 35 -> 35
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 35 -> 35; sumiram []; novas []
+  1997 formato: 'pontos corridos (sem a tabela: só o campeão)' -> 'pontos corridos e playoff (sem a tabela: só o campeão, o vice e os rebaixados)'
+  !! 1997 vice: '' -> 'Renown SC (Colombo)'
+  1997 observacao mudou
+  2002 observacao mudou
+  2003 observacao mudou
+  2005/06 formato: 'pontos corridos, 10 clubes, turno e returno (jogos incompletos)' -> 'pontos corridos, 10 clubes, turno e returno'
+  2005/06 observacao mudou
+  2016/17 observacao mudou
+
+## classificacao_final
+ 1997:
+  !! top3 [] -> ['Super Beach SC', 'Sunny Mount SC', 'Colpetty United SC']
+  ordem muda (0->6 clubes): 
+  clubes sumiram [] novos ['Colpetty United SC', 'Pelicans SC', 'Renown SC (Colombo)', 'Saunders SC', 'Sunny Mount SC', 'Super Beach SC']
+  situacao Colpetty United SC: None -> 'rebaixado'
+  situacao Pelicans SC: None -> 'rebaixado'
+  situacao Renown SC (Colombo): None -> ''
+  situacao Saunders SC: None -> 'campeao'
+  situacao Sunny Mount SC: None -> 'rebaixado'
+  situacao Super Beach SC: None -> 'rebaixado'
+ 2001/02:
+  !! top3 ['Saunders SC', 'Negombo Youth SC', 'Jupiters SC'] -> ['Wanathamulla Youth SC', 'Saunders SC', 'Negombo Youth SC']
+  ordem muda (14->15 clubes): 1:Saunders SC->Wanathamulla Youth SC; 2:Negombo Youth SC->Saunders SC; 3:Jupiters SC->Negombo Youth SC; 4:Blue Eagles SC (Colombo)->Jupiters SC; 5:Blue Star SC->Blue Eagles SC (Colombo); 6:Renown SC (Colombo)->Blue Star SC; 7:Java Lane SC->Renown SC (Colombo); 8:Victory SC (Colombo)->Java Lane SC; 9:Navy Sea Hawks FC->Victory SC (Colombo); 10:Pettah United SC->Navy Sea Hawks FC; 11:Old Bens SC->Pettah United SC; 12:Defenders FC->Old Bens SC; 13:Cooray SC->Defenders FC; 14:Ratnam SC->Cooray SC
+  clubes sumiram [] novos ['Wanathamulla Youth SC']
+  situacao Wanathamulla Youth SC: None -> 'rebaixado'
+ 2003:
+  situacao Matara City SC: '' -> 'rebaixado'
+  obs Matara City SC: 'a RSSSF dá "Relegated" (14º, 21 pontos), mas o Matara jogou a 1ª divisão de 2004/05 (srilanka05: "13.Matara SC" no "Kit Premier League" de 16 clubes), e a página não diz por que ficou: fica sem a marca de rebaixado' -> 'rebaixado ("14.Matara SC ... Relegated", srilanka04; a página não diz que o rebaixamento foi anulado); ficou na 1ª divisão de 2004/05 (srilanka05: "13.Matara SC" no "Kit Premier League" de 16 clubes): a liga foi a 16 e o Pettah United desistiu ("withdrew for financial reasons"); D-319'
+ 2007:
+  !! top3 ['Ratnam SC', 'Saunders SC', "New Young's FC"] -> ['Ratnam SC', 'Saunders SC', 'Negombo Youth SC']
+  ordem muda (12->12 clubes): 3:New Young's FC->Negombo Youth SC; 4:Negombo Youth SC->New Young's FC
+ 2013:
+  ordem muda (20->20 clubes): 11:Upcountry Lions SC->Saunders SC; 12:Saunders SC->Upcountry Lions SC
+
+## partidas 2152 -> 2170
+  ids sumiram (0): []
+  ids novos (18): ['2002-0086', '2002-0087', '2002-0088', '2002-0089', '2002-0090', '2002-0091', '2002-0092', '2002-0093', '2003-0138', '2003-0139', '200506-0083', '200506-0084', '200506-0085', '200506-0086', '200506-0087', '200506-0088', '200506-0089', '200506-0090']
+    novo 2002-0086 2002-07-06 Renown SC (Colombo) - Navy Sea Hawks FC fase=Liga
+    novo 2002-0087 2002-07-14 Saunders SC - Negombo Youth SC fase=Liga
+    novo 2002-0088  Sri Lanka Police SC - Victory SC (Colombo) fase=Liga
+    novo 2002-0089  Saunders SC - Navy Sea Hawks FC fase=Liga
+    novo 2002-0090  Saunders SC - Old Bens SC fase=Liga
+    novo 2002-0091 2003-01-04 Blue Eagles SC (Colombo) - Negombo Youth SC fase=Liga
+    novo 2002-0092 2003-02-09 Negombo Youth SC - Sri Lanka Police SC fase=Liga
+    novo 2002-0093 2003-03-08 Java Lane SC - Negombo Youth SC fase=Liga
+    novo 2003-0138  Ratnam SC - Saunders SC fase=Liga
+    novo 2003-0139  Blue Eagles SC (Colombo) - Blue Star SC fase=Liga
+    novo 200506-0083  Jupiters SC - Blue Star SC fase=Liga
+    novo 200506-0084  Java Lane SC - Defenders FC fase=Liga
+    novo 200506-0085  Defenders FC - Renown SC (Colombo) fase=Liga
+    novo 200506-0086  Java Lane SC - Jupiters SC fase=Liga
+    novo 200506-0087  Blue Star SC - Negombo Youth SC fase=Liga
+    novo 200506-0088  Saunders SC - Renown SC (Colombo) fase=Liga
+    novo 200506-0089  Jupiters SC - Defenders FC fase=Liga
+    novo 200506-0090  Negombo Youth SC - Java Lane SC fase=Liga
+  partida_id que mudaram de jogo (0): []
+  campo resultado_especial: 2 jogos mudaram
+      1989-0018 Saunders SC x Ratnam SC: 'awd' -> 'wo_m'
+      2003-0111 Jupiters SC x Saunders SC: 'awd' -> 'wo_v'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 140 -> 140; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 10 -> 8; sumiram [('2016/17', 'Job Michael', 'Renown SC (Colombo)'), ('2016/17', 'Mohamed Izzadeen', 'Defenders FC')]; novos []
+
+## clubes 50 -> 50; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 3, só no novo 3
+    - {'temporada': '2002', 'jogos': '85', 'jogos_esperados': '182', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '213', 'gols_com_autor': '0', 'observacao': '85 jogos para 182 esperados'}
+    - {'temporada': '2003', 'jogos': '137', 'jogos_esperados': '210', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '356', 'gols_com_autor': '0', 'observacao': '137 jogos para 210 esperados'}
+    - {'temporada': '2005/06', 'jogos': '82', 'jogos_esperados': '90', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '236', 'gols_com_autor': '0', 'observacao': '82 jogos para 90 esperados'}
+    + {'temporada': '2002', 'jogos': '93', 'jogos_esperados': '182', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '213', 'gols_com_autor': '0', 'observacao': '93 jogos para 182 esperados'}
+    + {'temporada': '2003', 'jogos': '139', 'jogos_esperados': '210', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '356', 'gols_com_autor': '0', 'observacao': '139 jogos para 210 esperados'}
+    + {'temporada': '2005/06', 'jogos': '90', 'jogos_esperados': '90', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '236', 'gols_com_autor': '0', 'observacao': ''}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

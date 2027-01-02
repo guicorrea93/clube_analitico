@@ -1,0 +1,135 @@
+# kgz-1: base 8418f966 -> novo 806ffd5f1
+linhas edicoes: 35 -> 35
+linhas partidas: 4200 -> 4200
+linhas classificacao_final: 364 -> 364
+linhas gols: 5205 -> 5205
+linhas cartoes: 0 -> 0
+linhas artilheiros: 8 -> 30
+linhas clubes: 72 -> 72
+linhas fases: 47 -> 47
+linhas tabelas_publicadas: 414 -> 414
+linhas conferencia: 35 -> 35
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 35 -> 35; sumiram []; novas []
+  1998 observacao mudou
+  1999 observacao mudou
+  2000 observacao mudou
+  2001 observacao mudou
+  2002 observacao mudou
+  2004 observacao mudou
+  2005 observacao mudou
+  2007 observacao mudou
+  2026 observacao mudou
+
+## classificacao_final
+ 1992:
+  obs Namys-APK Talas: '' -> 'tirado da liga depois da temporada (RSSSF kyrg92: "After the season, Ala-Too and Namys-APK were removed from the league"); sem a marca de rebaixado'
+  obs Ala-Too Naryn: 'o Ala-Too (2012) se dizia o mesmo clube do Ala-Too Naryn de 1992, mas o clube foi dissolvido depois de 1992 e "revived in 2012 as a farm club to Dordoi Bishkek" (Wikipédias en e ru): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)' -> 'o Ala-Too (2012) se dizia o mesmo clube do Ala-Too Naryn de 1992, mas o clube foi dissolvido depois de 1992 e "revived in 2012 as a farm club to Dordoi Bishkek" (Wikipédias en e ru): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026); tirado da liga depois da temporada (RSSSF kyrg92: "After the season, Ala-Too and Namys-APK were removed from the league"); sem a marca de rebaixado'
+ 1999:
+  situacao FC Jalal-Abad: '' -> 'rebaixado'
+  obs Dordoi Bishkek: '' -> 'cidade do clube nesta temporada: Naryn (Dordoy Naryn; o artigo "FC Dordoi Bishkek": "1997: Founded as FC Dordoi Naryn")'
+  obs FC Jalal-Abad: 'a RSSSF (kyrg99) dá o Dinamo Jalal-Abad "Expelled and Relegated", mas o clube está na liga de 2000 (o Dinamo KPK Jalal-Abad, 9º; a Wikipédia usa o mesmo código, DJA, e não dá rebaixado em 1999): readmitido' -> 'rebaixado: a RSSSF (kyrg99) dá o Dinamo Jalal-Abad "Expelled and Relegated"; jogou a 1ª divisão de 2000 como Dinamo KPK Jalal-Abad (9º; a Wikipédia usa o mesmo código, DJA): caiu e ficou, a marca fica (D-319)'
+ 2000:
+  obs Dordoi Bishkek: '' -> 'cidade do clube nesta temporada: Naryn (Dordoy Naryn; o artigo "FC Dordoi Bishkek": "1997: Founded as FC Dordoi Naryn")'
+ 2001:
+  obs Dordoi Bishkek: '' -> 'cidade do clube nesta temporada: Naryn (Dordoy Naryn; o artigo "FC Dordoi Bishkek": "1997: Founded as FC Dordoi Naryn")'
+ 2002:
+  obs Dordoi Bishkek: '' -> 'cidade do clube nesta temporada: Naryn (Dordoy Naryn; o artigo "FC Dordoi Bishkek": "1997: Founded as FC Dordoi Naryn")'
+ 2003:
+  situacao Dinamo Bishkek: '' -> 'rebaixado'
+  situacao Olimpia-85 Bishkek: '' -> 'rebaixado'
+  situacao Orto-Nur Sokuluk: '' -> 'rebaixado'
+  obs Dordoi Bishkek: 'fase final' -> 'fase final; cidade do clube nesta temporada: Naryn (Dordoy Naryn; o artigo "FC Dordoi Bishkek": "1997: Founded as FC Dordoi Naryn")'
+  obs Dinamo-UVD Osh: 'fase final' -> 'fase final; não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)'
+  obs Ak-Bula Aravan: 'fase final' -> 'fase final; não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)'
+  obs Issyk-Kul Karakol: 'primeira fase, zona norte' -> 'primeira fase, zona norte; não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)'
+  obs Orto-Nur Sokuluk: 'primeira fase, zona norte' -> 'primeira fase, zona norte; rebaixado: jogou o torneio de acesso e descenso da Zona A ("Zone A Promotion/Relegation Tournament") e não ficou na 1ª divisão de 2004 (RSSSF kyrg03: "Abdysh Ata Kant and Jayil Baatyr Kara-Balta apparently remained at top level, no other teams qualified for the 2004 top level"); 8º do torneio, com 0 pontos'
+  obs Olimpia-85 Bishkek: 'primeira fase, zona norte' -> 'primeira fase, zona norte; rebaixado: jogou o torneio de acesso e descenso da Zona A ("Zone A Promotion/Relegation Tournament") e não ficou na 1ª divisão de 2004 (RSSSF kyrg03: "Abdysh Ata Kant and Jayil Baatyr Kara-Balta apparently remained at top level, no other teams qualified for the 2004 top level"); 5º do torneio'
+  obs Dinamo Bishkek: 'primeira fase, zona norte' -> 'primeira fase, zona norte; rebaixado: jogou o torneio de acesso e descenso da Zona A ("Zone A Promotion/Relegation Tournament") e não ficou na 1ª divisão de 2004 (RSSSF kyrg03: "Abdysh Ata Kant and Jayil Baatyr Kara-Balta apparently remained at top level, no other teams qualified for the 2004 top level"); 4º do torneio, como Dinamo-Polyot Bishkek'
+  obs Kelechek Osh: 'primeira fase, zona sul' -> 'primeira fase, zona sul; não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)'
+  obs FC Talas: 'primeira fase, zona norte' -> 'primeira fase, zona norte; não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)'
+  obs FC Uzgen: 'primeira fase, zona sul' -> 'primeira fase, zona sul; não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)'
+ 2004:
+  obs Dordoi Bishkek: '' -> 'cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: "Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor")'
+ 2005:
+  obs Dordoi Bishkek: '' -> 'cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: "Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor")'
+ 2006:
+  obs Dordoi Bishkek: 'fase final' -> 'fase final; cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: "Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor")'
+ 2007:
+  obs Dordoi Bishkek: '' -> 'cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: "Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor")'
+ 2008:
+  obs Dordoi Bishkek: '' -> 'cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: "Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor")'
+ 2009:
+  obs Dordoi Bishkek: 'grupo do título' -> 'grupo do título; cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: "Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor")'
+ 2010:
+  obs Dordoi Bishkek: '' -> 'cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: "Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor")'
+
+## partidas 4200 -> 4200
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo observacao: 5 jogos mudaram
+      2013-0072: '' -> 'sem data: a RSSSF põe os dois jogos do Abdysh-Ata (com o Alay e com o Alga) sob "[Sep 21]", e um clube não joga duas vezes no dia; este fica sem data (pelo turno, seria o da rodada de 17/09, com o Dordoy x Alay), entre 11/09 (o começo da segunda fase, Wikipédia ru) e 27/10 (o jogo da volta do par); o ogol e o transfermarkt não têm o jogo'
+      2020-0053: '' -> 'data da RSSSF ("Round 14 [Oct 8]"), do ogol e da Wikipédia ru (a temporada vai de 6 de março a 8 de outubro); o transfermarkt dá 06/10'
+      2020-0054: '' -> 'data da RSSSF ("Round 14 [Oct 8]"), do ogol e da Wikipédia ru (a temporada vai de 6 de março a 8 de outubro); o transfermarkt dá 06/10'
+      2020-0055: '' -> 'data da RSSSF ("Round 14 [Oct 8]"), do ogol e da Wikipédia ru (a temporada vai de 6 de março a 8 de outubro); o transfermarkt dá 06/10'
+      2020-0056: '' -> 'data da RSSSF ("Round 14 [Oct 8]"), do ogol e da Wikipédia ru (a temporada vai de 6 de março a 8 de outubro); o transfermarkt dá 06/10'
+  campo resultado_especial: 1 jogos mudaram
+      1998-0006 Dinamo Bishkek x Dinamo Alamedin: '' -> 'vit_m'
+  campo data: 1 jogos mudaram
+      2013-0072 Abdysh-Ata Kant x Alga (2010): '2013-09-21' -> ''
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 1
+      ('2013', 'Abdysh-Ata Kant', 'Alga (2010)', '2013-09-21', '0', '0')
+
+## gols: 5205 -> 5205; partidas com contagem diferente 0; linhas só na base 120, só no novo 120
+    trocas de nome (mesmo jogo e minuto): 120 em 37 pares
+      'Zhumagulov' -> 'Z.Zhumagulov' (20)
+      'Lutfullaev' -> 'Kh.Lutfullaev' (11)
+      'Kornilov' -> 'Roman Kornilov' (8)
+      'Mirzaliyev' -> 'M.Mirzaliyev' (7)
+      'Kadyrov' -> 'Zhakhongir Kadyrov' (7)
+      'Kayrat Jırgalbek uulu' -> 'Kayrat Jırgalbek-uulu' (6)
+      'Mamatov' -> 'B.Mamatov' (5)
+      'Vlasichev' -> 'Anatoliy Vlasichev' (5)
+      'Zhumataev' -> 'T.Zhumataev' (4)
+      'Kadyrov' -> 'A.Kadyrov' (3)
+      'Mamatov' -> 'Ye.Mamatov' (3)
+      'Khaitbayev' -> 'F.Khaitbayev' (3)
+      'Kharchenko' -> 'Vadim Kharchenko' (3)
+      'Pazylov' -> 'Oybek Pazylov' (3)
+      'Murzaev' -> 'Mirlan Murzaev' (3)
+      'Baldygin' -> "Bal'dygin" (2)
+      'Yuldashev' -> 'S.Yuldashev' (2)
+      'Gafurov' -> 'N.Gafurov' (2)
+      'Uraimov' -> 'Zh.Uraimov' (2)
+      'Kyshtoobayev' -> 'B.Kyshtoobayev' (2)
+      'Ishmakov' -> 'R.Ishmakov' (2)
+      'Keldibek Talantbek uulu' -> 'Keldibek Talantbek-uulu' (2)
+      'Jumakeyev' -> 'Murat Jumakeyev' (1)
+      'Ivanov' -> 'S.Ivanov' (1)
+      'Khaitbayev' -> 'A.Khaitbayev' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 8 -> 30; sumiram []; novos [('1992', 'Igor Sergeev', 'Orto-Nur Sokuluk'), ('1994', 'Aleksandr Merzlikin', 'Kant-Oil Kant'), ('1995', 'Aleksandr Merzlikin', 'Kant-Oil Kant'), ('1996', 'Aleksandr Merzlikin', 'RUOR-Guardia Bishkek'), ('1997', 'Farkhat Khaitbayev', 'Kyrgyzaltyn'), ('1999', 'Ismail Malikov', 'Zhashtyk-Ak-Altyn Kara-Suu'), ('2000', 'Valery Berezovskiy', 'Alga Bishkek'), ('2001', 'Nurlan Razhabaliyev', 'Zhashtyk-Ak-Altyn Kara-Suu'), ('2002', 'Yevgeny Boldygin', 'Zhashtyk-Ak-Altyn Kara-Suu'), ('2004', 'Zamirbek Jumagulov', 'Dordoi Bishkek'), ('2005', 'Yevgeny Boldygin', 'Zhashtyk-Ak-Altyn Kara-Suu'), ('2007', 'Almazbek Mirzaliev', 'Abdysh-Ata Kant'), ('2010', 'Talaybek Djumatayev', 'Neftchi Kochkor-Ata'), ('2011', 'Vladimir Verevkin', 'Alga (2010)'), ('2012', 'Kayumzhan Sharipov', 'Dordoi Bishkek'), ('2013', 'Almazbek Mirzaliev', 'Abdysh-Ata Kant'), ('2014', 'Kaleemullah', 'Dordoi Bishkek'), ('2015', 'Alia Sylla', 'Alay Osh'), ('2018', 'Joel Kojo', 'Alay Osh'), ('2020', 'Mirlan Murzaev', 'Dordoi Bishkek')]
+
+## clubes 72 -> 72; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  6 achados
+   clube com 2 jogos no dia ('2004-10-30', 'Kyrgyzstan U-21')
+   clube com 2 jogos no dia ('2004-11-03', 'Kyrgyzaltyn')
+   clube com 2 jogos no dia ('2004-11-10', 'Alay Osh')
+   clube com 2 jogos no dia ('2004-11-10', 'Zhashtyk-Ak-Altyn Kara-Suu')
+   clube com 2 jogos no dia ('2007-10-20', 'Abdysh-Ata Kant')
+   clube com 2 jogos no dia ('2007-11-17', 'Dordoi Bishkek')

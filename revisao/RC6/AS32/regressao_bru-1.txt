@@ -1,0 +1,110 @@
+# bru-1: base a175f61b -> novo 248e7826b
+linhas edicoes: 24 -> 24
+linhas partidas: 1396 -> 1398
+linhas classificacao_final: 218 -> 218
+linhas gols: 701 -> 1068
+linhas cartoes: 0 -> 181
+linhas artilheiros: 6 -> 7
+linhas clubes: 43 -> 43
+linhas fases: 20 -> 20
+linhas tabelas_publicadas: 244 -> 244
+linhas conferencia: 24 -> 24
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 24 -> 24; sumiram []; novas []
+  2002 observacao mudou
+  2003 observacao mudou
+  2025/26 fontes: 'lista de campeões (RSSSF); jogos: RSSSF; tabela: RSSSF; ogol (conferência); Wikipédia (conferência)' -> 'lista de campeões (RSSSF); jogos: RSSSF; tabela: RSSSF; ogol (conferência); Wikipédia (conferência); autores e cartões: transfermarkt'
+  2025/26 observacao mudou
+
+## classificacao_final
+
+## partidas 1396 -> 1398
+  ids sumiram (0): []
+  ids novos (2): ['2002-0067', '2003-0134']
+    novo 2002-0067  MS ABDB - Kasuka fase=Segunda fase
+    novo 2003-0134 2003-10-05 Kota Ranger - Jerudong fase=Segunda fase
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 701 -> 1068; partidas com contagem diferente 64; linhas só na base 93, só no novo 460
+    ('202526-0001', 0, 3)
+    ('202526-0002', 0, 3)
+    ('202526-0003', 0, 8)
+    ('202526-0004', 0, 7)
+    ('202526-0005', 0, 5)
+    ('202526-0006', 0, 10)
+    ('202526-0007', 0, 3)
+    ('202526-0008', 0, 2)
+    ('202526-0009', 0, 14)
+    ('202526-0010', 0, 3)
+    ('202526-0011', 0, 5)
+    ('202526-0012', 0, 5)
+    ('202526-0013', 0, 3)
+    ('202526-0014', 0, 3)
+    ('202526-0015', 0, 2)
+    trocas de nome (mesmo jogo e minuto): 93 em 70 pares
+      'Jasri Nasri' -> 'Jasni Nasri' (4)
+      'Md Sardillah Abdullah' -> 'Md Sardillah Hj Abdullah' (3)
+      'Hj Radiman Abd Rahman' -> 'Radiman Abd Rahman' (3)
+      'Adie Arsham Md Salleh' -> 'Adie Arsham Muhammad Salleh' (3)
+      'Mohamad Faizal Mohammad' -> 'Md Faizal Mohammad' (3)
+      'Mohd Azwan Ali Rahman' -> 'Azwan Ali Rahman' (3)
+      'Mazran Haji Md Jamin' -> 'Mazran Hj Jamin' (2)
+      'Budiman bin Jumat' -> 'Budiman Jumat' (2)
+      'Md Helmie Zambin' -> 'Md Helmi Zambin' (2)
+      'Afindi Yati Hj Tuah' -> 'Afindiyati Hj Tuah' (2)
+      'Md Khairul Annuar Suhaile' -> 'Md Khairul Annuar Suhailie' (2)
+      'Md Helmi Zambrin' -> 'Md Helmi Zambin' (2)
+      'Md Khairol Annuar Suhaile' -> 'Md Khairul Annuar Suhailie' (2)
+      'Md Julremi Zaini' -> 'Md Julremi Haji Zaini' (2)
+      'Md Azwan Ali Rahman' -> 'Azwan Ali Rahman' (2)
+      'Md Sufri Md Hussin' -> 'Md Sufri Md Husin' (2)
+      'Hilme Md Noor Azmi' -> 'Md Hilmie Mohd Noor Azmi' (1)
+      'Md Hendra Azam Md' -> 'Md Hendra Azam' (1)
+      'Ak Shahbudin Pg Hj Tejuddin' -> 'Awangku Shahbudin Pg Hj Tejuddin' (1)
+      'Md Saiful Aznee Zaini' -> 'Md Shaiful Aznee Zaini' (1)
+      'Amir Amal Md Tahir' -> 'Md Amir Ajmal Md Tahir' (1)
+      'Md Khayrub Salleh' -> 'Md Khayrun Salleh' (1)
+      'Khayrun Salleh' -> 'Md Khayrun Salleh' (1)
+      'Muhd Fahmi Haji Masri' -> 'Muhd Fahmi Haj Masri' (1)
+      'Sharul Sham Rizal Hj Awang' -> 'Sharul Sham Rizal bin Hj Awang' (1)
+
+## cartoes: 0 -> 181; partidas com contagem diferente 62; linhas só na base 0, só no novo 181
+    ('202526-0002', 0, 3)
+    ('202526-0003', 0, 1)
+    ('202526-0004', 0, 2)
+    ('202526-0005', 0, 2)
+    ('202526-0006', 0, 2)
+    ('202526-0007', 0, 7)
+    ('202526-0008', 0, 3)
+    ('202526-0010', 0, 4)
+    ('202526-0011', 0, 6)
+    ('202526-0013', 0, 8)
+    ('202526-0014', 0, 3)
+    ('202526-0015', 0, 3)
+    ('202526-0016', 0, 1)
+    ('202526-0018', 0, 4)
+    ('202526-0019', 0, 5)
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 6 -> 7; sumiram []; novos [('2025/26', 'Pedro Alves', 'Kasuka')]
+
+## clubes 43 -> 43; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 3, só no novo 3
+    - {'temporada': '2002', 'jogos': '66', 'jogos_esperados': '', 'tabelas_conferidas': '1', 'tabelas_divergentes': '1', 'gols': '260', 'gols_com_autor': '0', 'observacao': 'tabela, Segunda fase, MS ABDB: RSSSF (7, 5, 1, 1, 14, 7), jogos (6, 4, 1, 1, 14, 7); tabela, Segunda fase, Kasuka: RSSSF (6, 3, 0, 3, 11, 9), jogos (5, 3, 0, 2, 11, 9); tabela RSSSF x Wikipédia, Segunda fase, MS ABDB: (7, 5, 1, 1, 14, 7) x (7, 5, 1, 1, 22, 7)'}
+    - {'temporada': '2003', 'jogos': '133', 'jogos_esperados': '', 'tabelas_conferidas': '1', 'tabelas_divergentes': '1', 'gols': '523', 'gols_com_autor': '0', 'observacao': 'tabela, Segunda fase, Kota Ranger: RSSSF (9, 2, 1, 6, 12, 24), jogos (8, 1, 1, 6, 12, 24); tabela, Segunda fase, Jerudong: RSSSF (9, 1, 1, 7, 10, 35), jogos (8, 1, 1, 6, 10, 35)'}
+    - {'temporada': '2025/26', 'jogos': '66', 'jogos_esperados': '66', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '367', 'gols_com_autor': '0', 'observacao': '2025-12-10 Jerudong 1-6 Kasuka (ogol 0-0); 2026-01-23 MS PPDB 0-0 MS ABDB (ogol 1-0); 2026-01-25 Wijaya 1-5 Kota Ranger (ogol 0-0)'}
+    + {'temporada': '2002', 'jogos': '67', 'jogos_esperados': '', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '260', 'gols_com_autor': '0', 'observacao': 'tabela RSSSF x Wikipédia, Segunda fase, MS ABDB: (7, 5, 1, 1, 14, 7) x (7, 5, 1, 1, 22, 7); tabela RSSSF x Wikipédia, Segunda fase, Kasuka: (6, 3, 0, 3, 11, 9) x (7, 3, 0, 4, 13, 20); tabela RSSSF x Wikipédia, Segunda fase, AH United: (4, 2, 1, 1, 12, 3) x (7, 3, 2, 2, 18, 14)'}
+    + {'temporada': '2003', 'jogos': '134', 'jogos_esperados': '', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '523', 'gols_com_autor': '0', 'observacao': ''}
+    + {'temporada': '2025/26', 'jogos': '66', 'jogos_esperados': '66', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '367', 'gols_com_autor': '367', 'observacao': '2025-12-10 Jerudong 1-6 Kasuka (ogol 0-0); 2026-01-23 MS PPDB 0-0 MS ABDB (ogol 1-0); 2026-01-25 Wijaya 1-5 Kota Ranger (ogol 0-0)'}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

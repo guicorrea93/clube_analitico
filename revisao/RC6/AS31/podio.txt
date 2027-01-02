@@ -1,0 +1,44 @@
+# hkg-1 bcec07cb -> c7d97a967
+  rebaixados 1982/83 saem [] entram ['South China']
+  rebaixados 1990/91 saem [] entram ['Sing Tao']
+# lib-1 90bd6377 -> 4e610670c
+  rebaixados 1992/93 saem ['Olympic Beirut'] entram ['Tripoli SC']
+  rebaixados 1999/00 saem ['Olympic Beirut'] entram ['Tripoli SC']
+  campeão/vice 2002/03 ('Olympic Beirut', 'Nejmeh') -> ('Tripoli SC', 'Nejmeh')
+  1º-3º 2002/03 {1: 'Olympic Beirut', 2: 'Nejmeh', 3: 'Al-Ahed'} -> {1: 'Tripoli SC', 2: 'Nejmeh', 3: 'Al-Ahed'}
+  1º-3º 2003/04 {1: 'Nejmeh', 2: 'Al-Ahed', 3: 'Olympic Beirut'} -> {1: 'Nejmeh', 2: 'Al-Ahed', 3: 'Tripoli SC'}
+# ind-1 c542cfbd -> 09fd3c0e4
+# kgz-1 8418f966 -> 806ffd5f1
+  rebaixados 1999 saem [] entram ['FC Jalal-Abad']
+  rebaixados 2003 saem [] entram ['Dinamo Bishkek', 'Olimpia-85 Bishkek', 'Orto-Nur Sokuluk']
+# tjk-1 c044c2dc -> d1b9e423e
+  rebaixados 1999 saem [] entram ['Lokomotiv Dushanbe', 'Vakhsh Bokhtar']
+  rebaixados 2008 saem [] entram ['CSKA Pamir Dushanbe']
+# ban-1 b8c666a8 -> b7e5bbaea
+  rebaixados 1991/92 saem [] entram ['Adamjee SSC', 'BRTC SC', 'Bangladesh Police', 'Dhaka Wanderers', 'Dhanmondi SC', 'Eskaton Sabuj Sangha', 'Fakirerpool YMC', 'Farashganj SC', 'Sadharan Bima CSC', 'Team BJMC']
+# phi-1 2a055650 -> 28521e8fd
+# tpe-1 b62d87ac -> c0e60da89
+# syr-1 178c5f25 -> 627a12256
+  rebaixados 2001/02 saem [] entram ['Al-Jihad', 'Teshrin']
+  rebaixados 2011/12 saem [] entram ['Al-Nawair', 'Hottin', 'Teshrin']
+  rebaixados 2015/16 saem [] entram ['Umayya']
+# mya-1 c7316093 -> 05cf28f99
+  rebaixados 2016 saem [] entram ['Southern Myanmar']
+  rebaixados 2018 saem [] entram ['Chinland']
+  rebaixados 2024/25 saem [] entram ['Rakhine United']
+# mng-1 e67674a0 -> 1fd86ade5
+  rebaixados 2015 saem [] entram ['Soyombiin Barsuud']
+  rebaixados 2021/22 saem [] entram ['BCH Lions']
+# bhu-1 bbc09381 -> f4497fbfe
+  rebaixados 2019 saem [] entram ['Phuentsholing United']
+  rebaixados 2021 saem [] entram ['FC Gelephu', 'Gomo']
+  rebaixados 2022 saem [] entram ['FC Takin', 'Paro Rinpung']
+# prk-1 33bc7e5a -> 7e5b683b6
+  rebaixados 2009 saem [] entram ['Chadongcha', 'Wolmido']
+  rebaixados 2013 saem [] entram ['Myohyangsan']
+  rebaixados 2014 saem [] entram ['Ryongaksan']
+  rebaixados 2015 saem [] entram ['Chobyong']
+  rebaixados 2021/22 saem [] entram ['Jebi']
+  rebaixados 2022/23 saem [] entram ['Ponghwasan']
+  rebaixados 2023/24 saem [] entram ['Kyonggongopsong']
+  rebaixados 2024/25 saem [] entram ['Paekkumsan']

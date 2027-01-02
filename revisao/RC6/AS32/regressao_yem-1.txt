@@ -1,0 +1,89 @@
+# yem-1: base 30aa9a8a -> novo 4b0c7c4a4
+linhas edicoes: 26 -> 26
+linhas partidas: 2524 -> 2526
+linhas classificacao_final: 390 -> 395
+linhas gols: 862 -> 862
+linhas cartoes: 0 -> 0
+linhas artilheiros: 13 -> 13
+linhas clubes: 51 -> 51
+linhas fases: 44 -> 44
+linhas tabelas_publicadas: 398 -> 398
+linhas conferencia: 26 -> 26
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 26 -> 26; sumiram []; novas []
+  1997/98 observacao mudou
+  2002/03 observacao mudou
+  2003/04 observacao mudou
+  2005 observacao mudou
+  2010/11 observacao mudou
+  2023/24 observacao mudou
+
+## classificacao_final
+ 2010/11:
+  ordem muda (11->14 clubes): 
+  clubes sumiram [] novos ['Al-Rasheed de Taiz', 'Al-Saqr', 'Hassan Abyan']
+  situacao Al-Rasheed de Taiz: None -> 'rebaixado'
+  situacao Al-Saqr: None -> 'rebaixado'
+  situacao Hassan Abyan: None -> 'rebaixado'
+ 2023/24:
+  ordem muda (12->14 clubes): 
+  clubes sumiram [] novos ['Al-Saqr', 'Al-Taliya de Taiz']
+  situacao Al-Saqr: None -> 'rebaixado'
+  situacao Al-Taliya de Taiz: None -> 'rebaixado'
+
+## partidas 2524 -> 2526
+  ids sumiram (0): []
+  ids novos (2): ['199798-0008', '199798-0009']
+    novo 199798-0008  Al-Wahda de Sanaa - Al-Zohra fase=Liga
+    novo 199798-0009  Al-Ahli de Sanaa - Al-Sha'ab Hadramaut fase=Liga
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 862 -> 862; partidas com contagem diferente 0; linhas só na base 32, só no novo 32
+    trocas de nome (mesmo jogo e minuto): 31 em 25 pares
+      'Fuwad Ankad' -> 'Fuad Ankad' (3)
+      'Ihad al-Nazili' -> 'Ihab al-Nazili' (2)
+      'Jamal al-Ulaki' -> 'Jamal al-Awlaki' (2)
+      'Tarik Fauz' -> 'Tarik Fawz' (2)
+      'Jamil al-Surahi' -> 'Jamil al-Suraihi' (2)
+      'Ahmed al-Zary' -> 'Ahmad al-Zary' (1)
+      'Muhsin Abdul Raqeeb' -> 'Muhsim Abdul Raqeeb' (1)
+      'Khalid bin Braik' -> 'Khalid Bin Brik' (1)
+      'Ashraf Muhsim' -> 'Ashraf Muhsin' (1)
+      'Fikri al-Habish' -> 'Fikri al-Habishi' (1)
+      'Saeed A. al-Hamikani' -> 'Saeed al-Hamikani' (1)
+      'Ahmad S. Amwas' -> 'Ahmad Amwas' (1)
+      'Jamal al-Aulaki' -> 'Jamal al-Awlaki' (1)
+      'Salih bin Rabiya' -> 'Salih Bin Rabia' (1)
+      'Mahda al-Taweel' -> 'Mahdi al-Taweel' (1)
+      'Muhammad Ramada' -> 'Muhammad Ramadan' (1)
+      'Himiar al-Masri' -> 'Hamiar al-Masri' (1)
+      'Aziz al-Zuraki' -> 'Aziz al-Zuraiki' (1)
+      'Mazin Abul Raqib' -> 'Mazin Abdul Raqib' (1)
+      'Talal Muhmmad' -> 'Talal Muhammad' (1)
+      'Haitham al-Asbah' -> 'Haitham al-Asbahi' (1)
+      'Abdul al-Idrisi' -> 'Abdu al-Idrisi' (1)
+      'Sami Jaim' -> 'Sami Juaim' (1)
+      'Nuhanad Rajih' -> 'Muhanad Rajih' (1)
+      'Walid Sawaid' -> 'Walid Swaid' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 13 -> 13; sumiram []; novos []
+
+## clubes 51 -> 51; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 1, só no novo 1
+    - {'temporada': '1997/98', 'jogos': '7', 'jogos_esperados': '132', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '15', 'gols_com_autor': '0', 'observacao': "tabela RSSSF x Wikipédia, Al-Wahda de Sanaa: 22 16-2-4 55-21 x 22 15-3-4 56-21; tabela RSSSF x Wikipédia, Al-Ahli de Sanaa: 22 14-4-4 46-13 x 22 14-5-3 46-13; tabela RSSSF x Wikipédia, Al-Sha'ab de Ibb: 22 14-3-5 44-25 x 22 13-4-5 42-26"}
+    + {'temporada': '1997/98', 'jogos': '9', 'jogos_esperados': '132', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '15', 'gols_com_autor': '0', 'observacao': "tabela RSSSF x Wikipédia, Al-Wahda de Sanaa: 22 16-2-4 55-21 x 22 15-3-4 56-21; tabela RSSSF x Wikipédia, Al-Ahli de Sanaa: 22 14-4-4 46-13 x 22 14-5-3 46-13; tabela RSSSF x Wikipédia, Al-Sha'ab de Ibb: 22 14-3-5 44-25 x 22 13-4-5 42-26"}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

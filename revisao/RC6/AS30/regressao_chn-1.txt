@@ -1,0 +1,83 @@
+# chn-1: base 41d747dda -> novo 0014fdbae
+linhas edicoes: 67 -> 67
+linhas partidas: 8099 -> 8099
+linhas classificacao_final: 989 -> 1008
+linhas gols: 15957 -> 15957
+linhas cartoes: 0 -> 0
+linhas artilheiros: 27 -> 27
+linhas clubes: 133 -> 133
+linhas fases: 81 -> 81
+linhas tabelas_publicadas: 1386 -> 1386
+linhas conferencia: 67 -> 67
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 67 -> 67; sumiram []; novas []
+  1961 observacao mudou
+
+## classificacao_final
+ 1961:
+  ordem muda (9->28 clubes): 
+  clubes sumiram [] novos ['1st Ministry Machine Building', 'Bayi Youth', 'Beijing Sports Teachers', 'Beijing Workers', 'Chemicals', 'Guangdong Hongyuan', 'Guangdong Youth', 'Guangzhou Qianwei', 'Hebei Youth', 'Heilongjiang', 'Jiangsu FC', 'Nanjing Army Unit', 'Shaanxi', 'Shanghai Workers', 'Shanghai Yangpu', 'Shenyang Army Unit', 'Sichuan Youth', 'Tianjin B', 'Wuhan Optics Valley']
+  situacao 1st Ministry Machine Building: None -> ''
+  situacao Bayi Youth: None -> ''
+  situacao Beijing Sports Teachers: None -> ''
+  situacao Beijing Workers: None -> ''
+  situacao Chemicals: None -> ''
+  situacao Guangdong Hongyuan: None -> ''
+  situacao Guangdong Youth: None -> ''
+  situacao Guangzhou Qianwei: None -> ''
+  situacao Hebei Youth: None -> ''
+  situacao Heilongjiang: None -> ''
+  situacao Jiangsu FC: None -> ''
+  situacao Nanjing Army Unit: None -> ''
+  situacao Shaanxi: None -> ''
+  situacao Shanghai Workers: None -> ''
+  situacao Shanghai Yangpu: None -> ''
+  situacao Shenyang Army Unit: None -> ''
+  situacao Sichuan Youth: None -> ''
+  situacao Tianjin B: None -> ''
+  situacao Wuhan Optics Valley: None -> ''
+ 1992:
+  obs Guangdong Hongyuan: '7º, em tese rebaixado (Wikipédia zh 中国足球甲级A组联赛, 1993: "理论上已经降组的92年甲A第七名广东队"), ficou: jogou o campeonato experimental de 1993, em Guangdong, e a Jia A de 1994 (D-18 d)' -> '7º, em tese rebaixado (Wikipédia zh 中国足球甲级A组联赛, 1993: "理论上已经降组的92年甲A第七名广东队"), ficou como anfitrião do campeonato experimental de 1993, em Guangdong, e jogou a Jia A de 1994: a queda não valeu, não foi pela desistência de outro (D-319)'
+ 2003:
+  situacao Chongqing Liangjiang Athletic: '' -> 'rebaixado'
+ 2009:
+  situacao Chongqing Liangjiang Athletic: '' -> 'rebaixado'
+  situacao Zhejiang FC: '' -> 'rebaixado'
+ 2012:
+  situacao Shanghai Shenxin: '' -> 'rebaixado'
+ 2019:
+  situacao Shenzhen FC: '' -> 'rebaixado'
+ 2020:
+  situacao Cangzhou Mighty Lions: '' -> 'rebaixado'
+ 2021:
+  situacao Dalian Professional: '' -> 'rebaixado'
+ 2024:
+  situacao Meizhou Hakka: '' -> 'rebaixado'
+
+## partidas 8099 -> 8099
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 15957 -> 15957; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 27 -> 27; sumiram []; novos []
+
+## clubes 133 -> 133; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

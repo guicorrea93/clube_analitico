@@ -1,0 +1,146 @@
+# tjk-1: base c044c2dc -> novo d1b9e423e
+linhas edicoes: 35 -> 35
+linhas partidas: 2944 -> 2960
+linhas classificacao_final: 397 -> 397
+linhas gols: 2641 -> 2641
+linhas cartoes: 1939 -> 1939
+linhas artilheiros: 6 -> 28
+linhas clubes: 57 -> 57
+linhas fases: 37 -> 37
+linhas tabelas_publicadas: 417 -> 417
+linhas conferencia: 35 -> 35
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 35 -> 35; sumiram []; novas []
+  1998 observacao mudou
+  1999 observacao mudou
+  2004 formato: 'pontos corridos, 10 clubes (jogos incompletos)' -> 'pontos corridos, 10 clubes'
+  2004 observacao mudou
+  2006 observacao mudou
+
+## classificacao_final
+ 1998:
+  obs CSKA Pamir Dushanbe: '' -> 'sem a marca de rebaixado: excluído da liga de 1999 por não pagar a taxa de inscrição (RSSSF 1999: "Shodmon and SKA Pamir Dushanbe were excluded from the 1999 league for not paying their participation fees")'
+  obs Shodmon Hisor: '' -> 'sem a marca de rebaixado: excluído da liga de 1999 por não pagar a taxa de inscrição (RSSSF 1999: "Shodmon and SKA Pamir Dushanbe were excluded from the 1999 league for not paying their participation fees")'
+ 1999:
+  situacao Lokomotiv Dushanbe: '' -> 'rebaixado'
+  situacao Vakhsh Bokhtar: '' -> 'rebaixado'
+  obs Lokomotiv Dushanbe: 'sem a marca de rebaixado: a RSSSF de 1999 dá "Relegated", mas o clube jogou a 1ª divisão de 2000 (RSSSF e Wikipédia de 2000, 10º): o rebaixamento não valeu' -> 'rebaixado no campo (RSSSF 1999: abaixo da linha de corte, "Relegated"); jogou a 1ª divisão de 2000 (RSSSF e Wikipédia de 2000, 10º) porque outros saíram (o Saddam Sarband, o Bofanda, o Hulbuk Vose e o Istaravshan não jogaram a de 2000) e a federação admitiu quem tinha dinheiro (RSSSF 2000: "any club having appropriate funds will be admitted"): fica com a marca (D-319)'
+  obs Vakhsh Bokhtar: 'sem a marca de rebaixado: a RSSSF de 1999 dá "Relegated" ao Nuri Vakhsh, mas o clube jogou a 1ª divisão de 2000 (RSSSF e Wikipédia de 2000: Vakhsh Qorghonteppa, 7º): o rebaixamento não valeu' -> 'rebaixado no campo (RSSSF 1999: "Nuri Vakhsh ... Relegated", abaixo da linha de corte); jogou a 1ª divisão de 2000 (RSSSF e Wikipédia de 2000: Vakhsh Qorghonteppa, 7º) porque outros saíram e a federação admitiu quem tinha dinheiro (RSSSF 2000: "any club having appropriate funds will be admitted"): fica com a marca (D-319)'
+ 2003:
+  obs Parvoz Bobojon Ghafurov: '' -> 'cidade do clube nesta temporada: Chkalovsk (RSSSF 2003: "Aviator Chkalovsk"; RSSSF 2004: "Aviator relocated from Chkalovsk to neighboring Bobojon Gafurov early in the season")'
+  obs Farrukh Hisor: '' -> 'sem a marca de rebaixado: a liga foi reduzida a 10 clubes em 2004 e o clube saiu da 1ª divisão, sem ser pela posição (RSSSF 2003: "league reduced to 10 teams 2004; the clubs marked * disappeared from the top level")'
+  obs CSKA Pamir Dushanbe: '' -> 'sem a marca de rebaixado: a liga foi reduzida a 10 clubes em 2004 e o clube saiu da 1ª divisão, sem ser pela posição (RSSSF 2003: "league reduced to 10 teams 2004; the clubs marked * disappeared from the top level")'
+  obs Poisk Dushanbe: '' -> 'sem a marca de rebaixado: a liga foi reduzida a 10 clubes em 2004 e o clube saiu da 1ª divisão, sem ser pela posição (RSSSF 2003: "league reduced to 10 teams 2004; the clubs marked * disappeared from the top level")'
+  obs Dinamo Dushanbe: '' -> 'sem a marca de rebaixado: a liga foi reduzida a 10 clubes em 2004 e o clube saiu da 1ª divisão, sem ser pela posição (RSSSF 2003: "league reduced to 10 teams 2004; the clubs marked * disappeared from the top level")'
+  obs Panjsher Balkh: '' -> 'sem a marca de rebaixado: a liga foi reduzida a 10 clubes em 2004 e o clube saiu da 1ª divisão, sem ser pela posição (RSSSF 2003: "league reduced to 10 teams 2004; the clubs marked * disappeared from the top level")'
+  obs Umed Dushanbe: '' -> 'sem a marca de rebaixado: a liga foi reduzida a 10 clubes em 2004 e o clube saiu da 1ª divisão, sem ser pela posição (RSSSF 2003: "league reduced to 10 teams 2004; the clubs marked * disappeared from the top level")'
+  obs Hosilot Farkhor: '' -> 'sem a marca de rebaixado: a liga foi reduzida a 10 clubes em 2004 e o clube saiu da 1ª divisão, sem ser pela posição (RSSSF 2003: "league reduced to 10 teams 2004; the clubs marked * disappeared from the top level")'
+  obs Oriyono Dushanbe: '' -> 'sem a marca de rebaixado: a liga foi reduzida a 10 clubes em 2004 e o clube saiu da 1ª divisão, sem ser pela posição (RSSSF 2003: "league reduced to 10 teams 2004; the clubs marked * disappeared from the top level")'
+ 2007:
+  obs Barkchi Hisor: '' -> 'cidade do clube nesta temporada: Dushanbe (RSSSF: "Energetik Dushanbe" (2007 a 2014), "Barki Tajik Dushanbe" (2015) e "Barki (Dushanbe)" (2016 e 2017); RSSSF 2018: o Barki mudou de Dushanbe para Hisor)'
+ 2008:
+  situacao CSKA Pamir Dushanbe: '' -> 'rebaixado'
+  obs Barkchi Hisor: '' -> 'cidade do clube nesta temporada: Dushanbe (RSSSF: "Energetik Dushanbe" (2007 a 2014), "Barki Tajik Dushanbe" (2015) e "Barki (Dushanbe)" (2016 e 2017); RSSSF 2018: o Barki mudou de Dushanbe para Hisor)'
+  obs Dinamo Dushanbe: '' -> 'sem a marca de rebaixado: desistiu ou foi excluído da liga de 2009 (RSSSF 2008: "Dinamo, TojikTelecom and Saroykamar withdrew or were excluded for 2009")'
+  obs TojikTelecom Qurghonteppa: '' -> 'sem a marca de rebaixado: desistiu ou foi excluído da liga de 2009 (RSSSF 2008: "Dinamo, TojikTelecom and Saroykamar withdrew or were excluded for 2009")'
+  obs Saroykamar Panj: '' -> 'sem a marca de rebaixado: desistiu ou foi excluído da liga de 2009 (RSSSF 2008: "Dinamo, TojikTelecom and Saroykamar withdrew or were excluded for 2009")'
+  obs CSKA Pamir Dushanbe: '' -> 'rebaixado no campo: o último, abaixo da linha de corte da RSSSF (e desistiu em novembro); ficou na 1ª divisão de 2009 pela saída de outros (RSSSF 2008: "eventually CSKA Pomir remained at first level after Dinamo, TojikTelecom and Saroykamar withdrew or were excluded for 2009"): fica com a marca (D-319)'
+ 2009:
+  obs Barkchi Hisor: '' -> 'cidade do clube nesta temporada: Dushanbe (RSSSF: "Energetik Dushanbe" (2007 a 2014), "Barki Tajik Dushanbe" (2015) e "Barki (Dushanbe)" (2016 e 2017); RSSSF 2018: o Barki mudou de Dushanbe para Hisor)'
+ 2010:
+  obs Barkchi Hisor: '' -> 'cidade do clube nesta temporada: Dushanbe (RSSSF: "Energetik Dushanbe" (2007 a 2014), "Barki Tajik Dushanbe" (2015) e "Barki (Dushanbe)" (2016 e 2017); RSSSF 2018: o Barki mudou de Dushanbe para Hisor)'
+ 2011:
+  obs Barkchi Hisor: '' -> 'cidade do clube nesta temporada: Dushanbe (RSSSF: "Energetik Dushanbe" (2007 a 2014), "Barki Tajik Dushanbe" (2015) e "Barki (Dushanbe)" (2016 e 2017); RSSSF 2018: o Barki mudou de Dushanbe para Hisor)'
+ 2012:
+  obs Barkchi Hisor: '' -> 'cidade do clube nesta temporada: Dushanbe (RSSSF: "Energetik Dushanbe" (2007 a 2014), "Barki Tajik Dushanbe" (2015) e "Barki (Dushanbe)" (2016 e 2017); RSSSF 2018: o Barki mudou de Dushanbe para Hisor)'
+ 2013:
+  obs Barkchi Hisor: '' -> 'cidade do clube nesta temporada: Dushanbe (RSSSF: "Energetik Dushanbe" (2007 a 2014), "Barki Tajik Dushanbe" (2015) e "Barki (Dushanbe)" (2016 e 2017); RSSSF 2018: o Barki mudou de Dushanbe para Hisor)'
+ 2014:
+  obs Barkchi Hisor: '' -> 'cidade do clube nesta temporada: Dushanbe (RSSSF: "Energetik Dushanbe" (2007 a 2014), "Barki Tajik Dushanbe" (2015) e "Barki (Dushanbe)" (2016 e 2017); RSSSF 2018: o Barki mudou de Dushanbe para Hisor)'
+ 2015:
+  obs Barkchi Hisor: '' -> 'cidade do clube nesta temporada: Dushanbe (RSSSF: "Energetik Dushanbe" (2007 a 2014), "Barki Tajik Dushanbe" (2015) e "Barki (Dushanbe)" (2016 e 2017); RSSSF 2018: o Barki mudou de Dushanbe para Hisor)'
+ 2016:
+  obs Barkchi Hisor: '' -> 'cidade do clube nesta temporada: Dushanbe (RSSSF: "Energetik Dushanbe" (2007 a 2014), "Barki Tajik Dushanbe" (2015) e "Barki (Dushanbe)" (2016 e 2017); RSSSF 2018: o Barki mudou de Dushanbe para Hisor)'
+ 2017:
+  obs Barkchi Hisor: '' -> 'cidade do clube nesta temporada: Dushanbe (RSSSF: "Energetik Dushanbe" (2007 a 2014), "Barki Tajik Dushanbe" (2015) e "Barki (Dushanbe)" (2016 e 2017); RSSSF 2018: o Barki mudou de Dushanbe para Hisor)'
+
+## partidas 2944 -> 2960
+  ids sumiram (0): []
+  ids novos (16): ['1998-0044', '1999-0071', '1999-0072', '1999-0073', '1999-0074', '1999-0075', '1999-0076', '1999-0077', '1999-0078', '1999-0079', '1999-0080', '2004-0177', '2004-0178', '2004-0179', '2004-0180', '2006-0028']
+    novo 1998-0044  FK Khujand - Vakhsh Bokhtar fase=Liga
+    novo 1999-0071  Lokomotiv Dushanbe - Khuja Karim Gozimalik fase=Liga
+    novo 1999-0072  Ravshan Kulob - FK Khujand fase=Liga
+    novo 1999-0073  Saddam Sarband - Bofanda Dushanbe fase=Liga
+    novo 1999-0074  Hulbuk Vose - Istaravshan fase=Liga
+    novo 1999-0075  Regar-TadAZ - Panjsher Balkh fase=Liga
+    novo 1999-0076  Hulbuk Vose - FK Khujand fase=Liga
+    novo 1999-0077  Ravshan Kulob - Istaravshan fase=Liga
+    novo 1999-0078  Regar-TadAZ - Khuja Karim Gozimalik fase=Liga
+    novo 1999-0079  Lokomotiv Dushanbe - Panjsher Balkh fase=Liga
+    novo 1999-0080  Bofanda Dushanbe - Vakhsh Bokhtar fase=Liga
+    novo 2004-0177  Parvoz Bobojon Ghafurov - Vakhsh Bokhtar fase=Liga
+    novo 2004-0178  Regar-TadAZ - FK Khujand fase=Liga
+    novo 2004-0179  CSKA Dushanbe - Parvoz Bobojon Ghafurov fase=Liga
+    novo 2004-0180  FK Danghara - Vakhsh Bokhtar fase=Liga
+    novo 2006-0028  Regar-TadAZ - CSKA Dushanbe fase=Liga
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 2641 -> 2641; partidas com contagem diferente 0; linhas só na base 277, só no novo 277
+    trocas de nome (mesmo jogo e minuto): 277 em 80 pares
+      'Manuchehr Jalilov' -> 'Manuchekhr Dzhalilov' (21)
+      'Sanjar Rixsiboyev' -> 'Sanzhar Rikhsiboev' (15)
+      'Nuriddin Hamroqulov' -> 'Nuriddin Khamrokulov' (13)
+      'Abduxalil Boronov' -> 'Abdukhalil Boronov' (13)
+      'Shervonii Mabatshoyev' -> 'Shervoni Mabatshoev' (12)
+      'Jahongir Ergashev' -> 'Jakhongir Ergashev' (10)
+      'Shavkati Xotam' -> 'Shavkati Khotam' (9)
+      'Nuriddin Xamrokulov' -> 'Nuriddin Khamrokulov' (8)
+      'Sharafjon Solehov' -> 'Sharafdzhon Solekhov' (8)
+      'Azizbek Daliyev' -> 'Azizbek Daliev' (8)
+      'Davronjon Ergashev' -> 'Davronzhon Ergashev' (6)
+      'Amirbek Jūraboyev' -> 'Amirbek Dzhuraboev' (6)
+      'Tohirjon Taghoyzoda' -> 'Tokhirdzhon Tagoyzoda' (5)
+      'Sherzod Mahamadiyev' -> 'Sherzod Makhamadiev' (5)
+      'Hojī Abdumanon' -> 'Khodzhi Abdumanon' (5)
+      'Komroni Mirzoxon' -> 'Komroni Mirzokhon' (5)
+      'Ilhomjon Barotov' -> 'Ilkhomdzhon Barotov' (5)
+      'Jamshed Maxsumov' -> 'Dzhamshed Maksumov' (5)
+      'Ehson Panjshanbe' -> 'Ekhson Pandzhshanbe' (5)
+      'Atkham Hamrokulov' -> 'Ahtam Hamrokulov' (4)
+      'Dorobjon Ergashev' -> 'Dorobdzhon Ergashev' (4)
+      'Shodijon Murodov' -> 'Shodidzhon Murodov' (4)
+      'Tohir Malodöstov' -> 'Tokhir Malodustov' (4)
+      'Jonibek Sharipov' -> 'Dzhonibek Sharipov' (4)
+      'Alisher Jalilov' -> 'Alisher Dzhalilov' (4)
+
+## cartoes: 1939 -> 1939; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 6 -> 28; sumiram [('2022', 'Manuchehr Jalilov', 'Istiqlol')]; novos [('1992', 'Umed Alidodov', 'Pamir Dushanbe'), ('1995', 'Zokir Berdikulov', 'Istaravshan'), ('1996', 'Mukhiddin Izzatulloev', 'Ravshan Kulob'), ('1997', 'Rustam Usmonov', 'Vakhsh Bokhtar'), ('1999', 'Oraz Nazarov', 'Varzob Dushanbe'), ('2000', 'Mansur Khakimov', 'FK Khujand'), ('2001', 'Pirmurad Burhanov', 'Regar-TadAZ'), ('2002', 'Dzhomikhon Mukhidinov', 'FK Khujand'), ('2003', 'Osim Boboev', 'Regar-TadAZ'), ('2004', 'Sukhrob Khamidov', 'Regar-TadAZ'), ('2005', 'Ahtam Hamrokulov', 'Vakhsh Bokhtar'), ('2005', 'Nazir Rizomov', 'Vakhsh Bokhtar'), ('2006', 'Fozil Sattorov', 'TojikTelecom Qurghonteppa'), ('2007', 'Sukhrob Hamidov', 'Hima Dushanbe'), ('2008', 'Numonjon Hakimov', 'Parvoz Bobojon Ghafurov'), ('2009', 'Numonjon Hakimov', 'Vakhsh Bokhtar'), ('2010', 'Yusuf Rabiev', 'Istiqlol'), ('2011', 'Yusuf Rabiev', 'Istiqlol'), ('2012', 'Dilshod Vasiev', 'Istiqlol'), ('2014', 'Dilshod Vasiev', 'Istiqlol')]
+
+## clubes 57 -> 57; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 4, só no novo 4
+    - {'temporada': '1998', 'jogos': '43', 'jogos_esperados': '132', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '131', 'gols_com_autor': '9', 'observacao': ''}
+    - {'temporada': '1999', 'jogos': '70', 'jogos_esperados': '132', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '252', 'gols_com_autor': '0', 'observacao': ''}
+    - {'temporada': '2004', 'jogos': '176', 'jogos_esperados': '180', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '632', 'gols_com_autor': '2', 'observacao': ''}
+    - {'temporada': '2006', 'jogos': '27', 'jogos_esperados': '132', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '95', 'gols_com_autor': '2', 'observacao': ''}
+    + {'temporada': '1998', 'jogos': '44', 'jogos_esperados': '132', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '131', 'gols_com_autor': '9', 'observacao': ''}
+    + {'temporada': '1999', 'jogos': '80', 'jogos_esperados': '132', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '252', 'gols_com_autor': '0', 'observacao': ''}
+    + {'temporada': '2004', 'jogos': '180', 'jogos_esperados': '180', 'tabelas_conferidas': '1', 'tabelas_divergentes': '1', 'gols': '632', 'gols_com_autor': '2', 'observacao': "tabela, Istaravshan: RSSSF {'jogos': 36, 'vitorias': 11, 'empates': 8, 'derrotas': 17, 'gols_pro': 52, 'gols_contra': 65}, jogos {'jogos': 36, 'vitorias': 11, 'empates': 8, 'derrotas': 17, 'gols_pro': 52, 'gols_contra': 62}; tabela, Khuja Karim Gozimalik: RSSSF {'jogos': 36, 'vitorias': 0, 'empates': 1, 'derrotas': 35, 'gols_pro': 15, 'gols_contra': 179}, jogos {'jogos': 36, 'vitorias': 0, 'empates': 1, 'derrotas': 35, 'gols_pro': 15, 'gols_contra': 176}"}
+    + {'temporada': '2006', 'jogos': '28', 'jogos_esperados': '132', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '95', 'gols_com_autor': '2', 'observacao': ''}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  4 achados
+   clube com 2 jogos no dia ('2008-12-03', 'Ravshan Kulob')
+   clube com 2 jogos no dia ('2011-05-26', 'CSKA Pamir Dushanbe')
+   clube com 2 jogos no dia ('2011-05-28', 'Shodmon Hisor')
+   clube com 2 jogos no dia ('2011-11-13', 'Shodmon Hisor')

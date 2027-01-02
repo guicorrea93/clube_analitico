@@ -1,0 +1,38 @@
+### bhr-1: 0faf1f256 -> c60745733
+  edicoes: 70 -> 70
+  partidas: 2875 -> 2875
+  classificacao_final: 354 -> 354
+  gols: 306 -> 306
+  artilheiros: 0 -> 4
+  clubes: 25 -> 25
+  cartoes: 0 -> 0
+  fases: 38 -> 38
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+  1999/00:
+    - ('8', 'Busaiteen', '16', '4', '6', '6', '23', '29', '18', '', '')
+    - ('7', 'Isa Town', '16', '4', '4', '8', '22', '32', '16', '', '')
+    + ('7', 'Busaiteen', '16', '4', '6', '6', '23', '29', '18', '', '')
+    + ('8', 'Isa Town', '16', '4', '4', '8', '22', '32', '16', '', '')
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+  + ('2006/07', 'Rico') Al-Muharraq 25 | Wikipédia en (artigo da temporada e lista "Top scorers" do artigo da liga) e Wikipédia ar (lista "الهدافين" do artigo da liga) batem nesta temporada e divergem em outras (2015/16, 2022/23, 2023/24): duas fontes (D-312, D-75); o clube: a ar dá o Al-Muharraq e a lista da en o Al-Riffa; fica o Al-Muharraq pelo artigo do jogador na en ("Rico (footballer)": Al-Muharraq de 2005 a 2010)
+  + ('2019/20', 'Kamil Al-Aswad') Al-Riffa 14 | Wikipédia en (artigo da temporada e lista "Top scorers" do artigo da liga) e Wikipédia ar (lista "الهدافين" do artigo da liga) batem nesta temporada e divergem em outras (2015/16, 2022/23, 2023/24): duas fontes (D-312, D-75); o clube: a en dá o Al-Riffa (artigo da temporada e da liga) e a ar o Manama; fica o Al-Riffa pelo artigo do jogador na en ("Kamil Al Aswad": Al-Riffa de 2013 a 2024)
+  + ('2020/21', 'Mahdi Abduljabbar') Manama Club 12 | Wikipédia en (artigo da temporada e lista "Top scorers" do artigo da liga) e Wikipédia ar (lista "الهدافين" do artigo da liga) batem nesta temporada e divergem em outras (2015/16, 2022/23, 2023/24): duas fontes (D-312, D-75)
+  + ('2021/22', 'Mahdi Abduljabbar') Manama Club 17 | Wikipédia en (artigo da temporada e lista "Top scorers" do artigo da liga) e Wikipédia ar (lista "الهدافين" do artigo da liga) batem nesta temporada e divergem em outras (2015/16, 2022/23, 2023/24): duas fontes (D-312, D-75)
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

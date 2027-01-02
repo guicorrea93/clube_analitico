@@ -641,3 +641,39 @@ RC5-639,BR34-N02,bra-se-1,baixa,coleta-brasil
 RC5-640,BR34-N03,bra-pi-1; bra-ro-1,baixa,coleta-brasil
 RC5-641,BR34-N04,bra-rj-1,baixa,coleta-brasil
 RC5-642,BR34-N05,bra-pe-1,baixa,coleta-brasil
+RC5-643,AS28-N01,vie-1,media,coleta-asia
+RC5-644,AS28-N02,irq-1; vie-1; idn-1,baixa,coleta-asia
+RC5-645,AS28-N03,idn-1,baixa,coleta-asia
+RC5-646,AS28-N04,idn-1,baixa,coleta-asia
+RC5-647,AS28-N05,sgp-1; vie-1; irq-1,baixa,coleta-asia
+RC5-648,AS28-N06,irq-1; idn-1,baixa,coleta-asia
+RC5-649,AS29-N01,kuw-1,media,coleta-asia
+RC5-650,AS29-N02,tkm-1,media,coleta-asia
+RC5-651,AS29-N03,tkm-1; kuw-1,media,coleta-asia
+RC5-652,AS29-N04,cam-1,media,coleta-asia
+RC5-653,AS29-N05,tkm-1,baixa,coleta-asia
+RC5-654,AS29-N06,cam-1; tkm-1,baixa,coleta-asia
+RC5-655,AS29-N07,bhr-1,baixa,coleta-asia
+RC5-656,AS30-N01,ksa-1,media,coleta-asia
+RC5-657,AS30-N02,irn-1,media,coleta-asia
+RC5-658,AS30-N03,uzb-1,media,coleta-asia
+RC5-659,AS30-N04,aus-1,baixa,coleta-asia
+RC5-660,AS30-N05,chn-1,baixa,coleta-asia
+RC5-661,AS30-N06,kor-1,baixa,coleta-asia
+RC5-662,AS30-N07,jpn-1,baixa,coleta-asia
+RC5-663,AS30-N08,uae-1,baixa,coleta-asia
+RC5-664,AS30-N09,uae-1,baixa,coleta-asia
+RC5-665,AS30-N10,kor-1,baixa,coleta-asia
+RC5-666,AS30-N11,irn-1,baixa,coleta-asia
+RC5-667,AS31-N01,hkg-1,baixa,coleta-asia
+RC5-668,AS31-N02,kgz-1,media,coleta-asia
+RC5-669,AS31-N03,lib-1,baixa,coleta-asia
+RC5-670,AS31-N04,ind-1,baixa,coleta-asia
+RC5-671,AS31-N05,kgz-1,baixa,coleta-asia
+RC5-672,AS31-N06,tjk-1,baixa,coleta-asia
+RC5-673,AS32-N01,sri-1,baixa,coleta-asia
+RC5-674,AS32-N02,pak-1,baixa,coleta-asia
+RC5-675,AS32-N03,yem-1,baixa,coleta-asia
+RC5-676,AS32-N04,pak-1,baixa,coleta-asia
+RC5-677,AS32-N05,bru-1,baixa,coleta-asia
+RC5-678,AS32-N06,tls-1,baixa,coleta-asia

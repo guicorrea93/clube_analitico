@@ -1,0 +1,15 @@
+### pak-1: b26ceb0e -> f5d07a75f
+  1957 terceiro: 'Karachi' -> 'Balochistan'
+  1957 ordem mudou em 8 linhas: [('3', 'Balochistan'), ('4', 'Karachi'), ('6', 'Pakistan Railways'), ('7', 'NWFP'), ('8', 'Sindh'), ('9', 'Bahawalpur Division'), ('11', 'East Pakistan B'), ('12', 'Pakistan Air Force')]
+  1960 ordem mudou em 5 linhas: [('9', 'Pakistan Air Force'), ('10', 'Pakistan Navy'), ('11', 'Punjab B'), ('12', 'Bahawalpur Division'), ('13', 'Hyderabad Division')]
+  1961/62 ordem mudou em 13 linhas: [('5', 'Pakistan Air Force'), ('6', 'Pakistan Army'), ('7', 'Lahore Division'), ('9', 'Pakistan Railways'), ('10', 'Hyderabad Division'), ('11', 'West Pakistan Universities'), ('13', 'Khulna Division'), ('14', 'Rawalpindi Division'), ('15', 'Rajshahi Division'), ('16', 'Chittagong Division'), ('17', 'Pakistan Navy'), ('18', 'Sargodha Division')]
+  1997-1 ordem mudou em 4 linhas: [('5', 'Pakistan Air Force'), ('6', 'Pakistan Railways'), ('7', 'Habib Bank'), ('8', 'Punjab B')]
+  1999 ordem mudou em 8 linhas: [('5', 'Pakistan Railways'), ('6', 'Karachi Port Trust'), ('7', 'National Bank of Pakistan'), ('11', 'Balochistan B'), ('12', 'NWFP'), ('13', 'WAPDA'), ('14', 'PTCL'), ('15', 'Habib Bank')]
+  2000 ordem mudou em 2 linhas: [('6', 'WAPDA'), ('7', 'Karachi Port Trust')]
+  2003 ordem mudou em 2 linhas: [('7', 'Sindh'), ('8', 'FATA')]
+  2004 rebaixados: -[] +['Panther Club']
+      + Panther Club: rebaixado em campo (o 11º; 6 rebaixados, RSSSF: "6 teams to be relegated"), mas ficou na liga de 2005 com a vaga do Allied Bank, que desistiu (RSSSF: "Panther Club escaped relegation thanks to the wit
+  2018/19 rebaixados: -[] +['Ashraf Sugar Mills', 'PIA']
+      + Ashraf Sugar Mills: desistiu depois de 10 jogos e teve todos os resultados anulados (fora da tabela e dos jogos); rebaixado (RSSSF: "withdrew; all results annulled; record at withdrawal 10 1 0 9 4-23 3 ... Relegated"); n
+      + PIA: desistiu antes do começo (RSSSF: "withdrew before start season ... Relegated"); os jogos dele não entram ("n/p"); não joga a liga de 2021/22; linha sem números
+  2018/19 ordem mudou em 2 linhas: [('15', 'Ashraf Sugar Mills'), ('16', 'PIA')]

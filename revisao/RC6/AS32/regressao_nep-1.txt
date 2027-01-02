@@ -1,0 +1,74 @@
+# nep-1: base 66b2d781 -> novo a16e057ba
+linhas edicoes: 45 -> 45
+linhas partidas: 1445 -> 1445
+linhas classificacao_final: 199 -> 199
+linhas gols: 1119 -> 1119
+linhas cartoes: 0 -> 0
+linhas artilheiros: 8 -> 9
+linhas clubes: 34 -> 34
+linhas fases: 19 -> 19
+linhas tabelas_publicadas: 215 -> 215
+linhas conferencia: 45 -> 45
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 45 -> 45; sumiram []; novas []
+  2000 observacao mudou
+  2003 observacao mudou
+  2004 observacao mudou
+  2010 observacao mudou
+
+## classificacao_final
+ 2000:
+  obs Bansbari Club: '' -> 'a RSSSF não marca a queda (nepal00); em 2003 o Bansbari está na 2ª divisão (nepal03: "7.Bansbari Club ... Relegated", da B para a C) e o Galaxian Club subiu da B em 2000 ("Promoted"); 2001 e 2002 não tiveram liga: fica sem a marca'
+
+## partidas 1445 -> 1445
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 1119 -> 1119; partidas com contagem diferente 0; linhas só na base 73, só no novo 73
+    trocas de nome (mesmo jogo e minuto): 72 em 38 pares
+      'Santosh Shaukhala' -> 'Santosh Saukhala' (9)
+      'Surandra Tamang' -> 'Surendra Tamang' (5)
+      'Ganesh Lawoti' -> 'Ganesh Lawati' (5)
+      'Jebesh Pandey' -> 'Jebish Pandey' (4)
+      'Hari Mahatto' -> 'Hari Mahato' (3)
+      'Ju Manu Rai' -> 'Jumanu Rai' (3)
+      'Shyan Mosavi' -> 'Shyam Mosavi' (3)
+      'Chettan Ghimire' -> 'Chetan Ghimire' (3)
+      'Jebesh Pandy' -> 'Jebish Pandey' (2)
+      'Rramesh Byanjankar' -> 'Ramesh Byanjankar' (2)
+      'Vishan Gauchan' -> 'Bishan Gauchan' (2)
+      'Prakash Kari' -> 'Prakash Karki' (2)
+      'Ram Kumar Bishwas' -> 'Ram Kumar Biswas' (2)
+      'Ramesh Budathoki' -> 'Ramesh Budhathoki' (2)
+      'Lee Ji Hoon' -> 'Lee Jihon' (2)
+      'JB.dhimal' -> 'JB.Dhimal' (1)
+      'Basantha Gauchan' -> 'Basanta Gauchan' (1)
+      'Basantha Thapa' -> 'Basanta Thapa' (1)
+      'Jebish Pandy' -> 'Jebish Pandey' (1)
+      'Ramesh Budhatoki' -> 'Ramesh Budhathoki' (1)
+      'Pradip Dongol' -> 'Pradip Dangol' (1)
+      'Dev Narayan Choudhary' -> 'Dev Narayan Chaudhary' (1)
+      'Suk Bahadur Gurung' -> 'Sukh Bahadur Gurung' (1)
+      'Parbat Pandy' -> 'Parbat Pandey' (1)
+      'Santosh Sahukala' -> 'Santosh Sahukhala' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 8 -> 9; sumiram []; novos [('2021/22', 'Messouke Oloumou', 'New Road Team')]
+
+## clubes 34 -> 34; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

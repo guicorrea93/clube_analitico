@@ -1,0 +1,29 @@
+### sgp-1: eb0ca76e4 -> 0a05ebaa2
+  edicoes: 51 -> 51
+  partidas: 4197 -> 4197
+  classificacao_final: 448 -> 448
+  gols: 10737 -> 10737
+  artilheiros: 18 -> 18
+  clubes: 45 -> 45
+  cartoes: 0 -> 0
+  fases: 49 -> 49
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

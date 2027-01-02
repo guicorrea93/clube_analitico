@@ -1,0 +1,88 @@
+# prk-1: base 33bc7e5a -> novo 7e5b683b6
+linhas edicoes: 41 -> 41
+linhas partidas: 419 -> 419
+linhas classificacao_final: 113 -> 121
+linhas gols: 18 -> 18
+linhas cartoes: 0 -> 0
+linhas artilheiros: 1 -> 1
+linhas clubes: 23 -> 26
+linhas fases: 15 -> 15
+linhas tabelas_publicadas: 86 -> 86
+linhas conferencia: 41 -> 41
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 41 -> 41; sumiram []; novas []
+  2009 observacao mudou
+
+## classificacao_final
+ 2009:
+  !! top3 [] -> ['Chadongcha', 'Wolmido']
+  ordem muda (0->2 clubes): 
+  clubes sumiram [] novos ['Chadongcha', 'Wolmido']
+  situacao Chadongcha: None -> 'rebaixado'
+  situacao Wolmido: None -> 'rebaixado'
+ 2013:
+  situacao Myohyangsan: '' -> 'rebaixado'
+  obs Myohyangsan: '' -> 'rebaixado pela Wikipédia (infobox do artigo da temporada, 2013 DPR Korea Football League: "relegated = Myohyangsan"), a mesma prova, de uma fonte só, do Kalmaegi de 2018/19 (PRK1-001); a RSSSF não marca rebaixados nas tabelas desta liga; o Myohyangsan não está entre os 12 da Wikipédia de 2014 e volta em 2015 (os 12 do artigo de 2015)'
+ 2014:
+  !! top3 ['Hwaebul', 'April 25', 'Amnokgang'] -> ['Ryongaksan', 'Hwaebul', 'April 25']
+  ordem muda (3->4 clubes): 1:Hwaebul->Ryongaksan; 2:April 25->Hwaebul; 3:Amnokgang->April 25
+  clubes sumiram [] novos ['Ryongaksan']
+  situacao Ryongaksan: None -> 'rebaixado'
+ 2015:
+  !! top3 ['April 25', 'Hwaebul'] -> ['Chobyong', 'April 25', 'Hwaebul']
+  ordem muda (2->3 clubes): 1:April 25->Chobyong; 2:Hwaebul->April 25
+  clubes sumiram [] novos ['Chobyong']
+  situacao Chobyong: None -> 'rebaixado'
+ 2021/22:
+  !! top3 ['April 25', 'Ryomyong', 'Kigwancha'] -> ['Jebi', 'April 25', 'Ryomyong']
+  ordem muda (3->4 clubes): 1:April 25->Jebi; 2:Ryomyong->April 25; 3:Kigwancha->Ryomyong
+  clubes sumiram [] novos ['Jebi']
+  situacao Jebi: None -> 'rebaixado'
+ 2022/23:
+  !! top3 ['April 25', 'Ryomyong', 'Amnokgang'] -> ['Ponghwasan', 'April 25', 'Ryomyong']
+  ordem muda (3->4 clubes): 1:April 25->Ponghwasan; 2:Ryomyong->April 25; 3:Amnokgang->Ryomyong
+  clubes sumiram [] novos ['Ponghwasan']
+  situacao Ponghwasan: None -> 'rebaixado'
+ 2023/24:
+  !! top3 ['Ryomyong', 'April 25', 'Sobaeksu'] -> ['Kyonggongopsong', 'Ryomyong', 'April 25']
+  ordem muda (4->5 clubes): 1:Ryomyong->Kyonggongopsong; 2:April 25->Ryomyong; 3:Sobaeksu->April 25; 4:Amnokgang->Sobaeksu
+  clubes sumiram [] novos ['Kyonggongopsong']
+  situacao Kyonggongopsong: None -> 'rebaixado'
+ 2024/25:
+  !! top3 ['April 25', 'Sobaeksu', 'Ryomyong'] -> ['Paekkumsan', 'April 25', 'Sobaeksu']
+  ordem muda (3->4 clubes): 1:April 25->Paekkumsan; 2:Sobaeksu->April 25; 3:Ryomyong->Sobaeksu
+  clubes sumiram [] novos ['Paekkumsan']
+  situacao Paekkumsan: None -> 'rebaixado'
+
+## partidas 419 -> 419
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 18 -> 18; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 1 -> 1; sumiram []; novos []
+
+## clubes 23 -> 26; sumiram []; novos ['Chobyong', 'Paekkumsan', 'Ryongaksan']
+    Chadongcha: mudou ['nomes_fonte']
+    Jebi: mudou ['nomes_fonte']
+    Kyonggongopsong: mudou ['nomes_fonte']
+    Ponghwasan: mudou ['nomes_fonte']
+    Wolmido: mudou ['nomes_fonte']
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

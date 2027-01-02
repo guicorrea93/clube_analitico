@@ -1,0 +1,132 @@
+== irq-1 6732e4038: (1) grupos no mesmo clube e temporada: 6
+   2001/02 | Al-Quwa Al-Jawiya | {'Hawar Mulla Mohamad': 2, 'Hawar Mulla-Mohamad': 3}
+   2002/03 | Al-Quwa Al-Jawiya | {'Hawar Mulla-Mohammed': 1, 'Hawar Mulla Mohammed': 3}
+   2004/05 | Al-Zawraa | {'Ali Jawad': 4, 'Ali jawad': 1}
+   2005/06 | Al-Quwa Al-Jawiya | {'Safwan Abdul-Ghani': 1, 'Safwan Abdul Ghani': 1}
+   2005/06 | Al-Zawraa | {'Alaa Abdul-Zahra': 1, 'Alaa Abdul Zahra': 1}
+   2009/10 | Al-Talaba | {'Mohammed Abid Jadih': 3, 'Mohammed Abid-Jadih': 1}
+   (2) grafias diferentes do mesmo nome em temporadas seguidas no mesmo clube: 9
+   ('Al-Kahrabaa', '2004/05', ['Abdul Salam Aboud'], '2005/06', ['Abdul-Salam Aboud'])
+   ('Al-Minaa', '2006/07', ['Naïf Falah'], '2007/08', ['Naif Falah'])
+   ('Al-Quwa Al-Jawiya', '2001/02', ['Hawar Mulla-Mohammed'], '2002/03', ['Hawar Mulla Mohammed', 'Hawar Mulla-Mohammed'])
+   ('Al-Quwa Al-Jawiya', '2002/03', ['Hawar Mulla Mohammed', 'Hawar Mulla-Mohammed'], '2003/04', ['Hawar Mulla Mohammed'])
+   ('Al-Quwa Al-Jawiya', '2003/04', ['Hawar Mulla Mohammed'], '2004/05', ['Hawar Mulla-Mohammed'])
+   ('Al-Shorta', '2002/03', ['Faris Abdul-Sattar'], '2003/04', ['Faris Abdul Sattar'])
+   ('Al-Zawraa', '2003/04', ['Ali Jawad'], '2004/05', ['Ali Jawad', 'Ali jawad'])
+   ('Al-Zawraa', '2004/05', ['Alaa Abdul Zahra'], '2005/06', ['Alaa Abdul Zahra', 'Alaa Abdul-Zahra'])
+   ('Erbil', '2005/06', ['Rafid Badir Aldeen'], '2006/07', ['Rafid Badir al-Deen'])
+== jor-1 330ac2616: (1) grupos no mesmo clube e temporada: 0
+   (2) grafias diferentes do mesmo nome em temporadas seguidas no mesmo clube: 0
+== vie-1 3d4b91ac4: (1) grupos no mesmo clube e temporada: 26
+   1997 | Công An Hà Nội (1956) | {'Tuấn Thành': 1, 'Tuán Thành': 1}
+   1998 | Bình Dương | {'Đại Ninh': 1, 'Ðại Ninh': 1}
+   1998 | Khánh Hòa (1976) | {'Đặng Đạo': 1, 'Ðặng Ðạo': 1}
+   1998 | Lâm Đồng | {'Ðức Thắng': 1, 'Đức Thắng': 1}
+   1998 | Sông Lam Nghệ An | {'Sỹ Thuỷ': 1, 'Sỹ Thủy': 4}
+   2004 | Bình Dương | {'Huynh Ðiep': 3, 'Huỳnh Ðiep': 1}
+   2004 | Công An TP Hồ Chí Minh (1979) | {'Liêm Thanh': 1, 'Liem Thanh': 1}
+   2004 | Hoàng Anh Gia Lai | {'Minh Hai': 12, 'Minh Hài': 1}
+   2004 | Long An | {'Anh Tuan': 1, 'Anh Tuấn': 1}
+   2004 | Long An | {'Tài Em': 5, 'Tai Em': 1}
+   2004 | Nam Định | {'Trung Kien': 3, 'Trung Kiên': 2}
+   2004 | Đà Nẵng | {'Huỳnh Ðuc': 3, 'Huynh Ðuc': 3}
+   2004 | Đồng Tháp | {'Van Ngân': 3, 'Van Ngan': 1}
+   2005 | Bình Định | {'Van Tâm': 1, 'Van Tam': 1}
+   2005 | Hải Phòng | {'Truòng Giang': 1, 'Truong Giang': 1}
+   2005 | Sông Lam Nghệ An | {'Quoc Vuong': 3, 'Quôc Vuong': 1}
+   2005 | Thành phố Hồ Chí Minh | {'Ho Van Loi': 1, 'Hô Van Loi': 1}
+   2006 | Bình Định | {'Viet Hoàng': 2, 'Viêt Hoàng': 1}
+   2006 | Hòa Phát Hà Nội | {'Hong Viet': 2, 'Hong Viêt': 1}
+   2006 | Khánh Hòa (1976) | {'Tân Tài': 1, 'Tan Tài': 1}
+   2006 | Khánh Hòa (1976) | {'Thiên Hao': 1, 'Thien Hao': 2}
+   2006 | Nam Định | {'Tran Trong Loc': 1, 'Tràn Trong Lôc': 1}
+   2006 | Nam Định | {'Tran Ðúc Duong': 1, 'Tran Ðuc Duong': 1}
+   2006 | Đà Nẵng | {'Lê Huynh Ðuc': 2, 'Lê Huynh Ðúc': 1}
+   2007 | Bình Định | {'Kim Binh': 2, 'Kim Bình': 1}
+   2007 | Thành phố Hồ Chí Minh | {'Ngu Chí Thang': 1, 'Ngu Chi Thang': 1}
+   (2) grafias diferentes do mesmo nome em temporadas seguidas no mesmo clube: 45
+   ('Bình Dương', '2005', ['Nguyên Van Linh'], '2006', ['Nguyen Van Linh'])
+   ('Bình Dương', '2005', ['Truòng Giang'], '2006', ['Truong Giang'])
+   ('Bình Định', '2003', ['Văn Tâm'], '2004', ['Van Tâm'])
+   ('Bình Định', '2004', ['Van Tâm'], '2005', ['Van Tam', 'Van Tâm'])
+   ('Bình Định', '2006', ['Minh Mính'], '2007', ['Minh Minh'])
+   ('Công An Hà Nội (1956)', '1997', ['Tuán Thành', 'Tuấn Thành'], '1998', ['Tuấn Thành'])
+   ('Công An Hà Nội (1956)', '1998', ['Xuân Thanh'], '1999/00', ['Xuân Thành'])
+   ('Công An Hà Nội (1956)', '1999/00', ['Xuân Thành'], '2000/01', ['Xuân Thanh'])
+   ('Công An TP Hồ Chí Minh (1979)', '2003', ['Hoàng Hùng'], '2004', ['Hoang Hung'])
+   ('Công An TP Hồ Chí Minh (1979)', '2003', ['Ngọc Thọ'], '2004', ['Ngoc Tho'])
+   ('Hoàng Anh Gia Lai', '2003', ['Minh Hải'], '2004', ['Minh Hai', 'Minh Hài'])
+   ('Hoàng Anh Gia Lai', '2003', ['Văn Đàn'], '2004', ['Van Ðàn'])
+   ('Hoàng Anh Gia Lai', '2004', ['Hai Lâm'], '2005', ['Hái Lâm'])
+   ('Hoàng Anh Gia Lai', '2004', ['Minh Hai', 'Minh Hài'], '2005', ['Minh Hai'])
+   ('Hòa Phát Hà Nội', '2005', ['Hông Viêt'], '2006', ['Hong Viet', 'Hong Viêt'])
+   ('Hòa Phát Hà Nội', '2006', ['Hong Viet', 'Hong Viêt'], '2007', ['Hong Viet'])
+   ('Khánh Hòa (1976)', '1998', ['Ðặng Ðạo', 'Đặng Đạo'], '1999/00', ['Đặng Đạo'])
+   ('Khánh Hòa (1976)', '2006', ['Tan Tài', 'Tân Tài'], '2007', ['Tan Tai'])
+   ('Khánh Hòa (1976)', '2006', ['Thien Hao', 'Thiên Hao'], '2007', ['Thien Hao'])
+   ('Long An', '2003', ['Anh Tuấn'], '2004', ['Anh Tuan', 'Anh Tuấn'])
+   ('Long An', '2003', ['Bảo Tâm'], '2004', ['Bao Tâm'])
+   ('Long An', '2003', ['Thanh Xuân'], '2004', ['Thanh Xuan'])
+   ('Long An', '2003', ['Tài Em'], '2004', ['Tai Em', 'Tài Em'])
+   ('Long An', '2004', ['Tai Em', 'Tài Em'], '2005', ['Tài Em'])
+   ('Long An', '2006', ['Tài Em'], '2007', ['Tai Em'])
+   ('Nam Định', '2003', ['Trọng Lộc'], '2004', ['Trong Loc'])
+   ('Nam Định', '2004', ['Trung Kien', 'Trung Kiên'], '2005', ['Trung Kiên'])
+   ('Nam Định', '2006', ['Tran Trong Loc', 'Tràn Trong Lôc'], '2007', ['Tran Trong Loc'])
+   ('Sông Lam Nghệ An', '1998', ['Sỹ Thuỷ', 'Sỹ Thủy'], '1999/00', ['Sỹ Thủy'])
+   ('Sông Lam Nghệ An', '2003', ['Thanh Thưởng'], '2004', ['Thanh Thuong'])
+== sgp-1 0a05ebaa2: (1) grupos no mesmo clube e temporada: 0
+   (2) grafias diferentes do mesmo nome em temporadas seguidas no mesmo clube: 0
+== idn-1 e8874797f: (1) grupos no mesmo clube e temporada: 46
+   1990/92 | Aceh Putra | {'A Gamal': 5, 'A. Gamal': 1}
+   1990/92 | Mitra Kukar | {'Hanafing': 7, 'hanafing': 2}
+   2001 | PSBL Bandar Lampung | {'Filipe A. Cortez': 3, 'Filipe A Cortez': 1}
+   2001 | PSBL Bandar Lampung | {'Oum Luc Junior': 1, 'Oumluc Junior': 1}
+   2001 | PSM Makassar | {'Carlos de Mello': 2, 'Carlos De Mello': 1}
+   2001 | Persijap Jepara | {'Anjar J.W': 1, 'Anjar JW': 4}
+   2001 | Persijap Jepara | {'M. Yusuf': 2, 'M Yusuf': 3}
+   2001 | Persikota Tangerang | {'Komang mariawan': 1, 'Komang Mariawan': 2}
+   2002 | PSBL Bandar Lampung | {'A. Noval': 1, 'A Noval': 1}
+   2002 | PSIS Semarang | {'Arilson De Oliveira': 1, 'Arilson de Oliveira': 1}
+   2002 | Persipura Jayapura | {'Eduard Ivak Dalam': 1, 'Eduard Ivakdalam': 13}
+   2003 | Deltras | {"Nur'kholik": 1, 'Nur Kholik': 2}
+   2003 | PSPS Pekanbaru | {'Kurniawan DY': 2, 'Kurniawan D.Y': 2}
+   2003 | PSS Sleman | {'Deca Dos Santos': 2, 'Deca dos Santos': 1}
+   2003 | Persipura Jayapura | {'Eduard Ivakdalam': 10, 'Eduard Ivak Dalam': 1}
+   2004 | Pelita Jaya | {'Salim Alidrus': 1, 'Salim Al Idrus': 1}
+   2004 | Persebaya Surabaya | {'Cristian Carrasco': 6, 'Cristián Carrasco': 1}
+   2004 | Persebaya Surabaya | {'Kurniawan DY': 1, 'Kurniawan D.Y': 4}
+   2004 | Persipura Jayapura | {'David da Rocha': 3, 'David Da Rocha': 2}
+   2005 | Gresik United | {'Adrián Colombo': 3, 'Adrian Colombo': 5}
+   2005 | Gresik United | {'Jose Carlos Da Silva': 1, 'Jose Carlos da Silva': 1}
+   2005 | PSIS Semarang | {'Emmanuel de Porras': 1, 'Emmanuel De Porras': 1}
+   2005 | PSIS Semarang | {'EP Benson': 1, 'E.P. Benson': 1}
+   2005 | PSIS Semarang | {'M.Ridwan': 2, 'M. Ridwan': 1}
+   2005 | PSMS Medan | {'Christian Carrasco': 1, 'Christián Carrasco': 2}
+   2005 | PSMS Medan | {'Cristian Carrasco': 4, 'Cristián Carrasco': 7}
+   2005 | PSPS Pekanbaru | {'Gustavo Hernán Ortiz': 1, 'Gustavo Hernan Ortiz': 2}
+   2005 | PSS Sleman | {'M.Iksan': 1, 'M. Iksan': 1}
+   2005 | Persekabpas Pasuruan | {'Rubén Cecco': 1, 'Ruben Cecco': 4}
+   2005 | Persema Malang | {'M.Kamri': 1, 'M. Kamri': 1}
+   (2) grafias diferentes do mesmo nome em temporadas seguidas no mesmo clube: 21
+   ('Deltras', '2002', ['Jefri Dwi Hadi'], '2003', ['Jefri Dwihadi'])
+   ('Deltras', '2002', ['Nur Kholiq'], '2003', ['Nurkholiq'])
+   ('Deltras', '2003', ['Jefri Dwihadi'], '2004', ['Jefri Dwi Hadi'])
+   ('Gresik United', '2002', ['M. Jainal Ichwan'], '2003', ['M Jainal Ichwan'])
+   ('PSBL Bandar Lampung', '2001', ['A Noval'], '2002', ['A Noval', 'A. Noval'])
+   ('PSIS Semarang', '2005', ['M. Ridwan', 'M.Ridwan'], '2006', ['M. Ridwan'])
+   ('PSPS Pekanbaru', '2003', ['Agusrianto'], '2004', ['Agus Rianto'])
+   ('PSPS Pekanbaru', '2004', ['M.Iqbal'], '2005', ['M. Iqbal'])
+   ('PSS Sleman', '2003', ['Anderson Da Silva'], '2004', ['Anderson da Silva'])
+   ('PSS Sleman', '2003', ['M. Eksan'], '2004', ['M.Eksan'])
+   ('PSS Sleman', '2005', ['M. Ansori'], '2006', ['M Ansori'])
+   ('Pelita Jaya', '2003', ['Salim Al Idrus'], '2004', ['Salim Al Idrus', 'Salim Alidrus'])
+   ('Persela Lamongan', '2004', ['Kleber dos Santos'], '2005', ['Kleber Dos Santos'])
+   ('Persema Malang', '2005', ['M. Kamri', 'M.Kamri'], '2006', ['M. Kamri'])
+   ('Persib Bandung', '2008/09', ['Hilton Mauro Moreira'], '2009/10', ['Hilton Mauro Moreira', 'Hilton \x93Mauro Moreira'])
+   ('Persijap Jepara', '2008/09', ['Evaldo Silva de Assis'], '2009/10', ['Evaldo Silva De Assis', 'Evaldo Silva de Assis'])
+   ('Persipura Jayapura', '2001', ['Eduard Ivakdalam'], '2002', ['Eduard Ivak Dalam', 'Eduard Ivakdalam'])
+   ('Persipura Jayapura', '2003', ['Eduard Ivak Dalam', 'Eduard Ivakdalam'], '2004', ['Eduard Ivakdalam'])
+   ('Persipura Jayapura', '2004', ['David Da Rocha', 'David da Rocha'], '2005', ['David da Rocha'])
+   ('Persipura Jayapura', '2008/09', ['Alberto Goncalves da Costa'], '2009/10', ['Alberto Goncalves Da Costa', 'Alberto Goncalves da Costa'])
+   ('Sriwijaya', '2008/09', ['Anoure Richard Obiora', 'Anouré Richard Obiora'], '2009/10', ['Anoure Richard Obiora'])

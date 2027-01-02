@@ -1,0 +1,93 @@
+### vie-1: e705f364c -> 3d4b91ac4
+  edicoes: 43 -> 43
+  partidas: 5303 -> 5303
+  classificacao_final: 631 -> 631
+  gols: 6092 -> 6092
+  artilheiros: 16 -> 16
+  clubes: 60 -> 60
+  cartoes: 0 -> 0
+  fases: 82 -> 82
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+  1986:
+    - ('5', 'Nam Định', '17', '6', '4', '7', '29', '27', '15', '-1', '')
+    - ('4', 'Sở Công nghiệp TP Hồ Chí Minh', '17', '6', '5', '6', '21', '23', '15', '-2', '')
+    - ('6', 'Công An TP Hồ Chí Minh (1979)', '15', '6', '4', '5', '24', '22', '15', '-1', '')
+    + ('6', 'Nam Định', '17', '6', '4', '7', '29', '27', '15', '-1', '')
+    + ('4', 'Công An TP Hồ Chí Minh (1979)', '15', '6', '4', '5', '24', '22', '15', '-1', '')
+    + ('5', 'Sở Công nghiệp TP Hồ Chí Minh', '17', '6', '5', '6', '21', '23', '15', '-2', '')
+  1987:
+    - ('11', 'Hải Phòng', '19', '6', '7', '6', '18', '23', '16', '-3', '')
+    - ('12', 'Công An TP Hồ Chí Minh (1979)', '19', '6', '4', '9', '17', '17', '16', '', '')
+    - ('6', 'Thành phố Hồ Chí Minh', '19', '11', '6', '2', '33', '16', '26', '-2', '')
+    - ('9', 'Bình Định', '19', '7', '7', '5', '25', '20', '18', '-3', '')
+    - ('7', 'Hải Quan', '19', '13', '2', '4', '38', '20', '28', '', '')
+    - ('10', 'Công An Hà Nội (1956)', '19', '8', '6', '5', '31', '23', '20', '-2', '')
+    + ('11', 'Công An TP Hồ Chí Minh (1979)', '19', '6', '4', '9', '17', '17', '16', '', '')
+    + ('9', 'Công An Hà Nội (1956)', '19', '8', '6', '5', '31', '23', '20', '-2', '')
+    + ('6', 'Hải Quan', '19', '13', '2', '4', '38', '20', '28', '', '')
+    + ('12', 'Hải Phòng', '19', '6', '7', '6', '18', '23', '16', '-3', '')
+    + ('10', 'Bình Định', '19', '7', '7', '5', '25', '20', '18', '-3', '')
+    + ('7', 'Thành phố Hồ Chí Minh', '19', '11', '6', '2', '33', '16', '26', '-2', '')
+  1989:
+    - ('10', 'Hải Phòng', '14', '5', '5', '4', '19', '17', '15', '', '')
+    - ('15', 'Bình Định', '14', '5', '5', '4', '17', '18', '15', '', '')
+    - ('11', 'Công An Thanh Hóa', '16', '7', '3', '6', '20', '21', '17', '', '')
+    - ('19', 'Khánh Hòa (1976)', '15', '4', '5', '6', '16', '16', '13', '', '')
+    - ('14', 'Công Nhân Xây Dựng Hà Nội', '16', '8', '3', '5', '21', '22', '19', '', '')
+    - ('12', 'Hải Quan', '16', '7', '6', '3', '18', '13', '20', '', '')
+    - ('18', 'Công An TP Hồ Chí Minh (1979)', '15', '4', '4', '7', '17', '18', '12', '', '')
+    - ('9', 'Tiền Giang', '15', '5', '8', '2', '15', '15', '18', '', '')
+    - ('13', 'Hà Nội (1956)', '16', '6', '6', '4', '18', '15', '18', '', '')
+    + ('15', 'Công An Thanh Hóa', '16', '7', '3', '6', '20', '21', '17', '', '')
+    + ('12', 'Hà Nội (1956)', '16', '6', '6', '4', '18', '15', '18', '', '')
+    + ('9', 'Hải Quan', '16', '7', '6', '3', '18', '13', '20', '', '')
+    + ('11', 'Công Nhân Xây Dựng Hà Nội', '16', '8', '3', '5', '21', '22', '19', '', '')
+    + ('18', 'Khánh Hòa (1976)', '15', '4', '5', '6', '16', '16', '13', '', '')
+    + ('10', 'Tiền Giang', '15', '5', '8', '2', '15', '15', '18', '', '')
+    + ('19', 'Công An TP Hồ Chí Minh (1979)', '15', '4', '4', '7', '17', '18', '12', '', '')
+    + ('13', 'Hải Phòng', '14', '5', '5', '4', '19', '17', '15', '', '')
+    + ('14', 'Bình Định', '14', '5', '5', '4', '17', '18', '15', '', '')
+  1991:
+    - ('5', 'Công An TP Hồ Chí Minh (1979)', '10', '4', '3', '3', '14', '11', '11', '', '')
+    - ('6', 'An Giang', '10', '4', '5', '1', '5', '2', '11', '-2', '')
+    + ('5', 'An Giang', '10', '4', '5', '1', '5', '2', '11', '-2', '')
+    + ('6', 'Công An TP Hồ Chí Minh (1979)', '10', '4', '3', '3', '14', '11', '11', '', '')
+  2003: só observação mudou
+  2009: só observação mudou
+  2011: só observação mudou
+  2012:
+    - ('14', 'Hải Phòng', '26', '3', '5', '18', '27', '59', '14', '', '')
+    + ('14', 'Hải Phòng', '26', '3', '5', '18', '27', '59', '14', '', 'rebaixado')
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+   gols_mandante: 1   ex: 1986-0002: '0' -> ''
+   gols_visitante: 1   ex: 1986-0002: '0' -> ''
+   resultado_especial: 1   ex: 1986-0002: '' -> 'emp'
+   observacao: 1   ex: 1986-0002: 'empate decidido nos pênaltis (4-1); com prorrogação; Thành p' -> 'empate sem placar conhecido (RSSSF: "Saigon Port drw Ha Nam '
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 1
+    1986-0002 Thành phố Hồ Chí Minh 0 x 0 Nam Định ->  x 
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+
+## clubes: sumidos [] novos []
+  ~ Hà Nội (1956) nomes_fonte ogol:Ha Noi ACB:2011|ogol:Hanoi FC:2012|rsssf:T.cuc Duong sat:1980-1985|rsssf:Tong cuc Duong sat:1984|rsssf:LG-ACB Ha No -> ogol:Ha Noi ACB:2011|ogol:Hanoi FC:2012|rsssf:T.cuc Duong sat:1980-1985|rsssf:Tong cuc Duong sat:1984|rsssf:LG-ACB Ha No
+  ~ Hải Phòng nomes_fonte ogol:Hai Phong:2009-2025|rsssf:Cong An (Hai Phong):1999-2001|rsssf:Thép Viet-Úc Hai Phòng:2004-2005|rsssf:Mitsu Haier Ha -> ogol:Hai Phong:2009-2025|rsssf:Cong An (Hai Phong):1999-2001|rsssf:Thép Viet-Úc Hai Phòng:2004-2005|rsssf:Mitsu Haier Ha
+  ~ Khánh Hòa (1976) nomes_fonte ogol:Khánh Hoà:2009-2012|rsssf:Phu Khanh:1980-1985|rsssf:Khanh Hoa (Khanh Hoa):1999-2000|rsssf:Khatoco Khánh Hòa (Nha Tr -> ogol:Khánh Hoà:2009-2012|rsssf:Phu Khanh:1980-1985|rsssf:Khanh Hoa (Khanh Hoa):1999-2000|rsssf:Khatoco Khánh Hòa (Nha Tr
+  ~ Kiên Giang nomes_fonte ogol:Kiên Giang:2012-2013|rsssf:K.Kiên Giang:2011|rsssf:Kienlongbank Kiên Giang:2013 -> ogol:Kiên Giang:2012-2013|rsssf:K.Kiên Giang:2012|rsssf:Kienlongbank Kiên Giang:2013
+  ~ Navibank Sài Gòn nomes_fonte ogol:Quan Khu 4:2010-2011|ogol:Navibank Saigon:2012|rsssf:Navibank Sài Gòn (Tp. Hồ Chí Minh):2010-2011 -> ogol:Quan Khu 4:2010-2011|ogol:Navibank Saigon:2012|rsssf:Navibank Sài Gòn (Tp. Hồ Chí Minh):2010-2012
+  ~ Thanh Hóa nomes_fonte ogol:Thanh Hóa:2009-2025|rsssf:Halida Thanh Hoa (Thanh Hoa):2007-2008|rsssf:XMCT.Thanh Hoa (Thanh Hoa):2009|rsssf:Lam Sơ -> ogol:Thanh Hóa:2009-2025|rsssf:Halida Thanh Hoa (Thanh Hoa):2007-2008|rsssf:XMCT.Thanh Hoa (Thanh Hoa):2009|rsssf:Lam Sơ
+  ~ Vissai Ninh Bình nomes_fonte ogol:Ninh Binh:2010-2013|rsssf:Vissai Ninh Bình (Ninh Bình):2010-2011|rsssf:XM The Vissai Ninh Bình (Ninh Bình):2013 -> ogol:Ninh Binh:2010-2013|rsssf:Vissai Ninh Bình (Ninh Bình):2010-2012|rsssf:XM The Vissai Ninh Bình (Ninh Bình):2013
+  ~ Xuân Thành Sài Gòn nomes_fonte ogol:Saigon FC:2012|rsssf:Sài Gòn.XT:2011 -> ogol:Saigon FC:2012|rsssf:Sài Gòn.XT:2012
+  ~ Đồng Tháp nomes_fonte ogol:Dong Thap:2009-2016|rsssf:Dong Thap:1980|rsssf:Dong Thap (Cao Lanh):1999-2007|rsssf:Delta-Ðong Tháp FC (Cao Lanh):2 -> ogol:Dong Thap:2009-2016|rsssf:Dong Thap:1980|rsssf:Dong Thap (Cao Lanh):1999-2007|rsssf:Delta-Ðong Tháp FC (Cao Lanh):2
+
+## cartões 0 -> 0

@@ -1,0 +1,122 @@
+# mac-1: base 57000bc0 -> novo 72ce36bd9
+linhas edicoes: 42 -> 42
+linhas partidas: 1847 -> 1847
+linhas classificacao_final: 251 -> 255
+linhas gols: 692 -> 692
+linhas cartoes: 0 -> 0
+linhas artilheiros: 2 -> 2
+linhas clubes: 44 -> 44
+linhas fases: 29 -> 29
+linhas tabelas_publicadas: 272 -> 272
+linhas conferencia: 42 -> 42
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 42 -> 42; sumiram []; novas []
+  2007/08 observacao mudou
+  2009 observacao mudou
+  2014 observacao mudou
+  2018 observacao mudou
+  2024 observacao mudou
+
+## classificacao_final
+ 2002/03:
+  !! top3 ['Monte Carlo', 'Polícia de Segurança Pública'] -> ['Hoi Fan', 'Kuan Tai', 'Monte Carlo']
+  ordem muda (2->4 clubes): 1:Monte Carlo->Hoi Fan; 2:Polícia de Segurança Pública->Kuan Tai
+  clubes sumiram [] novos ['Hoi Fan', 'Kuan Tai']
+  situacao Hoi Fan: None -> 'rebaixado'
+  situacao Kuan Tai: None -> 'rebaixado'
+ 2003/04:
+  !! top3 [] -> ['Monte Carlo', 'Polícia de Segurança Pública']
+  ordem muda (0->2 clubes): 
+  clubes sumiram [] novos ['Monte Carlo', 'Polícia de Segurança Pública']
+  situacao Monte Carlo: None -> 'campeao'
+  situacao Polícia de Segurança Pública: None -> ''
+ 2005:
+  obs Kuan Tai: 'a RSSSF (macao05) o dá como "Relegated", mas "Kuan Tai later spared relegation due to extension top level to 10 clubs" (jogou a liga de 2006)' -> 'a RSSSF (macao05) o dá como "Relegated", mas "Kuan Tai later spared relegation due to extension top level to 10 clubs" (jogou a liga de 2006): salvo pela ampliação da liga, fica sem a marca (D-319)'
+ 2007/08:
+  situacao MFA Development: '' -> 'rebaixado'
+  obs MFA Development: 'a RSSSF (macao08) dá o Macao U-21 como "Relegated", mas "Macao U-21 eventually were not relegated as Monte Carlo and Vá Luen were excluded from the league 2009" (jogou a liga de 2009, como Macao U-23)' -> 'rebaixado ("7.Macao U-21 ... Relegated", macao08); ficou na liga de 2009 (como Macao U-23): "Macao U-21 eventually were not relegated as Monte Carlo and Vá Luen were excluded from the league 2009" (D-319: caiu no campo e ficou pela desistência ou exclusão de outro)'
+ 2013:
+  situacao Kei Lun: '' -> 'rebaixado'
+  situacao MFA Development: '' -> 'rebaixado'
+  obs Kei Lun: '' -> '9º, na zona de queda da tabela da RSSSF (abaixo da linha); ficou porque "as Kuan Tai, Lam Ieng and Lam Pak were all excluded or withdrew before the 2014 season, no clubs were relegated" (macao2013) (D-319: caiu no campo e ficou pela desistência ou exclusão de outro)'
+  obs MFA Development: '' -> '10º, na zona de queda da tabela da RSSSF (abaixo da linha); ficou porque "as Kuan Tai, Lam Ieng and Lam Pak were all excluded or withdrew before the 2014 season, no clubs were relegated" (macao2013) (D-319: caiu no campo e ficou pela desistência ou exclusão de outro)'
+ 2017:
+  situacao Lai Chi: '' -> 'rebaixado'
+  obs Lai Chi: '' -> '9º, na zona de queda da tabela da RSSSF (abaixo da linha); ficou porque "Kei Lun withdrew or were excluded for the 2018 season; because of this, Lai Chi remained at the top level" (macao2017) (D-319: caiu no campo e ficou pela desistência ou exclusão de outro)'
+ 2024:
+  situacao Sporting de Macau: '' -> 'rebaixado'
+  números Sporting de Macau: pontos:9->12, ajuste_pontos:-3->
+  obs Sporting de Macau: '-3 ponto(s): a RSSSF dá 9 pontos para 3-3-11 (12), sem nota; os jogos dão 12 (2 na fase regular e 10 no grupo do rebaixamento) e a tabela da Wikipédia não tem ajuste; fica o número da RSSSF, a confirmar (pode ser erro de digitação; a ordem não muda); grupo do rebaixamento' -> '12 pontos (3-3-11) pela tabela do grupo do rebaixamento da Wikipédia zh ("2024年澳門甲組足球聯賽", fonte: o PDF da federação, macaufa.com/uploads/ueditor/file/20240805/1722841139483099.pdf: 3-3-11, 23-54, sem ajuste) e pela Wikipédia en; os jogos dão 12; a RSSSF dá 9 pontos, sem nota (a ordem não muda); grupo do rebaixamento; 9º, na zona de queda do grupo do rebaixamento (abaixo da linha; a Wikipédia zh o dá como rebaixado); ficou: "Sporting reprieved from relegation after Monte Carlo withdrew for the 2025 season" (macao2024) (D-319: caiu no campo e ficou pela desistência ou exclusão de outro)'
+
+## partidas 1847 -> 1847
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo resultado_especial: 27 jogos mudaram
+      200102-0009 Ip U x Serviços de Alfândega: '' -> 'vit_v'
+      200102-0010 Barra x Monte Carlo: '' -> 'vit_v'
+      200102-0013 Monte Carlo x Polícia de Segurança Pública: '' -> 'vit_m'
+      200102-0014 Serviços de Alfândega x Barra: '' -> 'vit_m'
+      200102-0016 Barra x Heng Tai: '' -> 'vit_v'
+      200102-0017 Serviços de Alfândega x Polícia de Segurança Pública: '' -> 'vit_m'
+      200102-0021 Heng Tai x Polícia de Segurança Pública: '' -> 'vit_v'
+      200102-0022 Ip U x Barra: '' -> 'emp'
+      200102-0025 Polícia de Segurança Pública x Ip U: '' -> 'vit_m'
+      200102-0026 Heng Tai x Autoridade Monetária: '' -> 'emp'
+      200102-0027 Monte Carlo x Heng Tai: '' -> 'vit_m'
+      200102-0029 Barra x Polícia de Segurança Pública: '' -> 'vit_v'
+  campo observacao: 8 jogos mudaram
+      2006-0079: 'vitória do Vá Luen por W.O. (a RSSSF: "Kin Chong lt Vá Luen" na 16ª rodada e "[*16] w/o goals rd 16" na tabela, que conta a vitória do Vá Luen sem os gols); fica sem placar' -> 'vitória do Vá Luen sem placar conhecido: a RSSSF dá só o vencedor ("Kin Chong lt Vá Luen" na 16ª rodada e "[*16] w/o goals rd 16" na tabela: a vitória do Vá Luen contada sem os gols)'
+      2006-0084: 'vitória do Vá Luen por W.O. (a RSSSF: "Macao U-18 lt Vá Luen" na 17ª rodada e "[*17] w/o goals rd 17" na tabela, que conta a vitória do Vá Luen sem os gols); fica sem placar' -> 'vitória do Vá Luen sem placar conhecido: a RSSSF dá só o vencedor ("Macao U-18 lt Vá Luen" na 17ª rodada e "[*17] w/o goals rd 17" na tabela: a vitória do Vá Luen contada sem os gols)'
+      2006-0085: 'vitória do Heng Tai por W.O. (a RSSSF: "Heng Tai bt Kuan Tai" na 17ª rodada e "[*17] w/o goals rd 17" na tabela, que conta a vitória do Heng Tai sem os gols); fica sem placar' -> 'vitória do Heng Tai sem placar conhecido: a RSSSF dá só o vencedor ("Heng Tai bt Kuan Tai" na 17ª rodada e "[*17] w/o goals rd 17" na tabela: a vitória do Heng Tai contada sem os gols)'
+      2018-0041: '' -> 'data da caixa de jogo da Wikipédia (a RSSSF dá 2018-03-15; a RSSSF dá "[May 13]", "[May 14]" e "[Mar 15]" à 9ª rodada, entre a 8ª (6 a 8/04) e a 10ª (27 a 29/04): o mês está errado; as caixas de jogo da Wikipédia, com o relatório da federação (macaufa.com/pdf/2018/Match_info/League/result/First/<n>.pdf), dão 13, 14 e 15/04/2018, com os mesmos placares (o ogol põe a rodada em 14/04))'
+      2018-0042: '' -> 'data da caixa de jogo da Wikipédia (a RSSSF dá 2018-03-15; a RSSSF dá "[May 13]", "[May 14]" e "[Mar 15]" à 9ª rodada, entre a 8ª (6 a 8/04) e a 10ª (27 a 29/04): o mês está errado; as caixas de jogo da Wikipédia, com o relatório da federação (macaufa.com/pdf/2018/Match_info/League/result/First/<n>.pdf), dão 13, 14 e 15/04/2018, com os mesmos placares (o ogol põe a rodada em 14/04))'
+      2018-0043: '' -> 'data da caixa de jogo da Wikipédia (a RSSSF dá 2018-05-13; a RSSSF dá "[May 13]", "[May 14]" e "[Mar 15]" à 9ª rodada, entre a 8ª (6 a 8/04) e a 10ª (27 a 29/04): o mês está errado; as caixas de jogo da Wikipédia, com o relatório da federação (macaufa.com/pdf/2018/Match_info/League/result/First/<n>.pdf), dão 13, 14 e 15/04/2018, com os mesmos placares (o ogol põe a rodada em 14/04))'
+      2018-0044: '' -> 'data da caixa de jogo da Wikipédia (a RSSSF dá 2018-05-14; a RSSSF dá "[May 13]", "[May 14]" e "[Mar 15]" à 9ª rodada, entre a 8ª (6 a 8/04) e a 10ª (27 a 29/04): o mês está errado; as caixas de jogo da Wikipédia, com o relatório da federação (macaufa.com/pdf/2018/Match_info/League/result/First/<n>.pdf), dão 13, 14 e 15/04/2018, com os mesmos placares (o ogol põe a rodada em 14/04))'
+      2018-0045: '' -> 'data da caixa de jogo da Wikipédia (a RSSSF dá 2018-05-14; a RSSSF dá "[May 13]", "[May 14]" e "[Mar 15]" à 9ª rodada, entre a 8ª (6 a 8/04) e a 10ª (27 a 29/04): o mês está errado; as caixas de jogo da Wikipédia, com o relatório da federação (macaufa.com/pdf/2018/Match_info/League/result/First/<n>.pdf), dão 13, 14 e 15/04/2018, com os mesmos placares (o ogol põe a rodada em 14/04))'
+  campo data: 5 jogos mudaram
+      2018-0041 Polícia de Segurança Pública x Ching Fung: '2018-03-15' -> '2018-04-15'
+      2018-0042 Sporting de Macau x Benfica de Macau: '2018-03-15' -> '2018-04-15'
+      2018-0043 Ka I x Must IPO: '2018-05-13' -> '2018-04-13'
+      2018-0044 Monte Carlo x Serviços de Alfândega: '2018-05-14' -> '2018-04-14'
+      2018-0045 Lai Chi x Hang Sai: '2018-05-14' -> '2018-04-14'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 5
+      ('2018', 'Polícia de Segurança Pública', 'Ching Fung', '2018-03-15', '0', '3')
+      ('2018', 'Sporting de Macau', 'Benfica de Macau', '2018-03-15', '1', '5')
+      ('2018', 'Ka I', 'Must IPO', '2018-05-13', '1', '1')
+      ('2018', 'Monte Carlo', 'Serviços de Alfândega', '2018-05-14', '5', '0')
+      ('2018', 'Lai Chi', 'Hang Sai', '2018-05-14', '1', '1')
+
+## gols: 692 -> 692; partidas com contagem diferente 0; linhas só na base 24, só no novo 24
+    trocas de nome (mesmo jogo e minuto): 24 em 12 pares
+      'Allison Brito' -> 'Alison Brito' (4)
+      'Luis Carlos Pereira Ferreira' -> 'Luís Carlos Pereira Ferreira' (4)
+      'Mayckol Savinio' -> 'Mayckol Savino' (3)
+      'Kim Young-Bin' -> 'Kim Young-bin' (3)
+      'Iou Hok Man' -> 'Iu Hok Man' (2)
+      'Adilson Sousa da Silva' -> 'Adilson Sousa Da Silva' (2)
+      'Kong Cheng Ho' -> 'Kong Ching Ho' (1)
+      'Iun Chong Fai' -> 'Iun Cheong Fai' (1)
+      'Gustavo Roberto Xavier de Oliveira' -> 'Gustavo Roberto Xavier De Oliveira' (1)
+      'Cheong Kin Cheong' -> 'Cheong Kin Chong' (1)
+      'Francisco Falcao de Marins' -> 'Francisco Falcão de Marins' (1)
+      'Julio Cesár Tavares de Souza' -> 'Júlio César Tavares de Souza' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 2 -> 2; sumiram []; novos []
+
+## clubes 44 -> 44; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  0 achados

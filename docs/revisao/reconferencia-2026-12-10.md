@@ -948,3 +948,16 @@ Abertos por dono: coleta-europa 141, coleta-asia 123, banco-painel 77, coleta-br
 
 `achados.csv` em 02/01 (12): 4043 achados: 451 abertos (29 altos, 145 médios, 277 baixos), 2997 corrigidos, 588 `nao-e-erro`, 7 `sem-prova`.
 Abertos por dono: coleta-europa 141, coleta-asia 123, banco-painel 77, coleta-brasil 65, coleta-africa 20, coleta-sulamerica 18, coleta-concacaf 6, inventario 1.
+
+## 60. Ásia: reconferência das 47 (AS28 a AS32), 02/01/2027
+
+- Todos os altos corrigidos (os de rebaixamento do site, o lote 1 e os 6 dos lotes 4 a 7); 116 corrigidos, 5 `sem-prova`, 1
+  `nao-e-erro`; nenhuma regressão, menos a vie-1 1986 (RC5-643, a vie-1 espera). Novos RC5-643 a 678 (nenhum alto). **A Ásia fica com
+  37 abertos e nenhum alto.**
+- **Decisões:** D-323 (kuw-1 2020/21 sem a marca), D-324 (a D-253 para todas, artilheiro), D-325 (a D-312 só para artilheiro).
+- **Sobem 7 e recarregam 38** (a kuw-1 pelo 44aae9308). Roteiro: `revisao/RC6/brutos/brief-as-02-01-b.md`. Recados: Ásia (3º) e
+  agente 1 (22º).
+- Em curso: CONCACAF (CC21; o CC20 voltou com 6 altos de ordem e a D-280).
+
+`achados.csv` em 02/01 (13): 4079 achados: 365 abertos (19 altos, 123 médios, 223 baixos), 3113 corrigidos, 589 `nao-e-erro`, 12 `sem-prova`.
+Abertos por dono: coleta-europa 141, banco-painel 77, coleta-brasil 65, coleta-asia 37, coleta-africa 20, coleta-sulamerica 18, coleta-concacaf 6, inventario 1.

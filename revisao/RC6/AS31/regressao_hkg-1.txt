@@ -1,0 +1,160 @@
+# hkg-1: base bcec07cb -> novo c7d97a967
+linhas edicoes: 115 -> 115
+linhas partidas: 2707 -> 2707
+linhas classificacao_final: 1024 -> 1024
+linhas gols: 4055 -> 4055
+linhas cartoes: 0 -> 0
+linhas artilheiros: 15 -> 22
+linhas clubes: 122 -> 122
+linhas fases: 114 -> 114
+linhas tabelas_publicadas: 1091 -> 1091
+linhas conferencia: 115 -> 115
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 115 -> 115; sumiram []; novas []
+  2007/08 observacao mudou
+  2008/09 observacao mudou
+  2009/10 observacao mudou
+  2010/11 observacao mudou
+  2011/12 observacao mudou
+  2012/13 observacao mudou
+  2014/15 observacao mudou
+  2015/16 observacao mudou
+  2017/18 observacao mudou
+  2018/19 observacao mudou
+  2022/23 observacao mudou
+  2023/24 observacao mudou
+
+## classificacao_final
+ 1982/83:
+  situacao South China: '' -> 'rebaixado'
+  obs South China: '' -> 'rebaixado: caiu no campo (o último); ficou na 1ª divisão de 1983/84 porque o Police recusou o acesso (RSSSF hk83: "NB: South China not relegated after Police refused promotion"); a marca fica (D-319)'
+ 1990/91:
+  situacao Sing Tao: '' -> 'rebaixado'
+  obs Sing Tao: 'a RSSSF (hk91) marca "Relegated", mas o Sing Tao ficou na 1ª divisão de 1991/92 (4º; o Lai Sun desistiu: "NB: Lai Sun withdrew for 1991/92"); a Wikipédia dá status "N" (não rebaixado)' -> 'rebaixado: caiu no campo (RSSSF hk91: "Relegated"); ficou na 1ª divisão de 1991/92 (4º) pela desistência do Lai Sun ("NB: Lai Sun withdrew for 1991/92"; a Wikipédia dá status "N"); a marca fica (D-319)'
+ 2005/06:
+  obs South China: '' -> 'seria rebaixado (o último dos que contam; o Hong Kong 08 era isento); ficou pela ampliação da liga (RSSSF hk06: "South China were originally relegated (Hong Kong 08 being exempt from relegation) but reprieved due to the extension")'
+ 2012/13:
+  obs Metro Gallery: '' -> 'seria rebaixado (abaixo da linha de corte); ficou pela ampliação da liga (RSSSF hk2013: "NB: Yokohama FC not relegated as top level extended to 12 clubs"; o Yokohama FC é o Metro Gallery)'
+
+## partidas 2707 -> 2707
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  campo rodada: 90 jogos mudaram
+      201011-0001 Citizen (Hong Kong) x Fourway Rangers: '' -> '9'
+      201011-0002 Citizen (Hong Kong) x Hong Kong FC: '' -> '6'
+      201011-0003 Citizen (Hong Kong) x Kitchee: '' -> '10'
+      201011-0004 Citizen (Hong Kong) x Tai Po: '' -> '7'
+      201011-0005 Citizen (Hong Kong) x South China: '' -> '14'
+      201011-0006 Citizen (Hong Kong) x Sun Hei: '' -> '13'
+      201011-0007 Citizen (Hong Kong) x Resources Capital: '' -> '2'
+      201011-0008 Citizen (Hong Kong) x Hong Kong Pegasus: '' -> '4'
+      201011-0009 Citizen (Hong Kong) x Tuen Mun: '' -> '8'
+      201011-0010 Fourway Rangers x Citizen (Hong Kong): '' -> '15'
+      201011-0011 Fourway Rangers x Hong Kong FC: '' -> '3'
+      201011-0012 Fourway Rangers x Kitchee: '' -> '11'
+  campo data: 90 jogos mudaram
+      201011-0001 Citizen (Hong Kong) x Fourway Rangers: '' -> '2010-12-11'
+      201011-0002 Citizen (Hong Kong) x Hong Kong FC: '' -> '2010-10-23'
+      201011-0003 Citizen (Hong Kong) x Kitchee: '' -> '2010-12-19'
+      201011-0004 Citizen (Hong Kong) x Tai Po: '' -> '2010-11-27'
+      201011-0005 Citizen (Hong Kong) x South China: '' -> '2011-03-05'
+      201011-0006 Citizen (Hong Kong) x Sun Hei: '' -> '2011-02-17'
+      201011-0007 Citizen (Hong Kong) x Resources Capital: '' -> '2010-09-11'
+      201011-0008 Citizen (Hong Kong) x Hong Kong Pegasus: '' -> '2010-09-23'
+      201011-0009 Citizen (Hong Kong) x Tuen Mun: '' -> '2010-12-05'
+      201011-0010 Fourway Rangers x Citizen (Hong Kong): '' -> '2011-04-02'
+      201011-0011 Fourway Rangers x Hong Kong FC: '' -> '2010-09-19'
+      201011-0012 Fourway Rangers x Kitchee: '' -> '2011-01-23'
+  campo observacao: 90 jogos mudaram
+      201011-0001: 'da matriz de resultados da Wikipédia (sem a data)' -> 'da matriz de resultados da Wikipédia (sem a data); data e rodada do transfermarkt (gesamtspielplan, saison_id 2010)'
+      201011-0002: 'da matriz de resultados da Wikipédia (sem a data)' -> 'da matriz de resultados da Wikipédia (sem a data); data e rodada do transfermarkt (gesamtspielplan, saison_id 2010)'
+      201011-0003: 'da matriz de resultados da Wikipédia (sem a data)' -> 'da matriz de resultados da Wikipédia (sem a data); data e rodada do transfermarkt (gesamtspielplan, saison_id 2010)'
+      201011-0004: 'da matriz de resultados da Wikipédia (sem a data)' -> 'da matriz de resultados da Wikipédia (sem a data); data e rodada do transfermarkt (gesamtspielplan, saison_id 2010)'
+      201011-0005: 'da matriz de resultados da Wikipédia (sem a data)' -> 'da matriz de resultados da Wikipédia (sem a data); data e rodada do transfermarkt (gesamtspielplan, saison_id 2010)'
+      201011-0006: 'da matriz de resultados da Wikipédia (sem a data)' -> 'da matriz de resultados da Wikipédia (sem a data); data e rodada do transfermarkt (gesamtspielplan, saison_id 2010)'
+      201011-0007: 'da matriz de resultados da Wikipédia (sem a data)' -> 'da matriz de resultados da Wikipédia (sem a data); data e rodada do transfermarkt (gesamtspielplan, saison_id 2010)'
+      201011-0008: 'da matriz de resultados da Wikipédia (sem a data)' -> 'da matriz de resultados da Wikipédia (sem a data); data e rodada do transfermarkt (gesamtspielplan, saison_id 2010)'
+      201011-0009: 'da matriz de resultados da Wikipédia (sem a data)' -> 'da matriz de resultados da Wikipédia (sem a data); data e rodada do transfermarkt (gesamtspielplan, saison_id 2010)'
+      201011-0010: 'da matriz de resultados da Wikipédia (sem a data)' -> 'da matriz de resultados da Wikipédia (sem a data); data e rodada do transfermarkt (gesamtspielplan, saison_id 2010)'
+      201011-0011: 'da matriz de resultados da Wikipédia (sem a data)' -> 'da matriz de resultados da Wikipédia (sem a data); data e rodada do transfermarkt (gesamtspielplan, saison_id 2010)'
+      201011-0012: 'da matriz de resultados da Wikipédia (sem a data)' -> 'da matriz de resultados da Wikipédia (sem a data); data e rodada do transfermarkt (gesamtspielplan, saison_id 2010)'
+  campo gols_mandante: 1 jogos mudaram
+      201011-0086 Tuen Mun x Tai Po: '1' -> '0'
+  campo gols_visitante: 1 jogos mudaram
+      201011-0086 Tuen Mun x Tai Po: '2' -> '3'
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 90
+      ('2010/11', 'Citizen (Hong Kong)', 'Fourway Rangers', '', '1', '1')
+      ('2010/11', 'Citizen (Hong Kong)', 'Hong Kong FC', '', '4', '1')
+      ('2010/11', 'Citizen (Hong Kong)', 'Kitchee', '', '1', '1')
+      ('2010/11', 'Citizen (Hong Kong)', 'Tai Po', '', '1', '0')
+      ('2010/11', 'Citizen (Hong Kong)', 'South China', '', '1', '2')
+      ('2010/11', 'Citizen (Hong Kong)', 'Sun Hei', '', '2', '2')
+      ('2010/11', 'Citizen (Hong Kong)', 'Resources Capital', '', '3', '1')
+      ('2010/11', 'Citizen (Hong Kong)', 'Hong Kong Pegasus', '', '0', '4')
+      ('2010/11', 'Citizen (Hong Kong)', 'Tuen Mun', '', '0', '0')
+      ('2010/11', 'Fourway Rangers', 'Citizen (Hong Kong)', '', '5', '2')
+      ('2010/11', 'Fourway Rangers', 'Hong Kong FC', '', '7', '1')
+      ('2010/11', 'Fourway Rangers', 'Kitchee', '', '0', '2')
+      ('2010/11', 'Fourway Rangers', 'Tai Po', '', '0', '5')
+      ('2010/11', 'Fourway Rangers', 'South China', '', '1', '3')
+      ('2010/11', 'Fourway Rangers', 'Sun Hei', '', '5', '2')
+      ('2010/11', 'Fourway Rangers', 'Resources Capital', '', '5', '4')
+      ('2010/11', 'Fourway Rangers', 'Hong Kong Pegasus', '', '1', '2')
+      ('2010/11', 'Fourway Rangers', 'Tuen Mun', '', '3', '1')
+      ('2010/11', 'Hong Kong FC', 'Citizen (Hong Kong)', '', '1', '3')
+      ('2010/11', 'Hong Kong FC', 'Fourway Rangers', '', '2', '4')
+
+## gols: 4055 -> 4055; partidas com contagem diferente 0; linhas só na base 39, só no novo 39
+    trocas de nome (mesmo jogo e minuto): 39 em 25 pares
+      '*Pereira' -> 'Pereira' (4)
+      '*Everton' -> 'Everton' (3)
+      '*Ibrahim' -> 'Ibrahim' (3)
+      '*Anier' -> 'Anier' (3)
+      'Fabio' -> 'Fábio' (2)
+      'Carrijó' -> 'Carrijo' (2)
+      'Mckee' -> 'McKee' (2)
+      '*Luizinho' -> 'Luizinho' (2)
+      '*Biteco' -> 'Biteco' (2)
+      'Marcio' -> 'Márcio' (1)
+      'Júnior' -> 'Junior' (1)
+      'Schutz' -> 'Schütz' (1)
+      'Mauricio' -> 'Maurício' (1)
+      'Saric' -> 'Šarić' (1)
+      'Park Chan Jong' -> 'Park Chan-jong' (1)
+      'Major }' -> 'Major' (1)
+      'Joao Emir' -> 'João Emir' (1)
+      '*Juninho' -> 'Juninho' (1)
+      '*Tachibana' -> 'Tachibana' (1)
+      '*Cleiton' -> 'Cleiton' (1)
+      '*Awal' -> 'Awal' (1)
+      '*Baffoe' -> 'Baffoe' (1)
+      '*Ma Hei Wai' -> 'Ma Hei Wai' (1)
+      '*Paulinho' -> 'Paulinho' (1)
+      '*Kozubayev' -> 'Kozubayev' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 15 -> 22; sumiram []; novos [('2006/07', 'Tales Schutz', 'South China'), ('2008/09', 'Detinho', 'South China'), ('2010/11', 'Jordi Tarrés', 'Kitchee'), ('2010/11', 'Makhosonke Bhengu', 'Fourway Rangers'), ('2018/19', 'Lucas Silva', 'Kitchee'), ('2022/23', 'Everton', 'Lee Man'), ('2022/23', 'Mingazov', 'Kitchee')]
+    gols ('2012/13', 'McKee', 'Hong Kong Pegasus'): 14 -> 16
+    gols ('2014/15', 'Giovane', 'Eastern (Hong Kong)'): 15 -> 17
+
+## clubes 122 -> 122; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 0, só no novo 0
+
+## conferencia: linhas só na base 1, só no novo 1
+    - {'temporada': '2010/11', 'jogos': '90', 'jogos_esperados': '90', 'tabelas_conferidas': '1', 'tabelas_divergentes': '1', 'gols': '331', 'gols_com_autor': '0', 'observacao': "tabela, Tai Po: RSSSF {'jogos': 18, 'vitorias': 8, 'empates': 3, 'derrotas': 7, 'gols_pro': 37, 'gols_contra': 21}, jogos {'jogos': 18, 'vitorias': 8, 'empates': 3, 'derrotas': 7, 'gols_pro': 36, 'gols_contra': 22}; tabela, Tuen Mun: RSSSF {'jogos': 18, 'vitorias': 5, 'empates': 3, 'derrotas': 10, 'gols_pro': 16, 'gols_contra': 30}, jogos {'jogos': 18, 'vitorias': 5, 'empates': 3, 'derrotas': 10, 'gols_pro': 17, 'gols_contra': 29}"}
+    + {'temporada': '2010/11', 'jogos': '90', 'jogos_esperados': '90', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '331', 'gols_com_autor': '0', 'observacao': ''}
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  3 achados
+   clube com 2 jogos no dia ('1996-10-20', 'Double Flower')
+   clube com 2 jogos no dia ('1997-04-15', 'South China')
+   clube com 2 jogos no dia ('1997-04-15', 'Rangers (Hong Kong)')

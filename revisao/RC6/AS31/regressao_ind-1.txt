@@ -1,0 +1,97 @@
+# ind-1: base c542cfbd -> novo 09fd3c0e4
+linhas edicoes: 38 -> 38
+linhas partidas: 4295 -> 4295
+linhas classificacao_final: 429 -> 429
+linhas gols: 3083 -> 3083
+linhas cartoes: 0 -> 0
+linhas artilheiros: 10 -> 11
+linhas clubes: 56 -> 56
+linhas fases: 67 -> 67
+linhas tabelas_publicadas: 467 -> 467
+linhas conferencia: 38 -> 38
+linhas classificacao_rodada: 0 -> 0
+
+## edicoes: 38 -> 38; sumiram []; novas []
+  1997/98 observacao mudou
+  1998/99 observacao mudou
+  1999/00 observacao mudou
+  2001/02 observacao mudou
+  2002/03 observacao mudou
+  2003/04 observacao mudou
+  2006/07 observacao mudou
+  2008/09 observacao mudou
+
+## classificacao_final
+ 2008/09:
+  números Vasco Sports Club: pontos:19->10, ajuste_pontos:9->
+  obs Vasco Sports Club: '' -> 'a tabela da RSSSF dá 19 pontos (erro de digitação; 2-4-16 são 10, como a tabela da Wikipédia; IND1-001)'
+ 2014:
+  obs Odisha FC: '' -> 'nesta temporada: Delhi Dynamos, de Nova Délhi (em 2019 o clube mudou para Bhubaneswar como Odisha FC)'
+ 2015:
+  obs Odisha FC: '' -> 'nesta temporada: Delhi Dynamos, de Nova Délhi (em 2019 o clube mudou para Bhubaneswar como Odisha FC)'
+ 2015/16:
+  obs Aizawl FC: '' -> 'sem a marca de rebaixado: rebaixado (o último, o DSK Shivajians, era isento) e reintegrado pela AIFF em 27/09/2016 (RSSSF india2016: "Aizawl are relegated; however, the AIFF reinstated Aizawl on Sep 27"); rebaixamento revogado'
+  obs DSK Shivajians: '' -> 'clube de entrada direta, isento do rebaixamento por três temporadas (RSSSF india2016: "as direct entry club DSK Shivajians are given immunity from relegation for three seasons")'
+ 2016:
+  obs Odisha FC: '' -> 'nesta temporada: Delhi Dynamos, de Nova Délhi (em 2019 o clube mudou para Bhubaneswar como Odisha FC)'
+ 2017/18 I-League:
+  obs Churchill Brothers: '' -> 'sem a marca de rebaixado: rebaixado e reintegrado pela AIFF depois do recurso (RSSSF india2018: "Churchill Brothers were readmitted after the season"; Wikipédia: "were relegated, but reinstated after the appeal"); rebaixamento revogado'
+ 2017/18 ISL:
+  obs Odisha FC: '' -> 'nesta temporada: Delhi Dynamos, de Nova Délhi (em 2019 o clube mudou para Bhubaneswar como Odisha FC)'
+ 2018/19 ISL:
+  obs Odisha FC: '' -> 'nesta temporada: Delhi Dynamos, de Nova Délhi (em 2019 o clube mudou para Bhubaneswar como Odisha FC)'
+ 2019/20 ISL:
+  obs Sporting Club Delhi: '' -> 'nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova Délhi como Sporting Club Delhi)'
+ 2020/21 I-League:
+  obs NEROCA: '' -> 'sem a marca de rebaixado: o último do grupo do rebaixamento, reintegrado pela AIFF pela pandemia (Wikipédia: "were relegated, but were reinstated by AIFF after the viewing the situation of the COVID-19 pandemic"); rebaixamento revogado'
+ 2020/21 ISL:
+  obs Sporting Club Delhi: '' -> 'nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova Délhi como Sporting Club Delhi)'
+ 2021/22 ISL:
+  obs Sporting Club Delhi: 'campeão (venceu a final do playoff)' -> 'campeão (venceu a final do playoff); nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova Délhi como Sporting Club Delhi)'
+ 2022/23:
+  obs Sporting Club Delhi: '' -> 'nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova Délhi como Sporting Club Delhi)'
+ 2023/24:
+  obs Sporting Club Delhi: '' -> 'nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova Délhi como Sporting Club Delhi)'
+ 2024/25:
+  obs Sporting Club Delhi: '' -> 'nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova Délhi como Sporting Club Delhi)'
+
+## partidas 4295 -> 4295
+  ids sumiram (0): []
+  ids novos (0): []
+  partida_id que mudaram de jogo (0): []
+  jogos (temporada, clubes, data, placar) da base que não estão no novo: 0
+
+## gols: 3083 -> 3083; partidas com contagem diferente 0; linhas só na base 17, só no novo 17
+    trocas de nome (mesmo jogo e minuto): 17 em 11 pares
+      'Chima OKiere' -> 'Chima Okiere' (3)
+      'Alvito D´Cunha' -> "Alvito D'Cunha" (3)
+      'Macpherlin Dudu Omagbemi' -> 'MacPherlin Dudu Omagbemi' (3)
+      'Abbas Ali Rivzi' -> 'Abbas Ali-Rivzi' (1)
+      'PJ Jose' -> 'P J Jose' (1)
+      'IM Vijayan' -> 'I M Vijayan' (1)
+      'Joao dos Santos' -> 'Joao Dos Santos' (1)
+      'S Venkatesh' -> 'S. Venkatesh' (1)
+      'Alvito DCunha' -> "Alvito D'Cunha" (1)
+      'R.C. Prakash' -> 'RC Prakash' (1)
+      'Douglas Da Silva' -> 'Douglas da Silva' (1)
+
+## cartoes: 0 -> 0; partidas com contagem diferente 0; linhas só na base 0, só no novo 0
+    trocas de nome (mesmo jogo e minuto): 0 em 0 pares
+
+## artilheiros 10 -> 11; sumiram []; novos [('1997/98', 'Raman Vijayan', 'FC Kochin')]
+
+## clubes 56 -> 56; sumiram []; novos []
+
+## fases: linhas só na base 0, só no novo 0
+
+## tabelas_publicadas: linhas só na base 1, só no novo 1
+    - {'temporada': '2008/09', 'fase': 'Liga', 'grupo': '', 'posicao': '12', 'nome_fonte': 'Vasco Sports Club', 'clube': 'Vasco Sports Club', 'jogos': '22', 'vitorias': '2', 'empates': '4', 'derrotas': '16', 'gols_pro': '14', 'gols_contra': '49', 'pontos': '19', 'fonte': 'RSSSF (india09: Liga)'}
+    + {'temporada': '2008/09', 'fase': 'Liga', 'grupo': '', 'posicao': '12', 'nome_fonte': 'Vasco Sports Club', 'clube': 'Vasco Sports Club', 'jogos': '22', 'vitorias': '2', 'empates': '4', 'derrotas': '16', 'gols_pro': '14', 'gols_contra': '49', 'pontos': '10', 'fonte': 'RSSSF (india09: Liga)'}
+
+## conferencia: linhas só na base 0, só no novo 0
+
+## classificacao_rodada: linhas só na base 0, só no novo 0
+
+## varreduras (novo)
+  1 achados
+   clube com 2 jogos no dia ('1998-01-08', 'Mahindra United')
