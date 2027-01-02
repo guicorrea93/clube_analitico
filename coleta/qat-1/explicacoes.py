@@ -355,4 +355,8 @@ OBS_CLASSIFICACAO = {
     # saída sem rebaixamento (revisão de 02/01/2027, conferência do rebaixamento)
     (2017, "El Jaish"): "não foi rebaixado: fundiu-se com o Lekhwiya (Al-Duhail) depois da temporada (RSSSF qat2017: "
                         "\"after the season, Lekhwiya and Al-Jaish merged into Al-Duhail\")",
+    # D-319 (02/01/2027): o salvo pela ampliação da liga fica sem a marca de rebaixado, com a nota
+    (2013, "Al-Sailiya"): "12º e último, abaixo da linha de corte da tabela da RSSSF (qat2013), sem a marca de rebaixado: "
+                          "salvo pela ampliação da liga (\"Siliya eventually not relegated as top level was extended to "
+                          "14 clubs\"; D-319)",
 }
