@@ -38,7 +38,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0016,Sharjah,O. Shukurov,38,,amarelo,site oficial
 2019-0016,Sharjah,Igor Coronado,83,,amarelo,site oficial
 2019-0017,Al-Jazira,Fares Jumaa,12,,amarelo,site oficial
-2019-0017,Baniyas,Suhail Ahmed Al Noobi,57,,amarelo,site oficial
+2019-0017,Baniyas,Suhail Ahmed Alnoobi,57,,amarelo,site oficial
 2019-0017,Al-Jazira,Salem Obaid,90,2,amarelo,site oficial
 2019-0018,Al-Nasr de Dubai,Tariq Hassan,21,,amarelo,site oficial
 2019-0018,Al-Ain,M. Berg,69,,amarelo,site oficial
@@ -73,14 +73,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0034,Al-Ain,I. Diaky,79,,amarelo,site oficial
 2019-0034,Al-Ain,Amer Abdulrahman,80,,amarelo,site oficial
 2019-0034,Al-Fujairah,Ibrahim Al Mansoori,90,4,amarelo,site oficial
-2019-0035,Sharjah,Ali Al-Dhanhani,64,,amarelo,site oficial
+2019-0035,Sharjah,Ali Aldhanhani,64,,amarelo,site oficial
 2019-0035,Al-Jazira,Mohammed Jamal,79,,amarelo,site oficial
 2019-0035,Sharjah,Welliton,80,,amarelo,site oficial
 2019-0037,Emirates Club,A. Sylla,90,5,amarelo,site oficial
 2019-0038,Al-Wasl,Lima,21,,amarelo,site oficial
 2019-0038,Al-Wasl,Mohammed Surour,40,,amarelo,site oficial
 2019-0038,Al-Wasl,Khamis Ismael,47,,amarelo,site oficial
-2019-0038,Al-Wasl,Salem Al-Azizi,53,,amarelo,site oficial
+2019-0038,Al-Wasl,Salem Al Azizi,53,,amarelo,site oficial
 2019-0038,Al-Nasr de Dubai,Tariq Hassan,57,,amarelo,site oficial
 2019-0038,Al-Nasr de Dubai,Mohammed Al Akbari,64,,amarelo,site oficial
 2019-0038,Al-Wasl,Humaid Abbas,90,6,amarelo,site oficial
@@ -89,7 +89,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0039,Al-Fujairah,O. Kossoko,57,,amarelo,site oficial
 2019-0039,Al-Fujairah,Hilal Saeed,90,7,amarelo,site oficial
 2019-0040,Ajman,Vander,37,,amarelo,site oficial
-2019-0040,Sharjah,Ali Al-Dhanhani,60,,amarelo,site oficial
+2019-0040,Sharjah,Ali Aldhanhani,60,,amarelo,site oficial
 2019-0040,Ajman,Hussain Abdulrahman,90,5,amarelo,site oficial
 2019-0042,Al-Ain,Mohammed Khalfan,62,,amarelo,site oficial
 2019-0042,Al-Ain,Ahmed Barman,84,,amarelo,site oficial
@@ -224,7 +224,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0086,Baniyas,L. George,38,,amarelo,site oficial
 2019-0086,Baniyas,Salim Ali Ibrahim,64,,amarelo,site oficial
 2019-0087,Emirates Club,Ali Saeed Saqr,29,,amarelo,site oficial
-2019-0087,Sharjah,Ali Al-Dhanhani,46,,amarelo,site oficial
+2019-0087,Sharjah,Ali Aldhanhani,46,,amarelo,site oficial
 2019-0087,Emirates Club,C. Diabaté,50,,amarelo,site oficial
 2019-0087,Emirates Club,Abdullah Musa,82,,amarelo,site oficial
 2019-0087,Sharjah,Shahin Abdulrahman,88,,amarelo,site oficial
@@ -234,7 +234,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0088,Al-Fujairah,Munahed Khamis,59,,amarelo,site oficial
 2019-0088,Shabab Al-Ahli,A. Jshak,69,,amarelo,site oficial
 2019-0088,Shabab Al-Ahli,Jaime Ayoví,83,,amarelo,site oficial
-2019-0089,Al-Wasl,Salem Al-Azizi,60,,amarelo,site oficial
+2019-0089,Al-Wasl,Salem Al Azizi,60,,amarelo,site oficial
 2019-0089,Ittihad Kalba,Yaqoob Al Baloushi,74,,amarelo,site oficial
 2019-0089,Al-Wasl,Hazza Salem,84,,amarelo,site oficial
 2019-0091,Al-Wasl,Lima,21,,amarelo,site oficial
@@ -295,7 +295,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0110,Sharjah,Ryan Mendes,37,,amarelo,site oficial
 2019-0110,Shabab Al-Ahli,Abdulaziz Hussain,41,,amarelo,site oficial
 2019-0110,Shabab Al-Ahli,Mohammed Marzooq,89,,amarelo,site oficial
-2019-0110,Sharjah,Ali Al-Dhanhani,90,1,amarelo,site oficial
+2019-0110,Sharjah,Ali Aldhanhani,90,1,amarelo,site oficial
 2019-0111,Al-Fujairah,Hamdan Qassem,42,,amarelo,site oficial
 2019-0111,Ajman,Mohammed bin Yousef,54,,amarelo,site oficial
 2019-0111,Al-Fujairah,M. Benyettou,90,2,amarelo,site oficial
@@ -319,7 +319,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0117,Al-Dhafra,Rashid Muhayer,81,,amarelo,site oficial
 2019-0117,Dibba Al-Fujairah,Mohamed Fathy,90,3,amarelo,site oficial
 2019-0118,Emirates Club,Sabeel Gazi,33,,amarelo,site oficial
-2019-0118,Al-Wasl,Salem Al-Azizi,41,,amarelo,site oficial
+2019-0118,Al-Wasl,Salem Al Azizi,41,,amarelo,site oficial
 2019-0118,Emirates Club,A. El Kory,47,,amarelo,site oficial
 2019-0118,Emirates Club,Sabeel Gazi,67,,vermelho,site oficial
 2019-0118,Emirates Club,Ahmed Mallah,73,,amarelo,site oficial
@@ -354,7 +354,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0132,Dibba Al-Fujairah,Ahmed Ibrahim Hilal,83,,vermelho,site oficial
 2019-0133,Ittihad Kalba,Majid Rashid,16,,amarelo,site oficial
 2019-0133,Ittihad Kalba,Yaqoob Al Baloushi,32,,amarelo,site oficial
-2019-0135,Baniyas,Suhail Ahmed Al Noobi,10,,amarelo,site oficial
+2019-0135,Baniyas,Suhail Ahmed Alnoobi,10,,amarelo,site oficial
 2019-0135,Baniyas,Fawaz Awana,14,,amarelo,site oficial
 2019-0135,Sharjah,Muhain Khalifa,20,,amarelo,site oficial
 2019-0135,Baniyas,Robson,70,,amarelo,site oficial
@@ -414,7 +414,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0152,Al-Fujairah,Ibrahim Al Mansoori,64,,amarelo,site oficial
 2019-0152,Al-Fujairah,O. Kossoko,75,,amarelo,site oficial
 2019-0153,Al-Wasl,Waheed Ismael,22,,amarelo,site oficial
-2019-0153,Al-Jazira,Khalifa Al Hammadi,31,,amarelo,site oficial
+2019-0153,Al-Jazira,Khalifa Alhammadi,31,,amarelo,site oficial
 2019-0155,Ittihad Kalba,Jamal Abdullah,6,,amarelo,site oficial
 2019-0155,Al-Ain,Ali Mohammed,20,,amarelo,site oficial
 2019-0155,Ittihad Kalba,Omar Al Antali,83,,amarelo,site oficial
@@ -446,7 +446,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0163,Al-Dhafra,Abdulrahman Yousef,90,1,amarelo,site oficial
 2019-0164,Al-Jazira,Khalfan Mubarak,16,,amarelo,site oficial
 2019-0164,Al-Jazira,Salem Obaid,33,,amarelo,site oficial
-2019-0164,Al-Jazira,Khalifa Al Hammadi,86,,amarelo,site oficial
+2019-0164,Al-Jazira,Khalifa Alhammadi,86,,amarelo,site oficial
 2019-0166,Al-Ain,Saeed Jumaa,90,1,amarelo,site oficial
 2019-0166,Dibba Al-Fujairah,D. Fettouhi,90,6,vermelho,site oficial
 2019-0167,Ajman,Mohammed bin Yousef,26,,amarelo,site oficial
@@ -457,7 +457,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0169,Al-Wahda de Abu Dhabi,Leonardo,44,,amarelo,site oficial
 2019-0169,Sharjah,Al Hassan Saleh,84,,amarelo,site oficial
 2019-0170,Al-Dhafra,Sultan Al Suwaidi,80,,amarelo,site oficial
-2019-0170,Al-Jazira,Khalifa Al Hammadi,80,,amarelo,site oficial
+2019-0170,Al-Jazira,Khalifa Alhammadi,80,,amarelo,site oficial
 2019-0170,Al-Jazira,Mohammed Fawzi,90,1,amarelo,site oficial
 2019-0172,Al-Wasl,Hazza Salem,11,,amarelo,site oficial
 2019-0172,Al-Wasl,Fares Khalil,79,,amarelo,site oficial
@@ -697,7 +697,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0064,Al-Dhafra,Mohamed Hamdan Alzaabi,82,,amarelo,site oficial
 2020-0064,Al-Ain,Ismail Ahmed,85,,amarelo,site oficial
 2020-0064,Al-Ain,Mohamed Abdelrahman,90,5,amarelo,site oficial
-2020-0064,Al-Dhafra,Hamad Almarzooqi,90,8,amarelo,site oficial
+2020-0064,Al-Dhafra,Hamad Al Marzooqi,90,8,amarelo,site oficial
 2020-0065,Al-Fujairah,Abdulla Saleh,29,,amarelo,site oficial
 2020-0065,Baniyas,Fawaz Awana Almesabi,57,,amarelo,site oficial
 2020-0065,Baniyas,Suhail Ahmed Alnoobi,90,6,amarelo,site oficial
@@ -875,7 +875,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0113,Al-Ain,Salem Abdulla,41,,amarelo,site oficial
 2020-0113,Al-Ain,Ahmed Barman,46,,amarelo,site oficial
 2020-0113,Hatta,Lahej Saleh,72,,amarelo,site oficial
-2020-0113,Hatta,Khalaf Al Hosani,75,,amarelo,site oficial
+2020-0113,Hatta,Khalaf Alhosani,75,,amarelo,site oficial
 2020-0115,Ajman,Bobker Trawally,9,,amarelo,site oficial
 2020-0115,Ajman,Mohamed Ahmed,55,,amarelo,site oficial
 2020-0115,Ajman,Hassan Zaharan,84,,amarelo,site oficial
@@ -931,7 +931,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0127,Al-Wasl,Lucas Galvão,5,,amarelo,site oficial
 2020-0127,Hatta,Walleed Sirag,7,,amarelo,site oficial
 2020-0127,Hatta,Abdullah Alseiari,39,,amarelo,site oficial
-2020-0127,Hatta,Khalaf Al Hosani,57,,amarelo,site oficial
+2020-0127,Hatta,Khalaf Alhosani,57,,amarelo,site oficial
 2020-0127,Al-Wasl,Basiru Al Hassan,59,,amarelo,site oficial
 2020-0127,Hatta,Hamad AlBedwawi,70,,amarelo,site oficial
 2020-0128,Ajman,Vander,14,,amarelo,site oficial
@@ -2384,7 +2384,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0003,Baniyas,Khamis Saleh AlHammadi,85,,amarelo,site oficial
 2023-0003,Baniyas,Ahmed Shehda Abunamous,87,,vermelho,site oficial
 2023-0004,Al-Wasl,Ali Hassan Salmin,61,,amarelo,site oficial
-2023-0004,Al-Wahda de Abu Dhabi,Mansor Al Harbi,90,3,amarelo,site oficial
+2023-0004,Al-Wahda de Abu Dhabi,Mansor Alharbi,90,3,amarelo,site oficial
 2023-0004,Al-Wasl,Abdulrahman Ali,90,11,amarelo,site oficial
 2023-0004,Al-Wasl,Ali Hassan Salmin,90,12,vermelho,site oficial
 2023-0005,Al-Nasr de Dubai,Antonio Jose De Carvalho,20,,amarelo,site oficial
@@ -2451,7 +2451,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0021,Al-Wahda de Abu Dhabi,Abdulla Alkarbi,41,,amarelo,site oficial
 2023-0021,Shabab Al-Ahli,Ahmed Abdulla Jamil,53,,amarelo,site oficial
 2023-0021,Shabab Al-Ahli,Ahmed Abdulla Jamil,84,,vermelho,site oficial
-2023-0021,Al-Wahda de Abu Dhabi,Fábio Martins,84,,amarelo,site oficial
+2023-0021,Al-Wahda de Abu Dhabi,Fabio Martins,84,,amarelo,site oficial
 2023-0022,Khor Fakkan,Amir Mubarak,49,,amarelo,site oficial
 2023-0022,Sharjah,Konstantinos Manolas,51,,amarelo,site oficial
 2023-0022,Sharjah,Miralem Pjanic,56,,amarelo,site oficial
@@ -3108,7 +3108,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0007,Al-Nasr de Dubai,Samir Memisevic,48,,amarelo,site oficial
 2024-0007,Al-Nasr de Dubai,Ali Abdulaziz Abbas,61,,amarelo,site oficial
 2024-0007,Al-Nasr de Dubai,Abdelaziz Mohamed Sanqour,70,,amarelo,site oficial
-2024-0007,Al-Nasr de Dubai,Hamdan Alkamali,84,,amarelo,site oficial
+2024-0007,Al-Nasr de Dubai,Hamdan Al Kamali,84,,amarelo,site oficial
 2024-0007,Al-Jazira,Karim Rekik,90,8,amarelo,site oficial
 2024-0008,Emirates Club,U. Vitas,46,,amarelo,site oficial
 2024-0008,Ajman,Anas Mtitache,55,,amarelo,site oficial
@@ -3130,7 +3130,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0015,Sharjah,Abdalla Ghanim,74,,amarelo,site oficial
 2024-0015,Al-Nasr de Dubai,Ali Abdulaziz Abbas,90,,amarelo,site oficial
 2024-0015,Sharjah,Ousmane Camara,90,,amarelo,site oficial
-2024-0015,Al-Nasr de Dubai,Hamdan Alkamali,90,1,amarelo,site oficial
+2024-0015,Al-Nasr de Dubai,Hamdan Al Kamali,90,1,amarelo,site oficial
 2024-0015,Sharjah,Miralem Pjanic,90,1,amarelo,site oficial
 2024-0015,Sharjah,Majed Almherzi,90,4,amarelo,site oficial
 2024-0016,Al-Jazira,Fernando Lucas,5,,amarelo,site oficial
@@ -4941,7 +4941,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2026-0117,Al-Wahda de Abu Dhabi,Jadsom Da Silva,90,3,amarelo,site oficial
 2026-0117,Ajman,Mohamed Aljneibi,90,5,amarelo,site oficial
 2026-0118,Al-Wasl,R. Tapia,77,,amarelo,site oficial
-2026-0118,Al-Wasl,Renato Júnior,90,6,amarelo,site oficial
+2026-0118,Al-Wasl,Renato Junior,90,6,amarelo,site oficial
 2026-0118,Shabab Al-Ahli,F. Cartabia,90,6,amarelo,site oficial
 2026-0118,Al-Wasl,João Alves,90,8,amarelo,site oficial
 2026-0119,Al-Jazira,Mamadou Coulibaly,3,,amarelo,site oficial

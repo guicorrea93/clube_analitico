@@ -110,3 +110,59 @@ ARTILHEIRO_OFICIAL = {
     2023: ("Kodjo Laba", 28, "o transfermarkt também dá 28 a ele e 27 ao Ali Mabkhout"),
     2026: ("Kodjo Laba", 25, "o transfermarkt dá 23"),
 }
+
+# ----------------------------------------------------------------------------------------------------- rebaixamento
+# Recado da revisão de 02/01/2027 (RC5-601). O leitor só marca a linha com "Relegated" (não a "Relegation Playoff" nem o
+# "Playoff"); a repescagem, a "Promotion/Relegation League" e a temporada seguinte ficam aqui, cada um com a prova (a
+# página da RSSSF, a temporada seguinte do pacote, a Wikipédia en da temporada quando dá o campo "relegated").
+# Chave: ano em que a temporada termina -> {clube do pacote: prova}.
+REBAIXADO = {
+    1992: {"Emirates Club": "perdeu a repescagem (RSSSF uae92: \"Relegation Playoff: Kalba Utd. 1-1 Al Emirates [aet, 5-4 "
+                            "pen]\"); fora de 1992/93"},
+    1994: {"Baniyas": "último da tabela (RSSSF uae94); fora da tabela de 1994/95 e \"Promoted: Bani Yas\" depois dela (uae95: "
+                      "estava na 2ª divisão em 1994/95)"},
+    1997: {"Khor Fakkan": "foi à 2ª fase da 2ª divisão (RSSSF uae97: \"Bottom-4 enter second phase second division\") e "
+                          "ficou em 5º, abaixo da linha dos 4 que sobem (\"5.Khaleej 18 8 5 5 18-17 29\"; \"Promoted: Kalba "
+                          "Union, Al-Ahli, Jazeera, and Bani Yas\"); fora de 1997/98",
+           "Al-Shaab": "foi à 2ª fase da 2ª divisão (RSSSF uae97: \"Bottom-4 enter second phase second division\") e ficou em "
+                       "6º, abaixo da linha dos 4 que sobem (\"6.Al-Sha'ab 18 6 6 6 24-27 24\"; \"Promoted: Kalba Union, "
+                       "Al-Ahli, Jazeera, and Bani Yas\"); fora de 1997/98"},
+    2000: {"Baniyas": "perdeu a repescagem (RSSSF uae00: Emirates e Bani Yas na \"Relegation Playoff\", o Bani Yas abaixo da "
+                      "linha de corte; Wikipédia en 1999–2000: relegated Baniyas e Al Khaleej); fora de 2000/01, e o "
+                      "Emirates joga 2000/01"},
+    2001: {"Emirates Club": "perdeu a repescagem (RSSSF uae01: \"Relegation Playoff [Mar 20] Sharjah 1-1 Emirates [6-5 pen]\" "
+                            "e \"Al-Emirates relegated\"); fora de 2001/02"},
+    2005: {"Dubai CSC": "perdeu a repescagem (RSSSF uae05: \"Promotion/Relegation Playoff [May 26] Dibba Al-H. 1-1 Dubai\"; "
+                        "o Dibba Al-Hisn joga a 1ª divisão em 2005/06 e o Dubai a 2ª: uae06, \"3.Dubai ... Promotion "
+                        "Playoff\" na 2ª divisão)"},
+    2012: {"Emirates Club": "4º da repescagem com a 2ª divisão (RSSSF uae2012: \"Promotion/Relegation Playoff\", \"4.Emirates "
+                            "3 0 0 3 3- 9 0 Relegated\"); fora de 2012/13",
+           "Sharjah": "3º da repescagem com a 2ª divisão (RSSSF uae2012: \"Promotion/Relegation Playoff\", \"3.Sharjah 3 2 0 1 "
+                      "3- 2 6 Relegated\"); fora de 2012/13"},
+}
+# marcado na tabela e ficou na 1ª divisão (sem a marca, com a nota)
+NAO_REBAIXADO = {
+    1992: {"Ittihad Kalba": "ganhou a repescagem (RSSSF uae92: \"Relegation Playoff: Kalba Utd. 1-1 Al Emirates [aet, 5-4 "
+                            "pen]\"); joga 1992/93"},
+    1998: {"Baniyas": "a marca \"Relegated\" da 1ª fase levou à \"Promotion/Relegation League\", que ele ganhou (RSSSF uae98: "
+                      "\"1.Bani Yas 16 10 5 1 31-13 35\" e \"Promoted: Al-Khaleej, Bani Yas (remain in first division)\"; "
+                      "\"Relegated: Kalba Union.\"); joga 1998/99"},
+    2000: {"Emirates Club": "ganhou a repescagem (RSSSF uae00: Emirates e Bani Yas na \"Relegation Playoff\"; Wikipédia en "
+                            "1999–2000: relegated Baniyas e Al Khaleej); joga 2000/01"},
+}
+# nota na linha da classificação (sem mudar a marca)
+NOTA_LINHA = {
+    1997: {"Ittihad Kalba": "foi à 2ª fase da 2ª divisão (RSSSF uae97: \"Bottom-4 enter second phase second division\") e "
+                            "voltou em 1º (\"Promoted: Kalba Union, Al-Ahli, Jazeera, and Bani Yas\"): joga 1997/98",
+           "Baniyas": "foi à 2ª fase da 2ª divisão (RSSSF uae97: \"Bottom-4 enter second phase second division\") e voltou "
+                      "em 4º (\"Promoted: Kalba Union, Al-Ahli, Jazeera, and Bani Yas\"): joga 1997/98"},
+    2017: {"Al-Shabab de Dubai": "fora de 2017/18: fundiu-se com o Al-Ahli e o Dubai no Shabab Al-Ahli (RSSSF uae2018: "
+                                 "\"Al-Ahli, Al-Shabab Al-Arabi and Dubai merged into Shabab Al-Ahli Dubai\")"},
+}
+# vice que muda por decisão do Guilherme: ano em que a temporada termina -> (clube, nota)
+VICE = {
+    2004: ("Shabab Al-Ahli", "vice: Shabab Al-Ahli (D-309, 02/01/2027), 2º da tabela do grupo do título na RSSSF (uae04: 13 "
+                             "pontos contra 7 do Al-Shabab; D-74) e um dos dois clubes da vaga na Liga dos Campeões da AFC "
+                             "de 2005 na Wikipédia en (2003–04 UAE Football League), com o Al-Ain; a lista de campeões da "
+                             "Wikipédia en dá o Al-Shabab"),
+}

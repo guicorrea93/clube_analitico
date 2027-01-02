@@ -6,13 +6,14 @@ Gerado por `python coleta/uae-1/relatorio.py` depois do `importar.py`. Pacote em
 UAE Pro League depois. O título de 1973/74 (Al-Oroba, hoje Sharjah) era "experimental" e foi declarado oficial pela
 federação em 2001. 1990/91 (Guerra do Golfo) e 2019/20 (covid) sem campeão. Os torneios regionais de antes de 1973
 ficam de fora. Campeão e vice: a lista da Wikipédia em inglês ("UAE Pro League"), igual à da RSSSF (`uaechamp.html`) nas
-53 temporadas. Títulos: Al-Ain 15, Shabab Al-Ahli 9, Al-Wasl 8, Sharjah 6, Al-Wahda 4, Al-Nasr 3, Al-Shabab 3, Al-Jazira 3.
+53 temporadas; em 2003/04 o vice é o Shabab Al-Ahli, 2º do grupo do título (D-309, 02/01/2027; a lista dá o Al-Shabab). Títulos: Al-Ain 15, Shabab Al-Ahli 9, Al-Wasl 8, Sharjah 6, Al-Wahda 4, Al-Nasr 3, Al-Shabab 3, Al-Jazira 3.
 
 **Fora do pacote:** a Copa do Presidente, a Copa da Liga, a Supercopa, a 2ª divisão, a repescagem e a "Super League" de
 1995/96 (torneio dos 6 primeiros depois da liga, ganho pelo Al-Nasr; o campeão oficial é o Sharjah, 1º da liga).
 
 **Fontes:** RSSSF (`data/coleta/uae-1/rsssf/`, pasta `tablesu/` do site: tabelas de vários anos de 1973/74 a 1996/97,
-a tabela de confrontos de 1993/94 e os jogos de 1997/98 a 2024/25, com autores dos gols até 2005/06); ogol (competição
+a tabela de confrontos de 1993/94 e os jogos de 1996/97 a 2024/25 (1996/97: as 18 rodadas da 1ª fase, sem o dia, e as 10
+da 2ª, que fecham as duas tabelas; RC5-605), com autores dos gols até 2005/06); ogol (competição
 "liga-emiradense", jogos de 2006/07 a 2025/26: `data/coleta/uae-1/ogol/` e `data/cache/ogol-uae-1/`, para os escudos);
 Wikipédia em inglês (campeões e vices; identidade dos clubes); site oficial da liga (uaeproleague.ae, 2008/09 em diante:
 `data/coleta/uae-1/uaepl/` e `data/cache/uaepl-uae-1/`, `baixar_uaepl.py`): estádio dos jogos de 2020/21 em diante (até
@@ -37,7 +38,11 @@ oficial quando a RSSSF dá a mesma (26 jogos de 2008/09). Rodada com intervalo d
 "[Dec 5,6]"; 1997/98 e 1999/00): jogo sem data, com "data entre ... (a página dá só o intervalo)" (D-228, 25/12/2026). Classificação: a tabela da RSSSF, com o campeão e o vice oficiais em cima (1997/98: a
 2ª fase e depois a 1ª; 2003/04: o grupo final e os playoffs de classificação). Pontos por vitória tirados da tabela: 2 até
 1994/95 (a tabela de 1987/88 fecha com 3) e 3 de 1995/96 em diante; bônus e punições em `ajuste_pontos`. Desempate do título
-(fase "Desempate do título", fora da tabela) em 1989/90, 1993/94 e 2005/06. Rebaixado: o marcado na tabela da RSSSF.
+(fase "Desempate do título", fora da tabela) em 1989/90, 1993/94 e 2005/06. Rebaixado (RC5-601, 02/01/2027): a linha "Relegated" da tabela da RSSSF
+(a "Relegation Playoff" não conta), o perdedor da repescagem e quem ficou na 2ª divisão pela 2ª fase de 1996/97
+(`explicacoes.REBAIXADO`); sem a marca quem ganhou a repescagem (`explicacoes.NAO_REBAIXADO`), com a prova na observação.
+Autores: as grafias do mesmo jogador que só diferem por acento, hífen, espaço, apóstrofo ou maiúscula ficam juntas no mesmo
+clube e temporada e em temporadas seguidas no mesmo clube (D-313).
 Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor, conferida com a ficha da temporada na
 Wikipédia en (2008/09 em diante; a diferença vai para a observação da edição); em 2011/12, 2016/17, 2020/21, 2022/23 e 2025/26, o do site oficial da liga
 (notícia "Golden Boot Legends"), que confere com a Wikipédia en (D-75, `ARTILHEIRO_OFICIAL`). 1998/99: a tabela da RSSSF dá 58 gols
@@ -52,9 +57,9 @@ gol é de pênalti, o pênalti conta como gol normal. Gols com autor do transfer
 em que somam o placar, lado a lado (o lado pelo placar depois de cada gol); os cartões do transfermarkt ficam fora (só
 tem os vermelhos).
 
-**Edições sem jogos:** 21 (1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97).
+**Edições sem jogos:** 20 (1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96).
 
-**Resumo:** 4581 jogos, 11693 gols com autor, 5209 cartões, 1092 jogos com estádio; sem público (nenhuma fonte acessível o tem).
+**Resumo:** 4701 jogos, 11693 gols com autor, 5209 cartões, 1092 jogos com estádio; sem público (nenhuma fonte acessível o tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -81,14 +86,14 @@ tem os vermelhos).
 | 1993/94 | 10 | 91 | 235 | 0 | RSSSF (tabela de confrontos) | Sharjah | Al-Ain |
 | 1994/95 | 10 | 0 | 0 | 0 | nenhuma | Al-Shabab de Dubai | Al-Ain |
 | 1995/96 | 10 | 0 | 0 | 0 | nenhuma | Sharjah | Al-Wasl |
-| 1996/97 | 10 | 0 | 0 | 0 | nenhuma | Al-Wasl | Al-Nasr de Dubai |
+| 1996/97 | 10 | 120 | 290 | 0 | RSSSF | Al-Wasl | Al-Nasr de Dubai |
 | 1997/98 | 10 | 146 | 388 | 0 | RSSSF | Al-Ain | Sharjah |
 | 1998/99 | 12 | 198 | 657 | 592 | RSSSF | Al-Wahda de Abu Dhabi | Al-Ain |
 | 1999/00 | 12 | 132 | 403 | 329 | RSSSF | Al-Ain | Al-Nasr de Dubai |
 | 2000/01 | 12 | 132 | 436 | 430 | RSSSF | Al-Wahda de Abu Dhabi | Shabab Al-Ahli |
 | 2001/02 | 12 | 132 | 466 | 466 | RSSSF | Al-Ain | Al-Jazira |
 | 2002/03 | 12 | 132 | 428 | 415 | RSSSF | Al-Ain | Al-Wahda de Abu Dhabi |
-| 2003/04 | 12 | 80 | 261 | 257 | RSSSF | Al-Ain | Al-Shabab de Dubai |
+| 2003/04 | 12 | 80 | 261 | 257 | RSSSF | Al-Ain | Shabab Al-Ahli |
 | 2004/05 | 14 | 160 | 542 | 525 | RSSSF | Al-Wahda de Abu Dhabi | Al-Ain |
 | 2005/06 | 12 | 133 | 472 | 144 | RSSSF | Shabab Al-Ahli | Al-Wahda de Abu Dhabi |
 | 2006/07 | 12 | 132 | 411 | 0 | ogol | Al-Wasl | Al-Wahda de Abu Dhabi |
@@ -233,8 +238,8 @@ tem os vermelhos).
 
 ### 1996/97
 
-- Formato: duas fases de pontos corridos (10 clubes e depois 6, com bônus; sem jogos: só as tabelas).
-- Jogos: nenhuma.
+- Formato: duas fases de pontos corridos (10 clubes e depois 6, com bônus).
+- Jogos: RSSSF.
 - duas fases: a 1ª com 10 clubes; os 6 primeiros foram à 2ª (o Al-Wahda com 3 pontos de bônus, no ajuste_pontos); os 4 últimos foram à 2ª fase da 2ª divisão (fora da edição). Ordem (D-02/D-74, bloco de 30/12/2026): a tabela da 2ª fase e depois os 4 últimos da 1ª.
 - Al-Wahda de Abu Dhabi: +3 ponto(s) na tabela da RSSSF (bônus da 1ª fase).
 
@@ -285,6 +290,7 @@ tem os vermelhos).
 - Formato: dois grupos de 6, grupo final de 4 e playoffs de classificação.
 - Jogos: RSSSF.
 - fase de grupos (2 grupos de 6), grupo final dos 2 primeiros de cada grupo e playoffs de ida e volta pelo 5º, 7º, 9º e 11º lugares; sem rebaixamento.
+- vice: Shabab Al-Ahli (D-309, 02/01/2027), 2º da tabela do grupo do título na RSSSF (uae04: 13 pontos contra 7 do Al-Shabab; D-74) e um dos dois clubes da vaga na Liga dos Campeões da AFC de 2005 na Wikipédia en (2003–04 UAE Football League), com o Al-Ain; a lista de campeões da Wikipédia en dá o Al-Shabab.
 - Artilheiro: Farhad Majidi (Al-Wasl), 13.
 
 ### 2004/05

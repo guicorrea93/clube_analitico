@@ -46,8 +46,12 @@ def _novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
 
 
 def rsssf_jogos(fim: int) -> list[dict]:
+    return rsssf_jogos_de(ler_rsssf.pagina(fim)["jogos"], fim)
+
+
+def rsssf_jogos_de(jogos: list[dict], fim: int) -> list[dict]:
     saida = []
-    for j in ler_rsssf.pagina(fim)["jogos"]:
+    for j in jogos:
         if j["fora"] or re.search(r"(?i)relegation|promotion", j["bloco"] + " " + j["secao"]):
             continue
         m, v = clube(j["mandante"]), clube(j["visitante"])

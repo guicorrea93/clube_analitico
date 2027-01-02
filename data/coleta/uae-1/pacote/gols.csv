@@ -70,7 +70,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0027,Al-Wahda de Abu Dhabi,Abdulrahim Juma'a,45,,normal,RSSSF
 1999-0027,Al-Wahda de Abu Dhabi,Fayez Ismail,89,,normal,RSSSF
 1999-0028,Shabab Al-Ahli,Antonio Cabrera,32,,normal,RSSSF
-1999-0030,Al-Jazira,Joël Tiéhi,5,,normal,RSSSF
+1999-0030,Al-Jazira,Joel Tiéhi,5,,normal,RSSSF
 1999-0030,Al-Jazira,Youssouf Hassan,10,,normal,RSSSF
 1999-0030,Al-Jazira,Maman Sherif,15,,normal,RSSSF
 1999-0030,Al-Jazira,Maman Sherif,63,,normal,RSSSF
@@ -129,7 +129,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0060,Al-Ain,Jassem Toufiq,36,,normal,RSSSF
 1999-0060,Al-Ain,Sido Traoré,55,,normal,RSSSF
 1999-0060,Al-Ain,Salam Jawhar,55,,normal,RSSSF
-1999-0061,Khor Fakkan,Rashid Bin-Mahmoud,19,,normal,RSSSF
+1999-0061,Khor Fakkan,Rashid Bin Mahmoud,19,,normal,RSSSF
 1999-0061,Khor Fakkan,Saeed Anan,90,,normal,RSSSF
 1999-0061,Shabab Al-Ahli,Youssouf Atiq,74,,normal,RSSSF
 1999-0062,Baniyas,Campo Romeo,23,,penalti,RSSSF
@@ -281,7 +281,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0110,Al-Nasr de Dubai,Moussa Juma'a,87,,normal,RSSSF
 1999-0111,Al-Ain,Sido Traoré,7,,normal,RSSSF
 1999-0111,Al-Ain,Sido Traoré,89,,normal,RSSSF
-1999-0111,Shabab Al-Ahli,Shéhab Abdullah,17,,normal,RSSSF
+1999-0111,Shabab Al-Ahli,Shehab Abdullah,17,,normal,RSSSF
 1999-0111,Shabab Al-Ahli,Fouad Khalil,62,,normal,RSSSF
 1999-0111,Shabab Al-Ahli,Youssouf Atiq,72,,normal,RSSSF
 1999-0114,Al-Wahda de Abu Dhabi,Yasser Salem,7,,normal,RSSSF
@@ -293,8 +293,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0115,Shabab Al-Ahli,Youssouf Atiq,90,,normal,RSSSF
 1999-0115,Al-Wasl,Ismail Rashed,47,,normal,RSSSF
 1999-0115,Al-Wasl,Mohamed Omar,66,,normal,RSSSF
-1999-0116,Al-Jazira,Joël Tiéhi,65,,normal,RSSSF
-1999-0116,Al-Jazira,Joël Tiéhi,77,,normal,RSSSF
+1999-0116,Al-Jazira,Joel Tiéhi,65,,normal,RSSSF
+1999-0116,Al-Jazira,Joel Tiéhi,77,,normal,RSSSF
 1999-0117,Al-Shabab de Dubai,Youssouf Fekri,79,,normal,RSSSF
 1999-0117,Khor Fakkan,Rashid Bin Mahmoud,20,,normal,RSSSF
 1999-0117,Khor Fakkan,Rashid Bin Mahmoud,25,,normal,RSSSF
@@ -335,7 +335,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0126,Al-Wasl,Omar Sultan,15,,normal,RSSSF
 1999-0126,Al-Wasl,Zoheir Bakhit,25,,normal,RSSSF
 1999-0126,Al-Wasl,Mohamed Omar,90,,normal,RSSSF
-1999-0127,Al-Jazira,Joël Tiéhi,37,,penalti,RSSSF
+1999-0127,Al-Jazira,Joel Tiéhi,37,,penalti,RSSSF
 1999-0127,Al-Wahda de Abu Dhabi,Lamine Conte,25,,normal,RSSSF
 1999-0127,Al-Wahda de Abu Dhabi,Lamine Conte,79,,normal,RSSSF
 1999-0127,Al-Wahda de Abu Dhabi,Khalaf Salem,38,,contra,RSSSF
@@ -396,7 +396,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0147,Al-Shabab de Dubai,Jassem Al-Howaidi,35,,normal,RSSSF
 1999-0147,Al-Shabab de Dubai,Bakhit Saad,72,,normal,RSSSF
 1999-0147,Al-Shaab,Mouloud Mouzakkar,40,,normal,RSSSF
-1999-0148,Al-Jazira,Joël Tiéhi,90,,normal,RSSSF
+1999-0148,Al-Jazira,Joel Tiéhi,90,,normal,RSSSF
 1999-0148,Al-Nasr de Dubai,Mohamed Ibrahim,78,,normal,RSSSF
 1999-0149,Khor Fakkan,Saeed Annan,50,,normal,RSSSF
 1999-0149,Al-Ain,Fahad Al-Noways,70,,normal,RSSSF
@@ -428,9 +428,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0156,Shabab Al-Ahli,Ahmed Shah,71,,normal,RSSSF
 1999-0156,Shabab Al-Ahli,Fouad Khalil,80,,normal,RSSSF
 1999-0157,Al-Shaab,Mouloud Mouzakkar,34,,normal,RSSSF
-1999-0157,Al-Jazira,Joël Tiéhi,63,,normal,RSSSF
-1999-0157,Al-Jazira,Joël Tiéhi,65,,normal,RSSSF
-1999-0157,Al-Jazira,Joël Tiéhi,90,,normal,RSSSF
+1999-0157,Al-Jazira,Joel Tiéhi,63,,normal,RSSSF
+1999-0157,Al-Jazira,Joel Tiéhi,65,,normal,RSSSF
+1999-0157,Al-Jazira,Joel Tiéhi,90,,normal,RSSSF
 1999-0157,Al-Jazira,Mohamed Abdullah,28,,normal,RSSSF
 1999-0158,Sharjah,Ali-Thani Juma'a,78,,normal,RSSSF
 1999-0159,Al-Wasl,Nasser Khamis,5,,normal,RSSSF
@@ -445,7 +445,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0160,Al-Ain,Hilal Saeed,61,,normal,RSSSF
 1999-0160,Al-Wahda de Abu Dhabi,Fahad Massoud,4,,normal,RSSSF
 1999-0160,Al-Wahda de Abu Dhabi,Bouri Lah,85,,normal,RSSSF
-1999-0161,Shabab Al-Ahli,Shéhab Abdullah,13,,normal,RSSSF
+1999-0161,Shabab Al-Ahli,Shehab Abdullah,13,,normal,RSSSF
 1999-0161,Al-Shaab,Jassem Al-Doukhi,7,,normal,RSSSF
 1999-0162,Al-Jazira,Maman Sharif,12,,normal,RSSSF
 1999-0162,Al-Jazira,Maman Sharif,57,,normal,RSSSF
@@ -477,8 +477,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0170,Khor Fakkan,Nabil Hamdoun,50,,normal,RSSSF
 1999-0171,Ras Al Khaimah,Mohamed Hassan,63,,normal,RSSSF
 1999-0171,Ras Al Khaimah,Khalifa Rashed,77,,normal,RSSSF
-1999-0171,Shabab Al-Ahli,Shéhab Abdullah,11,,normal,RSSSF
-1999-0171,Shabab Al-Ahli,Shéhab Abdullah,20,,normal,RSSSF
+1999-0171,Shabab Al-Ahli,Shehab Abdullah,11,,normal,RSSSF
+1999-0171,Shabab Al-Ahli,Shehab Abdullah,20,,normal,RSSSF
 1999-0171,Shabab Al-Ahli,Youssouf Atiq,12,,normal,RSSSF
 1999-0171,Shabab Al-Ahli,Youssouf Atiq,67,,normal,RSSSF
 1999-0171,Shabab Al-Ahli,Youssouf Atiq,81,,normal,RSSSF
@@ -532,7 +532,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0183,Baniyas,Saleh Ismail,90,,normal,RSSSF
 1999-0183,Al-Wahda de Abu Dhabi,Bouri Lah,29,,normal,RSSSF
 1999-0184,Khor Fakkan,Nabil Hamdan,42,,normal,RSSSF
-1999-0184,Khor Fakkan,Rashid Bin-Mahmoud,90,,normal,RSSSF
+1999-0184,Khor Fakkan,Rashid Bin Mahmoud,90,,normal,RSSSF
 1999-0184,Al-Shabab de Dubai,Walid Obaid,65,,normal,RSSSF
 1999-0184,Al-Shabab de Dubai,Youssouf Fekri,69,,normal,RSSSF
 1999-0185,Shabab Al-Ahli,Nasser Khamis,10,,contra,RSSSF
@@ -542,7 +542,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0186,Sharjah,Saeed Al-Kas,67,,normal,RSSSF
 1999-0187,Al-Jazira,Hussein Sohail,22,,normal,RSSSF
 1999-0187,Al-Jazira,Tareq Iqab,59,,normal,RSSSF
-1999-0187,Khor Fakkan,Rashid Bin-Mahmoud,3,,normal,RSSSF
+1999-0187,Khor Fakkan,Rashid Bin Mahmoud,3,,normal,RSSSF
 1999-0187,Khor Fakkan,Saeed Annan,26,,normal,RSSSF
 1999-0188,Al-Nasr de Dubai,Mohamed Omar,9,,normal,RSSSF
 1999-0188,Al-Nasr de Dubai,Mohamed Omar,51,,normal,RSSSF
@@ -582,7 +582,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0195,Al-Shabab de Dubai,Mohamed Ali,13,,normal,RSSSF
 1999-0196,Khor Fakkan,Saeed Annan,40,,normal,RSSSF
 1999-0196,Khor Fakkan,Saeed Annan,54,,normal,RSSSF
-1999-0196,Khor Fakkan,Rashid Bin-Mahmoud,76,,penalti,RSSSF
+1999-0196,Khor Fakkan,Rashid Bin Mahmoud,76,,penalti,RSSSF
 1999-0196,Khor Fakkan,Nabil Hamdan,83,,normal,RSSSF
 1999-0196,Shabab Al-Ahli,Antonio Cabrera,14,,normal,RSSSF
 1999-0196,Shabab Al-Ahli,Youssouf Atiq,24,,normal,RSSSF
@@ -686,7 +686,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0029,Emirates Club,Saeed Ismail,90,,normal,RSSSF
 2000-0030,Ittihad Kalba,Hassan Saeed,73,,normal,RSSSF
 2000-0030,Ittihad Kalba,Ibrahim Mohamed,90,,normal,RSSSF
-2000-0030,Al-Jazira,Joël Tiéhi,87,,normal,RSSSF
+2000-0030,Al-Jazira,Joel Tiéhi,87,,normal,RSSSF
 2000-0031,Al-Shaab,Jassem Al-Doukhi,20,,penalti,RSSSF
 2000-0031,Al-Shaab,Roberto Nilson,73,,normal,RSSSF
 2000-0031,Al-Ain,Gharib Hareb,15,,normal,RSSSF
@@ -737,7 +737,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0046,Al-Wahda de Abu Dhabi,Bouri Lah,48,,normal,RSSSF
 2000-0046,Al-Wahda de Abu Dhabi,Yasser Salem,89,,normal,RSSSF
 2000-0047,Al-Jazira,Hussein Soheil,65,,normal,RSSSF
-2000-0047,Al-Jazira,Joël Tiéhi,79,,normal,RSSSF
+2000-0047,Al-Jazira,Joel Tiéhi,79,,normal,RSSSF
 2000-0049,Al-Wahda de Abu Dhabi,Lamine Conte,51,,penalti,RSSSF
 2000-0049,Al-Wahda de Abu Dhabi,Haydar Ali,72,,normal,RSSSF
 2000-0049,Al-Wahda de Abu Dhabi,Bouri Lah,77,,normal,RSSSF
@@ -747,7 +747,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0049,Baniyas,Romeo Campo,89,,normal,RSSSF
 2000-0050,Al-Shaab,Roberto Nilson,67,,normal,RSSSF
 2000-0051,Al-Shabab de Dubai,Youssouf Fekri,37,,normal,RSSSF
-2000-0051,Al-Jazira,Joël Tiéhi,28,,normal,RSSSF
+2000-0051,Al-Jazira,Joel Tiéhi,28,,normal,RSSSF
 2000-0052,Khor Fakkan,Morad Al-Shabi,80,,normal,RSSSF
 2000-0053,Al-Ain,Gharib Hareb,72,,normal,RSSSF
 2000-0053,Al-Ain,Hilal Saeed,79,,penalti,RSSSF
@@ -762,7 +762,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0056,Khor Fakkan,Morad Al-Shabi,85,,normal,RSSSF
 2000-0056,Khor Fakkan,Nabil Hamdan,90,,normal,RSSSF
 2000-0058,Al-Jazira,Tarek Ali,27,,normal,RSSSF
-2000-0058,Al-Jazira,Joël Tiéhi,45,,normal,RSSSF
+2000-0058,Al-Jazira,Joel Tiéhi,45,,normal,RSSSF
 2000-0060,Emirates Club,Ricardo Anderson,54,,normal,RSSSF
 2000-0060,Emirates Club,Salem Al-Khabouri,70,,normal,RSSSF
 2000-0062,Al-Shaab,Adel Mohamed,81,,normal,RSSSF
@@ -903,8 +903,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0126,Emirates Club,Mustapha Mustawdeh,57,,normal,RSSSF
 2000-0126,Al-Jazira,Mohamed Abdullah,39,,normal,RSSSF
 2000-0126,Al-Jazira,Mohamed Abdullah,90,,normal,RSSSF
-2000-0126,Al-Jazira,Joel Tiehi,90,,normal,RSSSF
-2000-0127,Al-Jazira,Joel Tiehi,21,,normal,RSSSF
+2000-0126,Al-Jazira,Joel Tiéhi,90,,normal,RSSSF
+2000-0127,Al-Jazira,Joel Tiéhi,21,,normal,RSSSF
 2000-0127,Al-Jazira,Emmanuel Ogudo,52,,normal,RSSSF
 2000-0127,Al-Jazira,Mohamed Abdullah,82,,normal,RSSSF
 2000-0127,Al-Ain,Majed Al-Owayyes,7,,normal,RSSSF
@@ -939,10 +939,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0006,Al-Fujairah,Saeed Mohamed,85,,normal,RSSSF
 2001-0006,Al-Fujairah,Hassan Abdullah,86,,normal,RSSSF
 2001-0006,Al-Jazira,Emmanuel Abidi,5,,normal,RSSSF
-2001-0006,Al-Jazira,Joel Tiehi,12,,normal,RSSSF
-2001-0006,Al-Jazira,Joel Tiehi,34,,normal,RSSSF
-2001-0006,Al-Jazira,Joel Tiehi,51,,normal,RSSSF
-2001-0006,Al-Jazira,Joel Tiehi,59,,normal,RSSSF
+2001-0006,Al-Jazira,Joel Tiéhi,12,,normal,RSSSF
+2001-0006,Al-Jazira,Joel Tiéhi,34,,normal,RSSSF
+2001-0006,Al-Jazira,Joel Tiéhi,51,,normal,RSSSF
+2001-0006,Al-Jazira,Joel Tiéhi,59,,normal,RSSSF
 2001-0006,Al-Jazira,Mohamed Abdullah,71,,penalti,RSSSF
 2001-0006,Al-Jazira,Mohamed Abdullah,90,4,normal,RSSSF
 2001-0006,Al-Jazira,Tareq Iqab,82,,normal,RSSSF
@@ -957,7 +957,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0009,Al-Nasr de Dubai,Eissa Juma'a,85,,normal,RSSSF
 2001-0009,Ittihad Kalba,Hassan Saeed,31,,normal,RSSSF
 2001-0009,Ittihad Kalba,Ibrahim Mohamed,66,,normal,RSSSF
-2001-0010,Al-Jazira,Joel Tiehi,40,,normal,RSSSF
+2001-0010,Al-Jazira,Joel Tiéhi,40,,normal,RSSSF
 2001-0010,Al-Wasl,Bakhit Obaid,7,,normal,RSSSF
 2001-0010,Al-Wasl,Homaid Youssouf,81,,normal,RSSSF
 2001-0011,Al-Shabab de Dubai,Roberto Nilson,14,,normal,RSSSF
@@ -984,15 +984,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0017,Al-Wahda de Abu Dhabi,Yasser Salem,81,,normal,RSSSF
 2001-0018,Al-Shabab de Dubai,Baba Adamo,33,,normal,RSSSF
 2001-0018,Al-Shabab de Dubai,Roberto Nilson,79,,normal,RSSSF
-2001-0018,Al-Jazira,Joel Tiehi,73,,penalti,RSSSF
+2001-0018,Al-Jazira,Joel Tiéhi,73,,penalti,RSSSF
 2001-0019,Al-Wasl,Farhad Majidi,54,,normal,RSSSF
 2001-0019,Shabab Al-Ahli,Eissa Morad,60,,normal,RSSSF
 2001-0020,Ittihad Kalba,Mustapha Za'anani,32,,contra,RSSSF
 2001-0020,Ittihad Kalba,Abdulkarim Hassan,57,,normal,RSSSF
 2001-0022,Al-Wahda de Abu Dhabi,Stephen Dairy,7,,normal,RSSSF
 2001-0022,Al-Wahda de Abu Dhabi,Adel Matar,52,,normal,RSSSF
-2001-0023,Al-Jazira,Joel Tiehi,29,,penalti,RSSSF
-2001-0023,Al-Jazira,Joel Tiehi,39,,normal,RSSSF
+2001-0023,Al-Jazira,Joel Tiéhi,29,,penalti,RSSSF
+2001-0023,Al-Jazira,Joel Tiéhi,39,,normal,RSSSF
 2001-0023,Al-Jazira,Emmanuel Abedi,41,,normal,RSSSF
 2001-0023,Al-Jazira,Hassan Soheil,52,,normal,RSSSF
 2001-0023,Emirates Club,Mustapha Mostawdeh,48,,normal,RSSSF
@@ -1001,7 +1001,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0024,Al-Wahda de Abu Dhabi,Mohamed Salem Al-Enazi,38,,normal,RSSSF
 2001-0024,Al-Wahda de Abu Dhabi,Mohamed Salem Al-Enazi,49,,normal,RSSSF
 2001-0024,Al-Wahda de Abu Dhabi,Mohamed Salem Al-Enazi,87,,normal,RSSSF
-2001-0024,Al-Jazira,Joel Tiehi,27,,normal,RSSSF
+2001-0024,Al-Jazira,Joel Tiéhi,27,,normal,RSSSF
 2001-0024,Al-Jazira,Saleh Abdullah,69,,normal,RSSSF
 2001-0025,Al-Wasl,Farhad Majidi,90,2,normal,RSSSF
 2001-0026,Al-Shabab de Dubai,Walid Obaid,86,,normal,RSSSF
@@ -1036,7 +1036,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0033,Al-Shaab,Mamadou Diop,61,,normal,RSSSF
 2001-0033,Al-Shaab,Mamadou Diop,90,,normal,RSSSF
 2001-0033,Al-Shaab,Khaled Al-Doukhi,85,,normal,RSSSF
-2001-0034,Al-Jazira,Joel Tiehi,88,,normal,RSSSF
+2001-0034,Al-Jazira,Joel Tiéhi,88,,normal,RSSSF
 2001-0035,Al-Nasr de Dubai,Kazem Ali,15,,normal,RSSSF
 2001-0035,Al-Nasr de Dubai,Ricardo Sergio,31,,normal,RSSSF
 2001-0035,Al-Jazira,Hussein Hoheil,28,,normal,RSSSF
@@ -1102,7 +1102,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0052,Sharjah,Saeed Al-Kas,77,,normal,RSSSF
 2001-0053,Al-Jazira,Emmanuel Abedi,10,,normal,RSSSF
 2001-0053,Al-Jazira,Hussein Soheil,14,,normal,RSSSF
-2001-0053,Al-Jazira,Joel Tiehi,17,,normal,RSSSF
+2001-0053,Al-Jazira,Joel Tiéhi,17,,normal,RSSSF
 2001-0054,Al-Shaab,Sheikh Diop,59,,normal,RSSSF
 2001-0054,Al-Shaab,Johnny Giert,74,,normal,RSSSF
 2001-0055,Al-Wasl,Mohamed Obaid,13,,normal,RSSSF
@@ -1170,7 +1170,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0074,Al-Wasl,Rashidi Al-Dawoodi,81,,normal,RSSSF
 2001-0074,Al-Wasl,Farhad Majidi,90,2,normal,RSSSF
 2001-0074,Al-Jazira,Hussein Soheil,31,,normal,RSSSF
-2001-0074,Al-Jazira,Joel Tiehi,66,,normal,RSSSF
+2001-0074,Al-Jazira,Joel Tiéhi,66,,normal,RSSSF
 2001-0074,Al-Jazira,Emmanuel Abedi,76,,normal,RSSSF
 2001-0075,Ittihad Kalba,Qahtan Jathir,24,,normal,RSSSF
 2001-0075,Ittihad Kalba,Abdulkarim Hassan,72,,normal,RSSSF
@@ -1194,7 +1194,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0080,Al-Shaab,Sheikh Diop,43,,normal,RSSSF
 2001-0080,Ittihad Kalba,Qahtan Jathir,46,,normal,RSSSF
 2001-0081,Al-Jazira,Youssouf Hassan,16,,normal,RSSSF
-2001-0081,Al-Jazira,Joel Tiehi,36,,normal,RSSSF
+2001-0081,Al-Jazira,Joel Tiéhi,36,,normal,RSSSF
 2001-0081,Al-Shabab de Dubai,Bakhit Saad,87,,normal,RSSSF
 2001-0082,Sharjah,Saeed Al-Kas,43,,normal,RSSSF
 2001-0082,Sharjah,Khaled Al-Doukhi,84,,normal,RSSSF
@@ -1368,7 +1368,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0007,Al-Shabab de Dubai,Walid Obaid,80,,normal,RSSSF
 2002-0008,Al-Wahda de Abu Dhabi,Mohammed Al-Anazi,17,,normal,RSSSF
 2002-0008,Al-Wahda de Abu Dhabi,Lamine Conte,28,,penalti,RSSSF
-2002-0008,Al-Wahda de Abu Dhabi,Haider Alu-Ali,81,,normal,RSSSF
+2002-0008,Al-Wahda de Abu Dhabi,Haider Alu Ali,81,,normal,RSSSF
 2002-0008,Al-Wahda de Abu Dhabi,Ismail Matar,87,,normal,RSSSF
 2002-0009,Shabab Al-Ahli,Faysal Khalil,28,,normal,RSSSF
 2002-0009,Al-Nasr de Dubai,Walid Murad,77,,normal,RSSSF
@@ -1769,7 +1769,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0117,Al-Shaab,Abdulrahman Ibrahim,87,,penalti,RSSSF
 2002-0117,Al-Shaab,Nabil Ibrahim,90,2,normal,RSSSF
 2002-0117,Al-Wahda de Abu Dhabi,Abdulrahim Juma,81,,normal,RSSSF
-2002-0118,Baniyas,Abdulla Traoré,66,,normal,RSSSF
+2002-0118,Baniyas,Abdulla Traore,66,,normal,RSSSF
 2002-0118,Al-Nasr de Dubai,Ahmed Bahja,41,,normal,RSSSF
 2002-0118,Al-Nasr de Dubai,Ahmed Bahja,47,,normal,RSSSF
 2002-0118,Al-Nasr de Dubai,Essa Juma,90,1,normal,RSSSF
@@ -3023,7 +3023,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0002,Al-Wasl,Khaled Drawish,84,,normal,RSSSF
 2006-0002,Sharjah,Kahmer Ahmed,16,,normal,RSSSF
 2006-0002,Sharjah,Said Al-Kass,54,,normal,RSSSF
-2006-0002,Sharjah,Abdelaziz Al Anbari,52,,normal,RSSSF
+2006-0002,Sharjah,Abdel Aziz Al Anbari,52,,normal,RSSSF
 2006-0003,Baniyas,Abdalah Bashir,25,,normal,RSSSF
 2006-0003,Baniyas,Adel Habosh,47,,normal,RSSSF
 2006-0003,Dibba Al-Hisn,Marcos,67,,normal,RSSSF
@@ -3150,7 +3150,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0045,Al-Shabab de Dubai,Adel Abdallah,5,,normal,RSSSF
 2006-0045,Al-Shabab de Dubai,Salem Saad,50,,normal,RSSSF
 2006-0045,Al-Ain,Shehab Ahmed,43,,normal,RSSSF
-2006-0046,Sharjah,Saeed Al Kas,5,,normal,RSSSF
+2006-0046,Sharjah,Saeed Al-Kas,5,,normal,RSSSF
 2006-0046,Sharjah,Abdel Aziz Al Anbari,16,,normal,RSSSF
 2006-0046,Sharjah,Abdel Aziz Al Anbari,77,,normal,RSSSF
 2006-0046,Sharjah,Abdallah Souhail,28,,normal,RSSSF
@@ -7326,7 +7326,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0002,Sharjah,Igor Coronado,40,,normal,site oficial
 2019-0002,Sharjah,Welliton,49,,normal,site oficial
 2019-0003,Al-Wasl,Lima,10,,normal,site oficial
-2019-0003,Al-Wasl,Fabio de Lima,51,,normal,site oficial
+2019-0003,Al-Wasl,Fabio De Lima,51,,normal,site oficial
 2019-0003,Al-Wasl,Salem Al-Azizi,82,,normal,site oficial
 2019-0004,Al-Fujairah,M. Benyettou,20,,normal,site oficial
 2019-0004,Baniyas,Pedro Conde,61,,normal,site oficial
@@ -7368,7 +7368,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0010,Al-Nasr de Dubai,Marquinhos Gabriel,53,,normal,site oficial
 2019-0010,Sharjah,Welliton,86,,normal,site oficial
 2019-0011,Baniyas,L. George,15,,normal,site oficial
-2019-0011,Al-Wasl,Fabio de Lima,61,,normal,site oficial
+2019-0011,Al-Wasl,Fabio De Lima,61,,normal,site oficial
 2019-0012,Al-Dhafra,Ahmed Al Abri,18,,normal,site oficial
 2019-0012,Al-Ain,I. Diaky,80,,normal,site oficial
 2019-0012,Al-Ain,I. Diaky,87,,normal,site oficial
@@ -7404,11 +7404,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0021,Al-Wahda de Abu Dhabi,S. Tagliabúe,12,,normal,site oficial
 2019-0021,Al-Wahda de Abu Dhabi,S. Tagliabúe,53,,normal,site oficial
 2019-0021,Al-Wasl,Khamis Ismael,80,,normal,site oficial
-2019-0021,Al-Wahda de Abu Dhabi,Ahmed Al Akberi,87,,normal,site oficial
+2019-0021,Al-Wahda de Abu Dhabi,Ahmed Al-Akberi,87,,normal,site oficial
 2019-0021,Al-Wahda de Abu Dhabi,M. Batna,90,2,normal,site oficial
 2019-0022,Al-Jazira,Ali Mabkhout,7,,normal,site oficial
 2019-0022,Al-Jazira,E. Asante,43,,normal,site oficial
-2019-0022,Al-Jazira,Khalifa Al Hammadi,67,,normal,site oficial
+2019-0022,Al-Jazira,Khalifa Alhammadi,67,,normal,site oficial
 2019-0022,Al-Jazira,Leonardo,70,,normal,site oficial
 2019-0022,Ajman,A. Hermach,79,,normal,site oficial
 2019-0022,Al-Jazira,Khalfan Mubarak,85,,normal,site oficial
@@ -7453,7 +7453,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0034,Al-Fujairah,M. Benyettou,39,,normal,site oficial
 2019-0034,Al-Ain,I. Diaky,78,,normal,site oficial
 2019-0034,Al-Fujairah,Khalid Mubarak,88,,normal,site oficial
-2019-0035,Al-Jazira,Khalifa Al Hammadi,70,,normal,site oficial
+2019-0035,Al-Jazira,Khalifa Alhammadi,70,,normal,site oficial
 2019-0035,Sharjah,Welliton,72,,normal,site oficial
 2019-0036,Shabab Al-Ahli,Mohammed Marzooq,3,,normal,site oficial
 2019-0037,Baniyas,Pedro Conde,8,,normal,site oficial
@@ -7520,7 +7520,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0052,Al-Ain,M. Berg,67,,normal,site oficial
 2019-0053,Baniyas,Yousef Jaber,61,,normal,site oficial
 2019-0053,Al-Dhafra,Rashid Muhayer,68,,normal,site oficial
-2019-0053,Baniyas,Suhail Ahmed Al Noobi,83,,normal,site oficial
+2019-0053,Baniyas,Suhail Ahmed Alnoobi,83,,normal,site oficial
 2019-0054,Al-Jazira,Ali Mabkhout,9,,normal,site oficial
 2019-0054,Dibba Al-Fujairah,Darwish Juma Mohamed,29,,normal,site oficial
 2019-0054,Al-Jazira,Ali Mabkhout,31,,normal,site oficial
@@ -7528,14 +7528,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0054,Al-Jazira,Khalfan Mubarak,62,,normal,site oficial
 2019-0054,Dibba Al-Fujairah,D. Fettouhi,90,4,normal,site oficial
 2019-0055,Al-Wasl,Caio,15,,normal,site oficial
-2019-0055,Al-Wasl,Fabio de Lima,43,,normal,site oficial
+2019-0055,Al-Wasl,Fabio De Lima,43,,normal,site oficial
 2019-0055,Al-Wasl,Caio,46,,normal,site oficial
 2019-0055,Al-Fujairah,Khalid Mubarak,65,,normal,site oficial
-2019-0055,Al-Wasl,Fabio de Lima,69,,normal,site oficial
+2019-0055,Al-Wasl,Fabio De Lima,69,,normal,site oficial
 2019-0055,Al-Fujairah,Hilal Saeed,76,,normal,site oficial
 2019-0055,Al-Wasl,Caio,88,,normal,site oficial
 2019-0055,Al-Fujairah,O. Kossoko,90,4,normal,site oficial
-2019-0055,Al-Wasl,Fabio de Lima,90,5,normal,site oficial
+2019-0055,Al-Wasl,Fabio De Lima,90,5,normal,site oficial
 2019-0056,Al-Wahda de Abu Dhabi,S. Tagliabúe,33,,normal,site oficial
 2019-0056,Shabab Al-Ahli,Ismael Al Hammadi,63,,normal,site oficial
 2019-0056,Al-Wahda de Abu Dhabi,Leonardo,70,,normal,site oficial
@@ -7628,7 +7628,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0084,Baniyas,Pedro Conde,78,,normal,site oficial
 2019-0084,Baniyas,L. George,81,,normal,site oficial
 2019-0086,Baniyas,Pedro Conde,41,,normal,site oficial
-2019-0086,Baniyas,Suhail Ahmed Al Noobi,48,,normal,site oficial
+2019-0086,Baniyas,Suhail Ahmed Alnoobi,48,,normal,site oficial
 2019-0086,Baniyas,Pedro Conde,63,,normal,site oficial
 2019-0086,Dibba Al-Fujairah,M. Juma,72,,normal,site oficial
 2019-0086,Baniyas,Pedro Conde,77,,normal,site oficial
@@ -7649,7 +7649,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0090,Al-Jazira,Khalfan Mubarak,90,3,normal,site oficial
 2019-0091,Dibba Al-Fujairah,Yaseen Al Bakhit,24,,normal,site oficial
 2019-0091,Al-Wasl,Caio,39,,normal,site oficial
-2019-0091,Al-Wasl,Fabio de Lima,45,,normal,site oficial
+2019-0091,Al-Wasl,Fabio De Lima,45,,normal,site oficial
 2019-0092,Baniyas,M. Ortega,18,,normal,site oficial
 2019-0092,Baniyas,Robson,26,,normal,site oficial
 2019-0092,Baniyas,Haboush Saleh,31,,normal,site oficial
@@ -7694,7 +7694,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0106,Baniyas,M. Ortega,10,,normal,site oficial
 2019-0106,Baniyas,L. George,17,,normal,site oficial
 2019-0106,Al-Jazira,Ali Mabkhout,38,,normal,site oficial
-2019-0107,Al-Wasl,Fabio de Lima,13,,normal,site oficial
+2019-0107,Al-Wasl,Fabio De Lima,13,,normal,site oficial
 2019-0108,Emirates Club,C. Diabaté,81,,normal,site oficial
 2019-0108,Dibba Al-Fujairah,Yaser Al Juneibi,90,,normal,site oficial
 2019-0109,Al-Dhafra,Diego,14,,normal,site oficial
@@ -7723,7 +7723,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0117,Al-Dhafra,Rômulo,47,,normal,site oficial
 2019-0117,Al-Dhafra,Rômulo,79,,normal,site oficial
 2019-0117,Dibba Al-Fujairah,Yaseen Al Bakhit,88,,normal,site oficial
-2019-0118,Al-Wasl,Fabio de Lima,68,,normal,site oficial
+2019-0118,Al-Wasl,Fabio De Lima,68,,normal,site oficial
 2019-0118,Al-Wasl,Khamis Ismael,82,,normal,site oficial
 2019-0118,Emirates Club,C. Diabaté,90,,normal,site oficial
 2019-0119,Sharjah,Ryan Mendes,90,8,normal,site oficial
@@ -7746,7 +7746,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0124,Dibba Al-Fujairah,Diogo Acosta,42,,normal,site oficial
 2019-0124,Al-Nasr de Dubai,Júnior Dutra,45,,normal,site oficial
 2019-0125,Al-Wasl,Ali Saleh,23,,normal,site oficial
-2019-0125,Al-Wasl,Fabio de Lima,34,,normal,site oficial
+2019-0125,Al-Wasl,Fabio De Lima,34,,normal,site oficial
 2019-0125,Al-Dhafra,Khaled Ba Wazir,84,,normal,site oficial
 2019-0126,Al-Ain,T. Shiotani,14,,normal,site oficial
 2019-0126,Al-Ain,Rúben Ribeiro,59,,normal,site oficial
@@ -7783,7 +7783,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0134,Al-Fujairah,M. Benyettou,13,,normal,site oficial
 2019-0134,Dibba Al-Fujairah,Khalid Abdullah,28,,normal,site oficial
 2019-0134,Dibba Al-Fujairah,Yaseen Al Bakhit,89,,normal,site oficial
-2019-0135,Baniyas,Suhail Ahmed Al Noobi,3,,normal,site oficial
+2019-0135,Baniyas,Suhail Ahmed Alnoobi,3,,normal,site oficial
 2019-0135,Sharjah,Igor Coronado,35,,normal,site oficial
 2019-0135,Sharjah,Igor Coronado,74,,normal,site oficial
 2019-0136,Emirates Club,Kaio,7,,normal,site oficial
@@ -7824,7 +7824,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0144,Sharjah,Welliton,88,,normal,site oficial
 2019-0146,Dibba Al-Fujairah,Diogo Acosta,16,,normal,site oficial
 2019-0146,Al-Jazira,N. Barazite,66,,normal,site oficial
-2019-0146,Al-Jazira,Zayed Al Ameri,68,,normal,site oficial
+2019-0146,Al-Jazira,Zayed Alameri,68,,normal,site oficial
 2019-0146,Dibba Al-Fujairah,Diogo Acosta,90,,normal,site oficial
 2019-0147,Al-Nasr de Dubai,R. Fernández,61,,normal,site oficial
 2019-0147,Al-Nasr de Dubai,Habib Al Fardan,66,,normal,site oficial
@@ -7851,7 +7851,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0153,Al-Wasl,Ronaldo Mendes,29,,normal,site oficial
 2019-0153,Al-Jazira,Leonardo,41,,normal,site oficial
 2019-0153,Al-Wasl,G. Dwubeng,57,,normal,site oficial
-2019-0153,Al-Wasl,Fabio de Lima,64,,normal,site oficial
+2019-0153,Al-Wasl,Fabio De Lima,64,,normal,site oficial
 2019-0154,Baniyas,M. Ortega,49,,normal,site oficial
 2019-0154,Baniyas,Pedro Conde,65,,normal,site oficial
 2019-0155,Ittihad Kalba,G. Sio,2,,normal,site oficial
@@ -7859,7 +7859,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0155,Al-Ain,Mohammed Khalfan,16,,normal,site oficial
 2019-0155,Ittihad Kalba,G. Sio,46,,normal,site oficial
 2019-0156,Al-Wasl,Caio,45,,normal,site oficial
-2019-0156,Al-Wasl,Fabio de Lima,56,,normal,site oficial
+2019-0156,Al-Wasl,Fabio De Lima,56,,normal,site oficial
 2019-0156,Ajman,Vander,71,,normal,site oficial
 2019-0157,Al-Wahda de Abu Dhabi,Leonardo,9,,normal,site oficial
 2019-0157,Al-Wahda de Abu Dhabi,S. Tagliabúe,37,,normal,site oficial
@@ -7882,14 +7882,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0162,Ittihad Kalba,Salem Saleh,31,,normal,site oficial
 2019-0162,Baniyas,Pedro Conde,50,,normal,site oficial
 2019-0162,Baniyas,Pedro Conde,62,,normal,site oficial
-2019-0162,Ittihad Kalba,Ahmed Al Naqbi,88,,normal,site oficial
+2019-0162,Ittihad Kalba,Ahmed Alnaqbi,88,,normal,site oficial
 2019-0163,Al-Fujairah,M. Benyettou,2,,normal,site oficial
 2019-0163,Al-Fujairah,Fernando Gabriel,10,,normal,site oficial
 2019-0163,Al-Fujairah,M. Benyettou,19,,normal,site oficial
 2019-0163,Al-Dhafra,N. Milesi,21,,normal,site oficial
 2019-0163,Al-Fujairah,Ahmed Murad,55,,normal,site oficial
 2019-0163,Al-Fujairah,M. Benyettou,84,,normal,site oficial
-2019-0164,Al-Jazira,Zayed Al Ameri,73,,normal,site oficial
+2019-0164,Al-Jazira,Zayed Alameri,73,,normal,site oficial
 2019-0164,Al-Jazira,N. Barazite,89,,normal,site oficial
 2019-0164,Al-Jazira,Leonardo,90,4,normal,site oficial
 2019-0165,Shabab Al-Ahli,Mohammed Marzooq,12,,normal,site oficial
@@ -7902,11 +7902,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0167,Al-Wahda de Abu Dhabi,S. Tagliabúe,76,,normal,site oficial
 2019-0167,Al-Wahda de Abu Dhabi,S. Tagliabúe,84,,normal,site oficial
 2019-0167,Ajman,M. Thiam,87,,normal,site oficial
-2019-0168,Al-Wasl,Fabio de Lima,39,,normal,site oficial
+2019-0168,Al-Wasl,Fabio De Lima,39,,normal,site oficial
 2019-0168,Sharjah,Ali Al-Dhanhani,65,,normal,site oficial
 2019-0168,Al-Wasl,Ali Saleh,73,,normal,site oficial
 2019-0168,Sharjah,Igor Coronado,84,,normal,site oficial
-2019-0168,Al-Wasl,Fabio de Lima,90,4,normal,site oficial
+2019-0168,Al-Wasl,Fabio De Lima,90,4,normal,site oficial
 2019-0169,Sharjah,Igor Coronado,30,,normal,site oficial
 2019-0169,Al-Wahda de Abu Dhabi,Leonardo,40,,normal,site oficial
 2019-0169,Sharjah,Welliton,46,,normal,site oficial
@@ -8147,7 +8147,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0061,Sharjah,Ricardo Gomes,20,,normal,site oficial
 2020-0061,Sharjah,Ryan Mendes,39,,normal,site oficial
 2020-0061,Al-Nasr de Dubai,Brandley Mack-Olien Kuwas,46,,normal,site oficial
-2020-0061,Sharjah,Ali Aldhanhani,90,1,normal,site oficial
+2020-0061,Sharjah,Ali Al-Dhanhani,90,1,normal,site oficial
 2020-0062,Al-Wahda de Abu Dhabi,Sebastian Tagliabue,16,,normal,site oficial
 2020-0062,Khor Fakkan,Raphael Guimaraes,46,,normal,site oficial
 2020-0062,Al-Wahda de Abu Dhabi,Sebastian Tagliabue,51,,normal,site oficial
@@ -8165,7 +8165,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0067,Ajman,W. Owusu,80,,normal,site oficial
 2020-0068,Al-Wahda de Abu Dhabi,Sebastian Tagliabue,48,,normal,site oficial
 2020-0068,Ittihad Kalba,Mansour Albloushi,57,,normal,site oficial
-2020-0068,Al-Wahda de Abu Dhabi,Yahya AlGhassani,66,,normal,site oficial
+2020-0068,Al-Wahda de Abu Dhabi,Yahya Alghassani,66,,normal,site oficial
 2020-0069,Shabab Al-Ahli,Ahmed Khalil Sebait,29,,normal,site oficial
 2020-0069,Shabab Al-Ahli,Leonardo,85,,normal,site oficial
 2020-0070,Al-Jazira,Ali Mabkhout,11,,normal,site oficial
@@ -9978,7 +9978,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0181,Dibba Al-Fujairah,Jandir Breno Souza Silva,51,,normal,site oficial
 2023-0182,Shabab Al-Ahli,Igor Jesus Da Cruz,49,,normal,site oficial
 2024-0001,Al-Bataeh,Anatole Bertrand,6,,normal,site oficial
-2024-0001,Al-Wahda de Abu Dhabi,João Pedro,19,,normal,site oficial
+2024-0001,Al-Wahda de Abu Dhabi,Joao Pedro,19,,normal,site oficial
 2024-0001,Al-Bataeh,Alvaro De Oliveira,85,,normal,site oficial
 2024-0002,Sharjah,Caio Lucas,16,,normal,site oficial
 2024-0002,Ittihad Kalba,Filip Kiss,23,,normal,site oficial
@@ -11140,7 +11140,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0172,Al-Wasl,Joao Pedro,87,,normal,site oficial
 2025-0173,Al-Urooba de Fujairah,S. Jolacić,26,,normal,site oficial
 2025-0173,Al-Bataeh,Rafael Pereira,50,,normal,site oficial
-2025-0173,Al-Bataeh,Álvaro de Oliveira,75,,normal,site oficial
+2025-0173,Al-Bataeh,Alvaro De Oliveira,75,,normal,site oficial
 2025-0173,Al-Bataeh,A. Gʻaniyev,84,,normal,site oficial
 2025-0174,Shabab Al-Ahli,B. Planić,5,,normal,site oficial
 2025-0174,Dibba Al-Hisn,H. Jouini,32,,normal,site oficial

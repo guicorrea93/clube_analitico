@@ -67,7 +67,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(s[hj]arjah|oroba( \(sharjah\))?)$", "Sharjah"),   # Al-Oroba: o nome do Sharjah até 1974
     (r"^sha'?ab$", "Al-Shaab"),
     (r"^(khor ?fakkan|khal[ei]e?j)$", "Khor Fakkan"),
-    (r"^(ittihad( \(?kalba\)?)?|ittihad kalba|kalba (u|union|utd\.?))$", "Ittihad Kalba"),
+    (r"^(ittihad( \(?kalba\)?| k)?|ittihad kalba|kalba (u|union|utd\.?))$", "Ittihad Kalba"),   # "Ittihad K": uae97
     (r"^dibba al-h(isn|essen|\.)?$", "Dibba Al-Hisn"),
     (r"^bataeh$", "Al-Bataeh"),
     (r"^ajman$", "Ajman"),
