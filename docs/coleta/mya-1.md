@@ -60,6 +60,14 @@ só, com a data do início e "suspenso em ... e completado em ..." (D-259; 2018,
 2024/25, Yadanarbon x ISPE); o abandonado e jogado de novo ("[replay]") fica com o de novo. Sem intervalo de datas
 (D-228) na liga. Todas as edições são de fase única (a ordem não muda).
 
+**Recado da revisão de 02/01/2027 (MYA1-001 a 003 e o código comum):** as grafias do mesmo jogador no mesmo clube e
+temporada juntas (`importar.juntar_grafias_temporada` e `explicacoes.GRAFIAS`, 175 dos 182 pares; o nome mais
+completo); o número de homônimo da Wikipédia fora do nome ("Nyi Nyi Aung (Hantharwady, n. 2)"); o artilheiro só com duas
+fontes independentes (D-75): a Golden Boot da Wikipédia e o transfermarkt em 2017, 2019 e 2025/26, a soma dos gols com
+autor (as caixas da Wikipédia) e o transfermarkt em 2022 (2018 fica de fora: o transfermarkt dá 17 ao Mpande e ao
+Sylla); D-319: 2016 Southern Myanmar, 2018 Chinland e 2024/25 Rakhine United com a marca de rebaixado e a nota (ficaram
+pela desistência de outro); a cidade de época do Shan United (o Kanbawza, em Yangon até 2008/09).
+
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com todos os jogos); a tabela
 da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 
@@ -268,10 +276,12 @@ da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, os da m
 - o Nay Pyi Taw abandonou a liga no 2º turno: os 5 jogos que faltavam dele foram dados ao adversário por 3-0 (RSSSF: "awarded 0-3, Nay Pyi Taw forfeited"); o GFA x Yadanarbon também foi dado (0-3).
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 108 jogo(s) pelas caixas de jogo do artigo da Wikipédia (306 gols).
+- autor homônimo: as caixas da Wikipédia escrevem "Nyi Nyi Aung(2)" para separar dois jogadores de mesmo nome; fica "Nyi Nyi Aung (Hantharwady, n. 2)".
 - ogol: 124 placares iguais, 0 diferentes.
 - Wikipédia: 126 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 125 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Rakhine United: 22 9-7-6 25-26 x 22 9-7-6 25-25; tabela RSSSF x Wikipédia, Southern Myanmar: 22 5-8-9 19-25 x 22 5-8-9 19-24; tabela RSSSF x Wikipédia, Hantharwady United: 22 5-8-9 30-38 x 22 5-8-9 30-37.
+- Artilheiro: Keith Martu Nah (Ayeyawady United), 15; Christopher Chizoba (Shan United), 15.
 
 ### 2018
 
@@ -291,10 +301,12 @@ da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, os da m
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 117 jogo(s) pelas caixas de jogo do artigo da Wikipédia (372 gols).
+- autor homônimo: as caixas da Wikipédia escrevem "Nyi Nyi Aung(2)" para separar dois jogadores de mesmo nome; fica "Nyi Nyi Aung (Hantharwady, n. 2)".
 - ogol: 132 placares iguais, 0 diferentes.
 - Wikipédia: 129 placares iguais, 3 diferentes.
 - caixas da Wikipédia: 129 placares iguais, 3 diferentes.
 - Diferenças: 2019-05-12 Southern Myanmar 1-1 Hantharwady United (Wikipédia 0-0); 2019-05-12 Zwekapin United 1-2 Magwe (Wikipédia 1-1); 2019-08-17 Dagon Star United 5-3 Sagaing United (Wikipédia 5-2); 2019-05-12 Southern Myanmar 1-1 Hantharwady United (caixa da Wikipédia 0-0); 2019-05-12 Zwekapin United 1-2 Magwe (caixa da Wikipédia 1-1); 2019-08-17 Dagon Star United 5-3 Sagaing United (caixa da Wikipédia 5-2).
+- Artilheiro: Win Naing Soe (Yadanarbon), 18.
 
 ### 2020
 
@@ -303,6 +315,7 @@ da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, os da m
 - a liga parou de 24/03 a 21/08/2020 pela covid-19; na parada, o Chin United e o Zwekapin United desistiram e os jogos deles foram anulados (RSSSF: "withdrew; all results annulled", 21 jogos): a tabela válida tem 10 clubes e 90 jogos, e o Shan United é o campeão (decisão do Guilherme de 23/12/2026); os jogos anulados ficam fora.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 84 jogo(s) pelas caixas de jogo do artigo da Wikipédia (275 gols).
+- autor homônimo: as caixas da Wikipédia escrevem "Aung Moe Htwe(2)" para separar dois jogadores de mesmo nome; fica "Aung Moe Htwe (Hantharwady, n. 2)".
 - ogol: 90 placares iguais, 0 diferentes.
 - Wikipédia: 88 placares iguais, 2 diferentes.
 - caixas da Wikipédia: 90 placares iguais, 0 diferentes.
@@ -314,6 +327,7 @@ da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, os da m
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 80 jogo(s) pelas caixas de jogo do artigo da Wikipédia (264 gols).
+- autor homônimo: as caixas da Wikipédia escrevem "Aung Moe Htwe(1)" para separar dois jogadores de mesmo nome; fica "Aung Moe Htwe (Hantharwady, n. 1)".
 - ogol: 90 placares iguais, 0 diferentes.
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 88 placares iguais, 1 diferentes.
@@ -353,3 +367,4 @@ da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, os da m
 - Wikipédia: 128 placares iguais, 4 diferentes.
 - caixas da Wikipédia: 125 placares iguais, 1 diferentes.
 - Diferenças: 2025-09-16 Yangon United 3-0 ISPE (ogol 0-0); 2025-10-27 Sagaing United 2-2 Dagon Star United (ogol 0-1); 2026-03-03 Dagon Star United 1-0 Sagaing United (ogol 2-2); 2025-09-22 Sagaing United 3-2 Rakhine United (Wikipédia 2-2); 2025-09-29 Yadanarbon 7-3 Rakhine United (Wikipédia 7-2); 2025-10-20 Thitsar Arman 0-3 Rakhine United (Wikipédia 0-0); 2026-03-06 Dagon Port 5-3 Rakhine United (Wikipédia 5-2); 2025-09-29 Yadanarbon 7-3 Rakhine United (caixa da Wikipédia 7-2); tabela RSSSF x Wikipédia, Yangon United: 22 18-3-1 70-7 x 22 18-3-1 69-7; tabela RSSSF x Wikipédia, Yarmanya United: 22 1-3-18 17-80 x 22 1-3-18 17-79.
+- Artilheiro: Sa Aung Pyae Ko (Shan United), 17.

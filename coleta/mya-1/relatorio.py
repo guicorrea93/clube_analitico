@@ -77,6 +77,14 @@ só, com a data do início e "suspenso em ... e completado em ..." (D-259; 2018,
 2024/25, Yadanarbon x ISPE); o abandonado e jogado de novo ("[replay]") fica com o de novo. Sem intervalo de datas
 (D-228) na liga. Todas as edições são de fase única (a ordem não muda).
 
+**Recado da revisão de 02/01/2027 (MYA1-001 a 003 e o código comum):** as grafias do mesmo jogador no mesmo clube e
+temporada juntas (`importar.juntar_grafias_temporada` e `explicacoes.GRAFIAS`, 175 dos 182 pares; o nome mais
+completo); o número de homônimo da Wikipédia fora do nome ("Nyi Nyi Aung (Hantharwady, n. 2)"); o artilheiro só com duas
+fontes independentes (D-75): a Golden Boot da Wikipédia e o transfermarkt em 2017, 2019 e 2025/26, a soma dos gols com
+autor (as caixas da Wikipédia) e o transfermarkt em 2022 (2018 fica de fora: o transfermarkt dá 17 ao Mpande e ao
+Sylla); D-319: 2016 Southern Myanmar, 2018 Chinland e 2024/25 Rakhine United com a marca de rebaixado e a nota (ficaram
+pela desistência de outro); a cidade de época do Shan United (o Kanbawza, em Yangon até 2008/09).
+
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com todos os jogos); a tabela
 da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 
