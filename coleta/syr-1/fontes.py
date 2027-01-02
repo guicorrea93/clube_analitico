@@ -26,7 +26,7 @@ sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_syr import clube  # noqa: E402
-from explicacoes import DATA_CORRIGE, OGOL_CORRIGE, RETOMADA, SEM_DATA_RODADA, WIKI_CORRIGE  # noqa: E402
+from explicacoes import DATA_CORRIGE, NOTA_INTERVALO, OGOL_CORRIGE, RETOMADA, SEM_DATA_RODADA, WIKI_CORRIGE  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "syr-1"
 # clubes com todos os jogos anulados (2022/23: o Al-Jazira desistiu, "all their results were annulled"; o ogol tem os
@@ -224,7 +224,7 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         if j.get("intervalo") and not j["data"]:   # só o intervalo dos dias da rodada: sem a data (D-228)
             mes_ = _MESES.get(j["intervalo"].strip()[:3].lower())
             ano_ = ler_rsssf.anos(tp)[1 if mes_ and mes_ <= 6 else 0]
-            saida[-1]["obs"].append(entre_intervalo(j["intervalo"], ano_) or
+            saida[-1]["obs"].append(NOTA_INTERVALO.get((tp, j["intervalo"].strip())) or entre_intervalo(j["intervalo"], ano_) or
                                     f"sem a data do jogo: a RSSSF dá só os dias da rodada ([{j['intervalo']}])")
     for j in saida:   # o ano errado pela janela da temporada (explicacoes.DATA_CORRIGE)
         c = DATA_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
@@ -378,8 +378,10 @@ def wiki_tabela(tp: str) -> list[dict]:
 def soccerway(tp: str) -> list[dict]:
     """Os jogos da página de resultados do Soccerway (o feed que a própria página traz), guardados em
     data/coleta/syr-1/soccerway/<AAAA-AAAA>.json (como o kuw-1): [{"data" (o dia em Damasco, UTC+2), "rodada", "mandante",
-    "visitante", "gm", "gv"}]. Só 2010/11 está guardada (pendência de fonte de 30/12/2026: as datas dos jogos que vêm da
-    matriz da Wikipédia)."""
+    "visitante", "gm", "gv"}]. 2010/11 (pendência de fonte de 30/12/2026: as datas dos jogos que vêm da matriz da
+    Wikipédia); 2013 e 2014 (regra (h) de 02/01/2027, só para conferir o mando repetido da lista da RSSSF: os placares
+    batem, mas o Soccerway também repete o mando em muitos pares e inverte pares que a RSSSF dá um para cada lado; todos
+    os jogos foram em Damasco, o mando é só nominal, e a pendência continua fechada por falta de prova)."""
     ini, fim = ler_rsssf.anos(tp)
     arq = DADOS / "soccerway" / f"{ini}-{fim}.json"
     if not arq.exists():

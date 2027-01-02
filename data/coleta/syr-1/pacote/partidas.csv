@@ -1713,13 +1713,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199798-0180,1997/98,Liga,,26,1998-05-01,,Al-Ittihad de Alepo,Al-Shorta de Damasco,2,0,,,,,,,RSSSF,syr98,,
 199798-0181,1997/98,Liga,,26,1998-05-01,,Al-Yaqaza,Homs Al-Fidaa,2,2,,,,,,,RSSSF,syr98,,
 199798-0182,1997/98,Liga,,26,1998-05-01,,Al-Jihad,Al-Shoulah,0,0,,,,,,,RSSSF,syr98,,
-199899-0001,1998/99,Liga,,17,,,Al-Jaish de Damasco,Al-Jihad,5,0,,,,,,,RSSSF,syr99,,data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)
-199899-0002,1998/99,Liga,,17,,,Al-Horriya,Al-Shorta de Alepo,2,0,,,,,,,RSSSF,syr99,,data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)
-199899-0003,1998/99,Liga,,17,,,Teshrin,Al-Wahda de Damasco,1,1,,,,,,,RSSSF,syr99,,data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)
-199899-0004,1998/99,Liga,,17,,,Al-Karama,Al-Ahli de Damasco,0,1,,,,,,,RSSSF,syr99,,data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)
-199899-0005,1998/99,Liga,,17,,,Al-Ittihad de Alepo,Jabala,1,0,,,,,,,RSSSF,syr99,,data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)
-199899-0006,1998/99,Liga,,17,,,Al-Shorta de Damasco,Hottin,0,0,,,,,,,RSSSF,syr99,,data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)
-199899-0007,1998/99,Liga,,17,,,Al-Mayadin,Homs Al-Fidaa,3,1,,,,,,,RSSSF,syr99,,data entre 28/02 e 02/03 (a página dá só o intervalo; a página escreve 31/02)
+199899-0001,1998/99,Liga,,17,,,Al-Jaish de Damasco,Al-Jihad,5,0,,,,,,,RSSSF,syr99,,"data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)"
+199899-0002,1998/99,Liga,,17,,,Al-Horriya,Al-Shorta de Alepo,2,0,,,,,,,RSSSF,syr99,,"data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)"
+199899-0003,1998/99,Liga,,17,,,Teshrin,Al-Wahda de Damasco,1,1,,,,,,,RSSSF,syr99,,"data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)"
+199899-0004,1998/99,Liga,,17,,,Al-Karama,Al-Ahli de Damasco,0,1,,,,,,,RSSSF,syr99,,"data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)"
+199899-0005,1998/99,Liga,,17,,,Al-Ittihad de Alepo,Jabala,1,0,,,,,,,RSSSF,syr99,,"data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)"
+199899-0006,1998/99,Liga,,17,,,Al-Shorta de Damasco,Hottin,0,0,,,,,,,RSSSF,syr99,,"data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)"
+199899-0007,1998/99,Liga,,17,,,Al-Mayadin,Homs Al-Fidaa,3,1,,,,,,,RSSSF,syr99,,"data entre 20/02 e 03/03 (a página escreve [Feb 31-Mar 2], dia que não existe; a 16ª rodada foi em 18 e 19/02 e a 18ª em 4 e 5/03)"
 199899-0008,1998/99,Liga,,18,,,Al-Shorta de Alepo,Al-Jaish de Damasco,2,2,,,,,,,RSSSF,syr99,,data entre 4 e 5/03 (a página dá só o intervalo)
 199899-0009,1998/99,Liga,,18,,,Homs Al-Fidaa,Al-Ittihad de Alepo,4,2,,,,,,,RSSSF,syr99,,data entre 4 e 5/03 (a página dá só o intervalo)
 199899-0010,1998/99,Liga,,18,,,Al-Jihad,Al-Karama,1,2,,,,,,,RSSSF,syr99,,data entre 4 e 5/03 (a página dá só o intervalo)

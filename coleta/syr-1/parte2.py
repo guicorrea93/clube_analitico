@@ -434,20 +434,46 @@ def _vencedor_serie(js: list[dict], I) -> tuple[str, str] | None:
     return None
 
 
-def _chave_eliminados(tabs: dict[str, list[dict]], resto: list[dict]):
-    """A ordem dos eliminados numa mesma fase (D-263, D-247, D-268; recado da revisão de 30/12/2026): de um grupo só, a
-    ordem da tabela da fase (os pontos e o desempate oficial); de grupos diferentes, pelos pontos da fase, depois o saldo
-    e os gols pró, por jogo quando os grupos têm tamanhos diferentes (D-247; com o mesmo tamanho, os números crus). A
-    posição no grupo não entra antes dos pontos (a opção C, recusada)."""
+def _chave_eliminados(tabs: dict[str, list[dict]], resto: list[dict], linha_de: dict | None = None,
+                      jogos: list[dict] | None = None, fase: str = "", fases_grupo: set | None = None, pv: int = 3):
+    """A ordem dos eliminados numa mesma fase (D-263, D-247, D-268, D-295; recado da revisão de 02/01/2027, RC5-597): de
+    um grupo só, a ordem da tabela da fase (os pontos e o desempate oficial; D-74); de grupos diferentes, sem isento, pela
+    campanha toda (as tabelas de todas as fases de grupos e de liga que jogaram e os jogos dos mata-matas que todos
+    jogaram), com isento (um deles sem uma fase que outro jogou), pela fase em que saíram (D-268); depois o saldo e os
+    gols pró, por jogo quando os grupos têm tamanhos diferentes (D-247; com o mesmo tamanho, os números crus). A posição
+    no grupo só desempata."""
     de = {id(x): g for g, t in tabs.items() for x in t}
     grupos = {de[id(x)] for x in resto}
     if len(grupos) <= 1:
         return lambda x: (x["pos"] or 99,)
     por_jogo = len({len(tabs[g]) for g in grupos}) > 1
+    camp = {}
+    if linha_de is not None and jogos is not None:
+        cs = [x["clube"] for x in resto]
+        fases_de = {c: tuple(f["fase"] for f, _, _ in linha_de.get(c, [])) for c in cs}
+        isento = len(set(fases_de.values())) > 1
+        mm = set()
+        if not isento:
+            for fm in {j["fase"] for j in jogos} - (fases_grupo or set()):
+                lados = {c for j in jogos if j["fase"] == fm for c in (j["mandante"], j["visitante"])}
+                if all(c in lados for c in cs):
+                    mm.add(fm)
+        for c in cs:
+            ls = [x for f, _, x in linha_de.get(c, []) if not isento or f["fase"] == fase]
+            if not ls or any(x[k] is None for x in ls for k in ("jogos", "pontos", "gp", "gc")):
+                camp = {}
+                break
+            jg, pt, gp, gc = (sum(x[k] for x in ls) for k in ("jogos", "pontos", "gp", "gc"))
+            for j in jogos:
+                if j["fase"] in mm and c in (j["mandante"], j["visitante"]) and j["gm"] is not None:
+                    g1, g2 = (j["gm"], j["gv"]) if j["mandante"] == c else (j["gv"], j["gm"])
+                    jg, gp, gc, pt = jg + 1, gp + g1, gc + g2, pt + (pv if g1 > g2 else 1 if g1 == g2 else 0)
+            camp[c] = (jg, pt, gp, gc)
 
     def chave(x: dict) -> tuple:
-        n = (x["jogos"] or 1) if por_jogo else 1
-        return (-(x["pontos"] or 0) / n, -((x["gp"] or 0) - (x["gc"] or 0)) / n, -(x["gp"] or 0) / n, x["pos"] or 99)
+        jg, pt, gp, gc = camp.get(x["clube"]) or (x["jogos"], x["pontos"], x["gp"], x["gc"])
+        n = (jg or 1) if por_jogo else 1
+        return (-(pt or 0) / n, -((gp or 0) - (gc or 0)) / n, -(gp or 0) / n, x["pos"] or 99)
     return chave
 
 
@@ -501,7 +527,8 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
     ordem_fases = list(enumerate(reversed(grupos_fase)))   # "ordem_clf": a posição entre as fases (o padrão é a da página, da última para a primeira)
     for f, tabs in [ft for _, ft in sorted(ordem_fases, key=lambda kft: kft[1][0].get("ordem_clf", kft[0]))]:
         resto = [x for t in tabs.values() for x in t if x["clube"] not in ordem]
-        resto.sort(key=_chave_eliminados(tabs, resto))
+        resto.sort(key=_chave_eliminados(tabs, resto, linha_de, jogos, f["fase"], {f_["fase"] for f_, _ in grupos_fase},
+                                         next((I.pontos_vitoria(t) for t in tabs.values() if I.pontos_vitoria(t)), None) or 3))
         for x in resto:
             ordem.append(x["clube"])
             notas.setdefault(x["clube"], f"{f['fase'].lower()}" + (f", {x['pos']}º no grupo" if x["pos"] and f["tipo"] == "grupos" else ""))

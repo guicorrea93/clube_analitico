@@ -40,6 +40,7 @@ from campeoes import lista  # noqa: E402
 from clubes_syr import CLUBES, clube  # noqa: E402
 from explicacoes import (ARTILHEIRO_RSSSF, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, REBAIXAMENTO,  # noqa: E402
                          TABELA_RSSSF, VICE, WIKI_CORRIGE)
+from explicacoes import ARTILHEIRO_WIKI_RSSSF, CIDADE_EPOCA, GRAFIAS  # noqa: E402
 # o artilheiro da lista da Wikipédia en ("List of Syrian Premier League top scorers", lida em 30/12/2026), a segunda
 # fonte da soma dos gols com autor (D-75)
 ARTILHEIRO_WIKI = {"1997/98": ("Aref Al Agha", 27), "2001/02": ("Radwan al-Abrash", 14), "2002/03": ("Zyad Chaabo", 22),
@@ -811,6 +812,34 @@ def juntar_grafias(res: list[dict]) -> None:
                 g["jogador"] = canon.get((g["clube"], g["jogador"]), g["jogador"])
 
 
+def _chave_grafia(nome: str) -> str:
+    """A chave das grafias do mesmo jogador (regra comum de 02/01/2027): sem acento, apóstrofo, hífen, espaço e o "Al-",
+    com a letra dobrada simples e "Ahmad" = "Ahmed"."""
+    n = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower().replace("'", "")
+    ps = [{"ahmad": "ahmed"}.get(p, p) for p in re.split(r"[\s\-]+", n) if p and p not in ("al", "el")]
+    return re.sub(r"(.)\1+", r"\1", "".join(ps))
+
+
+def juntar_grafias_temporada(res: list[dict]) -> None:
+    """As grafias do mesmo jogador no mesmo clube e na mesma temporada (regra comum de 02/01/2027, D-313; SYR1-008): as
+    que só diferem no apóstrofo, no "Al-", no hífen, na letra dobrada (_chave_grafia) e as de letra trocada da lista
+    conferida (explicacoes.GRAFIAS). Fica a grafia mais usada na temporada (no empate, a mais usada no clube na liga)."""
+    no_clube = Counter((g["clube"], g["jogador"]) for r in res for j in r["jogos"] for g in j["gols"])
+    for r in res:
+        alias = {(c, a): b for (t, c), m in GRAFIAS.items() if t == r["tp"] for a, b in m.items()}
+        gs = [g for j in r["jogos"] for g in j["gols"] if g["jogador"]]
+        grupo = defaultdict(Counter)
+        for g in gs:
+            grupo[(g["clube"], _chave_grafia(alias.get((g["clube"], g["jogador"]), g["jogador"])))][g["jogador"]] += 1
+        canon = {}
+        for (c, _), cont in grupo.items():
+            if len(cont) > 1:
+                melhor = sorted(cont, key=lambda n: (-cont[n], -no_clube[(c, n)], n))[0]
+                canon.update({(c, n): melhor for n in cont})
+        for g in gs:
+            g["jogador"] = canon.get((g["clube"], g["jogador"]), g["jogador"])
+
+
 def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
     with (PACOTE / f"{nome}.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore", lineterminator="\n")
@@ -844,7 +873,8 @@ def main() -> None:
             if linha is None:
                 if not caiu:
                     continue
-                linha = {"posicao": len(r["clf"]) + 1, "clube": c, "jogos": None, "vitorias": None, "empates": None,
+                # sem a posição (nenhum número inventado; regra (e) de 02/01/2027)
+                linha = {"posicao": None, "clube": c, "jogos": None, "vitorias": None, "empates": None,
                          "derrotas": None, "gols_pro": None, "gols_contra": None, "pontos": None, "ajuste_pontos": "",
                          "situacao": "", "fonte": "RSSSF (a nota da página)", "observacao": ""}
                 r["clf"].append(linha)
@@ -864,6 +894,7 @@ def main() -> None:
                 if (j["mandante"], j["visitante"]) == (m2, v2) and j["fonte"] == "Wikipédia":
                     j["obs"].append(f"a matriz da Wikipédia põe o jogo como {m} x {v} (explicacoes.WIKI_CORRIGE)")
     juntar_grafias(res)
+    juntar_grafias_temporada(res)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -920,17 +951,30 @@ def main() -> None:
                 go_l.append(dict(g, partida_id=pid))
                 autores_ed += 1
         for c in r["clf"]:
+            for a0, a1, cid, prova in CIDADE_EPOCA.get(c["clube"], []):   # a cidade da época (D-29 a; regra (g))
+                if a0 <= ini <= a1:
+                    c["observacao"] = "; ".join(x for x in (c["observacao"], f"cidade da época: {cid} ({prova})") if x)
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])
         for p in r["pub"]:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
-        if tp in ARTILHEIRO_RSSSF:   # o publicado na página da RSSSF
+        if tp in ARTILHEIRO_RSSSF:   # o publicado na página da RSSSF, com a 2ª fonte que confere (D-75; SYR1-003)
+            w = ARTILHEIRO_WIKI_RSSSF.get(tp)
             for jog, cl_, n_ in ARTILHEIRO_RSSSF[tp]:
-                usados.add(cl_)
-                ar_l.append({"temporada": tp, "jogador": jog, "clube": cl_, "gols": n_,
-                             "fonte": f"RSSSF ({F.ler_rsssf.ARQUIVO[tp][:-5]}: Topscorer)"})
+                fid = F.ler_rsssf.ARQUIVO[tp][:-5]
+                if w and w[1] == n_:
+                    usados.add(cl_)
+                    ar_l.append({"temporada": tp, "jogador": jog, "clube": cl_, "gols": n_,
+                                 "fonte": f"RSSSF ({fid}: Topscorer) e Wikipédia en (List of Syrian Premier League top "
+                                          f"scorers: {w[0]}, {w[1]}) (D-75)"})
+                else:
+                    ed_l[-1]["observacao"] = "; ".join(x for x in (ed_l[-1]["observacao"], (
+                        f"artilheiro: a RSSSF ({fid}: Topscorer) dá {jog} ({cl_}), {n_} gols"
+                        + (f", e a Wikipédia en (List of Syrian Premier League top scorers), {w[0]}, {w[1]}" if w
+                           else ", e não há segunda fonte")
+                        + "; sem duas fontes iguais, fica de fora (D-75)")) if x)
         elif gols_ed and autores_ed >= 0.95 * gols_ed:
             por = defaultdict(Counter)
             for j in jogos:
@@ -941,7 +985,7 @@ def main() -> None:
                 topo = max(sum(c.values()) for c in por.values())
                 lideres = sorted(p_ for p_, c in por.items() if sum(c.values()) == topo)
                 w = ARTILHEIRO_WIKI.get(tp)
-                if w and [w[0]] == lideres and w[1] == topo:
+                if w and [_chave_grafia(w[0])] == [_chave_grafia(x) for x in lideres] and w[1] == topo:   # o nome pela chave das grafias
                     ar_l.append({"temporada": tp, "jogador": lideres[0], "clube": por[lideres[0]].most_common(1)[0][0],
                                  "gols": topo, "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}) e Wikipédia "
                                                         "en (List of Syrian Premier League top scorers) (D-75)"})

@@ -15,7 +15,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0007,Al-Mayadin,Hafez al-Sahw,40,,penalti,RSSSF
 199899-0007,Homs Al-Fidaa,Mohamed Shaherli,33,,normal,RSSSF
 199899-0008,Al-Shorta de Alepo,Amer Qara-Ali,70,,normal,RSSSF
-199899-0008,Al-Shorta de Alepo,Ahmed Da'ada'a,85,,normal,RSSSF
+199899-0008,Al-Shorta de Alepo,Ahmad Da'ada'a,85,,normal,RSSSF
 199899-0008,Al-Jaish de Damasco,Abdulmonhem Ahmad,8,,contra,RSSSF
 199899-0008,Al-Jaish de Damasco,Ahmad Azzam,26,,normal,RSSSF
 199899-0009,Homs Al-Fidaa,Tamam Hourani,24,,normal,RSSSF
@@ -24,7 +24,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0009,Homs Al-Fidaa,Hassan Ibrahim,79,,penalti,RSSSF
 199899-0009,Al-Ittihad de Alepo,Anas Sari,25,,normal,RSSSF
 199899-0009,Al-Ittihad de Alepo,Mohamed Hammo,28,,normal,RSSSF
-199899-0010,Al-Jihad,Dawood Yaaqoub,44,,normal,RSSSF
+199899-0010,Al-Jihad,Dawood Ya'aqoub,44,,normal,RSSSF
 199899-0010,Al-Karama,Tamer Al-Lawz,13,,normal,RSSSF
 199899-0010,Al-Karama,Mohannad Shamma,76,,normal,RSSSF
 199899-0011,Al-Wahda de Damasco,Mahmoud Mahmalji,45,,normal,RSSSF
@@ -39,7 +39,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0014,Al-Ahli de Damasco,Nabil al-Shahma,48,,normal,RSSSF
 199899-0014,Al-Ahli de Damasco,Mohamed Sheblaq,84,,normal,RSSSF
 199899-0014,Al-Mayadin,Hafez al-Sahw,79,,penalti,RSSSF
-199899-0015,Al-Horriya,Mahmoud Rahin,26,,normal,RSSSF
+199899-0015,Al-Horriya,Mahmoud Rahim,26,,normal,RSSSF
 199899-0015,Al-Wahda de Damasco,Ibrahim Kabtoul,90,,normal,RSSSF
 199899-0016,Al-Karama,Abdulbasset Najjar,1,,normal,RSSSF
 199899-0016,Al-Karama,Ahmad Ghreir,20,,normal,RSSSF
@@ -54,17 +54,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0018,Al-Ittihad de Alepo,Fathallah Al-Tawil,78,,normal,RSSSF
 199899-0018,Al-Ahli de Damasco,Nabil al-Shahma,22,,normal,RSSSF
 199899-0018,Al-Ahli de Damasco,Ibrahim Mohamed,65,,normal,RSSSF
-199899-0019,Al-Jaish de Damasco,Maher Melki,1,,normal,RSSSF
+199899-0019,Al-Jaish de Damasco,Maher Malki,1,,normal,RSSSF
 199899-0019,Al-Jaish de Damasco,Tareq Jabban,79,,normal,RSSSF
 199899-0019,Hottin,Talal Shouman,37,,normal,RSSSF
 199899-0019,Hottin,Talal Shouman,90,,normal,RSSSF
 199899-0021,Al-Jihad,Haytham Kajjo,90,,normal,RSSSF
 199899-0022,Al-Ahli de Damasco,Maher Shamlas,53,,contra,RSSSF
-199899-0022,Al-Ahli de Damasco,Nabil Shahma,62,,normal,RSSSF
-199899-0022,Al-Ahli de Damasco,Nabil Shahma,76,,normal,RSSSF
+199899-0022,Al-Ahli de Damasco,Nabil al-Shahma,62,,normal,RSSSF
+199899-0022,Al-Ahli de Damasco,Nabil al-Shahma,76,,normal,RSSSF
 199899-0022,Teshrin,Salem Baraka,90,,normal,RSSSF
 199899-0023,Al-Mayadin,Nasser al-Kashash,67,,normal,RSSSF
-199899-0023,Al-Mayadin,Saddam Rahmo,84,,normal,RSSSF
+199899-0023,Al-Mayadin,Saddam Al-Rahmo,84,,normal,RSSSF
 199899-0023,Al-Ittihad de Alepo,Anas Sari,63,,normal,RSSSF
 199899-0024,Jabala,Khaled Jadiba,90,,normal,RSSSF
 199899-0025,Homs Al-Fidaa,Hassan Ibrahim,12,,normal,RSSSF
@@ -85,7 +85,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0032,Teshrin,Abdullah Mando,12,,normal,RSSSF
 199899-0032,Teshrin,Ali Sheikh-Dib,60,,normal,RSSSF
 199899-0032,Teshrin,Salem Baraka,86,,normal,RSSSF
-199899-0032,Al-Mayadin,Saddam Rahmo,22,,normal,RSSSF
+199899-0032,Al-Mayadin,Saddam Al-Rahmo,22,,normal,RSSSF
 199899-0032,Al-Mayadin,Bashar al-Sheikh,49,,normal,RSSSF
 199899-0034,Al-Horriya,Mohamed Shaikhali,73,,normal,RSSSF
 199899-0035,Al-Wahda de Damasco,Mahmoud Mahmalji,18,,normal,RSSSF
@@ -98,7 +98,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0037,Al-Jaish de Damasco,Sayyed Bayazid,22,,normal,RSSSF
 199899-0038,Al-Ittihad de Alepo,Ammar Rihawi,3,,normal,RSSSF
 199899-0038,Al-Ittihad de Alepo,Anas Sari,56,,normal,RSSSF
-199899-0038,Teshrin,Ussama Zouzou,45,,normal,RSSSF
+199899-0038,Teshrin,Oussama Zouzou,45,,normal,RSSSF
 199899-0039,Jabala,Mazen Assa'ad,75,,normal,RSSSF
 199899-0039,Al-Jihad,Dawood Ya'aqoub,7,,normal,RSSSF
 199899-0040,Al-Mayadin,Abdou al-Dabal,53,,normal,RSSSF
@@ -106,7 +106,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0042,Al-Jaish de Damasco,Imad Shéhadé,1,,normal,RSSSF
 199899-0042,Al-Jaish de Damasco,Mohamed Khalaf,41,,normal,RSSSF
 199899-0042,Al-Jaish de Damasco,Massa'ab Mohamed,68,,normal,RSSSF
-199899-0042,Al-Jaish de Damasco,Maher Melki,90,,normal,RSSSF
+199899-0042,Al-Jaish de Damasco,Maher Malki,90,,normal,RSSSF
 199899-0042,Al-Ahli de Damasco,Nabil al-Shahma,87,,normal,RSSSF
 199899-0044,Al-Karama,Ahmad Turkmani,7,,normal,RSSSF
 199899-0044,Al-Karama,Ahmad Ghreir,64,,normal,RSSSF
@@ -136,7 +136,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0055,Al-Shorta de Damasco,Mohamed Gharibeh,32,,normal,RSSSF
 199899-0055,Al-Shorta de Damasco,Samir Shibani,39,,normal,RSSSF
 199899-0055,Al-Shorta de Damasco,Maher Mustapha,65,,normal,RSSSF
-199899-0058,Al-Jaish de Damasco,Nouhad Al-Hajj Mustapha,7,,normal,RSSSF
+199899-0058,Al-Jaish de Damasco,Nouhad Hajj-Mustapha,7,,normal,RSSSF
 199899-0058,Al-Jaish de Damasco,Mohannad Bitar,85,,normal,RSSSF
 199899-0060,Hottin,Ammar Yassin,35,,normal,RSSSF
 199899-0060,Hottin,Aref Al-Agha,90,,penalti,RSSSF
@@ -151,14 +151,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0061,Al-Mayadin,Omar Al-Hamash,83,,normal,RSSSF
 199899-0062,Al-Jihad,Haytham Kajjo,73,,normal,RSSSF
 199899-0062,Al-Shorta de Damasco,Samir Shibani,83,,normal,RSSSF
-199899-0063,Al-Jaish de Damasco,Nouhad Al-Hajj Mustapha,23,,normal,RSSSF
-199899-0063,Al-Jaish de Damasco,Ahmed Azzam,36,,normal,RSSSF
+199899-0063,Al-Jaish de Damasco,Nouhad Hajj-Mustapha,23,,normal,RSSSF
+199899-0063,Al-Jaish de Damasco,Ahmad Azzam,36,,normal,RSSSF
 199899-0063,Al-Shorta de Damasco,Maher Mustapha,43,,normal,RSSSF
 199899-0070,Al-Shorta de Damasco,Ayyad Abdulkarim,22,,normal,RSSSF
 199899-0070,Al-Shorta de Damasco,Rami Bastanli,60,,normal,RSSSF
 199899-0070,Al-Shorta de Alepo,Nader Hallaq,21,,normal,RSSSF
 199899-0070,Al-Shorta de Alepo,Nader Hallaq,90,,normal,RSSSF
-199899-0070,Al-Shorta de Alepo,Ahmed Daada'a,40,,normal,RSSSF
+199899-0070,Al-Shorta de Alepo,Ahmad Da'ada'a,40,,normal,RSSSF
 199899-0072,Al-Wahda de Damasco,Mahmoud Mahmalji,15,,normal,RSSSF
 199899-0073,Teshrin,Amjad Hajj Abdou,2,,normal,RSSSF
 199899-0073,Teshrin,Adel Jouni,27,,normal,RSSSF
@@ -169,13 +169,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0074,Al-Ahli de Damasco,Nabil al-Shahma,13,,normal,RSSSF
 199899-0074,Al-Ahli de Damasco,Nabil al-Shahma,85,,normal,RSSSF
 199899-0075,Jabala,Mazen Assa'ad,59,,normal,RSSSF
-199899-0077,Al-Wahda de Damasco,Jamal Ma'ao,58,,normal,RSSSF
+199899-0077,Al-Wahda de Damasco,Jamal Mao,58,,normal,RSSSF
 199899-0077,Teshrin,Al-Youssouf,37,,normal,RSSSF
 199899-0078,Al-Karama,Hassan Abbas,30,,normal,RSSSF
 199899-0078,Al-Karama,Fawwaz Mando,70,,normal,RSSSF
 199899-0078,Al-Karama,Akram Ghreir,90,,normal,RSSSF
 199899-0079,Al-Ittihad de Alepo,Laurence Shémali,83,,contra,RSSSF
-199899-0080,Al-Jihad,Abdulghani Albulrazzaq,32,,normal,RSSSF
+199899-0080,Al-Jihad,Abdulghani Abdulrazzaq,32,,normal,RSSSF
 199899-0080,Al-Jaish de Damasco,Mohannad Bitar,12,,normal,RSSSF
 199899-0080,Al-Jaish de Damasco,Ahmad Koussa,28,,normal,RSSSF
 199899-0080,Al-Jaish de Damasco,Sayyed Bayazid,36,,normal,RSSSF
@@ -190,7 +190,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0086,Teshrin,Mohamed Al-Youssouf,78,,penalti,RSSSF
 199899-0086,Teshrin,Ahmed Kerdeghli,90,,normal,RSSSF
 199899-0086,Jabala,Hossam Rifayi,47,,normal,RSSSF
-199899-0087,Al-Horriya,Abdulkarim Saleh,35,,normal,RSSSF
+199899-0087,Al-Horriya,Abdulkarim Al-Saleh,35,,normal,RSSSF
 199899-0087,Al-Horriya,Mustapha Homsi,48,,penalti,RSSSF
 199899-0087,Al-Horriya,Mustapha Homsi,52,,normal,RSSSF
 199899-0087,Hottin,Aref Al-Agha,42,,normal,RSSSF
@@ -203,7 +203,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0090,Al-Shorta de Damasco,Hussein Damiriyyeh,53,,normal,RSSSF
 199899-0091,Al-Wahda de Damasco,Tareq Mallah,90,,normal,RSSSF
 199899-0091,Al-Horriya,Mohamed Mustapha,20,,normal,RSSSF
-199899-0091,Al-Horriya,Mohannad Al-Sheikh Dib,60,,normal,RSSSF
+199899-0091,Al-Horriya,Mohannad Sheikh-Dib,60,,normal,RSSSF
 199899-0093,Homs Al-Fidaa,Ayyad Mando,7,,normal,RSSSF
 199899-0093,Homs Al-Fidaa,Hassan Ibrahim,51,,normal,RSSSF
 199899-0093,Homs Al-Fidaa,Mohamed Shaherli,60,,normal,RSSSF
@@ -232,7 +232,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0102,Jabala,Mazen Assa'ad,83,,normal,RSSSF
 199899-0103,Teshrin,Amjad Hajj Abdou,63,,normal,RSSSF
 199899-0103,Teshrin,Mohamed Al-Youssouf,73,,penalti,RSSSF
-199899-0103,Al-Ahli de Damasco,Nabil Shahma,40,,normal,RSSSF
+199899-0103,Al-Ahli de Damasco,Nabil al-Shahma,40,,normal,RSSSF
 199899-0105,Al-Shorta de Damasco,Maher Mustapha,63,,normal,RSSSF
 199899-0106,Al-Ittihad de Alepo,Mohannad Al-Boushi,40,,normal,RSSSF
 199899-0106,Al-Ittihad de Alepo,Mohannad Al-Boushi,51,,normal,RSSSF
@@ -243,7 +243,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0109,Homs Al-Fidaa,Mahamed Bakkour,10,,contra,RSSSF
 199899-0109,Homs Al-Fidaa,Hassan Ibrahim,73,,penalti,RSSSF
 199899-0109,Al-Horriya,Mustapha Homsi,49,,penalti,RSSSF
-199899-0110,Al-Shorta de Alepo,Wahid Owayyes,56,,normal,RSSSF
+199899-0110,Al-Shorta de Alepo,Wahid Oways,56,,normal,RSSSF
 199899-0111,Al-Mayadin,Hisham Khalaf,82,,normal,RSSSF
 199899-0111,Teshrin,Abdullah Mando,63,,normal,RSSSF
 199899-0112,Al-Jaish de Damasco,Tareq Jabban,46,,normal,RSSSF
@@ -270,7 +270,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0121,Al-Jaish de Damasco,Sayyed Bayazid,90,,normal,RSSSF
 199899-0121,Al-Jaish de Damasco,Mohamed Khalaf,40,,normal,RSSSF
 199899-0121,Al-Jaish de Damasco,Sharif Kurdiyyeh,70,,normal,RSSSF
-199899-0121,Al-Jaish de Damasco,Yamen Shibli,78,,normal,RSSSF
+199899-0121,Al-Jaish de Damasco,Yamen Shebli,78,,normal,RSSSF
 199899-0123,Homs Al-Fidaa,Ayyad Mando,67,,normal,RSSSF
 199899-0124,Jabala,Ali Moussa,23,,normal,RSSSF
 199899-0124,Jabala,Ahmad Najjar,27,,normal,RSSSF
@@ -292,7 +292,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0128,Al-Ittihad de Alepo,Anas Sari,72,,penalti,RSSSF
 199899-0128,Al-Ittihad de Alepo,Mohamed Hammoud,76,,normal,RSSSF
 199899-0130,Teshrin,Oussama Zouzou,86,,normal,RSSSF
-199899-0131,Hottin,Aref Agha,5,,normal,RSSSF
+199899-0131,Hottin,Aref Al-Agha,5,,normal,RSSSF
 199899-0131,Hottin,Talal Shouman,27,,normal,RSSSF
 199899-0131,Hottin,Talal Shouman,53,,normal,RSSSF
 199899-0131,Hottin,Ziad Sha'abo,40,,normal,RSSSF
@@ -303,7 +303,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0133,Al-Ahli de Damasco,Omar Khalil,63,,normal,RSSSF
 199899-0133,Al-Ahli de Damasco,Omar Khalil,66,,normal,RSSSF
 199899-0134,Al-Ittihad de Alepo,Ammar Rihawi,34,,normal,RSSSF
-199899-0134,Al-Jaish de Damasco,Ahmed Koussa,42,,normal,RSSSF
+199899-0134,Al-Jaish de Damasco,Ahmad Koussa,42,,normal,RSSSF
 199899-0135,Al-Karama,Tamer Al-Lawz,23,,normal,RSSSF
 199899-0135,Al-Karama,Tamer Al-Lawz,90,,normal,RSSSF
 199899-0136,Teshrin,Salem Baraka,9,,normal,RSSSF
@@ -324,17 +324,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0140,Al-Wahda de Damasco,Rashid Al-Halabi,36,,normal,RSSSF
 199899-0140,Al-Wahda de Damasco,Rashid Al-Halabi,74,,normal,RSSSF
 199899-0140,Al-Wahda de Damasco,Jamal Mao,87,,normal,RSSSF
-199899-0141,Al-Shorta de Alepo,Nader Halaq,27,,normal,RSSSF
+199899-0141,Al-Shorta de Alepo,Nader Hallaq,27,,normal,RSSSF
 199899-0141,Al-Shorta de Alepo,Abdullah Dabbah,71,,normal,RSSSF
 199899-0141,Al-Mayadin,Bashar al-Sheikh,53,,normal,RSSSF
 199899-0142,Al-Jaish de Damasco,Sayyed Bayazid,2,,normal,RSSSF
 199899-0142,Al-Jaish de Damasco,Mohamed Khalaf,8,,normal,RSSSF
-199899-0142,Al-Jaish de Damasco,Ahmed Koussa,54,,normal,RSSSF
+199899-0142,Al-Jaish de Damasco,Ahmad Koussa,54,,normal,RSSSF
 199899-0143,Al-Karama,Samer Ouyoun Al-Soud,86,,normal,RSSSF
 199899-0143,Jabala,Ali Moussa,46,,normal,RSSSF
 199899-0143,Jabala,Mazen Assa'ad,48,,normal,RSSSF
 199899-0143,Jabala,Laurence Shémali,68,,normal,RSSSF
-199899-0143,Jabala,Ahmed al-Najjar,90,,normal,RSSSF
+199899-0143,Jabala,Ahmad Najjar,90,,normal,RSSSF
 199899-0144,Al-Jihad,Haytham Kajjo,30,,normal,RSSSF
 199899-0144,Al-Jihad,Haytham Kajjo,60,,normal,RSSSF
 199899-0144,Al-Jihad,Malek Sahdo,45,,normal,RSSSF
@@ -351,7 +351,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0149,Teshrin,Abdullah Mando,1,,penalti,RSSSF
 199899-0149,Teshrin,Abdullah Mando,74,,normal,RSSSF
 199899-0149,Teshrin,Salem Baraka,62,,normal,RSSSF
-199899-0149,Al-Shorta de Alepo,Ahmad Daada'a,46,,normal,RSSSF
+199899-0149,Al-Shorta de Alepo,Ahmad Da'ada'a,46,,normal,RSSSF
 199899-0150,Al-Jaish de Damasco,Maher Al-Sayyed,50,,normal,RSSSF
 199899-0150,Al-Jaish de Damasco,Maher Al-Sayyed,81,,normal,RSSSF
 199899-0150,Al-Jaish de Damasco,Mohamed Koussa,77,,contra,RSSSF
@@ -376,12 +376,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0160,Hottin,Ziad Sha'abo,39,,normal,RSSSF
 199899-0160,Hottin,Talal Shouman,84,,normal,RSSSF
 199899-0160,Al-Mayadin,Omar Al-Hamash,87,,normal,RSSSF
-199899-0161,Al-Ahli de Damasco,Nabil Shahma,57,,normal,RSSSF
+199899-0161,Al-Ahli de Damasco,Nabil al-Shahma,57,,normal,RSSSF
 199899-0161,Homs Al-Fidaa,Mohamed Shaherli,73,,normal,RSSSF
 199899-0163,Al-Wahda de Damasco,Louay Taleb,24,,normal,RSSSF
 199899-0163,Al-Wahda de Damasco,Zakariya Alloush,74,,normal,RSSSF
-199899-0164,Al-Jihad,Jomrad Moussa,13,,normal,RSSSF
-199899-0169,Al-Shorta de Alepo,Ahmad Daada'a,71,,normal,RSSSF
+199899-0164,Al-Jihad,Jomarad Moussa,13,,normal,RSSSF
+199899-0169,Al-Shorta de Alepo,Ahmad Da'ada'a,71,,normal,RSSSF
 199899-0169,Al-Shorta de Alepo,Amer Al-Ali,83,,normal,RSSSF
 199899-0169,Al-Ahli de Damasco,Nabil al-Shahma,36,,normal,RSSSF
 199899-0170,Al-Wahda de Damasco,Ismail Fatout,75,,normal,RSSSF
@@ -430,9 +430,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0181,Homs Al-Fidaa,Hassan Ibrahim,85,,normal,RSSSF
 199899-0181,Al-Wahda de Damasco,Assaf Khalifa,23,,normal,RSSSF
 199899-0181,Al-Wahda de Damasco,Safwan Habayeb,27,,normal,RSSSF
-199899-0181,Al-Wahda de Damasco,Mahmoud Mahmakli,90,,normal,RSSSF
+199899-0181,Al-Wahda de Damasco,Mahmoud Mahmalji,90,,normal,RSSSF
 199899-0182,Al-Mayadin,Bashar al-Sheikh,32,,normal,RSSSF
-199899-0182,Al-Mayadin,Maher Rahbawi,90,,normal,RSSSF
+199899-0182,Al-Mayadin,Maher Al-Rahbawi,90,,normal,RSSSF
 199899-0182,Al-Shorta de Alepo,Nazmi Hassan,39,,normal,RSSSF
 199899-0182,Al-Shorta de Alepo,Ahmad Da'ada'a,46,,normal,RSSSF
 199900-0001,Al-Karama,Nizar Al-Hussein,29,,normal,RSSSF
@@ -458,7 +458,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0008,Al-Mouhafaza,Mohamed Zaghal,25,,normal,RSSSF
 199900-0008,Al-Jaish de Damasco,Nabil Al-Shahma,35,,normal,RSSSF
 199900-0008,Al-Jaish de Damasco,Eyyad Abdulkarim,90,,normal,RSSSF
-199900-0009,Al-Karama,Ahmed Turkmani,5,,normal,RSSSF
+199900-0009,Al-Karama,Ahmad Turkmani,5,,normal,RSSSF
 199900-0009,Al-Karama,Khodor Mohamed,31,,normal,RSSSF
 199900-0009,Al-Karama,Riyadh Al-Masri,76,,normal,RSSSF
 199900-0009,Al-Karama,Hassan Abbas,82,,normal,RSSSF
@@ -486,7 +486,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0019,Hottin,Aref Al-Agha,59,,normal,RSSSF
 199900-0019,Al-Jaish de Damasco,Ahmad Koussa,82,,normal,RSSSF
 199900-0020,Jabala,Ammar Shemali,49,,normal,RSSSF
-199900-0020,Jabala,Hossam Rifayi,72,,normal,RSSSF
+199900-0020,Jabala,Hossam Al-Rifayi,72,,normal,RSSSF
 199900-0020,Jabala,Ayham Shemali,90,,normal,RSSSF
 199900-0020,Homs Al-Fidaa,Hassan Ibrahim,10,,normal,RSSSF
 199900-0022,Al-Wahda de Damasco,Mahmoud Mahmalji,30,,normal,RSSSF
@@ -506,7 +506,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0028,Al-Shorta de Damasco,Hatem Al-Ghayeb,90,,penalti,RSSSF
 199900-0028,Teshrin,Moussa Al-Hayek,45,,normal,RSSSF
 199900-0028,Teshrin,Zakaria Ramadan,57,,normal,RSSSF
-199900-0028,Teshrin,Salam Baraka,84,,normal,RSSSF
+199900-0028,Teshrin,Salem Baraka,84,,normal,RSSSF
 199900-0029,Al-Ittihad de Alepo,Mahmoud Hammo,68,,normal,RSSSF
 199900-0029,Al-Jaish de Damasco,Ahmad Azzam,43,,normal,RSSSF
 199900-0030,Al-Mouhafaza,Youssouf Rabah,47,,normal,RSSSF
@@ -538,7 +538,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0039,Al-Mouhafaza,Mohamed Loubani,50,,normal,RSSSF
 199900-0041,Al-Shorta de Damasco,Mohamed Al-Attar,59,,normal,RSSSF
 199900-0041,Al-Shorta de Damasco,Mohamed Al-Attar,87,,normal,RSSSF
-199900-0041,Al-Shorta de Damasco,Youssouf Qaissi,72,,normal,RSSSF
+199900-0041,Al-Shorta de Damasco,Youssouf Al-Qaissi,72,,normal,RSSSF
 199900-0041,Homs Al-Fidaa,Tammam Hourani,10,,normal,RSSSF
 199900-0041,Homs Al-Fidaa,Hassan Ibrahim,28,,normal,RSSSF
 199900-0042,Hottin,Ali Al-Soufi,47,,normal,RSSSF
@@ -557,11 +557,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0048,Hottin,Jamal Kazem,5,,normal,RSSSF
 199900-0048,Hottin,Salim Jablawi,26,,normal,RSSSF
 199900-0048,Hottin,Ali Taha,78,,normal,RSSSF
-199900-0048,Hottin,Afi Taha,84,,normal,RSSSF
+199900-0048,Hottin,Ali Taha,84,,normal,RSSSF
 199900-0049,Al-Jaish de Damasco,Mohamed Za'atari,20,,normal,RSSSF
 199900-0049,Al-Jaish de Damasco,Raghdan Shehade,60,,normal,RSSSF
 199900-0050,Jabala,Lawrence Shemali,23,,normal,RSSSF
-199900-0051,Homs Al-Fidaa,Ayyad Mondo,8,,normal,RSSSF
+199900-0051,Homs Al-Fidaa,Ayyad Mando,8,,normal,RSSSF
 199900-0052,Teshrin,Salem Baraka,11,,normal,RSSSF
 199900-0054,Al-Wahda de Damasco,Assa'ad Zahaliq,35,,normal,RSSSF
 199900-0054,Al-Wahda de Damasco,Mahmoud Mahmalji,80,,normal,RSSSF
@@ -582,7 +582,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0058,Hottin,Ziad Sha'abo,52,,normal,RSSSF
 199900-0059,Al-Jihad,Haytham Kajjo,29,,normal,RSSSF
 199900-0059,Al-Jihad,Haytham Kajjo,81,,normal,RSSSF
-199900-0059,Al-Jihad,Qazzafi Esmat,89,,normal,RSSSF
+199900-0059,Al-Jihad,Qazzafi Ismat,89,,normal,RSSSF
 199900-0060,Al-Ahli de Damasco,Mohamed Mekdad,37,,normal,RSSSF
 199900-0061,Teshrin,Marwan Nahlous,88,,normal,RSSSF
 199900-0062,Al-Foutoua,Hammam Hamzawi,88,,normal,RSSSF
@@ -592,17 +592,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0065,Al-Shorta de Damasco,Hatem Al-Ghayeb,35,,normal,RSSSF
 199900-0065,Al-Shorta de Damasco,Mohamed Shedid,90,,normal,RSSSF
 199900-0066,Al-Jaish de Damasco,Ahmad Azzam,11,,normal,RSSSF
-199900-0066,Al-Jaish de Damasco,Nouhad Hajj-Mustapha,52,,penalti,RSSSF
+199900-0066,Al-Jaish de Damasco,Nouhad Hajj-Moustapha,52,,penalti,RSSSF
 199900-0066,Al-Horriya,Mahmoud Al-Ali,52,,normal,RSSSF
 199900-0067,Al-Shorta de Damasco,Youssouf Al-Qaissi,43,,normal,RSSSF
 199900-0067,Al-Shorta de Damasco,Youssouf Al-Qaissi,48,,normal,RSSSF
 199900-0067,Hottin,Ammar Yassine,88,,normal,RSSSF
 199900-0068,Teshrin,Salem Baraka,21,,normal,RSSSF
 199900-0069,Al-Wahda de Damasco,Yanal Abaza,90,,normal,RSSSF
-199900-0070,Al-Karama,Sobhi Aqqoul,31,,normal,RSSSF
+199900-0070,Al-Karama,Sobhi Aqoul,31,,normal,RSSSF
 199900-0070,Al-Karama,Ahmad Turkmani,50,,normal,RSSSF
 199900-0070,Al-Karama,Ahmad Turkmani,86,,normal,RSSSF
-199900-0070,Al-Karama,Hossam Janiat,67,,normal,RSSSF
+199900-0070,Al-Karama,Hossam Janian,67,,normal,RSSSF
 199900-0070,Al-Karama,Riyadh Al-Masri,76,,normal,RSSSF
 199900-0070,Al-Karama,Riyadh Al-Masri,79,,normal,RSSSF
 199900-0070,Al-Karama,Riyadh Al-Masri,85,,normal,RSSSF
@@ -640,12 +640,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0083,Jabala,Mazen Assa'ad,45,,normal,RSSSF
 199900-0084,Hottin,Shehab Berro,32,,normal,RSSSF
 199900-0085,Al-Wahda de Damasco,Louay Taleb,60,,normal,RSSSF
-199900-0085,Al-Ahli de Damasco,Ammar Anraout,43,,normal,RSSSF
+199900-0085,Al-Ahli de Damasco,Ammar Arnaout,43,,normal,RSSSF
 199900-0086,Al-Horriya,Youssouf Al-Youssouf,35,,normal,RSSSF
 199900-0086,Al-Foutoua,Mahmoud Habash,37,,normal,RSSSF
 199900-0086,Al-Foutoua,Ahmad Abdulfattah,45,,normal,RSSSF
 199900-0086,Al-Foutoua,Hammam Hamzawi,55,,normal,RSSSF
-199900-0086,Al-Foutoua,Ahmad Al-Jallad,77,,normal,RSSSF
+199900-0086,Al-Foutoua,Ahmed Jallad,77,,normal,RSSSF
 199900-0086,Al-Foutoua,Hussein Al-Asmar,88,,normal,RSSSF
 199900-0089,Al-Jaish de Damasco,Nabil Al-Shahma,44,,normal,RSSSF
 199900-0089,Al-Jaish de Damasco,Nabil Al-Shahma,88,,normal,RSSSF
@@ -661,26 +661,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0095,Al-Jaish de Damasco,Jomarad Moussa,2,,normal,RSSSF
 199900-0095,Hottin,Aref Al-Agha,56,,normal,RSSSF
 199900-0095,Hottin,Jamal Kazem,84,,normal,RSSSF
-199900-0096,Jabala,Akram Al-Ali,90,,normal,RSSSF
+199900-0096,Jabala,Akram Ali,90,,normal,RSSSF
 199900-0097,Teshrin,Salem Baraka,12,,normal,RSSSF
 199900-0097,Teshrin,Moussa Al-Hayek,27,,normal,RSSSF
 199900-0097,Teshrin,Oussama Zouzou,52,,normal,RSSSF
 199900-0097,Al-Mouhafaza,Mohamed Loubani,80,,penalti,RSSSF
 199900-0098,Al-Horriya,Mahmoud Rahim,32,,normal,RSSSF
 199900-0098,Al-Horriya,Mohannad Sheikh-Dib,39,,normal,RSSSF
-199900-0098,Al-Horriya,Mohamed Hamidi,47,,normal,RSSSF
-199900-0098,Al-Horriya,Mohamed Hamidi,79,,normal,RSSSF
+199900-0098,Al-Horriya,Mohamed Hammidi,47,,normal,RSSSF
+199900-0098,Al-Horriya,Mohamed Hammidi,79,,normal,RSSSF
 199900-0098,Al-Ahli de Damasco,Omar Khalil,10,,normal,RSSSF
 199900-0098,Al-Ahli de Damasco,Omar Khalil,90,,normal,RSSSF
 199900-0098,Al-Ahli de Damasco,Mohamed Ayyoub,82,,normal,RSSSF
 199900-0099,Al-Karama,Hossam Mousalli,67,,normal,RSSSF
-199900-0100,Al-Jihad,MGhanem Shabo,7,,normal,RSSSF
+199900-0100,Al-Jihad,Ghanem Shabo,7,,normal,RSSSF
 199900-0100,Al-Jihad,Haytham Kajjo,71,,normal,RSSSF
 199900-0100,Al-Ittihad de Alepo,Ali Sheikh-Dib,4,,normal,RSSSF
 199900-0100,Al-Ittihad de Alepo,Ali Sheikh-Dib,49,,normal,RSSSF
 199900-0101,Al-Ahli de Damasco,Jamal Darwish,42,,normal,RSSSF
 199900-0101,Al-Ahli de Damasco,Omar Khalil,89,,normal,RSSSF
-199900-0101,Al-Foutoua,Ahmed Abdulfattah,46,,normal,RSSSF
+199900-0101,Al-Foutoua,Ahmad Abdulfattah,46,,normal,RSSSF
 199900-0102,Jabala,Ousama Al-Basha,63,,normal,RSSSF
 199900-0102,Jabala,Monaf Ramadan,79,,normal,RSSSF
 199900-0103,Hottin,Jamal Kazem,1,,normal,RSSSF
@@ -719,7 +719,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0116,Al-Karama,Mohannad Shamma,82,,normal,RSSSF
 199900-0118,Teshrin,Mohamed Al-Youssouf,53,,normal,RSSSF
 199900-0119,Al-Jaish de Damasco,Ahmad Azzam,81,,normal,RSSSF
-199900-0119,Al-Wahda de Damasco,Assa'ad Zahalik,73,,normal,RSSSF
+199900-0119,Al-Wahda de Damasco,Assa'ad Zahaliq,73,,normal,RSSSF
 199900-0120,Hottin,Talal Shouman,8,,normal,RSSSF
 199900-0120,Hottin,Aref Al-Agha,38,,penalti,RSSSF
 199900-0120,Hottin,Aref Al-Agha,61,,normal,RSSSF
@@ -727,7 +727,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0120,Hottin,Ali Taha,52,,normal,RSSSF
 199900-0120,Al-Ahli de Damasco,Jamal Darwish,22,,normal,RSSSF
 199900-0121,Al-Shorta de Damasco,Victor Dahdal,69,,normal,RSSSF
-199900-0121,Al-Shorta de Damasco,Samir Al-Ashlaq,83,,normal,RSSSF
+199900-0121,Al-Shorta de Damasco,Samir Ashlaq,83,,normal,RSSSF
 199900-0121,Jabala,Khaled Hawayni,26,,normal,RSSSF
 199900-0121,Jabala,Khaled Hawayni,56,,normal,RSSSF
 199900-0121,Jabala,Akram Ali,70,,normal,RSSSF
@@ -748,7 +748,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0126,Homs Al-Fidaa,Hassan Ibrahim,45,,normal,RSSSF
 199900-0126,Al-Karama,Firas Al-Masri,56,,normal,RSSSF
 199900-0127,Al-Horriya,Mohamed Hammidi,21,,normal,RSSSF
-199900-0127,Al-Horriya,Zakariya Hussein,80,,normal,RSSSF
+199900-0127,Al-Horriya,Zakariya Al-Hussein,80,,normal,RSSSF
 199900-0128,Jabala,Ousama Al-Basha,80,,normal,RSSSF
 199900-0129,Al-Mouhafaza,Hussein Damiriyyeh,76,,normal,RSSSF
 199900-0129,Al-Mouhafaza,Riyadh Derqawi,90,,normal,RSSSF
@@ -759,8 +759,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0130,Al-Wahda de Damasco,Louay Taleb,14,,normal,RSSSF
 199900-0130,Al-Wahda de Damasco,Louay Taleb,26,,normal,RSSSF
 199900-0130,Al-Horriya,Youssouf Al-Youssouf,32,,normal,RSSSF
-199900-0131,Al-Ittihad de Alepo,Ali Sheikh-Deeb,47,,normal,RSSSF
-199900-0131,Al-Ittihad de Alepo,Ali Sheikh-Deeb,88,,normal,RSSSF
+199900-0131,Al-Ittihad de Alepo,Ali Sheikh-Dib,47,,normal,RSSSF
+199900-0131,Al-Ittihad de Alepo,Ali Sheikh-Dib,88,,normal,RSSSF
 199900-0131,Al-Ahli de Damasco,Omar Khalil,65,,penalti,RSSSF
 199900-0132,Al-Jihad,Haytham Kajjo,61,,normal,RSSSF
 199900-0132,Al-Jihad,Mowaffaq Hussein,67,,normal,RSSSF
@@ -803,7 +803,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0141,Al-Ittihad de Alepo,Abdulmonhem Shawka,90,,normal,RSSSF
 199900-0142,Jabala,Khaled Jadiba,38,,normal,RSSSF
 199900-0143,Al-Wahda de Damasco,Mahmoud Mahmalji,37,,normal,RSSSF
-199900-0144,Teshrin,Fouad Rimawi,90,,normal,RSSSF
+199900-0144,Teshrin,Fouad Rihawi,90,,normal,RSSSF
 199900-0144,Homs Al-Fidaa,Abed Al-Nasser,34,,normal,RSSSF
 199900-0144,Homs Al-Fidaa,Hassan Ibrahim,42,,normal,RSSSF
 199900-0145,Al-Jihad,Haytham Kajjo,45,,normal,RSSSF
@@ -816,7 +816,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0148,Al-Horriya,ohamed Koussa,74,,normal,RSSSF
 199900-0149,Al-Jaish de Damasco,Ahmad Azzam,28,,penalti,RSSSF
 199900-0149,Jabala,Ousama Al-Basha,30,,normal,RSSSF
-199900-0150,Al-Ahli de Damasco,Mohannad Al-Bitar,88,,normal,RSSSF
+199900-0150,Al-Ahli de Damasco,Mohannad Bitar,88,,normal,RSSSF
 199900-0150,Al-Jaish de Damasco,Ahmad Azzam,49,,normal,RSSSF
 199900-0150,Al-Jaish de Damasco,Maher Al-Sayyed,54,,normal,RSSSF
 199900-0150,Al-Jaish de Damasco,Maher Al-Sayyed,68,,normal,RSSSF
@@ -830,9 +830,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0154,Jabala,Mazen Assa'ad,53,,normal,RSSSF
 199900-0154,Jabala,Ammar Shemali,88,,normal,RSSSF
 199900-0154,Al-Karama,Riyadh Al-Masri,28,,normal,RSSSF
-199900-0154,Al-Karama,Ahmad Ghreir,58,,normal,RSSSF
+199900-0154,Al-Karama,Ahmad Gharir,58,,normal,RSSSF
 199900-0154,Al-Karama,Ahmad Fadel,72,,normal,RSSSF
-199900-0155,Al-Karama,Ahmed Gharir,50,,normal,RSSSF
+199900-0155,Al-Karama,Ahmad Gharir,50,,normal,RSSSF
 199900-0155,Al-Shorta de Damasco,Maher Mustapha,78,,normal,RSSSF
 199900-0156,Al-Jihad,Loutfi Nouaymasa,4,,normal,RSSSF
 199900-0156,Al-Jihad,Haytham Kajjo,5,,normal,RSSSF
@@ -877,7 +877,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0169,Homs Al-Fidaa,Mohamed Shaherli,78,,normal,RSSSF
 199900-0169,Homs Al-Fidaa,Mohamed Shaherli,80,,normal,RSSSF
 199900-0169,Homs Al-Fidaa,Fawwaz Tawakkol,87,,normal,RSSSF
-199900-0170,Al-Horriya,Ghassan Youssouf,1,,normal,RSSSF
+199900-0170,Al-Horriya,Ghassan Al-Youssouf,1,,normal,RSSSF
 199900-0170,Al-Horriya,Youssouf Al-Youssouf,7,,normal,RSSSF
 199900-0170,Al-Horriya,Mohamed Hammidi,57,,normal,RSSSF
 199900-0170,Hottin,Bashar Srour,89,,normal,RSSSF
@@ -903,7 +903,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0179,Teshrin,Abdulrahmen Al-Zein,25,,normal,RSSSF
 199900-0179,Teshrin,Salem Baraka,77,,normal,RSSSF
 199900-0179,Teshrin,Salem Baraka,90,,normal,RSSSF
-199900-0181,Al-Jaish de Damasco,Ahmed Azzam,11,,normal,RSSSF
+199900-0181,Al-Jaish de Damasco,Ahmad Azzam,11,,normal,RSSSF
 199900-0181,Homs Al-Fidaa,Hassan Ibrahim,59,,normal,RSSSF
 200001-0001,Al-Ittihad de Alepo,Nouhad Al-Boushi,17,,normal,RSSSF
 200001-0001,Al-Ittihad de Alepo,Anas Sari,52,,normal,RSSSF
@@ -911,13 +911,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0002,Al-Horriya,Mustapha Homsi,70,,normal,RSSSF
 200001-0002,Al-Horriya,Ali Hammidi,75,,normal,RSSSF
 200001-0003,Homs Al-Fidaa,Imad Hassan,79,,normal,RSSSF
-200001-0003,Al-Jihad,Hytham Kajjo,84,,normal,RSSSF
+200001-0003,Al-Jihad,Haytham Kajjo,84,,normal,RSSSF
 200001-0004,Hottin,Ziad Sha'abo,65,,normal,RSSSF
-200001-0004,Hottin,Salim Jablawi,90,,normal,RSSSF
+200001-0004,Hottin,Salim Jabalawi,90,,normal,RSSSF
 200001-0004,Teshrin,Fadi Mebayyadh,45,,normal,RSSSF
 200001-0004,Teshrin,Moussa Al-Hayek,90,2,normal,RSSSF
 200001-0005,Al-Shorta de Alepo,Youssouf Shababat,33,,normal,RSSSF
-200001-0005,Al-Shorta de Alepo,Ahmed Helou,64,,normal,RSSSF
+200001-0005,Al-Shorta de Alepo,Ahmed Al-Helou,64,,normal,RSSSF
 200001-0005,Al-Foutoua,Mahmoud Habash,13,,normal,RSSSF
 200001-0006,Jabala,Monaf Ramadan,16,,normal,RSSSF
 200001-0007,Al-Wahda de Damasco,Jamal Mao,53,,normal,RSSSF
@@ -940,7 +940,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0012,Teshrin,Fouad Rihawi,70,,normal,RSSSF
 200001-0012,Al-Shorta de Damasco,Tareq Mallah,82,,normal,RSSSF
 200001-0013,Al-Foutoua,Mahmoud Habash,41,,normal,RSSSF
-200001-0013,Al-Karama,Firas Khatib,78,,penalti,RSSSF
+200001-0013,Al-Karama,Firas Al-Khatib,78,,penalti,RSSSF
 200001-0014,Al-Jihad,Maher Malki,14,,normal,RSSSF
 200001-0014,Al-Jihad,Maher Malki,68,,normal,RSSSF
 200001-0014,Al-Jihad,Maher Malki,71,,normal,RSSSF
@@ -964,9 +964,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0018,Al-Ittihad de Alepo,Anas Sari,44,,penalti,RSSSF
 200001-0019,Jabala,Monaf Ramadan,42,,normal,RSSSF
 200001-0020,Al-Jaish de Damasco,Ahmed Azzam,34,,penalti,RSSSF
-200001-0020,Al-Jaish de Damasco,Mossa'ab Mohamed,43,,normal,RSSSF
+200001-0020,Al-Jaish de Damasco,Massa'ab Mohamed,43,,normal,RSSSF
 200001-0020,Al-Jaish de Damasco,Jomarad Moussa,45,,normal,RSSSF
-200001-0021,Homs Al-Fidaa,Nader Jokhadar,25,,normal,RSSSF
+200001-0021,Homs Al-Fidaa,Nader Jokhdar,25,,normal,RSSSF
 200001-0021,Homs Al-Fidaa,Fouad Al-Masri,85,,normal,RSSSF
 200001-0022,Al-Ittihad de Alepo,Jamal Hamami,18,,normal,RSSSF
 200001-0022,Al-Ittihad de Alepo,Jamal Hamami,67,,normal,RSSSF
@@ -998,7 +998,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0031,Al-Yaqaza,Akram Mahmoud,37,,penalti,RSSSF
 200001-0032,Al-Horriya,Haji Qader,45,,penalti,RSSSF
 200001-0032,Al-Horriya,Mohamed Mustapha,79,,normal,RSSSF
-200001-0032,Al-Horriya,Abdulkarim Saleh,86,,normal,RSSSF
+200001-0032,Al-Horriya,Abdulkarim Al-Saleh,86,,normal,RSSSF
 200001-0033,Hottin,Jamal Kazem,4,,normal,RSSSF
 200001-0033,Homs Al-Fidaa,Ayyad Al-Nasser,34,,normal,RSSSF
 200001-0035,Al-Foutoua,Mahmoud Habash,15,,normal,RSSSF
@@ -1036,7 +1036,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0047,Al-Yaqaza,Mohamed Obaid,81,,normal,RSSSF
 200001-0048,Al-Jaish de Damasco,Maher Al-Sayyed,34,,normal,RSSSF
 200001-0048,Al-Jaish de Damasco,Sharif Kurdiyyah,87,,normal,RSSSF
-200001-0048,Teshrin,Tareq Abdulhaqq,61,,normal,RSSSF
+200001-0048,Teshrin,Tareq Abdulhaq,61,,normal,RSSSF
 200001-0049,Al-Jihad,Haytham Kajjo,8,,normal,RSSSF
 200001-0049,Al-Jihad,Haytham Kajjo,86,,normal,RSSSF
 200001-0049,Al-Jihad,Maher Malki,55,,normal,RSSSF
@@ -1046,11 +1046,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0052,Al-Shorta de Alepo,Amer Al-Ali,55,,normal,RSSSF
 200001-0052,Al-Shorta de Alepo,Amer Al-Ali,66,,normal,RSSSF
 200001-0052,Al-Shorta de Alepo,Yamen Aboud,75,,normal,RSSSF
-200001-0054,Jabala,Jamal Al-Rifayi,18,,normal,RSSSF
+200001-0054,Jabala,Jamal Rifayi,18,,normal,RSSSF
 200001-0054,Al-Jaish de Damasco,Tareq Jabban,45,,normal,RSSSF
 200001-0054,Al-Jaish de Damasco,Mohamed Mansour,88,,normal,RSSSF
 200001-0055,Al-Ittihad de Alepo,Radwan Al-Abrash,35,,normal,RSSSF
-200001-0055,Al-Ittihad de Alepo,Youssouf Sheikh Al-Ashrah,87,,normal,RSSSF
+200001-0055,Al-Ittihad de Alepo,Youssouf Sheikh Al-Ashra,87,,normal,RSSSF
 200001-0055,Al-Jihad,Mowaffaq Al-Hussein,81,,normal,RSSSF
 200001-0056,Hottin,Ziad Sha'abo,10,,normal,RSSSF
 200001-0056,Hottin,Talal Shouman,77,,normal,RSSSF
@@ -1064,7 +1064,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0058,Homs Al-Fidaa,Ayyad Mando,45,,normal,RSSSF
 200001-0058,Homs Al-Fidaa,Hassan Ibrahim,34,,normal,RSSSF
 200001-0059,Al-Horriya,Mohamed Hammidi,30,,normal,RSSSF
-200001-0060,Jabala,Maher Youssouf,45,,normal,RSSSF
+200001-0060,Jabala,Maher Al-Youssouf,45,,normal,RSSSF
 200001-0060,Teshrin,Moussa Al-Hayek,90,,normal,RSSSF
 200001-0061,Al-Horriya,Mohamed Hammidi,10,,normal,RSSSF
 200001-0062,Al-Wahda de Damasco,Ismail Fatout,55,,normal,RSSSF
@@ -1076,12 +1076,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0064,Homs Al-Fidaa,Mohamed Shaherli,90,,normal,RSSSF
 200001-0065,Al-Jihad,Abdulghani Abdulrazzaq,29,,normal,RSSSF
 200001-0065,Al-Jihad,Abdulghani Abdulrazzaq,69,,normal,RSSSF
-200001-0065,Al-Jihad,Hytham Kajjo,58,,normal,RSSSF
-200001-0065,Al-Jihad,Hytham Kajjo,63,,normal,RSSSF
+200001-0065,Al-Jihad,Haytham Kajjo,58,,normal,RSSSF
+200001-0065,Al-Jihad,Haytham Kajjo,63,,normal,RSSSF
 200001-0065,Teshrin,Ahmed Kerdeghli,90,,normal,RSSSF
 200001-0066,Hottin,Bashar Srour,65,,normal,RSSSF
 200001-0066,Hottin,Abdullah Mikkiyya,88,,normal,RSSSF
-200001-0067,Al-Yaqaza,Mohamed Hamad,63,,normal,RSSSF
+200001-0067,Al-Yaqaza,Mohamed Al-Hamad,63,,normal,RSSSF
 200001-0067,Al-Foutoua,Haydar Abdulaziz,68,,normal,RSSSF
 200001-0068,Al-Shorta de Damasco,Youssouf Al-Qaissi,89,,normal,RSSSF
 200001-0069,Al-Ittihad de Alepo,Nouhad Al-Boushi,14,,normal,RSSSF
@@ -1117,7 +1117,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0080,Hottin,Talal Abdou,41,,normal,RSSSF
 200001-0080,Hottin,Ammar Yassine,78,,normal,RSSSF
 200001-0080,Hottin,Salim Jabalawi,84,,normal,RSSSF
-200001-0081,Al-Yaqaza,Ahmed Jada'ane,23,,normal,RSSSF
+200001-0081,Al-Yaqaza,Ahmed Jada'an,23,,normal,RSSSF
 200001-0081,Al-Yaqaza,Mohamed Al-Hamad,80,,normal,RSSSF
 200001-0081,Teshrin,Mohamed Al-Youssouf,16,,normal,RSSSF
 200001-0082,Al-Jihad,Haytham Kajjo,12,,normal,RSSSF
@@ -1174,7 +1174,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0096,Al-Jihad,Haytham Kajjo,68,,normal,RSSSF
 200001-0096,Homs Al-Fidaa,Hassan Ibrahim,20,,normal,RSSSF
 200001-0097,Al-Foutoua,Mahmoud Habash,67,,penalti,RSSSF
-200001-0097,Al-Shorta de Alepo,Mohamed Boudaqqa,23,,penalti,RSSSF
+200001-0097,Al-Shorta de Alepo,Mohamed Bou-Dakka,23,,penalti,RSSSF
 200001-0098,Al-Ittihad de Alepo,Walid Shahine,87,,normal,RSSSF
 200001-0098,Al-Ittihad de Alepo,Samer Hozam,90,5,normal,RSSSF
 200001-0098,Al-Shorta de Damasco,Samir Ashlaq,85,,normal,RSSSF
@@ -1187,12 +1187,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0102,Jabala,Lawrence Shemali,56,,normal,RSSSF
 200001-0102,Jabala,Walid Hammo,89,,normal,RSSSF
 200001-0102,Homs Al-Fidaa,Hassan Ibrahim,20,,normal,RSSSF
-200001-0102,Homs Al-Fidaa,Fouad Al-Masry,60,,normal,RSSSF
+200001-0102,Homs Al-Fidaa,Fouad Al-Masri,60,,normal,RSSSF
 200001-0102,Homs Al-Fidaa,Ayyad Mando,90,,normal,RSSSF
 200001-0103,Al-Shorta de Alepo,Ahmed Al-Helou,38,,normal,RSSSF
 200001-0103,Al-Ittihad de Alepo,Nader Hallaq,5,,normal,RSSSF
 200001-0103,Al-Ittihad de Alepo,Nader Hallaq,20,,normal,RSSSF
-200001-0103,Al-Ittihad de Alepo,Mohamed Shaikhali,65,,normal,RSSSF
+200001-0103,Al-Ittihad de Alepo,Mohamed Sheikhali,65,,normal,RSSSF
 200001-0104,Al-Shorta de Damasco,Samer Bastanli,34,,normal,RSSSF
 200001-0104,Teshrin,Abdulqader Bash-Biouk,49,,normal,RSSSF
 200001-0104,Teshrin,Mohamed Al-Youssouf,66,,normal,RSSSF
@@ -1204,7 +1204,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0106,Homs Al-Fidaa,Tammam Hourani,52,,normal,RSSSF
 200001-0106,Homs Al-Fidaa,Mohamed Shaherli,22,,normal,RSSSF
 200001-0106,Homs Al-Fidaa,Ayyad Mando,49,,normal,RSSSF
-200001-0107,Al-Shorta de Damasco,Khaled Akla,65,,normal,RSSSF
+200001-0107,Al-Shorta de Damasco,Khaled Aqla,65,,normal,RSSSF
 200001-0107,Al-Jaish de Damasco,Tareq Jabban,45,,normal,RSSSF
 200001-0107,Al-Jaish de Damasco,Nabil Al-Shahma,76,,normal,RSSSF
 200001-0108,Al-Foutoua,Mahmoud Khaled,25,,normal,RSSSF
@@ -1241,7 +1241,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0124,Al-Jihad,Maher Malki,46,,normal,RSSSF
 200001-0124,Al-Jihad,Haytham Kajjo,58,,penalti,RSSSF
 200001-0127,Al-Shorta de Alepo,Amer Al-Ali,30,,normal,RSSSF
-200001-0127,Al-Shorta de Alepo,Mohamed Bou-Daqqa,90,,penalti,RSSSF
+200001-0127,Al-Shorta de Alepo,Mohamed Bou-Dakka,90,,penalti,RSSSF
 200001-0127,Al-Jihad,Haytham Kajjo,44,,normal,RSSSF
 200001-0127,Al-Jihad,Haytham Kajjo,51,,normal,RSSSF
 200001-0127,Al-Jihad,Maher Malki,75,,normal,RSSSF
@@ -1292,7 +1292,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0144,Al-Karama,Firas Al-Khatib,71,,normal,RSSSF
 200001-0145,Al-Wahda de Damasco,Mohamed Ja'afar,19,,normal,RSSSF
 200001-0147,Hottin,Talal Shouman,32,,normal,RSSSF
-200001-0148,Al-Jaish de Damasco,Ahmed Al-Hariri,51,,normal,RSSSF
+200001-0148,Al-Jaish de Damasco,Ahmed Hariri,51,,normal,RSSSF
 200001-0148,Al-Jaish de Damasco,Ahmed Koussa,84,,normal,RSSSF
 200001-0148,Jabala,Monaf Ramadan,57,,normal,RSSSF
 200001-0149,Hottin,Talal Shouman,18,,normal,RSSSF
@@ -1328,10 +1328,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0160,Al-Jihad,Maher Malki,54,,normal,RSSSF
 200001-0161,Al-Ittihad de Alepo,Youssouf Sheikh Al-Ashra,38,,penalti,RSSSF
 200001-0161,Al-Ittihad de Alepo,Nader Hallaq,65,,normal,RSSSF
-200001-0161,Al-Ittihad de Alepo,Mohamed Shaikhali,77,,normal,RSSSF
+200001-0161,Al-Ittihad de Alepo,Mohamed Sheikhali,77,,normal,RSSSF
 200001-0161,Homs Al-Fidaa,Mohamed Shaherli,25,,normal,RSSSF
 200001-0161,Homs Al-Fidaa,Tammam Hourani,29,,normal,RSSSF
-200001-0162,Al-Shorta de Damasco,Samer Bestanli,19,,normal,RSSSF
+200001-0162,Al-Shorta de Damasco,Samer Bastanli,19,,normal,RSSSF
 200001-0162,Al-Shorta de Alepo,Samer Bestanli,55,,contra,RSSSF
 200001-0162,Al-Shorta de Alepo,Ahmed Al-Helou,67,,normal,RSSSF
 200001-0163,Al-Jihad,Haytham Kajjo,31,,normal,RSSSF
@@ -1339,11 +1339,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0163,Al-Jihad,Qazzafi Ismat,90,,normal,RSSSF
 200001-0163,Al-Jaish de Damasco,Tareq Jabban,65,,penalti,RSSSF
 200001-0164,Al-Wahda de Damasco,Jamal Mao,16,,normal,RSSSF
-200001-0164,Al-Wahda de Damasco,Raed Kurdi,47,,normal,RSSSF
+200001-0164,Al-Wahda de Damasco,Raed Al-Kurdi,47,,normal,RSSSF
 200001-0164,Al-Foutoua,Samer Khalaf,58,,normal,RSSSF
 200001-0165,Homs Al-Fidaa,Hassan Ibrahim,6,,normal,RSSSF
-200001-0165,Homs Al-Fidaa,Ayyad Mado,26,,normal,RSSSF
-200001-0165,Homs Al-Fidaa,Ayyad Mado,86,,normal,RSSSF
+200001-0165,Homs Al-Fidaa,Ayyad Mando,26,,normal,RSSSF
+200001-0165,Homs Al-Fidaa,Ayyad Mando,86,,normal,RSSSF
 200001-0165,Teshrin,Abdullah Mando,63,,normal,RSSSF
 200001-0166,Jabala,Oussama Al-Basha,20,,normal,RSSSF
 200001-0167,Hottin,Ziad Sha'abo,48,,normal,RSSSF
@@ -1446,7 +1446,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0025,Al-Wahda de Damasco,Jamal Mao,1,,normal,RSSSF
 200102-0025,Al-Wahda de Damasco,Mohamed Ja'afar,77,,normal,RSSSF
 200102-0026,Al-Jaish de Damasco,Ayyad Abdulkarim,85,,normal,RSSSF
-200102-0027,Al-Ittihad de Alepo,Annas Sari,17,,normal,RSSSF
+200102-0027,Al-Ittihad de Alepo,Anas Sari,17,,normal,RSSSF
 200102-0027,Hottin,Abdullah Makkiyya,89,,normal,RSSSF
 200102-0028,Umayya,Mohamed Hammo,10,,normal,RSSSF
 200102-0028,Al-Ahli de Damasco,Raja Rafe'e,63,,normal,RSSSF
@@ -1531,9 +1531,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0057,Umayya,Hazem Harba,84,,normal,RSSSF
 200102-0057,Umayya,Mohannad Sheikh-Dib,90,,normal,RSSSF
 200102-0058,Al-Ahli de Damasco,Zakaria Al-Hussein,3,,contra,RSSSF
-200102-0058,Al-Ahli de Damasco,Abdulhadi Al-Hariri,24,,normal,RSSSF
-200102-0058,Al-Ahli de Damasco,Raja Fafe'e,50,,normal,RSSSF
-200102-0058,Al-Ahli de Damasco,Raja Fafe'e,59,,normal,RSSSF
+200102-0058,Al-Ahli de Damasco,Abdulhadi Hariri,24,,normal,RSSSF
+200102-0058,Al-Ahli de Damasco,Raja Rafe'e,50,,normal,RSSSF
+200102-0058,Al-Ahli de Damasco,Raja Rafe'e,59,,normal,RSSSF
 200102-0058,Al-Ahli de Damasco,Ahmed Ayyoub,52,,normal,RSSSF
 200102-0058,Al-Horriya,Youssouf Al-Youssouf,10,,normal,RSSSF
 200102-0058,Al-Horriya,Omar Bakarli,51,,normal,RSSSF
@@ -1587,7 +1587,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0072,Umayya,Hazem Harba,55,,normal,RSSSF
 200102-0072,Umayya,Yasser Yaziji,88,,normal,RSSSF
 200102-0073,Al-Jaish de Damasco,Raghdan Shehade,53,,normal,RSSSF
-200102-0074,Al-Ahli de Damasco,Bashar Qadour,34,,normal,RSSSF
+200102-0074,Al-Ahli de Damasco,Bashar Qaddour,34,,normal,RSSSF
 200102-0074,Al-Ahli de Damasco,Abdulhadi Hariri,78,,normal,RSSSF
 200102-0076,Umayya,Saeed Yaziji,90,,normal,RSSSF
 200102-0076,Hottin,Ilia Chuba,2,,normal,RSSSF
@@ -1617,7 +1617,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0084,Al-Wahda de Damasco,Ismail Fatout,66,,normal,RSSSF
 200102-0085,Hottin,Ilia Chuba,74,,normal,RSSSF
 200102-0085,Hottin,Ziad Sha'abo,90,,normal,RSSSF
-200102-0085,Al-Ahli de Damasco,Raja Nafe'e,3,,normal,RSSSF
+200102-0085,Al-Ahli de Damasco,Raja Rafe'e,3,,normal,RSSSF
 200102-0085,Al-Ahli de Damasco,Mohamed Ayyoub,76,,normal,RSSSF
 200102-0086,Al-Karama,Hassan Al-Masry,9,,normal,RSSSF
 200102-0086,Al-Karama,Hassan Al-Masry,37,,normal,RSSSF
@@ -1650,13 +1650,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0043,Al-Horriya,Yamen Abboud,18,,normal,RSSSF
 200203-0043,Al-Horriya,Samir Bakri,53,,normal,RSSSF
 200203-0043,Al-Horriya,Amrou Diar-Bakarli,88,,normal,RSSSF
-200203-0043,Al-Yaqaza,Mohammd Al-Hamad,50,,normal,RSSSF
+200203-0043,Al-Yaqaza,Mohamed Al-Hamad,50,,normal,RSSSF
 200203-0044,Hottin,Aref Al-Agha,29,,normal,RSSSF
 200203-0044,Hottin,Aref Al-Agha,51,,normal,RSSSF
 200203-0044,Hottin,Aref Al-Agha,90,,normal,RSSSF
 200203-0046,Al-Wahda de Damasco,Omar Al-Aqel,15,,normal,RSSSF
 200203-0046,Al-Wahda de Damasco,Omar Al-Aqel,69,,normal,RSSSF
-200203-0046,Al-Wahda de Damasco,Mohammed Ja'afar,65,,normal,RSSSF
+200203-0046,Al-Wahda de Damasco,Mohamed Ja'afar,65,,normal,RSSSF
 200203-0046,Al-Wahda de Damasco,Mohannad Kharrat,90,,normal,RSSSF
 200203-0047,Al-Ahli de Damasco,Bashar Qaddour,70,,normal,RSSSF
 200203-0049,Al-Wahda de Damasco,Yanal Abaza,41,,normal,RSSSF
@@ -1682,15 +1682,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0055,Al-Shorta de Damasco,Yamen Shebli,75,,normal,RSSSF
 200203-0055,Al-Shorta de Damasco,Khaled Aqla,90,,normal,RSSSF
 200203-0055,Qardaha,Mohamed Hammidi,25,,normal,RSSSF
-200203-0055,Qardaha,Samer Ouyoun Al-Sood,28,,normal,RSSSF
+200203-0055,Qardaha,Samer Ouyoun Al-Soud,28,,normal,RSSSF
 200203-0055,Qardaha,Younes Suleyman,78,,normal,RSSSF
 200203-0056,Al-Horriya,Mohannad Sheikh Deeb,10,,normal,RSSSF
 200203-0056,Al-Horriya,Youssouf Al-Youssouf,63,,normal,RSSSF
 200203-0057,Hottin,Ilia Chuba,14,,normal,RSSSF
-200203-0057,Al-Wahda de Damasco,Mohamed Ja'far,45,,normal,RSSSF
-200203-0059,Al-Ahli de Damasco,Raja Nafe'e,42,,normal,RSSSF
-200203-0059,Al-Ahli de Damasco,Raja Nafe'e,62,,normal,RSSSF
-200203-0059,Al-Ahli de Damasco,Raja Nafe'e,71,,normal,RSSSF
+200203-0057,Al-Wahda de Damasco,Mohamed Ja'afar,45,,normal,RSSSF
+200203-0059,Al-Ahli de Damasco,Raja Rafe'e,42,,normal,RSSSF
+200203-0059,Al-Ahli de Damasco,Raja Rafe'e,62,,normal,RSSSF
+200203-0059,Al-Ahli de Damasco,Raja Rafe'e,71,,normal,RSSSF
 200203-0059,Al-Ahli de Damasco,Omar Khalil,79,,normal,RSSSF
 200203-0060,Al-Ahli de Damasco,Abdulhadi Hariri,75,,normal,RSSSF
 200203-0060,Jabala,Oussama Al-Basha,15,,normal,RSSSF
@@ -1705,7 +1705,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0061,Hottin,Ilia Chuba,40,,normal,RSSSF
 200203-0061,Hottin,Ilia Chuba,45,,normal,RSSSF
 200203-0061,Hottin,Aref Al-Agha,44,,normal,RSSSF
-200203-0062,Al-Horriya,Mahmoud Al-Amneh,60,,normal,RSSSF
+200203-0062,Al-Horriya,Mahmoud Amneh,60,,normal,RSSSF
 200203-0063,Al-Ittihad de Alepo,Nouhad Al-Boushi,82,,normal,RSSSF
 200203-0065,Qardaha,Ammar Shemali,21,,normal,RSSSF
 200203-0065,Qardaha,Mohamed Hammidi,61,,normal,RSSSF
@@ -1746,7 +1746,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0082,Al-Jaish de Damasco,Ahmed Koussa,89,,normal,RSSSF
 200203-0083,Al-Ittihad de Alepo,Mohannad Al-Boushi,31,,normal,RSSSF
 200203-0084,Al-Ittihad de Alepo,Mohannad Al-Boushi,44,,normal,RSSSF
-200203-0084,Qardaha,Ammar Shemail,4,,normal,RSSSF
+200203-0084,Qardaha,Ammar Shemali,4,,normal,RSSSF
 200203-0085,Al-Wahda de Damasco,Omar Al-Aqel,8,,normal,RSSSF
 200203-0085,Al-Wahda de Damasco,Nabil Al-Shahma,19,,normal,RSSSF
 200203-0085,Al-Wahda de Damasco,Ayyad Mando,37,,normal,RSSSF
@@ -1799,7 +1799,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0107,Qardaha,Moqawwam Abbas,69,,normal,RSSSF
 200203-0108,Al-Jaish de Damasco,Ahmed Omayr,57,,normal,RSSSF
 200203-0108,Al-Jaish de Damasco,Raghdan Shehade,87,,normal,RSSSF
-200203-0109,Al-Ahli de Damasco,Mahmoud Majmalji,26,,normal,RSSSF
+200203-0109,Al-Ahli de Damasco,Mahmoud Mahmalji,26,,normal,RSSSF
 200203-0109,Al-Ahli de Damasco,Samer Awad,80,,normal,RSSSF
 200203-0109,Al-Ittihad de Alepo,Radwan Al-Abrash,10,,normal,RSSSF
 200203-0109,Al-Ittihad de Alepo,Anas Sari,25,,normal,RSSSF
@@ -1826,7 +1826,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0115,Homs Al-Fidaa,Firas Qashoush,34,,normal,RSSSF
 200203-0115,Al-Ittihad de Alepo,Mohamed Boudaqqa,44,,normal,RSSSF
 200203-0115,Al-Ittihad de Alepo,Ammar Rihawi,79,,normal,RSSSF
-200203-0116,Qardaha,Yoounes Suleyman,90,,normal,RSSSF
+200203-0116,Qardaha,Younes Suleyman,90,,normal,RSSSF
 200203-0117,Hottin,Salim Jabalawi,60,,normal,RSSSF
 200203-0117,Hottin,Abdullatif Al-Helou,85,,normal,RSSSF
 200203-0118,Al-Wahda de Damasco,Ayyad Mando,1,,normal,RSSSF
@@ -1910,7 +1910,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0139,Al-Jaish de Damasco,Ziad Sha'abo,63,,normal,RSSSF
 200203-0140,Al-Ahli de Damasco,Raja Rafe'e,5,,normal,RSSSF
 200203-0140,Al-Ahli de Damasco,Raja Rafe'e,78,,normal,RSSSF
-200203-0140,Al-Ahli de Damasco,Samer Awadh,55,,normal,RSSSF
+200203-0140,Al-Ahli de Damasco,Samer Awad,55,,normal,RSSSF
 200203-0140,Al-Ahli de Damasco,Mahmoud Mahmalji,65,,normal,RSSSF
 200203-0141,Jabala,Khaled Jadiba,23,,normal,RSSSF
 200203-0142,Umayya,Hazem Harba,9,,normal,RSSSF
@@ -1932,7 +1932,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0147,Al-Wahda de Damasco,Ayyad Mando,5,,normal,RSSSF
 200203-0147,Al-Wahda de Damasco,Ali Khalil,80,,normal,RSSSF
 200203-0147,Al-Wahda de Damasco,Ali Khalil,84,,normal,RSSSF
-200203-0148,Al-Karama,Adbulqader Al-Rifayi,17,,normal,RSSSF
+200203-0148,Al-Karama,Abdulqader Al-Rifayi,17,,normal,RSSSF
 200203-0148,Al-Karama,Jihad Al-Hussein,45,,normal,RSSSF
 200203-0148,Homs Al-Fidaa,Ala'a Bahri,90,,normal,RSSSF
 200203-0149,Qardaha,Ahmed Ghazal,32,,normal,RSSSF
@@ -1961,7 +1961,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0154,Hottin,Salim Jabalawi,59,,normal,RSSSF
 200304-0001,Al-Jaish de Damasco,Ayyad Abdulkarim,54,,normal,RSSSF
 200304-0001,Al-Jaish de Damasco,Richard Filho,69,,normal,RSSSF
-200304-0001,Al-Ahli de Damasco,Ali Rifayi,29,,normal,RSSSF
+200304-0001,Al-Ahli de Damasco,Ali Al-Rifayi,29,,normal,RSSSF
 200304-0001,Al-Ahli de Damasco,Samer Awadh,45,,normal,RSSSF
 200304-0002,Al-Wahda de Damasco,Ayyad Mando,83,,normal,RSSSF
 200304-0003,Al-Foutoua,Amer Al-Dlimi,27,,penalti,RSSSF
@@ -1981,7 +1981,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0010,Teshrin,Mahmoud Majid,18,,normal,RSSSF
 200304-0012,Al-Karama,Maher Al-Dlimi,26,,contra,RSSSF
 200304-0012,Al-Karama,Ahmed Turkmani,75,,normal,RSSSF
-200304-0012,Al-Foutoua,Saeed Anzoun,90,,normal,RSSSF
+200304-0012,Al-Foutoua,Saeed Zanzoun,90,,normal,RSSSF
 200304-0013,Homs Al-Fidaa,Hossam Jeniat,60,,normal,RSSSF
 200304-0015,Al-Ahli de Damasco,Omar Khalil,12,,penalti,RSSSF
 200304-0015,Al-Ahli de Damasco,Omar Khalil,15,,normal,RSSSF
@@ -2015,7 +2015,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0025,Al-Foutoua,Ahmed Al-Khaled,84,,normal,RSSSF
 200304-0026,Al-Ahli de Damasco,Raja Rafe'e,14,,normal,RSSSF
 200304-0026,Al-Ahli de Damasco,Raja Rafe'e,70,,normal,RSSSF
-200304-0026,Umayya,Samer Al-Yaziji,90,,normal,RSSSF
+200304-0026,Umayya,Samer Yaziji,90,,normal,RSSSF
 200304-0027,Jabala,Jamal Al-Rifayi,22,,normal,RSSSF
 200304-0027,Jabala,Akram Ali,40,,normal,RSSSF
 200304-0027,Homs Al-Fidaa,Rami Jabalawi,79,,normal,RSSSF
@@ -2044,7 +2044,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0037,Al-Wahda de Damasco,Omar Al-Aqel,13,,normal,RSSSF
 200304-0037,Al-Wahda de Damasco,Darko Bursha,77,,normal,RSSSF
 200304-0038,Al-Horriya,Mohamed Estambouli,45,,normal,RSSSF
-200304-0038,Al-Horriya,Bassel Al-Youssouf,86,,normal,RSSSF
+200304-0038,Al-Horriya,Bassel Youssouf,86,,normal,RSSSF
 200304-0038,Al-Horriya,Omar Diarbakarli,90,,normal,RSSSF
 200304-0039,Al-Yaqaza,Omar Abdullah,24,,penalti,RSSSF
 200304-0039,Al-Yaqaza,Zein Al-Fandi,89,,normal,RSSSF
@@ -2071,8 +2071,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0047,Al-Ahli de Damasco,Omar Khalil,52,,normal,RSSSF
 200304-0048,Hottin,Aref Al-Agha,57,,normal,RSSSF
 200304-0048,Al-Jaish de Damasco,Ahmed Hariri,68,,normal,RSSSF
-200304-0049,Umayya,Saeed Al-Yaziji,51,,normal,RSSSF
-200304-0049,Al-Horriya,Ali Al-Sheikh-Deeb,82,,normal,RSSSF
+200304-0049,Umayya,Saeed Yaziji,51,,normal,RSSSF
+200304-0049,Al-Horriya,Ali Sheikh-Deeb,82,,normal,RSSSF
 200304-0051,Al-Jaish de Damasco,Ahmed Hariri,80,,normal,RSSSF
 200304-0053,Teshrin,Mouayyed Joudi,90,,normal,RSSSF
 200304-0054,Homs Al-Fidaa,Nader Jokhdar,87,,normal,RSSSF
@@ -2111,8 +2111,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0066,Teshrin,Moussa Al-Hayek,51,,normal,RSSSF
 200304-0066,Al-Karama,Mohamed Al-Hamawi,17,,normal,RSSSF
 200304-0066,Al-Karama,Jihad Al-Hussein,80,,penalti,RSSSF
-200304-0070,Al-Horriya,Ali Al-Sheikh-Deeb,59,,normal,RSSSF
-200304-0070,Al-Jihad,Mouqaffaq Al-Hussein,45,,normal,RSSSF
+200304-0070,Al-Horriya,Ali Sheikh-Deeb,59,,normal,RSSSF
+200304-0070,Al-Jihad,Mouwaffaq Al-Hussein,45,,normal,RSSSF
 200304-0071,Al-Karama,Mohamed Al-Hamawi,20,,normal,RSSSF
 200304-0071,Al-Karama,Mohamed Al-Hamawi,44,,normal,RSSSF
 200304-0071,Al-Karama,Mohamed Al-Hamawi,67,,normal,RSSSF
@@ -2143,7 +2143,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0078,Al-Foutoua,Saeed Zanzoun,87,,normal,RSSSF
 200304-0078,Hottin,Hisham Abdeen,81,,normal,RSSSF
 200304-0078,Hottin,Mihai Ilie,90,,normal,RSSSF
-200304-0079,Al-Horriya,Firas Al-Tit,85,,normal,RSSSF
+200304-0079,Al-Horriya,Firas Al-Teet,85,,normal,RSSSF
 200304-0080,Al-Wahda de Damasco,Kamal Aji,13,,normal,RSSSF
 200304-0080,Al-Wahda de Damasco,Maher Mustapha,81,,normal,RSSSF
 200304-0081,Al-Ahli de Damasco,Abdulhadi Hariri,52,,normal,RSSSF
@@ -2175,7 +2175,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0090,Al-Ittihad de Alepo,Mohannad Al-Boushi,78,,normal,RSSSF
 200304-0091,Al-Wahda de Damasco,Kamal Aji,88,,normal,RSSSF
 200304-0092,Al-Foutoua,Mahmoud Habash,65,,normal,RSSSF
-200304-0092,Al-Foutoua,Ahmed Al-Khala,72,,normal,RSSSF
+200304-0092,Al-Foutoua,Ahmed Al-Khaled,72,,normal,RSSSF
 200304-0092,Al-Foutoua,Saeed Zanzoun,87,,normal,RSSSF
 200304-0092,Al-Wahda de Damasco,Maher Al-Sayyed,32,,normal,RSSSF
 200304-0092,Al-Wahda de Damasco,Hossam Al-Sayyed,75,,normal,RSSSF
@@ -2188,7 +2188,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0097,Al-Jihad,Mouwaffaq Al-Hussein,89,,normal,RSSSF
 200304-0098,Al-Horriya,Bassel Youssouf,23,,normal,RSSSF
 200304-0098,Al-Horriya,Bassel Youssouf,81,,normal,RSSSF
-200304-0098,Al-Horriya,Omar Diar-Bakarli,35,,normal,RSSSF
+200304-0098,Al-Horriya,Omar Diarbakarli,35,,normal,RSSSF
 200304-0098,Al-Horriya,Abdullatif Al-Helou,65,,normal,RSSSF
 200304-0099,Al-Karama,Jihad Al-Hussein,27,,penalti,RSSSF
 200304-0099,Al-Karama,Jihad Al-Hussein,90,,penalti,RSSSF
@@ -2221,8 +2221,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0110,Homs Al-Fidaa,Mahmoud Mansour,84,,normal,RSSSF
 200304-0110,Homs Al-Fidaa,Diab Majzoub,90,,normal,RSSSF
 200304-0111,Al-Jihad,Saleh Suleyman,40,,normal,RSSSF
-200304-0111,Al-Jihad,Qazzadi Ismat,72,,normal,RSSSF
-200304-0111,Al-Jihad,Mouwaffaq Hussein,89,,normal,RSSSF
+200304-0111,Al-Jihad,Qazzafi Ismat,72,,normal,RSSSF
+200304-0111,Al-Jihad,Mouwaffaq Al-Hussein,89,,normal,RSSSF
 200304-0111,Al-Wahda de Damasco,Ayyad Mando,14,,normal,RSSSF
 200304-0111,Al-Wahda de Damasco,Ayyad Mando,30,,normal,RSSSF
 200304-0111,Al-Wahda de Damasco,Nabil Al-Shahma,21,,normal,RSSSF
@@ -2253,7 +2253,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0116,Teshrin,Youssouf Al-Youssouf,75,,normal,RSSSF
 200304-0116,Teshrin,Moataz Kilouni,87,,normal,RSSSF
 200304-0116,Teshrin,Moataz Kilouni,90,,normal,RSSSF
-200304-0116,Teshrin,Mohamed Youssouf,90,,normal,RSSSF
+200304-0116,Teshrin,Mohamed Al-Youssouf,90,,normal,RSSSF
 200304-0117,Al-Wahda de Damasco,Maher Al-Sayyed,22,,normal,RSSSF
 200304-0117,Al-Wahda de Damasco,Maher Al-Sayyed,82,,normal,RSSSF
 200304-0117,Al-Ittihad de Alepo,Mohamed Bou-Daqqa,76,,normal,RSSSF
@@ -2300,7 +2300,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0134,Umayya,Hossam Qaddour,76,,normal,RSSSF
 200304-0135,Al-Ahli de Damasco,Raja Rafe'e,83,,normal,RSSSF
 200304-0135,Al-Ahli de Damasco,Raja Rafe'e,90,,normal,RSSSF
-200304-0135,Al-Foutoua,Saed Zanzoun,22,,normal,RSSSF
+200304-0135,Al-Foutoua,Saeed Zanzoun,22,,normal,RSSSF
 200304-0136,Al-Horriya,Abdullatif Al-Helou,55,,normal,RSSSF
 200304-0136,Al-Horriya,Abdullatif Al-Helou,86,,normal,RSSSF
 200304-0136,Al-Horriya,Mohamed Idriss,65,,normal,RSSSF
@@ -2349,14 +2349,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0151,Al-Ittihad de Alepo,Mohannad Al-Boushi,8,,penalti,RSSSF
 200304-0152,Qardaha,Maher Akla,87,,penalti,RSSSF
 200304-0152,Al-Karama,Abdulrahman Akari,25,,normal,RSSSF
-200304-0152,Al-Karama,Mohamed Hamawi,55,,normal,RSSSF
+200304-0152,Al-Karama,Mohamed Al-Hamawi,55,,normal,RSSSF
 200405-0001,Qardaha,Moqawwam Abbas,34,,normal,RSSSF
 200405-0001,Qardaha,Ammar Al-Shemali,69,,normal,RSSSF
 200405-0001,Hottin,Omar Khalil,13,,normal,RSSSF
 200405-0002,Al-Taliya,Yamen Abboud,5,,normal,RSSSF
 200405-0002,Al-Foutoua,Ahmed Al-Khaled,73,,normal,RSSSF
 200405-0003,Teshrin,Samir Fayyoudh,33,,normal,RSSSF
-200405-0003,Teshrin,Moatazz Kilouni,80,,normal,RSSSF
+200405-0003,Teshrin,Moataz Kilouni,80,,normal,RSSSF
 200405-0004,Al-Karama,Ahmed Omayr,87,,normal,RSSSF
 200405-0005,Al-Jaish de Damasco,Ziad Sha'abo,33,,normal,RSSSF
 200405-0005,Al-Jaish de Damasco,Amer Al-Abtah,73,,normal,RSSSF
@@ -2367,7 +2367,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0006,Al-Ittihad de Alepo,Abdulfattah Al-Agha,76,,normal,RSSSF
 200405-0008,Al-Foutoua,Ahmed Al-Khaled,52,,normal,RSSSF
 200405-0008,Teshrin,Mahmoud Majid,23,,penalti,RSSSF
-200405-0009,Hottin,Salim Abalawi,42,,normal,RSSSF
+200405-0009,Hottin,Salim Jabalawi,42,,normal,RSSSF
 200405-0009,Hottin,Marwan Sayydeh,90,,normal,RSSSF
 200405-0009,Al-Karama,Ahmed Omayr,30,,normal,RSSSF
 200405-0009,Al-Karama,Ahmed Turkmani,60,,normal,RSSSF
@@ -2383,14 +2383,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0013,Al-Shorta de Damasco,Mohannad Eissa,8,,normal,RSSSF
 200405-0013,Hottin,Salem Baraka,72,,normal,RSSSF
 200405-0014,Qardaha,Lawrence Shemali,90,,normal,RSSSF
-200405-0014,Al-Horriya,Omar Ddiar-Bakarli,49,,normal,RSSSF
+200405-0014,Al-Horriya,Omar Diar-Bakarli,49,,normal,RSSSF
 200405-0014,Al-Horriya,Samir Bakri,52,,normal,RSSSF
 200405-0015,Al-Ittihad de Alepo,Mohamed Afash,52,,normal,RSSSF
 200405-0015,Jabala,Mouwaffaq Youssouf,2,,normal,RSSSF
 200405-0016,Al-Ahli de Damasco,Issam Ezzeddine,21,,normal,RSSSF
 200405-0016,Al-Ahli de Damasco,Issam Ezzeddine,68,,normal,RSSSF
 200405-0016,Al-Ahli de Damasco,Issam Ezzeddine,75,,normal,RSSSF
-200405-0016,Al-Ahli de Damasco,Raaja Rafe'e,71,,normal,RSSSF
+200405-0016,Al-Ahli de Damasco,Raja Rafee,71,,normal,RSSSF
 200405-0016,Al-Ahli de Damasco,Mohamed Mansour,90,,normal,RSSSF
 200405-0017,Al-Wahda de Damasco,Yanal Abaza,41,,normal,RSSSF
 200405-0018,Al-Karama,Jihad Al-Hussein,59,,penalti,RSSSF
@@ -2405,9 +2405,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0021,Al-Ittihad de Alepo,Mohannad Al-Boushi,83,,normal,RSSSF
 200405-0022,Umayya,Riyad Shaqra,58,,normal,RSSSF
 200405-0022,Umayya,Riyad Shaqra,86,,normal,RSSSF
-200405-0022,Qardaha,Idriss Darwsihe,11,,normal,RSSSF
+200405-0022,Qardaha,Idriss Darwishe,11,,normal,RSSSF
 200405-0022,Qardaha,Raed Kurdi,78,,normal,RSSSF
-200405-0022,Qardaha,Ammar Shemali,81,,normal,RSSSF
+200405-0022,Qardaha,Ammar Al-Shemali,81,,normal,RSSSF
 200405-0023,Hottin,Marwan Sayydeh,46,,normal,RSSSF
 200405-0023,Al-Ahli de Damasco,Issam Ezzeddine,9,,penalti,RSSSF
 200405-0024,Al-Wahda de Damasco,Ayyad Mando,37,,normal,RSSSF
@@ -2416,8 +2416,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0025,Jabala,Jamal Al-Rifayi,10,,normal,RSSSF
 200405-0025,Jabala,Jamal Al-Rifayi,55,,normal,RSSSF
 200405-0026,Al-Jaish de Damasco,Raghdan Shehade,23,,normal,RSSSF
-200405-0026,Al-Jaish de Damasco,Mohamed Zayno,90,,normal,RSSSF
-200405-0026,Al-Shorta de Damasco,Yazen Al-Sayyed,49,,normal,RSSSF
+200405-0026,Al-Jaish de Damasco,Mohamed Zeino,90,,normal,RSSSF
+200405-0026,Al-Shorta de Damasco,Yazan Al-Sayyed,49,,normal,RSSSF
 200405-0027,Al-Karama,Atef Jeniat,19,,normal,RSSSF
 200405-0027,Al-Wahda de Damasco,Ayyad Mando,90,,normal,RSSSF
 200405-0028,Al-Ittihad de Alepo,Madio Konati,23,,normal,RSSSF
@@ -2436,7 +2436,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0034,Teshrin,Moataz Kilouni,78,,normal,RSSSF
 200405-0035,Al-Horriya,Hossam Al-Rifayi,71,,contra,RSSSF
 200405-0036,Umayya,Hossam Hajj-Qaddour,11,,normal,RSSSF
-200405-0036,Umayya,Riyadh Shaqra,88,,normal,RSSSF
+200405-0036,Umayya,Riyad Shaqra,88,,normal,RSSSF
 200405-0036,Hottin,Salim Jabalawi,7,,normal,RSSSF
 200405-0038,Jabala,Talal Shouman,44,,normal,RSSSF
 200405-0038,Al-Karama,Jihad Al-Hussein,45,,normal,RSSSF
@@ -2446,7 +2446,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0040,Al-Karama,Mohamed Hamawi,61,,normal,RSSSF
 200405-0041,Umayya,Samer Yazeji,27,,normal,RSSSF
 200405-0041,Umayya,Salah Aliko,90,,normal,RSSSF
-200405-0041,Al-Foutoua,Ali Al-Sheikh-Deeb,49,,normal,RSSSF
+200405-0041,Al-Foutoua,Ali Sheikh-Deeb,49,,normal,RSSSF
 200405-0041,Al-Foutoua,Samer Khalaf,68,,normal,RSSSF
 200405-0042,Hottin,Ammar Yassine,69,,normal,RSSSF
 200405-0042,Jabala,David,78,,normal,RSSSF
@@ -2456,9 +2456,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0043,Al-Taliya,Hassan Ibrahim,76,,normal,RSSSF
 200405-0044,Al-Ahli de Damasco,Raja Rafee,54,,normal,RSSSF
 200405-0044,Al-Ahli de Damasco,Raja Rafee,81,,normal,RSSSF
-200405-0045,Qardaha,Lawrence Al-Shemali,5,,normal,RSSSF
+200405-0045,Qardaha,Lawrence Shemali,5,,normal,RSSSF
 200405-0045,Qardaha,Tareq Jabban,28,,contra,RSSSF
-200405-0045,Al-Jaish de Damasco,Ziad Shaabo,49,,penalti,RSSSF
+200405-0045,Al-Jaish de Damasco,Ziad Sha'abo,49,,penalti,RSSSF
 200405-0045,Al-Jaish de Damasco,Tareq Jabban,74,,normal,RSSSF
 200405-0046,Al-Taliya,Ali Nassar,5,,normal,RSSSF
 200405-0046,Al-Taliya,Firas Qashoush,50,,normal,RSSSF
@@ -2490,7 +2490,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0057,Al-Wahda de Damasco,Maher Al-Sayyed,24,,normal,RSSSF
 200405-0058,Qardaha,Lawrence Shemali,2,,normal,RSSSF
 200405-0058,Qardaha,Idriss Darwishe,83,,normal,RSSSF
-200405-0059,Al-Foutoua,Ali Shaeikh-Deeb,7,,normal,RSSSF
+200405-0059,Al-Foutoua,Ali Sheikh-Deeb,7,,normal,RSSSF
 200405-0060,Al-Wahda de Damasco,Moussa Traoré,63,,normal,RSSSF
 200405-0061,Al-Jaish de Damasco,hmed Hariri,2,,normal,RSSSF
 200405-0061,Al-Jaish de Damasco,Ziad Sha'abo,63,,normal,RSSSF
@@ -2500,8 +2500,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0062,Al-Ittihad de Alepo,Ammar Rihawi,27,,normal,RSSSF
 200405-0062,Al-Shorta de Damasco,Jamal Hamami,43,,penalti,RSSSF
 200405-0063,Al-Jaish de Damasco,Mohamed Zeino,77,,normal,RSSSF
-200405-0063,Al-Ahli de Damasco,Raja Rafe'e,34,,normal,RSSSF
-200405-0063,Al-Ahli de Damasco,Raja Rafe'e,55,,normal,RSSSF
+200405-0063,Al-Ahli de Damasco,Raja Rafee,34,,normal,RSSSF
+200405-0063,Al-Ahli de Damasco,Raja Rafee,55,,normal,RSSSF
 200405-0064,Al-Taliya,Firas Qashoush,2,,normal,RSSSF
 200405-0064,Al-Taliya,Ali Nassar,54,,normal,RSSSF
 200405-0064,Al-Karama,Atef Jeniat,27,,normal,RSSSF
@@ -2549,9 +2549,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0089,Teshrin,Maher Akla,90,,normal,RSSSF
 200405-0090,Qardaha,Lawrence Shemali,2,,normal,RSSSF
 200405-0090,Qardaha,Raed Kurdi,12,,normal,RSSSF
-200405-0090,Qardaha,Ilie Mihai,25,,normal,RSSSF
+200405-0090,Qardaha,Ilia Mihai,25,,normal,RSSSF
 200405-0090,Qardaha,Raed Kurdi,68,,normal,RSSSF
-200405-0090,Qardaha,Ammar Shemali,81,,normal,RSSSF
+200405-0090,Qardaha,Ammar Al-Shemali,81,,normal,RSSSF
 200405-0090,Al-Shorta de Damasco,Khodor Al-Nabza,47,,normal,RSSSF
 200405-0090,Al-Shorta de Damasco,Yazan Al-Sayyed,74,,normal,RSSSF
 200405-0091,Al-Wahda de Damasco,Nabil Al-Shahma,10,,normal,RSSSF
@@ -2572,20 +2572,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0097,Al-Ahli de Damasco,Hossam Al-Rifayi,73,,normal,RSSSF
 200405-0097,Al-Shorta de Damasco,Dara Mohamed,6,,normal,RSSSF
 200405-0099,Teshrin,Abdulqader Bash-Biouk,44,,normal,RSSSF
-200405-0099,Al-Foutoua,Ali Sheikh-Dib,14,,normal,RSSSF
+200405-0099,Al-Foutoua,Ali Sheikh-Deeb,14,,normal,RSSSF
 200405-0100,Al-Karama,Ahmed Omayr,45,,normal,RSSSF
 200405-0100,Al-Karama,Jihad Al-Hussein,79,,normal,RSSSF
 200405-0101,Al-Ittihad de Alepo,Majd Homsi,43,,normal,RSSSF
-200405-0101,Al-Ittihad de Alepo,Abdulqader Jubayli,90,,normal,RSSSF
+200405-0101,Al-Ittihad de Alepo,Abdulqader Jbeili,90,,normal,RSSSF
 200405-0103,Al-Shorta de Damasco,Dara Mohamed,52,,normal,RSSSF
 200405-0103,Al-Wahda de Damasco,Maher Al-Sayyed,31,,normal,RSSSF
 200405-0104,Al-Jaish de Damasco,Raghdan Shehade,22,,normal,RSSSF
 200405-0104,Al-Jaish de Damasco,Mohamed Zeino,55,,normal,RSSSF
-200405-0104,Al-Jaish de Damasco,Ziad Shaabo,61,,normal,RSSSF
+200405-0104,Al-Jaish de Damasco,Ziad Sha'abo,61,,normal,RSSSF
 200405-0104,Al-Jaish de Damasco,Majed Al-Hajj,68,,normal,RSSSF
 200405-0105,Qardaha,Ahmed Ghazal,69,,normal,RSSSF
 200405-0106,Al-Wahda de Damasco,Maher Al-Sayyed,50,,normal,RSSSF
-200405-0107,Al-Ahli de Damasco,Samer Awad,90,,normal,RSSSF
+200405-0107,Al-Ahli de Damasco,Samer Awadh,90,,normal,RSSSF
 200405-0108,Al-Jaish de Damasco,Firas Ismail,33,,normal,RSSSF
 200405-0108,Al-Jaish de Damasco,Ziad Sha'abo,82,,normal,RSSSF
 200405-0108,Teshrin,Fouad Jawad,76,,penalti,RSSSF
@@ -2595,9 +2595,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0112,Al-Ittihad de Alepo,Mahmoud Amneh,54,,normal,RSSSF
 200405-0113,Al-Ittihad de Alepo,Mohamed Afash,45,,normal,RSSSF
 200405-0113,Al-Ittihad de Alepo,Anas Sari,53,,normal,RSSSF
-200405-0113,Al-Ittihad de Alepo,Madio Konate,85,,normal,RSSSF
+200405-0113,Al-Ittihad de Alepo,Madio Konati,85,,normal,RSSSF
 200405-0114,Al-Ahli de Damasco,Ali Al-Rifayi,62,,normal,RSSSF
-200405-0114,Al-Ahli de Damasco,Raja Rafe'e,90,,normal,RSSSF
+200405-0114,Al-Ahli de Damasco,Raja Rafee,90,,normal,RSSSF
 200405-0115,Qardaha,Bilal Al-Masry,23,,normal,RSSSF
 200405-0116,Al-Karama,Ahmed Omayr,3,,normal,RSSSF
 200405-0116,Al-Karama,Mohamed Istambouli,60,,contra,RSSSF
@@ -2613,7 +2613,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0122,Al-Horriya,Hazem Harba,76,,normal,RSSSF
 200405-0122,Hottin,Yasser Akra,50,,normal,RSSSF
 200405-0123,Al-Foutoua,Hani Nawwara,17,,normal,RSSSF
-200405-0123,Al-Ahli de Damasco,Raja Rafe'e,71,,normal,RSSSF
+200405-0123,Al-Ahli de Damasco,Raja Rafee,71,,normal,RSSSF
 200405-0124,Al-Wahda de Damasco,Maher Al-Sayyed,57,,normal,RSSSF
 200405-0124,Al-Wahda de Damasco,Moussa Traoré,74,,normal,RSSSF
 200405-0124,Al-Wahda de Damasco,Nabil Al-Shahma,87,,normal,RSSSF
@@ -2635,7 +2635,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0132,Qardaha,Raed Kurdi,70,,normal,RSSSF
 200405-0134,Al-Jaish de Damasco,Mohamed Khalaf,30,,normal,RSSSF
 200405-0134,Al-Jaish de Damasco,Tareq Jabban,71,,normal,RSSSF
-200405-0134,Al-Jaish de Damasco,Mohamed Zeyno,78,,normal,RSSSF
+200405-0134,Al-Jaish de Damasco,Mohamed Zeino,78,,normal,RSSSF
 200405-0134,Qardaha,Ahmed Ghazal,55,,normal,RSSSF
 200405-0135,Al-Foutoua,Ali Sheikh-Deeb,48,,normal,RSSSF
 200405-0135,Al-Foutoua,Hani Nawwara,87,,normal,RSSSF
@@ -2644,7 +2644,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0138,Al-Wahda de Damasco,Maher Al-Sayyed,27,,normal,RSSSF
 200405-0138,Al-Wahda de Damasco,Nabil Al-Shahma,48,,normal,RSSSF
 200405-0138,Al-Wahda de Damasco,Mohannad Kharrat,90,,normal,RSSSF
-200405-0138,Al-Ahli de Damasco,Adulhadi Hariri,50,,normal,RSSSF
+200405-0138,Al-Ahli de Damasco,Abdulhadi Hariri,50,,normal,RSSSF
 200405-0138,Al-Ahli de Damasco,Raja Rafee,77,,normal,RSSSF
 200405-0139,Al-Taliya,Firas Qashoush,39,,normal,RSSSF
 200405-0139,Al-Taliya,Yamen Abboud,47,,normal,RSSSF
@@ -2676,14 +2676,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0151,Al-Ittihad de Alepo,Majd Homsi,40,,normal,RSSSF
 200405-0151,Al-Karama,Ahmed Turkmani,45,,normal,RSSSF
 200405-0152,Jabala,Mohamed Anwar,42,,normal,RSSSF
-200405-0152,Al-Horriya,Firas Al-Teet,30,,normal,RSSSF
+200405-0152,Al-Horriya,Firas Teet,30,,normal,RSSSF
 200405-0153,Al-Wahda de Damasco,Yanal Abaza,19,,normal,RSSSF
 200405-0153,Al-Wahda de Damasco,Ra'afat Mohamed,59,,normal,RSSSF
 200405-0153,Al-Wahda de Damasco,Ayyad Mando,90,,normal,RSSSF
 200405-0154,Al-Jaish de Damasco,Nouhad Hajj-Mustapha,4,,normal,RSSSF
-200405-0154,Al-Jaish de Damasco,Mohamed Zeyno,77,,normal,RSSSF
-200405-0155,Al-Taliya,Firas Qasoush,44,,normal,RSSSF
-200405-0155,Al-Taliya,Firas Qasoush,45,,normal,RSSSF
+200405-0154,Al-Jaish de Damasco,Mohamed Zeino,77,,normal,RSSSF
+200405-0155,Al-Taliya,Firas Qashoush,44,,normal,RSSSF
+200405-0155,Al-Taliya,Firas Qashoush,45,,normal,RSSSF
 200405-0155,Al-Taliya,Jalal Al-Abdi,23,,normal,RSSSF
 200405-0155,Al-Taliya,Jalal Al-Abdi,90,,normal,RSSSF
 200405-0156,Al-Shorta de Damasco,Khaled Aqla,56,,normal,RSSSF
@@ -2702,7 +2702,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0160,Qardaha,Raed Kurdi,53,,normal,RSSSF
 200405-0160,Qardaha,Ahmed Ghazal,90,,normal,RSSSF
 200405-0160,Teshrin,Bilal Makkaoui,51,,penalti,RSSSF
-200405-0161,Al-Ahli de Damasco,Raja Rafe'e,39,,normal,RSSSF
+200405-0161,Al-Ahli de Damasco,Raja Rafee,39,,normal,RSSSF
 200405-0162,Al-Taliya,Firas Al-Ali,17,,normal,RSSSF
 200405-0162,Al-Taliya,Yamen Abboud,86,,normal,RSSSF
 200405-0162,Hottin,Aref Al-Agha,9,,normal,RSSSF

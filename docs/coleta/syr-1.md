@@ -70,10 +70,22 @@ por jogo quando vêm de grupos de tamanhos diferentes (1979/80, 7 e 8 clubes; 20
 têm o mesmo tamanho (2013, 2014, 2014/15); a posição no grupo não vem antes dos pontos. 2011/12 fica pela numeração da
 página (`parte2.ORDEM_FINAL`). Datas: a rodada só com o intervalo dos dias (1996/97 a 1999/00) fica sem data, com "data
 entre 13 e 14/02 (a página dá só o intervalo)" (D-228; nenhuma outra fonte tem esses anos); os 7 jogos da rodada 17 de
-1998/99 ("[Feb 31-Mar 2]", um dia que não existe) ficam sem data e sem a nota; o jogo abandonado e completado depois do
+1998/99 ("[Feb 31-Mar 2]", um dia que não existe) ficam sem data, com "data entre 20/02 e 03/03" (as rodadas vizinhas;
+SYR1-004); o jogo abandonado e completado depois do
 minuto em que parou (2013, Musfat Baniyas x Umayya) é um jogo só, com a data do início e "suspenso em 11/03/2013 e
 completado em 20/03/2013" (D-259); o "[remaining time or replay]" de 2008/09 (Al-Foutoua x Umayya) fica como estava (a
 página não diz se foi completado ou jogado de novo).
+
+**Recado da revisão de 02/01/2027 (SYR1-001 a 004, 008 e o código comum):** os excluídos de 2001/02 (Al-Jihad, Teshrin)
+e o desistente de 2015/16 (Umayya), rebaixados pela RSSSF, entram no fim da classificação sem números e sem posição, com
+a nota; os rebaixados de 1994/95 ficam sem posição (a liga tinha 12 clubes); 2011/12: Hottin, Al-Nawair e Teshrin com a
+marca de rebaixado e a nota (D-319: ficaram pela desistência de outros); o artilheiro da RSSSF só onde a lista da
+Wikipédia en confere os gols (D-75: ficam 1988/89, 1989/90, 1991/92, 1998/99, 1999/00 e 2000/01; saem 1987/88,
+1990/91, 1995/96, 1996/97 e 2003/04, com as duas fontes na observação) e 2004/05 pela soma dos gols com autor e a
+Wikipédia; as grafias do mesmo jogador no mesmo clube e temporada juntas (`importar.juntar_grafias_temporada` e
+`explicacoes.GRAFIAS`); a ordem dos eliminados de grupos diferentes pela campanha toda (D-295; nenhuma posição muda); a
+cidade de época do Al-Jazira (Damasco na RSSSF em 2009/10 e 2010/11). O Soccerway de 2013 e 2014 (guardado em
+`data/coleta/syr-1/soccerway/`) confere os placares, mas não resolve o mando repetido (todos os jogos em Damasco).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e contra a matriz da Wikipédia.
@@ -243,7 +255,6 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Mahmoud Al-Sayed (Al-Ittihad de Alepo), 12.
 
 ### 1988/89
 
@@ -264,7 +275,6 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Al-Karama: -8 ponto(s) na tabela (RSSSF; punição ou bônus).
 - Teshrin: -6 ponto(s) na tabela (RSSSF; punição ou bônus).
 - Al-Jihad: -6 ponto(s) na tabela (RSSSF; punição ou bônus).
-- Artilheiro: Osman Bawarshi (Al-Wahda de Damasco), 12.
 
 ### 1991/92
 
@@ -311,7 +321,6 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Al-Jihad: -8 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Al-Shorta de Alepo: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - classificação: os 4 primeiros pela tabela acumulada do quadrangular final, depois a fase regular, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata).
-- Artilheiro: Momen Khalaf (Al-Foutoua), 16.
 
 ### 1996/97
 
@@ -319,7 +328,6 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - a RSSSF só tem 7 das 26 rodadas (1 a 3, 20, 21, 25 e 26).
 - Hottin: -6 ponto(s) na tabela (RSSSF; punição ou bônus).
-- Artilheiro: Aref Agha (Hottin), 24.
 
 ### 1997/98
 
@@ -378,13 +386,13 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 15 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Rajaa Rafe (Al-Ahli de Damasco), 24.
 
 ### 2004/05
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
 - correção na página da RSSSF: 1ª rodada, Al-Ittihad 5-0 Al-Horriya: a lista dos autores fecha com "}" no lugar de "]" (sem a troca, a leitura dos autores seguia pelas linhas de baixo).
+- Artilheiro: Raja Rafee (Al-Ahli de Damasco), 14.
 
 ### 2005/06
 

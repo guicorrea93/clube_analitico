@@ -260,8 +260,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994/95,1,Al-Ittihad de Alepo,,,,,,,,,campeao,RSSSF (lista de campeões),campeão pela lista de campeões da RSSSF
 1994/95,2,Al-Karama,,,,,,,,,,RSSSF (lista de campeões),vice pela lista de campeões da RSSSF
 1994/95,3,Jabala,,,,,,,,,,RSSSF (lista de campeões),3º pela lista de campeões da RSSSF
-1994/95,4,Homs Al-Fidaa,,,,,,,,,rebaixado,RSSSF (a nota da página),"rebaixado; posição não conhecida (a RSSSF só tem o campeão: ""Relegated: Al Wathba and Al Jazira""); não está na liga de 1995/96"
-1994/95,5,Al-Jazira de Hasaka,,,,,,,,,rebaixado,RSSSF (a nota da página),"rebaixado; posição não conhecida (a RSSSF só tem o campeão: ""Relegated: Al Wathba and Al Jazira""); não está na liga de 1995/96"
+1994/95,,Homs Al-Fidaa,,,,,,,,,rebaixado,RSSSF (a nota da página),"rebaixado; posição não conhecida (a RSSSF só dá o campeão e o rebaixamento: ""Relegated: Al Wathba and Al Jazira""; a liga tinha 12 clubes); não está na liga de 1995/96"
+1994/95,,Al-Jazira de Hasaka,,,,,,,,,rebaixado,RSSSF (a nota da página),"rebaixado; posição não conhecida (a RSSSF só dá o campeão e o rebaixamento: ""Relegated: Al Wathba and Al Jazira""; a liga tinha 12 clubes); não está na liga de 1995/96"
 1995/96,1,Al-Karama,38,23,6,9,60,39,75,,campeao,RSSSF (a tabela acumulada das duas fases),"quadrangular final (a tabela final da RSSSF, com os pontos das duas fases)"
 1995/96,2,Hottin,38,22,8,8,56,40,72,-2,,RSSSF (a tabela acumulada das duas fases),"quadrangular final (a tabela final da RSSSF, com os pontos das duas fases)"
 1995/96,3,Al-Horriya,38,20,5,13,62,41,65,,,RSSSF (a tabela acumulada das duas fases),"quadrangular final (a tabela final da RSSSF, com os pontos das duas fases)"
@@ -356,6 +356,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,8,Homs Al-Fidaa,18,4,5,9,21,38,17,,,RSSSF (com o campeão da lista em cima),
 2001/02,9,Al-Horriya,18,3,7,8,23,35,16,,,RSSSF (com o campeão da lista em cima),
 2001/02,10,Al-Ahli de Damasco,18,3,7,8,27,40,16,,,RSSSF (com o campeão da lista em cima),
+2001/02,,Al-Jihad,,,,,,,,,rebaixado,RSSSF (a nota da página),"excluído depois da 21ª rodada e rebaixado; jogos anulados (RSSSF: ""were excluded from the championship and their matches annulled after round 21""; ""both teams are relegated and all their matches declared void""; na exclusão: 21 jogos, 8-8-5, 30-24, 32 pontos, ""Relegated""); sem os números (os jogos anulados ficam fora)"
+2001/02,,Teshrin,,,,,,,,,rebaixado,RSSSF (a nota da página),"excluído depois da 21ª rodada e rebaixado; jogos anulados (RSSSF: ""were excluded from the championship and their matches annulled after round 21""; ""both teams are relegated and all their matches declared void""; na exclusão: 21 jogos, 3-8-10, 22-38, 17 pontos, ""Relegated""); sem os números (os jogos anulados ficam fora)"
 2002/03,1,Al-Jaish de Damasco,24,18,3,3,62,21,57,,campeao,RSSSF (com o campeão da lista em cima),
 2002/03,2,Al-Ittihad de Alepo,24,17,3,4,43,25,54,,,RSSSF (com o campeão da lista em cima),
 2002/03,3,Qardaha,24,14,5,5,41,23,47,,,RSSSF (com o campeão da lista em cima),
@@ -465,7 +467,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009/10,9,Al-Taliya,26,10,5,11,36,34,35,,,RSSSF (com o campeão da lista em cima),
 2009/10,10,Al-Wahda de Damasco,26,6,9,11,32,43,27,,,RSSSF (com o campeão da lista em cima),
 2009/10,11,Al-Nawair,26,4,10,12,20,34,22,,,RSSSF (com o campeão da lista em cima),
-2009/10,12,Al-Jazira de Hasaka,26,3,10,13,24,44,19,,,RSSSF (com o campeão da lista em cima),
+2009/10,12,Al-Jazira de Hasaka,26,3,10,13,24,44,19,,,RSSSF (com o campeão da lista em cima),"cidade da época: Damasco (RSSSF syr2010 e syr2011: ""Al-Jazira ... [Damascus]"")"
 2009/10,13,Jabala,26,4,6,16,19,42,18,,rebaixado,RSSSF (com o campeão da lista em cima),
 2009/10,14,Afrin,26,1,6,19,16,51,9,,rebaixado,RSSSF (com o campeão da lista em cima),
 2010/11,1,Al-Wahda de Damasco,15,8,5,2,24,12,29,,,RSSSF,
@@ -477,7 +479,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010/11,7,Teshrin,15,5,5,5,14,15,20,,,RSSSF,
 2010/11,8,Hottin,15,6,2,7,22,28,20,,,RSSSF,
 2010/11,9,Homs Al-Fidaa,15,4,6,5,18,20,18,,,RSSSF,
-2010/11,10,Al-Jazira de Hasaka,15,4,5,6,14,15,17,,,RSSSF,
+2010/11,10,Al-Jazira de Hasaka,15,4,5,6,14,15,17,,,RSSSF,"cidade da época: Damasco (RSSSF syr2010 e syr2011: ""Al-Jazira ... [Damascus]"")"
 2010/11,11,Al-Foutoua,15,5,2,8,15,20,17,,,RSSSF,
 2010/11,12,Umayya,15,4,4,7,13,21,16,,,RSSSF,
 2010/11,13,Al-Taliya,15,3,5,7,12,21,14,,,RSSSF,
@@ -494,9 +496,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2011/12,10,Al-Foutoua,18,6,9,3,25,14,27,,,"RSSSF (fases somadas; a ordem pelas fases, ORDEM_FINAL)","fase do rebaixamento, 10º"
 2011/12,11,Al-Ittihad de Alepo,19,7,6,6,28,25,27,,,"RSSSF (fases somadas; a ordem pelas fases, ORDEM_FINAL)","fase do rebaixamento, 11º"
 2011/12,12,Al-Jazira de Hasaka,19,6,8,5,22,25,26,,,"RSSSF (fases somadas; a ordem pelas fases, ORDEM_FINAL)","fase do rebaixamento, 12º"
-2011/12,13,Hottin,18,4,7,7,19,27,19,,,"RSSSF (fases somadas; a ordem pelas fases, ORDEM_FINAL)","fase do rebaixamento, 13º; a tabela da fase do rebaixamento dá ""Relegated"", mas o clube ficou na 1ª divisão (RSSSF: ""NB: Hottin, Nwa'ir and Teshrin remained at top level while Foutoua and Horriya do not""); está na liga de 2013"
-2011/12,14,Al-Nawair,19,2,6,11,12,30,12,,,"RSSSF (fases somadas; a ordem pelas fases, ORDEM_FINAL)","fase do rebaixamento, 14º; a tabela da fase do rebaixamento dá ""Relegated"", mas o clube ficou na 1ª divisão (RSSSF: ""NB: Hottin, Nwa'ir and Teshrin remained at top level while Foutoua and Horriya do not""); está na liga de 2013"
-2011/12,15,Teshrin,19,3,5,11,13,37,14,,,"RSSSF (fases somadas; a ordem pelas fases, ORDEM_FINAL)","fase do rebaixamento, 15º; a tabela da fase do rebaixamento dá ""Relegated"", mas o clube ficou na 1ª divisão (RSSSF: ""NB: Hottin, Nwa'ir and Teshrin remained at top level while Foutoua and Horriya do not""); está na liga de 2013"
+2011/12,13,Hottin,18,4,7,7,19,27,19,,rebaixado,"RSSSF (fases somadas; a ordem pelas fases, ORDEM_FINAL)","fase do rebaixamento, 13º; rebaixado em campo (""Relegated"" na tabela da fase do rebaixamento); ficou na 1ª divisão porque outros não entraram em 2013 (RSSSF: ""NB: Hottin, Nwa'ir and Teshrin remained at top level while Foutoua and Horriya do not enter the 2013 season due to the civil war in the country""); com a marca pela D-319"
+2011/12,14,Al-Nawair,19,2,6,11,12,30,12,,rebaixado,"RSSSF (fases somadas; a ordem pelas fases, ORDEM_FINAL)","fase do rebaixamento, 14º; rebaixado em campo (""Relegated"" na tabela da fase do rebaixamento); ficou na 1ª divisão porque outros não entraram em 2013 (RSSSF: ""NB: Hottin, Nwa'ir and Teshrin remained at top level while Foutoua and Horriya do not enter the 2013 season due to the civil war in the country""); com a marca pela D-319"
+2011/12,15,Teshrin,19,3,5,11,13,37,14,,rebaixado,"RSSSF (fases somadas; a ordem pelas fases, ORDEM_FINAL)","fase do rebaixamento, 15º; rebaixado em campo (""Relegated"" na tabela da fase do rebaixamento); ficou na 1ª divisão porque outros não entraram em 2013 (RSSSF: ""NB: Hottin, Nwa'ir and Teshrin remained at top level while Foutoua and Horriya do not enter the 2013 season due to the civil war in the country""); com a marca pela D-319"
 2013,1,Al-Jaish de Damasco,17,11,6,0,26,4,39,,campeao,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),fase final
 2013,2,Al-Shorta de Damasco,17,12,4,1,30,8,40,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),fase final
 2013,3,Al-Horriya,17,10,4,3,23,11,34,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),fase final
@@ -568,6 +570,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015/16,17,Al-Jazira de Hasaka,16,1,8,7,9,18,11,,,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 9º no grupo"
 2015/16,18,Al-Jihad,18,2,6,10,19,34,12,,rebaixado,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 9º no grupo"
 2015/16,19,Musfat Baniyas,18,0,2,16,6,53,2,,rebaixado,RSSSF (fases somadas; a ordem pela final e pela fase alcançada),"primeira fase, 10º no grupo"
+2015/16,,Umayya,,,,,,,,,rebaixado,RSSSF (a nota da página),"desistiu (grupo 1 da primeira fase) e foi rebaixado (RSSSF: ""-.Umayya withdrew Relegated""); sem os números (os jogos dele não estão na página)"
 2016/17,1,Al-Jaish de Damasco,30,18,11,1,39,16,65,,campeao,RSSSF (com o campeão da lista em cima),
 2016/17,2,Teshrin,30,18,10,2,45,22,64,,,RSSSF (com o campeão da lista em cima),
 2016/17,3,Al-Wahda de Damasco,30,15,11,4,51,26,56,,,RSSSF (com o campeão da lista em cima),
