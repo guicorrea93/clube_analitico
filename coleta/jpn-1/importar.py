@@ -22,6 +22,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -31,10 +32,11 @@ sys.path.insert(0, str(AQUI))
 import espn_gols  # noqa: E402
 import ler_jleague  # noqa: E402
 import ler_jsl  # noqa: E402
-from campeoes_wiki import artilheiros, podio  # noqa: E402
+from campeoes_wiki import artilheiros, artilheiros_ja, podio  # noqa: E402
 from clubes_jpn import CLUBES, clube  # noqa: E402
 from edicoes import EDICOES, TURNOS, Edicao  # noqa: E402
-from explicacoes import ARTILHEIRO_GOLS, AWD, CONSERTA_JSL, EXPLICACOES, SAIU_SEM_CAIR, SUSPENSO, TABELA_JSL  # noqa: E402
+from explicacoes import (ARTILHEIRO_GOLS, AWD, CONSERTA_JSL, EXPLICACOES, MESMO_JOGADOR, SAIU_SEM_CAIR,  # noqa: E402
+                         SUSPENSO, TABELA_JSL)
 
 RAIZ = AQUI.parent.parent
 PACOTE = RAIZ / "data" / "coleta" / "jpn-1" / "pacote"
@@ -649,6 +651,50 @@ def por_rodada(temporada: str, jogos: list[dict], clf: list[dict]) -> list[dict]
 
 
 # ----------------------------------------------------------------------------------------------------- saída
+def _chave_grafia(nome: str) -> str:
+    """Sem acento, maiúscula, apóstrofo, hífen, ponto e espaço: "Hwang Sun-hong" = "Hwang Sun Hong", "Araújo" =
+    "Araujo", "Yoshito Ōkubo" = "Yoshito Okubo"."""
+    s = unicodedata.normalize("NFKD", nome)
+    return re.sub(r"[^a-z0-9]", "", "".join(ch for ch in s if not unicodedata.combining(ch)).lower())
+
+
+def juntar_grafias(itens: list[tuple[str, dict]], ordem: list[str]) -> tuple[dict, Counter]:
+    """Parecer da revisão de 02/01/2027 (RC5-662, D-313): o mesmo jogador com 2 ou mais grafias no mesmo clube (gols e
+    cartões juntos), na mesma temporada ou em temporadas seguidas, fica com um nome só, o mais usado no trecho (no
+    empate, o com acento, depois o mais longo). itens: [(temporada, gol ou cartão)], mudados no lugar. Devolve
+    {(temporada, clube, chave): nome que fica} e {temporada: jogadores juntados}. Os gols e cartões não mudam."""
+    idx = {t: i for i, t in enumerate(ordem)}
+    grupos: dict = defaultdict(lambda: defaultdict(Counter))
+    for tp, d in itens:
+        k = _chave_grafia(d.get("jogador") or "")
+        if k:
+            grupos[(d["clube"], k)][tp][d["jogador"]] += 1
+    troca, juntados = {}, Counter()
+    for (cl, _), por in grupos.items():
+        tps = sorted(por, key=lambda t: idx[t])
+        trechos = [[tps[0]]]
+        for t in tps[1:]:
+            (trechos[-1].append(t) if idx[t] == idx[trechos[-1][-1]] + 1 else trechos.append([t]))
+        for tr in trechos:
+            tot = Counter()
+            for t in tr:
+                tot.update(por[t])
+            if len(tot) < 2:
+                continue
+            fica = max(tot, key=lambda n: (tot[n], sum(1 for ch in n if ord(ch) > 127), len(n), n))
+            for t in tr:
+                if set(por[t]) != {fica}:
+                    juntados[t] += 1
+                for n in por[t]:
+                    if n != fica:
+                        troca[(t, cl, n)] = fica
+    for tp, d in itens:
+        if d.get("jogador"):
+            d["jogador"] = troca.get((tp, d["clube"], d["jogador"]), d["jogador"])
+    final = {(tp, d["clube"], _chave_grafia(d["jogador"])): d["jogador"] for tp, d in itens if d.get("jogador")}
+    return final, juntados
+
+
 def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
     with (PACOTE / f"{nome}.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore", lineterminator="\n")
@@ -674,6 +720,39 @@ def main() -> None:
             r = jsl(e, prox) if e.era == "jsl" else especial(e, espn) if e.era == "especial" else j1(e, prox, espn)
             participantes[e.temporada] = {c["clube"] for c in r["clf"]}
             res[e.temporada] = r
+    # RC5-662 (D-313): o mesmo jogador com dois nomes (MESMO_JOGADOR, com prova) e as grafias do mesmo jogador no clube
+    # (gols e cartões); depois, a soma dos gols da liga por jogador (o artilheiro da J1) de novo, com os nomes que ficam
+    itens = [(e.temporada, x) for e in EDICOES for j in res[e.temporada]["jogos"]
+             for x in [*j.get("gols", []), *j.get("cartoes", [])]]
+    juntos_prova = Counter()
+    for tp, x in itens:
+        if (tp, x["clube"], x["jogador"]) in MESMO_JOGADOR:
+            x["jogador"] = MESMO_JOGADOR[(tp, x["clube"], x["jogador"])]
+            juntos_prova[tp] += 1
+    nome_final, juntados = juntar_grafias(itens, [e.temporada for e in EDICOES])
+    for e in EDICOES:
+        r = res[e.temporada]
+        if juntos_prova[e.temporada]:
+            r["obs"].append("autores e cartões: o Frank Ordenewitz vem também pelo apelido \"Otze\" no site da J.League e "
+                            "fica \"Ordenewitz\" (Wikipédia en, Frank Ordenewitz: o apelido e os gols no JEF, D-313)")
+        if juntados[e.temporada]:
+            r["obs"].append(f"autores e cartões: {juntados[e.temporada]} jogador(es) com 2 grafias no mesmo clube (acento, "
+                            "hífen ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no "
+                            "clube (D-313, os gols e cartões não mudam)")
+        if e.era != "jsl":
+            fora = ("Final", "Semifinal") if e.era == "j1" else ()
+            por_jog = defaultdict(Counter)
+            for j in r["jogos"]:
+                if j.get("fase") not in fora:
+                    for x in j.get("gols", []):
+                        if x["tipo"] != "contra" and x["jogador"]:
+                            por_jog[x["jogador"]][x["clube"]] += 1
+            tot = {p_: sum(c.values()) for p_, c in por_jog.items()}
+            maximo = max(tot.values(), default=0)
+            r["art"] = [dict(x, jogador=p_, clube=por_jog[p_].most_common(1)[0][0], gols=n_)
+                        for x in r["art"][:1] for p_, n_ in tot.items() if n_ == maximo]
+            r["por_jog"] = por_jog
+    art_ja = artilheiros_ja()
     ed_l, fa_l, pa_l, go_l, ca_l, cf_l, cr_l, pu_l, ar_l, co_l, rel = [], [], [], [], [], [], [], [], [], [], []
     for e in EDICOES:
         r = res[e.temporada]
@@ -746,10 +825,50 @@ def main() -> None:
             oficial = wiki_art[e.temporada]
         if e.temporada in ARTILHEIRO_GOLS:
             oficial = [(j, cl, txt, ARTILHEIRO_GOLS[e.temporada][0]) for j, cl, txt, _ in oficial]
+        # D-324 (02/01/2027): cada artilheiro com duas fontes. JSL: a lista da RSSSF (Top scorers da página) e a da
+        # Wikipédia en; onde elas divergem, a Wikipédia ja (日本サッカーリーグ, 個人賞) com a en (D-312: batem aqui e
+        # divergem em 2001, Will 20 na en e 24 na ja). J1: a soma dos gols da liga da J.League (95% ou mais com autor) e a
+        # lista da Wikipédia en (ou a ja, onde a en erra: ARTILHEIRO_GOLS); o nome é o dos gols (RC5-662)
+        gols_l = aut_l = 0
+        for j in r["jogos"]:
+            if (e.era == "especial" or j.get("fase", "Liga") not in ("Final", "Semifinal")) and not j.get("especial"):
+                gols_l += j["gm"] + j["gv"]
+                aut_l += sum(1 for x in j.get("gols", []) if x["jogador"])
+        cobre = f"{aut_l} de {gols_l} gols {'dos jogos' if e.era == 'especial' else 'da liga'} com autor"
+        rs_ok = {(cl, g) for _, cl, _, g in oficial} == {(x["clube"], x["gols"]) for x in r["art"]}
         for jog, cl, _, g in oficial:
-            ar_l.append({"temporada": e.temporada, "jogador": jog, "clube": cl, "gols": g,
-                         "fonte": f"{FONTE_JL} (soma dos gols; Wikipédia ja, J1百年構想リーグ, a mesma)" if e.era == "especial"
-                                  else "Wikipédia (List of Japanese football champions)"})
+            fonte = None
+            if e.era == "especial":
+                fonte = f"{FONTE_JL} (soma dos gols, {cobre}; Wikipédia ja, J1百年構想リーグ, a mesma) (D-324)"
+            elif e.era == "jsl":
+                pag = f"jap{e.pagina % 100:02d}"
+                if rs_ok:
+                    fonte = f"RSSSF ({pag}, Top scorers) e Wikipédia en (List of Japanese football champions) (D-75)"
+                elif art_ja.get(e.ano_inicio) == g:
+                    rs = "; ".join(f"{x['jogador']} {x['gols']}" for x in r["art"]) or "sem a lista de artilheiros"
+                    fonte = (f"Wikipédia en (List of Japanese football champions) e Wikipédia ja (日本サッカーリーグ, 個人賞: "
+                             f"{g}得点) (D-312: as duas batem aqui e divergem em 2001, Will 20 na en e 24 na ja; D-324); "
+                             f"a RSSSF ({pag}) dá {rs}")
+            else:
+                cands = [p_ for p_, c in r["por_jog"].items() if sum(c.values()) == g and c[cl]]
+                if len(cands) > 1:   # empate no clube: o do nome da lista
+                    cands = [p_ for p_ in cands if _chave_grafia(jog).endswith(_chave_grafia(p_))
+                             or _chave_grafia(p_).endswith(_chave_grafia(jog))] or cands
+                if len(cands) == 1 and aut_l >= 0.95 * gols_l:
+                    jog = cands[0]
+                    if e.temporada in ARTILHEIRO_GOLS:
+                        fonte = (f"soma dos gols da J.League ({cobre}) e Wikipédia ja (Jリーグアウォーズ, 得点王: "
+                                 f"{art_ja.get(e.ano_inicio)}) (D-324); a lista de campeões da Wikipédia en dá "
+                                 f"{wiki_art[e.temporada][0][3]}")
+                    else:
+                        fonte = (f"soma dos gols da J.League ({cobre}) e Wikipédia en (List of Japanese football "
+                                 "champions) (D-324)")
+            if fonte is None:   # D-324: uma fonte só, fica de fora
+                r["obs"].append(f"artilheiro fora: só a Wikipédia en (List of Japanese football champions) dá {jog} ({cl}) "
+                                f"com {g}; sem a 2ª fonte igual (D-324)")
+                ed_l[-1]["observacao"] = "; ".join(r["obs"] + ([EXPLICACOES[e.temporada]] if e.temporada in EXPLICACOES else []))
+                continue
+            ar_l.append({"temporada": e.temporada, "jogador": jog, "clube": cl, "gols": g, "fonte": fonte})
         outra = "RSSSF" if e.era == "jsl" else "soma dos gols da J.League"
         if {(cl, g) for _, cl, _, g in oficial} != {(x["clube"], x["gols"]) for x in r["art"]}:
             r["art_dif"] = (f"artilheiro na Wikipédia: " + "; ".join(f"{j} ({cl}) {g}" for j, cl, _, g in oficial) +

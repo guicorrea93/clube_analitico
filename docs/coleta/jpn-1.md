@@ -330,6 +330,7 @@ contra (280 gols contra seguem sem o nome).
 
 - campeão Tokyo Verdy (Wikipédia, lista de campeões: Verdy Kawasaki).
 - Formato: dois turnos de pontos corridos (10 clubes, turno único em cada um); final entre os campeões dos turnos (ida e volta).
+- autores e cartões: o Frank Ordenewitz vem também pelo apelido "Otze" no site da J.League e fica "Ordenewitz" (Wikipédia en, Frank Ordenewitz: o apelido e os gols no JEF, D-313).
 - ogol: 182 placares iguais.
 - Artilheiro: Ramón Díaz (Yokohama F. Marinos), 28.
 
@@ -337,9 +338,9 @@ contra (280 gols contra seguem sem o nome).
 
 - campeão Tokyo Verdy (Wikipédia, lista de campeões: Verdy Kawasaki).
 - Formato: dois turnos de pontos corridos (12 clubes, turno único em cada um); final entre os campeões dos turnos (ida e volta).
+- autores e cartões: o Frank Ordenewitz vem também pelo apelido "Otze" no site da J.League e fica "Ordenewitz" (Wikipédia en, Frank Ordenewitz: o apelido e os gols no JEF, D-313).
 - ogol: 264 placares iguais.
 - Artilheiro: Frank Ordenewitz (JEF United Chiba), 30.
-- Artilheiro: diferença entre as fontes (artilheiro na Wikipédia: Frank Ordenewitz (JEF United Chiba) 30; pela soma dos gols da J.League: Alcindo (Kashima Antlers) 28); vale a Wikipédia (contagem oficial).
 
 ### 1995
 
@@ -488,6 +489,7 @@ contra (280 gols contra seguem sem o nome).
 
 - campeão Sanfrecce Hiroshima (Wikipédia, lista de campeões: Sanfrecce Hiroshima).
 - Formato: pontos corridos, 18 clubes, turno e returno.
+- autores e cartões: 1 jogador(es) com 2 grafias no mesmo clube (acento, hífen ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - ESPN: 225 placares iguais; diferentes: 2012-04-14 Nagoya Grampus 3-1 Consadole Sapporo (ESPN 2-0); 2012-04-14 Shimizu S-Pulse 3-2 Júbilo Iwata (ESPN 2-1); 2012-04-21 Vissel Kobe 3-1 Kashiwa Reysol (ESPN 1-1); 2012-04-21 Sanfrecce Hiroshima 1-1 Nagoya Grampus (ESPN 0-1); 2012-04-21 Kashima Antlers 3-2 Cerezo Osaka (ESPN 1-2); 2012-04-21 Vegalta Sendai 4-0 FC Tokyo (ESPN 1-0); 2012-04-22 Gamba Osaka 3-1 Shimizu S-Pulse (ESPN 2-0); 2012-04-28 Kawasaki Frontale 1-4 Sanfrecce Hiroshima (ESPN 1-1); 2012-05-03 Shimizu S-Pulse 3-0 Kashima Antlers (ESPN 1-0); 2012-05-06 Omiya Ardija 1-0 Gamba Osaka (ESPN 0-0); 2012-05-06 Albirex Niigata 0-2 FC Tokyo (ESPN 0-1); 2012-05-12 Sanfrecce Hiroshima 1-3 Yokohama F. Marinos (ESPN 1-0); 2012-05-12 Shimizu S-Pulse 1-1 Cerezo Osaka (ESPN 0-1); 2012-05-12 Urawa Reds 1-1 Albirex Niigata (ESPN 1-0); 2012-05-19 Albirex Niigata 1-6 Júbilo Iwata (ESPN 1-5); 2012-05-26 Consadole Sapporo 1-3 Sanfrecce Hiroshima (ESPN 0-2); 2012-05-26 Kawasaki Frontale 3-2 Vegalta Sendai (ESPN 1-2); 2012-05-26 Júbilo Iwata 4-0 Omiya Ardija (ESPN 3-0); 2012-05-26 Vissel Kobe 1-2 Kashima Antlers (ESPN 0-2); 2012-05-26 Kashiwa Reysol 2-0 Albirex Niigata (ESPN 1-0); 2012-06-16 Vegalta Sendai 4-1 Consadole Sapporo (ESPN 3-1); 2012-06-16 Kashima Antlers 2-3 Nagoya Grampus (ESPN 1-2); 2012-06-16 Gamba Osaka 1-2 Urawa Reds (ESPN 1-1); 2012-06-16 Cerezo Osaka 1-4 Sanfrecce Hiroshima (ESPN 1-1); 2012-06-23 Consadole Sapporo 0-4 Gamba Osaka (ESPN 0-3); 2012-06-23 Kashiwa Reysol 1-1 Kashima Antlers (ESPN 0-0); 2012-06-23 Nagoya Grampus 2-0 Júbilo Iwata (ESPN 1-0); 2012-06-30 Júbilo Iwata 3-1 FC Tokyo (ESPN 3-0); 2012-06-30 Cerezo Osaka 1-1 Urawa Reds (ESPN 0-1); 2012-06-30 Gamba Osaka 2-6 Kashiwa Reysol (ESPN 2-3); 2012-07-07 FC Tokyo 3-2 Gamba Osaka (ESPN 3-1); 2012-07-14 Shimizu S-Pulse 3-5 Kashiwa Reysol (ESPN 2-1); 2012-07-14 Omiya Ardija 2-2 Vissel Kobe (ESPN 0-1); 2012-07-14 Gamba Osaka 1-2 Yokohama F. Marinos (ESPN 0-1); 2012-07-14 Júbilo Iwata 4-1 Consadole Sapporo (ESPN 3-1); 2012-10-06 Nagoya Grampus 0-0 Omiya Ardija (ESPN 1-0).
 - ESPN, lances: 65 jogos com a lista de gols igual à da J.League (16 sem fechar e 125 sem lances na ESPN, que ficam como estão); 6 gols de pênalti e 3 autores de gol contra tirados de lá.
 - ogol: 306 placares iguais.
@@ -590,6 +592,7 @@ contra (280 gols contra seguem sem o nome).
 - campeão Yokohama F. Marinos (Wikipédia, lista de campeões: Yokohama F. Marinos).
 - Formato: pontos corridos, 18 clubes, turno e returno.
 - fora do pacote: 4 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão).
+- autores e cartões: 1 jogador(es) com 2 grafias no mesmo clube (acento, hífen ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - ESPN: 306 placares iguais.
 - ESPN, lances: 270 jogos com a lista de gols igual à da J.League (0 sem fechar e 0 sem lances na ESPN, que ficam como estão); 41 gols de pênalti e 20 autores de gol contra tirados de lá; 6 gols em que a ESPN e a J.League discordam do gol contra (fica a J.League).
 - ogol: 306 placares iguais.

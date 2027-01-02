@@ -14,6 +14,8 @@
   o jogo fica com a data do início e a nota; a do complemento (a do site da J.League) só ordena o id (data_ordem);
   a hora do complemento sai (RC5-606).
 - SAIU_SEM_CAIR: clubes fora da edição seguinte sem rebaixamento: {(temporada, clube): nota na classificação}.
+- MESMO_JOGADOR: o mesmo jogador com dois nomes nos autores da J.League, juntos só com prova (D-313):
+  {(temporada, clube, nome na J.League): nome que fica}.
 """
 from __future__ import annotations
 
@@ -53,6 +55,16 @@ TABELA_JSL: dict[str, dict[str, dict[str, int]]] = {
 AWD: dict[str, str] = {
     "25153": "placar de campo 2-3; a J.League registra 0-3 para o Shonan (a tabela oficial conta 0-3, e o ogol marca o jogo "
              "como decisão administrativa)",
+}
+
+# parecer da revisão de 02/01/2027 (RC5-662, D-313): o site da J.League escreve o Frank Ordenewitz (JEF United Ichihara)
+# de dois jeitos, pelo apelido "Otze" (7 gols em 1993; 15 em 1994) e "Ordenewitz" (15 em 1994). A Wikipédia en (Frank
+# Ordenewitz, wikipedia/en_Frank_Ordenewitz.txt) dá o apelido ("Mach et, Otze!") e, no JEF, 7 gols na J1 de 1993 e 30
+# na de 1994, artilheiro da liga (J-League Top Scorer: 1994, 30 goals): 7 + 15 + 15. Fica "Ordenewitz", o nome dos
+# outros gols dele
+MESMO_JOGADOR: dict[tuple[str, str, str], str] = {
+    ("1993", "JEF United Chiba", "Otze"): "Ordenewitz",
+    ("1994", "JEF United Chiba", "Otze"): "Ordenewitz",
 }
 
 ARTILHEIRO_GOLS: dict[str, tuple[int, str]] = {

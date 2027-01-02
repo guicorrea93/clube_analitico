@@ -363,7 +363,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 1993-0120,Gamba Osaka,Masahiro Wada,82,,amarelo,J.League Data Site
 1993-0121,Kashima Antlers,Shunzo Ono,44,,amarelo,J.League Data Site
 1993-0121,Kashima Antlers,Zico,62,,amarelo,J.League Data Site
-1993-0122,JEF United Chiba,Otze,27,,amarelo,J.League Data Site
+1993-0122,JEF United Chiba,Ordenewitz,27,,amarelo,J.League Data Site
 1993-0122,JEF United Chiba,Pavel,89,,amarelo,J.League Data Site
 1993-0122,Yokohama F. Marinos,Norio Omura,39,,amarelo,J.League Data Site
 1993-0122,Yokohama F. Marinos,Everton,89,,amarelo,J.League Data Site
@@ -385,14 +385,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 1993-0127,Nagoya Grampus,Kazuhisa Iijima,67,,amarelo,J.League Data Site
 1993-0127,Nagoya Grampus,Tetsuya Okayama,77,,vermelho,J.League Data Site
 1993-0128,JEF United Chiba,Masanaga Kageyama,29,,amarelo,J.League Data Site
-1993-0128,JEF United Chiba,Otze,82,,amarelo,J.League Data Site
+1993-0128,JEF United Chiba,Ordenewitz,82,,amarelo,J.League Data Site
 1993-0128,Sanfrecce Hiroshima,Cerny,46,,amarelo,J.League Data Site
 1993-0129,Kashima Antlers,Yasuhiro Yoshida,21,,amarelo,J.League Data Site
 1993-0129,Urawa Reds,Tsutomu Nishino,62,,amarelo,J.League Data Site
 1993-0129,Urawa Reds,Trivisonno,73,,amarelo,J.League Data Site
 1993-0130,Gamba Osaka,Metkov,15,,amarelo,J.League Data Site
 1993-0130,Yokohama Flügels,Moner,45,,amarelo,J.League Data Site
-1993-0131,JEF United Chiba,Otze,44,,amarelo,J.League Data Site
+1993-0131,JEF United Chiba,Ordenewitz,44,,amarelo,J.League Data Site
 1993-0131,Kashima Antlers,Alcindo,75,,amarelo,J.League Data Site
 1993-0131,Kashima Antlers,Hisashi Kurosaki,86,,amarelo,J.League Data Site
 1993-0132,Tokyo Verdy,Tadashi Nakamura,53,,amarelo,J.League Data Site
@@ -582,7 +582,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 1993-0180,Nagoya Grampus,Seiichi Ogawa,24,,amarelo,J.League Data Site
 1993-0180,Nagoya Grampus,Garca,26,,amarelo,J.League Data Site
 1993-0180,JEF United Chiba,Hiroshi Miyazawa,42,,amarelo,J.League Data Site
-1993-0180,JEF United Chiba,Otze,44,,amarelo,J.League Data Site
+1993-0180,JEF United Chiba,Ordenewitz,44,,amarelo,J.League Data Site
 1993-0181,Kashima Antlers,Hisashi Kurosaki,23,,amarelo,J.League Data Site
 1993-0181,Kashima Antlers,Kazuhisa Irii,68,,amarelo,J.League Data Site
 1993-0181,Kashima Antlers,Masaaki Furukawa,73,,amarelo,J.League Data Site
@@ -689,7 +689,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 1994-0033,Gamba Osaka,Takahiro Shimada,41,,amarelo,J.League Data Site
 1994-0034,Tokyo Verdy,Ko Ishikawa,38,,amarelo,J.League Data Site
 1994-0034,JEF United Chiba,Franta,32,,amarelo,J.League Data Site
-1994-0034,JEF United Chiba,Otze,38,,amarelo,J.League Data Site
+1994-0034,JEF United Chiba,Ordenewitz,38,,amarelo,J.League Data Site
 1994-0035,Shonan Bellmare,Teruo Iwamoto,55,,amarelo,J.League Data Site
 1994-0035,Shonan Bellmare,Akira Narahashi,60,,amarelo,J.League Data Site
 1994-0035,Shonan Bellmare,Yasuharu Sorimachi,73,,amarelo,J.League Data Site
@@ -797,7 +797,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 1994-0066,Tokyo Verdy,Capitao,1,,amarelo,J.League Data Site
 1994-0067,JEF United Chiba,Toru Yoshida,17,,amarelo,J.League Data Site
 1994-0067,JEF United Chiba,Franta,33,,amarelo,J.League Data Site
-1994-0067,JEF United Chiba,Otze,63,,amarelo,J.League Data Site
+1994-0067,JEF United Chiba,Ordenewitz,63,,amarelo,J.League Data Site
 1994-0067,Yokohama Flügels,Atsuhiro Iwai,82,,amarelo,J.League Data Site
 1994-0067,Yokohama Flügels,Masaaki Takada,88,,amarelo,J.League Data Site
 1994-0068,Kashima Antlers,Masatada Ishii,59,,amarelo,J.League Data Site
@@ -19506,7 +19506,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0015,Shimizu S-Pulse,Alex,62,,amarelo,J.League Data Site
 2012-0015,Shimizu S-Pulse,Keisuke Iwashita,63,,amarelo,J.League Data Site
 2012-0015,Shimizu S-Pulse,Calvin Jong A Pin,70,,amarelo,J.League Data Site
-2012-0015,Shimizu S-Pulse,Lee Ki Je,83,,amarelo,J.League Data Site
+2012-0015,Shimizu S-Pulse,Lee Kije,83,,amarelo,J.League Data Site
 2012-0015,Sanfrecce Hiroshima,Kazuyuki Morisaki,44,,amarelo,J.League Data Site
 2012-0015,Sanfrecce Hiroshima,Toshihiro Aoyama,57,,amarelo,J.League Data Site
 2012-0016,Júbilo Iwata,Cho Byung Kuk,45,1,amarelo,J.League Data Site
@@ -19703,14 +19703,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0062,FC Tokyo,Lucas,72,,amarelo,J.League Data Site
 2012-0063,Gamba Osaka,Akihiro Sato,57,,amarelo,J.League Data Site
 2012-0063,Shimizu S-Pulse,Akihiro Hayashi,26,,amarelo,J.League Data Site
-2012-0063,Shimizu S-Pulse,Lee Ki Je,42,,amarelo,J.League Data Site
+2012-0063,Shimizu S-Pulse,Lee Kije,42,,amarelo,J.League Data Site
 2012-0063,Shimizu S-Pulse,Shinji Ono,54,,amarelo,J.League Data Site
 2012-0064,FC Tokyo,Hideto Takahashi,50,,amarelo,J.League Data Site
 2012-0064,Shimizu S-Pulse,Jymmy Franca,5,,amarelo,J.League Data Site
 2012-0064,Shimizu S-Pulse,Alex,24,,amarelo,J.League Data Site
 2012-0064,Shimizu S-Pulse,Calvin Jong A Pin,45,1,amarelo,J.League Data Site
 2012-0064,Shimizu S-Pulse,Shinji Ono,49,,amarelo,J.League Data Site
-2012-0064,Shimizu S-Pulse,Lee Ki Je,53,,amarelo,J.League Data Site
+2012-0064,Shimizu S-Pulse,Lee Kije,53,,amarelo,J.League Data Site
 2012-0064,Shimizu S-Pulse,Jymmy Franca,56,,amarelo,J.League Data Site
 2012-0064,Shimizu S-Pulse,Yutaka Yoshida,65,,amarelo,J.League Data Site
 2012-0064,Shimizu S-Pulse,Alex,73,,amarelo,J.League Data Site
@@ -20086,9 +20086,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0178,Consadole Sapporo,Tatsuki Nara,31,,amarelo,J.League Data Site
 2012-0178,Consadole Sapporo,Takuma Hidaka,88,,amarelo,J.League Data Site
 2012-0179,Shimizu S-Pulse,Yutaka Yoshida,8,,amarelo,J.League Data Site
-2012-0179,Shimizu S-Pulse,Lee Ki Je,26,,amarelo,J.League Data Site
-2012-0179,Shimizu S-Pulse,Lee Ki Je,56,,amarelo,J.League Data Site
-2012-0179,Shimizu S-Pulse,Lee Ki Je,56,,vermelho,J.League Data Site
+2012-0179,Shimizu S-Pulse,Lee Kije,26,,amarelo,J.League Data Site
+2012-0179,Shimizu S-Pulse,Lee Kije,56,,amarelo,J.League Data Site
+2012-0179,Shimizu S-Pulse,Lee Kije,56,,vermelho,J.League Data Site
 2012-0180,Sagan Tosu,Ryunosuke Noda,80,,amarelo,J.League Data Site
 2012-0180,Sagan Tosu,Tatsuro Okuda,81,,amarelo,J.League Data Site
 2012-0180,Kashima Antlers,Daigo Nishi,84,,amarelo,J.League Data Site
@@ -20161,7 +20161,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0197,Gamba Osaka,Tomokazu Myojin,50,,amarelo,J.League Data Site
 2012-0197,Nagoya Grampus,Takahiro Masukawa,42,,vermelho,J.League Data Site
 2012-0198,Sagan Tosu,Yohei Toyoda,7,,amarelo,J.League Data Site
-2012-0198,Shimizu S-Pulse,Lee Ki Je,44,,amarelo,J.League Data Site
+2012-0198,Shimizu S-Pulse,Lee Kije,44,,amarelo,J.League Data Site
 2012-0198,Shimizu S-Pulse,Calvin Jong A Pin,58,,amarelo,J.League Data Site
 2012-0198,Shimizu S-Pulse,Yasuhiro Hiraoka,73,,amarelo,J.League Data Site
 2012-0198,Shimizu S-Pulse,Kim Hyun Sung,90,4,amarelo,J.League Data Site
@@ -20311,7 +20311,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0239,Nagoya Grampus,Kensuke Nagai,55,,amarelo,J.League Data Site
 2012-0239,Nagoya Grampus,Marcus Tulio Tanaka,70,,amarelo,J.League Data Site
 2012-0240,Shimizu S-Pulse,Kim Hyun Sung,56,,amarelo,J.League Data Site
-2012-0240,Shimizu S-Pulse,Lee Ki Je,75,,amarelo,J.League Data Site
+2012-0240,Shimizu S-Pulse,Lee Kije,75,,amarelo,J.League Data Site
 2012-0240,Vegalta Sendai,Jiro Kamata,56,,amarelo,J.League Data Site
 2012-0240,Vegalta Sendai,Jiro Kamata,60,,amarelo,J.League Data Site
 2012-0240,Vegalta Sendai,Shingo Akamine,63,,amarelo,J.League Data Site
@@ -20389,7 +20389,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0262,Kashima Antlers,Dutra,71,,amarelo,J.League Data Site
 2012-0262,Kashima Antlers,Daiki Iwamasa,90,7,amarelo,J.League Data Site
 2012-0262,Shimizu S-Pulse,Yutaka Yoshida,36,,amarelo,J.League Data Site
-2012-0262,Shimizu S-Pulse,Lee Ki Je,82,,amarelo,J.League Data Site
+2012-0262,Shimizu S-Pulse,Lee Kije,82,,amarelo,J.League Data Site
 2012-0262,Shimizu S-Pulse,Kim Hyun Sung,90,6,amarelo,J.League Data Site
 2012-0263,Urawa Reds,Yosuke Kashiwagi,41,,amarelo,J.League Data Site
 2012-0263,Cerezo Osaka,Teruyuki Moniwa,68,,amarelo,J.League Data Site
@@ -28178,7 +28178,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0219,Nagoya Grampus,Sho Inagaki,71,,amarelo,J.League Data Site
 2022-0220,Júbilo Iwata,Makito Ito,32,,amarelo,J.League Data Site
 2022-0220,Júbilo Iwata,Norimichi Yamamoto,44,,amarelo,J.League Data Site
-2022-0221,Sagan Tosu,Park Ilgyu,7,,amarelo,J.League Data Site
+2022-0221,Sagan Tosu,Park Il Gyu,7,,amarelo,J.League Data Site
 2022-0221,Sagan Tosu,Jun Nishikawa,79,,amarelo,J.League Data Site
 2022-0221,Sagan Tosu,Kei Koizumi,90,,amarelo,J.League Data Site
 2022-0222,Kashiwa Reysol,Takuma Ominami,6,,amarelo,J.League Data Site

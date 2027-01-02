@@ -284,8 +284,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0100,JEF United Chiba,Littbarski,61,,normal,J.League Data Site
 1993-0101,JEF United Chiba,Yoshikazu Goto,20,,normal,J.League Data Site
 1993-0101,JEF United Chiba,Pavel,28,,normal,J.League Data Site
-1993-0101,JEF United Chiba,Otze,42,,normal,J.League Data Site
-1993-0101,JEF United Chiba,Otze,75,,normal,J.League Data Site
+1993-0101,JEF United Chiba,Ordenewitz,42,,normal,J.League Data Site
+1993-0101,JEF United Chiba,Ordenewitz,75,,normal,J.League Data Site
 1993-0101,JEF United Chiba,Pavel,83,,normal,J.League Data Site
 1993-0101,Nagoya Grampus,Tetsuya Asano,8,,normal,J.League Data Site
 1993-0101,Nagoya Grampus,Tetsuya Okayama,68,,normal,J.League Data Site
@@ -321,8 +321,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0112,Yokohama Flügels,Motohiro Yamaguchi,48,,normal,J.League Data Site
 1993-0113,Urawa Reds,Satoru Mochizuki,34,,normal,J.League Data Site
 1993-0113,Urawa Reds,Koichi Hashiratani,47,,normal,J.League Data Site
-1993-0113,JEF United Chiba,Otze,4,,normal,J.League Data Site
-1993-0113,JEF United Chiba,Otze,16,,normal,J.League Data Site
+1993-0113,JEF United Chiba,Ordenewitz,4,,normal,J.League Data Site
+1993-0113,JEF United Chiba,Ordenewitz,16,,normal,J.League Data Site
 1993-0113,JEF United Chiba,Pavel,84,,normal,J.League Data Site
 1993-0114,Shimizu S-Pulse,Hiroaki Tajima,94,,normal,J.League Data Site
 1993-0115,Tokyo Verdy,Ruy Ramos,1,,normal,J.League Data Site
@@ -442,7 +442,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0150,Yokohama F. Marinos,Diaz,0,,normal,J.League Data Site
 1993-0150,Yokohama F. Marinos,Diaz,19,,normal,J.League Data Site
 1993-0151,JEF United Chiba,Eisuke Nakanishi,25,,normal,J.League Data Site
-1993-0151,JEF United Chiba,Otze,75,,normal,J.League Data Site
+1993-0151,JEF United Chiba,Ordenewitz,75,,normal,J.League Data Site
 1993-0151,Urawa Reds,Masahiro Fukuda,69,,normal,J.League Data Site
 1993-0151,Urawa Reds,Rahn,86,,normal,J.League Data Site
 1993-0151,Urawa Reds,Takeshi Mizuuchi,107,,normal,J.League Data Site
@@ -464,9 +464,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0156,Yokohama Flügels,Amarilla,17,,normal,J.League Data Site
 1993-0156,Yokohama Flügels,Edu,73,,normal,J.League Data Site
 1993-0156,Urawa Reds,Takeshi Mizuuchi,14,,normal,J.League Data Site
-1993-0157,JEF United Chiba,Otze,26,,normal,J.League Data Site
+1993-0157,JEF United Chiba,Ordenewitz,26,,normal,J.League Data Site
 1993-0157,JEF United Chiba,Pavel,45,,normal,J.League Data Site
-1993-0157,JEF United Chiba,Otze,86,,normal,J.League Data Site
+1993-0157,JEF United Chiba,Ordenewitz,86,,normal,J.League Data Site
 1993-0157,Gamba Osaka,Hiromitsu Isogai,44,,normal,J.League Data Site
 1993-0157,Gamba Osaka,Masanobu Matsunami,65,,normal,J.League Data Site
 1993-0157,Gamba Osaka,Masanobu Matsunami,78,,normal,J.League Data Site
@@ -539,9 +539,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0001,Sanfrecce Hiroshima,Takuya Takagi,89,,normal,J.League Data Site
 1994-0002,Kashima Antlers,Yoshiyuki Hasegawa,30,,normal,J.League Data Site
 1994-0003,JEF United Chiba,Shoji Jo,24,,normal,J.League Data Site
-1994-0003,JEF United Chiba,Otze,32,,normal,J.League Data Site
+1994-0003,JEF United Chiba,Ordenewitz,32,,normal,J.League Data Site
 1994-0003,JEF United Chiba,Kazuya Igarashi,75,,normal,J.League Data Site
-1994-0003,JEF United Chiba,Otze,77,,normal,J.League Data Site
+1994-0003,JEF United Chiba,Ordenewitz,77,,normal,J.League Data Site
 1994-0003,JEF United Chiba,Kazuo Echigo,80,,normal,J.League Data Site
 1994-0003,Gamba Osaka,Toshihiro Yamaguchi,88,,normal,J.League Data Site
 1994-0004,Yokohama F. Marinos,Medina Bello,53,,normal,J.League Data Site
@@ -601,13 +601,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0022,Yokohama Flügels,Edu,59,,normal,J.League Data Site
 1994-0023,Shonan Bellmare,Koji Noguchi,48,,normal,J.League Data Site
 1994-0023,Shonan Bellmare,Betinho,85,,normal,J.League Data Site
-1994-0023,JEF United Chiba,Otze,11,,normal,J.League Data Site
+1994-0023,JEF United Chiba,Ordenewitz,11,,normal,J.League Data Site
 1994-0023,JEF United Chiba,Shoji Jo,13,,normal,J.League Data Site
 1994-0023,JEF United Chiba,Shoji Jo,24,,normal,J.League Data Site
 1994-0024,Gamba Osaka,Takahiro Shimada,1,,normal,J.League Data Site
 1994-0024,Gamba Osaka,Hiromitsu Isogai,75,,normal,J.League Data Site
-1994-0025,JEF United Chiba,Otze,4,,normal,J.League Data Site
-1994-0025,JEF United Chiba,Otze,89,,normal,J.League Data Site
+1994-0025,JEF United Chiba,Ordenewitz,4,,normal,J.League Data Site
+1994-0025,JEF United Chiba,Ordenewitz,89,,normal,J.League Data Site
 1994-0025,Kashima Antlers,Hisashi Kurosaki,7,,normal,J.League Data Site
 1994-0025,Kashima Antlers,Alcindo,60,,normal,J.League Data Site
 1994-0025,Kashima Antlers,Hisashi Kurosaki,95,,normal,J.League Data Site
@@ -654,7 +654,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0036,Shimizu S-Pulse,Tatsuru Mukojima,10,,normal,J.League Data Site
 1994-0037,JEF United Chiba,Kazuo Echigo,18,,normal,J.League Data Site
 1994-0037,JEF United Chiba,Michel Miyazawa,74,,normal,J.League Data Site
-1994-0037,JEF United Chiba,Otze,96,,normal,J.League Data Site
+1994-0037,JEF United Chiba,Ordenewitz,96,,normal,J.League Data Site
 1994-0037,Yokohama F. Marinos,Fumitake Miura,44,,normal,J.League Data Site
 1994-0037,Yokohama F. Marinos,Takashi Mizunuma,82,,normal,J.League Data Site
 1994-0038,Yokohama Flügels,Amarilla,22,,normal,J.League Data Site
@@ -710,7 +710,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0054,Shimizu S-Pulse,Toninho,18,,normal,J.League Data Site
 1994-0054,Shimizu S-Pulse,Toninho,21,,normal,J.League Data Site
 1994-0054,Shimizu S-Pulse,Masaaki Sawanobori,87,,normal,J.League Data Site
-1994-0055,JEF United Chiba,Otze,89,,normal,J.League Data Site
+1994-0055,JEF United Chiba,Ordenewitz,89,,normal,J.League Data Site
 1994-0055,Sanfrecce Hiroshima,Takuya Takagi,68,,normal,J.League Data Site
 1994-0055,Sanfrecce Hiroshima,Takuya Takagi,70,,normal,J.League Data Site
 1994-0055,Sanfrecce Hiroshima,Cerny,85,,normal,J.League Data Site
@@ -744,7 +744,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0065,Sanfrecce Hiroshima,Hasek,64,,normal,J.League Data Site
 1994-0065,Sanfrecce Hiroshima,Hiroshige Yanagimoto,76,,normal,J.League Data Site
 1994-0066,Tokyo Verdy,Kazuyoshi Miura,98,,normal,J.League Data Site
-1994-0067,JEF United Chiba,Otze,67,,normal,J.League Data Site
+1994-0067,JEF United Chiba,Ordenewitz,67,,normal,J.League Data Site
 1994-0067,JEF United Chiba,Kazuya Igarashi,104,,normal,J.League Data Site
 1994-0067,Yokohama Flügels,Masakiyo Maezono,52,,normal,J.League Data Site
 1994-0068,Tokyo Verdy,Bismarck,44,,normal,J.League Data Site
@@ -766,7 +766,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0073,Kashima Antlers,Alcindo,25,,normal,J.League Data Site
 1994-0073,Kashima Antlers,Alcindo,99,,normal,J.League Data Site
 1994-0073,Yokohama F. Marinos,Fumitake Miura,15,,normal,J.League Data Site
-1994-0074,JEF United Chiba,Otze,72,,normal,J.League Data Site
+1994-0074,JEF United Chiba,Ordenewitz,72,,normal,J.League Data Site
 1994-0074,JEF United Chiba,Shoji Jo,87,,normal,J.League Data Site
 1994-0075,Yokohama Flügels,Edu,19,,normal,J.League Data Site
 1994-0075,Sanfrecce Hiroshima,Hasek,59,,normal,J.League Data Site
@@ -786,7 +786,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0080,Yokohama Flügels,Masakiyo Maezono,62,,normal,J.League Data Site
 1994-0080,Yokohama Flügels,Ippei Watanabe,87,,normal,J.League Data Site
 1994-0081,Sanfrecce Hiroshima,Hasek,89,,normal,J.League Data Site
-1994-0082,JEF United Chiba,Otze,31,,normal,J.League Data Site
+1994-0082,JEF United Chiba,Ordenewitz,31,,normal,J.League Data Site
 1994-0082,Shonan Bellmare,Edson,52,,normal,J.League Data Site
 1994-0082,Shonan Bellmare,Koji Noguchi,86,,normal,J.League Data Site
 1994-0083,Yokohama F. Marinos,Masami Ihara,78,,normal,J.League Data Site
@@ -801,8 +801,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0085,Gamba Osaka,Flavio,60,,normal,J.League Data Site
 1994-0085,Gamba Osaka,Aleinikov,63,,normal,J.League Data Site
 1994-0086,Kashima Antlers,Yoshiyuki Hasegawa,50,,normal,J.League Data Site
-1994-0086,JEF United Chiba,Otze,56,,normal,J.League Data Site
-1994-0086,JEF United Chiba,Otze,63,,normal,J.League Data Site
+1994-0086,JEF United Chiba,Ordenewitz,56,,normal,J.League Data Site
+1994-0086,JEF United Chiba,Ordenewitz,63,,normal,J.League Data Site
 1994-0087,Nagoya Grampus,Elivelton,61,,normal,J.League Data Site
 1994-0088,Shonan Bellmare,Mirandinha,89,,normal,J.League Data Site
 1994-0088,Sanfrecce Hiroshima,,2,,contra,J.League Data Site
@@ -837,7 +837,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0099,Sanfrecce Hiroshima,Hajime Moriyasu,50,,normal,J.League Data Site
 1994-0099,Sanfrecce Hiroshima,Hasek,74,,normal,J.League Data Site
 1994-0100,Yokohama F. Marinos,Diaz,38,,normal,J.League Data Site
-1994-0100,JEF United Chiba,Otze,25,,normal,J.League Data Site
+1994-0100,JEF United Chiba,Ordenewitz,25,,normal,J.League Data Site
 1994-0100,JEF United Chiba,Kazuo Echigo,103,,normal,J.League Data Site
 1994-0101,Shonan Bellmare,,39,,contra,J.League Data Site
 1994-0101,Gamba Osaka,Masanobu Matsunami,89,,normal,J.League Data Site
@@ -883,9 +883,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0112,Sanfrecce Hiroshima,Takuya Takagi,61,,normal,J.League Data Site
 1994-0113,Júbilo Iwata,Toshiya Fujita,48,,normal,J.League Data Site
 1994-0113,Júbilo Iwata,Toshiya Fujita,78,,normal,J.League Data Site
-1994-0113,JEF United Chiba,Otze,56,,normal,J.League Data Site
+1994-0113,JEF United Chiba,Ordenewitz,56,,normal,J.League Data Site
 1994-0113,JEF United Chiba,Shoji Jo,60,,normal,J.League Data Site
-1994-0113,JEF United Chiba,Otze,83,,normal,J.League Data Site
+1994-0113,JEF United Chiba,Ordenewitz,83,,normal,J.League Data Site
 1994-0114,Gamba Osaka,Toshihiro Yamaguchi,24,,normal,J.League Data Site
 1994-0114,Tokyo Verdy,Kazuyoshi Miura,11,,normal,J.League Data Site
 1994-0114,Tokyo Verdy,Kazuyoshi Miura,22,,normal,J.League Data Site

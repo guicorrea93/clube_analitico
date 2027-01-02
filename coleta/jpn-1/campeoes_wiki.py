@@ -67,6 +67,25 @@ def artilheiros() -> dict[str, list[tuple[str, str | None, str, int]]]:
     return saida
 
 
+def artilheiros_ja() -> dict[int, int]:
+    """D-324 (02/01/2027): os gols do artilheiro (得点王) de cada temporada na Wikipédia em japonês: a JSL pelo
+    "日本サッカーリーグ" (seção 個人賞; "1985" é a 1985/86) e a J1 pelo "Jリーグアウォーズ" (tabela "J1最優秀選手賞・得点王").
+    {ano em que a temporada começa: gols}."""
+    saida = {}
+    jsl = (ARQ.parent / "ja_jsl.txt").read_text(encoding="utf-8")
+    for ano, gols in re.findall(r"^\|\d+\|\|\[\[[^\]|]*\|(\d{4})[^\]]*\]\]\|\|.*?(\d+)得点", jsl, flags=re.M):
+        saida[int(ano)] = int(gols)
+    aw = (ARQ.parent / "ja_awards.txt").read_text(encoding="utf-8")
+    i = aw.find("J1最優秀選手賞・得点王")
+    bloco = aw[i:aw.find("\n|}", i)]
+    for linha in bloco.split("\n|-"):
+        m = re.search(r"\[\[(\d{4})年のJリーグ[^\]]*\]\]", linha)
+        g = re.search(r"\|\s*(?:align=\"?center\"?\s*\|)?\s*(\d+)\s*$", linha.strip())
+        if m and g:
+            saida[int(m.group(1))] = int(g.group(1))
+    return saida
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     for t, p in podio().items():
