@@ -24,6 +24,9 @@
 - 30/12/2026 (pendências de fonte, antes da 1ª revisão): a hora do ogol (de Brasília) vai no fuso do Nepal
   (fontes.FUSO, conferida com o comunicado da ANFA de 30/04/2023); artilheiros só com duas fontes (D-75:
   explicacoes.ARTILHEIRO e SEM_ARTILHEIRO); rebaixados conferidos com a página e a temporada seguinte (nenhum muda).
+- Recado da revisão de 02/01/2027: a nota da saída sem marca do Bansbari em 2000 (explicacoes.NOTA_LINHA, NEP1-001); os
+  dois artilheiros empatados de 2021/22 (NEP1-002); as grafias do mesmo autor no mesmo clube e temporada juntas
+  (explicacoes.NOME_JOGADOR, código comum (d)).
 
 Uso: python coleta/nep-1/importar.py [temporada ...]   (ex.: 2000 2023)
 """
@@ -44,7 +47,8 @@ import ler_rsssf  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista, wiki_lista  # noqa: E402
 from clubes_nep import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, JOGO_FORA, SEM_ARTILHEIRO, TABELA_RSSSF  # noqa: E402
+from explicacoes import (ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, JOGO_FORA, NOME_JOGADOR, NOTA_LINHA,  # noqa: E402
+                         SEM_ARTILHEIRO, TABELA_RSSSF)
 from ler_rsssf import ARQUIVO, anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -359,7 +363,7 @@ def classificacao(tp: str, of: dict, tab: list, r: dict) -> tuple[list, list]:
                     "ajuste_pontos": ajuste, "situacao": sit,
                     "fonte": "RSSSF" + (" (só a ordem dos 4 primeiros)" if tp in SO_ORDEM else
                                         f" ({titulo})" if tp in TITULO_TABELA else ""),
-                    "observacao": ""})
+                    "observacao": NOTA_LINHA.get((tp, x["clube"]), "")})
     assert clf[0]["clube"] == camp, (tp, clf[0]["clube"], camp)
     return clf, pub
 
@@ -428,6 +432,7 @@ def main() -> None:
             fa_l.append({"temporada": tp, "ordem": o, "fase": f, "tipo": tipo, "num_grupos": ng, "formato_serie": serie,
                          "criterio": "pontos, saldo de gols, gols pró"})
         gols_ed = autores_ed = 0
+        juntados: set = set()
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
         # a ordem dos ids pela data lida da página (D-259: o dia em que o jogo suspenso foi completado fica só por dentro)
         jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j.get("data_ordem") or j["data"] or "9999",
@@ -450,8 +455,14 @@ def main() -> None:
             usados |= {j["mandante"], j["visitante"]}
             gols_ed += (j["gm"] or 0) + (j["gv"] or 0)
             for g in j["gols"]:
-                go_l.append(dict(g, partida_id=pid))
+                nome = NOME_JOGADOR.get((tp, g["clube"], g["jogador"]))   # código comum (d): a grafia única
+                if nome:
+                    juntados.add(f"{g['jogador']} = {nome} ({g['clube']})")
+                go_l.append(dict(g, partida_id=pid, jogador=nome or g["jogador"]))
                 autores_ed += 1
+        if juntados:
+            ed_l[-1]["observacao"] += ("; " if ed_l[-1]["observacao"] else "") + \
+                "grafias do mesmo autor juntadas (mesmo clube e temporada): " + "; ".join(sorted(juntados))
         for c in r["clf"]:
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])

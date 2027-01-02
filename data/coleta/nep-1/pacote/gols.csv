@@ -86,7 +86,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0028,New Road Team,P.Limbu,,,normal,RSSSF
 2000-0028,New Road Team,Thakuri,,,normal,RSSSF
 2000-0028,New Road Team,Khadgi,,,normal,RSSSF
-2000-0029,Jawalakhel Youth Club,JB.dhimal,,,normal,RSSSF
+2000-0029,Jawalakhel Youth Club,JB.Dhimal,,,normal,RSSSF
 2000-0029,Jawalakhel Youth Club,K.Shrestha,,,normal,RSSSF
 2000-0029,Sankata Club,K.Dangol,,,normal,RSSSF
 2000-0030,Manang Marshyangdi Club,Gauchan,,,normal,RSSSF
@@ -295,7 +295,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0017,Jawalakhel Youth Club,Bikash Subba,69,,normal,RSSSF
 2003-0017,Jawalakhel Youth Club,Bikash Gauchan,85,,normal,RSSSF
 2003-0017,Naxal Yuwa Mandal,Dipesh Thapa,62,,normal,RSSSF
-2003-0018,Sankata Club,Jebesh Pandey,58,,penalti,RSSSF
+2003-0018,Sankata Club,Jebish Pandey,58,,penalti,RSSSF
 2003-0018,Sankata Club,Kailash Dongol,72,,normal,RSSSF
 2003-0018,Sankata Club,Kailash Dongol,89,,normal,RSSSF
 2003-0018,Three Star Club,Santosh Sahukhala,10,,normal,RSSSF
@@ -311,14 +311,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0022,Nepal Police Club,Ananta Thapa,45,,normal,RSSSF
 2003-0022,Nepal Police Club,Hari Khadka,73,,normal,RSSSF
 2003-0022,Nepal Police Club,Hari Khadka,90,,normal,RSSSF
-2003-0023,Manang Marshyangdi Club,Basantha Gauchan,65,,normal,RSSSF
+2003-0023,Manang Marshyangdi Club,Basanta Gauchan,65,,normal,RSSSF
 2003-0023,Manang Marshyangdi Club,Tashi Tsering,68,,normal,RSSSF
 2003-0023,Manang Marshyangdi Club,Deepak Lama,75,,normal,RSSSF
 2003-0023,Manang Marshyangdi Club,Kumar Thapa,83,,normal,RSSSF
 2003-0023,Jawalakhel Youth Club,Sanu Bhai Thapa,53,,normal,RSSSF
-2003-0024,Sankata Club,Jebesh Pandey,11,,normal,RSSSF
-2003-0024,Sankata Club,Jebesh Pandey,28,,normal,RSSSF
-2003-0024,Sankata Club,Jebesh Pandey,84,,normal,RSSSF
+2003-0024,Sankata Club,Jebish Pandey,11,,normal,RSSSF
+2003-0024,Sankata Club,Jebish Pandey,28,,normal,RSSSF
+2003-0024,Sankata Club,Jebish Pandey,84,,normal,RSSSF
 2003-0025,Friends Club,Rabin Byanjankar,80,,normal,RSSSF
 2003-0025,Friends Club,Bijay Gurung,87,,normal,RSSSF
 2003-0025,Ranipokhari Corner Team,Raj Kumar Shrestha,77,,normal,RSSSF
@@ -393,8 +393,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0042,Manang Marshyangdi Club,Deepak Lama,48,,normal,RSSSF
 2003-0042,Naxal Yuwa Mandal,Chet Narayan,52,,normal,RSSSF
 2003-0043,Sankata Club,Kumar Ghishin,12,,normal,RSSSF
-2003-0043,Sankata Club,Jebesh Pandy,75,,normal,RSSSF
-2003-0043,Sankata Club,Jebesh Pandy,89,,normal,RSSSF
+2003-0043,Sankata Club,Jebish Pandey,75,,normal,RSSSF
+2003-0043,Sankata Club,Jebish Pandey,89,,normal,RSSSF
 2003-0043,Boys Sports Club,Deepak Khawas,10,,normal,RSSSF
 2003-0043,Boys Sports Club,Shekhar Thapa,74,,normal,RSSSF
 2003-0044,Ranipokhari Corner Team,Deepak Limbu,21,,normal,RSSSF
@@ -405,7 +405,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0045,Boys Union Club,Bijay Maharjan,89,,normal,RSSSF
 2003-0046,Nepal Police Club,Hari Khadka,,,normal,RSSSF
 2003-0046,Nepal Police Club,Raju Katuwal,,,normal,RSSSF
-2003-0046,Manang Marshyangdi Club,Basantha Thapa,,,normal,RSSSF
+2003-0046,Manang Marshyangdi Club,Basanta Thapa,,,normal,RSSSF
 2003-0046,Manang Marshyangdi Club,Deepak Lama,,,normal,RSSSF
 2003-0047,Kathmandu Club,Mani Kumar Pandit,,,normal,RSSSF
 2003-0047,Naxal Yuwa Mandal,Dipesh Thapa,,,normal,RSSSF
@@ -415,12 +415,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0049,Jawalakhel Youth Club,Doran Sherchan,41,,normal,RSSSF
 2003-0049,Jawalakhel Youth Club,Ramesh Byanjankar,90,,normal,RSSSF
 2003-0050,Sankata Club,Sagar Thapa,45,,normal,RSSSF
-2003-0050,Sankata Club,Jebish Pandy,89,,normal,RSSSF
+2003-0050,Sankata Club,Jebish Pandey,89,,normal,RSSSF
 2003-0051,Nepal Police Club,Raju Katuwal,4,,normal,RSSSF
 2003-0051,Nepal Police Club,Ananta Thapa,20,,normal,RSSSF
 2003-0051,Nepal Police Club,Dev Narayan,71,,normal,RSSSF
 2003-0051,Nepal Police Club,Dev Narayan,86,,normal,RSSSF
-2003-0051,Nepal Police Club,Ramesh Budhatoki,73,,normal,RSSSF
+2003-0051,Nepal Police Club,Ramesh Budhathoki,73,,normal,RSSSF
 2003-0051,Boys Union Club,Sete Nargokoti,21,,normal,RSSSF
 2003-0051,Boys Union Club,Bijay Maharjan,45,,normal,RSSSF
 2003-0052,New Road Team,Hari Thakuri,68,,normal,RSSSF
@@ -436,13 +436,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0053,Friends Club,Bijay Gurung,,,normal,RSSSF
 2003-0053,Friends Club,Bijay Gurung,67,,normal,RSSSF
 2003-0053,Friends Club,Raju Tamang,20,,normal,RSSSF
-2003-0053,Friends Club,Pradip Dongol,60,,normal,RSSSF
+2003-0053,Friends Club,Pradip Dangol,60,,normal,RSSSF
 2003-0053,Naxal Yuwa Mandal,Ramesh Basnet,4,,normal,RSSSF
 2003-0053,Naxal Yuwa Mandal,Ramesh Basnet,25,,normal,RSSSF
 2003-0053,Naxal Yuwa Mandal,Pankaj Shah,14,,normal,RSSSF
 2003-0054,Kathmandu Club,Mani Kumar Pandit,5,,normal,RSSSF
 2003-0054,Three Star Club,Surendra Tamang,85,,normal,RSSSF
-2003-0055,Nepal Police Club,Dev Narayan Choudhary,15,,normal,RSSSF
+2003-0055,Nepal Police Club,Dev Narayan Chaudhary,15,,normal,RSSSF
 2003-0055,Nepal Police Club,Ramesh Budhathoki,63,,normal,RSSSF
 2003-0055,Sankata Club,Raj Kumar KC,45,,normal,RSSSF
 2003-0056,New Road Team,Hari Thakuri,25,,normal,RSSSF
@@ -489,7 +489,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0065,Boys Sports Club,Mansajan Shrestha,,,normal,RSSSF
 2003-0065,Boys Sports Club,Sujan Bhandari,,,normal,RSSSF
 2003-0065,Naxal Yuwa Mandal,Chet Narayan Shrestha,,,normal,RSSSF
-2003-0066,Ranipokhari Corner Team,Suk Bahadur Gurung,,,normal,RSSSF
+2003-0066,Ranipokhari Corner Team,Sukh Bahadur Gurung,,,normal,RSSSF
 2003-0066,Three Star Club,Surendra Tamang,,,normal,RSSSF
 2003-0066,Three Star Club,Surendra Tamang,,,normal,RSSSF
 2003-0066,Three Star Club,Surendra Tamang,,,normal,RSSSF
@@ -497,7 +497,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0001,Manang Marshyangdi Club,Basanta Thapa,58,,normal,RSSSF
 2004-0001,Manang Marshyangdi Club,Basanta Thapa,70,,normal,RSSSF
 2004-0001,Mahabir Club,Godiya Rai,90,,normal,RSSSF
-2004-0002,Nepal Police Club,Parbat Pandy,25,,normal,RSSSF
+2004-0002,Nepal Police Club,Parbat Pandey,25,,normal,RSSSF
 2004-0002,Nepal Police Club,Ramesh Budhathoki,26,,normal,RSSSF
 2004-0002,Nepal Police Club,Raju Katuwal,39,,normal,RSSSF
 2004-0002,Nepal Police Club,Ananta Thapa,53,,normal,RSSSF
@@ -507,8 +507,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0003,New Road Team,Ritesh Khadka,89,,normal,RSSSF
 2004-0003,Kathmandu Club,Rupesh Dhaubanjar,57,,normal,RSSSF
 2004-0004,Three Star Club,Bijay Gurung,16,,normal,RSSSF
-2004-0005,Friends Club,Rramesh Byanjankar,13,,normal,RSSSF
-2004-0005,Friends Club,Rramesh Byanjankar,46,,penalti,RSSSF
+2004-0005,Friends Club,Ramesh Byanjankar,13,,normal,RSSSF
+2004-0005,Friends Club,Ramesh Byanjankar,46,,penalti,RSSSF
 2004-0005,Friends Club,Birat Thapa,30,,normal,RSSSF
 2004-0005,Boys Union Club,Rabin Maharjan,38,,normal,RSSSF
 2004-0007,Jawalakhel Youth Club,Gaurav Thapa,54,,normal,RSSSF
@@ -528,11 +528,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0016,New Road Team,Sandip Rai,,,normal,RSSSF
 2004-0016,New Road Team,Hari Thakuri,,,normal,RSSSF
 2004-0016,New Road Team,Susan Bhandari,,,normal,RSSSF
-2004-0017,Three Star Club,Surandra Tamang,10,,normal,RSSSF
-2004-0017,Three Star Club,Surandra Tamang,12,,normal,RSSSF
-2004-0017,Three Star Club,Surandra Tamang,59,,normal,RSSSF
-2004-0017,Three Star Club,Surandra Tamang,61,,normal,RSSSF
-2004-0017,Three Star Club,Surandra Tamang,84,,normal,RSSSF
+2004-0017,Three Star Club,Surendra Tamang,10,,normal,RSSSF
+2004-0017,Three Star Club,Surendra Tamang,12,,normal,RSSSF
+2004-0017,Three Star Club,Surendra Tamang,59,,normal,RSSSF
+2004-0017,Three Star Club,Surendra Tamang,61,,normal,RSSSF
+2004-0017,Three Star Club,Surendra Tamang,84,,normal,RSSSF
 2004-0017,Three Star Club,Pradip Maharjan,13,,normal,RSSSF
 2004-0017,Three Star Club,Santosh Sahukhala,37,,normal,RSSSF
 2004-0017,Three Star Club,Bijay Gurung,54,,normal,RSSSF
@@ -559,7 +559,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0025,Brigade Boys Club,Ramesh Rana Magar,,,normal,RSSSF
 2004-0026,Manang Marshyangdi Club,Sagar Thapa,,,normal,RSSSF
 2004-0027,Nepal Police Club,Hari Khadka,20,,normal,RSSSF
-2004-0028,Three Star Club,Vishan Gauchan,87,,normal,RSSSF
+2004-0028,Three Star Club,Bishan Gauchan,87,,normal,RSSSF
 2004-0030,Sankata Club,Raj Kumar Ghising,,,normal,RSSSF
 2004-0030,Sankata Club,Raj Kumar Ghising,,,normal,RSSSF
 2004-0030,Tribhuvan Army Club,Janamat Karki,,,normal,RSSSF
@@ -579,8 +579,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0037,Tribhuvan Army Club,Janamat Karki,64,,normal,RSSSF
 2004-0037,Tribhuvan Army Club,Kumar Bishwas,66,,normal,RSSSF
 2004-0037,Tribhuvan Army Club,Hari Mahato,89,,normal,RSSSF
-2004-0038,Mahabir Club,Prakash Kari,7,,normal,RSSSF
-2004-0038,Mahabir Club,Prakash Kari,65,,normal,RSSSF
+2004-0038,Mahabir Club,Prakash Karki,7,,normal,RSSSF
+2004-0038,Mahabir Club,Prakash Karki,65,,normal,RSSSF
 2004-0039,Manang Marshyangdi Club,Rajan Rayamajhi,14,,normal,RSSSF
 2004-0039,Manang Marshyangdi Club,Khum Gurung,16,,normal,RSSSF
 2004-0039,Manang Marshyangdi Club,Basanta Thapa,24,,normal,RSSSF
@@ -621,7 +621,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0050,Brigade Boys Club,Anil Gurung,80,,normal,RSSSF
 2004-0050,Brigade Boys Club,Sundar Thapa,45,,normal,RSSSF
 2004-0051,Tribhuvan Army Club,Hari Mahato,40,,normal,RSSSF
-2004-0051,Tribhuvan Army Club,Ram Kumar Bishwas,83,,normal,RSSSF
+2004-0051,Tribhuvan Army Club,Ram Kumar Biswas,83,,normal,RSSSF
 2004-0052,Jawalakhel Youth Club,Anjan KC,70,,normal,RSSSF
 2004-0054,Manang Marshyangdi Club,Kumar Thapa,,,normal,RSSSF
 2004-0054,Manang Marshyangdi Club,Rajan Rayamajhi,,,normal,RSSSF
@@ -629,11 +629,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0054,Manang Marshyangdi Club,Basanta Thapa,,,normal,RSSSF
 2004-0054,Manang Marshyangdi Club,Basanta Thapa,,,normal,RSSSF
 2004-0055,Three Star Club,Surendra Tamang,77,,normal,RSSSF
-2004-0055,Three Star Club,Vishan Gauchan,88,,normal,RSSSF
+2004-0055,Three Star Club,Bishan Gauchan,88,,normal,RSSSF
 2004-0057,Ranipokhari Corner Team,Ramesh Gyawali,,,normal,RSSSF
 2004-0057,Tribhuvan Army Club,Janamat Karki,,,normal,RSSSF
 2004-0057,Tribhuvan Army Club,Janamat Karki,,,normal,RSSSF
-2004-0057,Tribhuvan Army Club,Hari Mahatto,,,normal,RSSSF
+2004-0057,Tribhuvan Army Club,Hari Mahato,,,normal,RSSSF
 2004-0058,Jawalakhel Youth Club,Ishwor Rana,,,normal,RSSSF
 2004-0058,Boys Union Club,Utsab KC,,,normal,RSSSF
 2004-0059,Manang Marshyangdi Club,Basanta Thapa,,,normal,RSSSF
@@ -678,7 +678,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0072,Manang Marshyangdi Club,Basanta Thapa,61,,normal,RSSSF
 2004-0072,Three Star Club,Santosh Sahukhala,55,,normal,RSSSF
 2004-0073,Tribhuvan Army Club,Shiva Chaudhari,,,normal,RSSSF
-2004-0073,Tribhuvan Army Club,Hari Mahatto,,,normal,RSSSF
+2004-0073,Tribhuvan Army Club,Hari Mahato,,,normal,RSSSF
 2004-0074,Boys Union Club,Utsab KC,,,normal,RSSSF
 2004-0074,Boys Union Club,Sunil Subedi,,,normal,RSSSF
 2004-0074,Boys Union Club,Sunil Subedi,,,normal,RSSSF
@@ -690,8 +690,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0075,Jawalakhel Youth Club,Anjan KC,82,,normal,RSSSF
 2004-0075,Ranipokhari Corner Team,Roshan Gauchan,69,,normal,RSSSF
 2004-0076,Friends Club,Nirajan Khadka,60,,normal,RSSSF
-2004-0077,Three Star Club,Santosh Sahukala,,,normal,RSSSF
-2004-0077,Three Star Club,Santosh Sahukala,,,normal,RSSSF
+2004-0077,Three Star Club,Santosh Sahukhala,,,normal,RSSSF
+2004-0077,Three Star Club,Santosh Sahukhala,,,normal,RSSSF
 2004-0079,Three Star Club,Surendra Tamang,,,normal,RSSSF
 2004-0079,Three Star Club,Surendra Tamang,,,normal,RSSSF
 2004-0080,Nepal Police Club,Rajendra Shrestha,,,normal,RSSSF
@@ -707,8 +707,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0082,Friends Club,Deepak Khabash,45,,normal,RSSSF
 2004-0082,Friends Club,Deepak Khabash,88,,normal,RSSSF
 2004-0083,Nepal Police Club,Parbat Pandey,2,,normal,RSSSF
-2004-0083,Nepal Police Club,Ramesh Budathoki,21,,normal,RSSSF
-2004-0083,Nepal Police Club,Ramesh Budathoki,35,,normal,RSSSF
+2004-0083,Nepal Police Club,Ramesh Budhathoki,21,,normal,RSSSF
+2004-0083,Nepal Police Club,Ramesh Budhathoki,35,,normal,RSSSF
 2004-0083,Nepal Police Club,Kishor Subba,43,,normal,RSSSF
 2004-0084,Tribhuvan Army Club,Chakra Tamang,,,normal,RSSSF
 2004-0084,Tribhuvan Army Club,Shiva Chaudhari,,,normal,RSSSF
@@ -761,7 +761,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0197,Machhindra FC,Buddha Chemzong,,,normal,RSSSF
 200506-0197,Machhindra FC,Gudiya Rai,,,normal,RSSSF
 200506-0197,Machhindra FC,Manoj Shahi,,,normal,RSSSF
-2010-0001,Nepal Police Club,Ju Manu Rai,26,,normal,RSSSF
+2010-0001,Nepal Police Club,Jumanu Rai,26,,normal,RSSSF
 2010-0001,Nepal Police Club,Pale Khadka,51,,contra,RSSSF
 2010-0001,Nepal Police Club,Bhola Nath Silwal,75,,normal,RSSSF
 2010-0002,Tribhuvan Army Club,Bikarna Shrestha,27,,normal,RSSSF
@@ -784,7 +784,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0008,Ranipokhari Corner Team,Amir Lama,87,,normal,RSSSF
 2010-0009,Tribhuvan Army Club,Shiva Chaudhary,40,,normal,RSSSF
 2010-0010,New Road Team,Denish Shyan Mosavi,81,,normal,RSSSF
-2010-0011,Manang Marshyangdi Club,Lee Ji Hoon,52,,normal,RSSSF
+2010-0011,Manang Marshyangdi Club,Lee Jihon,52,,normal,RSSSF
 2010-0013,Nepal Police Club,Parbat Pandey,90,,normal,RSSSF
 2010-0013,Ranipokhari Corner Team,Jitendra Singh Bishta,25,,contra,RSSSF
 2010-0014,Jawalakhel Youth Club,Sunil Rawat,84,,normal,RSSSF
@@ -796,7 +796,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0015,New Road Team,Denis Shyaan,61,,normal,RSSSF
 2010-0015,New Road Team,Ranjit Shrestha,62,,penalti,RSSSF
 2010-0016,Friends Club,Azad Pradhan,13,,normal,RSSSF
-2010-0017,Three Star Club,Santosh Shaukhala,82,,normal,RSSSF
+2010-0017,Three Star Club,Santosh Saukhala,82,,normal,RSSSF
 2010-0017,Machhindra FC,Amir Shrestha,39,,normal,RSSSF
 2010-0018,Manang Marshyangdi Club,Amar Pun,36,,normal,RSSSF
 2010-0018,Manang Marshyangdi Club,Amar Pun,51,,normal,RSSSF
@@ -812,8 +812,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0022,Boys Union Club,Shuvam Shrestha,70,,normal,RSSSF
 2010-0023,Tribhuvan Army Club,Santosh Nepali,78,,normal,RSSSF
 2010-0023,APF FC,Chun Bahadur Thapa,47,,contra,RSSSF
-2010-0023,APF FC,Ganesh Lawoti,70,,normal,RSSSF
-2010-0024,Manang Marshyangdi Club,Lee Ji Hoon,57,,normal,RSSSF
+2010-0023,APF FC,Ganesh Lawati,70,,normal,RSSSF
+2010-0024,Manang Marshyangdi Club,Lee Jihon,57,,normal,RSSSF
 2010-0025,Sankata Club,Ram Krishna GC,71,,normal,RSSSF
 2010-0025,Friends Club,Binod Lama,54,,normal,RSSSF
 2010-0025,Friends Club,Nirajan Khadka,88,,normal,RSSSF
@@ -824,12 +824,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0028,Jawalakhel Youth Club,Yogesh Shrestha,31,,normal,RSSSF
 2010-0028,Jawalakhel Youth Club,Yogesh Shrestha,55,,normal,RSSSF
 2010-0028,Jawalakhel Youth Club,Yogesh Shrestha,72,,normal,RSSSF
-2010-0030,Tribhuvan Army Club,Hari Mahatto,60,,normal,RSSSF
-2010-0030,Three Star Club,Santosh Shaukhala,89,,normal,RSSSF
+2010-0030,Tribhuvan Army Club,Hari Mahato,60,,normal,RSSSF
+2010-0030,Three Star Club,Santosh Saukhala,89,,normal,RSSSF
 2010-0032,Nepal Police Club,Jumanu Rai,62,,normal,RSSSF
 2010-0032,Nepal Police Club,Chetan Ghimire,67,,normal,RSSSF
 2010-0032,Nepal Police Club,Bhola Silwal,82,,normal,RSSSF
-2010-0033,APF FC,Ganesh Lawoti,28,,normal,RSSSF
+2010-0033,APF FC,Ganesh Lawati,28,,normal,RSSSF
 2010-0033,APF FC,Tanka Basnet,30,,normal,RSSSF
 2010-0034,Manang Marshyangdi Club,Amar Shrestha,81,,normal,RSSSF
 2010-0035,Boys Union Club,Sudip Limbu,38,,normal,RSSSF
@@ -839,7 +839,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0035,Tribhuvan Army Club,Raju Tamang,30,,normal,RSSSF
 2010-0035,Tribhuvan Army Club,Bibiraj Limbu,76,,normal,RSSSF
 2010-0036,Jawalakhel Youth Club,Yogesh Shrestha,74,,normal,RSSSF
-2010-0036,Three Star Club,Santosh Shaukhala,45,,normal,RSSSF
+2010-0036,Three Star Club,Santosh Saukhala,45,,normal,RSSSF
 2010-0036,Three Star Club,Anjan KC,64,,normal,RSSSF
 2010-0038,Friends Club,Pukar Gahatraj,19,,normal,RSSSF
 2010-0038,Friends Club,Azad Pradhan,52,,normal,RSSSF
@@ -849,18 +849,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0039,New Road Team,Subash Gurung,72,,normal,RSSSF
 2010-0040,Sankata Club,Nirajan Malla,14,,normal,RSSSF
 2010-0040,Three Star Club,Bijay Gurung,28,,normal,RSSSF
-2010-0040,Three Star Club,Santosh Shaukhala,47,,normal,RSSSF
+2010-0040,Three Star Club,Santosh Saukhala,47,,normal,RSSSF
 2010-0041,Jawalakhel Youth Club,Laxmi Shrestha,28,,normal,RSSSF
 2010-0042,Tribhuvan Army Club,Bikarna Shrestha,26,,normal,RSSSF
 2010-0042,Tribhuvan Army Club,Bikarna Shrestha,62,,normal,RSSSF
 2010-0043,Machhindra FC,Karna Limbu,46,,normal,RSSSF
 2010-0043,Manang Marshyangdi Club,Bikram Limbu,22,,contra,RSSSF
 2010-0044,Nepal Police Club,Parbat Pandey,25,,normal,RSSSF
-2010-0044,Nepal Police Club,Ju Manu Rai,84,,penalti,RSSSF
-2010-0045,Three Star Club,Santosh Shaukhala,21,,normal,RSSSF
-2010-0045,Three Star Club,Santosh Shaukhala,34,,normal,RSSSF
-2010-0045,Three Star Club,Santosh Shaukhala,86,,penalti,RSSSF
-2010-0045,Three Star Club,Santosh Shaukhala,91,,normal,RSSSF
+2010-0044,Nepal Police Club,Jumanu Rai,84,,penalti,RSSSF
+2010-0045,Three Star Club,Santosh Saukhala,21,,normal,RSSSF
+2010-0045,Three Star Club,Santosh Saukhala,34,,normal,RSSSF
+2010-0045,Three Star Club,Santosh Saukhala,86,,penalti,RSSSF
+2010-0045,Three Star Club,Santosh Saukhala,91,,normal,RSSSF
 2010-0046,New Road Team,Umesh Upretti,74,,normal,RSSSF
 2010-0047,Ranipokhari Corner Team,Buddha Lama,58,,normal,RSSSF
 2010-0047,Ranipokhari Corner Team,Prabesh Katawal,,,normal,RSSSF
@@ -871,7 +871,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0048,Sankata Club,Ram Krishna GC,73,,normal,RSSSF
 2010-0048,Boys Union Club,Tanka Basnet,6,,normal,RSSSF
 2010-0048,Boys Union Club,Sanjiv Tamang,88,,normal,RSSSF
-2010-0049,Three Star Club,Santosh Shaukhala,27,,normal,RSSSF
+2010-0049,Three Star Club,Santosh Saukhala,27,,normal,RSSSF
 2010-0049,Three Star Club,Castory Mumbara,82,,normal,RSSSF
 2010-0050,Nepal Police Club,Bhola Silwal,31,,normal,RSSSF
 2010-0051,Machhindra FC,Eze Collins,12,,normal,RSSSF
@@ -879,9 +879,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0052,Friends Club,Bharat Khawas,59,,penalti,RSSSF
 2010-0052,Friends Club,Nirajan Khadka,86,,normal,RSSSF
 2010-0052,Boys Union Club,Sudip Limbu,62,,normal,RSSSF
-2010-0053,New Road Team,Shyan Mosavi,1,,normal,RSSSF
-2010-0053,New Road Team,Shyan Mosavi,13,,normal,RSSSF
-2010-0053,New Road Team,Shyan Mosavi,38,,normal,RSSSF
+2010-0053,New Road Team,Shyam Mosavi,1,,normal,RSSSF
+2010-0053,New Road Team,Shyam Mosavi,13,,normal,RSSSF
+2010-0053,New Road Team,Shyam Mosavi,38,,normal,RSSSF
 2010-0053,New Road Team,Ranjit Shrestha,10,,normal,RSSSF
 2010-0053,Jawalakhel Youth Club,Raj Paudel,34,,normal,RSSSF
 2010-0053,Jawalakhel Youth Club,Raj Paudel,47,,normal,RSSSF
@@ -897,13 +897,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0059,Friends Club,Bharat Khawas,44,,normal,RSSSF
 2010-0059,Ranipokhari Corner Team,Sagun Shrestha,57,,normal,RSSSF
 2010-0059,Ranipokhari Corner Team,Dipak Rai,84,,normal,RSSSF
-2010-0060,New Road Team,Shayan Mosavi,27,,normal,RSSSF
+2010-0060,New Road Team,Shyam Mosavi,27,,normal,RSSSF
 2010-0060,New Road Team,Subash Rai,59,,penalti,RSSSF
 2010-0060,Sankata Club,Mohammad Asif Hussain,83,,normal,RSSSF
 2010-0061,Three Star Club,Santosh Saukhala,22,,normal,RSSSF
 2010-0061,Three Star Club,Santosh Saukhala,29,,normal,RSSSF
 2010-0061,Three Star Club,Santosh Saukhala,89,,normal,RSSSF
-2010-0061,Three Star Club,Bijaya Gurung,56,,normal,RSSSF
+2010-0061,Three Star Club,Bijay Gurung,56,,normal,RSSSF
 2010-0062,Manang Marshyangdi Club,Oh Chang Whon,15,,normal,RSSSF
 2010-0062,Jawalakhel Youth Club,Raj Kumar Ghising,83,,normal,RSSSF
 2010-0063,APF FC,Ganesh Lawati,14,,normal,RSSSF
@@ -915,8 +915,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0064,Machhindra FC,Pukar Ale,77,,normal,RSSSF
 2010-0064,Sankata Club,Santosh Shrestha,9,,normal,RSSSF
 2010-0065,Friends Club,Buddha Chemjong,71,,normal,RSSSF
-2010-0065,Friends Club,Pukar Gahadraj,75,,normal,RSSSF
-2010-0065,New Road Team,Shyam Mosabi,86,,normal,RSSSF
+2010-0065,Friends Club,Pukar Gahatraj,75,,normal,RSSSF
+2010-0065,New Road Team,Shyam Mosavi,86,,normal,RSSSF
 2010-0065,New Road Team,Ranjit Shrestha,94,,normal,RSSSF
 2010-0066,Nepal Police Club,Jumanu Rai,58,,normal,RSSSF
 2010-0066,Tribhuvan Army Club,Amrit Basnet,55,,normal,RSSSF
@@ -948,13 +948,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0079,Three Star Club,Bijay Gurung,14,,normal,RSSSF
 2010-0079,Three Star Club,Bijay Gurung,83,,normal,RSSSF
 2010-0079,Three Star Club,Surendra Tamang,87,,normal,RSSSF
-2010-0079,Sankata Club,Nirajan Mall,26,,normal,RSSSF
+2010-0079,Sankata Club,Nirajan Malla,26,,normal,RSSSF
 2010-0080,Jawalakhel Youth Club,Suraj Gurung,60,,normal,RSSSF
-2010-0081,Tribhuvan Army Club,Ram Kumar Bishwas,8,,normal,RSSSF
+2010-0081,Tribhuvan Army Club,Ram Kumar Biswas,8,,normal,RSSSF
 2010-0081,Tribhuvan Army Club,Amrit Basnet,20,,normal,RSSSF
 2010-0081,Tribhuvan Army Club,Amrit Basnet,30,,normal,RSSSF
 2010-0081,Tribhuvan Army Club,Pale Khadka,43,,contra,RSSSF
-2010-0082,Nepal Police Club,Ju Manu Rai,25,,normal,RSSSF
+2010-0082,Nepal Police Club,Jumanu Rai,25,,normal,RSSSF
 2010-0082,Nepal Police Club,Parbat Pandey,47,,normal,RSSSF
 2010-0084,Machhindra FC,Pukar Ale,70,,normal,RSSSF
 2010-0085,Tribhuvan Army Club,Bishow Bairag Samal,30,,normal,RSSSF
@@ -963,24 +963,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0087,Machhindra FC,Daniel Soresh,82,,normal,RSSSF
 2010-0088,Manang Marshyangdi Club,Kim Nam,2,,normal,RSSSF
 2010-0088,Manang Marshyangdi Club,Jaggajit Shrestha,44,,normal,RSSSF
-2010-0088,Manang Marshyangdi Club,Tashi Tshering,68,,normal,RSSSF
-2010-0088,APF FC,Ganesh Lawoti,92,,normal,RSSSF
+2010-0088,Manang Marshyangdi Club,Tashi Tsering,68,,normal,RSSSF
+2010-0088,APF FC,Ganesh Lawati,92,,normal,RSSSF
 2010-0089,Boys Union Club,Jeetu Rana,18,,normal,RSSSF
 2010-0089,Boys Union Club,Krishna Lama,53,,contra,RSSSF
-2010-0089,Boys Union Club,Tanka Bashnyet,66,,normal,RSSSF
+2010-0089,Boys Union Club,Tanka Basnet,66,,normal,RSSSF
 2010-0089,Friends Club,Kiran Chemjong,69,,normal,RSSSF
 2010-0089,Friends Club,Kushal Shrestha,80,,normal,RSSSF
 2010-0090,Nepal Police Club,Rabin Shrestha,22,,normal,RSSSF
 2010-0090,Nepal Police Club,Jumanu Rai,48,,normal,RSSSF
 2010-0091,Jawalakhel Youth Club,Yogesh Shrestha,35,,normal,RSSSF
-2010-0091,Tribhuvan Army Club,Shiva Choudhary,36,,normal,RSSSF
+2010-0091,Tribhuvan Army Club,Shiva Chaudhary,36,,normal,RSSSF
 2010-0091,Tribhuvan Army Club,Hari Mahato,41,,normal,RSSSF
 2010-0091,Tribhuvan Army Club,Hari Mahato,69,,normal,RSSSF
 2010-0091,Tribhuvan Army Club,Raju Tamang,75,,normal,RSSSF
 2010-0091,Tribhuvan Army Club,Santosh Nepali,78,,normal,RSSSF
 2010-0092,New Road Team,Shyam Mosavi,9,,normal,RSSSF
 2010-0092,New Road Team,Shyam Mosavi,54,,normal,RSSSF
-2010-0092,New Road Team,Roshan Lamichane,68,,normal,RSSSF
+2010-0092,New Road Team,Roshan Lamichhane,68,,normal,RSSSF
 2010-0093,Sankata Club,Sujal Shrestha,9,,normal,RSSSF
 2010-0093,Sankata Club,Sujal Shrestha,49,,normal,RSSSF
 2010-0093,Sankata Club,Ekjun Tuladhar,47,,normal,RSSSF
@@ -989,13 +989,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0094,Three Star Club,Surendra Tamang,23,,normal,RSSSF
 2010-0094,Three Star Club,Santosh Saukhala,57,,normal,RSSSF
 2010-0094,Three Star Club,Castory Mumbara,84,,normal,RSSSF
-2010-0095,Nepal Police Club,Chettan Ghimire,2,,normal,RSSSF
-2010-0095,Nepal Police Club,Chettan Ghimire,26,,normal,RSSSF
+2010-0095,Nepal Police Club,Chetan Ghimire,2,,normal,RSSSF
+2010-0095,Nepal Police Club,Chetan Ghimire,26,,normal,RSSSF
 2010-0095,Nepal Police Club,Ramesh Buddhathoki,75,,normal,RSSSF
 2010-0095,APF FC,Niraj Shrestha,70,,normal,RSSSF
-2010-0096,Manang Marshyangdi Club,Oh Suchg Hwang,73,,normal,RSSSF
+2010-0096,Manang Marshyangdi Club,Oh Suchg Hwan,73,,normal,RSSSF
 2010-0096,Manang Marshyangdi Club,Tashi Tsering,87,,normal,RSSSF
-2010-0096,Boys Union Club,Tanka Bashnet,27,,normal,RSSSF
+2010-0096,Boys Union Club,Tanka Basnet,27,,normal,RSSSF
 2010-0096,Boys Union Club,Rupesh Chhetri,74,,normal,RSSSF
 2010-0098,Tribhuvan Army Club,Ram Kumar Biswas,46,,normal,RSSSF
 2010-0098,Three Star Club,Surendra Tamang,6,,normal,RSSSF
@@ -1010,11 +1010,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0100,New Road Team,Shyam Mosavi,71,,normal,RSSSF
 2010-0100,New Road Team,Ranjit Shrestha,12,,normal,RSSSF
 2010-0100,New Road Team,Jeevan Sinkeman,45,,normal,RSSSF
-2010-0100,APF FC,Ganesh Lawoti,32,,penalti,RSSSF
+2010-0100,APF FC,Ganesh Lawati,32,,penalti,RSSSF
 2010-0100,APF FC,Dinesh Karki,57,,normal,RSSSF
 2010-0100,APF FC,Top Bahadur Bista,82,,normal,RSSSF
 2010-0101,Nepal Police Club,Dipendra Poudel,14,,normal,RSSSF
-2010-0101,Nepal Police Club,Chettan Ghimire,17,,normal,RSSSF
+2010-0101,Nepal Police Club,Chetan Ghimire,17,,normal,RSSSF
 2010-0101,Machhindra FC,Naresh KC,74,,normal,RSSSF
 2010-0102,Sankata Club,Sujal Shrestha,31,,normal,RSSSF
 2010-0102,Boys Union Club,Raju Rai,70,,normal,RSSSF
@@ -1053,12 +1053,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0114,Tribhuvan Army Club,Chun Bahadur Thapa,88,,normal,RSSSF
 2010-0115,Ranipokhari Corner Team,Yogesh Gurung,29,,normal,RSSSF
 2010-0115,Sankata Club,Santosh Shrestha,69,,normal,RSSSF
-2010-0116,New Road Team,Subash gurung,78,,normal,RSSSF
+2010-0116,New Road Team,Subash Gurung,78,,normal,RSSSF
 2010-0116,Three Star Club,Jocelyn Morgan,60,,normal,RSSSF
-2010-0116,Three Star Club,Santosh Sahukhala,67,,normal,RSSSF
+2010-0116,Three Star Club,Santosh Saukhala,67,,normal,RSSSF
 2010-0117,Boys Union Club,Raju Rai,43,,normal,RSSSF
 2010-0118,Tribhuvan Army Club,Santosh Nepali,2,,normal,RSSSF
-2010-0118,APF FC,Ganesh Lawoti,38,,normal,RSSSF
+2010-0118,APF FC,Ganesh Lawati,38,,normal,RSSSF
 2010-0118,APF FC,Top Bahadur Bista,68,,normal,RSSSF
 2010-0119,Manang Marshyangdi Club,Ganesh Khadka,45,,normal,RSSSF
 2010-0119,Manang Marshyangdi Club,Ganesh Khadka,83,,normal,RSSSF

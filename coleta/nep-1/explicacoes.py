@@ -10,6 +10,8 @@
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos ou as outras fontes que ficam (explicadas), por temporada.
 - ARTILHEIRO: o artilheiro publicado (a lista "Topscorers" da RSSSF; o quadro de campeões do artigo da liga na Wikipédia),
   só onde duas fontes se conferem (D-75); SEM_ARTILHEIRO: os anos sem a 2ª fonte, com o motivo.
+- NOTA_LINHA: a nota de uma linha da classificação: (temporada, clube) -> nota.
+- NOME_JOGADOR: grafias do mesmo autor no mesmo clube e na mesma temporada: (temporada, clube, grafia) -> a grafia única.
 """
 from __future__ import annotations
 
@@ -83,14 +85,67 @@ ARTILHEIRO: dict = {
     "2019/20": [{"jogador": "Aashish Lama", "clube": "APF FC", "gols": 9,
                  "fonte": "Wikipédia (lista de campeões do artigo da liga) e Kathmandu Post (21/12/2021: \"Lama, the "
                           "highest scorer of the last season with nine goals\")"}],
+    # NEP1-002 (02/01/2027): os dois empatados com 7; o prêmio da ANFA ao Francois, por ter marcado em menos tempo, não é
+    # o critério do artilheiro (como 2005/06)
     "2021/22": [{"jogador": "Jomoul Francois", "clube": "Friends Club", "gols": 7,
-                 "fonte": "Wikipédia (lista de campeões do artigo da liga) e ANFA (the-anfa.com/news-detail/1472: o prêmio "
-                          "ao Jamoul Anthony Francois, do Friends Club, empatado com o Messouke Oloumou em 7, por ter "
-                          "marcado em menos tempo)"}],
+                 "fonte": "Wikipédia (lista de campeões do artigo da liga e \"Top goalscorers\" do artigo da temporada) e "
+                          "ANFA (the-anfa.com/news-detail/1472: o prêmio ao Jamoul Anthony Francois, do Friends Club, "
+                          "empatado com o Messouke Oloumou em 7, por ter marcado em menos tempo)"},
+                {"jogador": "Messouke Oloumou", "clube": "New Road Team", "gols": 7,
+                 "fonte": "Wikipédia (\"Top goalscorers\" do artigo da temporada: Messouke Oloumou, New Road Team, 7) e "
+                          "ANFA (the-anfa.com/news-detail/1472: empatado com o Francois em 7; o prêmio foi ao Francois por "
+                          "ter marcado em menos tempo)"}],
     "2023": [{"jogador": "Afeez Olawale Oladipo", "clube": "Machhindra FC", "gols": 23,
               "fonte": "Wikipédia (lista de campeões do artigo da liga) e gorkhalifootball.com (lista dos artilheiros de "
                        "2079 BS, Web Archive de 28/05/2024: \"Afeez Olawale Oladipo (Machhindra) - 23 goals\"); o Himalayan "
                        "Times da última rodada diz 26 gols"}],
+}
+# NEP1-001 (02/01/2027): a saída sem a marca (a regra da coleta: a marca só com prova direta)
+NOTA_LINHA: dict = {
+    ("2000", "Bansbari Club"): "a RSSSF não marca a queda (nepal00); em 2003 o Bansbari está na 2ª divisão (nepal03: "
+                               "\"7.Bansbari Club ... Relegated\", da B para a C) e o Galaxian Club subiu da B em 2000 "
+                               "(\"Promoted\"); 2001 e 2002 não tiveram liga: fica sem a marca",
+}
+# código comum (d), 02/01/2027: grafias do mesmo autor no mesmo clube e temporada (letra a mais, trocada ou dobrada;
+# maiúscula; espaço). Ficam separados (na dúvida): as iniciais diferentes de 2000 (B./S. Tamang, K./B. Thapa, Su./U.
+# Thapa...), os nomes curtos sem prova (Amatya / D.Amatya, Suwal / D.Suwal, Chet Narayan / ... Shrestha, Dev Narayan /
+# Dev Narayan Chaudhary, Dilli Ram / ... Shrestha, Kumar Ghishin / Raj Kumar Ghishing, Kumar Bishwas / Ram Kumar Biswas,
+# Suchg Hwan / Oh Suchg Hwan, Denish Shyan Mosavi / Shyam Mosavi, Jocelyn Morgan / ... Pierce)
+NOME_JOGADOR: dict = {
+    ("2000", "Jawalakhel Youth Club", "JB.dhimal"): "JB.Dhimal",
+    ("2003", "Friends Club", "Pradip Dongol"): "Pradip Dangol",
+    ("2003", "Manang Marshyangdi Club", "Basantha Gauchan"): "Basanta Gauchan",
+    ("2003", "Manang Marshyangdi Club", "Basantha Thapa"): "Basanta Thapa",
+    ("2003", "Nepal Police Club", "Dev Narayan Choudhary"): "Dev Narayan Chaudhary",
+    ("2003", "Nepal Police Club", "Ramesh Budhatoki"): "Ramesh Budhathoki",
+    ("2003", "Ranipokhari Corner Team", "Suk Bahadur Gurung"): "Sukh Bahadur Gurung",
+    **{("2003", "Sankata Club", n): "Jebish Pandey" for n in ("Jebesh Pandey", "Jebesh Pandy", "Jebish Pandy")},
+    ("2004", "Friends Club", "Rramesh Byanjankar"): "Ramesh Byanjankar",
+    ("2004", "Mahabir Club", "Prakash Kari"): "Prakash Karki",
+    ("2004", "Nepal Police Club", "Parbat Pandy"): "Parbat Pandey",
+    ("2004", "Nepal Police Club", "Ramesh Budathoki"): "Ramesh Budhathoki",
+    ("2004", "Three Star Club", "Vishan Gauchan"): "Bishan Gauchan",
+    ("2004", "Three Star Club", "Santosh Sahukala"): "Santosh Sahukhala",
+    ("2004", "Three Star Club", "Surandra Tamang"): "Surendra Tamang",
+    ("2004", "Tribhuvan Army Club", "Hari Mahatto"): "Hari Mahato",
+    ("2004", "Tribhuvan Army Club", "Ram Kumar Bishwas"): "Ram Kumar Biswas",
+    ("2010", "APF FC", "Ganesh Lawoti"): "Ganesh Lawati",
+    **{("2010", "Boys Union Club", n): "Tanka Basnet" for n in ("Tanka Bashnet", "Tanka Bashnyet")},
+    ("2010", "Friends Club", "Pukar Gahadraj"): "Pukar Gahatraj",
+    ("2010", "Manang Marshyangdi Club", "Lee Ji Hoon"): "Lee Jihon",
+    ("2010", "Manang Marshyangdi Club", "Oh Suchg Hwang"): "Oh Suchg Hwan",
+    ("2010", "Manang Marshyangdi Club", "Tashi Tshering"): "Tashi Tsering",
+    ("2010", "Nepal Police Club", "Chettan Ghimire"): "Chetan Ghimire",
+    ("2010", "Nepal Police Club", "Ju Manu Rai"): "Jumanu Rai",
+    **{("2010", "New Road Team", n): "Shyam Mosavi" for n in ("Shayan Mosavi", "Shyan Mosavi", "Shyam Mosabi")},
+    ("2010", "New Road Team", "Roshan Lamichane"): "Roshan Lamichhane",
+    ("2010", "New Road Team", "Subash gurung"): "Subash Gurung",
+    ("2010", "Sankata Club", "Nirajan Mall"): "Nirajan Malla",
+    ("2010", "Three Star Club", "Bijaya Gurung"): "Bijay Gurung",
+    **{("2010", "Three Star Club", n): "Santosh Saukhala" for n in ("Santosh Sahukhala", "Santosh Shaukhala")},
+    ("2010", "Tribhuvan Army Club", "Hari Mahatto"): "Hari Mahato",
+    ("2010", "Tribhuvan Army Club", "Ram Kumar Bishwas"): "Ram Kumar Biswas",
+    ("2010", "Tribhuvan Army Club", "Shiva Choudhary"): "Shiva Chaudhary",
 }
 SEM_ARTILHEIRO: dict = {
     "2000": "a RSSSF (nepal00, \"Topscorers (incomplete)\") dá o Niranjan Rayamajhi com 23 e a Wikipédia com 15",

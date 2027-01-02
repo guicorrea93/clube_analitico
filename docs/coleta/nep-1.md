@@ -50,7 +50,8 @@ ficam sem a data, com "data entre ... (a página dá só o intervalo)", D-228). 
 frente nos dois jogos do par). Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições em fases, a
 Super League e depois os outros pela primeira fase. Pontos por vitória: 3 em todas as edições com a tabela (a de 1981/82
 não diz). Artilheiro: o publicado (a lista "Topscorers" da RSSSF de 2000 a 2005/06; a lista de campeões da Wikipédia
-depois).
+depois), só com duas fontes que se conferem (D-75); os empatados entram todos (2005/06, 2021/22). As grafias do mesmo
+autor no mesmo clube e temporada ficam juntas (`explicacoes.NOME_JOGADOR`).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com jogos); a tabela da RSSSF
 contra a da Wikipédia; os placares da RSSSF contra os do ogol (de 2018/19 em diante) e contra a matriz de resultados da
@@ -424,7 +425,7 @@ Wikipédia (2021/22 e 2023).
 - ogol: 91 jogos; 91 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Wikipédia: 14 linhas da tabela iguais às da RSSSF.
 - Matriz de resultados da Wikipédia: 91 jogos iguais, 0 diferentes, 0 par com as duas casas diferentes.
-- Artilheiro: Jomoul Francois (Friends Club), 7.
+- Artilheiro: Jomoul Francois (Friends Club), 7; Messouke Oloumou (New Road Team), 7.
 
 ### 2023
 
