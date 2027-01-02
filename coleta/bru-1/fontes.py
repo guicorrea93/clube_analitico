@@ -107,7 +107,26 @@ def rsssf_jogos(tp: str, p: dict | None = None) -> list[dict]:
                             else f"sem data na RSSSF (\"{j['nota_data']}\")")
         saida.append(x)
     suspensos(saida, p, tp)
+    # regra comum (a) (02/01/2027, BRU1-002): o resultado sem placar ("A bt B" venceu, "A lt B" perdeu, "A drw B"
+    # empatou) entra como jogo sem os gols, com o resultado (vit_m, vit_v, emp), e conta na tabela; o id no fim da
+    # temporada (novo), para os outros não mudarem
+    for x in p["sem_placar"]:
+        if x["tipo"] not in SEM_PLACAR_JOGO:
+            continue
+        esp, txt = SEM_PLACAR_JOGO[x["tipo"]]
+        o = x["obs"].strip("[] ")
+        j = _novo(_c(x["mandante"], tp), _c(x["visitante"], tp), None, None, x["data"], "RSSSF", fid,
+                  rodada=x["rodada"], obs_fonte=x["obs"], fase_rsssf=x["fase"], grupo_rsssf=x["grupo"], especial=esp,
+                  novo=True)
+        j["obs"].append(f"{txt}, sem o placar (RSSSF: \"{x['linha']}\"" + (f"; \"[{o}]\"" if o and o not in x["linha"] else "") + "); a tabela "
+                        "da RSSSF conta o resultado sem os gols")
+        saida.append(j)
     return saida
+
+
+# os resultados sem placar que entram como jogo: tipo da RSSSF -> (resultado_especial, texto)
+SEM_PLACAR_JOGO = {"bt": ("vit_m", "vitória do mandante"), "lt": ("vit_v", "vitória do visitante"),
+                   "drw": ("emp", "empate")}
 
 
 # Regras comuns da Ásia (recado da revisão de 30/12/2026)
@@ -192,7 +211,8 @@ def rsssf_sem_placar(tp: str) -> list[dict]:
     juntados = {(j["mandante"], j["visitante"], j["suspenso_de"]) for j in rsssf_jogos(tp) if j.get("suspenso_de")}
     return [y for y in (dict(x, mandante=_c(x["mandante"], tp), visitante=_c(x["visitante"], tp))
                         for x in ler_rsssf.pagina(tp)["sem_placar"])
-            if not (y["tipo"] == "abd" and (y["mandante"], y["visitante"], y["data"]) in juntados)]
+            if not (y["tipo"] == "abd" and (y["mandante"], y["visitante"], y["data"]) in juntados)
+            and y["tipo"] not in SEM_PLACAR_JOGO]
 
 
 def _com_clube(t: list[dict], tp: str) -> list[dict]:

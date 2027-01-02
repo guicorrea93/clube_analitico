@@ -35,12 +35,13 @@ JOGO_CORRIGE: dict = {}
 # única); temporada -> nota
 TABELA_RSSSF: dict = {
     "2002": "as tabelas da RSSSF dos grupos e da 2ª fase são \"based on known results\" e fecham com os jogos conhecidos, "
-            "menos o Army x Kasuka da 2ª fase, que a tabela conta sem os gols (\"[*] w/o goals Army vs Kasuka\"); as "
+            "com o Army x Kasuka da 2ª fase, que a tabela conta sem os gols (\"[*] w/o goals Army vs Kasuka\"; desde "
+            "02/01/2027 um jogo sem placar, vitória do mandante, regra comum (a)); as "
             "tabelas dos grupos da Wikipédia são iguais às da RSSSF; a da 2ª fase (Pelita Brunei) tem os 7 jogos de "
             "cada clube, que a RSSSF não tem",
-    "2003": "a tabela da 2ª fase conta o \"Kota Ranger bt Jerudong\" da 9ª rodada sem os gols: a tabela dos jogos fica com "
-            "um jogo a menos para os dois (Kota Ranger 8 jogos, 1-1-6; Jerudong 8 jogos, 1-1-6); o resto fecha, e as três "
-            "tabelas da Wikipédia são iguais às da RSSSF",
+    "2003": "a tabela da 2ª fase conta o \"Kota Ranger bt Jerudong\" da 9ª rodada sem os gols: desde 02/01/2027 o jogo "
+            "entra sem placar, como vitória do mandante (regra comum (a)), e a tabela dos jogos fecha com a da RSSSF; as "
+            "três tabelas da Wikipédia são iguais às da RSSSF",
     "2004": "a tabela da RSSSF fecha com os jogos e é igual à da Wikipédia; a RSSSF anota \"[56-17?]\" no AH United e "
             "\"[35-47?]\" no Kasuka (os gols podem ser outros)",
     "2005/06": "a tabela da RSSSF fecha com os jogos (sem os anulados) e é igual à da Wikipédia nos 9 clubes; a Wikipédia "
@@ -95,8 +96,9 @@ ARTILHEIRO: dict = {
                 {"jogador": "Budiman Jumat", "clube": "MS ABDB", "gols": 18,
                  "fonte": "RSSSF (brunei08, artilheiros empatados) e Wikipédia (18)"}],
     "2009/10": [{"jogador": "Viban Francis Bayong", "clube": "QAF", "gols": 19,
-                 "fonte": "Wikipédia (Brunei Premier League, \"Top scorers\"); o nome confere com os gols com autor da "
-                          "RSSSF (18, com 317 dos 364 gols com autor; o 2º tem 7); o número é o da Wikipédia (D-253)"}],
+                 "fonte": "Wikipédia (Brunei Premier League, \"Top scorers\") e a soma dos gols com autor da RSSSF (317 "
+                          "dos 364 gols com autor): o nome e o número conferem (19; a soma dava 18 até juntar a grafia "
+                          "\"Vivan Francis Bayong\", regra comum (d), 02/01/2027; o 2º da soma tem 11)"}],
     "2012/13": [{"jogador": "Azwan Ali Rahman", "clube": "Indera", "gols": 17,
                  "fonte": "Wikipédia (Brunei Super League, artilheiros; The Brunei Times)"}],
     "2014": [{"jogador": "Zulkhairy Razali", "clube": "Indera", "gols": 11,
@@ -116,14 +118,18 @@ ARTILHEIRO: dict = {
     "2024/25": [{"jogador": "Willian dos Santos", "clube": "Kasuka", "gols": 35,
                  "fonte": "Wikipédia (Brunei Super League, artilheiros; Borneo Bulletin)"}],
     "2025/26": [{"jogador": "Pedro Alves", "clube": "Kasuka", "gols": 22,
-                 "fonte": "Wikipédia (Brunei Super League, artilheiros; a liga, no Instagram)"}],
+                 "fonte": "Wikipédia (Brunei Super League, artilheiros; a liga, no Instagram) e transfermarkt (lista de "
+                          "artilheiros da BSL1 2025/26: \"Pedrinho\", Kasuka FC, 22 gols em 11 jogos; o perfil dele: "
+                          "\"Full name: Pedro Conceição Alves\", nascido em 06/01/1999, o \"Pedro Alves (footballer, "
+                          "born 1999)\" da Wikipédia); cópias em data/coleta/bru-1/transfermarkt/ (D-75)"}],
 }
 # D-75 (conferência de 30/12/2026): o artilheiro só da lista da Wikipédia, sem outra fonte que o confira, sai (as
-# fontes que a Wikipédia cita, Borneo Bulletin e Pelita Brunei, não abrem daqui: 403)
+# fontes que a Wikipédia cita, Borneo Bulletin e Pelita Brunei, não abrem daqui: 403). O de 2025/26 fica desde 02/01/2027
+# (BRU1-001: o transfermarkt confere); o de 2024/25 continua fora (o transfermarkt tem só 15 artilheiros, 3 gols o maior)
 _SO_WIKI = "o artilheiro da lista da Wikipédia ({}) fica de fora: fonte única (D-75)"
 ARTILHEIRO_FORA: dict = {
     tp: _SO_WIKI.format(", ".join(f"{a['jogador']}, {a['clube']}, {a['gols']}" for a in ARTILHEIRO[tp]))
-    for tp in ("2002", "2003", "2012/13", "2014", "2015", "2017/18", "2018/19", "2021", "2023", "2024/25", "2025/26")
+    for tp in ("2002", "2003", "2012/13", "2014", "2015", "2017/18", "2018/19", "2021", "2023", "2024/25")
 }
 ARTILHEIRO_FORA["2003"] += " (a RSSSF só tem os da 1ª fase: 8 Rafael Patron Akakpo, Sabina, e Ajayi Olusey, DPMM)"
 AUTORES_FORA: dict = {
@@ -143,4 +149,84 @@ REBAIXADO: dict = {
     **{("2003", p): _PREMIER_II for p in range(11, 21)},
     ("2009/10", "NBT"): "caiu na repescagem (RSSSF: \"NBT 1-5 Penjara\" em 13/04; \"NB: NBT FC relegated, Penjara "
                         "promoted\"); não joga a 2011",
+}
+
+# duas grafias do mesmo jogador no mesmo clube e na mesma temporada, nos autores da RSSSF (regra comum (d), 02/01/2027):
+# letra trocada ou a mais ("Zambin"/"Zambrin", "Husin"/"Hussin"), a abreviatura malaia do mesmo nome ("Md"/"Mohd"/"Muhd"
+# de Muhammad, "Hj"/"Haji", "Abd"/"Abdul", "Ak"/"Awangku", "bin") e o nome sem o prefixo ou o título, quando o resto é
+# igual e não há outro jogador com ele no clube: (temporada, clube, grafia) -> a que fica (a de mais gols). Ficam
+# separados, na dúvida: Hardi Bujang e Mardi Bujang (QAF, 2007/08 e 2009/10: as duas grafias nas duas temporadas, sem
+# prova de que são a mesma pessoa) e Hardi Anak Bujang e Mardi Anak Bujang (QAF 2007/08);
+# o "Md Bahrain Hamidon Budiman Jumat" fica em gols_texto (AUTORES_FORA)
+GRAFIA_AUTOR: dict = {
+    ("2007/08", "AH United", "Hj Radiman Abd Rahman"): "Radiman Abd Rahman",
+    ("2007/08", "AH United", "Hj Rosaidi Kamis"): "Hj Rosaidi Hj Kamis",
+    ("2007/08", "AH United", "Md Helmi Zambrin"): "Md Helmi Zambin",
+    ("2007/08", "AH United", "Md Helmie Zambin"): "Md Helmi Zambin",
+    ("2007/08", "AH United", "Mohd Helmi Zambin"): "Md Helmi Zambin",
+    ("2007/08", "AH United", "Md Maudidi Hilmi Kasmi"): "Md Maududi Hilmi Kasmi",
+    ("2007/08", "BSRC", "Hilme Md Noor Azmi"): "Md Hilmie Mohd Noor Azmi",
+    ("2007/08", "BSRC", "Sahruddin Sahri"): "Md Sahruddin Sahri",
+    ("2007/08", "Indera", "Ak Md Zulfadli Pg Hj Tajuddin"): "Ak Md Zulfadli Pg Hj Tajudin",
+    ("2007/08", "Indera", "Md Zulremi Hj Zaini"): "Md Julremi Hj Zaini",
+    ("2007/08", "Indera", "Md Saifuddin Hj Abd Razak"): "Md Saifiddin Hj Abd Razak",
+    ("2007/08", "Jerudong", "Jasri Nasri"): "Jasni Nasri",
+    ("2007/08", "Jerudong", "Md Arif Ali Rahman"): "Muhd Arif Ali Rahman",
+    ("2007/08", "Jerudong", "Sufri Mohaimin"): "Sufri Muhaimin",
+    ("2007/08", "MS ABDB", "Amir Amal Md Tahir"): "Md Amir Ajmal Md Tahir",
+    ("2007/08", "MS ABDB", "Budiman Jumaat"): "Budiman Jumat",
+    ("2007/08", "MS ABDB", "Budiman bin Jumat"): "Budiman Jumat",
+    ("2007/08", "MS ABDB", "Khayrun Salleh"): "Md Khayrun Salleh",
+    ("2007/08", "MS ABDB", "Md Khayrub Salleh"): "Md Khayrun Salleh",
+    ("2007/08", "MS ABDB", "Md Aliuddin Awg Hj Basar"): "Md Aliuddin Hj Basar",
+    ("2007/08", "MS ABDB", "Md Hirulazmi Jumat"): "Md Hairulazmi Jumat",
+    ("2007/08", "MS ABDB", "Md Saiful Aznee Zaini"): "Md Shaiful Aznee Zaini",
+    ("2007/08", "MS ABDB", "Md Sardillah Abdullah"): "Md Sardillah Hj Abdullah",
+    ("2007/08", "Majra United", "Ak Shahbudin Pg Hj Tejuddin"): "Awangku Shahbudin Pg Hj Tejuddin",
+    ("2007/08", "Majra United", "Md Hendra Azam Md"): "Md Hendra Azam",
+    ("2007/08", "March United", "Md Azril Ali"): "Md Azril Md Ali",
+    ("2007/08", "March United", "Md Khairul Annuar Suhaile"): "Md Khairul Annuar Suhailie",
+    ("2007/08", "March United", "Md Khairol Annuar Suhaile"): "Md Khairul Annuar Suhailie",
+    ("2007/08", "March United", "Md Sahrol Julaihe"): "Md Sharol Julaihe",
+    ("2007/08", "NBT", "Afindi Yati Hj Tuah"): "Afindiyati Hj Tuah",
+    ("2007/08", "NBT", "Fazrin Jumat"): "Fazri Jumat",
+    ("2007/08", "NBT", "Md Azuan Haji Metassim"): "Md Azuan Hj Metassim",
+    ("2007/08", "NBT", "Md Azuan Metassim"): "Md Azuan Hj Metassim",
+    ("2007/08", "NBT", "Md Najib Hj Tarip"): "Md Najib Hj Tarif",
+    ("2007/08", "NBT", "Sahrin Momin"): "Sharin Momin",
+    ("2007/08", "QAF", "Adie Arsham Md Salleh"): "Adie Arsham Muhammad Salleh",
+    ("2007/08", "QAF", "Md Hardyman Lamit"): "Md Hardyman Abdul Lamit",
+    ("2007/08", "QAF", "Naasirudeen Abd Wahab"): "Naasiruddeen Abd Wahab",
+    ("2007/08", "QAF", "Sharul Sham Rizal Hj Awang"): "Sharul Sham Rizal bin Hj Awang",
+    ("2007/08", "Sengkurong", "Mazran Haji Md Jamin"): "Mazran Hj Jamin",
+    ("2007/08", "Sengkurong", "Mazran Jamin"): "Mazran Hj Jamin",
+    ("2007/08", "Sengkurong", "Muhd Fahmi Haji Masri"): "Muhd Fahmi Haj Masri",
+    ("2009/10", "AM Gunners", "Ahmad Eimanuddin Hj Mahrub"): "Ahmad Eimaduddin Haji Mahrub",
+    ("2009/10", "AM Gunners", "Edi Ruslan Haji Abdul Samad"): "Edi Ruslan Abd Samad",
+    ("2009/10", "AM Gunners", "Md Fahmi Masri"): "Fahmi Masri",
+    ("2009/10", "AM Gunners", "Hj Muhd Subhi Abdillah Hj Bakir"): "Hj Md Subhi Abdillah Hj Bakir",
+    ("2009/10", "AM Gunners", "Md Najib Tarif"): "Md Najib Hj Tarif",
+    ("2009/10", "AM Gunners", "Mohd Najib Tarif"): "Md Najib Hj Tarif",
+    ("2009/10", "Indera", "Abd Aziz Tamit"): "Abdul Aziz Tamit",
+    ("2009/10", "Indera", "Abd Muiz Sisa"): "Abdul Mu'iz Sisa",
+    ("2009/10", "Indera", "Md Khayrun Salleh"): "Mohd Khayrun Salleh",
+    ("2009/10", "Indera", "Khayrun Salleh"): "Mohd Khayrun Salleh",
+    ("2009/10", "Indera", "Sahrin Zaini"): "Md Shahrin Zaini",
+    ("2009/10", "Indera", "Sairol Hj Sahri"): "Sairol Hj Sahari",
+    ("2009/10", "Jerudong", "Mohd Azwan Ali Rahman"): "Azwan Ali Rahman",
+    ("2009/10", "Jerudong", "Md Azwan Ali Rahman"): "Azwan Ali Rahman",
+    ("2009/10", "Jerudong", "Md Esmendy Brahim"): "Esmendy Ibrahim",
+    ("2009/10", "MS ABDB", "Md Amalul Arrifin Said"): "Md Amalul Ariffin Shah Said",
+    ("2009/10", "MS ABDB", "Md Roy Suhardy Hanifah"): "Md Roy Suhardi Hanifah",
+    ("2009/10", "MS ABDB", "Mohd Safari Wahit"): "Safari Wahit",
+    ("2009/10", "MS ABDB", "Rosmin Hj Md Kamis"): "Rosmin Hj Md Khamis",
+    ("2009/10", "MS ABDB", "Rosmin Hj Mohd Kamis"): "Rosmin Hj Md Khamis",
+    ("2009/10", "MS ABDB", "Rosmin Hj Kami"): "Rosmin Hj Md Khamis",
+    ("2009/10", "Majra United", "Mohamad Faizal Mohammad"): "Md Faizal Mohammad",
+    ("2009/10", "Majra United", "Md Faizal Mohd"): "Md Faizal Mohammad",
+    ("2009/10", "Majra United", "Md Julremi Zaini"): "Md Julremi Haji Zaini",
+    ("2009/10", "Majra United", "Md Julremi Hj Zaini"): "Md Julremi Haji Zaini",
+    ("2009/10", "NBT", "Md Sufri Md Hussin"): "Md Sufri Md Husin",
+    ("2009/10", "QAF", "Vivan Francis Bayong"): "Viban Francis Bayong",
+    ("2009/10", "Wijaya", "Jamrin Hj Johar"): "Jamrin Haji Johari",
 }

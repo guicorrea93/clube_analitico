@@ -1,0 +1,4294 @@
+{
+"4888918": {
+"placar": "0:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Alif Nazwan",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alif Nazwan",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abdul Azim Rasid",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"4888917": {
+"placar": "0:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Abdul Khair Basri",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Zineddine Rafik",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amir Abada",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Akhimul Mahfudh",
+"minuto": 33,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Safwan Sabli",
+"minuto": 66,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Hakimi Abdullah",
+"minuto": 76,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888919": {
+"placar": "1:7",
+"gols": [
+{
+"lado": "m",
+"jogador": "Bazli Aminuddin",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hugo",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Pedrinho",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Pedrinho",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Pedrinho",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alinur Rashimy Jufri",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hugo",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Adi Said",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Raziman Abdul Rahman",
+"minuto": 90,
+"acrescimo": 5,
+"cor": "amarelo"
+}
+]
+},
+"4888920": {
+"placar": "0:5",
+"gols": [
+{
+"lado": "v",
+"jogador": "Fathlinnur Ratano",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ady Noorajrin",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shukry Salleh",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Rahimin Abdul Ghani",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Fathlinnur Ratano",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Sofhi Idris",
+"minuto": 67,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Enikati Mambak",
+"minuto": 85,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888921": {
+"placar": "7:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Syafiq Ghazali",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Azizul Syafiee",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Azizul Syafiee",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jazimin Arbi",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Azizul Syafiee",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Amirul Hamrey",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Azizul Syafiee",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Adi Hasnadi",
+"minuto": 30,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Zulhelmi Ismawi",
+"minuto": 59,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888922": {
+"placar": "3:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Kamal Haladu",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Azreen Sa'oda",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Nazriuddin Ahmad",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdul Aziz Tamit",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Zainul Mahdinee",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Kamal Haladu",
+"minuto": 17,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alif Sahari",
+"minuto": 54,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azreen Sa'oda",
+"minuto": 64,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Hassanuddin Damit",
+"minuto": 78,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Asnawi Aziz",
+"minuto": 90,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 90,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888923": {
+"placar": "10:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Pedrinho",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Danisyh Syariee",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pedrinho",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Hugo",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haziq Syamra",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haziq Syamra",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pedrinho",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Hugo",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pedrinho",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Nazhan Zulkifle",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Syafiq Elan",
+"minuto": 60,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Yaremia Emran",
+"minuto": 88,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888924": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Hakimi Abdullah",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haziq Asahrin",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Kurmin Bini",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Faezuddin Nasution",
+"minuto": 13,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Nazri Nasruddin",
+"minuto": 32,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 44,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alif Sahari",
+"minuto": 46,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Syafiq Waqiuddin",
+"minuto": 60,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Micky Gindi",
+"minuto": 85,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kurmin Bini",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+}
+]
+},
+"4888925": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Jazimin Arbi",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Syazwan Mohamed",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Iqmal Boey",
+"minuto": 28,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Syafiq Ghazali",
+"minuto": 59,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kafi Boey",
+"minuto": 62,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888926": {
+"placar": "0:14",
+"gols": [
+{
+"lado": "v",
+"jogador": "Al-Kholil Sapawi",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amin Sisa",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Akram Bakri",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Zineddine Rafik",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Safwan Sabli",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abdul Khair Basri",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Al-Kholil Sapawi",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amin Sisa",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amin Sisa",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amin Sisa",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hadi Aiman Hamizal",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abdul Aziz Hassan",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Al-Kholil Sapawi",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Petrus Jumat",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"4888927": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Muhammed Sa'ad",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ali Munawwar",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Rahimin Abdul Ghani",
+"minuto": 14,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kasyfil Zamain",
+"minuto": 24,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Syam Jamahat",
+"minuto": 51,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Asnawi Aziz",
+"minuto": 90,
+"acrescimo": 2,
+"cor": "amarelo"
+}
+]
+},
+"4888928": {
+"placar": "0:4",
+"gols": [
+{
+"lado": "v",
+"jogador": "Abdul Azim Rasid",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abdul Azim Rasid",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Aidil Akit",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Norhadi Suphien",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Aidil Akit",
+"minuto": 44,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888929": {
+"placar": "0:5",
+"gols": [
+{
+"lado": "v",
+"jogador": "Hugo",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Pedrinho",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Syafiq Hilmi Shahrom",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hugo",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Wafiq Danish",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"4888933": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Amin Sisa",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Danial Hariz",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Danial Hariz",
+"minuto": 20,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ahsanuddin Dani",
+"minuto": 44,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdul Aziz Hassan",
+"minuto": 45,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdul Khair Basri",
+"minuto": 47,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 70,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Syahmi Ikhwan",
+"minuto": 88,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Nazriuddin Ahmad",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Fakhrul Radzi",
+"minuto": 90,
+"acrescimo": 3,
+"cor": "amarelo"
+}
+]
+},
+"4888931": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Rahimin Abdul Ghani",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Azizul Syafiee",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Haikal Zaidi",
+"minuto": 28,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Rahimin Abdul Ghani",
+"minuto": 37,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Amirul Hamrey",
+"minuto": 90,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"4888932": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Abdul Azim Rasid",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Fazizzul Hussin",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Samsul Masri",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Hafiz Ahmad",
+"minuto": 35,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mudzaffar Al Arif",
+"minuto": 55,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Hakimi Abdullah",
+"minuto": 87,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888934": {
+"placar": "0:19",
+"gols": [
+{
+"lado": "v",
+"jogador": "Azreen Sa'oda",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amirul Zafrey",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Azim Izamuddin",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Muhammed Sa'ad",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hazmi Salleh",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amirul Zafrey",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Zainul Mahdinee",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Muhammed Sa'ad",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hazmi Salleh",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hazmi Salleh",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Syazwan Sahrin",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hazmi Salleh",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Azim Izamuddin",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abdul Aziz Tamit",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Danish Alfian",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Muhammed Sa'ad",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Aman Abdul Rahim",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"4888930": {
+"placar": "1:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ikhwan Ibrahim",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hadi Ihsan",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdul Halim Jainih",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Azhar Saifulbahri",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Danish Firdaus Suhardy",
+"minuto": 9,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Zulfadhli Asli",
+"minuto": 26,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ikhwan Ibrahim",
+"minuto": 85,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888935": {
+"placar": "4:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Jacob Njoku",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Azwan Saleh",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pedrinho",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pedrinho",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Aaiman Muqmin",
+"minuto": 38,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alaisa Rosli",
+"minuto": 49,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khairil Shahme Suhaimi",
+"minuto": 58,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Qayyum Irwan",
+"minuto": 70,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888936": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Norhamizan Aji",
+"minuto": 11,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Muhammed Sa'ad",
+"minuto": 42,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 56,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Syazwan Mohamed",
+"minuto": 66,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Hazmi Salleh",
+"minuto": 71,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888937": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ahmad Hafiz Said",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Hamiz Arsyad",
+"minuto": 12,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Hakimi Abdullah",
+"minuto": 45,
+"acrescimo": 1,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Saiful Mahri",
+"minuto": 58,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Samsul Masri",
+"minuto": 68,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Sufian Lamudin",
+"minuto": 90,
+"acrescimo": 6,
+"cor": "vermelho"
+},
+{
+"lado": "m",
+"jogador": "Bazli Aminuddin",
+"minuto": 90,
+"acrescimo": 6,
+"cor": "vermelho"
+}
+]
+},
+"4888938": {
+"placar": "0:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Wafiy Yazid",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shukry Salleh",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ishfahan Zaidi",
+"minuto": 13,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azhrin Tony",
+"minuto": 22,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Hadif Aiman Adanan",
+"minuto": 36,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kafi Boey",
+"minuto": 45,
+"acrescimo": 1,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdul Hafiz Sabri",
+"minuto": 54,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Hadif Zulkarman",
+"minuto": 60,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888939": {
+"placar": "1:4",
+"gols": [
+{
+"lado": "v",
+"jogador": "Zineddine Rafik",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amin Sisa",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amin Sisa",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amir Abada",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Andika Aqwan",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Yazid Azmi",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+}
+]
+},
+"4888940": {
+"placar": "0:5",
+"gols": [
+{
+"lado": "v",
+"jogador": "Riduan Nasar",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Aidil Akit",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Aidil Akit",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Aidil Akit",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Na'im Tarif",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Syahrul Iman",
+"minuto": 90,
+"acrescimo": 4,
+"cor": "amarelo"
+}
+]
+},
+"4888951": {
+"placar": "0:7",
+"gols": [
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Kurmin Bini",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Aiman Abdullah",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Aaiman Muqmin",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Michel Hutabarat",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Iqmal Boey",
+"minuto": 44,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kafi Boey",
+"minuto": 65,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Aaiman Muqmin",
+"minuto": 71,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alif Sahari",
+"minuto": 81,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888950": {
+"placar": "5:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Muhammed Sa'ad",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Samsul Masri",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Muhammed Sa'ad",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alifullah Zaini",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Muhammed Sa'ad",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Hazmi Salleh",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 90,
+"acrescimo": 8,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Danish Alfian",
+"minuto": 27,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Aman Abdul Rahim",
+"minuto": 90,
+"acrescimo": 3,
+"cor": "amarelo"
+}
+]
+},
+"4888949": {
+"placar": "0:11",
+"gols": [
+{
+"lado": "v",
+"jogador": "Syafiq Hilmi Shahrom",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Haziq Syamra",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Pedrinho",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alinur Rashimy Jufri",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alinur Rashimy Jufri",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Haziq Syamra",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hugo",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Pedrinho",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Willian Santos",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oscar Onyeka",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jazimin Arbi",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "contra"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Syazwan Mohamed",
+"minuto": 14,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azizul Syafiee",
+"minuto": 61,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Azwan Saleh",
+"minuto": 72,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888948": {
+"placar": "3:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Amin Sisa",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abiodun Babatunde",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Al-Kholil Sapawi",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Hendra Azam Idris",
+"minuto": 45,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888947": {
+"placar": "1:10",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ghazi Ismawi",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Ali Munawwar",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Idde Karim",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abdul Hafiz Sabri",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ali Munawwar",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saufi Salleh",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abdul Hafiz Sabri",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saufi Salleh",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saufi Salleh",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hadif Aiman Adanan",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saufi Salleh",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ghazi Ismawi",
+"minuto": 15,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888946": {
+"placar": "0:7",
+"gols": [
+{
+"lado": "v",
+"jogador": "Abdul Azim Rasid",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Fazizzul Hussin",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Na'im Tarif",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Aidil Akit",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Fazizzul Hussin",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Na'im Tarif",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Farish Aryan",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Saifulbahri Bahrin",
+"minuto": 18,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Zulfadhli Asli",
+"minuto": 72,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888952": {
+"placar": "1:6",
+"gols": [
+{
+"lado": "v",
+"jogador": "Willian Santos",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hakimi Abdullah",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Pedrinho",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Khairil Shahme Suhaimi",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Pedrinho",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ahmad Hafiz Said",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oscar Onyeka",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Khairol Nazrin",
+"minuto": 59,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888953": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Oscar Uchendu",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Andika Aqwan",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Kurmin Bini",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Shah Rizan Reymoon",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Saifulbahri Bahrin",
+"minuto": 77,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kurmin Bini",
+"minuto": 82,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shah Rizan Reymoon",
+"minuto": 86,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Oscar Uchendu",
+"minuto": 89,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888955": {
+"placar": "4:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Marhazif Ahad",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Saiful Mahri",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Khairul Alimin",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Shad Maymoun",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ikhwan Ibrahim",
+"minuto": 35,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alvin Kusnanda",
+"minuto": 58,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ilyasa Izzuddin",
+"minuto": 68,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Danish Nor Emran",
+"minuto": 69,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888954": {
+"placar": "6:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Esmendy Brahim",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Muhammed Sa'ad",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Muhammed Sa'ad",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Khairol Aminuddin",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdul Aziz Tamit",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Kasyfil Zamain",
+"minuto": 35,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Esmendy Brahim",
+"minuto": 38,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888956": {
+"placar": "2:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Zineddine Rafik",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hendra Azam Idris",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Ali Munawwar",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Hibatur Rahman",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Wafiy Yazid",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "contra"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Amin Sisa",
+"minuto": 25,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azriel Arman",
+"minuto": 30,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Amir Abada",
+"minuto": 41,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Amirul Aizad Zaidi",
+"minuto": 75,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888957": {
+"placar": "2:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Danish Bazli",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Aidil Akit",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Aidil Akit",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Haikal Zaidi",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amirul Hamrey",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Khairan Zikry",
+"minuto": 34,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jazimin Arbi",
+"minuto": 39,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888962": {
+"placar": "2:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Azizul Syafiee",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Suhaimi Anak Sulau",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abee Gudang",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Husaini Erwandy",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Abu Dzar Zaidi",
+"minuto": 24,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Hakimi Abdullah",
+"minuto": 38,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Norhamizan Aji",
+"minuto": 69,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888958": {
+"placar": "2:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Aimmil Ramlee",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Azreen Sa'oda",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Amir Abada",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alin Hossaini",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Danish Alfian",
+"minuto": 63,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888961": {
+"placar": "4:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Oscar Uchendu",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Shah Rizan Reymoon",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Oscar Uchendu",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hamiz Arsyad",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Oscar Uchendu",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Abass Amoo",
+"minuto": 54,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Amirul Hazim",
+"minuto": 57,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alif Sahari",
+"minuto": 70,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888960": {
+"placar": "26:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Willian Santos",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alinur Rashimy Jufri",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alinur Rashimy Jufri",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Willian Santos",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Maududi Hilmi Kasmi",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haziq Syamra",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Helmi Zambin",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pedrinho",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Willian Santos",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pedrinho",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdul Mu'iz Sisa",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haziq Syamra",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pedrinho",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Maududi Hilmi Kasmi",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Danish Nor Emran",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Oscar Onyeka",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pedrinho",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haziq Kasyful",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Oscar Onyeka",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Oscar Onyeka",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Oscar Onyeka",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Khairil Shahme Suhaimi",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haziq Syamra",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haziq Kasyful",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haziq Syamra",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Wafiq Danish",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haziq Syamra",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Haziq Syamra",
+"minuto": 72,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888963": {
+"placar": "3:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Mirza Nursyakirin",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Noorhisham Yakup",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Faris Yahya",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Fatron Kaseh",
+"minuto": 58,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Fatron Kaseh",
+"minuto": 63,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "m",
+"jogador": "Iqmal Boey",
+"minuto": 90,
+"acrescimo": 3,
+"cor": "amarelo"
+}
+]
+},
+"4888959": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Wafiy Yazid",
+"minuto": 39,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdul Azim Rasid",
+"minuto": 39,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alimuddin Jamaludin",
+"minuto": 76,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888964": {
+"placar": "1:6",
+"gols": [
+{
+"lado": "v",
+"jogador": "Leon Taylor",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Leon Taylor",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abiodun Babatunde",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abiodun Babatunde",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Leon Taylor",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Yazid Azmi",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Safuan Juhar",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Safuan Juhar",
+"minuto": 60,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888965": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Husaini Erwandy",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Riduan Nasar",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+}
+]
+},
+"4888969": {
+"placar": "1:5",
+"gols": [
+{
+"lado": "m",
+"jogador": "Raziman Abdul Rahman",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Syahrul Suhaili",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Muhammed Sa'ad",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Bazli Aminuddin",
+"minuto": 38,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Azreen Sa'oda",
+"minuto": 45,
+"acrescimo": 2,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Danish Firdaus Suhardy",
+"minuto": 60,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888967": {
+"placar": "0:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Syafiq Hilmi Shahrom",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Pedrinho",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Willian Santos",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Syafiq Hilmi Shahrom",
+"minuto": 23,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shafie Effendy",
+"minuto": 42,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Hadif Aiman Adanan",
+"minuto": 47,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Hugo",
+"minuto": 60,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Wafiy Yazid",
+"minuto": 61,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888966": {
+"placar": "4:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Abee Gudang",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abee Gudang",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Nur Hazwan Khan",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Andika Aqwan",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Nur Hazwan Khan",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Norhamizan Aji",
+"minuto": 60,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888968": {
+"placar": "1:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Na'im Tarif",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Nazirul Arsat",
+"minuto": 33,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Aaiman Muqmin",
+"minuto": 42,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Aznil Ali",
+"minuto": 69,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alif Sahari",
+"minuto": 84,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888971": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Khairol Nazrin",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Andika Aqwan",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Nor Hidayatullah Zaini",
+"minuto": 40,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ya'akub Matyassin",
+"minuto": 90,
+"acrescimo": 5,
+"cor": "amarelo"
+}
+]
+},
+"4888970": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Abdul Halim Shawaludin",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ghazi Ismawi",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Baddruiz Adieman",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Zulhelmi Ismawi",
+"minuto": 43,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Rosli Yahya",
+"minuto": 74,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Nazrullah Azanie",
+"minuto": 81,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khairol Aminuddin",
+"minuto": 81,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dyas Kurniawan",
+"minuto": 85,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azhrin Tony",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+}
+]
+},
+"4888972": {
+"placar": "3:4",
+"gols": [
+{
+"lado": "m",
+"jogador": "Oscar Uchendu",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Oscar Uchendu",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hadif Aiman Adanan",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Oscar Uchendu",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Saiful Adis",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ali Munawwar",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alimuddin Jamaludin",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Qayyum Irwan",
+"minuto": 48,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kurmin Bini",
+"minuto": 54,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alif Sahari",
+"minuto": 63,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alif Sahari",
+"minuto": 79,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "m",
+"jogador": "Habeebulahi Olaiya",
+"minuto": 83,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Danish Mardianni",
+"minuto": 90,
+"acrescimo": 7,
+"cor": "amarelo"
+}
+]
+},
+"4888973": {
+"placar": "6:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Hugo",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Oscar Onyeka",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pedrinho",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pedrinho",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haziq Syamra",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Adi Said",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Hugo",
+"minuto": 27,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Syaherrul Nizam",
+"minuto": 51,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888974": {
+"placar": "5:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Azizul Syafiee",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Melvin Nyambong",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Haikal Zaidi",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jazimin Arbi",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Shahrul Shahfree",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Khairul Alimin",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Khairan Zikry",
+"minuto": 45,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888975": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Leon Taylor",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Abiodun Babatunde",
+"minuto": 58,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888976": {
+"placar": "3:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Hafiy Firdaus",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Hadif Aiman Adanan",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ady Noorajrin",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alimuddin Jamaludin",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hafid Abdul",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alifullah Zaini",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Azroy Azmi",
+"minuto": 18,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Hakimi Abdullah",
+"minuto": 63,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Wafiy Yazid",
+"minuto": 86,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888977": {
+"placar": "0:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Noorhisham Yakup",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Noorhisham Yakup",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Baddruiz Adieman",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Adi Hallim",
+"minuto": 62,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888979": {
+"placar": "2:9",
+"gols": [
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ghazi Ismawi",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Salahuddin Al-Ayubi",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Miftahul Rezki",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Qayyum Irwan",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Syahmi Ikhwan",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Adiwan Sharbini",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oscar Uchendu",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Danish Nor Emran",
+"minuto": 23,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Miftahul Rezki",
+"minuto": 51,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888981": {
+"placar": "3:6",
+"gols": [
+{
+"lado": "v",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Syafiq Elan",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Esmendy Brahim",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Muhammed Sa'ad",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Syafiq Elan",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Muhammed Sa'ad",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Syafiq Elan",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Syafiq Elan",
+"minuto": 36,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ehsan Moksin",
+"minuto": 60,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdul Rahim Emran",
+"minuto": 60,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Muhammed Sa'ad",
+"minuto": 86,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888980": {
+"placar": "5:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Leon Taylor",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Leon Taylor",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hafiy Boey",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abiodun Babatunde",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Leon Taylor",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Aimmil Ramlee",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Azizul Syafiee",
+"minuto": 56,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Yazid Azmi",
+"minuto": 72,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azrin Danial Yusra",
+"minuto": 79,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888978": {
+"placar": "1:5",
+"gols": [
+{
+"lado": "v",
+"jogador": "Pedrinho",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Haziq Syamra",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Syafiq Hilmi Shahrom",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Afi Aminuddin",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Helmi Zambin",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdul Azim Rasid",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "George Degat",
+"minuto": 45,
+"acrescimo": 2,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Norhanif Radzuan",
+"minuto": 58,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Haziq Syamra",
+"minuto": 61,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888985": {
+"placar": "3:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Syahmi Ikhwan",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Miftahul Rezki",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Nur Azees Ali",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Azizul Syafiee",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Syazwan Mohamed",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Muizzuddin Bujang",
+"minuto": 31,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Qayyum Irwan",
+"minuto": 59,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Habeebulahi Olaiya",
+"minuto": 69,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Faadhil Ramle",
+"minuto": 74,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Safwan Salamat",
+"minuto": 80,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Aaiman Muqmin",
+"minuto": 89,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888986": {
+"placar": "3:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Adam Marheman",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Safuan Juhar",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Noorhisham Yakup",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Faezuddin Nasution",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hafid Abdul",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Steven Maxwell",
+"minuto": 52,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Haziq Asahrin",
+"minuto": 72,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Adam Marheman",
+"minuto": 72,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"4888984": {
+"placar": "6:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Shukry Salleh",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Fathlinnur Ratano",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ady Noorajrin",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ady Noorajrin",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdul Hafiz Sabri",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Saufi Salleh",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Hamiz Arsyad",
+"minuto": 18,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alimuddin Jamaludin",
+"minuto": 44,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Hibatur Rahman",
+"minuto": 88,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888982": {
+"placar": "3:4",
+"gols": [
+{
+"lado": "m",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Fazizzul Hussin",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abdul Azim Rasid",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Norhanif Radzuan",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abdul Azim Rasid",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Sahfiq Sahrizam",
+"minuto": 67,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888983": {
+"placar": "4:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Syafiq Elan",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Benedict Layang",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ehsan Moksin",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Enikati Mambak",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ainerihan Rogo",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Wafee Ishak",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Andika Aqwan",
+"minuto": 59,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4888987": {
+"placar": "2:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Akram Bakri",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Leon Taylor",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Akram Bakri",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alinur Rashimy Jufri",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Adi Said",
+"minuto": 90,
+"acrescimo": 7,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Abdul Mu'iz Sisa",
+"minuto": 30,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdul Aziz Hassan",
+"minuto": 38,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Haziq Kasyful",
+"minuto": 42,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+}
+}

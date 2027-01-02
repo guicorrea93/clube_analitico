@@ -62,8 +62,6 @@
 {
 "temporada": "2002",
 "difs": [
-"tabela, Segunda fase, MS ABDB: RSSSF (7, 5, 1, 1, 14, 7), jogos (6, 4, 1, 1, 14, 7)",
-"tabela, Segunda fase, Kasuka: RSSSF (6, 3, 0, 3, 11, 9), jogos (5, 3, 0, 2, 11, 9)",
 "tabela RSSSF x Wikipédia, Segunda fase, MS ABDB: (7, 5, 1, 1, 14, 7) x (7, 5, 1, 1, 22, 7)",
 "tabela RSSSF x Wikipédia, Segunda fase, Kasuka: (6, 3, 0, 3, 11, 9) x (7, 3, 0, 4, 13, 20)",
 "tabela RSSSF x Wikipédia, Segunda fase, AH United: (4, 2, 1, 1, 12, 3) x (7, 3, 2, 2, 18, 14)",
@@ -74,9 +72,8 @@
 ],
 "obs": [
 "a Proton B-League, a primeira liga nacional: 1ª fase em dois grupos de 8 (turno único; os 4 primeiros para a 2ª fase) e 2ª fase com os 8 (turno único, sem os pontos da 1ª); a RSSSF só tem parte dos resultados (\"based on known results\"): faltam 9 dos 56 jogos da 1ª fase e 9 dos 28 da 2ª (um deles, a vitória do Army sobre o Kasuka, \"by at least 4 goals\", sem placar); a classificação dos 8 primeiros é a tabela final da 2ª fase da Pelita Brunei (\"Kedudukan Akhir Proton B-League 2002\", 6/11/2002, no artigo da Wikipédia), com a mesma ordem do topo que a RSSSF dá (DPMM, Army, Wijaya, \"4?.\" AH United); originalmente o Kiudang Mungkom e o BSRC estavam anunciados, e o Kamudi e o Mengellela entraram no lugar (RSSSF)",
-"as tabelas da RSSSF dos grupos e da 2ª fase são \"based on known results\" e fecham com os jogos conhecidos, menos o Army x Kasuka da 2ª fase, que a tabela conta sem os gols (\"[*] w/o goals Army vs Kasuka\"); as tabelas dos grupos da Wikipédia são iguais às da RSSSF; a da 2ª fase (Pelita Brunei) tem os 7 jogos de cada clube, que a RSSSF não tem",
+"as tabelas da RSSSF dos grupos e da 2ª fase são \"based on known results\" e fecham com os jogos conhecidos, com o Army x Kasuka da 2ª fase, que a tabela conta sem os gols (\"[*] w/o goals Army vs Kasuka\"; desde 02/01/2027 um jogo sem placar, vitória do mandante, regra comum (a)); as tabelas dos grupos da Wikipédia são iguais às da RSSSF; a da 2ª fase (Pelita Brunei) tem os 7 jogos de cada clube, que a RSSSF não tem",
 "sem placar na RSSSF, fora dos jogos (sem resultado, \"-\"): Kasuka x Bandaran KB (2002-07-14); Pesaka x Mulaut (2002-07-14); MS PPDB x Kasuka (2002-07-30); Mulaut x AH United (2002-07-30); Wijaya x Bandaran KB (2002-07-30); AH United x Pesaka (2002-08-31); MS PPDB x Bandaran KB (2002-08-31); Wijaya x Mulaut (2002-08-31); MS ABDB x Indera (2002-08-28); Jerudong x Pesaka",
-"sem placar na RSSSF, fora dos jogos (venceu, sem o placar, \"bt\"): MS ABDB x Kasuka [by at least 4 goals]",
 "classificação: os clubes da 2ª fase pela tabela dela, depois os eliminados na 1ª fase pelos pontos dela (grupos do mesmo tamanho), saldo e gols pró; os números de cada linha são os da fase que dá a posição",
 "o artilheiro da lista da Wikipédia (Fadlin Galawat, AH United, 18) fica de fora: fonte única (D-75)",
 "9 jogo(s) com o dia marcado como incerto na RSSSF (\"[Jul 30?]\"): fica o dia, com a nota (D-246)"
@@ -89,16 +86,12 @@
 },
 {
 "temporada": "2003",
-"difs": [
-"tabela, Segunda fase, Kota Ranger: RSSSF (9, 2, 1, 6, 12, 24), jogos (8, 1, 1, 6, 12, 24)",
-"tabela, Segunda fase, Jerudong: RSSSF (9, 1, 1, 7, 10, 35), jogos (8, 1, 1, 6, 10, 35)"
-],
+"difs": [],
 "obs": [
 "1ª fase em dois grupos de 10 (turno único; os 5 primeiros para a 2ª fase; o Police Forces desistiu antes de começar; Bandaran KB x Lun Bawang não foi jogado) e 2ª fase com os 10 (turno único, sem os pontos da 1ª); a seletiva de abril e maio (\"B-League Qualifying Tournament\", 8 clubes) fica fora; na 9ª rodada da 2ª fase, \"Kota Ranger bt Jerudong\" não tem placar (\"[*9] w/o goals rd 9\": a tabela conta a vitória sem os gols); Wijaya campeão com 25 pontos, 3 à frente do DPMM",
-"a tabela da 2ª fase conta o \"Kota Ranger bt Jerudong\" da 9ª rodada sem os gols: a tabela dos jogos fica com um jogo a menos para os dois (Kota Ranger 8 jogos, 1-1-6; Jerudong 8 jogos, 1-1-6); o resto fecha, e as três tabelas da Wikipédia são iguais às da RSSSF",
+"a tabela da 2ª fase conta o \"Kota Ranger bt Jerudong\" da 9ª rodada sem os gols: desde 02/01/2027 o jogo entra sem placar, como vitória do mandante (regra comum (a)), e a tabela dos jogos fecha com a da RSSSF; as três tabelas da Wikipédia são iguais às da RSSSF",
 "sem placar na RSSSF, fora dos jogos (abandonado, \"abd\"): Indera x Kamudi (2003-07-02) [abd at 0-1 in 5' due to heavy rain]; Lun Bawang x AH United (2003-07-04) [abandoned due to heavy rain]",
 "sem placar na RSSSF, fora dos jogos (sem resultado, \"-\"): Bandaran KB x Lun Bawang",
-"sem placar na RSSSF, fora dos jogos (venceu, sem o placar, \"bt\"): Kota Ranger x Jerudong (2003-10-05)",
 "classificação: os clubes da 2ª fase pela tabela dela, depois os eliminados na 1ª fase pelos pontos dela (grupos do mesmo tamanho), saldo e gols pró; os números de cada linha são os da fase que dá a posição",
 "o artilheiro da lista da Wikipédia (Ajayi Oluseye, DPMM, 28) fica de fora: fonte única (D-75) (a RSSSF só tem os da 1ª fase: 8 Rafael Patron Akakpo, Sabina, e Ajayi Olusey, DPMM)",
 "6 jogo(s) com só o intervalo de datas na RSSSF (\"[Jun 21,22]\"): sem data, com a nota \"data entre ...\" (D-228)",
@@ -446,7 +439,7 @@
 "obs": [
 "a Super League de setembro de 2025 a abril de 2026, em turno único com 12 clubes; o AKSE Bersatu, o DPMM II e o Panchor Murai não se inscreveram",
 "os 65 placares da matriz de resultados da Wikipédia batem com os da RSSSF (o MS ABDB 6-0 Wijaya de 18/04/2026 não está na matriz); o ogol tem 6 placares diferentes, todos errados pela matriz (0-0 em três jogos ainda sem o placar quando a página foi lida, MS PPDB 1-0 MS ABDB, Lun Bawang 6-0 Kota Ranger e Lun Bawang 3-6 Hawa, o placar de outro jogo); a tabela da Wikipédia dá 34-15 ao MS ABDB (a RSSSF 34-16, que fecha com os jogos); fica a RSSSF",
-"o artilheiro da lista da Wikipédia (Pedro Alves, Kasuka, 22) fica de fora: fonte única (D-75)"
+"autores dos gols de 66 jogo(s) (367 gols) e 181 cartões pelas súmulas do transfermarkt (BSL1 2025/26; o calendário dele casa com os 66 jogos da RSSSF, 0 com outro placar)"
 ],
 "conf": {
 "ogol": {
@@ -459,7 +452,13 @@
 "so_ogol": 0
 },
 "Wikipédia": 10,
-"matriz da Wikipédia": 65
+"matriz da Wikipédia": 65,
+"transfermarkt": {
+"jogos": 66,
+"iguais": 66,
+"diferentes": 0,
+"sem_par": 0
+}
 },
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 12 clubes, turno único"

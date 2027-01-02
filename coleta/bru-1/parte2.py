@@ -79,7 +79,7 @@ def edicao(of: dict, imp) -> dict:
     for j in jogos:
         j["fase"], j["grupo"] = FASE[j["fase_rsssf"]], GRUPO.get(j["grupo_rsssf"], "")
         if j["autores"]:
-            j["gols"], j["gols_texto"] = imp.autores(j)
+            j["gols"], j["gols_texto"] = imp.autores(j, tp)
     r["jogos"] = jogos
     if tp in imp.TABELA_RSSSF:
         r["obs"].append(imp.TABELA_RSSSF[tp])
