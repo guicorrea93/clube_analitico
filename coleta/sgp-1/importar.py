@@ -35,6 +35,9 @@
 - Classificação: a tabela final da RSSSF (ou a do GIFFA), com o campeão em cima.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
+- D-324 (02/01/2027, RC5-647): o artilheiro da soma só com a 2ª fonte, a tabela "Top scorers" da Wikipédia en
+  (explicacoes.ARTILHEIRO_LISTA, conferida no texto por artilheiro_lista) ou o mesmo jogador com outro número
+  (ARTILHEIRO_NOTA, D-253).
 
 Uso: python coleta/sgp-1/importar.py [temporada ...]   (ex.: 2003 2011)
 """
@@ -56,7 +59,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_sgp import CLUBES, PAISES, clube  # noqa: E402
-from explicacoes import (ARTILHEIRO_NOTA, AWD, AWD_SEM_GOLS, DATA_CORRIGE, JOGO_CORRIGE, NAO_REBAIXADO,  # noqa: E402
+from explicacoes import (ARTILHEIRO_LISTA, ARTILHEIRO_NOTA, AWD, AWD_SEM_GOLS, DATA_CORRIGE, JOGO_CORRIGE, NAO_REBAIXADO,  # noqa: E402
                          NOTA_JOGO, OBS_LINHA, PLACAR_CORRIGE, PUNICAO, REBAIXADOS, TABELA_CORRIGE, TABELA_RSSSF, VICE)
 from ler_rsssf import anos  # noqa: E402
 
@@ -546,6 +549,22 @@ def grafias_jogadores(res: list[dict]) -> dict[tuple, str]:
     return troca
 
 
+def artilheiro_lista(tp: str, jogador: str | None = None, gols: int | None = None) -> str:
+    """D-324: o texto da 2ª fonte do artilheiro da soma (explicacoes.ARTILHEIRO_LISTA), conferido na tabela "Top scorers"
+    do artigo da temporada na Wikipédia en: o nome e os gols no 1º lugar. Com jogador e gols, confere também com a soma
+    (o mesmo número; o nome da Wikipédia pode ser outro: "Rafael Ramazotti" = "Ramazotti"). "" sem a lista."""
+    if tp not in ARTILHEIRO_LISTA:
+        return ""
+    nome, n = ARTILHEIRO_LISTA[tp]
+    w = (DADOS / "wikipedia" / "temporadas" / f"{tp.replace('/', '-')}.txt").read_text(encoding="utf-8")
+    m = re.search(r"\n=+\s*(?:Top (?:goal)?scorers|Leading goalscorers|Goalscorers)\s*=+", w)
+    trecho = w[m.end():m.end() + 1500] if m else ""
+    depois = trecho.split(nome, 1)[1][:300] if nome in trecho else ""
+    if not re.search(rf"(?<!\d){n}(?!\d)", depois) or (gols is not None and gols != n):
+        raise SystemExit(f"{tp}: ARTILHEIRO_LISTA {nome} {n}: não confere com a Wikipédia en ou com a soma ({jogador} {gols})")
+    return f"igual à Wikipédia en (artigo da temporada, \"Top scorers\": \"{nome}\", {n}) (D-324)"
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -633,7 +652,9 @@ def main() -> None:
             nomes_fonte[p["clube"]]["rsssf"].add((p["nome_fonte"], ini))
         # artilheiro: só com uma fonte de autores na temporada (os nomes da RSSSF e do transfermarkt não se casam)
         fontes_aut = {g["fonte"] for j in jogos for g in j["gols"]}
-        if gols_ed and autores_ed >= 0.95 * gols_ed and len(fontes_aut) == 1:
+        # D-324 (02/01/2027, RC5-647): a soma só fica com uma 2ª fonte que não seja a página dos jogos (ARTILHEIRO_LISTA:
+        # a Wikipédia en com o mesmo jogador e os mesmos gols; ARTILHEIRO_NOTA: o mesmo jogador com outro número, D-253)
+        if gols_ed and autores_ed >= 0.95 * gols_ed and len(fontes_aut) == 1 and                 (artilheiro_lista(tp) or tp in ARTILHEIRO_NOTA):
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:
@@ -646,7 +667,8 @@ def main() -> None:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
                                      "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}" +
                                                ("" if fontes_aut == {"RSSSF"} else f"; {min(fontes_aut)}") + ")" +
-                                               (f"; {ARTILHEIRO_NOTA[tp]}" if tp in ARTILHEIRO_NOTA else "")})
+                                               (f"; {ARTILHEIRO_NOTA[tp]}" if tp in ARTILHEIRO_NOTA else "") +
+                                               (f"; {artilheiro_lista(tp, p_, topo)}" if tp in ARTILHEIRO_LISTA else "")})
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",

@@ -17,7 +17,8 @@
 - REBAIXADOS, NAO_REBAIXADO, OBS_LINHA: a marca de rebaixado que a tabela não dá (ou dá a mais), com a prova
   (2º parecer da revisão, 30/12/2026).
 - DATA_CORRIGE, NOTA_JOGO: datas da RSSSF trocadas pela do transfermarkt e do ogol; nota de um jogo.
-- ARTILHEIRO_NOTA: a nota do artilheiro quando outra fonte dá outro número (D-253).
+- ARTILHEIRO_NOTA: a nota do artilheiro quando outra fonte dá outro número (D-253); ARTILHEIRO_LISTA: a 2ª fonte do
+  artilheiro da soma, a Wikipédia en (D-324).
 """
 from __future__ import annotations
 
@@ -189,8 +190,24 @@ NOTA_JOGO: dict = {
 # nota do artilheiro quando o número de outra fonte não bate (D-253: fica a soma, que cobre 95% ou mais): temporada ->
 # nota (SGP1-007, 30/12/2026)
 ARTILHEIRO_NOTA: dict = {
-    "2002": "a Wikipédia en dá 36, \"all domestic competitions\"",
-    "2003": "a Wikipédia en dá 37 (\"Top scorers\"; parece contar outras competições)",
+    "2002": "a Wikipédia en dá 36, \"all domestic competitions\": o mesmo jogador, fica a soma, que cobre 95% (D-324, D-253)",
+    "2003": "a Wikipédia en dá 37 (\"Top scorers\"; o infobox: \"37 - all domestic competitions\") e a lista \"Leading "
+            "goalscorers\" da RSSSF também 37: o mesmo jogador, fica a soma, que cobre 95% (D-324, D-253); falta 1 dos 198 "
+            "jogos (Warriors x Tampines Rovers, sem o Home United)",
+}
+# D-324 (02/01/2027, RC5-647): a 2ª fonte do artilheiro da soma (a soma só fica com uma lista que não seja a página dos
+# jogos: a lista "Leading goalscorers" da RSSSF, quando os autores vêm da RSSSF, e a do transfermarkt, quando vêm do
+# transfermarkt, são a mesma fonte): a tabela "Top scorers" do artigo da temporada na Wikipédia en
+# (data/coleta/sgp-1/wikipedia/temporadas/<temporada>.txt), com o mesmo jogador e os mesmos gols: temporada -> (o nome
+# na Wikipédia, os gols). O importar confere o nome e os gols no texto da tabela. 2002 e 2003 ficam em ARTILHEIRO_NOTA
+# (o mesmo jogador, outro número: D-253). 2018: o infobox dá 18, a tabela 19.
+ARTILHEIRO_LISTA: dict = {
+    "2004": ("Egmar Goncalves", 30), "2005": ("Mirko Grabovac", 26), "2008": ("Aleksandar Duric", 28),
+    "2010": ("Frédéric Mendy", 21), "2011": ("Mislav Karoglan", 33), "2012": ("Frédéric Mendy", 20),
+    "2015": ("Rafael Ramazotti", 21), "2016": ("Rafael Ramazotti", 20), "2017": ("Tsubasa Sano", 26),
+    "2018": ("Shuhei Hoshino", 19), "2019": ("Andrey Varankow", 21), "2021": ("Tomoyuki Doi", 19),
+    "2022": ("Boris Kopitović", 35), "2023": ("Maxime Lestienne", 25), "2024/25": ("Tomoyuki Doi", 44),
+    "2025/26": ("Shingo Nakano", 20),
 }
 # os pontos tirados na tabela, com o motivo: (temporada, clube) -> motivo
 PUNICAO: dict = {
