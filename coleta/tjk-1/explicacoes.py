@@ -58,8 +58,8 @@ SEM_DATA_RODADA: dict = {}
 # gols, fonte), ou a lista deles no empate. D-75: só com duas fontes que se conferem no nome e nos gols (RSSSF, Wikipédia en,
 # Wikipédia ru; as duas Wikipédias contam como duas pela D-312, porque divergem em outras temporadas: 1997, 2001, 2015;
 # TJK1-004, revisão de 02/01/2027). Ficam sem: 1993, 1994, 2013, 2017 e 2018 (só a Wikipédia ru), 1998 (a RSSSF dá 23 e
-# a ru, 23 na lista e 25 no artigo), 2015 (a ru dá 22 na lista e 7 no artigo; a en não tem) e 2021 (a en e a lista da ru
-# dão 18; a soma das súmulas do transfermarkt, com 362 de 368 gols, dá 19).
+# a ru, 23 na lista e 25 no artigo) e 2015 (a ru dá 22 na lista e 7 no artigo; a en não tem). 2021 entra (RC5-672, D-324):
+# a en e a lista da ru dão 18, o número da federação (D-253); a soma das súmulas do transfermarkt, com 362 de 368 gols, dá 19.
 ARTILHEIRO: dict = {
     # 2020: a soma das súmulas do transfermarkt (263 de 278 gols) fica abaixo dos 95%, mas as três fontes dão o mesmo
     "2020": ("Ilkhomdzhon Barotov", "Istaravshan (2017)", 18,
@@ -87,6 +87,12 @@ ARTILHEIRO: dict = {
     "2012": ("Dilshod Vasiev", "Istiqlol", 24, "Wikipédia en (\"top_goalscorer = Dilshod Vasiev (24)\") e Wikipédia ru (\"лучший бомбардир\", \"Дилшод Васиев (Истиклол)\", 24), que se conferem (D-312)"),
     "2014": ("Dilshod Vasiev", "Istiqlol", 15, "Wikipédia en (\"top_goalscorer = Dilshod Vasiev (15)\") e Wikipédia ru (\"лучший бомбардир\", \"Дилшод Васиев («Истиклол»)\", 15), que se conferem (D-312)"),
     "2016": ("Manuchekhr Dzhalilov", "Istiqlol", 22, "Wikipédia en (\"top_goalscorer = Manuchekhr Dzhalilov (22)\") e Wikipédia ru (\"лучший бомбардир\", \"Манучехр Джалилов (Истиклол)\", 22, e a lista), que se conferem (D-312; TJK1-004)"),
+    # 2021 (RC5-672, D-324): as duas Wikipédias batem (D-312) e o número é o da lista oficial, a da federação (fft.tj,
+    # 05/12/2021, a referência da en), pela D-253; a soma das súmulas do transfermarkt (362 de 368 gols) dá 19
+    "2021": ("Manuchekhr Dzhalilov", "Istiqlol", 18,
+             "Wikipédia en (lista de artilheiros: \"Manuchekhr Dzhalilov, 18 (Istiklol)\", com a referência da federação, "
+             "fft.tj, 05/12/2021) e Wikipédia ru (lista \"Лучшие бомбардиры всех сезонов\": \"Манучехр Джалилов\", "
+             "«Истиклол», 18), que se conferem (D-312; D-253; D-324); a soma das súmulas do transfermarkt dá 19"),
     "2019": ("Sheriddin Boboev", "Istiqlol", 16, "Wikipédia en (\"top_goalscorer = Sheriddin Boboev (16)\") e a lista \"Лучшие бомбардиры всех сезонов\" da Wikipédia ru (\"Шериддин Бобоев\", «Истиклол», 16), que se conferem (D-312; a ru não tem o artigo da temporada)"),
 }
 # D-313 e regra comum (d) (revisão de 02/01/2027; TJK1-003): as grafias do mesmo jogador num nome só, nos gols e nos
@@ -329,7 +335,7 @@ ARTILHEIRO_CONFERE = {
     "2024": "os gols com autor são os das súmulas do transfermarkt; confere com a Wikipédia (\"top_goalscorer = "
             "Manuchekhr Dzhalilov (17)\")",
 }
-# (2021 fica sem artilheiro: a soma das súmulas do transfermarkt dá Manuchekhr Dzhalilov com 19 e a Wikipédia, 18; D-75)
+# (2021 vai pela lista, ARTILHEIRO: a soma das súmulas do transfermarkt dá 19 e as Wikipédias en e ru, 18; RC5-672, D-324)
 
 
 def rebaixamento(tp: str, c: str, caiu: bool) -> tuple[bool, list[str]]:

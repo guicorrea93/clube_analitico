@@ -351,6 +351,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols e cartões das súmulas do transfermarkt em 134 de 135 jogos (362 gols, 626 cartões); 1 jogo(s) sem súmula que feche com o placar.
 - ogol: 135 placares iguais, 0 diferentes.
+- Artilheiro: Manuchekhr Dzhalilov (Istiqlol), 18.
 
 ### 2022
 
