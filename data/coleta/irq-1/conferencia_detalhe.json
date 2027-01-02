@@ -64,16 +64,16 @@
 "tabela RSSSF x Wikipédia, Al-Hilla: 13 1-2-10 4-29 x 13 1-2-10 4-30"
 ],
 "obs": [
-"a RSSSF põe dois jogos do Salahaddin no mesmo dia (25/10/1977, rodada 4); sem outra fonte, fica assim"
+"a lista de jogos da RSSSF tem \"[Oct 289\"; lido como 28/10, entram o Amanat Baghdad 0-1 Al-Sinaa (o jogo que faltava) e a 5ª rodada de 31/10 (antes na 4ª, em 25/10, com dois jogos do Salahaddin no dia); três jogos com o mando trocado pela matriz da Wikipédia (Al-Zawraa 5-0 Al-Thawra, Al-Quwa Al-Jawiya 2-0 Amanat Baghdad, Al-Talaba 1-0 Al-Tijara), que fecham a tabela da RSSSF (RC5-648)"
 ],
 "conf": {
 "Wikipédia": [
-45,
+49,
 2
 ]
 },
 "fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 14 clubes (jogos incompletos)"
+"formato": "pontos corridos, 14 clubes"
 },
 {
 "temporada": "1978/79",
@@ -567,7 +567,8 @@
 "tabela RSSSF x Wikipédia, Al-Kadhimiya: 38 5-12-21 28-65 x 38 6-12-20 29-64"
 ],
 "obs": [
-"42 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
+"42 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"3 gol(s) com a grafia do jogador unificada no clube (D-313: Hawar Mulla Mohamad -> Hawar Mulla-Mohamad; Hawar Mulla-Mohammed -> Hawar Mulla Mohammed)"
 ],
 "conf": {
 "Wikipédia": [
@@ -590,7 +591,8 @@
 "obs": [
 "a RSSSF põe dois jogos do Al-Zawraa no mesmo dia (21/03/2003, rodadas 28 e 29); sem outra fonte, fica assim",
 "17 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
-"sem campeão: campeonato abandonado pela guerra de 2003 (RSSSF: \"abandoned\"); a classificação é a tabela no momento do abandono"
+"sem campeão: campeonato abandonado pela guerra de 2003 (RSSSF: \"abandoned\"); a classificação é a tabela no momento do abandono",
+"1 gol(s) com a grafia do jogador unificada no clube (D-313: Hawar Mulla-Mohammed -> Hawar Mulla Mohammed)"
 ],
 "conf": {
 "Wikipédia": [
@@ -607,7 +609,8 @@
 "obs": [
 "só a primeira fase (4 grupos) foi jogada: o campeonato foi abandonado em maio de 2004 (RSSSF: \"presumably none of the missing matches was played\")",
 "1 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par)",
-"classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos"
+"classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos",
+"1 gol(s) com a grafia do jogador unificada no clube (D-313: Faris Abdul Sattar -> Faris Abdul-Sattar)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -625,6 +628,7 @@
 "primeira fase, grupo 3: o Al-Ramadi aparece como mandante nos dois jogos contra Al-Karkh, Al-Naft e Al-Kahrabaa (jogos em campo neutro, em Bagdá: \"[at Zawraa]\", \"[at Sinaa]\"); o mando do 2º jogo, como nos outros pares com o mesmo clube em casa duas vezes, pela matriz de resultados da Wikipédia; Al-Kut x Al-Minaa (grupo 4, o Al-Kut em casa nos dois) fica como na RSSSF (a matriz não tem o par)",
 "8 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par)",
 "classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"5 gol(s) com a grafia do jogador unificada no clube (D-313: Abdul Salam Aboud -> Abdul-Salam Aboud; Ali jawad -> Ali Jawad; Hawar Mulla-Mohammed -> Hawar Mulla Mohammed)",
 "14 jogo(s) sem data: o cabeçalho da rodada na RSSSF dá vários dias (D-228; \"data entre ...\" na observação)"
 ],
 "conf": {},
@@ -636,7 +640,8 @@
 "difs": [],
 "obs": [
 "a disputa do 3º lugar (Erbil x Al-Quwa Al-Jawiya) foi cancelada (o Al-Quwa Al-Jawiya foi desclassificado)",
-"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"2 gol(s) com a grafia do jogador unificada no clube (D-313: Alaa Abdul-Zahra -> Alaa Abdul Zahra; Safwan Abdul-Ghani -> Safwan Abdul Ghani)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -647,7 +652,8 @@
 "difs": [],
 "obs": [
 "2 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par)",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"3 gol(s) com a grafia do jogador unificada no clube (D-313: Naïf Falah -> Naif Falah; Rafid Badir al-Deen -> Rafid Badir Aldeen)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -680,7 +686,8 @@
 "obs": [
 "a rodada de acesso de dezembro de 2009 (seis clubes por duas vagas) fica fora, como a repescagem; na primeira fase, clubes que saíram nas rodadas 12 e 13 voltaram depois (RSSSF)",
 "8 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par)",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata)",
+"1 gol(s) com a grafia do jogador unificada no clube (D-313: Mohammed Abid-Jadih -> Mohammed Abid Jadih)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",

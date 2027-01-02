@@ -56,7 +56,7 @@ mais de dois jogos por par); os placares da RSSSF contra os do ogol.
 
 **Edições sem jogos:** 0 ().
 
-**Resumo:** 14254 jogos, 6757 gols com autor (1746 do transfermarkt); sem cartões e sem estádio (nenhuma fonte
+**Resumo:** 14255 jogos, 6757 gols com autor (1746 do transfermarkt); sem cartões e sem estádio (nenhuma fonte
 acessível os tem; o transfermarkt só mostra o vermelho).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
@@ -64,7 +64,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 | 1974/75 | 10 | 90 | 242 | 0 | RSSSF | Al-Quwa Al-Jawiya | Al-Naqil |
 | 1975/76 | 13 | 156 | 337 | 0 | RSSSF | Al-Zawraa | Al-Quwa Al-Jawiya |
 | 1976/77 | 12 | 66 | 133 | 0 | RSSSF | Al-Zawraa | Al-Talaba |
-| 1977/78 | 14 | 90 | 191 | 0 | RSSSF | Al-Minaa | Al-Zawraa |
+| 1977/78 | 14 | 91 | 192 | 0 | RSSSF | Al-Minaa | Al-Zawraa |
 | 1978/79 | 13 | 78 | 172 | 0 | RSSSF | Al-Zawraa | Al-Shorta |
 | 1979/80 | 12 | 132 | 274 | 0 | RSSSF | Al-Shorta | Al-Zawraa |
 | 1980/81 | 12 | 66 | 144 | 0 | RSSSF | Al-Talaba | Al-Shorta |
@@ -145,10 +145,10 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 
 ### 1977/78
 
-- Formato: pontos corridos, 14 clubes (jogos incompletos).
+- Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
-- a RSSSF põe dois jogos do Salahaddin no mesmo dia (25/10/1977, rodada 4); sem outra fonte, fica assim.
-- Wikipédia: 45 placares iguais, 2 diferentes.
+- a lista de jogos da RSSSF tem "[Oct 289"; lido como 28/10, entram o Amanat Baghdad 0-1 Al-Sinaa (o jogo que faltava) e a 5ª rodada de 31/10 (antes na 4ª, em 25/10, com dois jogos do Salahaddin no dia); três jogos com o mando trocado pela matriz da Wikipédia (Al-Zawraa 5-0 Al-Thawra, Al-Quwa Al-Jawiya 2-0 Amanat Baghdad, Al-Talaba 1-0 Al-Tijara), que fecham a tabela da RSSSF (RC5-648).
+- Wikipédia: 49 placares iguais, 2 diferentes.
 - Diferenças: 1977-10-22 Al-Tijara 0-0 Al-Thawra (Wikipédia 1-0); 1978-02-09 Al-Tijara 2-1 Al-Hilla (Wikipédia 3-1); tabela RSSSF x Wikipédia, Al-Tijara: 13 3-4-6 11-17 x 13 4-3-6 13-17; tabela RSSSF x Wikipédia, Al-Thawra: 13 3-4-6 9-16 x 13 3-3-7 9-17; tabela RSSSF x Wikipédia, Al-Hilla: 13 1-2-10 4-29 x 13 1-2-10 4-30.
 - Artilheiro: Jalil Hanoon (Al-Minaa), 11.
 
@@ -376,6 +376,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - Formato: pontos corridos, 20 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - 42 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
+- 3 gol(s) com a grafia do jogador unificada no clube (D-313: Hawar Mulla Mohamad -> Hawar Mulla-Mohamad; Hawar Mulla-Mohammed -> Hawar Mulla Mohammed).
 - Wikipédia: 362 placares iguais, 2 diferentes.
 - Diferenças: 2001-09-22 Al-Minaa 0-1 Al-Shorta (Wikipédia 1-2); 2002-02-13 Al-Minaa 2-1 Al-Shorta (Wikipédia 1-2); tabela RSSSF x Wikipédia, Al-Shorta: 38 24-8-6 87-37 x 38 24-8-6 86-36; tabela RSSSF x Wikipédia, Duhok: 38 19-12-7 60-38 x 38 19-13-6 61-38; tabela RSSSF x Wikipédia, Al-Minaa: 38 14-10-14 42-44 x 38 13-10-15 39-45; tabela RSSSF x Wikipédia, Kirkuk: 38 7-11-20 27-61 x 38 7-11-20 27-60; tabela RSSSF x Wikipédia, Al-Ramadi: 38 8-4-26 27-73 x 38 8-4-26 26-73; tabela RSSSF x Wikipédia, Al-Diwaniya: 38 7-7-24 30-80 x 38 6-8-24 31-80; tabela RSSSF x Wikipédia, Al-Kadhimiya: 38 5-12-21 28-65 x 38 6-12-20 29-64.
 - Artilheiro: Hashim Ridha (Al-Shorta), 32.
@@ -387,6 +388,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - a RSSSF põe dois jogos do Al-Zawraa no mesmo dia (21/03/2003, rodadas 28 e 29); sem outra fonte, fica assim.
 - 17 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
 - sem campeão: campeonato abandonado pela guerra de 2003 (RSSSF: "abandoned"); a classificação é a tabela no momento do abandono.
+- 1 gol(s) com a grafia do jogador unificada no clube (D-313: Hawar Mulla-Mohammed -> Hawar Mulla Mohammed).
 - Wikipédia: 252 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Al-Zawraa: 29 18-9-2 63-17 x 27 17-8-2 59-16; tabela RSSSF x Wikipédia, Al-Najaf: 27 19-5-3 44-13 x 26 19-5-2 44-12; tabela RSSSF x Wikipédia, Al-Quwa Al-Jawiya: 28 18-4-6 50-30 x 27 17-4-6 49-30; tabela RSSSF x Wikipédia, Samarra: 27 7-7-13 26-41 x 26 7-7-12 26-38; tabela RSSSF x Wikipédia, Basra: 28 3-6-19 15-46 x 27 3-5-19 14-45.
 
@@ -397,6 +399,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - só a primeira fase (4 grupos) foi jogada: o campeonato foi abandonado em maio de 2004 (RSSSF: "presumably none of the missing matches was played").
 - 1 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par).
 - classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos.
+- 1 gol(s) com a grafia do jogador unificada no clube (D-313: Faris Abdul Sattar -> Faris Abdul-Sattar).
 
 ### 2004/05
 
@@ -407,6 +410,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - primeira fase, grupo 3: o Al-Ramadi aparece como mandante nos dois jogos contra Al-Karkh, Al-Naft e Al-Kahrabaa (jogos em campo neutro, em Bagdá: "[at Zawraa]", "[at Sinaa]"); o mando do 2º jogo, como nos outros pares com o mesmo clube em casa duas vezes, pela matriz de resultados da Wikipédia; Al-Kut x Al-Minaa (grupo 4, o Al-Kut em casa nos dois) fica como na RSSSF (a matriz não tem o par).
 - 8 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- 5 gol(s) com a grafia do jogador unificada no clube (D-313: Abdul Salam Aboud -> Abdul-Salam Aboud; Ali jawad -> Ali Jawad; Hawar Mulla-Mohammed -> Hawar Mulla Mohammed).
 - 14 jogo(s) sem data: o cabeçalho da rodada na RSSSF dá vários dias (D-228; "data entre ..." na observação).
 - Diferenças: tabela, Primeira fase Grupo 2 (Centro 1), Karbalaa: RSSSF {'jogos': 16, 'vitorias': 8, 'empates': 4, 'derrotas': 4, 'gols_pro': 24, 'gols_contra': 19}, jogos {'jogos': 16, 'vitorias': 8, 'empates': 4, 'derrotas': 4, 'gols_pro': 24, 'gols_contra': 18}; tabela, Primeira fase Grupo 2 (Centro 1), Al-Sinaa: RSSSF {'jogos': 16, 'vitorias': 7, 'empates': 3, 'derrotas': 6, 'gols_pro': 23, 'gols_contra': 19}, jogos {'jogos': 16, 'vitorias': 7, 'empates': 3, 'derrotas': 6, 'gols_pro': 23, 'gols_contra': 20}.
 - Artilheiro: Mustafa Karim (Al-Kahrabaa), 16.
@@ -417,6 +421,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - Jogos: RSSSF.
 - a disputa do 3º lugar (Erbil x Al-Quwa Al-Jawiya) foi cancelada (o Al-Quwa Al-Jawiya foi desclassificado).
 - classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- 2 gol(s) com a grafia do jogador unificada no clube (D-313: Alaa Abdul-Zahra -> Alaa Abdul Zahra; Safwan Abdul-Ghani -> Safwan Abdul Ghani).
 - Artilheiro: Sahib Abbas (Karbalaa), 17.
 
 ### 2006/07
@@ -425,6 +430,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - Jogos: RSSSF.
 - 2 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- 3 gol(s) com a grafia do jogador unificada no clube (D-313: Naïf Falah -> Naif Falah; Rafid Badir al-Deen -> Rafid Badir Aldeen).
 
 ### 2007/08
 
@@ -446,6 +452,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - a rodada de acesso de dezembro de 2009 (seis clubes por duas vagas) fica fora, como a repescagem; na primeira fase, clubes que saíram nas rodadas 12 e 13 voltaram depois (RSSSF).
 - 8 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- 1 gol(s) com a grafia do jogador unificada no clube (D-313: Mohammed Abid-Jadih -> Mohammed Abid Jadih).
 - Artilheiro: Amjad Radhi (Al-Quwa Al-Jawiya), 31.
 
 ### 2010/11

@@ -20,6 +20,11 @@
   meio da temporada ("-.", 1990/91) no fim.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
+- Recado 3 da revisão (02/01/2027): grafias do mesmo jogador juntas (juntar_grafias, D-313, RC5-644, o modelo do
+  jor-1); artilheiro pela D-324 (RC5-647: a soma dos autores da RSSSF mais a lista de artilheiros da mesma página é uma
+  fonte só; 2005/06, 2009/10 e 2010/11 pela Wikipédia en); datas de clube com dois jogos no dia (explicacoes.
+  DATA_MESMO_DIA, RC5-648); 1977/78: o "[Oct 289" lido como 28/10 (o jogo que faltava, 197778-0091, e a 5ª rodada) e três
+  jogos com o mando da matriz da Wikipédia, que fecham a tabela da RSSSF.
 
 Uso: python coleta/irq-1/importar.py [temporada ...]   (ex.: 1974/75 2020)
 """
@@ -29,6 +34,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -39,8 +45,8 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_irq import CLUBES, clube  # noqa: E402
-from explicacoes import (ARTILHEIRO_2F, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, JOGO_DA, LINHA_CORRIGE, PLACAR_MATRIZ,  # noqa: E402
-                         REPESCAGEM_PERDEU, SUSPENSO, TABELA_RSSSF)
+from explicacoes import (ARTILHEIRO_2F, AWD, AWD_SEM_GOLS, DATA_MESMO_DIA, JOGO_CORRIGE, JOGO_DA, LINHA_CORRIGE,  # noqa: E402
+                         PLACAR_MATRIZ, REPESCAGEM_PERDEU, SUSPENSO, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -575,6 +581,11 @@ def artilheiro_rsssf(tp: str) -> tuple[int, str, str] | None:
     return None
 
 
+# o nome do artilheiro no "top_goalscorer" da Wikipédia en quando a transliteração muda: (temporada, nome do pacote) ->
+# nome na Wikipédia (D-324, RC5-647)
+NOME_WIKI_ARTILHEIRO = {("2010/11", "Loay Salah"): "Luay Salah"}
+
+
 def artilheiro_wiki(tp: str) -> str:
     """O "top_goalscorer" do artigo da temporada na Wikipédia en (o texto, sem os links), ou ""."""
     arq = DADOS / "wikipedia" / "temporadas" / f"{tp.replace('/', '-')}.txt"
@@ -758,6 +769,65 @@ def nome_oficial(tp: str, titulos: dict[str, str]) -> str:
     return f"{nome} {tp}"
 
 
+def _chave_grafia(nome: str) -> str:
+    """A chave da grafia: sem acento, apóstrofo, hífen, espaço e ponto, em minúsculas (como no jor-1; "Đại Ninh" =
+    "Ðại Ninh", com a letra Ð islandesa)."""
+    s = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[\s'`´\-.]", "", s)
+
+
+def juntar_grafias(res: list[dict]) -> None:
+    """D-313 (02/01/2027; RC5-644, o modelo do jor-1/importar.py): tira os caracteres de controle do nome ("Hilton
+    \x93Mauro Moreira") e junta as grafias do mesmo jogador (a mesma _chave_grafia) no mesmo clube, na mesma temporada e
+    nas temporadas seguidas da lista em que ele marcou pelo clube (uma cadeia); a que fica é a mais usada no clube (no
+    empate, a mais usada na cadeia, depois a ordem alfabética). Temporadas não seguidas ficam separadas (D-313)."""
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                if g["jogador"] and re.search(r"[\x00-\x1f\x7f-\x9f]", g["jogador"]):
+                    g["jogador"] = re.sub(r"\s+", " ", re.sub(r"[\x00-\x1f\x7f-\x9f]", "", g["jogador"])).strip()
+                    r["obs"].append(f"o nome \"{g['jogador']}\" vinha com um caractere de controle da página (tirado)")
+    pos = {r["tp"]: i for i, r in enumerate(res)}
+    uso = defaultdict(lambda: defaultdict(Counter))   # (clube, chave) -> temporada -> grafia -> gols
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                if g["jogador"]:
+                    uso[(g["clube"], _chave_grafia(g["jogador"]))][r["tp"]][g["jogador"]] += 1
+    troca_: dict[tuple, str] = {}   # (temporada, clube, grafia) -> a grafia que fica
+    for (cl, _), por in uso.items():
+        if len({n for c in por.values() for n in c}) < 2:
+            continue
+        no_clube = sum(por.values(), Counter())
+        tps = sorted(por, key=pos.get)
+        cadeias = [[tps[0]]]
+        for t in tps[1:]:
+            if pos[t] == pos[cadeias[-1][-1]] + 1:
+                cadeias[-1].append(t)
+            else:
+                cadeias.append([t])
+        for cad in cadeias:
+            cnt = sum((por[t] for t in cad), Counter())
+            if len(cnt) < 2:
+                continue
+            fica = min(cnt, key=lambda n: (-no_clube[n], -cnt[n], n))
+            for t in cad:
+                for n in por[t]:
+                    if n != fica:
+                        troca_[(t, cl, n)] = fica
+    for r in res:
+        n = 0
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                novo = troca_.get((r["tp"], g["clube"], g["jogador"]))
+                if novo:
+                    g["jogador"] = novo
+                    n += 1
+        if n:
+            ex = sorted({f"{a} -> {b}" for (t, _, a), b in troca_.items() if t == r["tp"]})
+            r["obs"].append(f"{n} gol(s) com a grafia do jogador unificada no clube (D-313: {'; '.join(ex)})")
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -765,6 +835,7 @@ def main() -> None:
     titulos: dict[str, str] = {}
     res = [edicao(o) if o["temporada"] not in PARTE_2 else parte2.edicao(o, sys.modules[__name__])
            for o in lista() if not so or o["temporada"] in so]
+    juntar_grafias(res)   # D-313 (RC5-644)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -819,6 +890,11 @@ def main() -> None:
                 data = susp[0]
                 br = lambda d: f"{d[8:]}/{d[5:7]}/{d[:4]}"
                 obs.append(f"suspenso em {br(susp[0])} e completado em {br(susp[1])}")
+            # RC5-648 (D-245, D-246): o clube com dois jogos no dia pela data da página (a ordem e o id pela data de antes)
+            md = DATA_MESMO_DIA.get((tp, j["mandante"], j["visitante"], j["data"], j["fase"])) or                 DATA_MESMO_DIA.get((tp, j["mandante"], j["visitante"], j["data"]))
+            if md:
+                data = md[0]
+                obs.append(md[1])
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": data,
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
@@ -851,20 +927,26 @@ def main() -> None:
             rs = artilheiro_rsssf(tp)
             ok_rs = rs and len(lideres) == 1 and rs[0] == topo and rs[2] == lideres[0][1] and \
                 re.sub(r"\W", "", rs[1].lower()) == re.sub(r"\W", "", lideres[0][0].lower())
-            if autores_ed < 0.95 * gols_campo:
-                # menos de 95% com autor: vale quando o líder da soma é o 1º da lista de artilheiros da RSSSF, com os
-                # mesmos gols (2010/11: 743 de 785 gols com autor depois do 3-0 do Al-Diwaniya; 25/12/2026)
-                lideres = lideres if ok_rs else []
-                fonte_art += "; igual ao 1º da lista de artilheiros da RSSSF"
-            elif ok_rs:
-                fonte_art += "; igual ao 1º da lista de artilheiros da RSSSF"
+            # D-324 (02/01/2027; RC5-647): a soma vale com 95% dos gols com autor (fora os dos jogos dados) e a temporada
+            # com todos os jogos, mais uma lista com o mesmo jogador e o mesmo número que não seja a página dos jogos: a
+            # lista de artilheiros da RSSSF, quando os autores também vêm da RSSSF, é a mesma fonte (2005/06, 2009/10 e
+            # 2010/11 ficam pelo "top_goalscorer" da Wikipédia en, que cita o Goalzz); sem a 2ª fonte, o artilheiro sai
+            so_rsssf = all(g["fonte"] == "RSSSF" for j in jogos for g in j["gols"])
+            completa = bool(r["esperados_total"]) and len(jogos) >= r["esperados_total"]
+            wk = artilheiro_wiki(tp)
+            ok_w = bool(wk) and f"({topo} goals" in wk and \
+                all(NOME_WIKI_ARTILHEIRO.get((tp, p_), p_) in wk for p_, _ in lideres)
+            if autores_ed < 0.95 * gols_campo or not completa:
+                lideres = []
+            elif ok_rs and not so_rsssf:
+                fonte_art += "; igual ao 1º da lista de artilheiros da RSSSF (D-324)"
+            elif ok_w:
+                fonte_art += "; igual ao artilheiro do artigo da temporada na Wikipédia en" + \
+                    (f" (\"{NOME_WIKI_ARTILHEIRO[(tp, lideres[0][0])]}\")" if (tp, lideres[0][0]) in NOME_WIKI_ARTILHEIRO
+                     else "") + " (D-324)" + \
+                    ("; a lista de artilheiros da RSSSF dá o mesmo, mas é a página dos jogos (uma fonte só)" if ok_rs else "")
             else:
-                # D-75 (revisão de 30/12/2026): a soma num jogo só não basta; vale com o "top_goalscorer" do artigo da
-                # temporada na Wikipédia en, com os mesmos jogadores e os mesmos gols
-                wk = artilheiro_wiki(tp)
-                ok_w = bool(wk) and f"({topo} goals" in wk and all(p_ in wk for p_, _ in lideres)
-                lideres = lideres if ok_w else []
-                fonte_art += "; igual ao artilheiro do artigo da temporada na Wikipédia en (D-75)"
+                lideres = []
             for p_, cl in lideres:
                 ar_l.append({"temporada": tp, "jogador": p_, "clube": cl, "gols": topo, "fonte": fonte_art})
         if tp in ARTILHEIRO_2F and not any(a["temporada"] == tp for a in ar_l):

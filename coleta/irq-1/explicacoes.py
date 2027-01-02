@@ -54,6 +54,23 @@ CONSERTA_TEXTO: dict = {
                      "13/02/2011: o Mosul recebe o Duhok duas vezes (1-2 em fevereiro e em junho) e o Duhok não o recebe; os "
                      "autores de fevereiro vêm com os do Duhok primeiro (\"Ahmed Manajid 45 pen, Nadim Karim 88; Rakan "
                      "Abdul-Qadir 42\"): o jogo é Duhok 2-1 Mosul"),
+    # RC5-648 (02/01/2027): "[Oct 289" (o ")" sem o shift) derrubava a leitura até "[Nov 3]": o Amanat Baghdad 0-1
+    # Al-Sinaa de 28/10 sumia (o jogo que faltava: 90 dos 91) e os 4 primeiros da 5ª rodada ("Round 5 [Oct 31]") ficavam
+    # na 4ª, em 25/10 (o Salahaddin com dois jogos no dia: Jaish 3-1 Salahaddin e Salahaddin 0-0 Hilla)
+    ("1977/78", 1): ("[Oct 289", "[Oct 28]",
+                     "erro de digitação (\"[Oct 289\"): o dia é 28/10; com ele entram o Amanat Baghdad 0-1 Al-Sinaa e a 5ª "
+                     "rodada de 31/10 (RC5-648)"),
+    # com os 91 jogos, a tabela calculada foi conferida contra a da RSSSF pela primeira vez: três jogos da lista vêm com o
+    # mando trocado (o vencedor em casa na matriz de resultados da Wikipédia en); com a troca, as linhas dos seis clubes
+    # fecham com a tabela da RSSSF (Al-Zawraa 9-1-3 31-9, Al-Thawra 3-4-6 9-16, Amana 7-3-3 14-6, Tayaran 5-4-4 19-11,
+    # Jami'a 4-6-3 8-10, Iktisad 3-4-6 11-17); antes, 4-5 jogos de erro em cada um (RC5-648, 02/01/2027)
+    ("1977/78", 2): ("Thawra     5-0 Zawraa", "Zawraa     5-0 Thawra",
+                     "rodada 3: a matriz da Wikipédia dá Al-Zawraa 5-0 Al-Thawra, e com ele a tabela da RSSSF fecha nos dois"),
+    ("1977/78", 3): ("Amana      2-0 Tayaran", "Tayaran    2-0 Amana",
+                     "rodada 1: a matriz da Wikipédia dá Al-Quwa Al-Jawiya 2-0 Amanat Baghdad, e com ele a tabela da RSSSF "
+                     "fecha nos dois"),
+    ("1977/78", 4): ("Iktisad    1-0 Jami'a", "Jami'a     1-0 Iktisad",
+                     "rodada 3: a matriz da Wikipédia dá Al-Talaba 1-0 Al-Tijara, e com ele a tabela da RSSSF fecha nos dois"),
     ("2010/11", 7): ("Al-Hindiya        4-2 Al-Quwa Al-Jawiya", "Al-Hindiya        2-4 Al-Quwa Al-Jawiya",
                      "placar invertido: os autores são 2 do Hindiya e 4 do Quwa Jawiya (\"Raad Mohammed 32, Haidar Malik 93; "
                      "Razzaq Farhan 34, Ali Abdul-Jabar 68, Amjad Radhi 88, 91\"), e 2-4 fecha a tabela da RSSSF dos dois"),
@@ -67,6 +84,8 @@ OBS_RSSSF: dict = {
 # jogos da RSSSF que entraram depois da coleta (o leitor não os via): vão para o fim da temporada, para os ids dos outros
 # não mudarem; chave (temporada, mandante, visitante, data)
 NO_FIM: set = {("2003/04", "Al-Minaa", "Al-Samawa", "2004-01-09"),
+               # RC5-648 (02/01/2027): o jogo que a "[Oct 289" engolia (CONSERTA_TEXTO 1977/78)
+               ("1977/78", "Amanat Baghdad", "Al-Sinaa", "1977-10-28"),
                # revisão de 30/12/2026 (IRQ1-006): com o "11-0" lido certo, a célula da linha do Al-Ramadi na coluna do
                # Al-Diwaniya ("0-1", antes engolida pela célula de 4 caracteres) entra: o jogo que faltava (551 -> 552)
                ("1994/95", "Al-Ramadi", "Al-Diwaniya", None)}
@@ -78,6 +97,33 @@ SUSPENSO: dict = {
     ("2010/11", "Al-Ramadi", "Al-Sinaa", "2011-04-11"): ("2011-04-11", "2011-05-20"),
     # RSSSF: "[Apr 27] Hudod abd Shurta [abandoned at 0-1 at half-time]" e "[Apr 30] Hudod 0-1 Shurta [second half]"
     ("2017/18", "Al-Hudood", "Al-Shorta", "2018-04-30"): ("2018-04-27", "2018-04-30"),
+}
+# RC5-648 (02/01/2027; D-245, D-246): clube com dois jogos no mesmo dia pela data da página. Sem outra fonte com o dia
+# (a Wikipédia en só tem a matriz, sem datas; o ogol começa em 2018/19; busca por goalzz/kooora sem a página do jogo),
+# fica sem data, com a nota; a ordem e o id seguem a data de antes. Chave (temporada, mandante, visitante, data da
+# página[, fase]) -> (data que fica ou None, nota)
+_MESMO_DIA = "a página dá a mesma data de outro jogo do clube"
+DATA_MESMO_DIA: dict = {
+    # rodada 28: "[Mar ? (after Mar 21)] Basra 1-1 Al-Zawraa" (o dia não é dado; o leitor pegava o 21/03) e, na rodada 29,
+    # "[Mar 21] Al-Zawraa 3-0 Samarra"
+    ("2002/03", "Basra", "Al-Zawraa", "2003-03-21"): (
+        None, f"{_MESMO_DIA} (21/03/2003: Al-Zawraa 3-0 Samarra); a página dá \"[Mar ? (after Mar 21)]\": data incerta, "
+              "depois de 21/03/2003 (D-246)"),
+    # grupo 2 (Centro 1): as rodadas 12 e 16 com "[Mar 3]" para os jogos do Al-Jaish e do Babil; não se sabe qual está
+    # errado (as rodadas 13 a 15 também saem da ordem): os quatro ficam sem data
+    ("2004/05", "Al-Jaish", "Al-Shuala", "2005-03-03"): (
+        None, f"{_MESMO_DIA} (03/03/2005, rodadas 12 e 16: Al-Jaish 2-1 Al-Najaf); sem outra fonte com o dia"),
+    ("2004/05", "Al-Jaish", "Al-Najaf", "2005-03-03"): (
+        None, f"{_MESMO_DIA} (03/03/2005, rodadas 12 e 16: Al-Jaish 5-2 Al-Shuala); sem outra fonte com o dia"),
+    ("2004/05", "Babil", "Al-Sinaa", "2005-03-03"): (
+        None, f"{_MESMO_DIA} (03/03/2005, rodadas 12 e 16: Babil 1-0 Al-Kadhimiya); sem outra fonte com o dia"),
+    ("2004/05", "Babil", "Al-Kadhimiya", "2005-03-03"): (
+        None, f"{_MESMO_DIA} (03/03/2005, rodadas 12 e 16: Babil 1-4 Al-Sinaa); sem outra fonte com o dia"),
+    # o desempate do 1º lugar da repescagem das semifinais no mesmo dia: a prorrogação do jogo da 3ª rodada valeu como
+    # desempate ("First Place Playoff [Aug 18] Quwa Jawiya 1-1 Najaf [extra time match round 3; 8-7 pen]"): a data fica
+    ("2007/08", "Al-Quwa Al-Jawiya", "Al-Najaf", "2008-08-18", "Desempate da repescagem"): (
+        "2008-08-18", "no mesmo dia do jogo da 3ª rodada da repescagem (Al-Quwa Al-Jawiya 2-1 Al-Najaf): a RSSSF dá o "
+                      "desempate como a prorrogação desse jogo (\"extra time match round 3; 8-7 pen\")"),
 }
 # jogos que faltam na RSSSF, de outra fonte (parte 2): temporada -> [{fase, grupo, mandante, visitante, gm, gv, motivo}]
 JOGO_A_MAIS: dict = {
@@ -204,7 +250,10 @@ ARTILHEIRO_2F: dict = {
     "2004/05": [("Mustafa Karim", "Mustafa Karim", "Kahraba", 16)],
 }
 TABELA_RSSSF = {
-    "1977/78": "a RSSSF põe dois jogos do Salahaddin no mesmo dia (25/10/1977, rodada 4); sem outra fonte, fica assim",
+    "1977/78": "a lista de jogos da RSSSF tem \"[Oct 289\"; lido como 28/10, entram o Amanat Baghdad 0-1 Al-Sinaa (o jogo "
+               "que faltava) e a 5ª rodada de 31/10 (antes na 4ª, em 25/10, com dois jogos do Salahaddin no dia); três jogos "
+               "com o mando trocado pela matriz da Wikipédia (Al-Zawraa 5-0 Al-Thawra, Al-Quwa Al-Jawiya 2-0 Amanat "
+               "Baghdad, Al-Talaba 1-0 Al-Tijara), que fecham a tabela da RSSSF (RC5-648)",
     "1991/92": "a RSSSF avisa que na lista de jogos o mando nem sempre segue a ordem dos times; os jogos da lista ficam a 22 "
                "pontos de erro da tabela da RSSSF (8 clubes) e a matriz de resultados da Wikipédia, a 96: ficam os da lista",
     "1993/94": "a tabela da RSSSF junta o Babil e a seleção sub-19 numa linha só (\"Babil/Iraq U-19\"); os jogos separam os dois",

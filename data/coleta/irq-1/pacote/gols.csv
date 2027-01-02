@@ -421,8 +421,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0055,Al-Jaish,Essam Ajeel,50,,normal,RSSSF
 200102-0056,Al-Quwa Al-Jawiya,Amin Abbas,15,,normal,RSSSF
 200102-0056,Al-Quwa Al-Jawiya,Amin Abbas,60,,normal,RSSSF
-200102-0056,Al-Quwa Al-Jawiya,Hawar Mulla Mohamad,40,,normal,RSSSF
-200102-0056,Al-Quwa Al-Jawiya,Hawar Mulla Mohamad,70,,normal,RSSSF
+200102-0056,Al-Quwa Al-Jawiya,Hawar Mulla-Mohamad,40,,normal,RSSSF
+200102-0056,Al-Quwa Al-Jawiya,Hawar Mulla-Mohamad,70,,normal,RSSSF
 200102-0056,Al-Quwa Al-Jawiya,Ahmad Khudhair,44,,normal,RSSSF
 200102-0056,Al-Quwa Al-Jawiya,Samih Sabih,75,,normal,RSSSF
 200102-0056,Al-Diwaniya,Hafidh Khadim,85,,normal,RSSSF
@@ -886,7 +886,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0280,Al-Shorta,Ammar Ahmad,69,,normal,RSSSF
 200102-0281,Al-Sinaa,Qasim Farhan,17,,normal,RSSSF
 200102-0281,Al-Sinaa,Qasim Farhan,88,,normal,RSSSF
-200102-0282,Al-Quwa Al-Jawiya,Hawar Mulla-Mohammed,88,,normal,RSSSF
+200102-0282,Al-Quwa Al-Jawiya,Hawar Mulla Mohammed,88,,normal,RSSSF
 200102-0284,Al-Zawraa,Hussam Fawzi,19,,normal,RSSSF
 200102-0286,Al-Difaa Al-Jawi,Radad Suhail,65,,normal,RSSSF
 200102-0286,Al-Kadhimiya,Arkan Mahmoud,89,,normal,RSSSF
@@ -1275,7 +1275,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0072,Duhok,Haitham Khadim,77,,normal,RSSSF
 200203-0072,Duhok,Mohammed Yousef,90,1,normal,RSSSF
 200203-0073,Al-Quwa Al-Jawiya,Luwai Salah,7,,normal,RSSSF
-200203-0073,Al-Quwa Al-Jawiya,Hawar Mulla-Mohammed,55,,normal,RSSSF
+200203-0073,Al-Quwa Al-Jawiya,Hawar Mulla Mohammed,55,,normal,RSSSF
 200203-0073,Al-Mosul,Fuar Yahya Hamodt,27,,normal,RSSSF
 200203-0074,Zakho,Salim Kanjar,78,,normal,RSSSF
 200203-0075,Al-Talaba,Younis Mahmoud,7,,normal,RSSSF
@@ -1767,7 +1767,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0045,Salahaddin,Ahmad J. Amin,6,,normal,RSSSF
 200304-0045,Al-Shorta,Hashim Rida,42,,normal,RSSSF
 200304-0045,Al-Shorta,Udai Munthir,85,,contra,RSSSF
-200304-0046,Al-Shorta,Faris Abdul Sattar,24,,normal,RSSSF
+200304-0046,Al-Shorta,Faris Abdul-Sattar,24,,normal,RSSSF
 200304-0046,Al-Shorta,Ammar Ahmad,55,,normal,RSSSF
 200304-0048,Al-Difaa Al-Jawi,Akil Mutib,33,,normal,RSSSF
 200304-0048,Al-Difaa Al-Jawi,Abbas Ali,60,,normal,RSSSF
@@ -2001,7 +2001,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0131,Al-Najaf,Zaman Jawad,86,,normal,RSSSF
 200405-0134,Karbalaa,Hussain Farhod,46,,normal,RSSSF
 200405-0136,Al-Zawraa,Ahmad A. Jabbar,89,,normal,RSSSF
-200405-0136,Al-Zawraa,Ali jawad,90,2,normal,RSSSF
+200405-0136,Al-Zawraa,Ali Jawad,90,2,normal,RSSSF
 200405-0137,Al-Sinaa,Hussain Hamudi,28,,normal,RSSSF
 200405-0137,Al-Sinaa,Muaid Judi,68,,normal,RSSSF
 200405-0137,Al-Sinaa,Iyad Shalan,75,,normal,RSSSF
@@ -2115,8 +2115,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0213,Balad,Ibrahim Ahmad,85,,normal,RSSSF
 200405-0214,Samarra,Ashraf Kamil,9,,normal,RSSSF
 200405-0214,Al-Ramadi,Akil Karim,90,4,normal,RSSSF
-200405-0215,Al-Kahrabaa,Abdul Salam Aboud,4,,normal,RSSSF
-200405-0215,Al-Kahrabaa,Abdul Salam Aboud,60,,normal,RSSSF
+200405-0215,Al-Kahrabaa,Abdul-Salam Aboud,4,,normal,RSSSF
+200405-0215,Al-Kahrabaa,Abdul-Salam Aboud,60,,normal,RSSSF
 200405-0215,Al-Kahrabaa,Ahmad Hasan,75,,normal,RSSSF
 200405-0215,Diyala,Raad Hamoudi,25,,normal,RSSSF
 200405-0215,Diyala,Ali Muhammad,71,,normal,RSSSF
@@ -2217,8 +2217,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0288,Al-Zawraa,Hisham Muhammad,53,,normal,RSSSF
 200405-0290,Al-Najaf,Karrar Jasim,56,,normal,RSSSF
 200405-0291,Erbil,Ali Wahaib,75,,penalti,RSSSF
-200405-0292,Al-Quwa Al-Jawiya,Hawar Mulla-Mohammed,4,,normal,RSSSF
-200405-0292,Al-Quwa Al-Jawiya,Hawar Mulla-Mohammed,42,,penalti,RSSSF
+200405-0292,Al-Quwa Al-Jawiya,Hawar Mulla Mohammed,4,,normal,RSSSF
+200405-0292,Al-Quwa Al-Jawiya,Hawar Mulla Mohammed,42,,penalti,RSSSF
 200405-0292,Al-Quwa Al-Jawiya,Ghanim Khudhair,51,,normal,RSSSF
 200405-0292,Al-Kut,Aqil Ibrahim,85,,normal,RSSSF
 200405-0294,Al-Quwa Al-Jawiya,Hussain Saddam,8,,normal,RSSSF
@@ -2341,7 +2341,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0045,Al-Zawraa,Ahmed Abdul-Jabar,62,,normal,RSSSF
 200506-0045,Al-Zawraa,Omar Kadhim,80,,normal,RSSSF
 200506-0046,Al-Najaf,Saeed Muhsin,84,,normal,RSSSF
-200506-0046,Al-Zawraa,Alaa Abdul-Zahra,65,,normal,RSSSF
+200506-0046,Al-Zawraa,Alaa Abdul Zahra,65,,normal,RSSSF
 200506-0047,Al-Kadhimiya,Essam Ajeel,25,,normal,RSSSF
 200506-0047,Al-Kadhimiya,Ali Wajdi,27,,normal,RSSSF
 200506-0047,Al-Kahrabaa,Ahmed Hassan,32,,penalti,RSSSF
@@ -2441,7 +2441,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0093,Al-Jaish,Malik Zuwaid,26,,normal,RSSSF
 200506-0093,Al-Jaish,Ali Nasif,40,,normal,RSSSF
 200506-0094,Diyala,Loay Shaker,90,4,normal,RSSSF
-200506-0096,Al-Quwa Al-Jawiya,Safwan Abdul-Ghani,45,,normal,RSSSF
+200506-0096,Al-Quwa Al-Jawiya,Safwan Abdul Ghani,45,,normal,RSSSF
 200506-0096,Al-Quwa Al-Jawiya,Loay Salah,48,,normal,RSSSF
 200506-0096,Al-Quwa Al-Jawiya,Farid Majid,54,,normal,RSSSF
 200506-0096,Al-Quwa Al-Jawiya,Ahmed Khudhair,88,,normal,RSSSF
@@ -2692,7 +2692,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0022,Al-Shatra,Ali Rahim,54,,normal,RSSSF
 200607-0022,Al-Shatra,Khalid Hussain,64,,normal,RSSSF
 200607-0022,Al-Shatra,Jassim Muhammad,78,,normal,RSSSF
-200607-0023,Al-Minaa,Naïf Falah,46,,normal,RSSSF
+200607-0023,Al-Minaa,Naif Falah,46,,normal,RSSSF
 200607-0023,Karbalaa,Sahib Abbas,37,,normal,RSSSF
 200607-0024,Al-Shatra,Khalid Harbi,30,,normal,RSSSF
 200607-0024,Al-Minaa,Hussam Ibrahim,70,,normal,RSSSF
@@ -2700,7 +2700,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0025,Al-Furat,Alaa Ubaid,79,,normal,RSSSF
 200607-0025,Naft Al-Basra,Muhammad Hashim,89,,normal,RSSSF
 200607-0027,Al-Minaa,Hussam Ibrahim,61,,normal,RSSSF
-200607-0027,Al-Minaa,Naïf Falah,73,,normal,RSSSF
+200607-0027,Al-Minaa,Naif Falah,73,,normal,RSSSF
 200607-0028,Al-Furat,Muhammad Mizhir,74,,normal,RSSSF
 200607-0028,Al-Furat,Hamid Hadi,77,,normal,RSSSF
 200607-0028,Al-Shatra,Khalid Harbi,54,,normal,RSSSF
@@ -2761,7 +2761,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0060,Al-Mosul,Mahmoud Nadim,56,,normal,RSSSF
 200607-0061,Sirwan,Yassir Iydan,48,,normal,RSSSF
 200607-0061,Erbil,Ahmad Salah,13,,normal,RSSSF
-200607-0062,Erbil,Rafid Badir al-Deen,48,,normal,RSSSF
+200607-0062,Erbil,Rafid Badir Aldeen,48,,normal,RSSSF
 200607-0063,Duhok,Khalid Mushir,44,,penalti,RSSSF
 200607-0064,Kirkuk,Darwan Kadir,30,,normal,RSSSF
 200607-0064,Sirwan,Muhammed Mustafa,35,,normal,RSSSF
@@ -3747,7 +3747,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0375,Naft Maysan,Ali Abid Dhiab,8,,normal,RSSSF
 200910-0375,Naft Maysan,Rasoul Jassib,84,,normal,RSSSF
 200910-0376,Al-Talaba,Thamir Fuad,23,,normal,RSSSF
-200910-0376,Al-Talaba,Mohammed Abid-Jadih,53,,normal,RSSSF
+200910-0376,Al-Talaba,Mohammed Abid Jadih,53,,normal,RSSSF
 200910-0376,Al-Sinaa,Ahmed Hussein,85,,normal,RSSSF
 200910-0378,Karbalaa,Ali Majid,85,,normal,RSSSF
 200910-0379,Al-Naft,Ali Aoda,6,,normal,RSSSF
