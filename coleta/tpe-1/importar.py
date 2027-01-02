@@ -37,7 +37,7 @@ import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_tpe import CLUBES, clube  # noqa: E402
 from explicacoes import (ARTILHEIRO_CONFERE, CIDADE_EPOCA, CONSERTA_TEXTO, DATA_CORRIGE, OGOL_CORRIGE,  # noqa: E402
-                         TABELA_RSSSF, rebaixamento)
+                         GRAFIA_AUTOR, ROMANIZA, TABELA_RSSSF, rebaixamento)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -454,11 +454,12 @@ def edicao(of: dict) -> dict:
         r["clf"] = _so_lista(tp, of, r)
         r["nomes_fonte"] = [(x["clube"], x["nome"]) for x in ps]
         for k, x in enumerate([x for x in ps if not x["pos"]], 5):
+            caiu, nota_reb = rebaixamento(tp, x["clube"], bool(x["rebaixado"]))   # (a nota de prova: TPE1-002)
             r["clf"].append({"posicao": k, "clube": x["clube"], "jogos": None, "vitorias": None, "empates": None,
                              "derrotas": None, "gols_pro": None, "gols_contra": None, "pontos": None, "ajuste_pontos": "",
-                             "situacao": "rebaixado" if x["rebaixado"] else "",
+                             "situacao": "rebaixado" if caiu else "",
                              "fonte": f"RSSSF ({F.ler_rsssf.ARQUIVO[tp][:-5]}: \"Other participants\")",
-                             "observacao": "outro participante, sem a ordem (a RSSSF só tem a lista)"})
+                             "observacao": "; ".join(["outro participante, sem a ordem (a RSSSF só tem a lista)"] + nota_reb)})
         r["n"] = len(r["clf"])
         r["fonte_tabela"] = "RSSSF (participantes)"
         r["formato"] = f"pontos corridos, {r['n']} clubes (só os quatro primeiros e a lista dos outros, sem números)"
@@ -491,12 +492,14 @@ def edicao(of: dict) -> dict:
         resto = [x for x in tab if x["clube"] not in {c["clube"] for c in r["clf"]}]
         desc = [x for x in resto if x["pos"] == 1]
         for k, x in enumerate([x for x in resto if x not in desc] + desc, 5):
+            caiu, nota_reb = rebaixamento(tp, x["clube"], bool(re.search(r"(?i)relegat", x["obs_bruta"])))   # (TPE1-002)
             r["clf"].append({"posicao": k, "clube": x["clube"], "jogos": None, "vitorias": None, "empates": None,
                              "derrotas": None, "gols_pro": None, "gols_contra": None, "pontos": None, "ajuste_pontos": "",
-                             "situacao": "rebaixado" if re.search(r"(?i)relegat", x["obs_bruta"]) else "",
+                             "situacao": "rebaixado" if caiu else "",
                              "fonte": "RSSSF (a ordem da tabela, sem o Ta Tung; números em tabelas_publicadas)",
-                             "observacao": "desclassificado (1º na tabela da RSSSF: \"it would seem Ta Tung were later "
-                                           "disqualified\")" if x in desc else "a ordem da tabela da RSSSF"})
+                             "observacao": "; ".join([("desclassificado (1º na tabela da RSSSF: \"it would seem Ta Tung "
+                                                       "were later disqualified\")") if x in desc else
+                                                      "a ordem da tabela da RSSSF"] + nota_reb)})
         r["formato"] = f"pontos corridos, {r['n']} clubes (só a tabela, que fica em tabelas_publicadas; o 1º foi desclassificado)"
         r["fases"] = [("Liga", "liga", "pontos_corridos", "")]
         return r
@@ -570,6 +573,19 @@ def nome_oficial(tp: str) -> str:
     return f"Taiwan Football Premier League {tp}"
 
 
+def romanizado(nome: str) -> tuple[str, str]:
+    """O nome em letras latinas e os caracteres chineses que ele tinha na fonte ("" se não tinha): "陳啟峰" -> ("Chen
+    Chi-feng", "陳啟峰") por explicacoes.ROMANIZA; "Huang Tzu-jung (黃子榮)" -> ("Huang Tzu-jung", "黃子榮")."""
+    m = re.fullmatch(r"(.*?\S)\s*\(([一-鿿]+)\)", nome)
+    if m:
+        return m.group(1), m.group(2)
+    if re.search(r"[一-鿿]", nome):
+        if nome not in ROMANIZA:
+            raise SystemExit(f"nome em caracteres chineses sem romanização: {nome!r} (explicacoes.ROMANIZA)")
+        return ROMANIZA[nome], nome
+    return nome, ""
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -608,6 +624,16 @@ def main() -> None:
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
+            chars = []   # os nomes em caracteres chineses da fonte, romanizados (TPE1-003)
+            for x in list(j["gols"]) + list(j.get("cartoes") or []):
+                nome, hz = romanizado(x["jogador"])
+                if hz:
+                    chars.append(f"{nome} = {hz}")
+                    x["jogador"] = nome
+                x["jogador"] = GRAFIA_AUTOR.get((tp, x["clube"], x["jogador"]), x["jogador"])   # D-313
+            if chars:
+                obs.append("nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: "
+                           + ", ".join(dict.fromkeys(chars)))
             if j["prorrogacao"]:
                 obs.append("com prorrogação")
             if j["pm"] is not None:

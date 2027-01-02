@@ -1,15 +1,15 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-2005-0001,2005,Liga,,1,2005-03-19,,Taipower,Ilan Youth,2,0,,,,Kaohsiung Municipal Chung Cheng Industrial Vocational High School,,,RSSSF,taiwan05,,
-2005-0002,2005,Liga,,1,2005-03-19,,Tatung,San Chung,3,1,,,,Kaohsiung Municipal Chung Cheng Industrial Vocational High School,,,RSSSF,taiwan05,,
-2005-0003,2005,Liga,,1,2005-03-19,,Ming Chuan University,Tainan City,1,1,,,,Kaohsiung Municipal Chung Cheng Industrial Vocational High School,,,RSSSF,taiwan05,,
-2005-0004,2005,Liga,,1,2005-03-19,,National Taiwan University of Sport,National Sports Training Center,4,1,,,,Kaohsiung Municipal Chung Cheng Industrial Vocational High School,,,RSSSF,taiwan05,,"RSSSF: ""inferred; reported 1-4"""
-2005-0005,2005,Liga,,2,2005-03-26,,Ilan Youth,Tainan City,0,1,,,,Taichung Football Field,,,RSSSF,taiwan05,,
+2005-0001,2005,Liga,,1,2005-03-19,,Taipower,Ilan Youth,2,0,,,,Kaohsiung Municipal Chung Cheng Industrial Vocational High School,,,RSSSF,taiwan05,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Chen Chi-feng = 陳啟峰, Hsu Ming-feng = 徐明楓"
+2005-0002,2005,Liga,,1,2005-03-19,,Tatung,San Chung,3,1,,,,Kaohsiung Municipal Chung Cheng Industrial Vocational High School,,,RSSSF,taiwan05,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Wang Chien-hsiang = 王建祥"
+2005-0003,2005,Liga,,1,2005-03-19,,Ming Chuan University,Tainan City,1,1,,,,Kaohsiung Municipal Chung Cheng Industrial Vocational High School,,,RSSSF,taiwan05,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Ko Hung-chi = 柯宏奇, Li Chin-tsung = 李金聰"
+2005-0004,2005,Liga,,1,2005-03-19,,National Taiwan University of Sport,National Sports Training Center,4,1,,,,Kaohsiung Municipal Chung Cheng Industrial Vocational High School,,,RSSSF,taiwan05,,"RSSSF: ""inferred; reported 1-4""; nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Juan Chun-shan = 阮俊杉"
+2005-0005,2005,Liga,,2,2005-03-26,,Ilan Youth,Tainan City,0,1,,,,Taichung Football Field,,,RSSSF,taiwan05,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Wang Cheng-ming = 王政銘"
 2005-0006,2005,Liga,,2,2005-03-26,,Tatung,National Sports Training Center,2,0,,,,Taichung Football Field,,,RSSSF,taiwan05,,
-2005-0007,2005,Liga,,2,2005-03-26,,Ming Chuan University,National Taiwan University of Sport,2,2,,,,Taichung Football Field,,,RSSSF,taiwan05,,
-2005-0008,2005,Liga,,2,2005-03-26,,San Chung,Taipower,1,13,,,,Taichung Football Field,,,RSSSF,taiwan05,,
-2005-0009,2005,Liga,,3,2005-04-09,,Tainan City,National Taiwan University of Sport,1,2,,,,Pailing Sport Park,,,RSSSF,taiwan05,,
+2005-0007,2005,Liga,,2,2005-03-26,,Ming Chuan University,National Taiwan University of Sport,2,2,,,,Taichung Football Field,,,RSSSF,taiwan05,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Lai Wen-chi = 賴文啟"
+2005-0008,2005,Liga,,2,2005-03-26,,San Chung,Taipower,1,13,,,,Taichung Football Field,,,RSSSF,taiwan05,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Li Kuan-i = 李冠毅"
+2005-0009,2005,Liga,,3,2005-04-09,,Tainan City,National Taiwan University of Sport,1,2,,,,Pailing Sport Park,,,RSSSF,taiwan05,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Ko Hung-chi = 柯宏奇, Huang Jui-ying = 黃瑞瑩"
 2005-0010,2005,Liga,,3,2005-04-09,,National Sports Training Center,Taipower,2,1,,,,Pailing Sport Park,,,RSSSF,taiwan05,,
-2005-0011,2005,Liga,,3,2005-04-09,,San Chung,Ming Chuan University,2,7,,,,Pailing Sport Park,,,RSSSF,taiwan05,,
+2005-0011,2005,Liga,,3,2005-04-09,,San Chung,Ming Chuan University,2,7,,,,Pailing Sport Park,,,RSSSF,taiwan05,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Huang Wei = 黃瑋, Chou Yun-ta = 周昀達, Chin Chih-cheng = 金志城"
 2005-0012,2005,Liga,,3,2005-04-09,,Ilan Youth,Tatung,0,6,,,,Pailing Sport Park,,,RSSSF,taiwan05,,
 2005-0013,2005,Liga,,4,2005-04-23,,Taipower,National Taiwan University of Sport,3,0,,,,,,,RSSSF,taiwan05,,
 2005-0014,2005,Liga,,4,2005-04-23,,National Sports Training Center,Ming Chuan University,0,3,,,,,,,RSSSF,taiwan05,,
@@ -51,22 +51,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0050,2005,Liga,,13,2005-09-18,,National Taiwan University of Sport,Taipower,2,1,,,,,,,RSSSF,taiwan05,,"mando da caixa de jogo da Wikipédia (a RSSSF dá Taipower 1-2 National Taiwan University of Sport, com o mesmo clube na frente nos dois jogos do par)"
 2005-0051,2005,Liga,,13,2005-09-18,,National Sports Training Center,Ming Chuan University,1,1,,,,,,,RSSSF,taiwan05,,
 2005-0052,2005,Liga,,13,2005-09-18,,Tainan City,Ilan Youth,1,3,,,,,,,RSSSF,taiwan05,,
-2005-0053,2005,Liga,,14,2005-11-06,,San Chung,Ilan Youth,1,0,,,,Chungshan Soccer Stadium,,,RSSSF,taiwan05,,
-2005-0054,2005,Liga,,14,2005-11-06,,Ming Chuan University,Tainan City,3,2,,,,Chungshan Soccer Stadium,,,RSSSF,taiwan05,,
-2005-0055,2005,Liga,,14,2005-11-06,,National Taiwan University of Sport,National Sports Training Center,1,2,,,,Chungshan Soccer Stadium,,,RSSSF,taiwan05,,
+2005-0053,2005,Liga,,14,2005-11-06,,San Chung,Ilan Youth,1,0,,,,Chungshan Soccer Stadium,,,RSSSF,taiwan05,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Hung Tzu-cheng = 洪賜丞, Lin Cheng-pang = 林正邦"
+2005-0054,2005,Liga,,14,2005-11-06,,Ming Chuan University,Tainan City,3,2,,,,Chungshan Soccer Stadium,,,RSSSF,taiwan05,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Tsai Chih-chieh = 蔡志傑, Li Chin-tsung = 李金聰, Hsu Hsiang-yu = 徐祥育, Chang Wu-yeh = 張武業"
+2005-0055,2005,Liga,,14,2005-11-06,,National Taiwan University of Sport,National Sports Training Center,1,2,,,,Chungshan Soccer Stadium,,,RSSSF,taiwan05,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Kuo Chun-yi = 郭俊億"
 2005-0056,2005,Liga,,14,2005-11-06,,Tatung,Taipower,2,0,,,,Chungshan Soccer Stadium,,,RSSSF,taiwan05,,
 2006-0001,2006,Liga,,1,2006-06-09,,China Steel,Tatung,1,2,,,,Kaohsiung County Stadium,Fongshan,,RSSSF,taiwan06,,
 2006-0002,2006,Liga,,1,2006-06-09,,Taipower,National Sports Training Center,4,2,,,,Kaohsiung County Stadium,Fongshan,,RSSSF,taiwan06,,
 2006-0003,2006,Liga,,2,2006-06-11,,Taipower,Tatung,0,4,,,,Kaohsiung County Stadium,Fongshan,,RSSSF,taiwan06,,
-2006-0004,2006,Liga,,2,2006-06-11,,China Steel,National Sports Training Center,4,1,,,,Kaohsiung County Stadium,Fongshan,,RSSSF,taiwan06,Chen Po-liang ? (pên.) [China Steel]; Chen Po-liang ? (pên.) [China Steel]; Chang Fu-hsiang 15 [National Sports Training Center],autores incompletos na Wikipédia (3 de 5 gols)
-2006-0005,2006,Liga,,3,2006-06-23,,China Steel,Taipower,0,2,,,,Chungshan Soccer Stadium,Taipei,,RSSSF,taiwan06,,
+2006-0004,2006,Liga,,2,2006-06-11,,China Steel,National Sports Training Center,4,1,,,,Kaohsiung County Stadium,Fongshan,,RSSSF,taiwan06,Chen Po-liang ? (pên.) [China Steel]; Chen Po-liang ? (pên.) [China Steel]; Chang Fu-hsiang 15 [National Sports Training Center],"autores incompletos na Wikipédia (3 de 5 gols); nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Huang Tzu-jung = 黃子榮"
+2006-0005,2006,Liga,,3,2006-06-23,,China Steel,Taipower,0,2,,,,Chungshan Soccer Stadium,Taipei,,RSSSF,taiwan06,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Huang Wen-cheng = 黃文成"
 2006-0006,2006,Liga,,3,2006-06-23,,Tatung,National Sports Training Center,1,0,,,,Chungshan Soccer Stadium,Taipei,,RSSSF,taiwan06,,
 2006-0007,2006,Liga,,4,2006-06-25,,National Sports Training Center,China Steel,1,0,,,,Chungshan Soccer Stadium,Taipei,,RSSSF,taiwan06,,
 2006-0008,2006,Liga,,4,2006-06-25,,Tatung,Taipower,2,1,,,,Chungshan Soccer Stadium,Taipei,,RSSSF,taiwan06,,
-2006-0009,2006,Liga,,5,2006-07-01,,National Sports Training Center,Tatung,2,2,,,,Chungshan Soccer Stadium,Taipei,,RSSSF,taiwan06,,
+2006-0009,2006,Liga,,5,2006-07-01,,National Sports Training Center,Tatung,2,2,,,,Chungshan Soccer Stadium,Taipei,,RSSSF,taiwan06,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Huang Tzu-jung = 黃子榮"
 2006-0010,2006,Liga,,5,2006-07-01,,Taipower,China Steel,1,2,,,,Chungshan Soccer Stadium,Taipei,,RSSSF,taiwan06,,
 2006-0011,2006,Liga,,6,2006-07-06,,National Sports Training Center,Taipower,0,3,,,,Tainan Football Field,Tainan,,RSSSF,taiwan06,,
-2006-0012,2006,Liga,,6,2006-07-06,,Tatung,China Steel,3,3,,,,Tainan Football Field,Tainan,,RSSSF,taiwan06,,
+2006-0012,2006,Liga,,6,2006-07-06,,Tatung,China Steel,3,3,,,,Tainan Football Field,Tainan,,RSSSF,taiwan06,,"nomes em caracteres chineses na Wikipédia, romanizados em Wade-Giles: Hung Chung-yu = 洪仲宇"
 2006-0013,2006,Liga,,7,2006-07-16,,Taipower,National Sports Training Center,3,0,,,,Kaohsiung County Stadium,Fongshan,,RSSSF,taiwan06,,
 2006-0014,2006,Liga,,7,2006-07-16,,Tatung,China Steel,1,1,,,,Kaohsiung County Stadium,Fongshan,,RSSSF,taiwan06,,
 2006-0015,2006,Liga,,8,2006-07-18,,Tatung,National Sports Training Center,1,0,,,,Kaohsiung County Stadium,Fongshan,,RSSSF,taiwan06,,

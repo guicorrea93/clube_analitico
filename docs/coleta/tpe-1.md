@@ -52,11 +52,14 @@ caixa da Wikipédia). Correções com prova em `coleta/tpe-1/explicacoes.py`. Cl
 campeão em cima; nas temporadas em fases, a regra de cada uma (`parte2.py`). Pontos por vitória tirados da tabela (2 em
 1985 e 1994, 3 de 1997 em diante). Rebaixado: o marcado na tabela ou na lista de participantes, conferido contra a
 temporada seguinte; quem perdeu a repescagem entra por prova (`explicacoes.REBAIXAMENTO`: 2017 Ming Chuan, 2018 Royal
-Blues, 2021 Taipei Elite). Autores dos gols: os das caixas de jogo da Wikipédia de 2005 a 2007, nos jogos em que os
-gols dos dois lados estão todos lá (nomes como o artigo os escreve, muitos em caracteres chineses), e, de 2020 em diante,
+Blues, 2021 Taipei Elite; 1993 Maritime College e 1994 Ming Chuan com a nota da divergência com a Wikipédia). Autores
+dos gols: os das caixas de jogo da Wikipédia de 2005 a 2007, nos jogos em que os gols dos dois lados estão todos lá (os
+nomes que o artigo dá só em caracteres chineses, em 2005, romanizados em Wade-Giles, com os caracteres na observação do
+jogo: `explicacoes.ROMANIZA`), e, de 2020 em diante,
 os das súmulas do transfermarkt, com os cartões (`fontes.sumulas_tm`; casadas pelo par e pelo placar; as súmulas de 2017
 a 2019 vêm sem os lances); artilheiro só quando ao menos 95% dos gols têm autor e uma segunda fonte confere (D-75;
-`explicacoes.ARTILHEIRO_CONFERE`). De 2017 em diante, o calendário do transfermarkt confere os placares e o mando
+`explicacoes.ARTILHEIRO_CONFERE`: de 2020 a 2024 a tabela "Golden Boot" do artigo da liga na Wikipédia, menos 2022, em
+que ela dá 20 e a soma, 19). De 2017 em diante, o calendário do transfermarkt confere os placares e o mando
 (`fontes.transfermarkt`).
 
 **Regras comuns da Ásia (recado da revisão de 30/12/2026):** o jogo abandonado e completado depois (2020, Tainan City x
@@ -423,6 +426,7 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - transfermarkt: 83 iguais, 0 diferentes.
 - Wikipédia (matriz): 81 iguais, 1 diferentes.
 - Diferenças: 2020-07-29 Tainan City 3-2 Ming Chuan University (ogol 4-2, 2020-04-12); 2020-09-20 Tainan City 5-2 Taipei Red Lions (ogol 3-2, 2020-04-26); 2020-09-27 Hang Yuan 0-1 Taichung Futuro (matriz da Wikipédia com o mando trocado, Taichung Futuro 0-0 Hang Yuan).
+- Artilheiro: Ange Kouamé (Tatung), 20.
 
 ### 2021
 
@@ -438,6 +442,7 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - ogol: 54 iguais, 1 diferentes.
 - transfermarkt: 56 iguais, 0 diferentes.
 - Diferenças: 2021-11-28 National Taiwan University of Sport 0-3 CPC Corporation (ogol 0-5, 2021-11-28).
+- Artilheiro: Marc Fenelus (Tainan City), 11.
 
 ### 2022
 
@@ -469,6 +474,7 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - ogol: 68 iguais, 15 diferentes.
 - transfermarkt: 84 iguais, 0 diferentes.
 - Diferenças: 2023-05-28 Taichung Futuro 6-2 Taipei Elite (ogol com o mando trocado, Taipei Elite 2-1 Taichung Futuro, 2023-05-28); 2023-05-31 Ming Chuan University 2-1 Taipei Elite (ogol com o mando trocado, Taipei Elite 0-1 Ming Chuan University, 2023-05-31); 2023-10-28 Taipower 3-1 Taipei Elite (ogol com o mando trocado, Taipei Elite 3-1 Taipower, 2023-10-28); 2023-10-29 Taichung Futuro 0-3 Tatung (ogol com o mando trocado, Tatung 0-3 Taichung Futuro, 2023-10-29); 2023-10-29 Tainan City 5-0 Hang Yuan (ogol com o mando trocado, Hang Yuan 5-0 Tainan City, 2023-10-29); 2023-11-01 Taichung Futuro 2-5 Taipower (ogol com o mando trocado, Taipower 2-5 Taichung Futuro, 2023-11-01); 2023-11-01 Taipei Elite 0-3 Hang Yuan (ogol com o mando trocado, Hang Yuan 0-3 Taipei Elite, 2023-11-01); 2023-11-05 Tainan City 2-1 Tatung (ogol com o mando trocado, Tatung 2-1 Tainan City, 2023-11-05); 2023-11-05 Ming Chuan University 0-3 Taipower (ogol com o mando trocado, Taipower 0-3 Ming Chuan University, 2023-11-05); 2023-11-26 Taichung Futuro 2-0 Hang Yuan (ogol com o mando trocado, Hang Yuan 2-0 Taichung Futuro, 2023-11-26); 2023-11-26 Taipower 0-3 Tainan City (ogol com o mando trocado, Tainan City 0-3 Taipower, 2023-11-26); 2023-12-02 Tatung 3-1 Hang Yuan (ogol com o mando trocado, Hang Yuan 3-1 Tatung, 2023-12-02); 2023-12-03 Tainan City 4-1 Taipei Elite (ogol com o mando trocado, Taipei Elite 4-1 Tainan City, 2023-12-03); 2023-12-06 Taipower 1-0 Tatung (ogol com o mando trocado, Tatung 1-0 Taipower, 2023-12-06); 2023-12-10 Taipower 3-1 Hang Yuan (ogol com o mando trocado, Hang Yuan 3-1 Taipower, 2023-12-10).
+- Artilheiro: Wei-Chieh Huang (AC Taipei), 13.
 
 ### 2024
 
@@ -483,6 +489,7 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - transfermarkt: 84 iguais, 0 diferentes.
 - Wikipédia (matriz): 81 iguais, 3 diferentes.
 - Diferenças: 2024-04-14 Hang Yuan 0-0 Taipei Vikings (ogol 0-1, 2024-04-14); 2024-05-05 Tatung 2-0 AC Taipei (ogol 0-0, 2024-05-05); 2024-10-16 Tainan City 4-0 AC Taipei (matriz da Wikipédia 1-0); 2024-10-16 Taipei Vikings 2-3 Ming Chuan University (matriz da Wikipédia 0-2); 2024-10-24 Tatung 0-0 Taichung Futuro (matriz da Wikipédia 1-2).
+- Artilheiro: Mauricio Cortés (Tainan City), 13.
 
 ### 2025/26
 

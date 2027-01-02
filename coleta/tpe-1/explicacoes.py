@@ -84,16 +84,49 @@ TABELA_RSSSF: dict = {
                        "procurado em 30/12/2026)",
 }
 # D-75: a temporada em que a soma dos gols com autor tem uma segunda fonte que confere o artilheiro: temporada -> texto
+# (TPE1-001, revisão de 02/01/2027: a tabela "Golden Boot" do artigo da liga na Wikipédia en, "Taiwan Football Premier
+# League", confere 2020, 2021, 2023 e 2024)
+_GB = "a tabela \"Golden Boot\" do artigo da liga na Wikipédia en (\"Taiwan Football Premier League\", Awards)"
 ARTILHEIRO_CONFERE: dict = {
+    "2020": f"confere com {_GB}: \"Ange Kouamé\", Tatung, 20; os gols com autor são os das súmulas do transfermarkt",
+    "2021": f"confere com {_GB}: \"Marc Fenelus\", Tainan City, 11; os gols com autor são os das súmulas do transfermarkt",
+    "2023": f"confere com {_GB}: \"Huang Wei-chieh\", AC Taipei, 13 (o mesmo nome na ordem chinesa); os gols com autor são "
+            "os das súmulas do transfermarkt",
+    "2024": f"confere com {_GB}: \"Maurício Cortés\", Tainan City, 13; os gols com autor são os das súmulas do "
+            "transfermarkt",
     "2025/26": "confere com a Wikipédia (\"top_goalscorer = Kang Tae-won (12 goals)\" e a tabela \"Top goalscorers\"); "
                "os gols com autor são os das súmulas do transfermarkt",
 }
-# (2020 a 2024 ficam sem artilheiro: a Wikipédia só tem a tabela de 2024, com Li Mao e 9 gols, e a soma das súmulas do
-# transfermarkt dá Mauricio Cortés (Tainan City) com 13; nas outras, nenhuma segunda fonte; D-75)
+# (2022 fica sem artilheiro: a soma das súmulas do transfermarkt dá Marc Fenelus com 19 e o "Golden Boot", 20; de 2017 a
+# 2019 só a Wikipédia, o transfermarkt não tem os gols; D-75)
+# TPE1-003 (revisão de 02/01/2027): os autores de gol e de cartão de 2005 que as caixas de jogo da Wikipédia dão só em
+# caracteres chineses, romanizados em Wade-Giles sem os apóstrofos e sem o trema, como os outros nomes de Taiwan do pacote
+# ("Chen Chi-feng", "Wang Cheng-ming" e "Chang Wu-yeh" já estão assim em 2007; o 郭俊億 do NSTC de 2005 é o "Kuo
+# Chun-yi" das outras caixas do mesmo ano); os caracteres ficam na
+# observação do jogo. O nome com a romanização e os caracteres juntos ("Huang Tzu-jung (黃子榮)", 2005 e 2006) fica só com
+# a romanização (importar.romanizado). Caracteres -> romanização
+ROMANIZA: dict = {
+    "李金聰": "Li Chin-tsung", "阮俊杉": "Juan Chun-shan", "黃瑞瑩": "Huang Jui-ying", "李冠毅": "Li Kuan-i",
+    "林正邦": "Lin Cheng-pang", "柯宏奇": "Ko Hung-chi", "王政銘": "Wang Cheng-ming", "徐明楓": "Hsu Ming-feng",
+    "蔡志傑": "Tsai Chih-chieh", "金志城": "Chin Chih-cheng", "郭俊億": "Kuo Chun-yi", "賴文啟": "Lai Wen-chi",
+    "周昀達": "Chou Yun-ta", "洪賜丞": "Hung Tzu-cheng", "王建祥": "Wang Chien-hsiang", "黃瑋": "Huang Wei",
+    "徐祥育": "Hsu Hsiang-yu", "陳啟峰": "Chen Chi-feng",
+}
+# regra comum (d), D-313 (02/01/2027): a grafia do mesmo jogador no mesmo clube em temporadas seguidas (só a maiúscula):
+# (temporada, clube, grafia da fonte) -> grafia que fica
+GRAFIA_AUTOR: dict = {("2006", "Taipower", "Pan Kuao-kai"): "Pan Kuao-Kai"}
 # a conferência do rebaixamento (parecer da revisão de 30/12/2026): o leitor só via "relegated" na linha da tabela final
 # (e deixava de fora quem tinha "Relegation Playoff"); aqui, por prova, quem perdeu a repescagem, conferido contra a
 # temporada seguinte: (temporada, clube) -> (rebaixado, nota)
 REBAIXAMENTO = {
+    # TPE1-002 (revisão de 02/01/2027): a divergência com a Wikipédia en, na nota
+    ("1993", "Maritime College"): (True, "rebaixado pela RSSSF (taiwan8693: \"Maritime College [relegated]\"), e não "
+                                         "está em 1994; a tabela \"Promotions and relegations\" da Wikipédia en "
+                                         "(Enterprise Football League) dá \"Relegations: None\" em 1993: fica a RSSSF"),
+    ("1994", "Ming Chuan University"): (True, "rebaixado pela RSSSF (taiwan94: \"7.Ming Chuan ... Relegated\"); a tabela "
+                                              "\"Promotions and relegations\" da Wikipédia en dá \"Jing-feng, "
+                                              "Thunderbird\" em 1994 (a Wikipédia trata o Jing-feng como o Ming Chuan, que "
+                                              "a decisão de 24/12/2026 separou): fica a RSSSF"),
     ("2017", "Ming Chuan University"): (True, "rebaixado: 7º, foi à repescagem (\"Promotion/Relegation Playoff\", jogada em "
                                               "janeiro de 2018) e ficou em 3º (RSSSF: \"3.Ming Chuan University ... "
                                               "Relegated\"; \"condemned them to third place and relegation\"); não está em "
