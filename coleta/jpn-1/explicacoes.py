@@ -10,6 +10,10 @@
   relatório): {temporada: texto}.
 - TABELA_JSL: números da classificação que vêm do livro oficial da JSL (日本サッカーリーグ全史, pela Wikipédia em japonês)
   e não da tabela da RSSSF: {temporada: {clube: {coluna: valor}}}. O tabelas_publicadas.csv fica com a da RSSSF.
+- SUSPENSO: jogos suspensos e completados depois (D-259): {id do jogo na J.League: (data do início, hora ou None, nota)};
+  o jogo fica com a data do início e a nota; a do complemento (a do site da J.League) só ordena o id (data_ordem);
+  a hora do complemento sai (RC5-606).
+- SAIU_SEM_CAIR: clubes fora da edição seguinte sem rebaixamento: {(temporada, clube): nota na classificação}.
 """
 from __future__ import annotations
 
@@ -55,3 +59,31 @@ ARTILHEIRO_GOLS: dict[str, tuple[int, str]] = {
     "2001": (24, "a lista de campeões da Wikipédia dá 20 gols ao Will (Consadole Sapporo); os jogos oficiais da J.League "
                  "somam 24, como a página da temporada na Wikipédia em inglês e a ficha dele na Wikipédia em japonês"),
 }
+
+
+# RC5-606 (D-259): o site da J.League dá os dois com a data do complemento (e o público do início); as datas, as horas e os
+# públicos são os da Wikipédia em japonês, "Jリーグの試合中止例" (data/cache/revisao/RC6/AS22/jawiki_Jleague_chushi.txt)
+SUSPENSO: dict[str, tuple[str, str | None, str]] = {
+    "11840": ("2009-09-12", "19:04",
+              "suspenso em 12/09/2009 (1-3, parado aos 74' pela chuva) e completado em 07/10/2009; público do jogo de "
+              "12/09 (no complemento, 3.895) (Wikipédia ja, Jリーグの試合中止例; a en, 2009 J.League Division 1, igual)"),
+    "30700": ("2024-08-24", None,
+              "suspenso em 24/08/2024 (1-0 no intervalo, pelo temporal com raios) e completado em 22/11/2024 (o 2º tempo); público do "
+              "jogo de 24/08 (no complemento, 20.214) (Wikipédia ja, Jリーグの試合中止例)"),
+}
+
+# saídas sem rebaixamento (a marca de rebaixado sai do "não está na edição seguinte"; a nota vai para a classificação)
+SAIU_SEM_CAIR: dict[tuple[str, str], str] = {
+    ("1976", "Eidai Industries"): "desfeito no fim de 1976; o Fujitsu ficou com a vaga (RSSSF jap76: \"Disbanded: Eidai "
+                                  "Industries; replaced by Fujitsu\")",
+    ("1998", "Yokohama Flügels"): "fechou no fim de 1998, na fusão com o Yokohama Marinos (RSSSF jap98: \"at the end of "
+                                  "the season Yokohama Marinos (former Nissan) will merge with Yokohama Flugels\")",
+}
+# 1991/92, a última JSL: os 4 que não entraram na J.League de 1993 foram para a JFL (não é rebaixamento; RSSSF jap92)
+_JFL = "não entrou na J.League de 1993 e foi para a 1ª divisão da JFL (RSSSF jap92: \"{}; to JFL1\")"
+SAIU_SEM_CAIR.update({
+    ("1991/92", "Júbilo Iwata"): _JFL.format("became Jubilo Iwata"),
+    ("1991/92", "Consadole Sapporo"): _JFL.format("later into Consadole Sapporo"),
+    ("1991/92", "Kashiwa Reysol"): _JFL.format("became Kashiwa Reysol"),
+    ("1991/92", "Honda FC"): _JFL.format("became Honda Giken Hamamatsu"),
+})

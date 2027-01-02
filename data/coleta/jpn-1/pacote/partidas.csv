@@ -7010,7 +7010,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0249,2009,Liga,,28,2009-10-04,13:03,Kawasaki Frontale,Yokohama F. Marinos,2,0,,,,Kawasaki Todoroki Stadium,,19951,J.League Data Site,11865,,árbitro: Hirofumi Yamanishi
 2009-0250,2009,Liga,,28,2009-10-04,16:04,Nagoya Grampus,FC Tokyo,1,2,,,,Nagoya Mizuho Athletics Stadium,,13796,J.League Data Site,11866,,árbitro: Kenji Ogiya
 2009-0251,2009,Liga,,28,2009-10-04,15:05,Gamba Osaka,Omiya Ardija,4,1,,,,Expo '70 Commemorative Stadium,,17758,J.League Data Site,11867,,árbitro: Masaki Nabeshima
-2009-0252,2009,Liga,,25,2009-10-07,19:04,Kashima Antlers,Kawasaki Frontale,2,3,,,,Kashima Soccer Stadium,,22323,J.League Data Site,11840,,árbitro: Masayoshi Okada
+2009-0252,2009,Liga,,25,2009-09-12,19:04,Kashima Antlers,Kawasaki Frontale,2,3,,,,Kashima Soccer Stadium,,22323,J.League Data Site,11840,,"suspenso em 12/09/2009 (1-3, parado aos 74' pela chuva) e completado em 07/10/2009; público do jogo de 12/09 (no complemento, 3.895) (Wikipédia ja, Jリーグの試合中止例; a en, 2009 J.League Division 1, igual); árbitro: Masayoshi Okada"
 2009-0253,2009,Liga,,29,2009-10-17,14:04,Montedio Yamagata,Vissel Kobe,1,0,,,,NDsoft Stadium Yamagata,,10029,J.League Data Site,11868,,árbitro: Masayoshi Okada
 2009-0254,2009,Liga,,29,2009-10-17,15:05,Omiya Ardija,Kawasaki Frontale,2,3,,,,Saitama Stadium 2002,,37842,J.League Data Site,11869,,árbitro: Jumpei Iida
 2009-0255,2009,Liga,,29,2009-10-17,13:04,FC Tokyo,Kashiwa Reysol,4,0,,,,Ajinomoto Stadium,,28235,J.League Data Site,11870,,árbitro: Minoru Tojo
@@ -11788,7 +11788,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0357,2024,Liga,,36,2024-11-10,14:03,Tokyo Verdy,Vissel Kobe,1,1,,,,Ajinomoto Stadium,,21709,J.League Data Site,30787,,árbitro: Hiroyuki Kimura
 2024-0358,2024,Liga,,29,2024-11-16,14:03,Júbilo Iwata,Yokohama F. Marinos,3,4,,,,Yamaha Stadium(Iwata),,13214,J.League Data Site,30712,,árbitro: Yoshimi Yamashita
 2024-0359,2024,Liga,,29,2024-11-17,14:03,Kyoto Sanga,Kashima Antlers,0,0,,,,SANGA STADIUM by KYOCERA,,15205,J.League Data Site,30714,,árbitro: Ryo Tanimoto
-2024-0360,2024,Liga,,28,2024-11-22,19:00,Urawa Reds,Kawasaki Frontale,1,1,,,,Saitama Stadium 2002,,35188,J.League Data Site,30700,,árbitro: Masuya Ueda
+2024-0360,2024,Liga,,28,2024-08-24,,Urawa Reds,Kawasaki Frontale,1,1,,,,Saitama Stadium 2002,,35188,J.League Data Site,30700,,"suspenso em 24/08/2024 (1-0 no intervalo, pelo temporal com raios) e completado em 22/11/2024 (o 2º tempo); público do jogo de 24/08 (no complemento, 20.214) (Wikipédia ja, Jリーグの試合中止例); árbitro: Masuya Ueda"
 2024-0361,2024,Liga,,37,2024-11-30,14:03,Machida Zelvia,Kyoto Sanga,1,0,,,,Machida GION Stadium,,11541,J.League Data Site,30790,,árbitro: Futoshi Nakamura
 2024-0362,2024,Liga,,37,2024-11-30,14:03,Albirex Niigata,Gamba Osaka,0,1,,,,DENKA BIG SWAN STADIUM,,27628,J.League Data Site,30791,,árbitro: Akihiko Ikeuchi
 2024-0363,2024,Liga,,37,2024-11-30,14:03,Júbilo Iwata,FC Tokyo,2,1,,,,Yamaha Stadium(Iwata),,13950,J.League Data Site,30792,,árbitro: Takuto Okabe

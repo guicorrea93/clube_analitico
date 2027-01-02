@@ -34,7 +34,7 @@ import ler_jsl  # noqa: E402
 from campeoes_wiki import artilheiros, podio  # noqa: E402
 from clubes_jpn import CLUBES, clube  # noqa: E402
 from edicoes import EDICOES, TURNOS, Edicao  # noqa: E402
-from explicacoes import ARTILHEIRO_GOLS, AWD, CONSERTA_JSL, EXPLICACOES, TABELA_JSL  # noqa: E402
+from explicacoes import ARTILHEIRO_GOLS, AWD, CONSERTA_JSL, EXPLICACOES, SAIU_SEM_CAIR, SUSPENSO, TABELA_JSL  # noqa: E402
 
 RAIZ = AQUI.parent.parent
 PACOTE = RAIZ / "data" / "coleta" / "jpn-1" / "pacote"
@@ -131,7 +131,8 @@ def jsl(e: Edicao, proximos: set[str] | None) -> dict:
                     "gols_pro": l.gp, "gols_contra": l.gc, "pontos": l.pts,
                     "ajuste_pontos": (l.pts - (pv * l.v + l.e)) if pen else "",
                     "situacao": sit, "fonte": f"RSSSF ({t.pagina})",
-                    "observacao": f"vitórias nos pênaltis: {l.v_pen}, derrotas nos pênaltis: {l.d_pen}" if pen else ""})
+                    "observacao": "; ".join(filter(None, [f"vitórias nos pênaltis: {l.v_pen}, derrotas nos pênaltis: {l.d_pen}"
+                                                          if pen else "", SAIU_SEM_CAIR.get((e.temporada, c), "")]))})
         livro = TABELA_JSL.get(e.temporada, {}).get(c)
         if livro:   # gols do livro oficial da JSL (explicacoes.TABELA_JSL e EXPLICACOES)
             clf[-1].update(livro, fonte=f"RSSSF ({t.pagina}); gols do livro oficial da JSL (日本サッカーリーグ全史)",
@@ -198,8 +199,6 @@ def penaltis_jsl(jogos: list[dict], pen: dict[str, tuple[int, int]]) -> tuple[in
 
 
 # clubes que não estavam na edição seguinte sem ter caído
-SAIU_SEM_CAIR = {("1976", "Eidai Industries"): "desfeito no fim de 1976 (a RSSSF: 'Disbanded: Eidai Industries; replaced by Fujitsu')",
-                 ("1998", "Yokohama Flügels"): "fechou no fim de 1998 (fusão com o Yokohama Marinos)"}
 
 
 # ----------------------------------------------------------------------------------------------------- J1
@@ -384,7 +383,8 @@ def j1(e: Edicao, proximos: set[str] | None, espn: dict) -> dict:
         clf.append({"posicao": i, "clube": l["clube"], "jogos": l["jogos"], "vitorias": l["vitorias"], "empates": l["empates"],
                     "derrotas": l["derrotas"], "gols_pro": l["gols_pro"], "gols_contra": l["gols_contra"],
                     "pontos": l["pontos"], "ajuste_pontos": "", "situacao": sit, "fonte": fonte_clf,
-                    "observacao": "vitórias contam as da prorrogação e as dos pênaltis" if a <= 1998 else ""})
+                    "observacao": "; ".join(filter(None, ["vitórias contam as da prorrogação e as dos pênaltis" if a <= 1998
+                                                          else "", SAIU_SEM_CAIR.get((e.temporada, l["clube"]), "")]))})
     # artilheiro: gols da liga (sem a final), como a J.League conta
     por_jog = defaultdict(Counter)
     for j in jogos:
@@ -709,6 +709,10 @@ def main() -> None:
             fase = j.get("fase", "Liga")
             assert fase in fases_nome
             obs = j["obs"]
+            susp = SUSPENSO.get(str(j.get("fonte_id"))) if e.era != "jsl" else None
+            if susp:   # D-259 (RC5-606): a data do início; a do complemento ficou só na ordem do id (o sorted acima)
+                j = dict(j, data=susp[0], hora=susp[1])
+                obs = (obs + "; " if obs else "") + susp[2]
             if j.get("arbitro"):
                 obs = (obs + "; " if obs else "") + f"árbitro: {nome_jogador(j['arbitro'])}"
             pa_l.append({"id": pid, "temporada": e.temporada, "fase": fase, "grupo": j.get("grupo", ""), "rodada": j["rodada"],

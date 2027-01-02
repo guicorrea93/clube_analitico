@@ -99,7 +99,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1976,4,Cerezo Osaka,18,9,3,6,34,20,21,,,RSSSF (jap76.html),
 1976,5,Kashiwa Reysol,18,7,7,4,22,14,21,,,RSSSF (jap76.html),
 1976,6,NKK,18,6,8,4,22,21,20,,,RSSSF (jap76.html),
-1976,7,Eidai Industries,18,7,4,7,18,24,18,,,RSSSF (jap76.html),
+1976,7,Eidai Industries,18,7,4,7,18,24,18,,,RSSSF (jap76.html),"desfeito no fim de 1976; o Fujitsu ficou com a vaga (RSSSF jap76: ""Disbanded: Eidai Industries; replaced by Fujitsu"")"
 1976,8,Sanfrecce Hiroshima,18,5,5,8,16,20,15,,,RSSSF (jap76.html),
 1976,9,Nippon Steel Yawata,18,5,2,11,23,30,12,,,RSSSF (jap76.html),
 1976,10,Nagoya Grampus,18,1,1,16,10,58,3,,,RSSSF (jap76.html),
@@ -257,14 +257,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1990/91,12,NKK,22,2,5,15,16,39,11,,rebaixado,RSSSF (jap91.html),
 1991/92,1,Tokyo Verdy,22,15,6,1,43,13,51,,campeao,RSSSF (jap92.html),
 1991/92,2,Yokohama F. Marinos,22,12,7,3,25,14,43,,,RSSSF (jap92.html),
-1991/92,3,Júbilo Iwata,22,11,3,8,30,31,36,,,RSSSF (jap92.html),
-1991/92,4,Consadole Sapporo,22,7,9,6,26,24,30,,,RSSSF (jap92.html),
+1991/92,3,Júbilo Iwata,22,11,3,8,30,31,36,,,RSSSF (jap92.html),"não entrou na J.League de 1993 e foi para a 1ª divisão da JFL (RSSSF jap92: ""became Jubilo Iwata; to JFL1"")"
+1991/92,4,Consadole Sapporo,22,7,9,6,26,24,30,,,RSSSF (jap92.html),"não entrou na J.League de 1993 e foi para a 1ª divisão da JFL (RSSSF jap92: ""later into Consadole Sapporo; to JFL1"")"
 1991/92,5,Gamba Osaka,22,7,8,7,25,27,29,,,RSSSF (jap92.html),
 1991/92,6,Sanfrecce Hiroshima,22,7,6,9,30,23,27,,,RSSSF (jap92.html),
 1991/92,7,JEF United Chiba,22,8,3,11,30,38,27,,,RSSSF (jap92.html),
 1991/92,8,Yokohama Flügels,22,6,7,9,20,23,25,,,RSSSF (jap92.html),
-1991/92,9,Kashiwa Reysol,22,6,7,9,22,30,25,,,RSSSF (jap92.html),
-1991/92,10,Honda FC,22,5,8,9,18,25,23,,,RSSSF (jap92.html),
+1991/92,9,Kashiwa Reysol,22,6,7,9,22,30,25,,,RSSSF (jap92.html),"não entrou na J.League de 1993 e foi para a 1ª divisão da JFL (RSSSF jap92: ""became Kashiwa Reysol; to JFL1"")"
+1991/92,10,Honda FC,22,5,8,9,18,25,23,,,RSSSF (jap92.html),"não entrou na J.League de 1993 e foi para a 1ª divisão da JFL (RSSSF jap92: ""became Honda Giken Hamamatsu; to JFL1"")"
 1991/92,11,Urawa Reds,22,5,6,11,25,40,21,,,RSSSF (jap92.html),
 1991/92,12,Nagoya Grampus,22,4,8,10,24,30,20,,,RSSSF (jap92.html),
 1993,1,Tokyo Verdy,36,28,0,8,72,31,,,campeao,"soma das tabelas oficiais dos dois turnos (J.League Data Site), ordenada por vitórias, saldo e gols pró",vitórias contam as da prorrogação e as dos pênaltis
@@ -342,7 +342,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998,4,Yokohama F. Marinos,34,22,0,12,79,48,64,,,"soma das tabelas oficiais dos dois turnos (J.League Data Site), ordenada por pontos, saldo e gols pró",vitórias contam as da prorrogação e as dos pênaltis
 1998,5,Nagoya Grampus,34,23,0,11,71,47,63,,,"soma das tabelas oficiais dos dois turnos (J.League Data Site), ordenada por pontos, saldo e gols pró",vitórias contam as da prorrogação e as dos pênaltis
 1998,6,Urawa Reds,34,22,0,12,62,40,61,,,"soma das tabelas oficiais dos dois turnos (J.League Data Site), ordenada por pontos, saldo e gols pró",vitórias contam as da prorrogação e as dos pênaltis
-1998,7,Yokohama Flügels,34,19,0,15,70,64,51,,,"soma das tabelas oficiais dos dois turnos (J.League Data Site), ordenada por pontos, saldo e gols pró",vitórias contam as da prorrogação e as dos pênaltis
+1998,7,Yokohama Flügels,34,19,0,15,70,64,51,,,"soma das tabelas oficiais dos dois turnos (J.League Data Site), ordenada por pontos, saldo e gols pró","vitórias contam as da prorrogação e as dos pênaltis; fechou no fim de 1998, na fusão com o Yokohama Marinos (RSSSF jap98: ""at the end of the season Yokohama Marinos (former Nissan) will merge with Yokohama Flugels"")"
 1998,8,Kashiwa Reysol,34,18,0,16,56,61,47,,,"soma das tabelas oficiais dos dois turnos (J.League Data Site), ordenada por pontos, saldo e gols pró",vitórias contam as da prorrogação e as dos pênaltis
 1998,9,Cerezo Osaka,34,15,0,19,56,79,44,,,"soma das tabelas oficiais dos dois turnos (J.League Data Site), ordenada por pontos, saldo e gols pró",vitórias contam as da prorrogação e as dos pênaltis
 1998,10,Sanfrecce Hiroshima,34,16,0,18,45,52,43,,,"soma das tabelas oficiais dos dois turnos (J.League Data Site), ordenada por pontos, saldo e gols pró",vitórias contam as da prorrogação e as dos pênaltis
