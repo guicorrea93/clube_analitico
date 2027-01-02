@@ -18,7 +18,13 @@ de outro jeito), o par com o mesmo mandante e o mesmo placar; 3) o par com o man
 fica o da RSSSF. RC5-619 (02/01/2027): o mando é o do solofutbol (o 1º clube joga sempre no próprio estádio: 1967,
 Everton 17 de 17 em Sausalito; 1969, Green Cross 9 de 9 em Temuco; a RSSSF chile69 não põe o mandante primeiro); o
 importar.py troca mandante e visitante no jogo em que o site dá o mando contrário, salvo quando o ogol dá o da RSSSF
-(duas fontes contra uma). NAO_E_O_MESMO: linha do site ligada pelo par e pela rodada que não é o mesmo jogo (fica fora).
+(duas fontes contra uma). RC5-623 (02/01/2027): nem quando o estádio da própria linha está na cidade do 2º clube e não
+na do 1º (ESTADIOS: a cidade de cada estádio do site; a do clube, clubes_chi.CLUBES): 1970, Nacional, "La Calera | Audax
+Italiano 2 / Unión Calera 1" e "Nacional | Concepción 2 / Audax Italiano 0"; a ligação leva "casa_do_2o" e fica o mando
+da RSSSF. Estádio que recebe, na mesma parte do site, um jogo sem clube da cidade dele é campo neutro nessa parte (as
+liguillas finais de 1969 e 1970 no Nacional) e não conta; clássico de Santiago (os dois clubes da cidade do estádio,
+no Nacional ou no Santa Laura) também não. NAO_E_O_MESMO: linha do site ligada pelo par e pela rodada que não é o
+mesmo jogo (fica fora).
 A data fora da temporada (1970, Metropolitano, 14ª rodada: "1900-07-28"), mais de 14 dias antes da mediana (a de baixo)
 das datas da rodada ou mais de 28 dias antes da mediana da rodada seguinte, na mesma parte e seção, é erro de digitação do
 site e não entra (1970, liguilla final, 1ª rodada: "1970-09-12" em dois jogos, entre 9 e 16 de dezembro); o jogo fica
@@ -121,6 +127,37 @@ def jogos(ano: int) -> list[dict]:
 # grafias erradas no site (1969 e 1970)
 GRAFIAS = {"Antofagsta": "Antofagasta", "Audax Italaiano": "Audax Italiano", "Conepción": "Concepción",
            "Lota Scwager": "Lota Schwager"}
+# RC5-623 (02/01/2027): cidade de cada estádio do site (1967, 1969 e 1970), nos nomes de cidade de clubes_chi.CLUBES. O
+# Braden e o El Teniente são o mesmo estádio de Rancagua; o Independencia (da Universidad Católica) e o San Eugenio ficam
+# em Santiago; "Talca", "Temuco", "La Calera" etc.: o site dá só a cidade
+ESTADIOS: dict[str, str] = {
+    "Nacional": "Santiago", "Santa Laura": "Santiago", "Independencia": "Santiago", "San Eugenio": "Santiago",
+    "Sausalito": "Viña del Mar", "Playa Ancha": "Valparaíso", "Quillota": "Quillota", "San Felipe": "San Felipe",
+    "La Calera": "La Calera", "La Portada": "La Serena", "Antofagasta": "Antofagasta", "Braden": "Rancagua",
+    "El Teniente": "Rancagua", "Talca": "Talca", "Las Higueras": "Talcahuano", "Concepción": "Concepción",
+    "Coronel": "Coronel", "Temuco": "Temuco",
+}
+GRAFIAS_ESTADIO = {"Antofagsta": "Antofagasta", "Nacioanal": "Nacional", "Santa laura": "Santa Laura",
+                   "Concepcion": "Concepción", "El teniente": "El Teniente"}
+
+
+def casa_do_2o(fonte: list[dict]) -> list[str]:
+    """RC5-623: marca g["casa_do_2o"] (o motivo) na linha cujo estádio está na cidade do 2º clube e não na do 1º, fora de
+    campo neutro (estádio que recebe, na mesma parte, um jogo sem clube da cidade dele). Devolve os avisos (estádio sem
+    cidade em ESTADIOS: a linha não é conferida)."""
+    from clubes_chi import CLUBES
+    cid = lambda c: CLUBES.get(c, ("",))[0]
+    est = lambda g: GRAFIAS_ESTADIO.get(g["estadio"], g["estadio"])
+    sem = sorted({est(g) for g in fonte if est(g) not in ESTADIOS})
+    neutro = {(g["parte"], est(g)) for g in fonte
+              if est(g) in ESTADIOS and ESTADIOS[est(g)] not in (cid(g["m"]), cid(g["v"]))}
+    for g in fonte:
+        c = ESTADIOS.get(est(g))
+        if c and c == cid(g["v"]) != cid(g["m"]) and (g["parte"], est(g)) not in neutro:
+            g["casa_do_2o"] = (f"o estádio da linha é {g['estadio']} ({c}), a cidade do {g['v']}, e não a do "
+                               f"{g['m']} ({cid(g['m'])})")
+    return ([f"solofutbol: estádios sem cidade em ESTADIOS {sem}; o mando dessas linhas não é conferido pelo estádio"]
+            if sem else [])
 
 
 def ligar(e, jogos_rsssf: list[dict]) -> tuple[dict[int, dict], list[str]]:
@@ -138,6 +175,7 @@ def ligar(e, jogos_rsssf: list[dict]) -> tuple[dict[int, dict], list[str]]:
     if nao:
         avisos.append(f"solofutbol: clubes não reconhecidos {nao}; esses jogos ficam de fora")
     fonte = [g for g in fonte if g["m"] and g["v"]]
+    avisos += casa_do_2o(fonte)   # RC5-623: o estádio da linha confere o mando do site
     for g in [g for g in fonte if g["ref"] in NAO_E_O_MESMO]:   # RC5-622: linha que não é o mesmo jogo da RSSSF
         avisos.append(f"solofutbol fora da ligação — {g['mandante']} {g['gm']}-{g['gv']} {g['visitante']} ({g['data']}, rodada "
                       f"{g['rodada']}, {g['ref']}): {NAO_E_O_MESMO[g['ref']]}")

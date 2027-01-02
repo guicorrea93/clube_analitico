@@ -3612,3 +3612,23 @@ recomendação):
 6. **Abertos:** BOL2-003 (só a 2024 grupo 9A, sem 3ª fonte), CO-016 (agente 1), CO-020, CO-022, EC-017, ARG2-012, ECU2-006,
    PAR2-020, VEN2-012, VEN2-018, VEN2-020, BOL2-010, BOL2-021, PAR3-006, CHI2-013, CHI2-022, PER3-011, BOL3-006.
 7. **Próximo:** esperar a reconferência. Campeonato novo só com a ordem do Guilherme.
+
+## Recado — recado da revisão de 02/01/2027 (3º): RC5-623 — 02/01/2027
+
+1. **Feito, RC5-623 (chi-1 1970):** 1970-0197 volta a Unión La Calera 1-2 Audax Italiano e 1970-0223 a Audax Italiano 0-2
+   Deportes Concepción, o mando da RSSSF, com a nota (o estádio da linha do solofutbol é a casa do visitante). **Regra no
+   código** (`coleta/chi-1/solofutbol.py`: `ESTADIOS`, a cidade dos 18 estádios que o site usa, e `casa_do_2o()`): o mando
+   não é trocado quando o estádio da linha fica na cidade do 2º clube e não na do 1º; o clássico de Santiago (estádio da
+   cidade dos dois) não barra; estádio que, na mesma parte do site, recebe jogo sem nenhum clube da cidade dele é campo
+   neutro e não conta (as liguillas finais de 1969 e 1970 no Nacional: 1970-0333 e 0338 seguem trocados). Corrigidas 5
+   grafias de estádio do site. Nos 244: 156 na cidade do novo mandante, 82 em estádio da cidade dos dois, 2 em campo de
+   nenhum (1969-0313 e 0314, liguilla), 4 na cidade só do 2º (os 2 do achado e os 2 da liguilla de 1970, neutra). **Agora
+   são 242 trocados**; nenhum outro deixa de ser trocado.
+2. **Mudou:** só 2 linhas do partidas.csv da chi-1 (mesmo id); classificação, edições, gols e conferência iguais ao
+   ec0e20cab. Nenhum campeão, vice, terceiro ou rebaixado mudou; nenhum partida_id trocou de jogo, sumiu ou é novo; os casos
+   de clube com 2 jogos no dia seguem os mesmos (nenhum novo).
+3. **Achado, não mexido:** 1967-0162 Unión Española 4-2 Deportes Temuco: a RSSSF e o solofutbol põem a Unión Española
+   primeiro, mas a linha do site diz que o jogo foi em Temuco (solofutbol 1967_partidos:379). A regra só barra troca, e
+   esse jogo não era trocado.
+4. **Teste de carga:** chi-1 passa nos dois testes.
+5. **Commit:** o deste recado (`RC5-623: chi-1 1970, mando da RSSSF quando o estádio é a casa do visitante`).

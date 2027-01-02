@@ -480,6 +480,7 @@ def gravar(eds: list[dict]) -> None:
         # (chile67, chile69, chile70) não põe o mandante primeiro. No jogo ligado em que o site dá o mando contrário, vale
         # o dele (mesmo jogo e mesmo id); quando o ogol dá o da RSSSF, duas fontes contra uma: fica o da RSSSF
         sf_mando: dict[int, str] = {}
+        sf_estadio: dict[int, str] = {}   # RC5-623
         for k, g in sf.items():
             j = p["jogos"][k]
             if not (g["m"] == j["v"] and g["v"] == j["m"]) or j["m"] == j["v"]:
@@ -492,6 +493,11 @@ def gravar(eds: list[dict]) -> None:
                 continue
             if x.gols_texto:   # (nenhum nas edições do solofutbol; os autores vêm na ordem da RSSSF)
                 d["log"].append(f"RC5-619: mando da RSSSF mantido — {rsssf_txt}: o jogo tem autores dos gols na ordem da página")
+                continue
+            if g.get("casa_do_2o"):   # RC5-623: o estádio da própria linha do site desmente o mando dele
+                d["log"].append(f"RC5-623: mando da RSSSF mantido — {rsssf_txt}: o solofutbol.cl lista "
+                                f"{g['mandante']} {g['gm']}-{g['gv']} {g['visitante']} ({g['ref']}), mas {g['casa_do_2o']}")
+                sf_estadio[k] = g["casa_do_2o"]
                 continue
             troca_mando(j)
             sf_mando[k] = rsssf_txt
@@ -600,6 +606,8 @@ def gravar(eds: list[dict]) -> None:
                 if gs["ref"] not in fonte_id.split():
                     fonte_id += f" {gs['ref']}"
                 obs.append(f"mando pelo solofutbol.cl; a RSSSF dá ao contrário ({sf_mando[k]})")
+            if k in sf_estadio:   # RC5-623
+                obs.append(f"mando pela RSSSF; o solofutbol.cl lista ao contrário, mas {sf_estadio[k]}")
             ge = es["ligado"].get(k)
             if ge:
                 fonte_id += f" espn:{ge['id']}"

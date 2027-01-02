@@ -674,7 +674,6 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Chile)"; con
 
 - CHI2-013 (media) B classificação (D-02) — 1989; 1990; 1991: RSSSF chile89-91: tabelas da fase regular (2 zonas de 12) e das liguillas, com os pontos da 1ª fase levados ('points regular phase carried over') | SUGESTÃO: números = tabela da fase regular + liguilla (D-02: a campanha 
 - CHI2-022 (baixa) E clubes (cadastro) — -: RSSSF chile83 (Tercera): 'Iván Mayo (Villa Alemana) - Promoted'; PN4-016 ('Metropolitana de Santiago' em todos); es 1970-1972: 'Bádminton de Curicó' (mesmo artigo do Badminton), RSSSF chile68 'Iberia-Puente Alto (Puente 
-- RC5-620 (media) C jogo com o clube errado (RSSSF repete o par) — 1967: RSSSF chile67 l.669-676: na rodada 25 o Antofagasta joga duas vezes ('Iberia 1-0 Antofagasta' e 'Colchagua 1-1 Antofagasta') e o Concepción não joga; a Final Table (tabelas_publicadas) dá Concepción 26 J 18-6-2 50:21 42 
 
 ## 10. Arquivos e comandos
 

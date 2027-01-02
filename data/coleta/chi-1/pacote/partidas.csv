@@ -6512,7 +6512,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0194,1970,Nacional,,5,1970-10-06,,Magallanes,Huachipato,1,4,,,,,,,RSSSF,rsssf:chile70:382 solofutbol:1970_2a_fase:417,,
 1970-0195,1970,Nacional,A,6,1970-09-06,,Universidad de Chile,Deportes Antofagasta,2,0,,,,,,,RSSSF,rsssf:chile70:386 solofutbol:1970_2a_fase:63,,
 1970-0196,1970,Nacional,A,6,1970-09-06,,Universidad Católica,O'Higgins,4,2,,,,,,,RSSSF,rsssf:chile70:387 solofutbol:1970_2a_fase:65,,
-1970-0197,1970,Nacional,A,6,1970-09-06,,Audax Italiano,Unión La Calera,2,1,,,,,,,RSSSF,rsssf:chile70:388 solofutbol:1970_2a_fase:69,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 1-2 Audax Italiano)
+1970-0197,1970,Nacional,A,6,1970-09-06,,Unión La Calera,Audax Italiano,1,2,,,,,,,RSSSF,rsssf:chile70:388 solofutbol:1970_2a_fase:69,,"mando pela RSSSF; o solofutbol.cl lista ao contrário, mas o estádio da linha é La Calera (La Calera), a cidade do Unión La Calera, e não a do Audax Italiano (Santiago)"
 1970-0198,1970,Nacional,A,6,1970-09-06,,Lota Schwager,Huachipato,1,0,,,,,,,RSSSF,rsssf:chile70:389 solofutbol:1970_2a_fase:67,,
 1970-0199,1970,Nacional,B,6,1970-09-06,,Magallanes,Palestino,0,0,,,,,,,RSSSF,rsssf:chile70:391 solofutbol:1970_2a_fase:265,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 0-0 Magallanes)
 1970-0200,1970,Nacional,B,6,1970-09-06,,Deportes La Serena,Deportes Temuco,4,3,,,,,,,RSSSF,rsssf:chile70:392 solofutbol:1970_2a_fase:267,,
@@ -6538,7 +6538,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0220,1970,Nacional,B,8,1970-09-20,,Santiago Wanderers,Everton de Viña del Mar,1,4,,,,,,,RSSSF,rsssf:chile70:422 solofutbol:1970_2a_fase:293,,
 1970-0221,1970,Nacional,,8,1970-09-17,,Unión Española,Deportes Antofagasta,4,0,,,,,,,RSSSF,rsssf:chile70:424 solofutbol:1970_2a_fase:423,,
 1970-0222,1970,Nacional,A,9,1970-09-27,,O'Higgins,Deportes Antofagasta,2,1,,,,,,,RSSSF,rsssf:chile70:428 solofutbol:1970_2a_fase:102,,
-1970-0223,1970,Nacional,A,9,1970-09-27,,Deportes Concepción,Audax Italiano,2,0,,,,,,,RSSSF,rsssf:chile70:429 solofutbol:1970_2a_fase:96,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Audax Italiano 0-2 Deportes Concepción)
+1970-0223,1970,Nacional,A,9,1970-09-27,,Audax Italiano,Deportes Concepción,0,2,,,,,,,RSSSF,rsssf:chile70:429 solofutbol:1970_2a_fase:96,,"mando pela RSSSF; o solofutbol.cl lista ao contrário, mas o estádio da linha é Nacional (Santiago), a cidade do Audax Italiano, e não a do Deportes Concepción (Concepción)"
 1970-0224,1970,Nacional,A,9,1970-09-27,,Huachipato,Universidad de Chile,1,1,,,,,,,RSSSF,rsssf:chile70:430 solofutbol:1970_2a_fase:100,,
 1970-0225,1970,Nacional,A,9,1970-09-27,,Lota Schwager,Universidad Católica,2,0,,,,,,,RSSSF,rsssf:chile70:431 solofutbol:1970_2a_fase:98,,
 1970-0226,1970,Nacional,B,9,1970-09-26,,Palestino,Deportes La Serena,1,1,,,,,,,RSSSF,rsssf:chile70:433 solofutbol:1970_2a_fase:298,,

@@ -877,10 +877,6 @@ coluna, como "Estudiantes de La Plata Atlanta, Buenos Aires") não atrapalha: a 
 - QU-005 (23/12/2026, 3ª fonte): 1977 (Boca x Vélez, 19/08) e 1989/90 (Mandiyú x Boca, 25/03) trocadas pela lista de jogos do Boca da RSSSF (Walter Duer); 1945 e 1954 ficam com a data da RSSSF (jogos suspensos e completados depois, pelo Crónicas y Estadísticas; o historiadeboca dá a data em que terminaram). Travas do teste comum, de antes: 1937 River x Boca em 11/02/1939 e 1939 River x Huracán em 09/11/1941 (desempates; ano a conferir). Para a revisão: em 1912 Asociación os jogos de Alumni, Estudiantes, Gimnasia de Buenos Aires e Porteño (que saíram da liga) contam no pacote, mas não na tabela.
 - Decisão do Guilherme pedida pela revisão e já respondida: 1891 só Saint Andrew's (D-07 b; o pacote já era assim).
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-1.md`):
-
-- RC5-621 (baixa) C jogo suspenso com perda de pontos contado como empate — 1930: RSSSF arg30 (Table, l.33 e l.59): Sportivo Buenos Aires 35 18-5-12 58-44 41; Argentino del Sud 35 1-2-32 14-100 4: a página dá a vitória ao Sportivo BA | SUGESTÃO: 1930-0257 como jogo decidido fora de campo (pontos ao Sp
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/arg-1/`:

@@ -199,6 +199,14 @@ for _a in ("1967", "1969", "1970"):
         "gols) foram trocados, com o mesmo id e a nota; a classificação não muda" +
         ("; nos 2 da liguilla em que o ogol dá o mando da RSSSF (Unión Española 0-2 Green Cross e Unión Española 2-2 "
          "Rangers), duas fontes contra uma, fica o da RSSSF" if _a == "1969" else ""))
+# RC5-623 (02/01/2027): a troca do RC5-619 não vale quando o estádio da própria linha do site desmente o mando dele
+EXPLICACOES["1970"].append(
+    "RC5-623 (02/01/2027): em 2 jogos da 2ª fase o solofutbol.cl põe primeiro o clube de fora, e o estádio da própria "
+    "linha mostra o mando da RSSSF: \"La Calera | Audax Italiano 2 / Unión Calera 1\" (6ª rodada, 06/09/1970) e "
+    "\"Nacional | Concepción 2 / Audax Italiano 0\" (9ª rodada, 27/09/1970; o Nacional é a casa do Audax). Ficam Unión "
+    "La Calera 1-2 Audax Italiano e Audax Italiano 0-2 Deportes Concepción, como na RSSSF (chile70). A regra (solofutbol.py): "
+    "não troca o mando quando o estádio da linha está na cidade do 2º clube e não na do 1º, salvo em campo neutro (a "
+    "liguilla final, quase toda no Nacional) e nos clássicos de Santiago; nos 244 jogos do RC5-619, só esses 2")
 EXPLICACOES["1969"].append(
     "RC5-622 (02/01/2027): Magallanes 0-1 Universidad Católica (8ª rodada do Metropolitano) fica sem data: a linha do "
     "solofutbol.cl que dava 04/06/1969 traz Universidad Católica 1-3 Magallanes, com outro placar, 6 semanas depois da "
