@@ -30,7 +30,8 @@ FK Khujand = Khodjent = Mekhnat Hojent; Ravshan Kulob = Ansol = Olimp-Ansol; Hos
 Hatlon Farhor; Panjsher Balkh = SKA-Panjsher = Pyanjsher Kolkhozabad; Varzob = BDA; Parvoz = Aviator; Barkchi Hisor =
 Energetik Dushanbe = Barki Tajik; CSKA Pamir Dushanbe = SKA Pamir = CSKA/SSKA/KMVA Pomir = KMVA; Hulbuk Vose = Khulbuk =
 Ranjbar Vose (1993 a 1999); Istaravshan = Istravshan Ura-Tyube = FK Uroteppa (1992 a 2013); Saykhun Chkalovsk = Saikhun
-Khodjent (1992, em Khujand; a cidade de cada época na observação). Refundações, outro clube (decisão do Guilherme de
+Khodjent (1992, em Khujand), Parvoz (Chkalovsk em 2003) e Barkchi Hisor (Dushanbe até 2017), com a cidade de cada época
+na observação. Refundações, outro clube (decisão do Guilherme de
 24/12/2026, com a nota nos dois): Istaravshan (2017), que voltou depois da falência de 2013, e Hulbuk (2005), reativado
 depois da dissolução de 1999. Separados: o Pamir Dushanbe de 1992 a 1995 (campeão em
 1992 e 1995; dissolvido em 1996, e o CSKA Pamir foi recriado em 1997: refundação, outro clube; a Wikipédia dá os 2 títulos
@@ -38,13 +39,18 @@ ao CSKA Pamir; confirmado separado em 24/12/2026); o CSKA Dushanbe (SKA Dushanbe
 Dushanbe (1999, 2000) ≠ Lokomotiv-Pamir (2020); Dushanbe-83 ≠ Eskhata Khujand; Oriyono ≠ Dinamo Dushanbe.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; a derrota dada aos dois (1999, 2004 e 2012) fica sem
-placar e conta derrota para os dois. Jogos: a RSSSF quando tem todos (fecha a tabela final); o ogol em 2011, a temporada
+placar e conta derrota para os dois; os resultados sem placar da RSSSF ("bt.", "lt.", "drw"; 1998, 1999, 2004 e 2006)
+entram com o vencedor (`vit_m`, `vit_v`) ou o empate (`emp`), sem os gols, e ficam no fim da temporada. Jogos: a RSSSF quando tem todos (fecha a tabela final); o ogol em 2011, a temporada
 em que a RSSSF só tem a tabela. Correções com prova em `coleta/tjk-1/explicacoes.py`. Classificação: a tabela final da
 RSSSF, com o campeão em cima; em 2022 e 2023, os grupos do título e do rebaixamento (com os pontos das duas fases). Pontos
 por vitória tirados da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela, conferido contra a temporada
-seguinte e corrigido por prova (`explicacoes.REBAIXAMENTO`: 1995 Shukhrat e 1999 Lokomotiv e Vakhsh sem a marca; 2009
-Guardia e 2025 Hulbuk com ela). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor e a temporada
-tem todos os jogos, só quando a lista da RSSSF ou a da Wikipédia confere (D-75). Autores dos gols e cartões de 2020,
+seguinte e corrigido por prova (`explicacoes.REBAIXAMENTO`: 1995 Shukhrat sem a marca; 2009 Guardia e 2025 Hulbuk com ela; 1999
+Lokomotiv e Vakhsh e 2008 CSKA Pamir com a marca, rebaixados no campo que ficaram pela saída de outros, D-319; as saídas
+de 1998, 2003 e 2008 que não são queda no campo, com a nota). Artilheiro: a soma dos gols com autor quando ao menos 95% dos
+gols têm autor e a temporada tem todos os jogos, só quando a lista da RSSSF ou a da Wikipédia confere (D-75); nas outras,
+a lista quando duas fontes batem no nome e nos gols (RSSSF, Wikipédia en, Wikipédia ru; as duas Wikipédias contam como
+duas, D-312; `explicacoes.ARTILHEIRO`). Grafias do mesmo jogador num nome só (`explicacoes.GRAFIA_AUTOR`: no mesmo clube e
+temporada, e entre temporadas seguidas no mesmo clube, D-313, com a grafia do transfermarkt). Autores dos gols e cartões de 2020,
 2021, 2023 e 2024 pelas súmulas do transfermarkt (`fontes.sumulas_tm`; as de 2017 a 2019 vêm sem os lances), casadas
 pelo par e pelo placar.
 
@@ -53,7 +59,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem jogos:** 5 (1992, 1993, 1994, 1995, 1996).
 
-**Resumo:** 2944 jogos, 2641 gols com autor; cartões só de 2020, 2021, 2023 e 2024 (transfermarkt).
+**Resumo:** 2960 jogos, 2641 gols com autor; cartões só de 2020, 2021, 2023 e 2024 (transfermarkt).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -63,15 +69,15 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 | 1995 | 15 | 0 | 0 | 0 | nenhuma | Pamir Dushanbe | Istaravshan |
 | 1996 | 16 | 0 | 0 | 0 | nenhuma | Dinamo Dushanbe | Sitora Dushanbe |
 | 1997 | 13 | 22 | 85 | 0 | RSSSF | Vakhsh Bokhtar | Hulbuk Vose |
-| 1998 | 12 | 43 | 131 | 9 | RSSSF | Varzob Dushanbe | FK Khujand |
-| 1999 | 12 | 70 | 252 | 0 | RSSSF | Varzob Dushanbe | Khuja Karim Gozimalik |
+| 1998 | 12 | 44 | 131 | 9 | RSSSF | Varzob Dushanbe | FK Khujand |
+| 1999 | 12 | 80 | 252 | 0 | RSSSF | Varzob Dushanbe | Khuja Karim Gozimalik |
 | 2000 | 10 | 75 | 311 | 261 | RSSSF | Varzob Dushanbe | Regar-TadAZ |
 | 2001 | 10 | 5 | 19 | 19 | RSSSF | Regar-TadAZ | Panjsher Balkh |
 | 2002 | 12 | 11 | 39 | 0 | RSSSF | Regar-TadAZ | FK Khujand |
 | 2003 | 16 | 32 | 132 | 0 | RSSSF | Regar-TadAZ | FK Khujand |
-| 2004 | 10 | 176 | 632 | 2 | RSSSF | Regar-TadAZ | Vakhsh Bokhtar |
+| 2004 | 10 | 180 | 632 | 2 | RSSSF | Regar-TadAZ | Vakhsh Bokhtar |
 | 2005 | 10 | 90 | 293 | 52 | RSSSF | Vakhsh Bokhtar | Regar-TadAZ |
-| 2006 | 12 | 27 | 95 | 2 | RSSSF | Regar-TadAZ | Hima Dushanbe |
+| 2006 | 12 | 28 | 95 | 2 | RSSSF | Regar-TadAZ | Hima Dushanbe |
 | 2007 | 11 | 110 | 372 | 115 | RSSSF | Regar-TadAZ | Parvoz Bobojon Ghafurov |
 | 2008 | 11 | 220 | 685 | 32 | RSSSF | Regar-TadAZ | Parvoz Bobojon Ghafurov |
 | 2009 | 10 | 90 | 296 | 0 | RSSSF | Vakhsh Bokhtar | Regar-TadAZ |
@@ -100,6 +106,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 12 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
 - o Khosilot Parkhar (o Hosilot Farkhor) e o Ravshan Kulyab (o Ravshan Kulob) desistiram no meio do campeonato, por razões políticas, depois de 10 jogos (RSSSF: "withdrew because of political reasons"; a guerra civil adiou o campeonato de outono e primavera planejado para 1992/93); a RSSSF só tem a tabela final.
+- Artilheiro: Umed Alidodov (Pamir Dushanbe), 11.
 
 ### 1993
 
@@ -120,76 +127,89 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 15 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
 - campeão: o Pamir Dushanbe (1º, 67 pontos), como a lista de campeões da RSSSF, a Wikipédia (o artigo da temporada e a lista de campeões) e a tabela; a página da temporada da RSSSF (taji95) põe "(champion)" no Sitora Dushanbe, que foi 3º (decisão do Guilherme de 23/12/2026); a RSSSF só tem a tabela final.
+- Artilheiro: Zokir Berdikulov (Istaravshan), 42.
 
 ### 1996
 
 - Formato: pontos corridos, 16 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
 - o Pamir Dushanbe deixou de existir (RSSSF: "does not exist anymore, all players moved to Uzbekistan"); o Dinamo Dushanbe, campeão, era um clube novo ("a completely new club based on the Department of the Interior"); a RSSSF só tem a tabela final.
+- Artilheiro: Mukhiddin Izzatulloev (Ravshan Kulob), 35.
 
 ### 1997
 
 - Formato: pontos corridos, 13 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - o Pofanda (o Bofanda Dushanbe) e o Bokhtar Pyanj (o Bokhtar Panj) desistiram no 2º turno e tiveram todos os jogos dados aos adversários (RSSSF: "had all their matches awarded against them (including the head-to-head game)"); a RSSSF só tem 5 rodadas soltas.
+- Artilheiro: Rustam Usmonov (Vakhsh Bokhtar), 20.
 
 ### 1998
 
 - Formato: pontos corridos, 12 clubes (jogos incompletos).
 - Jogos: RSSSF.
-- o Bakhtiyer Pyanj (o Bokhtar Panj) foi desclassificado depois da 14ª rodada, por não pagar a taxa de inscrição (RSSSF); a RSSSF só tem parte dos jogos ("Only some results available").
+- o Bakhtiyer Pyanj (o Bokhtar Panj) foi desclassificado depois da 14ª rodada, por não pagar a taxa de inscrição (RSSSF); a RSSSF só tem parte dos jogos ("Only some results available"); o Khujand "bt" Vakhsh dos jogos adiados entra com o vencedor e sem os gols (regra comum de 02/01/2027).
 
 ### 1999
 
 - Formato: pontos corridos, 12 clubes (jogos incompletos).
 - Jogos: RSSSF.
-- a RSSSF só tem parte dos jogos ("Known results"); os resultados sem placar ("bt.", "lt.") ficam de fora.
+- a RSSSF só tem parte dos jogos ("Known results"); os 10 resultados sem placar das 14ª e 15ª rodadas ("bt.", "lt.") entram com o vencedor e sem os gols (regra comum de 02/01/2027).
 - 5 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
+- Artilheiro: Oraz Nazarov (Varzob Dushanbe), 27.
 
 ### 2000
 
 - Formato: pontos corridos, 10 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - o Saddam Sarband foi retirado no fim do 2º turno, por não pagar uma multa, e o Umed Dushanbe entrou no lugar dele, fora de concurso ("hors-concours"), só nos 3º e 4º turnos (RSSSF: "Umed Dushanbe were admitted instead, though they play hors-concours"); a tabela final é a da RSSSF (decisão do Guilherme de 23/12/2026), com o Umed em 18 jogos e sem os do Saddam; a RSSSF só tem parte dos jogos ("Known results", das rodadas 19 a 36).
+- Artilheiro: Mansur Khakimov (FK Khujand), 28.
 
 ### 2001
 
 - Formato: pontos corridos, 10 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - o Ravshan Kolob (o Ravshan Kulob) e o Lokomotiv Dushanbe desistiram antes do campeonato, por problemas financeiros, e foram trocados pelo Bofanda Dushanbe e pelo Poisk Dushanbe (RSSSF); a RSSSF só tem a 8ª rodada.
+- Artilheiro: Pirmurad Burhanov (Regar-TadAZ), 19.
 
 ### 2002
 
 - Formato: pontos corridos, 12 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - a RSSSF só tem as rodadas 16 e 17.
+- Artilheiro: Dzhomikhon Mukhidinov (FK Khujand), 29.
 
 ### 2003
 
 - Formato: pontos corridos, 16 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - a RSSSF só tem as rodadas 1 a 4.
+- Artilheiro: Osim Boboev (Regar-TadAZ), 38.
 
 ### 2004
 
-- Formato: pontos corridos, 10 clubes (jogos incompletos).
+- Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- o Safarbek Karimov Gozimalik (o Khuja Karim Gozimalik) desistiu depois da 22ª rodada, e os jogos seguintes dele foram dados aos adversários; o FK Uroteppa (o Istaravshan) foi excluído depois da 31ª rodada, por faltar a dois jogos; o Aviator (o Parvoz) mudou de Chkalovsk para Bobojon Ghafurov no começo da temporada (RSSSF); a RSSSF tem os jogos por rodada, sem as datas, e 4 resultados sem placar, que ficam de fora (16ª rodada: Aviator "drw" Vahsh; 32ª: Regar-TadAZ "bt." Hujand, CSKA "bt." Aviator, Danghara "lt." Vahsh); na 36ª, Uroteppa x Safarbek Karimov foi dado como derrota aos dois ("Awarded 0-3 against both"), sem placar.
+- o Safarbek Karimov Gozimalik (o Khuja Karim Gozimalik) desistiu depois da 22ª rodada, e os jogos seguintes dele foram dados aos adversários; o FK Uroteppa (o Istaravshan) foi excluído depois da 31ª rodada, por faltar a dois jogos; o Aviator (o Parvoz) mudou de Chkalovsk para Bobojon Ghafurov no começo da temporada (RSSSF); a RSSSF tem os jogos por rodada, sem as datas, e 4 resultados sem placar, que entram com o resultado e sem os gols (regra comum de 02/01/2027; 16ª rodada: Aviator "drw" Vahsh; 32ª: Regar-TadAZ "bt." Hujand, CSKA "bt." Aviator, Danghara "lt." Vahsh; a tabela fecha nos jogos, vitórias, empates e derrotas); na 36ª, Uroteppa x Safarbek Karimov foi dado como derrota aos dois ("Awarded 0-3 against both"), sem placar.
+- a tabela da RSSSF conta o Uroteppa x Safarbek Karimov da 36ª rodada (derrota dada aos dois, "Awarded 0-3 against both") com 3 gols contra cada um; o jogo fica sem placar (D-229), e a tabela dos jogos dá 3 gols contra a menos ao Istaravshan (62 x 65) e ao Khuja Karim Gozimalik (176 x 179); fica a tabela da RSSSF.
 - 5 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 5 sem data.
+- Diferenças: tabela, Istaravshan: RSSSF {'jogos': 36, 'vitorias': 11, 'empates': 8, 'derrotas': 17, 'gols_pro': 52, 'gols_contra': 65}, jogos {'jogos': 36, 'vitorias': 11, 'empates': 8, 'derrotas': 17, 'gols_pro': 52, 'gols_contra': 62}; tabela, Khuja Karim Gozimalik: RSSSF {'jogos': 36, 'vitorias': 0, 'empates': 1, 'derrotas': 35, 'gols_pro': 15, 'gols_contra': 179}, jogos {'jogos': 36, 'vitorias': 0, 'empates': 1, 'derrotas': 35, 'gols_pro': 15, 'gols_contra': 176}.
+- Artilheiro: Sukhrob Khamidov (Regar-TadAZ), 33.
 
 ### 2005
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - o BDA Dushanbe (o Varzob) e o FK Uroteppa (o Istaravshan) desistiram antes do campeonato (RSSSF).
+- Artilheiro: Ahtam Hamrokulov (Vakhsh Bokhtar), 12; Nazir Rizomov (Vakhsh Bokhtar), 12.
 
 ### 2006
 
 - Formato: pontos corridos, 12 clubes (jogos incompletos).
 - Jogos: RSSSF.
-- a RSSSF só tem parte dos jogos.
+- a RSSSF só tem parte dos jogos; o Regar-TadAZ "bt" CSKA de dezembro ("[Dec ?]") entra com o vencedor, sem os gols e sem a data (regra comum de 02/01/2027).
 - 3 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 3 sem data.
 - 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
+- Artilheiro: Fozil Sattorov (TojikTelecom Qurghonteppa), 20.
 
 ### 2007
 
@@ -198,6 +218,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - o Hosilot Danghara desistiu antes do campeonato (RSSSF: "withdrew before start of championship"); 11 clubes, cada um com uma rodada de folga.
 - 44 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 44 sem data.
 - 20 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
+- Artilheiro: Sukhrob Hamidov (Hima Dushanbe), 21.
 
 ### 2008
 
@@ -206,6 +227,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - o Hima Dushanbe desistiu antes da temporada; o CSKA Pamir e o Saroykamar desistiram em novembro, e os jogos restantes deles foram dados 0-3 contra eles (RSSSF).
 - 3 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 3 sem data.
 - 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
+- Artilheiro: Numonjon Hakimov (Parvoz Bobojon Ghafurov), 30.
 
 ### 2009
 
@@ -213,12 +235,14 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - o Spitamen Navkat desistiu depois do 1º turno, e os jogos restantes dele foram dados 0-3 contra ele (RSSSF: "all remaining matches are awarded 0-3 against them").
 - Wikipédia: 80 placares iguais, 0 diferentes.
+- Artilheiro: Numonjon Hakimov (Vakhsh Bokhtar), 15.
 
 ### 2010
 
 - Formato: pontos corridos, 9 clubes.
 - Jogos: RSSSF.
 - 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
+- Artilheiro: Yusuf Rabiev (Istiqlol), 30.
 
 ### 2011
 
@@ -227,6 +251,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - a RSSSF só tem a tabela: os jogos são os do ogol (quatro turnos, 40 rodadas); o ogol põe dois jogos do mesmo clube no mesmo dia em três casos (CSKA Pamir em 26/5, Shodmon em 28/5 e em 13/11): datas erradas do ogol, sem outra fonte para corrigir.
 - os jogos do ogol não fecham a tabela da RSSSF (igual à da Wikipédia) em 3 clubes: Barkchi Hisor (o Energetik) 79-63 nos jogos e 78-64 na tabela; Khayr Vahdat 16-3-21 e 59-63 x 17-3-20 e 61-59; CSKA Pamir 17-4-19 e 68-68 x 16-4-20 e 65-69; a busca dos placares mostra que a tabela fecha com o CSKA Pamir 3-0 Khayr de 19/10 como 0-1 e mais um jogo do Khayr com o Energetik trocado (três combinações possíveis), mas não há outra fonte com os jogos (a RSSSF só tem a tabela, a Wikipédia não tem a matriz): ficam os placares do ogol.
 - Diferenças: tabela, Barkchi Hisor: RSSSF {'jogos': 40, 'vitorias': 21, 'empates': 3, 'derrotas': 16, 'gols_pro': 78, 'gols_contra': 64}, jogos {'jogos': 40, 'vitorias': 21, 'empates': 3, 'derrotas': 16, 'gols_pro': 79, 'gols_contra': 63}; tabela, Khayr Vahdat: RSSSF {'jogos': 40, 'vitorias': 17, 'empates': 3, 'derrotas': 20, 'gols_pro': 61, 'gols_contra': 59}, jogos {'jogos': 40, 'vitorias': 16, 'empates': 3, 'derrotas': 21, 'gols_pro': 59, 'gols_contra': 63}; tabela, CSKA Pamir Dushanbe: RSSSF {'jogos': 40, 'vitorias': 16, 'empates': 4, 'derrotas': 20, 'gols_pro': 65, 'gols_contra': 69}, jogos {'jogos': 40, 'vitorias': 17, 'empates': 4, 'derrotas': 19, 'gols_pro': 68, 'gols_contra': 68}.
+- Artilheiro: Yusuf Rabiev (Istiqlol), 32.
 
 ### 2012
 
@@ -237,6 +262,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - ogol: 152 placares iguais, 1 diferentes.
 - Wikipédia: 153 placares iguais, 0 diferentes.
 - Diferenças: 2012-07-28 Vakhsh Bokhtar 4-1 Guardia Dushanbe (ogol 1-0).
+- Artilheiro: Dilshod Vasiev (Istiqlol), 24.
 
 ### 2013
 
@@ -254,6 +280,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - ogol: 83 placares iguais, 1 diferentes.
 - Wikipédia: 84 placares iguais, 0 diferentes.
 - Diferenças: 2014-08-23 Khayr Vahdat 2-3 Istiqlol (ogol 0-1).
+- Artilheiro: Dilshod Vasiev (Istiqlol), 15.
 
 ### 2015
 
@@ -275,6 +302,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - ogol: 90 placares iguais, 0 diferentes.
 - Wikipédia: 89 placares iguais, 1 diferentes.
 - Diferenças: 2016-06-19 Khayr Vahdat 1-1 Hosilot Farkhor (Wikipédia 0-0).
+- Artilheiro: Manuchekhr Dzhalilov (Istiqlol), 22.
 
 ### 2017
 
@@ -301,6 +329,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - a RSSSF e o ogol dão os três jogos entre Istiqlol e Vakhsh (Khatlon) na casa do Istiqlol (3-1, 5-0 e 2-2); a matriz da Wikipédia põe o 2-2 na casa do Vakhsh: fica a RSSSF, com o ogol.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 82 placares iguais, 0 diferentes.
+- Artilheiro: Sheriddin Boboev (Istiqlol), 16.
 
 ### 2020
 
@@ -331,7 +360,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - classificação: o grupo do título (1º ao 5º) e o do rebaixamento (6º ao 10º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo.
 - ogol: 110 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia (fase regular), Ravshan Kulob: 18 7-7-4 20-17 x 18 7-7-4 19-16; tabela RSSSF x Wikipédia (fase regular), Ravshan Zafarobod: 18 4-7-7 19-34 x 18 4-7-7 20-35.
-- Artilheiro: Manuchehr Jalilov (Istiqlol), 16.
+- Artilheiro: Manuchekhr Dzhalilov (Istiqlol), 16.
 
 ### 2023
 

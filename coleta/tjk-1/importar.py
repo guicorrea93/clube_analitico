@@ -31,7 +31,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_tjk import CLUBES, clube  # noqa: E402
-from explicacoes import (ARTILHEIRO, ARTILHEIRO_CONFERE, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, OGOL_CORRIGE,  # noqa: E402
+from explicacoes import (ARTILHEIRO, ARTILHEIRO_CONFERE, AWD, AWD_SEM_GOLS, GRAFIA_AUTOR, JOGO_CORRIGE, OGOL_CORRIGE,  # noqa: E402
                          TABELA_RSSSF, VICE, notas_clube, rebaixamento)
 from ler_rsssf import anos  # noqa: E402
 
@@ -71,8 +71,10 @@ TEXTO_TEMPORADA = {
             "jogos dados aos adversários (RSSSF: \"had all their matches awarded against them (including the head-to-head "
             "game)\"); a RSSSF só tem 5 rodadas soltas",
     "1998": "o Bakhtiyer Pyanj (o Bokhtar Panj) foi desclassificado depois da 14ª rodada, por não pagar a taxa de "
-            "inscrição (RSSSF); a RSSSF só tem parte dos jogos (\"Only some results available\")",
-    "1999": "a RSSSF só tem parte dos jogos (\"Known results\"); os resultados sem placar (\"bt.\", \"lt.\") ficam de fora",
+            "inscrição (RSSSF); a RSSSF só tem parte dos jogos (\"Only some results available\"); o Khujand \"bt\" Vakhsh "
+            "dos jogos adiados entra com o vencedor e sem os gols (regra comum de 02/01/2027)",
+    "1999": "a RSSSF só tem parte dos jogos (\"Known results\"); os 10 resultados sem placar das 14ª e 15ª rodadas (\"bt.\", "
+            "\"lt.\") entram com o vencedor e sem os gols (regra comum de 02/01/2027)",
     "2000": "o Saddam Sarband foi retirado no fim do 2º turno, por não pagar uma multa, e o Umed Dushanbe entrou no lugar "
             "dele, fora de concurso (\"hors-concours\"), só nos 3º e 4º turnos (RSSSF: \"Umed Dushanbe were admitted "
             "instead, though they play hors-concours\"); a tabela final é a da RSSSF (decisão do Guilherme de 23/12/2026), "
@@ -85,11 +87,13 @@ TEXTO_TEMPORADA = {
     "2004": "o Safarbek Karimov Gozimalik (o Khuja Karim Gozimalik) desistiu depois da 22ª rodada, e os jogos seguintes "
             "dele foram dados aos adversários; o FK Uroteppa (o Istaravshan) foi excluído depois da 31ª rodada, por faltar "
             "a dois jogos; o Aviator (o Parvoz) mudou de Chkalovsk para Bobojon Ghafurov no começo da temporada (RSSSF); a "
-            "RSSSF tem os jogos por rodada, sem as datas, e 4 resultados sem placar, que ficam de fora (16ª rodada: Aviator "
-            "\"drw\" Vahsh; 32ª: Regar-TadAZ \"bt.\" Hujand, CSKA \"bt.\" Aviator, Danghara \"lt.\" Vahsh); na 36ª, "
+            "RSSSF tem os jogos por rodada, sem as datas, e 4 resultados sem placar, que entram com o resultado e sem os gols "
+            "(regra comum de 02/01/2027; 16ª rodada: Aviator \"drw\" Vahsh; 32ª: Regar-TadAZ \"bt.\" Hujand, CSKA \"bt.\" "
+            "Aviator, Danghara \"lt.\" Vahsh; a tabela fecha nos jogos, vitórias, empates e derrotas); na 36ª, "
             "Uroteppa x Safarbek Karimov foi dado como derrota aos dois (\"Awarded 0-3 against both\"), sem placar",
     "2005": "o BDA Dushanbe (o Varzob) e o FK Uroteppa (o Istaravshan) desistiram antes do campeonato (RSSSF)",
-    "2006": "a RSSSF só tem parte dos jogos",
+    "2006": "a RSSSF só tem parte dos jogos; o Regar-TadAZ \"bt\" CSKA de dezembro (\"[Dec ?]\") entra com o vencedor, sem "
+            "os gols e sem a data (regra comum de 02/01/2027)",
     "2007": "o Hosilot Danghara desistiu antes do campeonato (RSSSF: \"withdrew before start of championship\"); 11 "
             "clubes, cada um com uma rodada de folga",
     "2008": "o Hima Dushanbe desistiu antes da temporada; o CSKA Pamir e o Saroykamar desistiram em novembro, e os jogos "
@@ -128,6 +132,18 @@ def tabela(jogos: list[dict], pv: int, sem_gols_awd: bool = False) -> dict[str, 
                 x["jogos"] += 1
                 x["vitorias" if c == j["vencedor"] else "derrotas"] += 1
                 x["pontos"] += pv if c == j["vencedor"] else 0
+            continue
+        if j["gm"] is None and j.get("esp") in ("vit_m", "vit_v", "emp"):   # só o resultado ("bt.", "lt.", "drw")
+            for c in (j["mandante"], j["visitante"]):
+                x = t[c]
+                x["jogos"] += 1
+                if j["esp"] == "emp":
+                    x["empates"] += 1
+                    x["pontos"] += 1
+                else:
+                    ganhou = c == (j["mandante"] if j["esp"] == "vit_m" else j["visitante"])
+                    x["vitorias" if ganhou else "derrotas"] += 1
+                    x["pontos"] += pv if ganhou else 0
             continue
         if j["gm"] is None:
             continue
@@ -487,10 +503,16 @@ def edicao(of: dict) -> dict:
     n_liga = sum(1 for j in liga if j["fase"] == "Liga")
     if tab0 and pv and esperados and n_liga >= esperados:
         calc = tabela(liga, pv, tp in AWD_SEM_GOLS)
+        # os clubes com jogo só com o resultado ("bt.", "lt.", "drw"): os gols desses jogos não se sabem; a tabela fecha
+        # nos jogos, vitórias, empates e derrotas, e os gols dos jogos conhecidos não passam dos da tabela
+        sem_gols = {c for j in liga if j["gm"] is None and j.get("esp") for c in (j["mandante"], j["visitante"])}
         for c, x in tab0.items():
             pub = {"jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"], "gols_pro": x["gp"],
                    "gols_contra": x["gc"]}
             cc = calc.get(c)
+            if cc and c in sem_gols:
+                if all(cc[k] == pub[k] for k in ("jogos", "vitorias", "empates", "derrotas")) and                         cc["gols_pro"] <= pub["gols_pro"] and cc["gols_contra"] <= pub["gols_contra"]:
+                    continue
             if not cc or any(cc[k] != v for k, v in pub.items()):
                 r["difs"].append(f"tabela, {c}: {r['fonte_tabela']} {pub}, jogos { {k: (cc or {}).get(k) for k in pub} }")
     # tabela da RSSSF x tabela da Wikipédia
@@ -772,8 +794,12 @@ def main() -> None:
                          "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem", j["data"]) or "",
-                                                  j.get("rodada") or 0))
+        # os jogos só com o resultado, acrescentados em 02/01/2027, ficam no fim da temporada (os ids dos outros não mudam)
+        jogos = sorted(r["jogos"], key=lambda j: (j["gm"] is None and bool(j.get("esp")), ordem_fase[j["fase"]], j["grupo"],
+                                                  j.get("data_ordem", j["data"]) or "", j.get("rodada") or 0))
+        for j in jogos:   # as grafias do mesmo jogador num nome só (explicacoes.GRAFIA_AUTOR; D-313)
+            for g in list(j["gols"]) + list(j.get("cartoes") or []):
+                g["jogador"] = GRAFIA_AUTOR.get((tp, g["clube"], g["jogador"]), g["jogador"])
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -783,6 +809,17 @@ def main() -> None:
                 obs.append(f"{j['mandante'] if j['pm'] > j['pv'] else j['visitante']} venceu nos pênaltis por "
                            f"{max(j['pm'], j['pv'])}-{min(j['pm'], j['pv'])}")
             esp = ""
+            if j["gm"] is None and j.get("esp") in ("vit_m", "vit_v", "emp"):   # só o resultado (regra comum (a))
+                esp = j["esp"]
+                if esp == "emp":
+                    obs.append(f"empate sem placar conhecido (RSSSF: \"{j['marca_resultado']}\"; a página diz só que foi empate)")
+                else:
+                    venc = j["mandante"] if esp == "vit_m" else j["visitante"]
+                    obs.append(f"vitória do {venc} sem placar conhecido (RSSSF: \"{j['marca_resultado']}\"; a página diz só "
+                               "quem venceu); a tabela conta a vitória sem os gols")
+                if j.get("obs_fonte"):
+                    obs.append(j["obs_fonte"])
+                obs.append("acrescentado em 02/01/2027: o id fica depois dos outros da temporada")
             if j.get("awd"):
                 esp = "awd"
                 if j.get("vencedor") and j.get("cruzada"):
@@ -880,9 +917,13 @@ def main() -> None:
     escrever("tabelas_publicadas", ["temporada", "fase", "grupo", "posicao", "nome_fonte", "clube", "jogos", "vitorias", "empates",
                                     "derrotas", "gols_pro", "gols_contra", "pontos", "fonte"], pu_l)
     # o artilheiro pela lista da página, onde a soma dos gols com autor fica abaixo (explicacoes.ARTILHEIRO)
-    for tp_a, (jog, clu, n_a, fonte_a) in ARTILHEIRO.items():
-        ar_l = [a for a in ar_l if a["temporada"] != tp_a] + [{"temporada": tp_a, "jogador": jog, "clube": clu, "gols": n_a,
-                                                                "fonte": fonte_a}]
+    # (a lista dos empatados no topo, 2005)
+    for tp_a, v in ARTILHEIRO.items():
+        if so and tp_a not in so:
+            continue
+        ar_l = [a for a in ar_l if a["temporada"] != tp_a] + [
+            {"temporada": tp_a, "jogador": jog, "clube": clu, "gols": n_a, "fonte": fonte_a}
+            for jog, clu, n_a, fonte_a in (v if isinstance(v, list) else [v])]
     ar_l.sort(key=lambda a: a["temporada"])
     escrever("artilheiros", ["temporada", "jogador", "clube", "gols", "fonte"], ar_l)
     escrever("conferencia", ["temporada", "jogos", "jogos_esperados", "tabelas_conferidas", "tabelas_divergentes", "gols",

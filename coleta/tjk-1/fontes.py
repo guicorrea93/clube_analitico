@@ -4,7 +4,8 @@ temporada é a da lista de campeões da RSSSF ("2003"). Cópia adaptada do colet
 - rsssf_jogos(tp): jogos da página da RSSSF da temporada que são da 1ª divisão (a copa, a supercopa, a copa da federação
   e a 2ª divisão ficam fora; ler_rsssf.py). Os anulados ("[annulled]", 2013) e os abandonados sem placar dado ficam de
   fora; a derrota dada aos dois ("[both teams awarded an 0-3 loss]", 1999) fica sem placar, com derrota_dupla; os
-  resultados sem placar ("bt.", "lt.", "n/p") não são lidos;
+  resultados sem placar ("bt.", "lt.", "drw") entram sem os gols, com "esp" (vit_m, vit_v, emp; regra comum (a) de
+  02/01/2027); os "n/p" não são lidos;
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página; as páginas repetem a tabela no fim), com as notas
   entre colchetes tiradas da observação;
 - ogol(tp): jogos do calendário do ogol (de 2011 em diante; só a liga; sem os sem placar), sem a hora (a do ogol
@@ -179,6 +180,7 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
                            secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False), campo=j.get("campo"),
                            perna=j.get("perna"), fase="Desempate do título" if desempate else "Liga",
                            derrota_dupla=j.get("dupla", False), marca_data=j.get("marca_data") or {},
+                           esp=j.get("esp"), marca_resultado=j.get("marca_resultado"),
                            pm=int(pen.group(1)) if pen else None, pv=int(pen.group(2)) if pen else None,
                            prorrogacao=bool(pen) or bool(re.search(r"(?i)\baet\b", j["obs"]))))
     for j in saida:   # a rodada com a data repetida de outra (explicacoes.SEM_DATA_RODADA): sem a data

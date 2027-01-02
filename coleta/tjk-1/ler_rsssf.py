@@ -11,8 +11,9 @@ da liga; o corte só vale depois de ver a liga. A liga vem nestes formatos:
   "[Apr 6]"), os autores entre colchetes na mesma linha ou nas de baixo ("[Odinayev 10, 56, Ashurmamadov 62 - Shishkov
   13]"), às vezes partidos em várias linhas, e, de 2007 em diante, com o público ("Att: 500") e a cidade ("In Hisor");
 - de 1997 e 1998, a lista com o traço entre os clubes e o placar no fim ("Sitora      - Bokhtar        3:1");
-- jogos sem placar, só com o resultado ("Ravshan       bt. FK Khujand", "Lokomotiv lt. Khuja Karim"; "bye", "n/p",
-  "ppd"): ficam de fora;
+- jogos sem placar, só com o resultado ("Ravshan       bt. FK Khujand", "Lokomotiv lt. Khuja Karim", "Aviator     drw
+  Vahsh"): entram sem os gols, com o resultado ("esp": "vit_m", "vit_v" ou "emp"; regra comum (a) da revisão de
+  02/01/2027, como o coleta/alg-1); "bye", "n/p", "ppd" ficam de fora;
 - jogo dado: "Ravshan     3-0 Lokomotiv   [awarded; away team didn't appear]" ou "Nuri Vakhsh   awd Isravshan   [both
   teams awarded an 0-3 loss]" (a derrota dada aos dois).
 - 2010: o placar sem o hífen, com o travessão  do cp1252 ("Energetik    11 SSKA Pomir"), que vira "-".
@@ -46,6 +47,9 @@ JOGO_TRACO = re.compile(rf"^\s*({NOME})\s+-\s+({NOME})\s+(\d+)\s*[:-]\s*(\d+)(?=
 # loss to both]", 2012); sem a nota, _nota_awd não acha nada e o jogo fica de fora
 # "-/-" é a derrota dada aos dois ("Uroteppa    -/- Saf.Karimov  [Awarded 0-3 against both]", 2004)
 AWD = re.compile(rf"^\s*({NOME})\s+(?:awd|w/o|abd|-/-)\s+({NOME})\s*(\[.*)$")
+# só o resultado, sem o placar: "Ravshan       bt. FK Khujand" (o mandante venceu), "Lokomotiv     lt. Khuja Karim" (o
+# visitante venceu), "Aviator     drw Vahsh" (empate); regra comum (a) de 02/01/2027
+SO_RESULTADO = re.compile(rf"^\s*({NOME})\s+((?:bt|lt|drw)\.?)\s+({NOME})\s*(\[.*)?$")
 NOME_T = rf"(?:{L}|')(?:{L}|['.,&()/+ -]|(?<=[\w -])\d)*?(?:{L}|[.)'+]|(?<=[\w -])\d)"
 TABELA = re.compile(rf"^\s*(\d+|-)\.\s*({NOME_T})#?\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(-?\d+)\s*(.*)$")
 TABELA_SEM_POS = re.compile(rf"^\s{{2,}}({NOME_T})\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(-?\d+)\s*(.*)$")
@@ -288,6 +292,22 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                             "gp": int(t.group(7)), "gc": int(t.group(8)), "pontos": int(t.group(9)),
                             "obs": t.group(10).strip(), "fora": fora, "_linha": i})
             viu_liga = viu_liga or not fora
+            continue
+        sr = SO_RESULTADO.match(linha) if not fora else None
+        if sr:
+            nota = (sr.group(4) or "").strip()
+            # o colchete só com o mês na linha de cima ("[Dec ?]", 2006; a leitura do jogo de cima o toma como nota): o
+            # dia não se sabe
+            ant = next((x.strip() for x in reversed(linhas[:i - 1]) if x.strip()), "")
+            so_mes = ant if re.fullmatch(r"\[\s*[A-Za-z]{3}\s*\?\s*\]", ant) else ""
+            jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": _data(nota, tp) or (None if so_mes else data),
+                          "marca_data": marca_data(nota, tp) if _data(nota, tp) else {} if so_mes else marca,
+                          "mandante": sr.group(1).strip(), "visitante": sr.group(3).strip(),
+                          "obs": nota.strip(" []") or (f"a página dá só o mês, sem o dia: {so_mes}" if so_mes else ""),
+                          "linha": s, "autores": "", "gm": None, "gv": None, "awd": False, "campo": None,
+                          "vencedor": None, "esp": {"bt": "vit_m", "lt": "vit_v", "drw": "emp"}[sr.group(2).rstrip(".")],
+                          "marca_resultado": sr.group(2)})
+            viu_liga = True
             continue
         a = AWD.match(linha)
         if a:

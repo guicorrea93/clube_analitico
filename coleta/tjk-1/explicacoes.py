@@ -54,13 +54,156 @@ JOGO_CORRIGE: dict = {}
 AWD_SEM_GOLS: set = set()
 # rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
 SEM_DATA_RODADA: dict = {}
-# o artilheiro pela lista da página (a soma dos gols com autor fica abaixo): temporada -> (jogador, clube, gols, fonte)
+# o artilheiro pela lista da página (a soma dos gols com autor fica abaixo ou não há gols): temporada -> (jogador, clube,
+# gols, fonte), ou a lista deles no empate. D-75: só com duas fontes que se conferem no nome e nos gols (RSSSF, Wikipédia en,
+# Wikipédia ru; as duas Wikipédias contam como duas pela D-312, porque divergem em outras temporadas: 1997, 2001, 2015;
+# TJK1-004, revisão de 02/01/2027). Ficam sem: 1993, 1994, 2013, 2017 e 2018 (só a Wikipédia ru), 1998 (a RSSSF dá 23 e
+# a ru, 23 na lista e 25 no artigo), 2015 (a ru dá 22 na lista e 7 no artigo; a en não tem) e 2021 (a en e a lista da ru
+# dão 18; a soma das súmulas do transfermarkt, com 362 de 368 gols, dá 19).
 ARTILHEIRO: dict = {
     # 2020: a soma das súmulas do transfermarkt (263 de 278 gols) fica abaixo dos 95%, mas as três fontes dão o mesmo
     "2020": ("Ilkhomdzhon Barotov", "Istaravshan (2017)", 18,
              "lista \"Topscorers\" da RSSSF (\"18 Ilhom Barotov (Istaravşan)\") e Wikipédia (\"top_goalscorer = Ilhomjon "
              "Barotov (18 goals)\"), que se conferem; a soma dos gols das súmulas do transfermarkt (87 de 90 jogos) também "
              "dá 18"),
+    "1992": ("Umed Alidodov", "Pamir Dushanbe", 11, "RSSSF (\"Top Scorers\": \"11 Umed Alidodov (Pamir)\") e Wikipédia en (\"top_goalscorer = Umed Alidodov (11)\"), que se conferem; a lista \"Лучшие бомбардиры всех сезонов\" da Wikipédia ru também dá 11"),
+    "1995": ("Zokir Berdikulov", "Istaravshan", 42, "Wikipédia en (\"top_goalscorer = Zokir Berdikulov (42)\") e Wikipédia ru (\"лучший бомбардир\", \"Зокир Бердикулов (Истравшан)\", 42), que se conferem (D-312: as duas divergem em outras temporadas, como 1997 e 2001)"),
+    "1996": ("Mukhiddin Izzatulloev", "Ravshan Kulob", 35, "Wikipédia en (\"top_goalscorer = Mukhiddin Izzatulloev (35)\") e Wikipédia ru (\"лучший бомбардир\", \"Мухиддин Иззатуллоев (Равшан)\", 35), que se conferem (D-312)"),
+    "1997": ("Rustam Usmonov", "Vakhsh Bokhtar", 20, "RSSSF (\"Top Scorers\": \"20 - Usmanov (Vakhsh)\") e Wikipédia en (\"top_goalscorer = Rustam Usmonov (20)\"), que se conferem; a Wikipédia ru dá 21"),
+    "1999": ("Oraz Nazarov", "Varzob Dushanbe", 27, "RSSSF (\"Top Scorers\": \"1. O.Nazarov (Varzob) 27\") e Wikipédia en (\"top_goalscorer = Oraz Nazarov (27)\"), que se conferem; a Wikipédia ru também dá 27"),
+    "2000": ("Mansur Khakimov", "FK Khujand", 28, "RSSSF (\"Top Scorers\": \"1.M.Khakimov (FK Khujand) 28\") e Wikipédia en (\"top_goalscorer = Mansur Khakimov (28)\"), que se conferem; a Wikipédia ru também dá 28 (a soma dos gols com autor do pacote, 261 de 311, fica abaixo)"),
+    "2001": ("Pirmurad Burhanov", "Regar-TadAZ", 19, "RSSSF (\"Top Scorers\": \"1.Burkhonov (Regar-TadAZ) 19\") e Wikipédia en (\"top_goalscorer = Pirmurad Burhanov (19)\"), que se conferem; a Wikipédia ru dá 20 no artigo da temporada e 19 na lista"),
+    "2002": ("Dzhomikhon Mukhidinov", "FK Khujand", 29, "RSSSF (\"Top Scorers\": \"Muhiddinov (Khujand) 29\") e Wikipédia en (\"top_goalscorer = Dzhomikhon Mukhidinov (29)\"), que se conferem; a Wikipédia ru também dá 29"),
+    "2003": ("Osim Boboev", "Regar-TadAZ", 38, "RSSSF (\"Top Scorers\": \"O. Boboyev (Regar-TadAZ) - 38 goals\") e Wikipédia en (\"top_goalscorer = Osim Boboev (38)\"), que se conferem; a Wikipédia ru também dá 38"),
+    "2004": ("Sukhrob Khamidov", "Regar-TadAZ", 33, "RSSSF (\"Top Scorers\": \"1.Suhrob Hamidov (Regar-TadAZ) 33\") e Wikipédia en (\"top_goalscorer = Sukhrob Khamidov (33)\"), que se conferem; a Wikipédia ru também dá 33"),
+    "2005": [("Ahtam Hamrokulov", "Vakhsh Bokhtar", 12, "RSSSF (\"Top Scorers\": \"1.Ahtam Hamrokulov (Vahsh) 12 / Nazir Rizomov (Vahsh) 12\") e Wikipédia en (\"top_goalscorer = Akhtam Khamrakulov (12) <br> Nazir Rizomov (12)\"), que se conferem; a Wikipédia ru dá só o Hamrokulov (12); o nome é o dos gols do pacote"),
+             ("Nazir Rizomov", "Vakhsh Bokhtar", 12, "RSSSF (\"Top Scorers\": \"1.Ahtam Hamrokulov (Vahsh) 12 / Nazir Rizomov (Vahsh) 12\") e Wikipédia en (\"top_goalscorer = Akhtam Khamrakulov (12) <br> Nazir Rizomov (12)\"), que se conferem; o nome é o dos gols do pacote")],
+    "2006": ("Fozil Sattorov", "TojikTelecom Qurghonteppa", 20, "RSSSF (\"Top Scorers\": \"1.Sattorov (TojikTelecom) 20\") e Wikipédia en (\"top_goalscorer = Fozil Sattorov (20)\"), que se conferem; a Wikipédia ru também dá 20"),
+    "2007": ("Sukhrob Hamidov", "Hima Dushanbe", 21, "RSSSF (\"Topscorers\": \"21 Sukhrob Hamidov (Hima)\") e Wikipédia en (\"top_goalscorer = Sukhrob Khamidov (21)\"), que se conferem; a Wikipédia ru também dá 21; o nome é o dos gols do pacote"),
+    "2008": ("Numonjon Hakimov", "Parvoz Bobojon Ghafurov", 30, "Wikipédia en (\"top_goalscorer = Numonjon Hakimov (30)\") e Wikipédia ru (\"лучший бомбардир\", \"Нумон Хакимов (Парвоз Бободжан Гафуров)\", 30), que se conferem (D-312); o \"Top scorer\" da RSSSF de 2008 é o da repescagem de acesso"),
+    "2009": ("Numonjon Hakimov", "Vakhsh Bokhtar", 15, "Wikipédia en (\"top_goalscorer = Numonjon Hakimov (15)\") e Wikipédia ru (\"лучший бомбардир\", \"Нумон Хакимов (Вахш)\", 15), que se conferem (D-312)"),
+    "2010": ("Yusuf Rabiev", "Istiqlol", 30, "RSSSF (\"Topscorer\": \"30 Yusuf Rabiev (Istiqlol)\") e Wikipédia en (\"top_goalscorer = Yusuf Rabiev (30)\"), que se conferem; a Wikipédia ru também dá 30"),
+    "2011": ("Yusuf Rabiev", "Istiqlol", 32, "Wikipédia en (\"top_goalscorer = Yusuf Rabiev (32)\") e Wikipédia ru (\"лучший бомбардир\", \"Юсуф Рабиев (Истиклол)\", 32), que se conferem (D-312)"),
+    "2012": ("Dilshod Vasiev", "Istiqlol", 24, "Wikipédia en (\"top_goalscorer = Dilshod Vasiev (24)\") e Wikipédia ru (\"лучший бомбардир\", \"Дилшод Васиев (Истиклол)\", 24), que se conferem (D-312)"),
+    "2014": ("Dilshod Vasiev", "Istiqlol", 15, "Wikipédia en (\"top_goalscorer = Dilshod Vasiev (15)\") e Wikipédia ru (\"лучший бомбардир\", \"Дилшод Васиев («Истиклол»)\", 15), que se conferem (D-312)"),
+    "2016": ("Manuchekhr Dzhalilov", "Istiqlol", 22, "Wikipédia en (\"top_goalscorer = Manuchekhr Dzhalilov (22)\") e Wikipédia ru (\"лучший бомбардир\", \"Манучехр Джалилов (Истиклол)\", 22, e a lista), que se conferem (D-312; TJK1-004)"),
+    "2019": ("Sheriddin Boboev", "Istiqlol", 16, "Wikipédia en (\"top_goalscorer = Sheriddin Boboev (16)\") e a lista \"Лучшие бомбардиры всех сезонов\" da Wikipédia ru (\"Шериддин Бобоев\", «Истиклол», 16), que se conferem (D-312; a ru não tem o artigo da temporada)"),
+}
+# D-313 e regra comum (d) (revisão de 02/01/2027; TJK1-003): as grafias do mesmo jogador num nome só, nos gols e nos
+# cartões. No mesmo clube e temporada: a letra trocada ou dobrada ("Kasirov"/"Kassirov", 2000); entre temporadas, só no
+# mesmo clube em temporadas seguidas (a transliteração russa do transfermarkt, "Manuchekhr Dzhalilov", e a tajique da
+# RSSSF, "Manuchehr Jalilov"): fica a grafia do transfermarkt (fonte com o id do jogador), senão a mais usada. Ficam
+# separados, na dúvida: os nomes curtos sem prova ("Yuldashev"/"E.Yuldashev", "Hamidov"/"Suhrob Hamidov"), as
+# iniciais diferentes ("Kh.Sharipov"/"S.Sharipov"), "Umedzhon" x "Umardzhon Sharipov" (Vakhsh 2021, os dois na mesma
+# temporada), "Sunatullo Ismoilov" x "Sunatullo Ismoilov I" (Vakhsh 2025) e quem mudou de clube ou pulou uma temporada.
+# O Kuiko do Parvoz de 2026 (três grafias da RSSSF: "Daniel Kuiko", "Duah D. Kuiko", "Duah Kuiko"): o mesmo jogador (o
+# sobrenome raro, o mesmo clube e temporada; "Duah D." junta as duas formas).
+# (temporada, clube, grafia da fonte) -> grafia que fica
+GRAFIA_AUTOR: dict = {
+    ("2026", "Parvoz Bobojon Ghafurov", "Daniel Kuiko"): "Duah D. Kuiko",
+    ("2026", "Parvoz Bobojon Ghafurov", "Duah Kuiko"): "Duah D. Kuiko",
+    ("2000", "Khuja Karim Gozimalik", "Kasirov"): "Kassirov",
+    ("2000", "Lokomotiv Dushanbe", "Rakhmatulloyev"): "Rakhmatullayev",
+    ("2000", "Regar-TadAZ", "Burkhonov"): "Burkhanov",
+    ("2000", "Regar-TadAZ", "Sattarov"): "Sattorov",
+    ("2000", "Regar-TadAZ", "Tukhgayev"): "Tukhtayev",
+    ("2000", "Regar-TadAZ", "Turdiyev"): "Turdyyev",
+    ("2000", "Regar-TadAZ", "Umarbayev"): "Umarboyev",
+    ("2000", "Varzob Dushanbe", "Ergashev"): "Irgashev",
+    ("2000", "Varzob Dushanbe", "Knietel"): "Knitel",
+    ("2000", "Varzob Dushanbe", "Ryabiyev"): "Rabiyev",
+    ("2001", "FK Khujand", "E.Yuldoshev"): "E.Yuldashev",
+    ("2006", "Vakhsh Bokhtar", "Atkham Hamrokulov"): "Ahtam Hamrokulov",
+    ("2007", "Vakhsh Bokhtar", "Atkham Hamrokulov"): "Ahtam Hamrokulov",
+    ("2008", "Parvoz Bobojon Ghafurov", "Jomikhon Muhiddinov"): "Djomikhon Mukhiddinov",
+    ("2022", "CSKA Pamir Dushanbe", "Asadbek Jurabekzoda"): "Asadbek Dzhurabekzoda",
+    ("2022", "CSKA Pamir Dushanbe", "Izzatullo Röziyev"): "Izzatullo Ruziev",
+    ("2022", "CSKA Pamir Dushanbe", "Komron Ibrohimov"): "Komron Ibrokhimov",
+    ("2022", "CSKA Pamir Dushanbe", "Sharafjon Solehov"): "Sharafdzhon Solekhov",
+    ("2022", "CSKA Pamir Dushanbe", "Xurshed Abdulloyev"): "Khurshed Abdulloev",
+    ("2022", "CSKA Pamir Dushanbe", "Xurshed-Timur Jurayev"): "Khurshed-Timur Dzhuraev",
+    ("2022", "Eskhata Khujand", "Dilshodjon Bozorov"): "Dilshod Bozorov",
+    ("2022", "Eskhata Khujand", "Mubinjon Mu'minov"): "Mubindzhon Muminov",
+    ("2022", "Eskhata Khujand", "Oybek Abdughafforov"): "Oybek Abdugafforov",
+    ("2022", "Eskhata Khujand", "Rustam Saburov"): "Rustamdzhon Saburov",
+    ("2022", "Eskhata Khujand", "Sanjar Rixsiboyev"): "Sanzhar Rikhsiboev",
+    ("2022", "Eskhata Khujand", "Shahzod Abdurahimov"): "Shakhzod Abdurakhimov",
+    ("2022", "FK Khujand", "Jahongir Ergashev"): "Jakhongir Ergashev",
+    ("2022", "FK Khujand", "Tohir Malodöstov"): "Tokhir Malodustov",
+    ("2022", "FK Khujand", "Xushnudbek Bozorov"): "Khushnud Bozorov",
+    ("2022", "Fayzkand Hulbuk", "Dorobjon Ergashev"): "Dorobdzhon Ergashev",
+    ("2022", "Fayzkand Hulbuk", "Shavkati Xotam"): "Shavkati Khotam",
+    ("2022", "Istaravshan (2017)", "Huseyn Nurmatov"): "Khuseyn Nurmatov",
+    ("2022", "Istaravshan (2017)", "Ja'far Ismoilov"): "Jafar Ismoilov",
+    ("2022", "Istiqlol", "Alijon Karomatullozoda"): "Alidzhon Karomatullozoda",
+    ("2022", "Istiqlol", "Manuchehr Jalilov"): "Manuchekhr Dzhalilov",
+    ("2022", "Istiqlol", "Muhammadjon Rahimov"): "Mukhammadjon Rakhimov",
+    ("2022", "Istiqlol", "Shervonii Mabatshoyev"): "Shervoni Mabatshoev",
+    ("2022", "Ravshan Kulob", "Abdurahmon Nozimov"): "Abdurakhmon Nozimov",
+    ("2022", "Ravshan Kulob", "Shodijon Murodov"): "Shodidzhon Murodov",
+    ("2022", "Regar-TadAZ", "Firöz Karayev"): "Firuz Karaev",
+    ("2022", "Regar-TadAZ", "Sherzod Mahamadiyev"): "Sherzod Makhamadiev",
+    ("2022", "Vakhsh Bokhtar", "Muhammadjon Naskov"): "Mukhammad Naskov",
+    ("2022", "Vakhsh Bokhtar", "Nuriddin Xamrokulov"): "Nuriddin Khamrokulov",
+    ("2022", "Vakhsh Bokhtar", "Parviz Baki-Axunov"): "Parviz Baki-Akhunov",
+    ("2022", "Vakhsh Bokhtar", "Tohirjon Taghoyzoda"): "Tokhirdzhon Tagoyzoda",
+    ("2022", "Vakhsh Bokhtar", "Umarjon Sharipov"): "Umardzhon Sharipov",
+    ("2025", "Barkchi Hisor", "Azizbek Daliyev"): "Azizbek Daliev",
+    ("2025", "Barkchi Hisor", "Mehrubon Hamidov"): "Mekhrubon Khamidov",
+    ("2025", "Barkchi Hisor", "Sherzod Rajabov"): "Sherzod Radzhabov",
+    ("2025", "CSKA Pamir Dushanbe", "Abduxalil Boronov"): "Abdukhalil Boronov",
+    ("2025", "CSKA Pamir Dushanbe", "Isroil Xolov"): "Isroil Kholov",
+    ("2025", "CSKA Pamir Dushanbe", "Jonibek Sharipov"): "Dzhonibek Sharipov",
+    ("2025", "CSKA Pamir Dushanbe", "Komron Ibrohimov"): "Komron Ibrokhimov",
+    ("2025", "CSKA Pamir Dushanbe", "Komroni Mirzoxon"): "Komroni Mirzokhon",
+    ("2025", "CSKA Pamir Dushanbe", "Muhammadiqbol Davlatov"): "Mukhammadikbol Davlatov",
+    ("2025", "CSKA Pamir Dushanbe", "Shahboz Habibov"): "Shakhboz Khabibov",
+    ("2025", "Eskhata Khujand", "Dilshodjon Karimov"): "Dilshodzhon Karimov",
+    ("2025", "Eskhata Khujand", "Hojī Abdumanon"): "Khodzhi Abdumanon",
+    ("2025", "Eskhata Khujand", "Ibrohim Eshonxonov"): "Ibrokhim Eshonkhonov",
+    ("2025", "Eskhata Khujand", "Mubinjon Mūminov"): "Mubindzhon Muminov",
+    ("2025", "Eskhata Khujand", "Sanjar Rixsiboyev"): "Sanzhar Rikhsiboev",
+    ("2025", "FK Khujand", "Davronjon Ergashev"): "Davronzhon Ergashev",
+    ("2025", "FK Khujand", "Firūz Qarayev"): "Firuz Karaev",
+    ("2025", "FK Khujand", "Shuhratjon Shonazarov"): "Shukhratdzhon Shonazarov",
+    ("2025", "Istaravshan (2017)", "Farhod Amiri"): "Farkhod Amiri",
+    ("2025", "Istaravshan (2017)", "Ilhomjon Barotov"): "Ilkhomdzhon Barotov",
+    ("2025", "Istaravshan (2017)", "Mirzohid Mirzamahmudov"): "Mirzokhid Mirzamakhmudov",
+    ("2025", "Istiqlol", "Ahtam Nazarov"): "Akhtam Nazarov",
+    ("2025", "Istiqlol", "Alisher Jalilov"): "Alisher Dzhalilov",
+    ("2025", "Istiqlol", "Amirbek Jūraboyev"): "Amirbek Dzhuraboev",
+    ("2025", "Istiqlol", "Ehson Panjshanbe"): "Ekhson Pandzhshanbe",
+    ("2025", "Istiqlol", "Manuchehr Jalilov"): "Manuchekhr Dzhalilov",
+    ("2025", "Istiqlol", "Sodiqjon Qurbonov"): "Sodikdzhon Kurbonov",
+    ("2025", "Panjsher Balkh", "Ramazon Chillayev"): "Ramazon Chilaev",
+    ("2025", "Ravshan Kulob", "Andrij Markovyč"): "Andriy Markovych",
+    ("2025", "Ravshan Kulob", "Azizbek Haitov"): "Azizbek Khaitov",
+    ("2025", "Ravshan Kulob", "Jamshed Maxsumov"): "Dzhamshed Maksumov",
+    ("2025", "Ravshan Kulob", "Sorbon Ghiyosov"): "Sorbon Giyosov",
+    ("2025", "Regar-TadAZ", "Baxtiyor Qalandarov"): "Bakhtiyor Kalandarov",
+    ("2025", "Regar-TadAZ", "Sharafjon Solehov"): "Sharafdzhon Solekhov",
+    ("2025", "Regar-TadAZ", "Sherzod Mahamadiyev"): "Sherzod Makhamadiev",
+    ("2025", "Regar-TadAZ", "Shuhrat Elmurodov"): "Shukhrat Elmurodov",
+    ("2025", "Vakhsh Bokhtar", "Nuriddin Hamroqulov"): "Nuriddin Khamrokulov",
+    ("2025", "Vakhsh Bokhtar", "Tohir Taghoyzoda"): "Tohirjon Taghoyzoda",
+    ("2026", "Barkchi Hisor", "Azizbek Daliyev"): "Azizbek Daliev",
+    ("2026", "CSKA Pamir Dushanbe", "Abduxalil Boronov"): "Abdukhalil Boronov",
+    ("2026", "CSKA Pamir Dushanbe", "Jonibek Sharipov"): "Dzhonibek Sharipov",
+    ("2026", "CSKA Pamir Dushanbe", "Komron Ibrohimov"): "Komron Ibrokhimov",
+    ("2026", "CSKA Pamir Dushanbe", "Komroni Mirzoxon"): "Komroni Mirzokhon",
+    ("2026", "CSKA Pamir Dushanbe", "Muhammadiqbol Davlatov"): "Mukhammadikbol Davlatov",
+    ("2026", "Eskhata Khujand", "Hojī Abdumanon"): "Khodzhi Abdumanon",
+    ("2026", "Eskhata Khujand", "Mubinjon Mūminov"): "Mubindzhon Muminov",
+    ("2026", "Eskhata Khujand", "Sanjar Rixsiboyev"): "Sanzhar Rikhsiboev",
+    ("2026", "FK Khujand", "Davronjon Ergashev"): "Davronzhon Ergashev",
+    ("2026", "Istiqlol", "Alisher Jalilov"): "Alisher Dzhalilov",
+    ("2026", "Istiqlol", "Amirbek Jūraboyev"): "Amirbek Dzhuraboev",
+    ("2026", "Istiqlol", "Ehson Panjshanbe"): "Ekhson Pandzhshanbe",
+    ("2026", "Istiqlol", "Sodiqjon Qurbonov"): "Sodikdzhon Kurbonov",
+    ("2026", "Ravshan Kulob", "Jamshed Maxsumov"): "Dzhamshed Maksumov",
+    ("2026", "Regar-TadAZ", "Baxtiyor Qalandarov"): "Bakhtiyor Kalandarov",
+    ("2026", "Regar-TadAZ", "Sherzod Mahamadiyev"): "Sherzod Makhamadiev",
+    ("2026", "Vakhsh Bokhtar", "Nuriddin Hamroqulov"): "Nuriddin Khamrokulov",
 }
 # o vice trocado por outra fonte: temporada -> (vice, motivo)
 VICE: dict = {}
@@ -68,6 +211,9 @@ TABELA_RSSSF: dict = {
     "1993": "a tabela da RSSSF dá 30 jogos ao Khulbuk Vose (o Hulbuk Vose), mas 7-6-15 somam 28, e a soma da tabela tem 2 "
             "vitórias a mais que derrotas (205 e 203): faltam 2 derrotas do Khulbuk, provavelmente dois jogos dados aos "
             "adversários; a Wikipédia dá 28 jogos com os mesmos números; fica a tabela da RSSSF como está",
+    "2004": "a tabela da RSSSF conta o Uroteppa x Safarbek Karimov da 36ª rodada (derrota dada aos dois, \"Awarded 0-3 "
+            "against both\") com 3 gols contra cada um; o jogo fica sem placar (D-229), e a tabela dos jogos dá 3 gols "
+            "contra a menos ao Istaravshan (62 x 65) e ao Khuja Karim Gozimalik (176 x 179); fica a tabela da RSSSF",
     "2011": "os jogos do ogol não fecham a tabela da RSSSF (igual à da Wikipédia) em 3 clubes: Barkchi Hisor (o Energetik) "
             "79-63 nos jogos e 78-64 na tabela; Khayr Vahdat 16-3-21 e 59-63 x 17-3-20 e 61-59; CSKA Pamir 17-4-19 e 68-68 x "
             "16-4-20 e 65-69; a busca dos placares mostra que a tabela fecha com o CSKA Pamir 3-0 Khayr de 19/10 como 0-1 e "
@@ -113,6 +259,13 @@ CIDADE_EPOCA = {
     "Saykhun Chkalovsk": [(1992, 1992, "Khujand", "RSSSF 1992: \"Saikhun Khodjent\"; Wikipédia ru \"Сайхун\": \"1992 — "
                                                   "«Сайхун» (Худжанд). 1993-1995 — «Сайхун» (Чкаловск)\"; o mesmo clube, "
                                                   "decisão do Guilherme de 24/12/2026")],
+    # regra comum (g) de 02/01/2027: as outras mudanças de cidade do mesmo clube (clubes_tjk.py)
+    "Parvoz Bobojon Ghafurov": [(2003, 2003, "Chkalovsk", "RSSSF 2003: \"Aviator Chkalovsk\"; RSSSF 2004: \"Aviator "
+                                                         "relocated from Chkalovsk to neighboring Bobojon Gafurov early in "
+                                                         "the season\"")],
+    "Barkchi Hisor": [(2007, 2017, "Dushanbe", "RSSSF: \"Energetik Dushanbe\" (2007 a 2014), \"Barki Tajik Dushanbe\" "
+                                                "(2015) e \"Barki (Dushanbe)\" (2016 e 2017); RSSSF 2018: o Barki mudou "
+                                                "de Dushanbe para Hisor")],
 }
 # a conferência do rebaixamento (parecer da revisão de 30/12/2026): o leitor só via "relegat" na linha da tabela; aqui,
 # por prova, quem entra ou sai da marca, conferido contra a temporada seguinte: (temporada, clube) -> (rebaixado, nota)
@@ -120,12 +273,35 @@ REBAIXAMENTO = {
     ("1995", "Shukhrat"): (False, "sem a marca de rebaixado: a RSSSF põe \"[relegated?]\" (com interrogação) e o clube "
                                   "acima da linha de corte, que fica entre o 14º e o 15º; a Wikipédia marca só o Saykhun "
                                   "(\"status_SC=R\"); o Shukhrat não está em 1996, mas nenhuma fonte prova a queda"),
-    ("1999", "Lokomotiv Dushanbe"): (False, "sem a marca de rebaixado: a RSSSF de 1999 dá \"Relegated\", mas o clube "
-                                            "jogou a 1ª divisão de 2000 (RSSSF e Wikipédia de 2000, 10º): o rebaixamento "
-                                            "não valeu"),
-    ("1999", "Vakhsh Bokhtar"): (False, "sem a marca de rebaixado: a RSSSF de 1999 dá \"Relegated\" ao Nuri Vakhsh, mas o "
-                                        "clube jogou a 1ª divisão de 2000 (RSSSF e Wikipédia de 2000: Vakhsh Qorghonteppa, "
-                                        "7º): o rebaixamento não valeu"),
+    # D-319 (02/01/2027; TJK1-001): quem caiu no campo e ficou na 1ª divisão pela saída de outros fica com a marca e a nota
+    ("1999", "Lokomotiv Dushanbe"): (True, "rebaixado no campo (RSSSF 1999: abaixo da linha de corte, \"Relegated\"); "
+                                           "jogou a 1ª divisão de 2000 (RSSSF e Wikipédia de 2000, 10º) porque outros "
+                                           "saíram (o Saddam Sarband, o Bofanda, o Hulbuk Vose e o Istaravshan não jogaram "
+                                           "a de 2000) e a federação admitiu quem tinha dinheiro (RSSSF 2000: \"any club "
+                                           "having appropriate funds will be admitted\"): fica com a marca (D-319)"),
+    ("1999", "Vakhsh Bokhtar"): (True, "rebaixado no campo (RSSSF 1999: \"Nuri Vakhsh ... Relegated\", abaixo da linha de "
+                                       "corte); jogou a 1ª divisão de 2000 (RSSSF e Wikipédia de 2000: Vakhsh Qorghonteppa, "
+                                       "7º) porque outros saíram e a federação admitiu quem tinha dinheiro (RSSSF 2000: "
+                                       "\"any club having appropriate funds will be admitted\"): fica com a marca (D-319)"),
+    ("2008", "CSKA Pamir Dushanbe"): (True, "rebaixado no campo: o último, abaixo da linha de corte da RSSSF (e desistiu em "
+                                            "novembro); ficou na 1ª divisão de 2009 pela saída de outros (RSSSF 2008: "
+                                            "\"eventually CSKA Pomir remained at first level after Dinamo, TojikTelecom and "
+                                            "Saroykamar withdrew or were excluded for 2009\"): fica com a marca (D-319)"),
+    # TJK1-002: as saídas da liga que não são queda no campo (sem a marca, com a nota)
+    ("1998", "Shodmon Hisor"): (False, "sem a marca de rebaixado: excluído da liga de 1999 por não pagar a taxa de "
+                                       "inscrição (RSSSF 1999: \"Shodmon and SKA Pamir Dushanbe were excluded from the 1999 "
+                                       "league for not paying their participation fees\")"),
+    ("1998", "CSKA Pamir Dushanbe"): (False, "sem a marca de rebaixado: excluído da liga de 1999 por não pagar a taxa de "
+                                             "inscrição (RSSSF 1999: \"Shodmon and SKA Pamir Dushanbe were excluded from the "
+                                             "1999 league for not paying their participation fees\")"),
+    **{("2003", _c): (False, "sem a marca de rebaixado: a liga foi reduzida a 10 clubes em 2004 e o clube saiu da 1ª "
+                             "divisão, sem ser pela posição (RSSSF 2003: \"league reduced to 10 teams 2004; the clubs "
+                             "marked * disappeared from the top level\")")
+       for _c in ("Farrukh Hisor", "CSKA Pamir Dushanbe", "Poisk Dushanbe", "Dinamo Dushanbe", "Panjsher Balkh",
+                  "Umed Dushanbe", "Hosilot Farkhor", "Oriyono Dushanbe")},
+    **{("2008", _c): (False, "sem a marca de rebaixado: desistiu ou foi excluído da liga de 2009 (RSSSF 2008: \"Dinamo, "
+                             "TojikTelecom and Saroykamar withdrew or were excluded for 2009\")")
+       for _c in ("Dinamo Dushanbe", "TojikTelecom Qurghonteppa", "Saroykamar Panj")},
     ("2006", "Dinamo Dushanbe"): (True, "rebaixado pela RSSSF (\"Relegated\") e pela Wikipédia (\"status_DD=R\"); em 2007 o "
                                         "Dinamo fica na 1ª divisão pela fusão com o Oriyono (RSSSF 2007: \"Oriyono Dushanbe "
                                         "were renamed Dinamo Dushanbe\"; a Wikipédia \"Dynamo Dushanbe\": \"merged with "

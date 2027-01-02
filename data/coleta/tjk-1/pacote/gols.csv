@@ -44,7 +44,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0006,CSKA Pamir Dushanbe,Yusufjonov,89,,normal,RSSSF
 2000-0007,Regar-TadAZ,Tukhtayev,1,,normal,RSSSF
 2000-0007,Regar-TadAZ,Sattorov,2,,normal,RSSSF
-2000-0007,Regar-TadAZ,Burkhonov,25,,normal,RSSSF
+2000-0007,Regar-TadAZ,Burkhanov,25,,normal,RSSSF
 2000-0007,Regar-TadAZ,Rajabov,47,,normal,RSSSF
 2000-0008,Lokomotiv Dushanbe,Nosyrov,82,,penalti,RSSSF
 2000-0008,FK Khujand,Dadabayev,71,,normal,RSSSF
@@ -59,8 +59,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0011,FK Khujand,E.Yuldashev,7,,normal,RSSSF
 2000-0011,FK Khujand,E.Yuldashev,17,,normal,RSSSF
 2000-0011,FK Khujand,E.Yuldashev,71,,normal,RSSSF
-2000-0013,Lokomotiv Dushanbe,Rakhmatulloyev,88,,normal,RSSSF
-2000-0013,Khuja Karim Gozimalik,Kasirov,20,,normal,RSSSF
+2000-0013,Lokomotiv Dushanbe,Rakhmatullayev,88,,normal,RSSSF
+2000-0013,Khuja Karim Gozimalik,Kassirov,20,,normal,RSSSF
 2000-0013,Khuja Karim Gozimalik,Yerov,75,,normal,RSSSF
 2000-0014,Varzob Dushanbe,Zardov,36,,normal,RSSSF
 2000-0014,Varzob Dushanbe,Knitel,68,,normal,RSSSF
@@ -82,7 +82,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0018,CSKA Pamir Dushanbe,Khojamov,20,,normal,RSSSF
 2000-0018,CSKA Pamir Dushanbe,Subbotin,76,,normal,RSSSF
 2000-0018,Vakhsh Bokhtar,Tajiyev,89,,normal,RSSSF
-2000-0019,Varzob Dushanbe,Ergashev,69,,normal,RSSSF
+2000-0019,Varzob Dushanbe,Irgashev,69,,normal,RSSSF
 2000-0019,Varzob Dushanbe,Ashurmamadov,89,,normal,RSSSF
 2000-0020,Umed Dushanbe,Tabaraliyev,5,,normal,RSSSF
 2000-0020,Umed Dushanbe,Khuseynov,18,,normal,RSSSF
@@ -91,8 +91,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0020,Umed Dushanbe,Baymuratov,45,,normal,RSSSF
 2000-0020,Ravshan Kulob,Mirakhmedov,7,,normal,RSSSF
 2000-0020,Ravshan Kulob,Isakov,21,,normal,RSSSF
-2000-0021,Regar-TadAZ,Turdiyev,22,,normal,RSSSF
-2000-0021,Regar-TadAZ,Tukhgayev,29,,normal,RSSSF
+2000-0021,Regar-TadAZ,Turdyyev,22,,normal,RSSSF
+2000-0021,Regar-TadAZ,Tukhtayev,29,,normal,RSSSF
 2000-0021,Regar-TadAZ,Nemeshkalo,35,,normal,RSSSF
 2000-0021,Regar-TadAZ,Nemeshkalo,81,,normal,RSSSF
 2000-0021,Regar-TadAZ,Umarov,66,,normal,RSSSF
@@ -117,8 +117,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0026,Ravshan Kulob,Abdulkhayrov,55,,normal,RSSSF
 2000-0026,Ravshan Kulob,Abdulkhayrov,88,,normal,RSSSF
 2000-0026,Regar-TadAZ,Tukhtasov,14,,normal,RSSSF
-2000-0026,Regar-TadAZ,Sattarov,35,,normal,RSSSF
-2000-0026,Regar-TadAZ,Burkhonov,44,,normal,RSSSF
+2000-0026,Regar-TadAZ,Sattorov,35,,normal,RSSSF
+2000-0026,Regar-TadAZ,Burkhanov,44,,normal,RSSSF
 2000-0027,Vakhsh Bokhtar,Barotov,15,,normal,RSSSF
 2000-0027,Vakhsh Bokhtar,Shirinov,22,,normal,RSSSF
 2000-0027,Vakhsh Bokhtar,Shirinov,30,,normal,RSSSF
@@ -127,7 +127,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0027,Vakhsh Bokhtar,Musoyev,71,,normal,RSSSF
 2000-0036,CSKA Pamir Dushanbe,Subbotin,45,,normal,RSSSF
 2000-0036,CSKA Pamir Dushanbe,Mukimov,80,,normal,RSSSF
-2000-0036,Varzob Dushanbe,Ryabiyev,75,,normal,RSSSF
+2000-0036,Varzob Dushanbe,Rabiyev,75,,normal,RSSSF
 2000-0036,Varzob Dushanbe,Ashurmamadov,87,,normal,RSSSF
 2000-0037,Regar-TadAZ,Burkhanov,17,,normal,RSSSF
 2000-0037,Regar-TadAZ,Burkhanov,59,,normal,RSSSF
@@ -153,7 +153,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0041,Varzob Dushanbe,Irgashev,71,,normal,RSSSF
 2000-0041,Varzob Dushanbe,Rabiyev,63,,normal,RSSSF
 2000-0041,Varzob Dushanbe,Rabiyev,77,,normal,RSSSF
-2000-0041,Varzob Dushanbe,Knietel,81,,normal,RSSSF
+2000-0041,Varzob Dushanbe,Knitel,81,,normal,RSSSF
 2000-0042,Regar-TadAZ,Sattorov,,,normal,RSSSF
 2000-0043,CSKA Pamir Dushanbe,Subbotin,4,,normal,RSSSF
 2000-0043,CSKA Pamir Dushanbe,Subbotin,5,,normal,RSSSF
@@ -191,7 +191,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0052,CSKA Pamir Dushanbe,Abdurazzakov,60,,normal,RSSSF
 2000-0052,CSKA Pamir Dushanbe,Shishkov,78,,normal,RSSSF
 2000-0053,Vakhsh Bokhtar,Baratov,65,,normal,RSSSF
-2000-0053,Regar-TadAZ,Umarbayev,54,,normal,RSSSF
+2000-0053,Regar-TadAZ,Umarboyev,54,,normal,RSSSF
 2000-0053,Regar-TadAZ,Fayzullayev,64,,normal,RSSSF
 2000-0053,Regar-TadAZ,Tagayev,89,,normal,RSSSF
 2000-0054,Varzob Dushanbe,Rabiyev,17,,normal,RSSSF
@@ -211,7 +211,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0061,Panjsher Balkh,Zakirov,34,,normal,RSSSF
 2000-0061,Panjsher Balkh,Rizomov,40,,normal,RSSSF
 2000-0061,Vakhsh Bokhtar,N.Khakimov,85,,normal,RSSSF
-2000-0062,Khuja Karim Gozimalik,Kasirov,25,,normal,RSSSF
+2000-0062,Khuja Karim Gozimalik,Kassirov,25,,normal,RSSSF
 2000-0062,Khuja Karim Gozimalik,Saidov,65,,normal,RSSSF
 2000-0062,Khuja Karim Gozimalik,Saidov,72,,normal,RSSSF
 2000-0062,Regar-TadAZ,Tabarov,14,,normal,RSSSF
@@ -249,7 +249,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0068,Varzob Dushanbe,Alidodov,,,normal,RSSSF
 2000-0068,Varzob Dushanbe,Khabibullayev,,,normal,RSSSF
 2000-0068,Varzob Dushanbe,Kurbanov,,,normal,RSSSF
-2000-0069,Regar-TadAZ,Umarbayev,11,,normal,RSSSF
+2000-0069,Regar-TadAZ,Umarboyev,11,,normal,RSSSF
 2000-0069,Regar-TadAZ,Turdyyev,61,,normal,RSSSF
 2000-0069,Ravshan Kulob,Mirakhmedov,25,,normal,RSSSF
 2000-0069,Ravshan Kulob,S.Odinayev,80,,penalti,RSSSF
@@ -283,7 +283,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0003,Varzob Dushanbe,Alidodov,37,,normal,RSSSF
 2001-0003,Varzob Dushanbe,Rabiyev,49,,normal,RSSSF
 2001-0003,Varzob Dushanbe,Rabiyev,63,,normal,RSSSF
-2001-0004,FK Khujand,E.Yuldoshev,88,,normal,RSSSF
+2001-0004,FK Khujand,E.Yuldashev,88,,normal,RSSSF
 2001-0005,Khuja Karim Gozimalik,Muminov,35,,normal,RSSSF
 2001-0005,Khuja Karim Gozimalik,Kassirov,56,,normal,RSSSF
 2001-0005,Khuja Karim Gozimalik,Kassirov,61,,normal,RSSSF
@@ -342,8 +342,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0082,Regar-TadAZ,Maruf Rustamov,,,normal,RSSSF
 2005-0086,Vakhsh Bokhtar,Asliddin Habibulloyev,90,2,penalti,RSSSF
 2005-0086,Parvoz Bobojon Ghafurov,Muboriz Asadbekov,47,,normal,RSSSF
-2006-0006,Vakhsh Bokhtar,Atkham Hamrokulov,48,,normal,RSSSF
-2006-0010,Vakhsh Bokhtar,Atkham Hamrokulov,76,,normal,RSSSF
+2006-0006,Vakhsh Bokhtar,Ahtam Hamrokulov,48,,normal,RSSSF
+2006-0010,Vakhsh Bokhtar,Ahtam Hamrokulov,76,,normal,RSSSF
 2007-0001,Barkchi Hisor,Mirzobek Mirzoev,36,,normal,RSSSF
 2007-0001,Barkchi Hisor,Mirzobek Mirzoev,84,,normal,RSSSF
 2007-0001,Barkchi Hisor,Bakhodur Sharipov,38,,normal,RSSSF
@@ -400,14 +400,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0017,FK Khujand,Husayn Jalolov,68,,normal,RSSSF
 2007-0017,CSKA Pamir Dushanbe,Parvez Tursunov,34,,normal,RSSSF
 2007-0017,CSKA Pamir Dushanbe,Parvez Tursunov,41,,normal,RSSSF
-2007-0018,Vakhsh Bokhtar,Atkham Hamrokulov,35,,normal,RSSSF
+2007-0018,Vakhsh Bokhtar,Ahtam Hamrokulov,35,,normal,RSSSF
 2007-0018,Vakhsh Bokhtar,Mehrob Zaurbekov,51,,normal,RSSSF
 2007-0019,Dinamo Dushanbe,Samad Shokhzuhurov,20,,normal,RSSSF
 2007-0019,Regar-TadAZ,Ibrohim Rabimov,3,,normal,RSSSF
 2007-0019,Regar-TadAZ,Khurshed Makhmudov,57,,normal,RSSSF
 2007-0019,Regar-TadAZ,Mansur Hakimov,75,,normal,RSSSF
 2007-0020,Barkchi Hisor,Bakhodur Sharipov,38,,penalti,RSSSF
-2007-0020,Vakhsh Bokhtar,Atkham Hamrokulov,32,,normal,RSSSF
+2007-0020,Vakhsh Bokhtar,Ahtam Hamrokulov,32,,normal,RSSSF
 2007-0020,Vakhsh Bokhtar,Abdukayum Karaboev,44,,normal,RSSSF
 2007-0021,Regar-TadAZ,Mansur Hakimov,8,,normal,RSSSF
 2007-0022,Hima Dushanbe,Komil Saidov,18,,normal,RSSSF
@@ -460,7 +460,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0039,Parvoz Bobojon Ghafurov,Muboriz Asadbekov,37,,normal,RSSSF
 2007-0040,Hima Dushanbe,Sukhrob Hamidov,45,,penalti,RSSSF
 2008-0001,Vakhsh Bokhtar,Yusuf Rabiyev,75,,normal,RSSSF
-2008-0001,Parvoz Bobojon Ghafurov,Jomikhon Muhiddinov,80,,normal,RSSSF
+2008-0001,Parvoz Bobojon Ghafurov,Djomikhon Mukhiddinov,80,,normal,RSSSF
 2008-0001,Parvoz Bobojon Ghafurov,Anvar Norqulov,89,,normal,RSSSF
 2008-0003,TojikTelecom Qurghonteppa,Mirzoyev,90,,normal,RSSSF
 2008-0004,Guardia Dushanbe,Muhamedaliyev,10,,normal,RSSSF
@@ -1125,35 +1125,35 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0002,Regar-TadAZ,Faridun Davlatov,90,1,normal,RSSSF
 2022-0002,Ravshan Zafarobod,Behruz Do'stmurodov,54,,normal,RSSSF
 2022-0002,Ravshan Zafarobod,Baxtiyor Zaripov,55,,normal,RSSSF
-2022-0003,Eskhata Khujand,Shahzod Abdurahimov,90,3,normal,RSSSF
-2022-0004,Vakhsh Bokhtar,Tohirjon Taghoyzoda,7,,normal,RSSSF
-2022-0004,Vakhsh Bokhtar,Parviz Baki-Axunov,21,,normal,RSSSF
+2022-0003,Eskhata Khujand,Shakhzod Abdurakhimov,90,3,normal,RSSSF
+2022-0004,Vakhsh Bokhtar,Tokhirdzhon Tagoyzoda,7,,normal,RSSSF
+2022-0004,Vakhsh Bokhtar,Parviz Baki-Akhunov,21,,normal,RSSSF
 2022-0004,Vakhsh Bokhtar,Xayriddin Töraxonov,69,,normal,RSSSF
 2022-0004,Ravshan Kulob,Abduxalil Boronov,77,,normal,RSSSF
-2022-0005,Eskhata Khujand,Sanjar Rixsiboyev,67,,penalti,RSSSF
+2022-0005,Eskhata Khujand,Sanzhar Rikhsiboev,67,,penalti,RSSSF
 2022-0005,Fayzkand Hulbuk,Amirjon Safarov,10,,normal,RSSSF
 2022-0005,Fayzkand Hulbuk,Oyatulloh Safarov,37,,normal,RSSSF
-2022-0005,Fayzkand Hulbuk,Shavkati Xotam,74,,normal,RSSSF
+2022-0005,Fayzkand Hulbuk,Shavkati Khotam,74,,normal,RSSSF
 2022-0007,FK Khujand,Manuchehr Axmedov,59,,contra,RSSSF
 2022-0007,FK Khujand,Sergei Tskanyan,64,,normal,RSSSF
-2022-0007,FK Khujand,Jahongir Ergashev,78,,normal,RSSSF
-2022-0008,CSKA Pamir Dushanbe,Izzatullo Röziyev,32,,normal,RSSSF
+2022-0007,FK Khujand,Jakhongir Ergashev,78,,normal,RSSSF
+2022-0008,CSKA Pamir Dushanbe,Izzatullo Ruziev,32,,normal,RSSSF
 2022-0010,Ravshan Kulob,Innocent Kouassi,37,,normal,RSSSF
-2022-0011,Vakhsh Bokhtar,Nuriddin Xamrokulov,69,,normal,RSSSF
+2022-0011,Vakhsh Bokhtar,Nuriddin Khamrokulov,69,,normal,RSSSF
 2022-0011,Vakhsh Bokhtar,Tony Bikatal,88,,normal,RSSSF
-2022-0011,Vakhsh Bokhtar,Parviz Baki-Axunov,90,1,normal,RSSSF
-2022-0011,Eskhata Khujand,Sanjar Rixsiboyev,43,,normal,RSSSF
-2022-0011,Eskhata Khujand,Sanjar Rixsiboyev,84,,normal,RSSSF
-2022-0012,CSKA Pamir Dushanbe,Sharafjon Solehov,43,,penalti,RSSSF
-2022-0012,CSKA Pamir Dushanbe,Sharafjon Solehov,79,,normal,RSSSF
+2022-0011,Vakhsh Bokhtar,Parviz Baki-Akhunov,90,1,normal,RSSSF
+2022-0011,Eskhata Khujand,Sanzhar Rikhsiboev,43,,normal,RSSSF
+2022-0011,Eskhata Khujand,Sanzhar Rikhsiboev,84,,normal,RSSSF
+2022-0012,CSKA Pamir Dushanbe,Sharafdzhon Solekhov,43,,penalti,RSSSF
+2022-0012,CSKA Pamir Dushanbe,Sharafdzhon Solekhov,79,,normal,RSSSF
 2022-0013,Ravshan Kulob,Abduxalil Boronov,12,,normal,RSSSF
 2022-0013,Ravshan Zafarobod,Azimjon Mavlonov,77,,normal,RSSSF
 2022-0014,Regar-TadAZ,Fathullo Fathulloyev,58,,normal,RSSSF
 2022-0015,FK Khujand,Karomatullo Saidov,67,,normal,RSSSF
 2022-0015,CSKA Pamir Dushanbe,Abdullo Sharipov,72,,normal,RSSSF
-2022-0015,CSKA Pamir Dushanbe,Xurshed Abdulloyev,82,,normal,RSSSF
-2022-0016,Vakhsh Bokhtar,Umarjon Sharipov,45,,normal,RSSSF
-2022-0018,CSKA Pamir Dushanbe,Sharafjon Solehov,36,,normal,RSSSF
+2022-0015,CSKA Pamir Dushanbe,Khurshed Abdulloev,82,,normal,RSSSF
+2022-0016,Vakhsh Bokhtar,Umardzhon Sharipov,45,,normal,RSSSF
+2022-0018,CSKA Pamir Dushanbe,Sharafdzhon Solekhov,36,,normal,RSSSF
 2022-0018,Ravshan Kulob,Innocent Kouassi,64,,normal,RSSSF
 2022-0018,Ravshan Kulob,Abduxalil Boronov,79,,normal,RSSSF
 2022-0019,Regar-TadAZ,Ja'far Ismoilov,44,,normal,RSSSF
@@ -1167,44 +1167,44 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0021,Eskhata Khujand,Shahzodjon Ma'murjonov,72,,normal,RSSSF
 2022-0021,Ravshan Zafarobod,Jahongir Aliyev,69,,normal,RSSSF
 2022-0021,Ravshan Zafarobod,Zufarjon Akbaraliyev,90,,normal,RSSSF
-2022-0022,Fayzkand Hulbuk,Dorobjon Ergashev,42,,normal,RSSSF
+2022-0022,Fayzkand Hulbuk,Dorobdzhon Ergashev,42,,normal,RSSSF
 2022-0022,Fayzkand Hulbuk,Anvar Murodov,89,,normal,RSSSF
 2022-0022,Regar-TadAZ,Baxtiyor Choriyev,28,,normal,RSSSF
 2022-0023,Istaravshan (2017),Mbeke Siebatcheu,5,,penalti,RSSSF
-2022-0023,CSKA Pamir Dushanbe,Izzatullo Röziyev,2,,normal,RSSSF
-2022-0023,CSKA Pamir Dushanbe,Sharafjon Solehov,45,,normal,RSSSF
-2022-0025,Vakhsh Bokhtar,Muhammadjon Naskov,5,,normal,RSSSF
+2022-0023,CSKA Pamir Dushanbe,Izzatullo Ruziev,2,,normal,RSSSF
+2022-0023,CSKA Pamir Dushanbe,Sharafdzhon Solekhov,45,,normal,RSSSF
+2022-0025,Vakhsh Bokhtar,Mukhammad Naskov,5,,normal,RSSSF
 2022-0025,Istiqlol,Temur Partsvania,85,,normal,RSSSF
 2022-0026,Ravshan Zafarobod,Baxtovar Zokirov,90,2,normal,RSSSF
 2022-0026,Fayzkand Hulbuk,Amirjon Safarov,4,,normal,RSSSF
-2022-0026,Fayzkand Hulbuk,Shavkati Xotam,73,,normal,RSSSF
-2022-0026,Fayzkand Hulbuk,Shavkati Xotam,85,,normal,RSSSF
-2022-0027,CSKA Pamir Dushanbe,Sharafjon Solehov,72,,normal,RSSSF
+2022-0026,Fayzkand Hulbuk,Shavkati Khotam,73,,normal,RSSSF
+2022-0026,Fayzkand Hulbuk,Shavkati Khotam,85,,normal,RSSSF
+2022-0027,CSKA Pamir Dushanbe,Sharafdzhon Solekhov,72,,normal,RSSSF
 2022-0027,Eskhata Khujand,Dilshod Bozorov,9,,normal,RSSSF
 2022-0027,Eskhata Khujand,Dilshod Bozorov,55,,normal,RSSSF
 2022-0027,Eskhata Khujand,Dilshod Bozorov,83,,normal,RSSSF
-2022-0027,Eskhata Khujand,Sanjar Rixsiboyev,77,,penalti,RSSSF
-2022-0028,Vakhsh Bokhtar,Nuriddin Xamrokulov,90,3,penalti,RSSSF
+2022-0027,Eskhata Khujand,Sanzhar Rikhsiboev,77,,penalti,RSSSF
+2022-0028,Vakhsh Bokhtar,Nuriddin Khamrokulov,90,3,penalti,RSSSF
 2022-0029,Ravshan Kulob,Innocent Kouassi,27,,normal,RSSSF
-2022-0030,Istiqlol,Manuchehr Jalilov,81,,normal,RSSSF
-2022-0030,FK Khujand,Jahongir Ergashev,26,,normal,RSSSF
+2022-0030,Istiqlol,Manuchekhr Dzhalilov,81,,normal,RSSSF
+2022-0030,FK Khujand,Jakhongir Ergashev,26,,normal,RSSSF
 2022-0031,FK Khujand,Firdavs Chakalov,88,,normal,RSSSF
-2022-0032,Vakhsh Bokhtar,Nuriddin Xamrokulov,56,,normal,RSSSF
-2022-0033,Fayzkand Hulbuk,Dorobjon Ergashev,63,,normal,RSSSF
+2022-0032,Vakhsh Bokhtar,Nuriddin Khamrokulov,56,,normal,RSSSF
+2022-0033,Fayzkand Hulbuk,Dorobdzhon Ergashev,63,,normal,RSSSF
 2022-0033,Fayzkand Hulbuk,Amirjon Safarov,71,,normal,RSSSF
-2022-0033,CSKA Pamir Dushanbe,Xurshed Abdulloyev,88,,normal,RSSSF
+2022-0033,CSKA Pamir Dushanbe,Khurshed Abdulloev,88,,normal,RSSSF
 2022-0033,CSKA Pamir Dushanbe,Navröz Rustamov,90,4,normal,RSSSF
-2022-0034,Istiqlol,Manuchehr Jalilov,11,,penalti,RSSSF
+2022-0034,Istiqlol,Manuchekhr Dzhalilov,11,,penalti,RSSSF
 2022-0034,Istiqlol,Rustam Soirov,44,,normal,RSSSF
-2022-0034,Istiqlol,Shervonii Mabatshoyev,71,,normal,RSSSF
+2022-0034,Istiqlol,Shervoni Mabatshoev,71,,normal,RSSSF
 2022-0034,Regar-TadAZ,Fathullo Fathulloyev,20,,normal,RSSSF
 2022-0035,Eskhata Khujand,Boqirjon Sanginboyev,80,,normal,RSSSF
 2022-0035,Ravshan Kulob,Muhsinjon Abdughafforov,85,,normal,RSSSF
-2022-0036,Istiqlol,Shervonii Mabatshoyev,11,,normal,RSSSF
-2022-0036,Istiqlol,Alijon Karomatullozoda,45,,normal,RSSSF
+2022-0036,Istiqlol,Shervoni Mabatshoev,11,,normal,RSSSF
+2022-0036,Istiqlol,Alidzhon Karomatullozoda,45,,normal,RSSSF
 2022-0036,Istiqlol,Eraj Rajabov,64,,contra,RSSSF
 2022-0036,Istiqlol,Rustam Soirov,67,,normal,RSSSF
-2022-0037,Ravshan Kulob,Shodijon Murodov,27,,normal,RSSSF
+2022-0037,Ravshan Kulob,Shodidzhon Murodov,27,,normal,RSSSF
 2022-0037,Ravshan Kulob,Joseph Feumba,76,,contra,RSSSF
 2022-0037,Ravshan Kulob,Mahmud Shafiyev,90,3,normal,RSSSF
 2022-0038,Istaravshan (2017),Otabek Karimov,42,,normal,RSSSF
@@ -1215,37 +1215,37 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0040,Istaravshan (2017),Otabek Zokirov,79,,normal,RSSSF
 2022-0041,Istiqlol,Rustam Soirov,21,,penalti,RSSSF
 2022-0041,Istiqlol,Sayyodi Kovussho,47,,normal,RSSSF
-2022-0041,Istiqlol,Shervonii Mabatshoyev,57,,normal,RSSSF
-2022-0041,Istiqlol,Shervonii Mabatshoyev,85,,normal,RSSSF
-2022-0041,Istiqlol,Manuchehr Jalilov,62,,normal,RSSSF
-2022-0041,Istiqlol,Manuchehr Jalilov,72,,normal,RSSSF
+2022-0041,Istiqlol,Shervoni Mabatshoev,57,,normal,RSSSF
+2022-0041,Istiqlol,Shervoni Mabatshoev,85,,normal,RSSSF
+2022-0041,Istiqlol,Manuchekhr Dzhalilov,62,,normal,RSSSF
+2022-0041,Istiqlol,Manuchekhr Dzhalilov,72,,normal,RSSSF
 2022-0041,Istiqlol,Nuriddin Davronov,90,2,normal,RSSSF
 2022-0043,Ravshan Kulob,Abduxalil Boronov,46,,normal,RSSSF
-2022-0043,Ravshan Kulob,Shodijon Murodov,61,,normal,RSSSF
+2022-0043,Ravshan Kulob,Shodidzhon Murodov,61,,normal,RSSSF
 2022-0044,Regar-TadAZ,Fathullo Fathulloyev,28,,penalti,RSSSF
-2022-0044,Istiqlol,Shervonii Mabatshoyev,13,,normal,RSSSF
-2022-0044,Istiqlol,Muhammadjon Rahimov,61,,normal,RSSSF
+2022-0044,Istiqlol,Shervoni Mabatshoev,13,,normal,RSSSF
+2022-0044,Istiqlol,Mukhammadjon Rakhimov,61,,normal,RSSSF
 2022-0044,Istiqlol,Islom Zoirov,88,,normal,RSSSF
 2022-0045,CSKA Pamir Dushanbe,Abdullo Sharipov,73,,normal,RSSSF
 2022-0045,Fayzkand Hulbuk,Alisher Xolmurodov,86,,normal,RSSSF
 2022-0045,Fayzkand Hulbuk,Arthur Bougnone,90,3,normal,RSSSF
 2022-0046,FK Khujand,Daler Yodgorov,32,,normal,RSSSF
-2022-0047,FK Khujand,Jahongir Ergashev,66,,normal,RSSSF
-2022-0047,Istiqlol,Manuchehr Jalilov,40,,normal,RSSSF
+2022-0047,FK Khujand,Jakhongir Ergashev,66,,normal,RSSSF
+2022-0047,Istiqlol,Manuchekhr Dzhalilov,40,,normal,RSSSF
 2022-0047,Istiqlol,Gonzalo Ritacco,53,,normal,RSSSF
 2022-0048,Fayzkand Hulbuk,Elvin Mirzäyev,50,,normal,RSSSF
 2022-0048,Fayzkand Hulbuk,Amirjon Safarov,65,,normal,RSSSF
 2022-0048,Ravshan Zafarobod,Baxtiyor Zaripov,28,,normal,RSSSF
 2022-0049,Istaravshan (2017),Komroni Mirzoxon,34,,contra,RSSSF
 2022-0049,Istaravshan (2017),Komroni Mirzoxon,58,,contra,RSSSF
-2022-0049,Istaravshan (2017),Ja'far Ismoilov,56,,normal,RSSSF
+2022-0049,Istaravshan (2017),Jafar Ismoilov,56,,normal,RSSSF
 2022-0050,Eskhata Khujand,Dilshod Bozorov,13,,normal,RSSSF
 2022-0050,Eskhata Khujand,Dilshod Bozorov,25,,normal,RSSSF
 2022-0050,Eskhata Khujand,Dilshod Bozorov,76,,normal,RSSSF
 2022-0050,CSKA Pamir Dushanbe,Eraj Rajabov,47,,contra,RSSSF
 2022-0050,CSKA Pamir Dushanbe,Parviz Aliyev,88,,normal,RSSSF
 2022-0051,Regar-TadAZ,Sergey Proxorov,20,,normal,RSSSF
-2022-0052,CSKA Pamir Dushanbe,Xurshed Abdulloyev,79,,normal,RSSSF
+2022-0052,CSKA Pamir Dushanbe,Khurshed Abdulloev,79,,normal,RSSSF
 2022-0053,CSKA Pamir Dushanbe,Vaysiddin Safarov,44,,normal,RSSSF
 2022-0053,Istaravshan (2017),Amirjon Safarov,57,,normal,RSSSF
 2022-0054,Fayzkand Hulbuk,Joseph Feumba,75,,normal,RSSSF
@@ -1254,138 +1254,138 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0056,Ravshan Kulob,Romish Jalilov,64,,normal,RSSSF
 2022-0056,Ravshan Kulob,Abduxalil Boronov,90,4,normal,RSSSF
 2022-0056,FK Khujand,Sergei Tskanyan,29,,normal,RSSSF
-2022-0056,FK Khujand,Jahongir Ergashev,43,,normal,RSSSF
-2022-0056,FK Khujand,Tohir Malodöstov,63,,normal,RSSSF
-2022-0057,Istiqlol,Muhammadjon Rahimov,29,,normal,RSSSF
+2022-0056,FK Khujand,Jakhongir Ergashev,43,,normal,RSSSF
+2022-0056,FK Khujand,Tokhir Malodustov,63,,normal,RSSSF
+2022-0057,Istiqlol,Mukhammadjon Rakhimov,29,,normal,RSSSF
 2022-0059,FK Khujand,Daler Yodgorov,34,,normal,RSSSF
 2022-0059,FK Khujand,Daler Yodgorov,74,,normal,RSSSF
 2022-0059,FK Khujand,Sergei Tskanyan,62,,normal,RSSSF
-2022-0060,Vakhsh Bokhtar,Nuriddin Xamrokulov,24,,normal,RSSSF
+2022-0060,Vakhsh Bokhtar,Nuriddin Khamrokulov,24,,normal,RSSSF
 2022-0060,Vakhsh Bokhtar,Saidsho Bozorov,83,,normal,RSSSF
-2022-0060,Vakhsh Bokhtar,Tohirjon Taghoyzoda,86,,normal,RSSSF
-2022-0061,Istiqlol,Shervonii Mabatshoyev,48,,normal,RSSSF
-2022-0061,Istiqlol,Shervonii Mabatshoyev,62,,normal,RSSSF
-2022-0061,Istiqlol,Shervonii Mabatshoyev,90,2,normal,RSSSF
-2022-0062,Eskhata Khujand,Sanjar Rixsiboyev,21,,normal,RSSSF
+2022-0060,Vakhsh Bokhtar,Tokhirdzhon Tagoyzoda,86,,normal,RSSSF
+2022-0061,Istiqlol,Shervoni Mabatshoev,48,,normal,RSSSF
+2022-0061,Istiqlol,Shervoni Mabatshoev,62,,normal,RSSSF
+2022-0061,Istiqlol,Shervoni Mabatshoev,90,2,normal,RSSSF
+2022-0062,Eskhata Khujand,Sanzhar Rikhsiboev,21,,normal,RSSSF
 2022-0063,Istaravshan (2017),Otabek Zokirov,18,,normal,RSSSF
 2022-0063,Istaravshan (2017),Otabek Zokirov,83,,normal,RSSSF
 2022-0063,Ravshan Zafarobod,Baxtiyor Zaripov,46,,normal,RSSSF
 2022-0063,Ravshan Zafarobod,Jahongir Aliyev,90,4,normal,RSSSF
 2022-0064,Ravshan Kulob,Muhammadali Azizboyev,90,1,normal,RSSSF
-2022-0065,FK Khujand,Xushnudbek Bozorov,36,,normal,RSSSF
+2022-0065,FK Khujand,Khushnud Bozorov,36,,normal,RSSSF
 2022-0066,Fayzkand Hulbuk,Abbos Andalibov,17,,normal,RSSSF
-2022-0066,Istiqlol,Shervonii Mabatshoyev,35,,normal,RSSSF
-2022-0066,Istiqlol,Manuchehr Jalilov,42,,normal,RSSSF
-2022-0066,Istiqlol,Manuchehr Jalilov,86,,normal,RSSSF
-2022-0067,CSKA Pamir Dushanbe,Asadbek Jurabekzoda,67,,normal,RSSSF
+2022-0066,Istiqlol,Shervoni Mabatshoev,35,,normal,RSSSF
+2022-0066,Istiqlol,Manuchekhr Dzhalilov,42,,normal,RSSSF
+2022-0066,Istiqlol,Manuchekhr Dzhalilov,86,,normal,RSSSF
+2022-0067,CSKA Pamir Dushanbe,Asadbek Dzhurabekzoda,67,,normal,RSSSF
 2022-0068,Regar-TadAZ,Huseyn Nurmatov,30,,contra,RSSSF
-2022-0068,Istaravshan (2017),Ja'far Ismoilov,13,,normal,RSSSF
-2022-0068,Istaravshan (2017),Huseyn Nurmatov,57,,normal,RSSSF
+2022-0068,Istaravshan (2017),Jafar Ismoilov,13,,normal,RSSSF
+2022-0068,Istaravshan (2017),Khuseyn Nurmatov,57,,normal,RSSSF
 2022-0069,Ravshan Zafarobod,Jahongir Aliyev,7,,normal,RSSSF
 2022-0069,Ravshan Zafarobod,Diyorbek Maraufov,37,,normal,RSSSF
 2022-0069,Ravshan Kulob,Abduxalil Boronov,9,,normal,RSSSF
 2022-0069,Ravshan Kulob,Muhammadali Azizboyev,82,,normal,RSSSF
-2022-0071,Istiqlol,Manuchehr Jalilov,68,,penalti,RSSSF
-2022-0071,Istiqlol,Shervonii Mabatshoyev,90,6,normal,RSSSF
+2022-0071,Istiqlol,Manuchekhr Dzhalilov,68,,penalti,RSSSF
+2022-0071,Istiqlol,Shervoni Mabatshoev,90,6,normal,RSSSF
 2022-0073,FK Khujand,Sergei Tskanyan,8,,normal,RSSSF
-2022-0073,FK Khujand,Xushnudbek Bozorov,24,,normal,RSSSF
-2022-0073,FK Khujand,Jahongir Ergashev,56,,normal,RSSSF
+2022-0073,FK Khujand,Khushnud Bozorov,24,,normal,RSSSF
+2022-0073,FK Khujand,Jakhongir Ergashev,56,,normal,RSSSF
 2022-0074,Ravshan Kulob,Muhammadali Azizboyev,53,,normal,RSSSF
-2022-0074,Ravshan Kulob,Shodijon Murodov,79,,normal,RSSSF
+2022-0074,Ravshan Kulob,Shodidzhon Murodov,79,,normal,RSSSF
 2022-0075,Istaravshan (2017),Amirjon Safarov,55,,normal,RSSSF
 2022-0075,Istiqlol,Gonzalo Ritacco,90,2,normal,RSSSF
-2022-0076,CSKA Pamir Dushanbe,Xurshed-Timur Jurayev,56,,normal,RSSSF
+2022-0076,CSKA Pamir Dushanbe,Khurshed-Timur Dzhuraev,56,,normal,RSSSF
 2022-0076,Ravshan Zafarobod,Parvizjon Dehkonov,80,,normal,RSSSF
 2022-0076,Ravshan Zafarobod,Baxtiyor Zaripov,85,,normal,RSSSF
-2022-0077,Eskhata Khujand,Dilshodjon Bozorov,51,,normal,RSSSF
-2022-0077,Istiqlol,Manuchehr Jalilov,35,,normal,RSSSF
+2022-0077,Eskhata Khujand,Dilshod Bozorov,51,,normal,RSSSF
+2022-0077,Istiqlol,Manuchekhr Dzhalilov,35,,normal,RSSSF
 2022-0078,Vakhsh Bokhtar,Sunatullo Ismoilov,23,,normal,RSSSF
 2022-0078,Vakhsh Bokhtar,Tony Bikatal,75,,normal,RSSSF
 2022-0078,Istaravshan (2017),Amirjon Safarov,39,,normal,RSSSF
 2022-0079,Regar-TadAZ,Akbar Bobomurodov,90,2,normal,RSSSF
 2022-0079,CSKA Pamir Dushanbe,Vaysiddin Safarov,23,,normal,RSSSF
-2022-0080,Fayzkand Hulbuk,Dorobjon Ergashev,81,,normal,RSSSF
-2022-0080,Eskhata Khujand,Sanjar Rixsiboyev,23,,normal,RSSSF
-2022-0080,Eskhata Khujand,Rustam Saburov,42,,normal,RSSSF
-2022-0080,Eskhata Khujand,Oybek Abdughafforov,72,,penalti,RSSSF
+2022-0080,Fayzkand Hulbuk,Dorobdzhon Ergashev,81,,normal,RSSSF
+2022-0080,Eskhata Khujand,Sanzhar Rikhsiboev,23,,normal,RSSSF
+2022-0080,Eskhata Khujand,Rustamdzhon Saburov,42,,normal,RSSSF
+2022-0080,Eskhata Khujand,Oybek Abdugafforov,72,,penalti,RSSSF
 2022-0081,Ravshan Zafarobod,Jahongir Qurbonboyev,69,,normal,RSSSF
 2022-0081,Ravshan Zafarobod,Jahongir Qurbonboyev,90,5,normal,RSSSF
-2022-0081,FK Khujand,Jahongir Ergashev,46,,normal,RSSSF
+2022-0081,FK Khujand,Jakhongir Ergashev,46,,normal,RSSSF
 2022-0082,Istiqlol,Gonzalo Ritacco,32,,normal,RSSSF
 2022-0082,Istiqlol,Uladzislaŭ Kasmynin,51,,normal,RSSSF
 2022-0083,FK Khujand,Samandar Ochilov,30,,normal,RSSSF
 2022-0083,Regar-TadAZ,Fathullo Fathulloyev,28,,normal,RSSSF
-2022-0084,Istiqlol,Manuchehr Jalilov,55,,normal,RSSSF
-2022-0084,Istiqlol,Manuchehr Jalilov,84,,normal,RSSSF
+2022-0084,Istiqlol,Manuchekhr Dzhalilov,55,,normal,RSSSF
+2022-0084,Istiqlol,Manuchekhr Dzhalilov,84,,normal,RSSSF
 2022-0084,Istiqlol,Gonzalo Ritacco,68,,normal,RSSSF
-2022-0084,Fayzkand Hulbuk,Shavkati Xotam,19,,normal,RSSSF
-2022-0085,CSKA Pamir Dushanbe,Xurshed-Timur Jurayev,90,,normal,RSSSF
+2022-0084,Fayzkand Hulbuk,Shavkati Khotam,19,,normal,RSSSF
+2022-0085,CSKA Pamir Dushanbe,Khurshed-Timur Dzhuraev,90,,normal,RSSSF
 2022-0085,CSKA Pamir Dushanbe,Alassa Mongbet,90,3,normal,RSSSF
-2022-0087,FK Khujand,Jahongir Ergashev,41,,normal,RSSSF
-2022-0087,Eskhata Khujand,Mubinjon Mu'minov,84,,normal,RSSSF
+2022-0087,FK Khujand,Jakhongir Ergashev,41,,normal,RSSSF
+2022-0087,Eskhata Khujand,Mubindzhon Muminov,84,,normal,RSSSF
 2022-0088,Ravshan Kulob,Komroni Mirzoxon,43,,normal,RSSSF
-2022-0088,Vakhsh Bokhtar,Nuriddin Xamrokulov,22,,normal,RSSSF
+2022-0088,Vakhsh Bokhtar,Nuriddin Khamrokulov,22,,normal,RSSSF
 2022-0089,Istaravshan (2017),Javohirbek Rasulov,76,,normal,RSSSF
-2022-0090,CSKA Pamir Dushanbe,Izzatullo Röziyev,30,,normal,RSSSF
-2022-0090,Istiqlol,Manuchehr Jalilov,62,,normal,RSSSF
+2022-0090,CSKA Pamir Dushanbe,Izzatullo Ruziev,30,,normal,RSSSF
+2022-0090,Istiqlol,Manuchekhr Dzhalilov,62,,normal,RSSSF
 2022-0091,Regar-TadAZ,Fathullo Fathulloyev,65,,penalti,RSSSF
 2022-0092,Eskhata Khujand,Roman Khibaba,88,,normal,RSSSF
 2022-0092,Ravshan Zafarobod,Baxtiyor Zaripov,82,,normal,RSSSF
 2022-0093,Regar-TadAZ,Anvar Murodov,9,,normal,RSSSF
-2022-0093,Regar-TadAZ,Sherzod Mahamadiyev,27,,normal,RSSSF
+2022-0093,Regar-TadAZ,Sherzod Makhamadiev,27,,normal,RSSSF
 2022-0093,Eskhata Khujand,Dilshod Bozorov,73,,normal,RSSSF
 2022-0094,Istaravshan (2017),Javohirbek Rasulov,87,,penalti,RSSSF
-2022-0094,Fayzkand Hulbuk,Shavkati Xotam,55,,normal,RSSSF
-2022-0094,Fayzkand Hulbuk,Shavkati Xotam,60,,normal,RSSSF
-2022-0094,Fayzkand Hulbuk,Dorobjon Ergashev,85,,normal,RSSSF
+2022-0094,Fayzkand Hulbuk,Shavkati Khotam,55,,normal,RSSSF
+2022-0094,Fayzkand Hulbuk,Shavkati Khotam,60,,normal,RSSSF
+2022-0094,Fayzkand Hulbuk,Dorobdzhon Ergashev,85,,normal,RSSSF
 2022-0095,Eskhata Khujand,Dilshod Bozorov,47,,normal,RSSSF
-2022-0095,Eskhata Khujand,Sanjar Rixsiboyev,64,,penalti,RSSSF
+2022-0095,Eskhata Khujand,Sanzhar Rikhsiboev,64,,penalti,RSSSF
 2022-0095,Eskhata Khujand,Shahzod Inoyatov,76,,contra,RSSSF
 2022-0096,Regar-TadAZ,Anvar Murodov,17,,normal,RSSSF
 2022-0096,Regar-TadAZ,Firöz Bobiyev,31,,normal,RSSSF
 2022-0096,Regar-TadAZ,Jasur Qurbonov,38,,normal,RSSSF
 2022-0096,Regar-TadAZ,Jasur Qurbonov,77,,normal,RSSSF
-2022-0096,Regar-TadAZ,Firöz Karayev,67,,penalti,RSSSF
+2022-0096,Regar-TadAZ,Firuz Karaev,67,,penalti,RSSSF
 2022-0099,Regar-TadAZ,Anvar Murodov,42,,normal,RSSSF
 2022-0099,Regar-TadAZ,Jasur Qurbonov,87,,normal,RSSSF
 2022-0100,Ravshan Zafarobod,Umed Odinayev,90,,normal,RSSSF
 2022-0100,Fayzkand Hulbuk,Ali Nouri,5,,normal,RSSSF
-2022-0100,Fayzkand Hulbuk,Shavkati Xotam,10,,normal,RSSSF
-2022-0100,Fayzkand Hulbuk,Shavkati Xotam,30,,normal,RSSSF
-2022-0100,Fayzkand Hulbuk,Shavkati Xotam,88,,normal,RSSSF
-2022-0101,Ravshan Kulob,Shodijon Murodov,29,,normal,RSSSF
+2022-0100,Fayzkand Hulbuk,Shavkati Khotam,10,,normal,RSSSF
+2022-0100,Fayzkand Hulbuk,Shavkati Khotam,30,,normal,RSSSF
+2022-0100,Fayzkand Hulbuk,Shavkati Khotam,88,,normal,RSSSF
+2022-0101,Ravshan Kulob,Shodidzhon Murodov,29,,normal,RSSSF
 2022-0101,Ravshan Kulob,Abduxalil Boronov,54,,normal,RSSSF
 2022-0101,Ravshan Kulob,Abduxalil Boronov,82,,normal,RSSSF
-2022-0101,FK Khujand,Xushnudbek Bozorov,13,,normal,RSSSF
-2022-0101,FK Khujand,Jahongir Ergashev,50,,normal,RSSSF
-2022-0101,FK Khujand,Jahongir Ergashev,84,,normal,RSSSF
-2022-0102,Vakhsh Bokhtar,Tohirjon Taghoyzoda,11,,normal,RSSSF
-2022-0102,Vakhsh Bokhtar,Tohirjon Taghoyzoda,61,,normal,RSSSF
-2022-0102,Vakhsh Bokhtar,Nuriddin Xamrokulov,15,,normal,RSSSF
+2022-0101,FK Khujand,Khushnud Bozorov,13,,normal,RSSSF
+2022-0101,FK Khujand,Jakhongir Ergashev,50,,normal,RSSSF
+2022-0101,FK Khujand,Jakhongir Ergashev,84,,normal,RSSSF
+2022-0102,Vakhsh Bokhtar,Tokhirdzhon Tagoyzoda,11,,normal,RSSSF
+2022-0102,Vakhsh Bokhtar,Tokhirdzhon Tagoyzoda,61,,normal,RSSSF
+2022-0102,Vakhsh Bokhtar,Nuriddin Khamrokulov,15,,normal,RSSSF
 2022-0102,Vakhsh Bokhtar,Rustamjon Qo'chqorov,50,,normal,RSSSF
-2022-0102,CSKA Pamir Dushanbe,Xurshed-Timur Jurayev,17,,normal,RSSSF
+2022-0102,CSKA Pamir Dushanbe,Khurshed-Timur Dzhuraev,17,,normal,RSSSF
 2022-0102,CSKA Pamir Dushanbe,Alassa Mongbet,18,,normal,RSSSF
-2022-0102,CSKA Pamir Dushanbe,Komron Ibrohimov,60,,normal,RSSSF
-2022-0103,Istiqlol,Alijon Karomatullozoda,90,2,normal,RSSSF
+2022-0102,CSKA Pamir Dushanbe,Komron Ibrokhimov,60,,normal,RSSSF
+2022-0103,Istiqlol,Alidzhon Karomatullozoda,90,2,normal,RSSSF
 2022-0104,Ravshan Kulob,Komroni Mirzoxon,32,,normal,RSSSF
 2022-0104,Ravshan Kulob,Abduxalil Boronov,42,,penalti,RSSSF
-2022-0105,Ravshan Kulob,Abdurahmon Nozimov,8,,normal,RSSSF
-2022-0106,FK Khujand,Tohir Malodöstov,16,,normal,RSSSF
-2022-0106,FK Khujand,Jahongir Ergashev,46,,normal,RSSSF
+2022-0105,Ravshan Kulob,Abdurakhmon Nozimov,8,,normal,RSSSF
+2022-0106,FK Khujand,Tokhir Malodustov,16,,normal,RSSSF
+2022-0106,FK Khujand,Jakhongir Ergashev,46,,normal,RSSSF
 2022-0106,FK Khujand,Samandar Ochilov,61,,normal,RSSSF
-2022-0107,Istiqlol,Manuchehr Jalilov,49,,normal,RSSSF
-2022-0107,Istiqlol,Shervonii Mabatshoyev,50,,normal,RSSSF
-2022-0108,Vakhsh Bokhtar,Nuriddin Xamrokulov,36,,normal,RSSSF
-2022-0108,Vakhsh Bokhtar,Nuriddin Xamrokulov,40,,penalti,RSSSF
-2022-0108,Vakhsh Bokhtar,Tohirjon Taghoyzoda,55,,normal,RSSSF
+2022-0107,Istiqlol,Manuchekhr Dzhalilov,49,,normal,RSSSF
+2022-0107,Istiqlol,Shervoni Mabatshoev,50,,normal,RSSSF
+2022-0108,Vakhsh Bokhtar,Nuriddin Khamrokulov,36,,normal,RSSSF
+2022-0108,Vakhsh Bokhtar,Nuriddin Khamrokulov,40,,penalti,RSSSF
+2022-0108,Vakhsh Bokhtar,Tokhirdzhon Tagoyzoda,55,,normal,RSSSF
 2022-0109,CSKA Pamir Dushanbe,Alassa Mongbet,74,,normal,RSSSF
-2022-0109,Istiqlol,Manuchehr Jalilov,43,,penalti,RSSSF
-2022-0109,Istiqlol,Manuchehr Jalilov,76,,normal,RSSSF
-2022-0109,Istiqlol,Manuchehr Jalilov,88,,normal,RSSSF
-2022-0109,Istiqlol,Shervonii Mabatshoyev,46,,normal,RSSSF
+2022-0109,Istiqlol,Manuchekhr Dzhalilov,43,,penalti,RSSSF
+2022-0109,Istiqlol,Manuchekhr Dzhalilov,76,,normal,RSSSF
+2022-0109,Istiqlol,Manuchekhr Dzhalilov,88,,normal,RSSSF
+2022-0109,Istiqlol,Shervoni Mabatshoev,46,,normal,RSSSF
 2022-0109,Istiqlol,Tabrez Islomov,78,,normal,RSSSF
-2022-0110,FK Khujand,Tohir Malodöstov,6,,normal,RSSSF
-2022-0110,FK Khujand,Tohir Malodöstov,16,,normal,RSSSF
+2022-0110,FK Khujand,Tokhir Malodustov,6,,normal,RSSSF
+2022-0110,FK Khujand,Tokhir Malodustov,16,,normal,RSSSF
 2023-0001,Regar-TadAZ,Abdukhalil Boronov,50,,normal,transfermarkt
 2023-0001,Regar-TadAZ,Sherzod Makhamadiev,70,,normal,transfermarkt
 2023-0001,Regar-TadAZ,Nuriddin Khamrokulov,90,4,normal,transfermarkt
@@ -1988,104 +1988,104 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0131,Regar-TadAZ,Kwadwo Frimpong,78,,normal,transfermarkt
 2024-0132,Istiqlol,Darko Ilieski,90,3,normal,transfermarkt
 2025-0001,CSKA Pamir Dushanbe,Anani Kwasi,57,,normal,RSSSF
-2025-0001,CSKA Pamir Dushanbe,Shahboz Habibov,68,,normal,RSSSF
+2025-0001,CSKA Pamir Dushanbe,Shakhboz Khabibov,68,,normal,RSSSF
 2025-0001,Hosilot Farkhor,Azizbek Sultonov,90,2,normal,RSSSF
-2025-0002,Istiqlol,Manuchehr Jalilov,6,,normal,RSSSF
+2025-0002,Istiqlol,Manuchekhr Dzhalilov,6,,normal,RSSSF
 2025-0003,Ravshan Kulob,Olaoluwa Ojetunde,15,,normal,RSSSF
 2025-0003,Istaravshan (2017),Suhrob Berdiyev,35,,normal,RSSSF
 2025-0004,Vakhsh Bokhtar,Sunatullo Ismoilov I,13,,normal,RSSSF
-2025-0004,Vakhsh Bokhtar,Nuriddin Hamroqulov,28,,normal,RSSSF
+2025-0004,Vakhsh Bokhtar,Nuriddin Khamrokulov,28,,normal,RSSSF
 2025-0004,Vakhsh Bokhtar,Ehson Boboyev,68,,normal,RSSSF
 2025-0004,Eskhata Khujand,Hamidullo Abduhamidov,42,,penalti,RSSSF
 2025-0005,Hulbuk (2005),Xayriddin Tūraxonov,77,,normal,RSSSF
 2025-0005,Hulbuk (2005),Xayriddin Tūraxonov,90,2,normal,RSSSF
 2025-0006,Regar-TadAZ,Jahongir Ergashev,90,7,normal,RSSSF
 2025-0007,Eskhata Khujand,Asadbek Maxtumov,83,,normal,RSSSF
-2025-0008,Istiqlol,Sodiqjon Qurbonov,7,,normal,RSSSF
-2025-0008,Istiqlol,Manuchehr Jalilov,38,,penalti,RSSSF
+2025-0008,Istiqlol,Sodikdzhon Kurbonov,7,,normal,RSSSF
+2025-0008,Istiqlol,Manuchekhr Dzhalilov,38,,penalti,RSSSF
 2025-0008,Regar-TadAZ,Kwadwo Frimpong,87,,normal,RSSSF
 2025-0009,Hulbuk (2005),Jafar Ismoilov,88,,normal,RSSSF
-2025-0010,FK Khujand,Davronjon Ergashev,67,,normal,RSSSF
+2025-0010,FK Khujand,Davronzhon Ergashev,67,,normal,RSSSF
 2025-0010,Vakhsh Bokhtar,Siyovush Asrorov,9,,normal,RSSSF
 2025-0010,Vakhsh Bokhtar,Dmytro Bilonoh,37,,normal,RSSSF
-2025-0011,CSKA Pamir Dushanbe,Jonibek Sharipov,3,,normal,RSSSF
-2025-0011,CSKA Pamir Dushanbe,Shahboz Habibov,14,,normal,RSSSF
+2025-0011,CSKA Pamir Dushanbe,Dzhonibek Sharipov,3,,normal,RSSSF
+2025-0011,CSKA Pamir Dushanbe,Shakhboz Khabibov,14,,normal,RSSSF
 2025-0011,CSKA Pamir Dushanbe,Lucas K. Ndy,34,,normal,RSSSF
-2025-0012,Barkchi Hisor,Azizbek Daliyev,39,,normal,RSSSF
+2025-0012,Barkchi Hisor,Azizbek Daliev,39,,normal,RSSSF
 2025-0012,Barkchi Hisor,Fredrick Asante,46,,normal,RSSSF
-2025-0012,Barkchi Hisor,Mehrubon Hamidov,83,,normal,RSSSF
-2025-0014,Istaravshan (2017),Mirzohid Mirzamahmudov,86,,penalti,RSSSF
+2025-0012,Barkchi Hisor,Mekhrubon Khamidov,83,,normal,RSSSF
+2025-0014,Istaravshan (2017),Mirzokhid Mirzamakhmudov,86,,penalti,RSSSF
 2025-0014,Istaravshan (2017),Sultonbek Fozilov,90,1,normal,RSSSF
 2025-0014,Eskhata Khujand,Hamidullo Abduhamidov,49,,normal,RSSSF
-2025-0014,Eskhata Khujand,Hojī Abdumanon,68,,normal,RSSSF
-2025-0015,Vakhsh Bokhtar,Nuriddin Hamroqulov,27,,normal,RSSSF
+2025-0014,Eskhata Khujand,Khodzhi Abdumanon,68,,normal,RSSSF
+2025-0015,Vakhsh Bokhtar,Nuriddin Khamrokulov,27,,normal,RSSSF
 2025-0015,Regar-TadAZ,Nozim Babajanov,7,,normal,RSSSF
 2025-0017,Ravshan Kulob,Sheriddin Boboyev,43,,normal,RSSSF
 2025-0017,Ravshan Kulob,Sheriddin Boboyev,74,,normal,RSSSF
-2025-0017,Ravshan Kulob,Azizbek Haitov,49,,penalti,RSSSF
+2025-0017,Ravshan Kulob,Azizbek Khaitov,49,,penalti,RSSSF
 2025-0017,Ravshan Kulob,Olaoluwa Ojetunde,53,,normal,RSSSF
 2025-0017,FK Khujand,Paul Komolafe,19,,normal,RSSSF
-2025-0018,Istiqlol,Manuchehr Jalilov,12,,normal,RSSSF
+2025-0018,Istiqlol,Manuchekhr Dzhalilov,12,,normal,RSSSF
 2025-0018,Hosilot Farkhor,Islom Zoirov,83,,normal,RSSSF
-2025-0019,CSKA Pamir Dushanbe,Abduxalil Boronov,5,,normal,RSSSF
+2025-0019,CSKA Pamir Dushanbe,Abdukhalil Boronov,5,,normal,RSSSF
 2025-0019,CSKA Pamir Dushanbe,Lucas K. Ndy,54,,normal,RSSSF
-2025-0019,CSKA Pamir Dushanbe,Shahboz Habibov,75,,normal,RSSSF
-2025-0019,Barkchi Hisor,Azizbek Daliyev,13,,normal,RSSSF
-2025-0019,Barkchi Hisor,Azizbek Daliyev,90,5,penalti,RSSSF
+2025-0019,CSKA Pamir Dushanbe,Shakhboz Khabibov,75,,normal,RSSSF
+2025-0019,Barkchi Hisor,Azizbek Daliev,13,,normal,RSSSF
+2025-0019,Barkchi Hisor,Azizbek Daliev,90,5,penalti,RSSSF
 2025-0019,Barkchi Hisor,Fredrick Asante,18,,normal,RSSSF
 2025-0020,Hulbuk (2005),Franklin Bamayangona,79,,normal,RSSSF
 2025-0020,Hulbuk (2005),Safarali Karimov,90,7,normal,RSSSF
 2025-0020,Eskhata Khujand,Baxtiyor Zaripov,7,,penalti,RSSSF
-2025-0020,Eskhata Khujand,Ibrohim Eshonxonov,23,,normal,RSSSF
-2025-0020,Eskhata Khujand,Mubinjon Mūminov,83,,normal,RSSSF
-2025-0020,Eskhata Khujand,Mubinjon Mūminov,90,2,normal,RSSSF
+2025-0020,Eskhata Khujand,Ibrokhim Eshonkhonov,23,,normal,RSSSF
+2025-0020,Eskhata Khujand,Mubindzhon Muminov,83,,normal,RSSSF
+2025-0020,Eskhata Khujand,Mubindzhon Muminov,90,2,normal,RSSSF
 2025-0020,Eskhata Khujand,Asadbek Maxtumov,88,,normal,RSSSF
 2025-0021,Hosilot Farkhor,Islom Zoirov,87,,normal,RSSSF
-2025-0021,Vakhsh Bokhtar,Nuriddin Hamroqulov,40,,normal,RSSSF
+2025-0021,Vakhsh Bokhtar,Nuriddin Khamrokulov,40,,normal,RSSSF
 2025-0022,Ravshan Kulob,Sheriddin Boboyev,33,,penalti,RSSSF
 2025-0022,Ravshan Kulob,Sheriddin Boboyev,86,,normal,RSSSF
 2025-0023,FK Khujand,Paul Komolafe,11,,penalti,RSSSF
-2025-0024,Istiqlol,Amirbek Jūraboyev,36,,normal,RSSSF
+2025-0024,Istiqlol,Amirbek Dzhuraboev,36,,normal,RSSSF
 2025-0024,Istiqlol,Reza Dehghani,47,,normal,RSSSF
-2025-0024,Istiqlol,Alisher Jalilov,80,,normal,RSSSF
-2025-0025,Barkchi Hisor,Azizbek Daliyev,8,,penalti,RSSSF
+2025-0024,Istiqlol,Alisher Dzhalilov,80,,normal,RSSSF
+2025-0025,Barkchi Hisor,Azizbek Daliev,8,,penalti,RSSSF
 2025-0025,Barkchi Hisor,Alisher Salimov,67,,contra,RSSSF
 2025-0025,Hulbuk (2005),Yunus Ismatulloyev,33,,normal,RSSSF
 2025-0026,Vakhsh Bokhtar,Dmytro Bilonoh,64,,normal,RSSSF
 2025-0026,Vakhsh Bokhtar,Dmytro Bilonoh,86,,normal,RSSSF
-2025-0027,Istiqlol,Amirbek Jūraboyev,40,,normal,RSSSF
+2025-0027,Istiqlol,Amirbek Dzhuraboev,40,,normal,RSSSF
 2025-0027,Istiqlol,Lawrence Nicholas,69,,normal,RSSSF
-2025-0027,CSKA Pamir Dushanbe,Komroni Mirzoxon,87,,normal,RSSSF
+2025-0027,CSKA Pamir Dushanbe,Komroni Mirzokhon,87,,normal,RSSSF
 2025-0028,Ravshan Kulob,Olaoluwa Ojetunde,12,,normal,RSSSF
-2025-0028,Ravshan Kulob,Azizbek Haitov,33,,normal,RSSSF
+2025-0028,Ravshan Kulob,Azizbek Khaitov,33,,normal,RSSSF
 2025-0028,Hosilot Farkhor,Audrey Zepatta,68,,contra,RSSSF
-2025-0029,Eskhata Khujand,Hojī Abdumanon,79,,normal,RSSSF
+2025-0029,Eskhata Khujand,Khodzhi Abdumanon,79,,normal,RSSSF
 2025-0029,FK Khujand,Sergej Ckanyan,47,,normal,RSSSF
-2025-0029,FK Khujand,Shuhratjon Shonazarov,90,,normal,RSSSF
-2025-0030,Istaravshan (2017),Ilhomjon Barotov,70,,normal,RSSSF
+2025-0029,FK Khujand,Shukhratdzhon Shonazarov,90,,normal,RSSSF
+2025-0030,Istaravshan (2017),Ilkhomdzhon Barotov,70,,normal,RSSSF
 2025-0030,Istaravshan (2017),Sardorbek Saidov,74,,penalti,RSSSF
-2025-0030,Regar-TadAZ,Sharafjon Solehov,52,,normal,RSSSF
+2025-0030,Regar-TadAZ,Sharafdzhon Solekhov,52,,normal,RSSSF
 2025-0030,Regar-TadAZ,Kwadwo Frimpong,57,,normal,RSSSF
 2025-0030,Regar-TadAZ,Kwadwo Frimpong,63,,normal,RSSSF
 2025-0030,Regar-TadAZ,Nozim Babajanov,78,,normal,RSSSF
 2025-0031,Hulbuk (2005),Xayriddin Tūraxonov,31,,normal,RSSSF
 2025-0031,FK Khujand,David Mawutor,24,,normal,RSSSF
 2025-0031,FK Khujand,Paul Komolafe,74,,normal,RSSSF
-2025-0032,Regar-TadAZ,Sharafjon Solehov,72,,penalti,RSSSF
+2025-0032,Regar-TadAZ,Sharafdzhon Solekhov,72,,penalti,RSSSF
 2025-0032,Eskhata Khujand,Baxtiyor Zaripov,65,,normal,RSSSF
 2025-0033,Panjsher Balkh,Firdavs Alinazarov,82,,normal,RSSSF
 2025-0033,Ravshan Kulob,Sheriddin Boboyev,18,,normal,RSSSF
 2025-0034,Hosilot Farkhor,Joseph Akomadi,28,,normal,RSSSF
 2025-0034,Istaravshan (2017),Sardorbek Saidov,56,,normal,RSSSF
-2025-0035,CSKA Pamir Dushanbe,Abduxalil Boronov,51,,normal,RSSSF
-2025-0035,Vakhsh Bokhtar,Nuriddin Hamroqulov,14,,normal,RSSSF
+2025-0035,CSKA Pamir Dushanbe,Abdukhalil Boronov,51,,normal,RSSSF
+2025-0035,Vakhsh Bokhtar,Nuriddin Khamrokulov,14,,normal,RSSSF
 2025-0035,Vakhsh Bokhtar,Siyovush Asrorov,61,,penalti,RSSSF
 2025-0036,Istiqlol,Joshua Akpudje,56,,normal,RSSSF
-2025-0037,FK Khujand,Davronjon Ergashev,72,,normal,RSSSF
-2025-0037,Barkchi Hisor,Azizbek Daliyev,12,,penalti,RSSSF
+2025-0037,FK Khujand,Davronzhon Ergashev,72,,normal,RSSSF
+2025-0037,Barkchi Hisor,Azizbek Daliev,12,,penalti,RSSSF
 2025-0038,Eskhata Khujand,Zoir Tursunov,49,,normal,RSSSF
 2025-0038,Istiqlol,Sohib Hakimov,51,,contra,RSSSF
-2025-0040,Istaravshan (2017),Ilhomjon Barotov,90,3,normal,RSSSF
+2025-0040,Istaravshan (2017),Ilkhomdzhon Barotov,90,3,normal,RSSSF
 2025-0040,Istaravshan (2017),Parvizjon Dehqonov,90,4,normal,RSSSF
 2025-0040,Vakhsh Bokhtar,Sunatullo Ismoilov I,20,,normal,RSSSF
 2025-0040,Vakhsh Bokhtar,Sunatullo Ismoilov I,56,,normal,RSSSF
@@ -2094,40 +2094,40 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0041,Hosilot Farkhor,Rudolph Ngombé,35,,normal,RSSSF
 2025-0041,Panjsher Balkh,Umarjon Sharipov,63,,normal,RSSSF
 2025-0042,CSKA Pamir Dushanbe,Vaysiddin Safarov,3,,normal,RSSSF
-2025-0043,Vakhsh Bokhtar,Nuriddin Hamroqulov,13,,normal,RSSSF
+2025-0043,Vakhsh Bokhtar,Nuriddin Khamrokulov,13,,normal,RSSSF
 2025-0043,Vakhsh Bokhtar,Sunatullo Ismoilov I,42,,normal,RSSSF
 2025-0043,Barkchi Hisor,Saidisroil Saidov,44,,normal,RSSSF
 2025-0043,Barkchi Hisor,Fredrick Asante,72,,normal,RSSSF
 2025-0044,Eskhata Khujand,Zoir Tursunov,37,,normal,RSSSF
-2025-0044,Eskhata Khujand,Dilshodjon Karimov,90,2,normal,RSSSF
+2025-0044,Eskhata Khujand,Dilshodzhon Karimov,90,2,normal,RSSSF
 2025-0044,Hosilot Farkhor,Sunday Song,32,,normal,RSSSF
 2025-0045,Istiqlol,Romish Nasrullozoda,52,,normal,RSSSF
 2025-0045,Istiqlol,Masrur Ghafurov,90,4,normal,RSSSF
-2025-0046,Istaravshan (2017),Ilhomjon Barotov,25,,penalti,RSSSF
-2025-0046,Istaravshan (2017),Ilhomjon Barotov,27,,normal,RSSSF
+2025-0046,Istaravshan (2017),Ilkhomdzhon Barotov,25,,penalti,RSSSF
+2025-0046,Istaravshan (2017),Ilkhomdzhon Barotov,27,,normal,RSSSF
 2025-0046,Panjsher Balkh,Davlatbek Saydaminov,7,,normal,RSSSF
-2025-0047,FK Khujand,Davronjon Ergashev,85,,normal,RSSSF
+2025-0047,FK Khujand,Davronzhon Ergashev,85,,normal,RSSSF
 2025-0049,Hosilot Farkhor,Rudolph Ngombé,19,,normal,RSSSF
 2025-0049,Hosilot Farkhor,Rudolph Ngombé,48,,normal,RSSSF
 2025-0049,Hosilot Farkhor,Joseph Akomadi,25,,normal,RSSSF
-2025-0049,FK Khujand,Firūz Qarayev,89,,penalti,RSSSF
+2025-0049,FK Khujand,Firuz Karaev,89,,penalti,RSSSF
 2025-0050,Panjsher Balkh,Rustam Qo'chqorov,33,,normal,RSSSF
 2025-0050,Panjsher Balkh,Abdulfattoh Xudoydodzoda,41,,normal,RSSSF
 2025-0050,Eskhata Khujand,Hamidullo Abduhamidov,7,,normal,RSSSF
 2025-0050,Eskhata Khujand,Hamidullo Abduhamidov,90,1,normal,RSSSF
 2025-0050,Eskhata Khujand,Baxtiyor Zaripov,23,,normal,RSSSF
 2025-0050,Eskhata Khujand,Diyorbek Shavqiyev,76,,normal,RSSSF
-2025-0051,CSKA Pamir Dushanbe,Jonibek Sharipov,5,,normal,RSSSF
+2025-0051,CSKA Pamir Dushanbe,Dzhonibek Sharipov,5,,normal,RSSSF
 2025-0051,CSKA Pamir Dushanbe,Anani Kwasi,21,,normal,RSSSF
 2025-0051,CSKA Pamir Dushanbe,Vaysiddin Safarov,86,,normal,RSSSF
-2025-0051,CSKA Pamir Dushanbe,Komroni Mirzoxon,90,2,normal,RSSSF
-2025-0051,Istaravshan (2017),Ilhomjon Barotov,53,,penalti,RSSSF
+2025-0051,CSKA Pamir Dushanbe,Komroni Mirzokhon,90,2,normal,RSSSF
+2025-0051,Istaravshan (2017),Ilkhomdzhon Barotov,53,,penalti,RSSSF
 2025-0052,Barkchi Hisor,Kamal Mohammed,43,,normal,RSSSF
 2025-0052,Ravshan Kulob,Komron Tursunov,6,,normal,RSSSF
-2025-0052,Ravshan Kulob,Jamshed Maxsumov,15,,normal,RSSSF
+2025-0052,Ravshan Kulob,Dzhamshed Maksumov,15,,normal,RSSSF
 2025-0053,Regar-TadAZ,Kwadwo Frimpong,1,,normal,RSSSF
 2025-0053,Regar-TadAZ,Kwadwo Frimpong,17,,normal,RSSSF
-2025-0053,Regar-TadAZ,Sherzod Mahamadiyev,56,,normal,RSSSF
+2025-0053,Regar-TadAZ,Sherzod Makhamadiev,56,,normal,RSSSF
 2025-0055,Vakhsh Bokhtar,Tony Bikatal,74,,normal,RSSSF
 2025-0055,Hulbuk (2005),Xayriddin Tūraxonov,57,,normal,RSSSF
 2025-0056,Istaravshan (2017),Faridun Dehqonov,4,,normal,RSSSF
@@ -2136,12 +2136,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0057,CSKA Pamir Dushanbe,François Enyegue,67,,normal,RSSSF
 2025-0058,Ravshan Kulob,Ahtam Nazarov,37,,contra,RSSSF
 2025-0059,FK Khujand,Paul Komolafe,20,,normal,RSSSF
-2025-0059,FK Khujand,Firūz Qarayev,74,,normal,RSSSF
+2025-0059,FK Khujand,Firuz Karaev,74,,normal,RSSSF
 2025-0059,FK Khujand,Artjom Serdjuk,85,,normal,RSSSF
-2025-0060,Regar-TadAZ,Sherzod Mahamadiyev,6,,penalti,RSSSF
-2025-0061,Barkchi Hisor,Sherzod Rajabov,90,5,normal,RSSSF
+2025-0060,Regar-TadAZ,Sherzod Makhamadiev,6,,penalti,RSSSF
+2025-0061,Barkchi Hisor,Sherzod Radzhabov,90,5,normal,RSSSF
 2025-0062,CSKA Pamir Dushanbe,Firūz Qarayev,8,,contra,RSSSF
-2025-0062,CSKA Pamir Dushanbe,Abduxalil Boronov,52,,normal,RSSSF
+2025-0062,CSKA Pamir Dushanbe,Abdukhalil Boronov,52,,normal,RSSSF
 2025-0062,FK Khujand,Paul Komolafe,59,,normal,RSSSF
 2025-0063,Vakhsh Bokhtar,Dmytro Bilonoh,83,,normal,RSSSF
 2025-0064,Hulbuk (2005),Masrur Qiyomiddinov,79,,normal,RSSSF
@@ -2153,82 +2153,82 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0064,Hosilot Farkhor,Faridun Sharipov,77,,normal,RSSSF
 2025-0065,Panjsher Balkh,Parviz Boqī-Axunov,21,,penalti,RSSSF
 2025-0065,Regar-TadAZ,Nozim Babajanov,86,,normal,RSSSF
-2025-0065,Regar-TadAZ,Baxtiyor Qalandarov,90,6,normal,RSSSF
-2025-0066,Eskhata Khujand,Sanjar Rixsiboyev,90,4,penalti,RSSSF
+2025-0065,Regar-TadAZ,Bakhtiyor Kalandarov,90,6,normal,RSSSF
+2025-0066,Eskhata Khujand,Sanzhar Rikhsiboev,90,4,penalti,RSSSF
 2025-0066,Vakhsh Bokhtar,Huseyn Normatov,61,,normal,RSSSF
 2025-0068,Hulbuk (2005),Bahruman Azimov,68,,normal,RSSSF
 2025-0068,Panjsher Balkh,Davlatbek Saydaminov,90,4,normal,RSSSF
-2025-0069,Istaravshan (2017),Farhod Amiri,90,2,penalti,RSSSF
-2025-0069,Ravshan Kulob,Jamshed Maxsumov,8,,normal,RSSSF
-2025-0069,Ravshan Kulob,Andrij Markovyč,49,,normal,RSSSF
+2025-0069,Istaravshan (2017),Farkhod Amiri,90,2,penalti,RSSSF
+2025-0069,Ravshan Kulob,Dzhamshed Maksumov,8,,normal,RSSSF
+2025-0069,Ravshan Kulob,Andriy Markovych,49,,normal,RSSSF
 2025-0069,Ravshan Kulob,Sheriddin Boboyev,57,,normal,RSSSF
 2025-0070,Hosilot Farkhor,Joseph Akomadi,2,,normal,RSSSF
 2025-0070,CSKA Pamir Dushanbe,François Enyegue,54,,normal,RSSSF
-2025-0070,CSKA Pamir Dushanbe,Abduxalil Boronov,66,,normal,RSSSF
+2025-0070,CSKA Pamir Dushanbe,Abdukhalil Boronov,66,,normal,RSSSF
 2025-0071,FK Khujand,Paul Komolafe,12,,normal,RSSSF
 2025-0072,Istaravshan (2017),Jahongir Safarov,70,,normal,RSSSF
 2025-0072,Istaravshan (2017),Sardorbek Saidov,72,,normal,RSSSF
 2025-0072,Hulbuk (2005),Masrur Qiyomiddinov,15,,normal,RSSSF
 2025-0073,CSKA Pamir Dushanbe,Lucas K. Ndy,11,,normal,RSSSF
-2025-0073,CSKA Pamir Dushanbe,Jonibek Sharipov,50,,normal,RSSSF
-2025-0073,CSKA Pamir Dushanbe,Abduxalil Boronov,82,,normal,RSSSF
+2025-0073,CSKA Pamir Dushanbe,Dzhonibek Sharipov,50,,normal,RSSSF
+2025-0073,CSKA Pamir Dushanbe,Abdukhalil Boronov,82,,normal,RSSSF
 2025-0073,CSKA Pamir Dushanbe,Anani Kwasi,86,,normal,RSSSF
 2025-0073,CSKA Pamir Dushanbe,Muyosar Mirzoyev,90,4,normal,RSSSF
-2025-0073,Panjsher Balkh,Ramazon Chillayev,90,2,normal,RSSSF
-2025-0075,Regar-TadAZ,Sharafjon Solehov,78,,normal,RSSSF
+2025-0073,Panjsher Balkh,Ramazon Chilaev,90,2,normal,RSSSF
+2025-0075,Regar-TadAZ,Sharafdzhon Solekhov,78,,normal,RSSSF
 2025-0075,Istiqlol,Osuman Kassim,17,,contra,RSSSF
-2025-0075,Istiqlol,Alisher Jalilov,32,,normal,RSSSF
+2025-0075,Istiqlol,Alisher Dzhalilov,32,,normal,RSSSF
 2025-0076,Vakhsh Bokhtar,Siyovush Asrorov,5,,normal,RSSSF
 2025-0076,Vakhsh Bokhtar,Tony Bikatal,13,,normal,RSSSF
 2025-0076,FK Khujand,Artjom Serdjuk,66,,normal,RSSSF
 2025-0077,Hosilot Farkhor,Sunday Song,72,,normal,RSSSF
-2025-0078,FK Khujand,Davronjon Ergashev,80,,normal,RSSSF
+2025-0078,FK Khujand,Davronzhon Ergashev,80,,normal,RSSSF
 2025-0078,Ravshan Kulob,Olaoluwa Ojetunde,85,,normal,RSSSF
 2025-0078,Ravshan Kulob,Olaoluwa Ojetunde,90,,normal,RSSSF
-2025-0079,CSKA Pamir Dushanbe,Muhammadiqbol Davlatov,76,,normal,RSSSF
+2025-0079,CSKA Pamir Dushanbe,Mukhammadikbol Davlatov,76,,normal,RSSSF
 2025-0079,CSKA Pamir Dushanbe,Anani Kwasi,82,,normal,RSSSF
-2025-0079,CSKA Pamir Dushanbe,Isroil Xolov,85,,normal,RSSSF
-2025-0080,Barkchi Hisor,Azizbek Daliyev,28,,normal,RSSSF
+2025-0079,CSKA Pamir Dushanbe,Isroil Kholov,85,,normal,RSSSF
+2025-0080,Barkchi Hisor,Azizbek Daliev,28,,normal,RSSSF
 2025-0080,Barkchi Hisor,Étienne Landry Onana,42,,normal,RSSSF
 2025-0084,Istiqlol,Siavash Haghnazari,22,,penalti,RSSSF
-2025-0085,Istaravshan (2017),Farhod Amiri,80,,penalti,RSSSF
+2025-0085,Istaravshan (2017),Farkhod Amiri,80,,penalti,RSSSF
 2025-0085,FK Khujand,Alisher Shukurov,90,6,normal,RSSSF
 2025-0086,Vakhsh Bokhtar,Sunatullo Ismoilov I,8,,normal,RSSSF
-2025-0087,Eskhata Khujand,Sanjar Rixsiboyev,8,,penalti,RSSSF
+2025-0087,Eskhata Khujand,Sanzhar Rikhsiboev,8,,penalti,RSSSF
 2025-0087,Hulbuk (2005),Shavqati Hotam,69,,normal,RSSSF
 2025-0089,CSKA Pamir Dushanbe,Lucas K. Ndy,68,,normal,RSSSF
-2025-0089,CSKA Pamir Dushanbe,Muhammadiqbol Davlatov,69,,normal,RSSSF
+2025-0089,CSKA Pamir Dushanbe,Mukhammadikbol Davlatov,69,,normal,RSSSF
 2025-0089,CSKA Pamir Dushanbe,François Enyegue,76,,penalti,RSSSF
-2025-0089,Istiqlol,Ehson Panjshanbe,23,,normal,RSSSF
+2025-0089,Istiqlol,Ekhson Pandzhshanbe,23,,normal,RSSSF
 2025-0089,Istiqlol,Rudolf Turkaj,36,,normal,RSSSF
-2025-0089,Istiqlol,Amirbek Jūraboyev,78,,normal,RSSSF
+2025-0089,Istiqlol,Amirbek Dzhuraboev,78,,normal,RSSSF
 2025-0090,Hosilot Farkhor,Joseph Akomadi,68,,normal,RSSSF
 2025-0090,Hosilot Farkhor,Islom Zoirov,75,,normal,RSSSF
 2025-0090,Ravshan Kulob,Olaoluwa Ojetunde,7,,normal,RSSSF
-2025-0090,Ravshan Kulob,Sorbon Ghiyosov,90,1,normal,RSSSF
+2025-0090,Ravshan Kulob,Sorbon Giyosov,90,1,normal,RSSSF
 2025-0091,Panjsher Balkh,Davlatbek Saydaminov,3,,normal,RSSSF
 2025-0091,Panjsher Balkh,Rustam Qo'chqorov,39,,normal,RSSSF
-2025-0091,Vakhsh Bokhtar,Nuriddin Hamroqulov,25,,normal,RSSSF
+2025-0091,Vakhsh Bokhtar,Nuriddin Khamrokulov,25,,normal,RSSSF
 2025-0091,Vakhsh Bokhtar,Ehson Boboyev,57,,normal,RSSSF
 2025-0091,Vakhsh Bokhtar,Dmytro Bilonoh,68,,normal,RSSSF
 2025-0092,Barkchi Hisor,Fredrick Asante,49,,normal,RSSSF
-2025-0092,Barkchi Hisor,Azizbek Daliyev,60,,penalti,RSSSF
-2025-0093,Regar-TadAZ,Shuhrat Elmurodov,13,,normal,RSSSF
+2025-0092,Barkchi Hisor,Azizbek Daliev,60,,penalti,RSSSF
+2025-0093,Regar-TadAZ,Shukhrat Elmurodov,13,,normal,RSSSF
 2025-0093,Regar-TadAZ,Kwadwo Frimpong,16,,normal,RSSSF
 2025-0093,Regar-TadAZ,Shervonī Mabatshoyev,42,,penalti,RSSSF
 2025-0093,Regar-TadAZ,Shervonī Mabatshoyev,90,4,normal,RSSSF
 2025-0093,Istaravshan (2017),Sultonbek Fozilov,63,,normal,RSSSF
 2025-0093,Istaravshan (2017),Shahzod Inoyatov,85,,normal,RSSSF
-2025-0094,Eskhata Khujand,Sanjar Rixsiboyev,60,,penalti,RSSSF
+2025-0094,Eskhata Khujand,Sanzhar Rikhsiboev,60,,penalti,RSSSF
 2025-0096,Vakhsh Bokhtar,Dmytro Bilonoh,29,,normal,RSSSF
 2025-0096,Vakhsh Bokhtar,Sunatullo Ismoilov I,83,,normal,RSSSF
-2025-0096,CSKA Pamir Dushanbe,Komroni Mirzoxon,8,,normal,RSSSF
+2025-0096,CSKA Pamir Dushanbe,Komroni Mirzokhon,8,,normal,RSSSF
 2025-0097,FK Khujand,Grigoriy Minosyan,73,,normal,RSSSF
 2025-0098,Eskhata Khujand,Asadbek Maxtumov,6,,normal,RSSSF
-2025-0098,Eskhata Khujand,Hojī Abdumanon,79,,normal,RSSSF
-2025-0098,Eskhata Khujand,Hojī Abdumanon,83,,normal,RSSSF
+2025-0098,Eskhata Khujand,Khodzhi Abdumanon,79,,normal,RSSSF
+2025-0098,Eskhata Khujand,Khodzhi Abdumanon,83,,normal,RSSSF
 2025-0099,Istiqlol,Rustam Soirov,55,,normal,RSSSF
-2025-0099,Istiqlol,Alisher Jalilov,74,,normal,RSSSF
+2025-0099,Istiqlol,Alisher Dzhalilov,74,,normal,RSSSF
 2025-0099,Barkchi Hisor,Fredrick Asante,47,,normal,RSSSF
 2025-0100,Istaravshan (2017),George Attram,30,,normal,RSSSF
 2025-0100,Hosilot Farkhor,Islom Zoirov,15,,normal,RSSSF
@@ -2237,15 +2237,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0103,Panjsher Balkh,Hasanboy Qahhorov,85,,normal,RSSSF
 2025-0104,Hosilot Farkhor,Faridun Sharipov,30,,normal,RSSSF
 2025-0105,Barkchi Hisor,Étienne Landry Onana,85,,normal,RSSSF
-2025-0106,Regar-TadAZ,Sherzod Mahamadiyev,5,,normal,RSSSF
-2025-0106,Vakhsh Bokhtar,Tohir Taghoyzoda,40,,normal,RSSSF
-2025-0108,FK Khujand,Davronjon Ergashev,54,,normal,RSSSF
+2025-0106,Regar-TadAZ,Sherzod Makhamadiev,5,,normal,RSSSF
+2025-0106,Vakhsh Bokhtar,Tohirjon Taghoyzoda,40,,normal,RSSSF
+2025-0108,FK Khujand,Davronzhon Ergashev,54,,normal,RSSSF
 2025-0108,FK Khujand,Jevhen Terzi,86,,normal,RSSSF
 2025-0108,Hosilot Farkhor,Rudolph Ngombé,82,,normal,RSSSF
-2025-0109,Eskhata Khujand,Dilshodjon Karimov,35,,normal,RSSSF
+2025-0109,Eskhata Khujand,Dilshodzhon Karimov,35,,normal,RSSSF
 2025-0110,Istaravshan (2017),Jahongir Safarov,17,,normal,RSSSF
 2025-0110,Istaravshan (2017),To'lqin Ergashev,59,,normal,RSSSF
-2025-0110,CSKA Pamir Dushanbe,Abduxalil Boronov,44,,penalti,RSSSF
+2025-0110,CSKA Pamir Dushanbe,Abdukhalil Boronov,44,,penalti,RSSSF
 2025-0111,Ravshan Kulob,Miloš Milovanović,61,,normal,RSSSF
 2025-0111,Ravshan Kulob,Chukwuebuka Okoronkwo,83,,normal,RSSSF
 2025-0111,Barkchi Hisor,Fredrick Asante,47,,normal,RSSSF
@@ -2258,19 +2258,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0113,FK Khujand,Daler Sharipov,44,,normal,RSSSF
 2025-0115,CSKA Pamir Dushanbe,Anani Kwasi,57,,normal,RSSSF
 2025-0115,CSKA Pamir Dushanbe,Vaysiddin Safarov,68,,normal,RSSSF
-2025-0115,CSKA Pamir Dushanbe,Komron Ibrohimov,77,,normal,RSSSF
+2025-0115,CSKA Pamir Dushanbe,Komron Ibrokhimov,77,,normal,RSSSF
 2025-0115,Eskhata Khujand,Diyorbek Shavqiyev,52,,normal,RSSSF
 2025-0115,Eskhata Khujand,Jahongir Akparzoda,90,3,normal,RSSSF
 2025-0115,Eskhata Khujand,Sardorbek Xursandov,90,5,normal,RSSSF
 2025-0116,Istiqlol,Rustam Soirov,22,,normal,RSSSF
 2025-0116,Istiqlol,Siavash Haghnazari,27,,normal,RSSSF
-2025-0116,Istiqlol,Amirbek Jūraboyev,43,,penalti,RSSSF
-2025-0116,Istiqlol,Ehson Panjshanbe,78,,normal,RSSSF
+2025-0116,Istiqlol,Amirbek Dzhuraboev,43,,penalti,RSSSF
+2025-0116,Istiqlol,Ekhson Pandzhshanbe,78,,normal,RSSSF
 2025-0116,Istiqlol,Masrur Ghafurov,80,,normal,RSSSF
 2025-0116,Istiqlol,Paul Komolafe,90,4,normal,RSSSF
 2025-0116,Ravshan Kulob,Olaoluwa Ojetunde,11,,normal,RSSSF
 2025-0116,Ravshan Kulob,Sheriddin Boboyev,52,,normal,RSSSF
-2025-0118,Eskhata Khujand,Sanjar Rixsiboyev,69,,normal,RSSSF
+2025-0118,Eskhata Khujand,Sanzhar Rikhsiboev,69,,normal,RSSSF
 2025-0118,Barkchi Hisor,Dilovar Jamshedzoda,90,5,normal,RSSSF
 2025-0119,Hosilot Farkhor,Joseph Akomadi,57,,normal,RSSSF
 2025-0121,Regar-TadAZ,Shervonī Mabatshoyev,77,,penalti,RSSSF
@@ -2281,7 +2281,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0123,CSKA Pamir Dushanbe,François Enyegue,70,,normal,RSSSF
 2025-0124,FK Khujand,Jahongir Ergashev,3,,normal,RSSSF
 2025-0125,Hulbuk (2005),Alisher Salimov,33,,normal,RSSSF
-2025-0125,Ravshan Kulob,Jamshed Maxsumov,74,,normal,RSSSF
+2025-0125,Ravshan Kulob,Dzhamshed Maksumov,74,,normal,RSSSF
 2025-0127,Panjsher Balkh,Ayissi Mael,11,,normal,RSSSF
 2025-0127,Hosilot Farkhor,Sunday Song,10,,normal,RSSSF
 2025-0128,Hosilot Farkhor,Rudolph Ngombé,36,,normal,RSSSF
@@ -2296,21 +2296,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0129,Istiqlol,Rustam Soirov,60,,normal,RSSSF
 2025-0129,Istiqlol,Rustam Soirov,73,,normal,RSSSF
 2025-0129,Istiqlol,Rustam Soirov,87,,normal,RSSSF
-2025-0129,Istiqlol,Manuchehr Jalilov,67,,normal,RSSSF
+2025-0129,Istiqlol,Manuchekhr Dzhalilov,67,,normal,RSSSF
 2025-0129,Istiqlol,Shahrom Sulaymonov,75,,normal,RSSSF
 2025-0130,Hulbuk (2005),Shavqati Hotam,46,,normal,RSSSF
 2025-0130,Istiqlol,Paul Komolafe,4,,normal,RSSSF
 2025-0130,Istiqlol,Paul Komolafe,6,,normal,RSSSF
 2025-0130,Istiqlol,Rustam Soirov,19,,penalti,RSSSF
 2025-0130,Istiqlol,Rustam Soirov,50,,normal,RSSSF
-2025-0130,Istiqlol,Manuchehr Jalilov,27,,penalti,RSSSF
+2025-0130,Istiqlol,Manuchekhr Dzhalilov,27,,penalti,RSSSF
 2025-0131,Vakhsh Bokhtar,Dmytro Bilonoh,35,,penalti,RSSSF
 2025-0131,Istiqlol,Siavash Haghnazari,27,,normal,RSSSF
 2025-0132,Istaravshan (2017),Sultonbek Fozilov,74,,normal,RSSSF
 2025-0132,Istiqlol,Marlen Chobanov,9,,normal,RSSSF
 2025-0132,Istiqlol,Paul Komolafe,18,,normal,RSSSF
 2025-0132,Istiqlol,Masrur Ghafurov,37,,normal,RSSSF
-2025-0132,Istiqlol,Ahtam Nazarov,51,,penalti,RSSSF
+2025-0132,Istiqlol,Akhtam Nazarov,51,,penalti,RSSSF
 2026-0001,Hosilot Farkhor,Sharafjon Solehov,12,,penalti,RSSSF
 2026-0001,Hosilot Farkhor,Sharafjon Solehov,53,,penalti,RSSSF
 2026-0001,Hosilot Farkhor,Joseph Akomadi,47,,normal,RSSSF
@@ -2332,9 +2332,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0011,Ravshan Kulob,Muhammadali Azizboyev,68,,normal,RSSSF
 2026-0011,Ravshan Kulob,Sayidi Kovussho,90,3,normal,RSSSF
 2026-0011,Barkchi Hisor,Mehron Madaminov,30,,normal,RSSSF
-2026-0011,Barkchi Hisor,Azizbek Daliyev,74,,normal,RSSSF
+2026-0011,Barkchi Hisor,Azizbek Daliev,74,,normal,RSSSF
 2026-0011,Barkchi Hisor,Ramin Doobi,84,,normal,RSSSF
-2026-0013,CSKA Pamir Dushanbe,Abduxalil Boronov,43,,penalti,RSSSF
+2026-0013,CSKA Pamir Dushanbe,Abdukhalil Boronov,43,,penalti,RSSSF
 2026-0014,FK Khujand,Amirbek Fayziyev,47,,contra,RSSSF
 2026-0015,Hosilot Farkhor,Sharafjon Solehov,24,,normal,RSSSF
 2026-0015,Hosilot Farkhor,Joseph Akomadi,35,,normal,RSSSF
@@ -2345,14 +2345,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0018,Barkchi Hisor,Fredrick Asante,90,2,normal,RSSSF
 2026-0018,Eskhata Khujand,Abdusamad Samadov,54,,normal,RSSSF
 2026-0018,Eskhata Khujand,Firdavs Chakalov,90,10,normal,RSSSF
-2026-0019,CSKA Pamir Dushanbe,Komroni Mirzoxon,76,,normal,RSSSF
+2026-0019,CSKA Pamir Dushanbe,Komroni Mirzokhon,76,,normal,RSSSF
 2026-0019,CSKA Pamir Dushanbe,Islom Isoqjonov,90,1,normal,RSSSF
 2026-0019,Barkchi Hisor,Qamariddin Ghafforzoda,4,,normal,RSSSF
 2026-0020,Regar-TadAZ,Azizbek Haitov,1,,normal,RSSSF
 2026-0021,Ravshan Kulob,Fathullo Olimzoda,19,,normal,RSSSF
 2026-0021,Ravshan Kulob,Fathullo Olimzoda,56,,normal,RSSSF
 2026-0021,Ravshan Kulob,Kabir Salimshoyev,34,,normal,RSSSF
-2026-0021,Eskhata Khujand,Mubinjon Mūminov,71,,normal,RSSSF
+2026-0021,Eskhata Khujand,Mubindzhon Muminov,71,,normal,RSSSF
 2026-0022,Sardor Tursunzoda,Mirkomil Loqayev,24,,normal,RSSSF
 2026-0022,Sardor Tursunzoda,Shahin Abbasian,37,,normal,RSSSF
 2026-0022,FK Khujand,Komron Tursunov,26,,normal,RSSSF
@@ -2367,17 +2367,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0026,Barkchi Hisor,Fredrick Asante,90,7,normal,RSSSF
 2026-0026,Istaravshan (2017),Muhammadiqbol Aminzoda,8,,normal,RSSSF
 2026-0028,Vakhsh Bokhtar,Mirkomil Loqayev,27,,contra,RSSSF
-2026-0028,Vakhsh Bokhtar,Nuriddin Hamroqulov,57,,normal,RSSSF
+2026-0028,Vakhsh Bokhtar,Nuriddin Khamrokulov,57,,normal,RSSSF
 2026-0028,Vakhsh Bokhtar,Mykyta Tatarkov,63,,normal,RSSSF
 2026-0028,Sardor Tursunzoda,Jafar Ismoilov,90,2,penalti,RSSSF
 2026-0029,Hosilot Farkhor,Salohiddin Irgashev,90,5,normal,RSSSF
 2026-0029,Istiqlol,Muhammadjon Rahimov,23,,normal,RSSSF
-2026-0030,CSKA Pamir Dushanbe,Abduxalil Boronov,9,,normal,RSSSF
+2026-0030,CSKA Pamir Dushanbe,Abdukhalil Boronov,9,,normal,RSSSF
 2026-0030,CSKA Pamir Dushanbe,Islom Isoqjonov,49,,normal,RSSSF
 2026-0031,Regar-TadAZ,Daler Imomnazarov,19,,normal,RSSSF
 2026-0031,Regar-TadAZ,Ngollo Abommo,43,,normal,RSSSF
 2026-0031,Regar-TadAZ,Benjamin Amponsah,67,,contra,RSSSF
-2026-0031,Vakhsh Bokhtar,Nuriddin Hamroqulov,29,,normal,RSSSF
+2026-0031,Vakhsh Bokhtar,Nuriddin Khamrokulov,29,,normal,RSSSF
 2026-0031,Vakhsh Bokhtar,Siyovush Asrorov,52,,penalti,RSSSF
 2026-0032,Istiqlol,Muhammadjon Rahimov,28,,normal,RSSSF
 2026-0032,Istiqlol,Rustam Soirov,90,2,normal,RSSSF
@@ -2388,36 +2388,36 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0036,Eskhata Khujand,Rustamjon Saburov,47,,normal,RSSSF
 2026-0037,Barkchi Hisor,Mehron Madaminov,20,,normal,RSSSF
 2026-0037,Regar-TadAZ,Ngollo Abommo,2,,normal,RSSSF
-2026-0037,Regar-TadAZ,Sherzod Mahamadiyev,63,,normal,RSSSF
+2026-0037,Regar-TadAZ,Sherzod Makhamadiev,63,,normal,RSSSF
 2026-0037,Regar-TadAZ,Amirjon Safarov,78,,normal,RSSSF
 2026-0037,Regar-TadAZ,Nozim Bobojonov,90,3,normal,RSSSF
-2026-0038,Parvoz Bobojon Ghafurov,Daniel Kuiko,83,,normal,RSSSF
-2026-0038,Parvoz Bobojon Ghafurov,Daniel Kuiko,90,2,normal,RSSSF
+2026-0038,Parvoz Bobojon Ghafurov,Duah D. Kuiko,83,,normal,RSSSF
+2026-0038,Parvoz Bobojon Ghafurov,Duah D. Kuiko,90,2,normal,RSSSF
 2026-0039,Hosilot Farkhor,Salohiddin Irgashev,22,,normal,RSSSF
-2026-0040,Eskhata Khujand,Sanjar Rixsiboyev,21,,normal,RSSSF
+2026-0040,Eskhata Khujand,Sanzhar Rikhsiboev,21,,normal,RSSSF
 2026-0040,Eskhata Khujand,Samandar Qodirov,51,,normal,RSSSF
 2026-0040,Eskhata Khujand,Samandar Qodirov,59,,normal,RSSSF
 2026-0040,Eskhata Khujand,Haydarsho Xudoydodov,62,,normal,RSSSF
 2026-0040,Sardor Tursunzoda,Bahruman Azimov,35,,normal,RSSSF
 2026-0040,Sardor Tursunzoda,Abubakr Sulaymonov,46,,normal,RSSSF
 2026-0040,Sardor Tursunzoda,Rajabek Xushvaxtov,89,,normal,RSSSF
-2026-0041,CSKA Pamir Dushanbe,Komroni Mirzoxon,40,,normal,RSSSF
+2026-0041,CSKA Pamir Dushanbe,Komroni Mirzokhon,40,,normal,RSSSF
 2026-0041,CSKA Pamir Dushanbe,Vaysiddin Safarov,69,,normal,RSSSF
 2026-0041,Istaravshan (2017),Amirbek Fayziyev,54,,normal,RSSSF
 2026-0042,Istiqlol,Rustam Soirov,49,,normal,RSSSF
-2026-0042,Istiqlol,Sodiqjon Qurbonov,90,7,normal,RSSSF
+2026-0042,Istiqlol,Sodikdzhon Kurbonov,90,7,normal,RSSSF
 2026-0043,Regar-TadAZ,Azizbek Haitov,60,,normal,RSSSF
 2026-0043,Regar-TadAZ,Faridun Davlatov,72,,normal,RSSSF
 2026-0043,Eskhata Khujand,Bohirjon Sanginboyev,13,,normal,RSSSF
 2026-0043,Eskhata Khujand,Samandar Qodirov,86,,normal,RSSSF
 2026-0044,Hosilot Farkhor,Salohiddin Irgashev,22,,normal,RSSSF
 2026-0044,Hosilot Farkhor,Rudolph Ngombé,59,,normal,RSSSF
-2026-0045,CSKA Pamir Dushanbe,Abduxalil Boronov,35,,normal,RSSSF
-2026-0045,CSKA Pamir Dushanbe,Abduxalil Boronov,83,,penalti,RSSSF
+2026-0045,CSKA Pamir Dushanbe,Abdukhalil Boronov,35,,normal,RSSSF
+2026-0045,CSKA Pamir Dushanbe,Abdukhalil Boronov,83,,penalti,RSSSF
 2026-0046,Istiqlol,Frane Ikić,18,,normal,RSSSF
 2026-0046,Istiqlol,Frane Ikić,61,,normal,RSSSF
 2026-0047,Ravshan Kulob,Miloš Milovanović,19,,normal,RSSSF
-2026-0047,Ravshan Kulob,Jamshed Maxsumov,44,,penalti,RSSSF
+2026-0047,Ravshan Kulob,Dzhamshed Maksumov,44,,penalti,RSSSF
 2026-0047,Ravshan Kulob,Ruslan Xayloyev,49,,normal,RSSSF
 2026-0047,Ravshan Kulob,Ruslan Xayloyev,77,,normal,RSSSF
 2026-0047,Istaravshan (2017),Muhammadiqbol Aminzoda,39,,normal,RSSSF
@@ -2431,7 +2431,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0050,CSKA Pamir Dushanbe,François Enyegue,33,,normal,RSSSF
 2026-0050,Regar-TadAZ,Faridun Davlatov,46,,normal,RSSSF
 2026-0050,Regar-TadAZ,Prince Cobblah,46,,contra,RSSSF
-2026-0052,Vakhsh Bokhtar,Nuriddin Hamroqulov,18,,normal,RSSSF
+2026-0052,Vakhsh Bokhtar,Nuriddin Khamrokulov,18,,normal,RSSSF
 2026-0052,Vakhsh Bokhtar,Behrūz Xūjayev,90,4,normal,RSSSF
 2026-0052,Hosilot Farkhor,Anani Kwasi,67,,normal,RSSSF
 2026-0052,Hosilot Farkhor,Joseph Akomadi,77,,normal,RSSSF
@@ -2441,11 +2441,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0053,Sardor Tursunzoda,Xojiakbar Uzoqov,54,,normal,RSSSF
 2026-0054,Parvoz Bobojon Ghafurov,Jevhen Bidenko,81,,normal,RSSSF
 2026-0054,Eskhata Khujand,Samandar Qodirov,46,,normal,RSSSF
-2026-0054,Eskhata Khujand,Hojī Abdumanon,90,4,normal,RSSSF
+2026-0054,Eskhata Khujand,Khodzhi Abdumanon,90,4,normal,RSSSF
 2026-0055,Hosilot Farkhor,Rudolph Ngombé,27,,normal,RSSSF
 2026-0055,Hosilot Farkhor,Anani Kwasi,67,,normal,RSSSF
 2026-0055,Barkchi Hisor,Qamariddin Ghafforzoda,90,5,penalti,RSSSF
-2026-0057,CSKA Pamir Dushanbe,Muhammadiqbol Davlatov,22,,normal,RSSSF
+2026-0057,CSKA Pamir Dushanbe,Mukhammadikbol Davlatov,22,,normal,RSSSF
 2026-0057,Parvoz Bobojon Ghafurov,Tohir Malodūstov,34,,normal,RSSSF
 2026-0057,Parvoz Bobojon Ghafurov,Munir Davlatbekov,83,,normal,RSSSF
 2026-0058,Eskhata Khujand,Jahongir Akparzoda,32,,normal,RSSSF
@@ -2466,7 +2466,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0063,Barkchi Hisor,Zarif Zarifzoda,90,10,normal,RSSSF
 2026-0064,Istaravshan (2017),Abdujalil Manazarov,84,,normal,RSSSF
 2026-0064,Sardor Tursunzoda,Rasul Fayzov,74,,normal,RSSSF
-2026-0065,CSKA Pamir Dushanbe,Jonibek Sharipov,8,,normal,RSSSF
+2026-0065,CSKA Pamir Dushanbe,Dzhonibek Sharipov,8,,normal,RSSSF
 2026-0065,CSKA Pamir Dushanbe,João Artur,49,,normal,RSSSF
 2026-0065,Hosilot Farkhor,Rudolph Ngombé,24,,normal,RSSSF
 2026-0065,Hosilot Farkhor,Rudolph Ngombé,65,,normal,RSSSF
@@ -2476,7 +2476,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0067,Barkchi Hisor,Mehron Madaminov,6,,normal,RSSSF
 2026-0067,Barkchi Hisor,Bahodur Nazarzoda,85,,normal,RSSSF
 2026-0067,Vakhsh Bokhtar,Sergey Ckanyan,10,,normal,RSSSF
-2026-0067,Vakhsh Bokhtar,Nuriddin Hamroqulov,33,,normal,RSSSF
+2026-0067,Vakhsh Bokhtar,Nuriddin Khamrokulov,33,,normal,RSSSF
 2026-0068,FK Khujand,Nikola Eskić,40,,normal,RSSSF
 2026-0069,Istiqlol,Daler Sharipov,14,,normal,RSSSF
 2026-0070,Regar-TadAZ,Amirjon Safarov,90,3,normal,RSSSF
@@ -2489,7 +2489,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0072,Sardor Tursunzoda,Muhammad Nazriyev,67,,normal,RSSSF
 2026-0072,Sardor Tursunzoda,Muhammad Nazriyev,70,,normal,RSSSF
 2026-0073,FK Khujand,Emmanuel Garuba,85,,normal,RSSSF
-2026-0073,CSKA Pamir Dushanbe,Abduxalil Boronov,12,,penalti,RSSSF
+2026-0073,CSKA Pamir Dushanbe,Abdukhalil Boronov,12,,penalti,RSSSF
 2026-0074,Vakhsh Bokhtar,Sergey Ckanyan,4,,normal,RSSSF
 2026-0074,Vakhsh Bokhtar,Sergey Ckanyan,79,,normal,RSSSF
 2026-0074,Vakhsh Bokhtar,Kostjantyn Černij,48,,normal,RSSSF
@@ -2504,10 +2504,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0076,Hosilot Farkhor,Salohiddin Irgashev,73,,normal,RSSSF
 2026-0076,Istaravshan (2017),Maradona Safarov,29,,normal,RSSSF
 2026-0076,Istaravshan (2017),Maradona Safarov,89,,normal,RSSSF
-2026-0077,Istiqlol,Alisher Jalilov,54,,normal,RSSSF
-2026-0077,Istiqlol,Amirbek Jūraboyev,68,,normal,RSSSF
+2026-0077,Istiqlol,Alisher Dzhalilov,54,,normal,RSSSF
+2026-0077,Istiqlol,Amirbek Dzhuraboev,68,,normal,RSSSF
 2026-0077,Istiqlol,Tabrez Islomov,90,5,normal,RSSSF
-2026-0077,CSKA Pamir Dushanbe,Komron Ibrohimov,45,,normal,RSSSF
+2026-0077,CSKA Pamir Dushanbe,Komron Ibrokhimov,45,,normal,RSSSF
 2026-0078,Sardor Tursunzoda,Muhammad Nazriyev,2,,normal,RSSSF
 2026-0078,Sardor Tursunzoda,Osuman Kassim,51,,contra,RSSSF
 2026-0078,Sardor Tursunzoda,Yoqubjon Ahmadov,90,5,normal,RSSSF
@@ -2520,7 +2520,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0079,Barkchi Hisor,Mehron Madaminov,68,,normal,RSSSF
 2026-0080,Istiqlol,Frane Ikić,90,5,normal,RSSSF
 2026-0081,CSKA Pamir Dushanbe,A'zam Aliyev,90,4,normal,RSSSF
-2026-0081,Vakhsh Bokhtar,Nuriddin Hamroqulov,44,,normal,RSSSF
+2026-0081,Vakhsh Bokhtar,Nuriddin Khamrokulov,44,,normal,RSSSF
 2026-0082,FK Khujand,Abdujalil Manazarov,10,,contra,RSSSF
 2026-0082,FK Khujand,Muhammadali Azizboyev,50,,normal,RSSSF
 2026-0083,Regar-TadAZ,Joseph Mbollo,43,,normal,RSSSF
@@ -2530,16 +2530,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0084,Regar-TadAZ,Ozodbek Panjiyev,56,,normal,RSSSF
 2026-0084,Regar-TadAZ,Abdujalil Manazarov,81,,contra,RSSSF
 2026-0084,Istaravshan (2017),Alisher Mirzoyev,83,,normal,RSSSF
-2026-0085,Eskhata Khujand,Sanjar Rixsiboyev,63,,normal,RSSSF
+2026-0085,Eskhata Khujand,Sanzhar Rikhsiboev,63,,normal,RSSSF
 2026-0085,Ravshan Kulob,Henry Okpala,40,,normal,RSSSF
-2026-0086,Vakhsh Bokhtar,Nuriddin Hamroqulov,22,,normal,RSSSF
+2026-0086,Vakhsh Bokhtar,Nuriddin Khamrokulov,22,,normal,RSSSF
 2026-0086,Istaravshan (2017),Asadbek Ziyozoda,61,,penalti,RSSSF
 2026-0087,Istiqlol,Rustam Soirov,69,,normal,RSSSF
 2026-0087,Istiqlol,Rustam Soirov,84,,penalti,RSSSF
-2026-0087,Istiqlol,Ehson Panjshanbe,73,,normal,RSSSF
-2026-0087,Istiqlol,Amirbek Jūraboyev,90,3,normal,RSSSF
+2026-0087,Istiqlol,Ekhson Pandzhshanbe,73,,normal,RSSSF
+2026-0087,Istiqlol,Amirbek Dzhuraboev,90,3,normal,RSSSF
 2026-0088,Hosilot Farkhor,Salohiddin Irgashev,64,,normal,RSSSF
-2026-0089,Istiqlol,Ehson Panjshanbe,88,,normal,RSSSF
+2026-0089,Istiqlol,Ekhson Pandzhshanbe,88,,normal,RSSSF
 2026-0090,CSKA Pamir Dushanbe,Islom Isoqjonov,53,,normal,RSSSF
 2026-0092,Ravshan Kulob,Aliaxiej Firsaŭ,7,,normal,RSSSF
 2026-0092,Ravshan Kulob,Saidxoja Muhammadsharifī,85,,normal,RSSSF
@@ -2560,12 +2560,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0095,Ravshan Kulob,Saidxoja Muhammadsharifī,72,,normal,RSSSF
 2026-0095,Ravshan Kulob,Ruslan Xayloyev,78,,normal,RSSSF
 2026-0095,Ravshan Kulob,Sayidi Kovussho,90,3,normal,RSSSF
-2026-0096,FK Khujand,Davronjon Ergashev,82,,normal,RSSSF
+2026-0096,FK Khujand,Davronzhon Ergashev,82,,normal,RSSSF
 2026-0097,Hosilot Farkhor,Amirbek Jum'ayev,33,,contra,RSSSF
 2026-0097,Hosilot Farkhor,Rudolph Ngombé,70,,normal,RSSSF
 2026-0098,Barkchi Hisor,Mehron Madaminov,36,,penalti,RSSSF
 2026-0098,Barkchi Hisor,Idibek Ya'qubov,54,,normal,RSSSF
-2026-0099,Eskhata Khujand,Sanjar Rixsiboyev,43,,normal,RSSSF
+2026-0099,Eskhata Khujand,Sanzhar Rikhsiboev,43,,normal,RSSSF
 2026-0099,Eskhata Khujand,Asadbek Maxtumov,46,,normal,RSSSF
 2026-0099,Eskhata Khujand,Asadbek Maxtumov,69,,normal,RSSSF
 2026-0099,Istaravshan (2017),Shahbon Naimov,15,,normal,RSSSF
@@ -2582,13 +2582,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0107,Vakhsh Bokhtar,Serhij Javorśkyj,66,,normal,RSSSF
 2026-0107,Vakhsh Bokhtar,Danilo Dašić,71,,normal,RSSSF
 2026-0107,Vakhsh Bokhtar,Tohirjon Taghoyzoda,75,,normal,RSSSF
-2026-0107,Parvoz Bobojon Ghafurov,Daniel Kuiko,85,,penalti,RSSSF
+2026-0107,Parvoz Bobojon Ghafurov,Duah D. Kuiko,85,,penalti,RSSSF
 2026-0108,Ravshan Kulob,Oleh Vlasov,67,,normal,RSSSF
 2026-0109,FK Khujand,Emmanuel Garuba,11,,normal,RSSSF
 2026-0109,FK Khujand,Xurshed-Temur Jūrayev,25,,normal,RSSSF
 2026-0109,Sardor Tursunzoda,Muhammad Nazriyev,49,,normal,RSSSF
 2026-0109,Sardor Tursunzoda,Vohidjon Oqbo'tayev,78,,normal,RSSSF
-2026-0111,Vakhsh Bokhtar,Nuriddin Hamroqulov,22,,normal,RSSSF
+2026-0111,Vakhsh Bokhtar,Nuriddin Khamrokulov,22,,normal,RSSSF
 2026-0111,Vakhsh Bokhtar,Tohirjon Taghoyzoda,53,,normal,RSSSF
 2026-0111,Vakhsh Bokhtar,Danilo Dašić,77,,normal,RSSSF
 2026-0112,Ravshan Kulob,Henry Okpala,90,3,normal,RSSSF
@@ -2601,18 +2601,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0116,Barkchi Hisor,Fredrick Asante,43,,normal,RSSSF
 2026-0116,Hosilot Farkhor,Bortey Acquaye,26,,normal,RSSSF
 2026-0118,Sardor Tursunzoda,Xojiakbar Uzoqov,83,,normal,RSSSF
-2026-0118,Ravshan Kulob,Jamshed Maxsumov,69,,normal,RSSSF
+2026-0118,Ravshan Kulob,Dzhamshed Maksumov,69,,normal,RSSSF
 2026-0119,Eskhata Khujand,Samandar Qodirov,17,,normal,RSSSF
-2026-0119,Parvoz Bobojon Ghafurov,Daniel Kuiko,28,,normal,RSSSF
+2026-0119,Parvoz Bobojon Ghafurov,Duah D. Kuiko,28,,normal,RSSSF
 2026-0120,Istaravshan (2017),Abdoulaye Doukouré,58,,normal,RSSSF
 2026-0120,Regar-TadAZ,Martin Ako Assomo,90,5,normal,RSSSF
 2026-0121,Istiqlol,Muhammadjon Rahimov,89,,normal,RSSSF
-2026-0122,Eskhata Khujand,Sanjar Rixsiboyev,60,,penalti,RSSSF
-2026-0122,Regar-TadAZ,Baxtiyor Qalandarov,43,,normal,RSSSF
+2026-0122,Eskhata Khujand,Sanzhar Rikhsiboev,60,,penalti,RSSSF
+2026-0122,Regar-TadAZ,Bakhtiyor Kalandarov,43,,normal,RSSSF
 2026-0123,FK Khujand,Emmanuel Garuba,40,,normal,RSSSF
 2026-0124,CSKA Pamir Dushanbe,Alkassim Mohammed Haruna,24,,normal,RSSSF
-2026-0124,CSKA Pamir Dushanbe,Abduxalil Boronov,56,,normal,RSSSF
-2026-0124,CSKA Pamir Dushanbe,Abduxalil Boronov,84,,normal,RSSSF
+2026-0124,CSKA Pamir Dushanbe,Abdukhalil Boronov,56,,normal,RSSSF
+2026-0124,CSKA Pamir Dushanbe,Abdukhalil Boronov,84,,normal,RSSSF
 2026-0124,Sardor Tursunzoda,Muhammad Nazriyev,15,,normal,RSSSF
 2026-0125,Istiqlol,Alisher Shukurov,78,,normal,RSSSF
 2026-0126,Ravshan Kulob,Saidxoja Muhammadsharifī,54,,penalti,RSSSF
@@ -2622,7 +2622,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0127,Eskhata Khujand,Samandar Qodirov,48,,normal,RSSSF
 2026-0128,Barkchi Hisor,Shahrom Sulaymonov,86,,normal,RSSSF
 2026-0128,Istiqlol,Mehrubon Ghafforzoda,2,,contra,RSSSF
-2026-0128,Istiqlol,Ehson Panjshanbe,20,,normal,RSSSF
+2026-0128,Istiqlol,Ekhson Pandzhshanbe,20,,normal,RSSSF
 2026-0128,Istiqlol,Daler Sharipov,52,,normal,RSSSF
 2026-0128,Istiqlol,Muhammadjon Rahimov,66,,normal,RSSSF
 2026-0128,Istiqlol,Muhammadjon Rahimov,70,,normal,RSSSF
@@ -2636,7 +2636,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0129,Istiqlol,Mihail Tihonov,69,,normal,RSSSF
 2026-0130,Regar-TadAZ,Amirjon Safarov,4,,normal,RSSSF
 2026-0130,Regar-TadAZ,Joseph Mbollo,48,,normal,RSSSF
-2026-0131,Parvoz Bobojon Ghafurov,Duah Kuiko,56,,penalti,RSSSF
-2026-0131,Parvoz Bobojon Ghafurov,Duah Kuiko,75,,normal,RSSSF
-2026-0131,CSKA Pamir Dushanbe,Muhammadiqbol Davlatov,88,,normal,RSSSF
+2026-0131,Parvoz Bobojon Ghafurov,Duah D. Kuiko,56,,penalti,RSSSF
+2026-0131,Parvoz Bobojon Ghafurov,Duah D. Kuiko,75,,normal,RSSSF
+2026-0131,CSKA Pamir Dushanbe,Mukhammadikbol Davlatov,88,,normal,RSSSF
 2026-0131,CSKA Pamir Dushanbe,Amirbek Jumayev,90,,contra,RSSSF

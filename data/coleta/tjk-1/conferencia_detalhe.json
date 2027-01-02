@@ -66,7 +66,7 @@
 "temporada": "1998",
 "difs": [],
 "obs": [
-"o Bakhtiyer Pyanj (o Bokhtar Panj) foi desclassificado depois da 14ª rodada, por não pagar a taxa de inscrição (RSSSF); a RSSSF só tem parte dos jogos (\"Only some results available\")"
+"o Bakhtiyer Pyanj (o Bokhtar Panj) foi desclassificado depois da 14ª rodada, por não pagar a taxa de inscrição (RSSSF); a RSSSF só tem parte dos jogos (\"Only some results available\"); o Khujand \"bt\" Vakhsh dos jogos adiados entra com o vencedor e sem os gols (regra comum de 02/01/2027)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -76,7 +76,7 @@
 "temporada": "1999",
 "difs": [],
 "obs": [
-"a RSSSF só tem parte dos jogos (\"Known results\"); os resultados sem placar (\"bt.\", \"lt.\") ficam de fora",
+"a RSSSF só tem parte dos jogos (\"Known results\"); os 10 resultados sem placar das 14ª e 15ª rodadas (\"bt.\", \"lt.\") entram com o vencedor e sem os gols (regra comum de 02/01/2027)",
 "5 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
 ],
 "conf": {},
@@ -125,14 +125,18 @@
 },
 {
 "temporada": "2004",
-"difs": [],
+"difs": [
+"tabela, Istaravshan: RSSSF {'jogos': 36, 'vitorias': 11, 'empates': 8, 'derrotas': 17, 'gols_pro': 52, 'gols_contra': 65}, jogos {'jogos': 36, 'vitorias': 11, 'empates': 8, 'derrotas': 17, 'gols_pro': 52, 'gols_contra': 62}",
+"tabela, Khuja Karim Gozimalik: RSSSF {'jogos': 36, 'vitorias': 0, 'empates': 1, 'derrotas': 35, 'gols_pro': 15, 'gols_contra': 179}, jogos {'jogos': 36, 'vitorias': 0, 'empates': 1, 'derrotas': 35, 'gols_pro': 15, 'gols_contra': 176}"
+],
 "obs": [
-"o Safarbek Karimov Gozimalik (o Khuja Karim Gozimalik) desistiu depois da 22ª rodada, e os jogos seguintes dele foram dados aos adversários; o FK Uroteppa (o Istaravshan) foi excluído depois da 31ª rodada, por faltar a dois jogos; o Aviator (o Parvoz) mudou de Chkalovsk para Bobojon Ghafurov no começo da temporada (RSSSF); a RSSSF tem os jogos por rodada, sem as datas, e 4 resultados sem placar, que ficam de fora (16ª rodada: Aviator \"drw\" Vahsh; 32ª: Regar-TadAZ \"bt.\" Hujand, CSKA \"bt.\" Aviator, Danghara \"lt.\" Vahsh); na 36ª, Uroteppa x Safarbek Karimov foi dado como derrota aos dois (\"Awarded 0-3 against both\"), sem placar",
+"o Safarbek Karimov Gozimalik (o Khuja Karim Gozimalik) desistiu depois da 22ª rodada, e os jogos seguintes dele foram dados aos adversários; o FK Uroteppa (o Istaravshan) foi excluído depois da 31ª rodada, por faltar a dois jogos; o Aviator (o Parvoz) mudou de Chkalovsk para Bobojon Ghafurov no começo da temporada (RSSSF); a RSSSF tem os jogos por rodada, sem as datas, e 4 resultados sem placar, que entram com o resultado e sem os gols (regra comum de 02/01/2027; 16ª rodada: Aviator \"drw\" Vahsh; 32ª: Regar-TadAZ \"bt.\" Hujand, CSKA \"bt.\" Aviator, Danghara \"lt.\" Vahsh; a tabela fecha nos jogos, vitórias, empates e derrotas); na 36ª, Uroteppa x Safarbek Karimov foi dado como derrota aos dois (\"Awarded 0-3 against both\"), sem placar",
+"a tabela da RSSSF conta o Uroteppa x Safarbek Karimov da 36ª rodada (derrota dada aos dois, \"Awarded 0-3 against both\") com 3 gols contra cada um; o jogo fica sem placar (D-229), e a tabela dos jogos dá 3 gols contra a menos ao Istaravshan (62 x 65) e ao Khuja Karim Gozimalik (176 x 179); fica a tabela da RSSSF",
 "5 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 5 sem data"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 10 clubes (jogos incompletos)"
+"formato": "pontos corridos, 10 clubes"
 },
 {
 "temporada": "2005",
@@ -148,7 +152,7 @@
 "temporada": "2006",
 "difs": [],
 "obs": [
-"a RSSSF só tem parte dos jogos",
+"a RSSSF só tem parte dos jogos; o Regar-TadAZ \"bt\" CSKA de dezembro (\"[Dec ?]\") entra com o vencedor, sem os gols e sem a data (regra comum de 02/01/2027)",
 "3 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 3 sem data",
 "1 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
 ],
