@@ -111,7 +111,8 @@ TABELA_RSSSF: dict = {
 ARTILHEIROS: dict = {
     "2000": [("Gohar Zaman", "Allied Bank", 7, "RSSSF (paki00: \"Topscorer: Gohar Zaman (ABL) 7 goals\") e Wikipédia "
                                                "(artigo da temporada: \"top_goal_scorer\", 7 gols)")],
-    "2003": [("Imran Hussain", "Pakistan Army", 7, "RSSSF (paki03: \"Topscorers\") e Wikipédia")],
+    "2003": [("Imran Hussain", "Pakistan Army", 7, "RSSSF (paki03: \"Topscorers\") e Wikipédia; a soma dos autores das "
+                                                   "fichas da Wikipédia (105 dos 105 gols, os 42 jogos) também dá 7 (D-324)")],
     "2005": [("Imran Hussain", "Pakistan Army", 21, "RSSSF (paki05: \"Topscorers\") e Wikipédia (\"Top scorers\")")],
     "2007/08": [("Arif Mehmood", "WAPDA", 21, "RSSSF (paki07: \"Topscorers (Jan 29)\", depois do último jogo do WAPDA) "
                                              "e Wikipédia (\"Top scorers\")")],
@@ -125,7 +126,8 @@ ARTILHEIROS: dict = {
 ARTILHEIRO_FORA: dict = {
     "1997-1": "a RSSSF dá \"Topscorer: Zahid Niaz (PIA) 7\" (paki97); a Wikipédia não tem o artigo da edição",
     "2001": "a Wikipédia dá Allah Nawaz (KRL) e Gohar Zaman (Allied Bank), 6 cada; a RSSSF não tem a lista, e os autores "
-            "dela (31 dos 37 jogos) dão 2 ao Gohar Zaman",
+            "dela (31 dos 37 jogos) dão 2 ao Gohar Zaman; a soma dos autores do pacote (106 dos 106 gols) também dá 6 aos "
+            "dois, mas vem das fichas do mesmo artigo da Wikipédia: uma fonte só (D-324)",
     "2004": "a Wikipédia dá Arif Mehmood (WAPDA), 20 gols; a RSSSF só dá \"Eventual topscorer: Arif Mehmood (WAPDA)\", "
             "sem o número (a lista dela é do começo de setembro: \"Topscorers (early Sep)\", Imran Hussain 20)",
     "2006/07": "só a Wikipédia (Arif Mehmood, WAPDA, 14 gols); a RSSSF não tem a lista",
@@ -133,4 +135,11 @@ ARTILHEIRO_FORA: dict = {
     "2013/14": "só a Wikipédia (Muhammad Bin Younus, Karachi Port Trust, 27 gols); a RSSSF não tem a lista",
     "2014/15": "só a Wikipédia (Muhammad Rasool, 22 gols); a RSSSF não tem a lista",
     "2018/19": "só a Wikipédia (Ansar Abbas, 15 gols, com a tabela \"updated 13 January 2019\"); a RSSSF não tem a lista",
+}
+# o nome curto das fichas da Wikipédia -> o nome do jogador, quando o link da ficha confirma (D-313: a fonte com o id
+# do jogador; D-324, 02/01/2027: o artilheiro com o mesmo nome dos gols): (temporada, clube, nome na ficha) -> o que fica
+NOME_LINK: dict = {
+    ("2000", "Allied Bank", "Zaman"): "Gohar Zaman",        # "[[Gohar Zaman|Zaman]]" nas 4 fichas (5 gols)
+    ("2001", "Allied Bank", "Zaman"): "Gohar Zaman",        # "[[Gohar Zaman|Zaman]]" nas 3 fichas (6 gols)
+    ("2003", "Pakistan Army", "Hussain"): "Imran Hussain",  # "[[Imran Hussain (footballer)|Hussain]]" nas 3 fichas (5 gols)
 }

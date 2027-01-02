@@ -38,6 +38,7 @@ from campeoes import lista  # noqa: E402
 from clubes_pak import CLUBES, clube  # noqa: E402
 from explicacoes import (ARTILHEIRO_FORA, ARTILHEIROS, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, CORRIGE_RSSSF, EXTRAS, JOGO_CORRIGE,  # noqa: E402
                          TABELA_RSSSF, VICE)
+from explicacoes import NOME_LINK  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -84,15 +85,16 @@ REBAIXADOS: dict = {
                 "F.C. were relegated\", status R) e a temporada seguinte (Wohaib e ZTBL no lugar dele em 2012/13) confirmam"
              for c in ("Pakistan Police", "Pak Elektron")},
 }
-# rebaixados fora da tabela (desistiram ou tiveram os resultados anulados; a RSSSF os dá "Relegated"): a linha entra no
-# fim, sem números, com a marca e a nota (código comum (e), 02/01/2027): temporada -> {clube: nota}
+# rebaixados fora da tabela (desistiram ou tiveram os resultados anulados; a RSSSF os dá "Relegated", com "-." sem
+# posição): a linha entra no fim, sem posição e sem números, com a marca e a nota (código comum (e), 02/01/2027; RC5-676):
+# temporada -> {clube: nota}
 REBAIXADOS_FORA: dict = {
     "2018/19": {
         "Ashraf Sugar Mills": "desistiu depois de 10 jogos e teve todos os resultados anulados (fora da tabela e dos "
                               "jogos); rebaixado (RSSSF: \"withdrew; all results annulled; record at withdrawal 10 1 0 9 "
-                              "4-23 3 ... Relegated\"); não joga a liga de 2021/22; linha sem números",
+                              "4-23 3 ... Relegated\"); não joga a liga de 2021/22; linha sem posição e sem números",
         "PIA": "desistiu antes do começo (RSSSF: \"withdrew before start season ... Relegated\"); os jogos dele não "
-               "entram (\"n/p\"); não joga a liga de 2021/22; linha sem números"},
+               "entram (\"n/p\"); não joga a liga de 2021/22; linha sem posição e sem números"},
 }
 # nota na linha de quem não fica rebaixado embora uma fonte o dê (temporada -> {clube: nota})
 NAO_REBAIXADOS: dict = {
@@ -452,7 +454,7 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
                     "fonte": r["fonte_tabela"] + (" (com o campeão da lista em cima)" if camp else ""),
                     "observacao": obs_linha.get(x["clube"], "")})
     for c, nota_f in REBAIXADOS_FORA.get(tp, {}).items():
-        clf.append({"posicao": len(clf) + 1, "clube": c, "jogos": None, "vitorias": None, "empates": None, "derrotas": None,
+        clf.append({"posicao": None, "clube": c, "jogos": None, "vitorias": None, "empates": None, "derrotas": None,
                     "gols_pro": None, "gols_contra": None, "pontos": None, "ajuste_pontos": "", "situacao": "rebaixado",
                     "fonte": "RSSSF (fora da tabela: desistiu)", "observacao": nota_f})
     if camp and clf and tab and tab[0]["clube"] != camp:
@@ -587,6 +589,18 @@ def juntar_grafias(res: list[dict]) -> None:
     que ele marcou pelo clube; a letra trocada (uma letra, 8 ou mais, fora de GRAFIA_SEPARADA) só na mesma temporada. A
     que fica é a mais usada (no clube; no empate, a ordem alfabética). Temporadas não seguidas e nomes curtos ficam
     separados (na dúvida, separados)."""
+    for r in res:   # o nome curto da ficha com o link do jogador (explicacoes.NOME_LINK; D-324, RC5-677)
+        n = 0
+        for j in r["jogos"]:
+            for g in j.get("gols", []):
+                novo = NOME_LINK.get((r["tp"], g["clube"], g.get("jogador")))
+                if novo:
+                    g["jogador"] = novo
+                    n += 1
+        if n:
+            ex = sorted({f"{a} -> {b}" for (t, _, a), b in NOME_LINK.items() if t == r["tp"]})
+            r["obs"].append(f"{n} gol(s) com o nome curto da ficha da Wikipédia trocado pelo do link do jogador (D-313: "
+                            f"{'; '.join(ex)})")
     pos = {r["tp"]: i for i, r in enumerate(res)}
     uso = defaultdict(lambda: defaultdict(Counter))   # clube -> temporada -> grafia -> gols
     for r in res:
