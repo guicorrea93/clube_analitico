@@ -481,12 +481,23 @@ def gravar(eds: list[dict]) -> None:
         # o dele (mesmo jogo e mesmo id); quando o ogol dá o da RSSSF, duas fontes contra uma: fica o da RSSSF
         sf_mando: dict[int, str] = {}
         sf_estadio: dict[int, str] = {}   # RC5-623
+        sf_do_2o: dict[int, tuple[str, dict]] = {}   # RC5-624
         for k, g in sf.items():
             j = p["jogos"][k]
-            if not (g["m"] == j["v"] and g["v"] == j["m"]) or j["m"] == j["v"]:
-                continue
             x = j["j"]
             rsssf_txt = f"{j['m']} {j['gm']}-{j['gv']} {j['v']}" if j["gm"] is not None else f"{j['m']} x {j['v']}"
+            # RC5-624 (02/01/2027): o site e a RSSSF põem o mesmo 1º clube, mas o estádio da linha é a cidade do 2º e uma 3ª
+            # fonte (solofutbol.MANDO_DO_2O) dá o jogo lá: o mando é o do 2º clube (mesmo jogo e mesmo id)
+            p3 = solofutbol.MANDO_DO_2O.get(g["ref"])
+            if (p3 and g.get("casa_do_2o") and (g["m"], g["v"]) == (j["m"], j["v"]) and not og["ligado"].get(k)
+                    and not x.gols_texto):
+                troca_mando(j)
+                sf_do_2o[k] = (rsssf_txt, p3)
+                d["log"].append(f"RC5-624: mando do 2º clube — {rsssf_txt} ({g['ref']}): {g['casa_do_2o']}, e a "
+                                f"{p3['fonte']} dá o jogo lá")
+                continue
+            if not (g["m"] == j["v"] and g["v"] == j["m"]) or j["m"] == j["v"]:
+                continue
             if (go := og["ligado"].get(k)):
                 d["log"].append(f"RC5-619: mando da RSSSF mantido — {rsssf_txt}: o ogol ({go['id']}) dá o mesmo mando da "
                                 f"RSSSF e o solofutbol o contrário ({g['ref']}); duas fontes contra uma")
@@ -574,6 +585,8 @@ def gravar(eds: list[dict]) -> None:
             base = (x.texto.split(":")[0] if x.texto.startswith(("ogol:", "espn:")) else "rsssf") if x else "rsssf"
             fonte_id = (x.texto if base != "rsssf" else f"rsssf:{x.texto}") if x else ex["fonte_id"]
             k = idx[id(j)]
+            if k in sf_do_2o:   # RC5-624: o estádio e a cidade da 3ª fonte
+                estadio, cidade = sf_do_2o[k][1]["estadio"], sf_do_2o[k][1]["cidade"]
             go = og["ligado"].get(k)
             if go:
                 fonte_id += f" ogol:{go['id']}"
@@ -608,6 +621,11 @@ def gravar(eds: list[dict]) -> None:
                 obs.append(f"mando pelo solofutbol.cl; a RSSSF dá ao contrário ({sf_mando[k]})")
             if k in sf_estadio:   # RC5-623
                 obs.append(f"mando pela RSSSF; o solofutbol.cl lista ao contrário, mas {sf_estadio[k]}")
+            if k in sf_do_2o:   # RC5-624
+                if gs["ref"] not in fonte_id.split():
+                    fonte_id += f" {gs['ref']}"
+                obs.append(f"mando pelo solofutbol.cl (estádio da linha: {gs['estadio']}) e pela {sf_do_2o[k][1]['fonte']}; "
+                           f"a RSSSF e a ordem da linha do solofutbol.cl dão ao contrário ({sf_do_2o[k][0]})")
             ge = es["ligado"].get(k)
             if ge:
                 fonte_id += f" espn:{ge['id']}"

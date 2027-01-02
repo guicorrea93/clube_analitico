@@ -3632,3 +3632,21 @@ recomendação):
    esse jogo não era trocado.
 4. **Teste de carga:** chi-1 passa nos dois testes.
 5. **Commit:** o deste recado (`RC5-623: chi-1 1970, mando da RSSSF quando o estádio é a casa do visitante`).
+
+## Recado — recado da revisão de 02/01/2027 (4º): RC5-624 — 02/01/2027
+
+1. **Feito, RC5-624 (chi-1 1967-0162):** 3ª fonte: revista Estadio nº 1264 (1º/09/1967), memoriachilena MC0068713.pdf,
+   página 465, "Para la historia", 2ª rodada, 1ª data (26 e 27/08): "Estadio Municipal de Temuco. Público: 5.783 ...
+   U. ESPAÑOLA (4) ... GREEN CROSS TEMUCO (2)" (a revista põe o vencedor primeiro em todas as fichas; o mando sai do
+   estádio); o texto da página ficou em data/coleta/chi-1/estadio/MC0068713_p465.txt. O jogo passa a **Deportes Temuco 2-4
+   Unión Española**, mesmo id, estádio Estadio Municipal de Temuco, cidade Temuco, com a nota "mando pelo solofutbol.cl
+   (estádio da linha: Temuco) e pela revista Estadio nº 1264; a RSSSF e a ordem da linha do solofutbol.cl dão ao
+   contrário". O solofutbol reforça: a 1ª rodada (09/04/1967, Unión Española 1-2 Green Cross) foi no Nacional. Código:
+   `MANDO_DO_2O` no solofutbol.py (a linha, o estádio e a prova). Fontes que não serviram: ogol (o calendário de 1967 não
+   tem jogos); La Nación de 28 e 29/08/1967 (culturadigital.udp.cl deu 404).
+2. **Mudou:** só a linha 1967-0162 do partidas.csv da chi-1; classificação, edições, fases, gols e conferência iguais ao
+   5916145f8. Nenhum campeão, vice, terceiro ou rebaixado mudou; nenhum partida_id trocou de jogo, sumiu ou é novo. Nos três
+   anos do solofutbol, esta é a única linha com o estádio na cidade do 2º clube sem troca de mando (as outras duas são as
+   do RC5-623).
+3. **Teste de carga:** chi-1 passa nos dois testes.
+4. **Commit:** o deste recado (`RC5-624: chi-1 1967-0162 em Temuco, pela revista Estadio`).

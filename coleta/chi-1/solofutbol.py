@@ -23,7 +23,10 @@ na do 1º (ESTADIOS: a cidade de cada estádio do site; a do clube, clubes_chi.C
 Italiano 2 / Unión Calera 1" e "Nacional | Concepción 2 / Audax Italiano 0"; a ligação leva "casa_do_2o" e fica o mando
 da RSSSF. Estádio que recebe, na mesma parte do site, um jogo sem clube da cidade dele é campo neutro nessa parte (as
 liguillas finais de 1969 e 1970 no Nacional) e não conta; clássico de Santiago (os dois clubes da cidade do estádio,
-no Nacional ou no Santa Laura) também não. NAO_E_O_MESMO: linha do site ligada pelo par e pela rodada que não é o
+no Nacional ou no Santa Laura) também não. RC5-624 (02/01/2027): a linha em que o site e a RSSSF põem o mesmo 1º clube,
+mas o estádio da linha fica na cidade do 2º (casa_do_2o), só muda com uma 3ª fonte que dê o jogo lá (MANDO_DO_2O): 1967,
+"Temuco | Union Española 4 / Green Cross 2", que a revista Estadio dá no Estadio Municipal de Temuco; o importar.py troca
+o mando (o do 2º clube) e grava o estádio e a cidade da 3ª fonte. NAO_E_O_MESMO: linha do site ligada pelo par e pela rodada que não é o
 mesmo jogo (fica fora).
 A data fora da temporada (1970, Metropolitano, 14ª rodada: "1900-07-28"), mais de 14 dias antes da mediana (a de baixo)
 das datas da rodada ou mais de 28 dias antes da mediana da rodada seguinte, na mesma parte e seção, é erro de digitação do
@@ -139,6 +142,19 @@ ESTADIOS: dict[str, str] = {
 }
 GRAFIAS_ESTADIO = {"Antofagsta": "Antofagasta", "Nacioanal": "Nacional", "Santa laura": "Santa Laura",
                    "Concepcion": "Concepción", "El teniente": "El Teniente"}
+# RC5-624 (02/01/2027): linha com casa_do_2o em que o site e a RSSSF põem o mesmo 1º clube, e uma 3ª fonte dá o jogo na
+# cidade do 2º: o mando é o do 2º clube. ref -> {estádio, cidade, fonte (a prova)}. A revista Estadio (nº 1264, 1º/09/1967,
+# "Para la historia", segunda rueda, 1ª fecha; Memoria Chilena MC0068713.pdf, p. 465 do PDF; o texto da página em
+# data/coleta/chi-1/estadio/MC0068713_p465.txt): "Estadio Municipal de Temuco. Público: 5.783 [...] Arbitro: Jaime Amor.
+# U. ESPAÑOLA (4) [...] GREEN CROSS TEMUCO (2)" (a revista põe o vencedor primeiro em todas as fichas da rodada: o mando
+# vem do estádio, não da ordem). No site, a 1ª rodada (09/04/1967, Union Española 1 / Green Cross 2) foi no Nacional: a
+# 18ª, a 1ª do 2º turno, é a volta, em Temuco
+MANDO_DO_2O: dict[str, dict[str, str]] = {
+    "solofutbol:1967_partidos:379": {
+        "estadio": "Estadio Municipal de Temuco", "cidade": "Temuco",
+        "fonte": "revista Estadio nº 1264 (1º/09/1967, p. 465 do PDF MC0068713 da Memoria Chilena: \"Estadio Municipal "
+                 "de Temuco. Público: 5.783\")"},
+}
 
 
 def casa_do_2o(fonte: list[dict]) -> list[str]:

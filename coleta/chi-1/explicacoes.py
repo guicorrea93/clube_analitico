@@ -207,6 +207,14 @@ EXPLICACOES["1970"].append(
     "La Calera 1-2 Audax Italiano e Audax Italiano 0-2 Deportes Concepción, como na RSSSF (chile70). A regra (solofutbol.py): "
     "não troca o mando quando o estádio da linha está na cidade do 2º clube e não na do 1º, salvo em campo neutro (a "
     "liguilla final, quase toda no Nacional) e nos clássicos de Santiago; nos 244 jogos do RC5-619, só esses 2")
+# RC5-624 (02/01/2027): o site e a RSSSF põem a Unión Española primeiro, mas o estádio é Temuco, e a 3ª fonte confirma
+EXPLICACOES["1967"].append(
+    "RC5-624 (02/01/2027): Deportes Temuco 2-4 Unión Española (18ª rodada, 27/08/1967, a 1ª do 2º turno): a RSSSF (chile67) "
+    "e o solofutbol.cl põem a Unión Española primeiro, mas a linha do site dá o jogo em Temuco (\"Temuco | Union Española 4 "
+    "/ Green Cross 2\") e a revista Estadio nº 1264 (1º/09/1967, \"Para la historia\", Memoria Chilena) dá \"Estadio "
+    "Municipal de Temuco. Público: 5.783\"; a 1ª rodada (Unión Española 1-2 Green Cross, 09/04/1967) foi no Nacional. "
+    "Mandante e visitante (e os gols) trocados, com o mesmo id, o estádio e a cidade; a classificação não muda. Nos 791 "
+    "jogos ligados ao site, é o único em que o estádio da linha é a cidade do 2º clube sem troca do RC5-619")
 EXPLICACOES["1969"].append(
     "RC5-622 (02/01/2027): Magallanes 0-1 Universidad Católica (8ª rodada do Metropolitano) fica sem data: a linha do "
     "solofutbol.cl que dava 04/06/1969 traz Universidad Católica 1-3 Magallanes, com outro placar, 6 semanas depois da "
