@@ -92,8 +92,11 @@ SEM_ACESSO = {"bra-serie-c": {"1988", "1990", "1992"}}
 WO_NAO_CONTA = {("arg-1", "Sportivo Barracas", 1926), ("tga-1", "Fasi moe Afi", 2023), ("bra-pr-1", "Acadêmica-PR", 1919)}
 # ordem da tabela: a linha sem posição (rebaixado fora da classificação parcial, RC5-193) vai para o fim
 POR_POS = lambda r: (r[1] is None, r[1] or 0)
-# jogo "awd" sem placar em que a derrota foi dada aos dois ("derrota dada aos dois", "awarded 0-3 against both"): RC5-629
-DERROTA_DOS_DOIS = re.compile(r"(?i)derrota[^;]{0,60}?\b(aos|para os|os|às|as|para as) (dois|duas)\b|\bboth\b|\bdouble (defeat|forfeit|loss)")
+# jogo "awd" sem placar em que a derrota foi dada aos dois ("derrota dada aos dois", "awarded 0-3 against both"): RC5-629.
+# O "both" só vale perto de derrota, W.O. ou punição: "won both matches" não é (bra-pb-1 1960, RC5-724)
+DERROTA_DOS_DOIS = re.compile(r"(?i)derrota[^;]{0,60}?\b(aos|para os|os|às|as|para as) (dois|duas)\b"
+                              r"|\b(awarded|loss|lost|defeat|forfeit)\w*\b[^;]{0,40}?\bboth\b|\bboth\b[^;]{0,25}?\b(lost|lose|forfeit\w*|awarded|defeat\w*)\b"
+                              r"|\bdouble (defeat|forfeit|loss)|\bloss against (them|both)\b|\bw\.?\s?o\.? (per|for|to|against) both\b")
 
 # bandeiras (data/worldcup_wikipedia/flags/<iso>.png, da parte da Copa do Mundo): código FIFA -> arquivo
 BANDEIRA = {"BRA": "br", "ARG": "ar", "URU": "uy", "CHI": "cl", "COL": "co", "PAR": "py", "PER": "pe", "ECU": "ec", "BOL": "bo", "VEN": "ve",
@@ -109,7 +112,7 @@ BANDEIRA = {"BRA": "br", "ARG": "ar", "URU": "uy", "CHI": "cl", "COL": "co", "PA
             # Taipé Chinesa fica sem: no futebol é a bandeira olímpica, e o flagcdn só tem a nacional
             "HKG": "hk", "LBN": "lb", "IND": "in", "TJK": "tj", "PHI": "ph", "SYR": "sy", "MYA": "mm", "PRK": "kp", "PLE": "ps",
             "BRU": "bn", "LAO": "la", "MAC": "mo", "AFG": "af", "NEP": "np", "TLS": "tl", "YEM": "ye", "PAK": "pk", "GUM": "gu",
-            "NMI": "mp"}
+            "NMI": "mp", "IDN": "id", "KGZ": "kg", "BAN": "bd", "MNG": "mn", "BHU": "bt", "MDV": "mv", "SRI": "lk"}
 CONTINENTE = {"CONMEBOL": "América do Sul", "UEFA": "Europa", "CONCACAF": "América do Norte e Central", "CAF": "África",
               "AFC": "Ásia", "OFC": "Oceania"}
 GRUPO = {"liga": "Ligas", "copa": "Copas", "estadual": "Estaduais"}
@@ -180,7 +183,8 @@ LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "ar
              "sgp-1", "oma-1", "jor-1", "bhr-1", "tkm-1",   # Ásia (revisão de 02/01/2027, 14º recado)
              "irq-1", "vie-1", "kuw-1", "cam-1", "chn-1",   # Ásia (revisão de 02/01/2027, 15º recado)
              "hkg-1", "lib-1", "ind-1", "tjk-1", "phi-1", "tpe-1", "syr-1", "mya-1", "prk-1", "ple-1", "bru-1", "lao-1",
-             "mac-1", "afg-1", "nep-1", "tls-1", "yem-1", "pak-1", "gum-1", "nmi-1"}   # Ásia (17º/18º recados de 02/01/2027)
+             "mac-1", "afg-1", "nep-1", "tls-1", "yem-1", "pak-1", "gum-1", "nmi-1",   # Ásia (17º/18º recados de 02/01/2027)
+             "idn-1", "kgz-1", "ban-1", "mng-1", "bhu-1", "mdv-1", "sri-1"}   # Ásia (22º recado de 02/01/2027)
 
 
 def competicoes_dos_pacotes() -> None:
@@ -1287,7 +1291,8 @@ def nota_sem_campeao(obs: str) -> str:
                 fonte = [x for x in parenteses(p) if x not in "; ".join(partes)]   # a citação que ainda não está na nota
                 if fonte:   # vai para o pedaço em que o motivo foi dito
                     j = next(k for k, q in enumerate(partes) if motivo in q.lower()) if any(motivo in q.lower() for q in partes) else len(partes) - 1
-                    partes[j] = partes[j].rstrip(".") + " " + " ".join(fonte)
+                    if not re.search(r"\((RSSSF|Wikip|ogol)", partes[j]):   # o pedaço já cita a fonte: não repete (vie-1 2021, RC5-727)
+                        partes[j] = partes[j].rstrip(".") + " " + " ".join(fonte)
                 continue
         if p:
             partes.append(p)

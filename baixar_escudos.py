@@ -61,9 +61,15 @@ ERRADOS = {"Espírito Santo FC",            # era "Rive A.C.": escudo do Gálata
            "Wat Phnom",                    # o do Chhlam Samuth (RC5-617)
            "Navibank Sài Gòn",             # o do Quân Khu 4 (RC5-617)
            # RC5-627: o mesmo arquivo da linha do ogol para dois clubes; fica só o do nome do arquivo (ou nenhum)
-           "Strykers B", "Hong Kong Sapling", "Dreams (Hong Kong)", "Fourway Rangers", "Daleron-Uroteppa",
-           "Istaravshan (2017)", "Luang Prabang FC", "Savan United", "TIP Savan", "Vientiane FT", "Vientiane United",
+           "Strykers B", "Hong Kong Sapling", "Fourway Rangers", "Daleron-Uroteppa",
+           "Istaravshan", "Luang Prabang FC", "Savan United", "TIP Savan", "Vientiane FT", "Vientiane United",
            "De Maiwand Atalan", "Maiwand de Helmand", "Hoi Fan", "Ka I",
+           # RC5-725: o escudo sem nome no arquivo é do Istaravshan de 2017, não do de hoje; o Dreams (Hong Kong) volta
+           # RC5-726: reservas, time B, equipe conjunta e clube antigo ou refundado com o escudo do novo
+           "Auckland FC Reserves", "Wellington Phoenix Reserves", "FC Marigot B", "Radenthein/Villacher SV", "Istra",
+           "Varaždin", "Vukovar '91", "Troyes-Savinienne", "Primorac Stobreč",
+           # D-330: o clube antigo de uma fusão fica sem escudo (o escudo é do clube que nasceu da fusão)
+           "SO Montpellier", "Alkmaar '54", "Rapid JC Heerlen",
            "Sanjoanense",                  # a de SP, com o da AD Sanjoanense de Portugal (CL4-030)
            "Universidad",                  # Honduras, com o do UCR da Costa Rica (CL4-031)
            "São Caetano EC",               # escudo do São Caetano futsal (CL4-034)

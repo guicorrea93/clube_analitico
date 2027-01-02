@@ -1721,3 +1721,93 @@ das outras 214).
   nota do 20º recado (RC5-626).
 - **Teste:** testar_telas com 881 telas, 0 erro (todas as abas das 23 do Brasil que mudaram, mais MG 1987 e RN 1943, e
   duas telas de cada uma das outras).
+
+## Agente 1 (02/01/2027): 22º (Ásia), 23º (CONCACAF) e 24º recados da revisão
+
+**1. Ásia (22º)**, cada liga pelo commit do pacote (o mesmo do main, menos a kuw-1: carregada pelo 44aae9308, não pelo
+246ac1a6 do main). Todas "-> OK".
+- **SUBIRAM (7):** idn-1 e8874797, kgz-1 806ffd5f, ban-1 b7e5bbae, mng-1 1fd86ade, bhu-1 f4497fbf, mdv-1 cceae99c e
+  sri-1 591b94de. **248 competições no site** (241 + 7).
+  - Nível 1. Bandeiras do flagcdn: kg, bd, mn, bt, mv e lk; id já estava.
+  - Clubes com escudo: bhu-1 30/50, idn-1 40/101, ban-1 24/55, kgz-1 24/72, sri-1 24/50, mng-1 23/57, mdv-1 20/38.
+  - Vices das novas: mdv-1 2018 Maziya e sri-1 1997 Renown SC (Colombo).
+- **RECARREGADAS (38):** irq-1, jor-1, sgp-1, cam-1, oma-1, bhr-1, tkm-1, kuw-1, qat-1, ksa-1, uae-1, irn-1, tha-1,
+  mas-1, uzb-1, kor-1, aus-1, chn-1, jpn-1, hkg-1, lib-1, ind-1, tjk-1, phi-1, tpe-1, syr-1, mya-1, prk-1, ple-1,
+  bru-1, lao-1, mac-1, afg-1, nep-1, tls-1, yem-1, pak-1 e gum-1. A vie-1 espera.
+- **Cadastros, contados pelo banco: 427 novos** (ids 13970 a 14396): IDN 101, KGZ 72, MNG 57, BAN 55, BHU 50, SRI 50,
+  MDV 38, PRK 3 e PAK 1.
+  - Nenhum tem o nome de um cadastro que já existia.
+  - **Saiu 1:** o Olympic Beirut (13188), juntado ao Tripoli SC pela D-318.
+  - **Os 6 de Bangladesh da pak-1 não casam com a ban-1**, e está certo: são seleções regionais da época do Paquistão
+    Oriental (Chittagong Division, Dacca Division, Khulna Division, Rajshahi Division, East Pakistan e East Pakistan
+    B), não clubes. A ban-1 não reaproveita nenhum cadastro antigo.
+- **No ar:**
+  - lib-1 2002: o campeão muda só de nome (Olympic Beirut → Tripoli SC, o mesmo clube, D-318); o mesmo no 3º de 2003.
+  - uae-1 2003/04: vice Shabab Al-Ahli e 3º Al-Shabab de Dubai (D-309); pak-1 1957: 3º Balochistan.
+  - Rebaixados mudaram em: ksa-1 9 edições, prk-1 8, chn-1 7, irn-1 7, uae-1 6, uzb-1 6, mac-1 5, lao-1 3, mya-1 3,
+    syr-1 3, aus-1, hkg-1, lib-1, oma-1, pak-1, tha-1, tjk-1 e yem-1 2 cada, afg-1, kor-1 e mas-1 1 cada.
+  - Edições com jogos mudados: irq-1 7, pak-1 8, lao-1 6, gum-1 5, mac-1 5, tjk-1 4, ple-1 3 e outras com 1 ou 2.
+  - Notas: gum-1 5, lao-1 1 e prk-1 1.
+
+**2. CONCACAF (23º)**, pelo 430c1fe4 (o commit do pacote no main nas 33): aia-1, aru-1, atg-1, bah-1, ber-1, blz-1,
+bon-1, brb-1, cay-1, cub-1, cuw-1, dma-1, dom-1, grn-1, gua-1, guf-1, guy-1, jam-1, lca-1, mtq-1, pur-1, skn-1, slv-1,
+smn-1, sur-1, sxm-1, tri-1, vgb-1, vin-1, glp-1, mex-1, usa-1 e hon-1. Todas "-> OK", nenhum cadastro novo.
+- **Nenhum campeão nem vice mudou.**
+- **3º que mudaram (17):**
+  - mex-1 8: 1995 Veracruz, 1996 Puebla, 1997 Necaxa, 1998 Atlas, 1999 Cruz Azul, 2003 Atlante, 2020 Cruz Azul e
+    2023 Pumas;
+  - gua-1 5: 2010 Comunicaciones, 2015 Xelajú MC, 2017 Petapa e 2019 (duas edições) Cobán Imperial;
+  - hon-1 2: 2017 Marathón e 2021 Vida;
+  - jam-1 2017: Arnett Gardens;
+  - usa-1 2020: Minnesota United.
+- **Edições com jogos mudados** (datas da D-246 e os vit_m/vit_v da RC5-231): cay-1 19, mex-1 17, sur-1 13, dma-1 9,
+  usa-1 9, gua-1 8, atg-1, glp-1 e jam-1 7 cada, cub-1 6, aru-1, bon-1 e mtq-1 5 cada, e outras com 1 a 4.
+- **Esperam:** crc-1, hai-1, nca-1, pan-1 e tca-1.
+
+**3. Consertos (24º):**
+- **RC5-724:** a regra da "derrota dos dois" só aceita o "both" perto de derrota, W.O. ou punição ("awarded ... both",
+  "both ... lost", "loss against them", "W.O. per both"). O bra-pb-1 1960 Botafogo-PB × Paulistano-PB volta a "W.O.".
+  Nas competições do site: 103 "derrota dos dois".
+- **RC5-727:** a citação da fonte do pedaço repetido só entra se o pedaço do motivo ainda não cita uma. vie-1 2021
+  fica com uma citação da RSSSF, sem repetir "a pandemia de covid-19".
+- **RC5-725:**
+  - o escudo sem nome no arquivo passa do Istaravshan para o Istaravshan (2017);
+  - o do Dreams (Hong Kong) volta (o do arquivo "king_fung", tirado do histórico);
+  - o do Luang Prabang United fica como está: o ogol usa o mesmo nome para o Luang Prabang FC de 2023-2025, e o
+    arquivo tem o "united" no nome. **Digam se deve sair.**
+- **RC5-726 e D-330:** em ERRADOS, com o arquivo apagado:
+  - Auckland FC Reserves, Wellington Phoenix Reserves e FC Marigot B;
+  - Radenthein/Villacher SV;
+  - Istra, Varaždin (o antigo), Vukovar '91 e Troyes-Savinienne;
+  - Primorac Stobreč;
+  - e pela D-330: SO Montpellier, Alkmaar '54 e Rapid JC Heerlen.
+  - Ficam os 11 da lista (o mesmo clube com outro nome).
+- **Dois detalhes do 21º:** anotados. O RN −2 é −1 de 1986, −3 de 2006, +1 de 1943 e +1 de 1972; a syr-1 2010 não tinha
+  mudado no .js. Eram 101 "dd".
+- **Teste (22º a 24º):** testar_telas com 1.941 telas, 0 erro (todas as abas das 78 recarregadas e das 7 novas, e duas
+  telas de cada uma das outras 163).
+
+## Agente 1 (02/01/2027): Brasil pelo dfaa0825b (25º recado da revisão)
+
+- **Recarregadas pelo dfaa0825b** (o mesmo commit do main): bra-ac-1, al-1, am-1, ap-1, ba-1, ce-1, df-1, es-1, go-1,
+  ma-1, mg-1, ms-1, mt-1, pa-1, pb-1, pe-1, rj-1, rn-1, ro-1, sc-1, sp-1, to-1, bra-sp-2, bra-serie-d,
+  bra-copa-do-brasil, bra-serie-c, bra-pi-1 e bra-se-1 (28). Todas "-> OK".
+- **Cadastros, contados pelo banco:** nenhum novo, nenhum apagado, nenhum renomeado.
+- **Nenhum campeão nem rebaixado mudou.**
+- **Vice:** SE 1999 Lagartense (D-265).
+- **3º:** AL 2002 Murici, PI 1961 Comercial-PI; SE 1953 Sergipe, 1974 Itabaiana, 1999 Coritiba-SE, 2006 Sergipe,
+  2012 São Domingos-SE, 2013 Confiança e 2014 Sergipe.
+- **Jogos**, conferidos no banco pelo clube, pela data e pelo placar contra a cópia de antes da carga:
+  - saem os anulados: RJ −11, PI 1963 −3;
+  - RJ 1924 LMDT: 3 jogos como vitória fora de campo;
+  - MA 2021: a data do IAPE × Moto Club;
+  - SE 2006: +40 jogos, com a classificação por rodada; SE 1999 e 2008: 3 jogos mudados.
+- **Gols:**
+  - AM 2022: +218;
+  - Série C: 27 gols passam a gol contra (os "[og]");
+  - CE +5, MG +3 e SE +113.
+  - Os gols "que voltam" na Série C (14 jogos) e no PI 2004 nunca saíram do site: a comparação de vocês é contra o
+    518a58421, e essas duas não foram carregadas por ele. No banco, o número de gols da Série C e do PI 2004 fica igual.
+- **Esperam:** bra-pr-1 (RC5-729), bra-rr-1 (RC5-734) e bra-rs-1 (RC5-735 e 736).
+- **Teste:** testar_telas com 789 telas, 0 erro (todas as abas das 17 do Brasil que mudaram, mais SE 2006, e duas
+  telas de cada uma das outras).
