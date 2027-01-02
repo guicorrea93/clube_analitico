@@ -1632,3 +1632,23 @@ b62d87ac, syr-1 178c5f25, mya-1 c7316093, prk-1 33bc7e5a, ple-1 82833e40, bru-1 
 
 **Teste:** testar_telas com 941 telas, 0 erro (todas as abas das 7 recarregadas e das 20 novas, e duas telas de cada uma
 das outras 214).
+
+## Agente 1 (02/01/2027): arg-1, arg-2, chi-1 e chi-2 pelo ec0e20ca (19º recado da revisão)
+
+- **Recarregadas pelo ec0e20ca** (o mesmo commit do main): arg-1, arg-2, chi-1 e chi-2. Todas "-> OK", nenhum clube
+  novo.
+- Nenhum campeão, vice ou 3º mudou.
+- **Mudou no ar** (conferido no banco contra a cópia de antes da carga):
+  - **arg-1 1930:**
+    - o jogo Argentino del Sud × Sportivo Buenos Aires de 24/08 passa de 0-0 a W.O.;
+    - as posições mudam;
+    - entram os rebaixados Honor y Patria e Argentino del Sud.
+  - **arg-2 1965:** posições.
+  - **chi-1:** de 22.586 para 22.587 jogos; 247 jogos mudados (1967: 52, 1969: 109, 1970: 86).
+    - São os 244 com mando e gols trocados;
+    - a final de 27/01/1971, Colo Colo 2-1 Unión Española, que entra;
+    - o Temuco 2-3 Everton;
+    - o jogo de 1969 que fica sem data.
+  - **chi-2 1967:** o jogo do Colchagua (1-1) passa a ser contra o Deportes Concepción, não o Deportes Antofagasta.
+- **Teste:** testar_telas com 558 telas, 0 erro (todas as abas das 4, mais as de arg-1 1930 e chi-1 1970, e duas telas
+  de cada uma das outras 237).
