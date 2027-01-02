@@ -92,6 +92,8 @@ SEM_ACESSO = {"bra-serie-c": {"1988", "1990", "1992"}}
 WO_NAO_CONTA = {("arg-1", "Sportivo Barracas", 1926), ("tga-1", "Fasi moe Afi", 2023), ("bra-pr-1", "Acadêmica-PR", 1919)}
 # ordem da tabela: a linha sem posição (rebaixado fora da classificação parcial, RC5-193) vai para o fim
 POR_POS = lambda r: (r[1] is None, r[1] or 0)
+# jogo "awd" sem placar em que a derrota foi dada aos dois ("derrota dada aos dois", "awarded 0-3 against both"): RC5-629
+DERROTA_DOS_DOIS = re.compile(r"(?i)derrota[^;]{0,60}?\b(aos|para os|os|às|as|para as) (dois|duas)\b|\bboth\b|\bdouble (defeat|forfeit|loss)")
 
 # bandeiras (data/worldcup_wikipedia/flags/<iso>.png, da parte da Copa do Mundo): código FIFA -> arquivo
 BANDEIRA = {"BRA": "br", "ARG": "ar", "URU": "uy", "CHI": "cl", "COL": "co", "PAR": "py", "PER": "pe", "ECU": "ec", "BOL": "bo", "VEN": "ve",
@@ -756,6 +758,8 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
                       coalesce(p.observacao, '') FROM f.partida p JOIN dim_edicao_nacional d ON d.edicao_nacional_id = p.edicao_id
                WHERE p.gols_mandante IS NULL ORDER BY p.data, p.partida_id"""):
         k = ordem_fase[fid][1] if fid in ordem_fase else (rod or 1) - 1   # fase (edição antiga ou desempate) ou rodada
+        if esp == "awd" and DERROTA_DOS_DOIS.search(obs):   # "awd" sem vencedor: a tela diz "derrota dos dois", não "W.O." (RC5-629)
+            esp = "dd"
         sem_placar[idx[eid]].append([k, nomes[m], nomes[v], esp, obs, str(grupo or "")])
     for t, r, m, v, gm, gv, data, jogo, pm, pv_ in con.execute(
             "SELECT edicao_nacional_id, rodada, mandante_id, visitante_id, gols_mandante, gols_visitante, data, jogo, penaltis_mandante, penaltis_visitante "
@@ -1232,9 +1236,21 @@ def sem_ids(x: str | None) -> str | None:
             i = j + 1
         return out
 
+    def sem_oracao(p: str) -> str:   # pedaço com id fora de parêntese: sai só a oração (entre vírgulas) que o cita
+        if not ID_DA_REVISAO.search(p):
+            return p
+        nivel, ini, oracoes = 0, 0, []
+        for k, ch in enumerate(p):
+            nivel += (ch == "(") - (ch == ")")
+            if ch == "," and nivel <= 0:
+                oracoes.append(p[ini:k]); ini = k + 1
+        oracoes.append(p[ini:])
+        fica = [o.strip() for o in oracoes if o.strip() and not ID_DA_REVISAO.search(o)]
+        return ", ".join(fica) if len(fica) < len(oracoes) else ""   # nep-1 1974: "o campeão é o New Road Team, ..., decisão do Guilherme de 23/12" (RC5-626)
+
     x = limpa(x)
     ponto = "." if x.rstrip().endswith(".") else ""
-    texto = "; ".join(p.strip() for p in _partes(x) if p.strip() and not ID_DA_REVISAO.search(p)).rstrip(".")
+    texto = "; ".join(q for p in _partes(x) if p.strip() and (q := sem_oracao(p.strip()))).rstrip(".")
     return texto + ponto if texto else ""
 
 
@@ -1242,8 +1258,23 @@ def nota_sem_campeao(obs: str) -> str:
     """"Sem campeão: ..." (D-31), sem repetir o "edição sem campeão" com que a observação do pacote às vezes começa
     (nzl-1 2021: "Sem campeão: edição sem campeão: fase nacional cancelada"), nem o motivo que a observação repete mais
     adiante num pedaço "sem campeão: ..." (jor-1 1998, chn-1 1966: RC5-616). Esse pedaço sai quando o motivo (o texto
-    até o primeiro parêntese ou dois-pontos) já foi dito antes; senão fica, sem o "sem campeão:"."""
-    prefixo = re.compile(r"(?i)^\s*(edi[çc][ãa]o\s+)?sem\s+campe[ãa]o\s*[:;,.]\s*")
+    até o primeiro parêntese ou dois-pontos) já foi dito antes; senão fica, sem o "sem campeão:". Do pedaço que sai fica
+    o parêntese da fonte, no fim do pedaço anterior ('(RSSSF: "not completed"; ...)', RC5-616). O prefixo aceita um
+    parêntese antes dos dois-pontos ("sem campeão (D-31): ...", tah-2: RC5-625)."""
+    prefixo = re.compile(r"(?i)^\s*(edi[çc][ãa]o\s+)?sem\s+campe[ãa]o\s*(\([^()]*\))?\s*[:;,.]\s*")
+
+    def parenteses(t: str) -> list[str]:   # os parênteses de fora, inteiros (com os de dentro)
+        saida, nivel, ini = [], 0, 0
+        for k, ch in enumerate(t):
+            if ch == "(":
+                ini = k if nivel == 0 else ini
+                nivel += 1
+            elif ch == ")" and nivel:
+                nivel -= 1
+                if nivel == 0:
+                    saida.append(t[ini:k + 1])
+        return saida
+
     partes = []
     for p in _partes(obs):
         p = p.strip()
@@ -1253,6 +1284,10 @@ def nota_sem_campeao(obs: str) -> str:
             p = prefixo.sub("", p).strip()
             motivo = re.split(r"[(:]", p, maxsplit=1)[0].strip().rstrip(".").lower()
             if partes and motivo and motivo in "; ".join(partes).lower():
+                fonte = [x for x in parenteses(p) if x not in "; ".join(partes)]   # a citação que ainda não está na nota
+                if fonte:   # vai para o pedaço em que o motivo foi dito
+                    j = next(k for k, q in enumerate(partes) if motivo in q.lower()) if any(motivo in q.lower() for q in partes) else len(partes) - 1
+                    partes[j] = partes[j].rstrip(".") + " " + " ".join(fonte)
                 continue
         if p:
             partes.append(p)
@@ -1835,7 +1870,7 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;
 // fica fora das contas (D-36 a)
 // no celular o rótulo longo cortava os clubes (RC5-174): versão curta em .sp-c
 const VIT_SP = '<span class="sp-l">vitória (placar desconhecido)</span><span class="sp-c">vitória s/ placar</span>';
-const SEM_PLACAR = { wo: 'W.O.', awd: 'W.O.', wo_m: 'W.O.', wo_v: 'W.O.', vit_m: VIT_SP, vit_v: VIT_SP, 'n/p': 'não disputado', abd: 'abandonado', emp: 'empate' };
+const SEM_PLACAR = { wo: 'W.O.', awd: 'W.O.', dd: 'derrota dos dois', wo_m: 'W.O.', wo_v: 'W.O.', vit_m: VIT_SP, vit_v: VIT_SP, 'n/p': 'não disputado', abd: 'abandonado', emp: 'empate' };
 const jogoSP = (esp, obs, ladoM, ladoV) => '<div class="cp-jogo' + (esp === 'wo_m' || esp === 'vit_m' ? ' vm' : esp === 'wo_v' || esp === 'vit_v' ? ' vv'
   : esp in SEM_PLACAR && esp !== 'n/p' && esp !== 'abd' ? '' : ' cinza') + '"' +
   (obs ? ' data-dica="' + esc(esc(obs)) + '"' : '') + '>' + ladoM + '<b class="sp">' + (SEM_PLACAR[esp] || 'sem placar') + (obs ? ' ⓘ' : '') + '</b>' + ladoV + '</div>';
@@ -3506,7 +3541,7 @@ def calcular(slug: str) -> dict:
         raise SystemExit(f"{slug}: ED {len(eds)}, EDP {len(edp)} e EDS {len(det)} edições; deviam ser iguais")
     for x in eds + det:   # ids da revisão fora da tela (RC5-094)
         if x.get("nota"):
-            x["nota"] = sem_ids(x["nota"])
+            x["nota"] = (n := sem_ids(x["nota"])) and n[0].upper() + n[1:]   # a nota começa em maiúscula (nep-1 1974)
         for r in x.get("sp") or []:
             if len(r) > 4 and r[4]:
                 r[4] = sem_ids(r[4])

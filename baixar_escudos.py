@@ -60,6 +60,10 @@ ERRADOS = {"Espírito Santo FC",            # era "Rive A.C.": escudo do Gálata
            "Ninh Bình",                    # o clube de 2025 com o do Vissai Ninh Bình (RC5-617)
            "Wat Phnom",                    # o do Chhlam Samuth (RC5-617)
            "Navibank Sài Gòn",             # o do Quân Khu 4 (RC5-617)
+           # RC5-627: o mesmo arquivo da linha do ogol para dois clubes; fica só o do nome do arquivo (ou nenhum)
+           "Strykers B", "Hong Kong Sapling", "Dreams (Hong Kong)", "Fourway Rangers", "Daleron-Uroteppa",
+           "Istaravshan (2017)", "Luang Prabang FC", "Savan United", "TIP Savan", "Vientiane FT", "Vientiane United",
+           "De Maiwand Atalan", "Maiwand de Helmand", "Hoi Fan", "Ka I",
            "Sanjoanense",                  # a de SP, com o da AD Sanjoanense de Portugal (CL4-030)
            "Universidad",                  # Honduras, com o do UCR da Costa Rica (CL4-031)
            "São Caetano EC",               # escudo do São Caetano futsal (CL4-034)

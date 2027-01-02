@@ -1652,3 +1652,72 @@ das outras 214).
   - **chi-2 1967:** o jogo do Colchagua (1-1) passa a ser contra o Deportes Concepción, não o Deportes Antofagasta.
 - **Teste:** testar_telas com 558 telas, 0 erro (todas as abas das 4, mais as de arg-1 1930 e chi-1 1970, e duas telas
   de cada uma das outras 237).
+
+## Agente 1 (02/01/2027): 20º recado da revisão (RC5-616, 625, 626, 627, 629 e chi-1 pelo 2564bd5c)
+
+- **chi-1 pelo 2564bd5c** (o mesmo commit do main): "-> OK". Mudaram só os 3 jogos da lista, conferidos no banco:
+  - 1970: Unión La Calera 1-2 Audax Italiano e Audax Italiano 0-2 Deportes Concepción (o mando da RSSSF);
+  - 1967: Deportes Temuco 2-4 Unión Española, no Estadio Municipal de Temuco.
+- **RC5-616:** do pedaço "sem campeão: ..." repetido, a citação da fonte fica. Ela vai para o pedaço em que o motivo
+  foi dito, e só se ainda não está na nota.
+  - chn-1 1966: "...no momento da suspensão (RSSSF: "not completed"; ...)";
+  - chn-1 1976: "...sem classificação (RSSSF: "not finished"; só a primeira fase)";
+  - jor-1 1998: fica como estava, porque a citação já estava no começo;
+  - vie-1 2021: as duas citações da RSSSF juntas, no pedaço do motivo.
+  - A chn-1 1983 fica (texto do pacote).
+- **RC5-625:** o prefixo aceita um parêntese antes dos dois-pontos. tah-2 2003/04, 2004/05 e 2011/12 sem o
+  "Sem campeão: sem campeão:".
+- **RC5-626:**
+  - A `sem_ids` tira só a oração (entre vírgulas) que cita o id, e não o pedaço inteiro. nep-1 1974 volta a ter "O
+    campeão é o New Road Team, como a lista da RSSSF (2031 BS)".
+  - Toda nota começa em maiúscula.
+  - A mesma regra devolve frases que tinham sumido em bra-pi-1 1918 e 1925 ("o Futebol Nacional tem 6 jogos..."),
+    ecu-3 1971, 1972 e 1974 ("sem contar título") e syr-1 2010 ("(último jogo em 20/03/2011)").
+- **RC5-627:** procurei no painel todos os escudos que são o mesmo arquivo para clubes diferentes: 32 grupos.
+  - Nos da lista da revisão (Ásia), fica só o clube cujo nome bate com o nome do arquivo do ogol. Os outros vão para
+    ERRADOS, com o arquivo apagado:
+    - ficam Strykers FC, Metro Gallery, Istaravshan e Luang Prabang United;
+    - saem Strykers B, Fourway Rangers, Daleron-Uroteppa, Istaravshan (2017) e Luang Prabang FC;
+    - saem os dois de cada par sem nome que bata: Hong Kong Sapling e Dreams (Hong Kong), Savan United e TIP Savan,
+      Vientiane FT e Vientiane United, De Maiwand Atalan e Maiwand de Helmand, Hoi Fan e Ka I.
+    - São 15.
+  - Os outros 23 grupos são a mesma linhagem em cadastros de épocas diferentes (Groningen e GVAV, Roda JC e Rapid JC
+    Heerlen, os três Sangmu, Troyes, Montpellier, Oostende, Istra, Varaždin, Vukovar, Radenthein, WaiBOP e Waikato...)
+    ou times B e reservas com o escudo do principal (Auckland FC Reserves, Wellington Phoenix Reserves, FC Marigot B).
+    Ficaram; **digam se algum deve sair**. Pomorac e Primorac Stobreč é o RC5-375, da coleta Europa.
+- **RC5-629:** o jogo "awd" sem placar cuja observação diz que a derrota foi dos dois ("derrota dada aos dois",
+  "awarded ... against both") passa ao código "dd", e a tela mostra "derrota dos dois", sem destacar vencedor.
+  - São 100 jogos nas competições do site, entre eles os 5 da lista (ind-1 1, tjk-1 3, gum-1 1).
+  - O "awd" com vencedor continua "W.O."; são 1.157 no banco, quase todos do Brasil.
+- **Teste:** testar_telas com 1.247 telas, 0 erro (todas as abas das 45 que mudaram e duas telas de cada uma das outras
+  196).
+
+## Agente 1 (02/01/2027): Brasil pelo 518a58421 (21º recado da revisão)
+
+- **Recarregadas pelo 518a58421** (o mesmo commit do main): bra-ac-1, al-1, am-1, ap-1, ba-1, ce-1, df-1, es-1, go-1,
+  ma-1, mg-1, ms-1, mt-1, pa-1, pb-1, pe-1, pr-1, rj-1, rn-1, ro-1, rr-1, rs-1, sc-1, sp-1, to-1, bra-sp-2,
+  bra-serie-d e bra-copa-do-brasil (28). Todas "-> OK".
+- **Cadastros, contados pelo banco:** nenhum novo, nenhum apagado, nenhum renomeado. As renomeações já estavam no ar.
+- **Nenhum campeão nem vice mudou.**
+- **3º que mudaram no ar: 46**, nas ligas recarregadas: MG 6, PA 6, RN 5, SC 5, CE 4, BA 3, MA 3, PE 3, MT 2, PB 2, RS 2,
+  AL 1, AM 1, GO 1, RJ 1 e RO 1. A revisão falou em "cerca de 55 contra o site".
+- **Rebaixados** (entram / saem da lista):
+  - MG 1987: + Atlético Três Corações, − Atlético-MG (o vice);
+  - RS 1997: + Grêmio Santanense, − Grêmio (o vice);
+  - RJ 2018: + Bonsucesso e America-RJ;
+  - SC 2015: + Marcílio Dias e Guarani-SC; SC 2016: + Guarani-SC;
+  - MS 2003: + Paranaibense; BA 2022: + Vitória da Conquista; RN 2026: + Potyguar Seridoense.
+- **Jogos**, conferidos no banco pelo clube, pela data e pelo placar contra a cópia de antes da carga:
+  - número de jogos: PR +1, RJ +1 (o saldo), CE +1, RO +1, MG −3, RN −2, MA −1 e BA +3;
+  - **três diferenças com o recado:**
+    - RN −2, não −1: em 1943 vários jogos viram "awd" sem placar, e dois saem;
+    - MA −1: sai o Chapadinha 1-1 Imperatriz de 28/09/2008;
+    - BA +3: entram 3 "awd" (1953 Ypiranga-BA × Guarany-BA; 1960 Bahia × Fluminense-BA e Botafogo-BA × Fluminense-BA),
+      e jogos de 1997 e 1999 mudam de data (Juazeiro × Bahia de 28/05 para 29/05/1997...).
+  - Ligas com algum jogo mudado (placar, data ou clube): RN 37, AM 14, RS 12, BA 9, RJ 3, SC 3, CE 2, MG 2, RO 2, PA 1 e
+    PR 1.
+- Nada do painel usa o `partida_id` do pacote.
+- **Esperam, como estão:** bra-serie-c e bra-pi-1 (RC5-570) e bra-se-1 (D-322). A bra-pi-1 mudou no painel só pela
+  nota do 20º recado (RC5-626).
+- **Teste:** testar_telas com 881 telas, 0 erro (todas as abas das 23 do Brasil que mudaram, mais MG 1987 e RN 1943, e
+  duas telas de cada uma das outras).
