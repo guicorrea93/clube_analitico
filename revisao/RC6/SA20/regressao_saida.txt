@@ -1,0 +1,84 @@
+==================== arg-2
+  CLASS 1941: 2 difs; top3 base ['Chacarita Juniors', 'Colegiales', 'Almagro'] novo ['Chacarita Juniors', 'Colegiales', 'Almagro']
+      Argentinos Juniors: 15->14
+      Quilmes: 14->15
+  CLASS 1955: 4 difs; top3 base ['Argentinos Juniors', 'Unión', 'Talleres de Remedios de Escalada'] novo ['Argentinos Juniors', 'Unión', 'Talleres de Remedios de Escalada']
+      Nueva Chicago: 10->9
+      Quilmes: 9->8
+      Sarmiento: 8->11
+      Temperley: 11->10
+  CLASS 1960: 5 difs; top3 base ['Los Andes', 'Tigre', 'Banfield'] novo ['Los Andes', 'Tigre', 'Banfield']
+      Central Córdoba de Rosario: 15->14
+      Deportivo Morón: 5->4
+      El Porvenir: 16->15
+      Quilmes: 4->5
+      Sarmiento: 14->16
+  CLASS 1962: 2 difs; top3 base ['Banfield', 'Platense', 'Deportivo Español'] novo ['Banfield', 'Platense', 'Deportivo Español']
+      All Boys: 13->12
+      Lanús: 12->13
+  jogos base 39168 novo 39168
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo hora: 1
+   campo observacao: 1
+==================== bol-2
+  CLASS 2023: 2 difs; top3 base ['Gualberto Villarroel', 'San Antonio Bulo Bulo', 'Ciudad Nueva Santa Cruz'] novo ['Gualberto Villarroel', 'San Antonio Bulo Bulo', 'Ciudad Nueva Santa Cruz']
+      Huayna Potosí Palcoco pontos 0->-3
+      Huayna Potosí Palcoco ajuste_pontos 0->-3
+  jogos base 2490 novo 2490
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+==================== chi-1
+  CLASS 1964: 2 difs; top3 base ['Universidad de Chile', 'Universidad Católica', 'Santiago Wanderers'] novo ['Universidad de Chile', 'Universidad Católica', 'Santiago Wanderers']
+      Palestino: 17->16
+      San Luis de Quillota: 16->17
+  jogos base 22586 novo 22586
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo data: 791
+   campo fonte_id: 791
+==================== chi-2
+  CLASS 1960: 2 difs; top3 base ['Green Cross de Santiago', 'Deportes La Serena', 'Unión San Felipe'] novo ['Green Cross de Santiago', 'Deportes La Serena', 'Unión San Felipe']
+      Trasandino: 6->5
+      Unión La Calera: 5->6
+  CLASS 1967: 2 difs; top3 base ['Deportes Concepción', 'Lota Schwager', 'Ñublense'] novo ['Deportes Concepción', 'Lota Schwager', 'Ñublense']
+      Deportes Ovalle: 13->14
+      Iberia: 14->13
+  jogos base 14339 novo 14339
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+==================== per-1
+  CLASS 1931: 6 difs; top3 base ['Alianza Lima', 'Sporting Tabaco', 'Alianza Frigorífico'] novo ['Alianza Lima', 'Sporting Tabaco', 'Alianza Frigorífico']
+      Atlético Chalaco gols_pro 26->27
+      Atlético Chalaco gols_contra 24->25
+      Sportivo Tarapacá Ferrocarril gols_pro 19->20
+      Sportivo Tarapacá Ferrocarril gols_contra 24->25
+      Sportivo Unión gols_contra 21->20
+      Unión Buenos Aires gols_contra 24->25
+  CLASS 1933: 10 difs; top3 base ['Alianza Lima', 'Universitario', 'Ciclista Lima'] novo ['Alianza Lima', 'Universitario', 'Ciclista Lima']
+      Circolo Sportivo Italiano jogos 8->9
+      Circolo Sportivo Italiano derrotas 4->5
+      Circolo Sportivo Italiano gols_pro 10->11
+      Circolo Sportivo Italiano gols_contra 13->14
+      Circolo Sportivo Italiano ajuste_pontos 0->-1
+      Sport Progreso jogos 8->9
+      Sport Progreso derrotas 4->5
+      Sport Progreso gols_pro 12->13
+      Sport Progreso gols_contra 20->21
+      Sport Progreso ajuste_pontos 0->-1
+  CLASS 1934: 6 difs; top3 base ['Universitario', 'Alianza Lima', 'Mariscal Sucre'] novo ['Universitario', 'Alianza Lima', 'Mariscal Sucre']
+      Ciclista Lima gols_pro 5->6
+      Ciclista Lima gols_contra 19->20
+      Sporting Tabaco gols_pro 11->13
+      Sporting Tabaco gols_contra 12->14
+      Universitario gols_pro 11->14
+      Universitario gols_contra 5->8
+  jogos base 17370 novo 17370
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+==================== per-3
+  EDICAO 2025 formato: '4 grupos + mata-mata + 4 grupos + mata-mata + desempate' -> '4 grupos + 4 grupos + mata-mata + desempate'
+  EDICAO 2026 formato: '4 grupos + mata-mata + 4 grupos + mata-mata' -> '4 grupos + 4 grupos + mata-mata'
+  jogos base 1474 novo 1474
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+==================== uru-1
+  CLASS 1965: 2 difs; top3 base ['Peñarol', 'Nacional', 'Cerro'] novo ['Peñarol', 'Nacional', 'Cerro']
+      Danubio: 6->7
+      Rampla Juniors: 7->6
+  jogos base 12456 novo 12456
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []

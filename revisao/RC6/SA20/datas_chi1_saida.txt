@@ -1,0 +1,34 @@
+colunas ['id', 'temporada', 'fase', 'grupo', 'rodada', 'data', 'hora', 'mandante', 'visitante', 'gols_mandante', 'gols_visitante', 'penaltis_mandante', 'penaltis_visitante', 'resultado_especial', 'estadio', 'cidade', 'publico', 'fonte', 'fonte_id', 'gols_texto', 'observacao']
+Counter({'vazio->data': 791})
+[('1967', 306), ('1969', 150), ('1970', 335)]
+  fonte_id ('rsssf:chile67:36', 'rsssf:chile67:36 solofutbol:1967_partido') 1
+  fonte_id ('rsssf:chile67:37', 'rsssf:chile67:37 solofutbol:1967_partido') 1
+  fonte_id ('rsssf:chile67:38', 'rsssf:chile67:38 solofutbol:1967_partido') 1
+  fonte_id ('rsssf:chile67:39', 'rsssf:chile67:39 solofutbol:1967_partido') 1
+  fonte_id ('rsssf:chile67:40', 'rsssf:chile67:40 solofutbol:1967_partido') 1
+  fonte_id ('rsssf:chile67:41', 'rsssf:chile67:41 solofutbol:1967_partido') 1
+  fonte_id ('rsssf:chile67:42', 'rsssf:chile67:42 solofutbol:1967_partido') 1
+  fonte_id ('rsssf:chile67:43', 'rsssf:chile67:43 solofutbol:1967_partido') 1
+clube com 2 jogos no dia: base 22 novo 22 novos 0
+  rodada espalhada 1967 Fase única 1 ['1967-04-09', '1967-05-04']
+  rodada espalhada 1967 Fase única 2 ['1967-04-14', '1967-04-16', '1967-08-13']
+  rodada espalhada 1967 Fase única 5 ['1967-05-13', '1967-05-14', '1967-05-25']
+  rodada espalhada 1967 Fase única 6 ['1967-05-20', '1967-05-21', '1967-08-13']
+  rodada espalhada 1967 Fase única 14 ['1967-07-15', '1967-07-16', '1967-11-01']
+  rodada espalhada 1967 Fase única 22 ['1967-09-21', '1967-09-23', '1967-09-24', '1967-09-26', '1967-09-27']
+  rodada espalhada 1967 Fase única 29 ['1967-11-11', '1967-11-12', '1967-11-29']
+  rodada espalhada 1967 Fase única 34 ['1967-12-16', '1967-12-17', '1967-12-19', '1967-12-20', '1967-12-21', '1967-12-23']
+  rodada espalhada 1969 Fase final 1 ['1969-12-20', '1970-01-03']
+  rodada espalhada 1969 Fase final 2 ['1969-12-23', '1969-12-27', '1970-01-10']
+  rodada espalhada 1969 Fase final 3 ['1969-12-17', '1969-12-30']
+  rodada espalhada 1969 Fase final 4 ['1969-12-20', '1970-01-07']
+  rodada espalhada 1969 Fase final 5 ['1969-12-23', '1969-12-27', '1970-01-10']
+  rodada espalhada 1969 Metropolitano 1 ['1969-03-08', '1969-03-27', '1969-04-03']
+  rodada espalhada 1969 Metropolitano 8 ['1969-04-26', '1969-04-27', '1969-06-04']
+  rodada espalhada 1969 Provincial 7 ['1969-04-20', '1969-04-30']
+  rodada espalhada 1969 Provincial 16 ['1969-06-08', '1969-06-29']
+  rodada espalhada 1970 Provincial 5 ['1970-05-03', '1970-05-13', '1970-05-28']
+  rodada espalhada 1970 Provincial 11 ['1970-06-06', '1970-06-07', '1970-06-24']
+1967 com data 306 de 306 Counter()
+1969 com data 159 de 325 Counter({'Nacional': 162, 'Metropolitano': 2, 'Desempate do rebaixamento': 2})
+1970 com data 335 de 339 Counter({'Metropolitano': 2, 'Fase final': 2})

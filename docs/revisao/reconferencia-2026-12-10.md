@@ -874,3 +874,13 @@ Abertos por dono: coleta-europa 141, banco-painel 72, coleta-brasil 70, coleta-a
 
 `achados.csv` em 02/01 (5): 3869 achados: 369 abertos (27 altos, 125 médios, 217 baixos), 2966 corrigidos, 528 `nao-e-erro`, 6 `sem-prova`.
 Abertos por dono: coleta-europa 141, banco-painel 74, coleta-brasil 70, coleta-asia 33, coleta-sulamerica 24, coleta-africa 20, coleta-concacaf 6, inventario 1.
+
+## 53. América do Sul: reconferência do bcba5894 (SA20), 02/01/2027
+
+- Base 29166d9b6: nenhuma regressão; RC5-589 a 592 corrigidos; CH-028 `sem-prova` (D-266 aceita; 791 datas do solofutbol pelo
+  Wayback, todas conferidas); arg-1 1959 não-é-erro. Novos RC5-618 a 622 (3 médios: a final do chi-1 1970 que falta; 243 mandos
+  invertidos na chi-1 1967-1970; o jogo com o clube errado na chi-2 1967). As 7 recarregam pelo bcba5894. Roteiro:
+  `revisao/RC6/brutos/brief-sa-02-01-b.md`. Recados: 02/01 à América do Sul (2º) e ao agente 1 (17º).
+
+`achados.csv` em 02/01 (6): 3874 achados: 369 abertos (27 altos, 128 médios, 214 baixos), 2970 corrigidos, 528 `nao-e-erro`, 7 `sem-prova`.
+Abertos por dono: coleta-europa 141, banco-painel 74, coleta-brasil 70, coleta-asia 33, coleta-sulamerica 24, coleta-africa 20, coleta-concacaf 6, inventario 1.
