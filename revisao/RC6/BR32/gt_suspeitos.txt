@@ -1,0 +1,601 @@
+bra-al-1 1988-0194 1988-10-30 CSE 2-1 CSA
+    antes: [Nov 2] CSE - CRB [Nov 2] CSA - São Domingos [Nov 6] São Domingos - CSE [Nov 6] CSA - CRB
+    agora: 
+    obs:   
+    novo=[] sumiu=['CRB', 'CSA', 'CSE', 'Domingos', 'Nov', 'São']
+bra-al-1 2002-0083 2002-06-05 Capela 2-1 Bom Jesus-AL
+    antes: [Jun 5] - rematch
+    agora: 
+    obs:   abandoned at 67' in 1-1 due to power shortage
+    novo=[] sumiu=['Jun', 'rematch']
+bra-am-1 2022-0004 2022-01-26 Princesa 1-0 Iranduba
+    antes: [Jan 27, 2022] - Quinta - 1ª Rodada
+    agora: 
+    obs:   Toró
+    novo=[] sumiu=['Jan', 'Quinta', 'Rodada']
+bra-am-1 2022-0006 2022-01-27 Cliper 2-1 Penarol-AM
+    antes: [Jan 29, 2022] - Sábado - 2ª Rodada
+    agora: 
+    obs:   Acassio 63, Raphinha 78 | Ezequiel 44
+    novo=[] sumiu=['Jan', 'Rodada', 'Sábado']
+bra-am-1 2022-0009 2022-01-29 Operário-AM 0-1 Amazonas
+    antes: [Jan 30, 2022] - Domingo - 2ª Rodada
+    agora: 
+    obs:   Ibson 15
+    novo=[] sumiu=['Domingo', 'Jan', 'Rodada']
+bra-am-1 2022-0012 2022-01-30 Fast-AM 1-1 Penarol-AM
+    antes: [Feb 2, 2022] - Quarta - 3ª Rodada
+    agora: 
+    obs:   Radamés 41 | Pedro Igor 45+2
+    novo=[] sumiu=['Feb', 'Quarta', 'Rodada']
+bra-am-1 2022-0018 2022-02-03 Cliper 1-1 Iranduba
+    antes: [Feb 5, 2022] - Sábado - 4ª Rodada
+    agora: 
+    obs:   Binho 90+3 | Naílton 45+3
+    novo=[] sumiu=['Feb', 'Rodada', 'Sábado']
+bra-am-1 2022-0021 2022-02-05 São Raimundo 0-2 Amazonas
+    antes: [Feb 6, 2022] - Domingo - 4ª Rodada
+    agora: 
+    obs:   Soares 59, Dedeco 73
+    novo=[] sumiu=['Domingo', 'Feb', 'Rodada']
+bra-am-1 2022-0028 2022-02-09 Cliper 1-2 Operário-AM
+    antes: [Feb 10, 2022] - Quinta - 5ª Rodada
+    agora: 
+    obs:   Raphinha 6 | Juda 13, Pedro Vitor 90
+    novo=[] sumiu=['Feb', 'Quinta', 'Rodada']
+bra-am-1 2022-0032 2022-02-12 Amazonas 0-1 Princesa
+    antes: [Feb 13, 2022] - Domingo - 6ª Rodada
+    agora: 
+    obs:   Miliano 45+2
+    novo=[] sumiu=['Domingo', 'Feb', 'Rodada']
+bra-am-1 2022-0035 2022-02-13 São Raimundo 0-0 Nacional-AM
+    antes: [Feb 14, 2022] - Segunda - 6ª Rodada
+    agora: 
+    obs:   
+    novo=[] sumiu=['Feb', 'Rodada', 'Segunda']
+bra-am-1 2022-0036 2022-02-14 Manauara EC 1-0 Itacoatiara FC
+    antes: [Feb 16, 2022] - Quarta - 7ª Rodada
+    agora: 
+    obs:   Guilherme Moller 52
+    novo=[] sumiu=['Feb', 'Quarta', 'Rodada']
+bra-am-1 2022-0040 2022-02-16 Cliper 1-6 São Raimundo
+    antes: [Feb 17, 2022] - Quinta - 7ª Rodada
+    agora: 
+    obs:   Binho 22 | Ramon Tanque (3) 08, 13, 21, David Cruz 54, Diego Vitor 59, Leozinho 66
+    novo=[] sumiu=['Feb', 'Quinta', 'Rodada']
+bra-am-1 2022-0042 2022-02-17 Iranduba 2-1 Manauara EC
+    antes: [Feb 19, 2022] - Sábado - 8ª Rodada
+    agora: 
+    obs:   Lucas 83, Danilson 87 | Michel Potiguar 01
+    novo=[] sumiu=['Feb', 'Rodada', 'Sábado']
+bra-am-1 2022-0045 2022-02-19 Princesa 0-0 Nacional-AM
+    antes: [Feb 20, 2022] - Domingo - 8ª Rodada
+    agora: 
+    obs:   
+    novo=[] sumiu=['Domingo', 'Feb', 'Rodada']
+bra-am-1 2022-0048 2022-02-20 Manaus FC 6-0 Itacoatiara FC
+    antes: [Feb 26, 2022] - Sábado - 9ª Rodada
+    agora: 
+    obs:   Alvinho 16, Thiaguinho 39, Júnior Palmares 43, Silvano 48, Rafael Rosa 61, Toninho 85
+    novo=[] sumiu=['Feb', 'Rodada', 'Sábado']
+bra-am-1 2022-0052 2022-02-26 Manauara EC 2-1 Operário-AM
+    antes: [Feb 27, 2022] - Domingo - 9ª Rodada
+    agora: 
+    obs:   Diogo 45 | Marcílio 48, Rafael Moraes 67
+    novo=[] sumiu=['Domingo', 'Feb', 'Rodada']
+bra-am-1 2022-0054 2022-02-27 Itacoatiara FC 0-7 São Raimundo
+    antes: [Mar 5, 2022] - Sábado - 10ª Rodada
+    agora: 
+    obs:   Fernando Júnior 03c, David Cruz 20c, Diego Vitor (2) 40p, 74, Jussimar 42p, Rodrigo Amorim 60, Ramon 86
+    novo=[] sumiu=['Mar', 'Rodada', 'Sábado']
+bra-am-1 2022-0058 2022-03-05 Princesa 1-0 Penarol-AM
+    antes: [Mar 6, 2022] - Domingo - 10ª Rodada
+    agora: 
+    obs:   Ivan 67
+    novo=[] sumiu=['Domingo', 'Mar', 'Rodada']
+bra-am-1 2022-0060 2022-03-06 Nacional-AM 9-1 Cliper
+    antes: [Mar 9, 2022] - Quarta - 11ª Rodada
+    agora: 
+    obs:   Madson 09, Pingo (2) 21, 32, Thiago Spice (2) 39, 81, Digão 55, Alison 77, Erivan 83, Yuri 89 | Luiz Henrique 42
+    novo=[] sumiu=['Mar', 'Quarta', 'Rodada']
+bra-am-1 2022-0067 2022-03-12 Amazonas 1-0 Fast-AM
+    antes: [Mar 13, 2022] - Domingo - Ida
+    agora: 
+    obs:   Soares 47c
+    novo=[] sumiu=['Domingo', 'Ida', 'Mar']
+bra-am-1 2022-0070 2022-03-13 Iranduba 1-2 Nacional-AM
+    antes: [Mar 19, 2022] - Sábado - Volta
+    agora: 
+    obs:   Dan 26 | Jô 45f, Thiago Spice 79
+    novo=[] sumiu=['Mar', 'Sábado', 'Volta']
+bra-am-1 2022-0076 2022-03-23 Fast-AM 2-1 Princesa
+    antes: [Mar 26, 2022] - Sábado - Volta
+    agora: 
+    obs:   Pedro Pires 74, Felipe Matheus 90+4 | Max 36
+    novo=[] sumiu=['Mar', 'Sábado', 'Volta']
+bra-am-1 2022-0077 2022-03-26 Nacional-AM 2-2 Manaus FC
+    antes: [Mar 27, 2022] - Domingo - Volta
+    agora: 
+    obs:   Madson 68, Thiago Spice 81 | Júnior Palmares 30, Rafael Ibiapino 45+1
+    novo=[] sumiu=['Domingo', 'Mar', 'Volta']
+bra-am-1 2022-0079 2022-03-30 Manaus FC 2-1 Princesa
+    antes: [Apr 2, 2022] - Sábado - Volta
+    agora: 
+    obs:   Gílson 58, Moreira 82 | Max 84
+    novo=[] sumiu=['Apr', 'Sábado', 'Volta']
+bra-am-1 2023-0049 2023-04-15 Manauara EC 0-0 Amazonas
+    antes: [Apr 23]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Apr']
+bra-ba-1 2009-0011 2009-01-21 Vitória da Conquista 2-0 Ipitanga
+    antes: [Diogo/PEN 64, Fernando Belém 88] [21-02]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Belém', 'Diogo', 'Fernando', 'PEN']
+bra-ba-1 2009-0101 2009-03-25 Poções 2-1 Colo Colo-BA
+    antes: [Ewerton(36p, 60p; Alex Santos 16] [28-03] [Claudemir 29, Val 45; Alan 27, Ewerton 34p]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Alan', 'Alex', 'Claudemir', 'Ewerton', 'Santos', 'Val']
+bra-ba-1 2009-0108 2009-04-01 Vitória 4-0 Colo Colo-BA
+    antes: [Jackson(2) 03, 43, Neto Baiano 14p, Washington 76] [08-04]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Baiano', 'Jackson', 'Neto', 'Washington']
+bra-ba-1 2013-0047 2013-03-31 Bahia de Feira 2-2 Bahia
+    antes: Rômulo 24, 29; Obina 47 [, 90+4]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Obina', 'Rômulo']
+bra-ce-1 2001-0064 2001-05-27 Juazeiro-CE - Guarany
+    antes: [May 30]
+    agora: 
+    obs:   W.O.: vitória do Juazeiro-CE; abandoned at 75' at 1-1, when Guarany players refused to lef happen a penalty execution in favor of Juazeiro,
+    novo=[] sumiu=['May']
+bra-ce-1 2002-0128 2002-07-16 Maranguape 4-1 Limoeiro
+    antes: [Mota, Cléber, Lica, Wagner Mancini; Thompson, Fabrício]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Cléber', 'Fabrício', 'Lica', 'Mancini', 'Mota', 'Thompson', 'Wagner']
+bra-es-1 1983-0103 1983-10-30 Ordem e Progresso-ES 1-0 Vitória-ES
+    antes: [Oct 30, 1983] Estrela do Norte   ?-? Guarapari
+    agora: 
+    obs:   
+    novo=[] sumiu=['Estrela', 'Guarapari', 'Norte', 'Oct']
+bra-es-1 1984-0093 1984-11-24 Rio Branco-ES - Colatina
+    antes: [Nov 25, 1984] players Colatina
+    agora: 
+    obs:   awarded to Rio Branco, ineligible; placar de campo 2-2; pontos dados fora de campo; página da RSSSF ("awarded to Rio Branco, ineligible players Colatina"); com a vitória do Rio Branco as vitórias, os 
+    novo=[] sumiu=['Nov']
+bra-es-1 1988-0020 1988-05-22 Ibiraçu 3-1 Colatina
+    antes: [May 22] Santo Antônio     ?-? Ordem e Progresso
+    agora: 
+    obs:   
+    novo=[] sumiu=['Antônio', 'May', 'Ordem', 'Progresso', 'Santo']
+bra-es-1 2019-0041 2019-03-16 Estrela do Norte 3-1 Desportiva-ES
+    antes: [Henrique, Luã Lúcio e Thiago Rômulo; Deyvison] [Mar 16, 2019] C. A. Itapemirim  W (0) X       O (3)  E.C. Tupy        José Olívio Soares, Itapemirim
+    agora: 
+    obs:   
+    novo=[] sumiu=['Deyvison', 'Henrique', 'Itapemirim', 'José', 'Luã', 'Lúcio', 'Mar', 'Olívio']
+bra-go-1 1985-0153 1985-12-08 Monte Cristo 2-1 Rio Verde-GO
+    antes: [1] Nacional withdrew; its points were cancelled
+    agora: 
+    obs:   
+    novo=[] sumiu=['Nacional', 'cancelled', 'its', 'points', 'were', 'withdrew']
+bra-go-1 1999-0003 1999-02-21 Atlético-GO 0-0 Anápolis
+    antes: [63' (pen) Mário, 77' Anderson]
+    agora: [63' (pen) Mário, 77' Anderson]  only 5 eligible players; originally 0-2]
+    obs:   awarded 0-0 to Atlético, since Anápolis fielded
+    novo=['eligible', 'only', 'originally', 'players'] sumiu=[]
+bra-go-1 2021-0024 2021-04-15 Jataiense 1-0 Anápolis
+    antes: [Lelo 81'] [adiado devido a uma série de casos suspeitos de COVID-19 na Jataiense; todos os resultados foram negativos]
+    agora: 
+    obs:   postponed due to a slew of suspected COVID-19 cases in Jataiense; all results turned out negative; adiado devido a uma série de casos suspeitos de COVID-19 na Jataiense; todos os resultados foram nega
+    novo=[] sumiu=['Lelo']
+bra-go-1 2024-0042 2024-02-09 Atlético-GO 1-0 CRAC
+    antes: [Daniel Lima 45'+2] [primeiros 26' jogados em 08/02, partida suspensa devido às tempestades]
+    agora: 
+    obs:   first 26' played on Feb 8, match suspended due to severe rainfall; primeiros 26' jogados em 08/02, partida suspensa devido às tempestades
+    novo=[] sumiu=['Daniel', 'Lima']
+bra-ma-1 1988-0058 1988-07-03 Vitória do Mar 1-2 Lago Verde
+    antes: [Jul 3] Tocantins won Expressinho
+    agora: 
+    obs:   
+    novo=[] sumiu=['Expressinho', 'Jul', 'Tocantins', 'won']
+bra-ma-1 1988-0077 1988-09-11 Sampaio Corrêa 2-0 Maranhão
+    antes: [Sep 14] Maranhão - Moto Club [Sep 15] Sampaio Corrêa - Imperatriz [Sep 18] Imperatriz - Maranhão [Sep 18] Moto Club  - Sampaio Corrêa
+    agora: 
+    obs:   
+    novo=[] sumiu=['Club', 'Corrêa', 'Imperatriz', 'Maranhão', 'Moto', 'Sampaio', 'Sep']
+bra-ma-1 2021-0011 2021-03-01 Pinheiro-MA 0-0 Imperatriz
+    antes: [Mar 2]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Mar']
+bra-mg-1 1957-0012 1957-07-13 Sete de Setembro-MG 1-4 Cruzeiro
+    antes: [Márcio; Aires (20, Jair, Venâncio] [Jul 14] [Orlandinho (2), Altair; Tomazinho (2), vaduca]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Aires', 'Altair', 'Jair', 'Jul', 'Márcio', 'Orlandinho', 'Tomazinho', 'Venâncio']
+bra-mg-1 1958-0177 1959-03-29 Uberaba 1-2 América-MG
+    antes: [Paulinho; Ernani, Gunga] [match played originally in March 1st, a 2-2 tie. However, as both teams pursued a victory in order to play a tiebreak with Cruzeiro for the second stage title, they used the referee's match report, that stated that the goal bars were
+    agora: 
+    obs:   
+    novo=[] sumiu=['After', 'Atlético', 'Cruzeiro', 'Ernani', 'FMF', 'Gunga', 'However', 'March']
+bra-mg-1 2004-0007 2004-01-25 Mamoré 3-4 Uberaba
+    antes: [Helberte; Geovani (2)]
+    agora: [Cafu, Pael, Ronis;]
+    obs:   
+    novo=['Cafu', 'Pael', 'Ronis'] sumiu=['Geovani', 'Helberte']
+bra-ms-1 1988-0037 1988-05-01 Operário-MS 5-1 Taveirópolis
+    antes: [May 4] EASA drew Aquidauana [EASA won?]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Aquidauana', 'EASA', 'May', 'drew', 'won']
+bra-ms-1 1988-0082 1988-06-26 Douradense 0-0 Ubiratan
+    antes: [Jun 26] Corumbaense - EASA [Jun 26] Giannini - Aquidauana
+    agora: 
+    obs:   
+    novo=[] sumiu=['Aquidauana', 'Corumbaense', 'EASA', 'Giannini', 'Jun']
+bra-mt-1 1977-0043 1977-05-01 União-MT - Operário-MS
+    antes: [May 4] ineligible player
+    agora: 
+    obs:   W.O.: vitória do Operário-MS
+    novo=[] sumiu=['May', 'ineligible', 'player']
+bra-mt-1 1988-0066 1988-07-10 Grêmio Jaciara 2-0 União-MT
+    antes: [Jul 13] Palmeiras - Tubarão
+    agora: 
+    obs:   
+    novo=[] sumiu=['Jul', 'Palmeiras', 'Tubarão']
+bra-pb-1 1931-0026 1931-11-18 Palmeiras-PB - Pitaguares
+    antes: [cancelled matches]
+    agora: 
+    obs:   W.O.: vitória do Pitaguares; Palmeiras entregou os pontos.
+    novo=[] sumiu=['cancelled', 'matches']
+bra-pb-1 1932-0019 1932-08-07 Pitaguares - Internacional (João Pessoa)
+    antes: [cancelled matches]
+    agora: 
+    obs:   placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
+    novo=[] sumiu=['cancelled', 'matches']
+bra-pb-1 1932-0023 1932-08-14 Cabo Branco - Vencedor
+    antes: [cancelled match]
+    agora: 
+    obs:   placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)
+    novo=[] sumiu=['cancelled', 'match']
+bra-pb-1 1932-0025 1932-08-21 Internacional (João Pessoa) - Palmeiras-PB
+    antes: [cancelled matches]
+    agora: 
+    obs:   placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)
+    novo=[] sumiu=['cancelled', 'matches']
+bra-pb-1 1932-0037 1933-01-08 Vencedor - Cabo Branco
+    antes: [cancelled matches]
+    agora: 
+    obs:   placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)
+    novo=[] sumiu=['cancelled', 'matches']
+bra-pe-1 1915-0011 1915-10-10 Santa Cruz 4-0 América-PE
+    antes: [Oct 17, 1915] América-PE - CS Peres   (drew)
+    agora: 
+    obs:   
+    novo=[] sumiu=['América', 'Oct', 'Peres', 'drew']
+bra-pe-1 1921-0028 1921-07-31 Flamengo Recife - Varzeano
+    antes: 
+    agora: [Varzeano abandoned the championship
+    obs:   W.O.: vitória do Flamengo Recife
+    novo=['Varzeano', 'abandoned', 'championship', 'the'] sumiu=[]
+bra-pe-1 1937-0064 1937-11-21 Tramways-PE - Íris-PE
+    antes: [Nov 28, 1937] Flamengo (RE) - Náutico [Flamengo won by W.O.]
+    agora: 
+    obs:   W.O.: vitória do Tramways-PE
+    novo=[] sumiu=['Flamengo', 'Nov', 'Náutico', 'won']
+bra-pe-1 1954-0049 1955-01-23 Sport 3-0 Náutico
+    antes: [Jan 26, 1955] Auto Esporte-PE W-O América-PE [Auto Esporte won by W.O.]
+    agora: 
+    obs:   
+    novo=[] sumiu=['América', 'Auto', 'Esporte', 'Jan', 'won']
+bra-pe-1 1986-0071 1986-04-20 Ferroviário do Recife 1-2 Paulistano-PE
+    antes: [2] Match postponed due to lack of police officials in the stadium; rematch probably cancelled. [2] Jogo adiado devido   falta de policiamento no estádio; novo jogo provavelmente cancelado.
+    agora: 
+    obs:   
+    novo=[] sumiu=['Jogo', 'Match', 'adiado', 'cancelado', 'cancelled', 'devido', 'due', 'estádio']
+bra-pi-1 1989-0032 1989-05-28 Parnaíba 5-0 Comercial-PI
+    antes: [May 28] Caiçara - Quatro de Julho
+    agora: 
+    obs:   
+    novo=[] sumiu=['Caiçara', 'Julho', 'May', 'Quatro']
+bra-pi-1 2004-0055 2004-06-06 4 de Julho 1-0 Oeiras AC
+    antes: Esquerdinha [pen]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Esquerdinha', 'pen']
+bra-pr-1 1930-0020 1931-01-04 Coritiba 5-2 Britânia
+    antes: [Jan 11] Palestra Itália WxO Atlético
+    agora: 
+    obs:   
+    novo=[] sumiu=['Atlético', 'Itália', 'Jan', 'Palestra', 'WxO']
+bra-pr-1 2000-0038 2000-04-05 Londrina - Coritiba
+    antes: [Apr 6] pitch invasion, following a booked penalty
+    agora: 
+    obs:   W.O.: vitória do Coritiba; awarded 0-1, abandoned in 2-2 at 80' after
+    novo=[] sumiu=['Apr', 'booked', 'following', 'invasion', 'penalty', 'pitch']
+bra-pr-1 2005-0018 2005-02-05 Coritiba 5-1 União Bandeirante
+    antes: [Beto e Marlon]
+    agora: [Luiz Carlos Capixaba, Luiz Carlos, Marciano (2) e Reginaldo Vital | ??]
+    obs:   
+    novo=['Capixaba', 'Carlos', 'Luiz', 'Marciano', 'Reginaldo', 'Vital'] sumiu=['Beto', 'Marlon']
+bra-pr-1 2024-0050 2024-02-14 PSTC 3-3 Galo Maringá 2020
+    antes: 
+    agora: (2' 1T) 8 - GABRIEL MELLO REICHERT  - PSTC, (36' 2T) 5 - VANDERLEI KAUÃ ALVES FREIRE  - PSTC, (41' 2T) 5 - VANDERLEI KAUÃ ALVES FREIRE  - PSTC, (3' 2T) 8 - ALEX FERNANDO SANTOS NEMETZ  - GALO MARINGÁ, (23' 2T) 19 - GABRIEL HENRIQUE BONET DA SILVA  - GALO MARIN
+    obs:   
+    novo=['ALEX', 'ALVES', 'BONET', 'FARIA', 'FERNANDO', 'FREIRE', 'GABRIEL', 'GALO'] sumiu=[]
+bra-pr-1 2024-0062 2024-02-25 Londrina 3-1 Maringá
+    antes: 
+    agora: (42' 1T) 11 - CALYSON RUBENS SANTIAGO ROSA  - LONDRINA EC, (25' 2T) 5 - MARTHÃ FERNANDO GONÇALVES PIMENTA  - LONDRINA EC, (42' 2T) 7 - EVERTON MACEDO MORAES  - LONDRINA EC, (44' 2T) 7 - LUIZ CARLOS PAULINO DE CARVALHO  - MARINGÁ FC, (5.1 - RETIFICAÇÃO DE  25/f
+    obs:   
+    novo=['CALYSON', 'CARLOS', 'CARVALHO', 'EVERTON', 'FERNANDO', 'GONÇALVES', 'LONDRINA', 'LUIZ'] sumiu=[]
+bra-rj-1 1909-0031 1909-10-10 Fluminense - Mangueira
+    antes: [Oct 10] Haddock Lobo wo-0 Botafogo [Rua Voluntários da Pátria]
+    agora: 
+    obs:   W.O.: vitória do Fluminense
+    novo=[] sumiu=['Botafogo', 'Haddock', 'Lobo', 'Oct', 'Pátria', 'Rua', 'Voluntários']
+bra-rj-1 1917-0071 1917-11-18 Carioca FC 3-5 Flamengo
+    antes: [Nov 18] Andarahy 0-wo Bangu [Rua Pref. Serzedello Corrêa]
+    agora: 
+    obs:   Estrada Dona Castorina
+    novo=[] sumiu=['Andarahy', 'Bangu', 'Corrêa', 'Nov', 'Pref', 'Rua', 'Serzedello']
+bra-rj-1 1917-0083 1917-12-16 América-RJ 1-3 Andarahy
+    antes: [Dec 16] Bangu wo-0 Flamengo
+    agora: 
+    obs:   Rua Campos Salles
+    novo=[] sumiu=['Bangu', 'Dec', 'Flamengo']
+bra-rj-1 1918-0036 1918-06-23 Andarahy 6-0 Carioca FC
+    antes: [Jun 30] Mangueira wo-0 Botafogo [Rua Paysandu]
+    agora: 
+    obs:   Rua Pref. Serzedello Corrêa
+    novo=[] sumiu=['Botafogo', 'Jun', 'Mangueira', 'Paysandu']
+bra-rj-1 1918-0084 1918-12-22 Botafogo 6-0 Andarahy
+    antes: [Dec 22] Fluminense wo-0 Carioca [Rua Paysandu]
+    agora: 
+    obs:   Rua General Severiano
+    novo=[] sumiu=['Carioca', 'Dec', 'Fluminense', 'Paysandu']
+bra-rj-1 1919-0084 1919-12-25 Botafogo 6-2 Carioca FC
+    antes: [Dec 25] Bangu 0-wo Andarahy [Rua Ferrer]
+    agora: 
+    obs:   Rua General Severiano
+    novo=[] sumiu=['Andarahy', 'Bangu', 'Dec', 'Ferrer']
+bra-rj-1 1919-0089 1919-12-28 Fluminense 4-1 América-RJ
+    antes: [Dec 28] Bangu 0-wo Flamengo [Rua Ferrer]
+    agora: 
+    obs:   Laranjeiras
+    novo=[] sumiu=['Bangu', 'Dec', 'Ferrer', 'Flamengo', 'Rua']
+bra-rj-1 1920-0084 1920-12-12 Mangueira 2-3 Fluminense
+    antes: [Dec 12] Bangu 0-wo São Cristóvão [Rua Ferrer]
+    agora: 
+    obs:   Rua Paysandu
+    novo=[] sumiu=['Bangu', 'Cristóvão', 'Dec', 'Ferrer', 'São']
+bra-rj-1 1922-0086 1922-07-23 Bangu 2-3 Flamengo
+    antes: [Sep 01] Fluminense 0-wo América [rematch]
+    agora: 
+    obs:   Rua Ferrer
+    novo=[] sumiu=['América', 'Fluminense', 'Sep', 'rematch']
+bra-rj-1 1923-0114 1923-08-26 Flamengo 1-3 América-RJ
+    antes: [Aug 26] Andarahy 0-wo Botafogo [Rua Pref. Serzedello Corrêa]
+    agora: 
+    obs:   Rua Paysandu
+    novo=[] sumiu=['Andarahy', 'Aug', 'Botafogo', 'Corrêa', 'Pref', 'Serzedello']
+bra-rj-1 1924 LMDT-0055 1924-10-26 River-RJ 1-3 Vasco
+    antes: [Nov 02] Carioca 0-wo Villa Isabel
+    agora: 
+    obs:   
+    novo=[] sumiu=['Carioca', 'Isabel', 'Nov', 'Villa']
+bra-rj-1 1925-0091 1925-12-20 Fluminense 4-1 Hellênico
+    antes: [Dec 20] Botafogo 0-wo Bangu
+    agora: 
+    obs:   
+    novo=[] sumiu=['Bangu', 'Botafogo', 'Dec']
+bra-rj-1 1928-0062 1928-08-12 Vasco 1-1 América-RJ
+    antes: [Aug 12] Fluminense 0-wo SC Brasil
+    agora: 
+    obs:   
+    novo=[] sumiu=['Aug', 'Brasil', 'Fluminense']
+bra-rj-1 1933 AMEA-0089 1933-11-05 Andarahy 2-2 Mavilis
+    antes: [Nov 12] River 0-wo Cocotá
+    agora: 
+    obs:   
+    novo=[] sumiu=['Cocotá', 'Nov', 'River']
+bra-rj-1 1933 AMEA-0095 1933-11-19 Cocotá 1-1 Botafogo
+    antes: [Nov 19] SC Brasil 0-wo River
+    agora: 
+    obs:   
+    novo=[] sumiu=['Brasil', 'Nov', 'River']
+bra-rj-1 1933 AMEA-0096 1933-11-26 Mavilis 2-1 SC Brasil-RJ
+    antes: [Dec 03] Cocotá 0-wo Mavilis
+    agora: 
+    obs:   
+    novo=[] sumiu=['Cocotá', 'Dec', 'Mavilis']
+bra-rj-1 1934 AMEA-0006 1934-04-15 Olaria 6-3 Confiança-RJ
+    antes: [Apr 15] SC Brasil 0-wo Cocotá
+    agora: 
+    obs:   
+    novo=[] sumiu=['Apr', 'Brasil', 'Cocotá']
+bra-rj-1 1934 AMEA-0027 1934-06-10 Botafogo 6-0 Portuguesa-RJ
+    antes: [Jun 10] Mavilis 0-wo River
+    agora: 
+    obs:   
+    novo=[] sumiu=['Jun', 'Mavilis', 'River']
+bra-rj-1 1953-0090 1953-10-18 Vasco 6-1 Canto do Rio
+    antes: [Garrincha-3, Vinícius-2 e Nilton Santos]
+    agora: [Pinga-3, Vavá-2 e Alvinho; Haroldo-contra]
+    obs:   
+    novo=['Alvinho', 'Haroldo', 'Pinga', 'Vavá', 'contra'] sumiu=['Garrincha', 'Nilton', 'Santos', 'Vinícius']
+bra-rj-1 1973-0099 1973-08-14 Bonsucesso 0-0 Flamengo
+    antes: [Aug 15] Olaria - América [not played]
+    agora: 
+    obs:   
+    novo=[] sumiu=['América', 'Aug', 'Olaria', 'not', 'played']
+bra-rj-1 1981-0194 1981-11-21 Bangu 1-4 América-RJ
+    antes: [Nov 22] Vasco - Flamengo [not realized]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Flamengo', 'Nov', 'Vasco', 'not', 'realized']
+bra-rj-1 1986-0086 1986-05-18 Flamengo 5-0 Portuguesa-RJ
+    antes: [May 18] Americano 0-wo Fluminense
+    agora: 
+    obs:   
+    novo=[] sumiu=['Americano', 'Fluminense', 'May']
+bra-rj-1 1991-0260 1991-12-19 Flamengo 4-2 Fluminense
+    antes: 
+    agora: [1-1 Uidemar, 2-1 Gaucho, 3-1 Zinho, 4-1 Junior; 0-1 and 4-2 Ezio]
+    obs:   
+    novo=['Ezio', 'Gaucho', 'Junior', 'Uidemar', 'Zinho', 'and'] sumiu=[]
+bra-rj-1 2003-0060 2003-03-01 Bangu - Olaria
+    antes: [Mar 5]
+    agora: 
+    obs:   abandoned at 81', Olaria protested against a penalty,
+    novo=[] sumiu=['Mar']
+bra-rn-1 1930-0006 1930-06-15 América-RN 3-1 Santa Cruz Esporte e Cultura
+    antes: [Jun 22, 2030] ABC - Alecrim
+    agora: 
+    obs:   
+    novo=[] sumiu=['ABC', 'Alecrim', 'Jun']
+bra-rn-1 1930-0008 1930-07-06 Santa Cruz Esporte e Cultura 0-12 ABC
+    antes: [Jul 13, 2030] Alecrim - Sport
+    agora: 
+    obs:   
+    novo=[] sumiu=['Alecrim', 'Jul', 'Sport']
+bra-rn-1 1930-0010 1930-08-10 Sport Club Natal - Santa Cruz Esporte e Cultura
+    antes: [Aug 17, 2030] América - Alecrim
+    agora: 
+    obs:   W.O.: vitória do Sport Club Natal
+    novo=[] sumiu=['Alecrim', 'América', 'Aug']
+bra-rn-1 1930-0011 1930-08-24 ABC 0-1 Sport Club Natal
+    antes: [Aug 31, 2030] Santa Cruz - América [Sep 14, 2030] Alecrim - ABC [Sep 21, 2030] Sport - América [Sep 28, 2030] ABC - Santa Cruz [Oct 5, 2030] Sport - Alecrim
+    agora: 
+    obs:   
+    novo=[] sumiu=['ABC', 'Alecrim', 'América', 'Aug', 'Cruz', 'Oct', 'Santa', 'Sep']
+bra-rn-1 1931-0008 1931-09-20 América-RN 4-3 ABC
+    antes: [Oct 4, 1931] - America - Sport (2 )
+    agora: 
+    obs:   
+    novo=[] sumiu=['America', 'Oct', 'Sport']
+bra-rn-1 1934-0002 1934-07-10 América-RN 5-2 CS Força e Luz
+    antes: [Jul 17, 1934] - Baixa Verde  -   ABC
+    agora: 
+    obs:   
+    novo=[] sumiu=['ABC', 'Baixa', 'Jul', 'Verde']
+bra-rn-1 1934-0003 1934-07-22 ABC 5-1 CS Força e Luz
+    antes: [Aug 3, 1934] - Força e Luz  -   Baixa Verde
+    agora: 
+    obs:   
+    novo=[] sumiu=['Aug', 'Baixa', 'Força', 'Luz', 'Verde']
+bra-rn-1 1934-0004 1934-08-05 Sport Club Natal 1-0 América-RN
+    antes: [Aug 13, 1934] - Sport        -   Baixa Verde
+    agora: 
+    obs:   
+    novo=[] sumiu=['Aug', 'Baixa', 'Sport', 'Verde']
+bra-rn-1 1934-0009 1934-10-07 ABC 2-0 CS Força e Luz
+    antes: [Oct 10, 1934] - Sport        -   América     (*2) [Oct 14, 1934] - Força e Luz  -   Sport       (*2) [Oct 28, 1934] - América      -   ABC         (*3)
+    agora: 
+    obs:   
+    novo=[] sumiu=['ABC', 'América', 'Força', 'Luz', 'Oct', 'Sport']
+bra-rn-1 1952-0028 1952-12-18 Alecrim 1-2 Potiguar de Parnamirim
+    antes: [Dec 20, 1952] Atlético     -   Riachuelo   [Partida adiada de 14/12 e posteriormente cancelada por não mais influenciar no campeonato]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Atlético', 'Dec', 'Partida', 'Riachuelo', 'adiada', 'campeonato', 'cancelada', 'influenciar']
+bra-rs-1 1935-0001 1935-09-29 Juventude 6-0 Nacional (São Leopoldo)
+    antes: [Oct 05] Sat, Porto Alegre
+    agora: 
+    obs:   
+    novo=[] sumiu=['Alegre', 'Oct', 'Porto', 'Sat']
+bra-rs-1 1935-0006 1935-09-29 Brasil de Pelotas 3-1 Santa Cruz-RS
+    antes: [Oct 03] Timbaúva (Porto Alegre)
+    agora: 
+    obs:   
+    novo=[] sumiu=['Alegre', 'Oct', 'Porto', 'Timbaúva']
+bra-rs-1 1987-0182 1987-05-20 Grêmio 0-1 Esportivo-RS
+    antes: [May 17, 1987] Esportivo1x1 Brasil/PE
+    agora: 
+    obs:   
+    novo=[] sumiu=['Brasil', 'Esportivo', 'May']
+bra-rs-1 1995-0244 1995-05-31 Brasil de Pelotas 1-0 Guarani V. Aires
+    antes: [May 29, 1995] Brasil/PE  x  Glória
+    agora: 
+    obs:   
+    novo=[] sumiu=['Brasil', 'Glória', 'May']
+bra-sc-1 1988-0142 1988-05-12 Joinville 0-0 Criciúma
+    antes: [May 15, 1988] - 2º JOGO
+    agora: 
+    obs:   
+    novo=[] sumiu=['JOGO', 'May']
+bra-sc-1 1994-0150 1994-05-22 Concórdia 2-0 Caçadorense
+    antes: [May 25, 1994]  jogos da 19ª rodada
+    agora: 
+    obs:   César, Clodoaldo
+    novo=[] sumiu=['May', 'jogos', 'rodada']
+bra-sc-1 1994-0159 1994-05-29 Caçadorense 4-0 Joaçaba EC
+    antes: [Jun 1, 1994]  jogo da 20ª rodada
+    agora: 
+    obs:   Pirillo(3), Jairzinho
+    novo=[] sumiu=['Jun', 'jogo', 'rodada']
+bra-se-1 1988-0043 1988-05-01 Vasco-SE 1-1 Confiança
+    antes: [May 1] Maruinense - Sergipe
+    agora: 
+    obs:   
+    novo=[] sumiu=['Maruinense', 'May', 'Sergipe']
+bra-se-1 1988-0078 1988-06-29 Confiança 0-2 Maruinense
+    antes: [Jun 29] Lagarto - Sergipe
+    agora: 
+    obs:   
+    novo=[] sumiu=['Jun', 'Lagarto', 'Sergipe']
+bra-se-1 1996-0082 1996-06-30 Olímpico-SE - Propriá
+    antes: [Jul 3] to Olímpico
+    agora: 
+    obs:   Propriá alleged that the club bus broke on the way to the stadium, victory awarded
+    novo=[] sumiu=['Jul', 'Olímpico']
+bra-se-1 2006-0057 2006-03-12 Lagartense - Pirambu
+    antes: 
+    agora: [Jadson 31´; Fabian 74´]
+    obs:   W.O.: vitória do Pirambu; em campo 1-1; Devido aos incidentes do jogo o Pirambu foi declarado vencedor
+    novo=['Fabian', 'Jadson'] sumiu=[]
+bra-se-1 2024-0040 2024-03-02 Falcon FC 0-0 AD Carmópolis
+    antes: [mar 13] 15h30
+    agora: 
+    obs:   
+    novo=[] sumiu=['mar']
+bra-sp-1 2018-0003 2018-01-17 Linense 0-3 Santos
+    antes: [Att.:  9,147] [Anderson 23 e Maicon Souza 31 2T]
+    agora: [Arthur 21, Rodrigão 47 1T; Arthur 10 2T]
+    obs:   
+    novo=['Arthur', 'Rodrigão'] sumiu=['Anderson', 'Att', 'Maicon', 'Souza']
+bra-sp-1 2018-0017 2018-01-24 Linense 0-2 São Caetano
+    antes: [Att.: 21,202]
+    agora: [Régis 26 1T; Paulo 48 2T]
+    obs:   
+    novo=['Paulo', 'Régis'] sumiu=['Att']
+bra-sp-1 2018-0019 2018-01-24 Botafogo-SP 3-1 Novorizontino
+    antes: [Att.:  7,663] [Diego Souza 38 e Marcos Guilherme 44 2T]
+    agora: [Bruno Moraes 18 e Dodô 23 1T; Safira (NOVO)  (penâlti) 8 e Bruno Moraes 45 2T]
+    obs:   
+    novo=['Bruno', 'Dodô', 'Moraes', 'NOVO', 'Safira', 'penâlti'] sumiu=['Att', 'Diego', 'Guilherme', 'Marcos', 'Souza']
+bra-sp-1 2018-0029 2018-01-28 Santos 1-1 Ituano
+    antes: 
+    agora: [Baralhas (ITU) 16 1T e Rodrygo 45 2T]
+    obs:   
+    novo=['Baralhas', 'ITU', 'Rodrygo'] sumiu=[]
+bra-sp-1 2018-0030 2018-01-29 Santo André 1-1 Mirassol
+    antes: [Att.:    912]
+    agora: [Aloisio 13 e Jesiel 43 (MIR) 2T]
+    obs:   
+    novo=['Aloisio', 'Jesiel', 'MIR'] sumiu=['Att']
+bra-sp-1 2018-0058 2018-02-18 Mirassol 1-1 Ituano
+    antes: [Att.: 36,118] [Gabriel Barbosa 9 2T]
+    agora: [Zé Roberto 19 e Claudinho 39 (ITU) 1T]
+    obs:   
+    novo=['Claudinho', 'ITU', 'Roberto'] sumiu=['Att', 'Barbosa', 'Gabriel']
+bra-sp-1 2018-0065 2018-02-24 Corinthians 2-0 Palmeiras
+    antes: [Att.:  1,330] [Bruno Recife 45 2T]
+    agora: 
+    obs:   
+    novo=[] sumiu=['Att', 'Bruno', 'Recife']
+mudaram 165 sem suspeita 45

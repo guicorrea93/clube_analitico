@@ -628,3 +628,16 @@ RC5-626,T21-N02,nep-1,baixa,banco-painel
 RC5-627,T21-N03,gum-1; hkg-1; tjk-1; lao-1; afg-1; mac-1,baixa,banco-painel
 RC5-628,T21-N04,mac-1; pak-1,baixa,coleta-asia
 RC5-629,T21-N05,ind-1; tjk-1; gum-1,baixa,banco-painel
+RC5-630,BR32-N01,bra-am-1,media,coleta-brasil
+RC5-631,BR32-N02,bra-go-1; bra-rj-1; bra-mt-1; bra-pr-1; bra-pi-1; bra-ma-1; bra-pe-1; bra-mg-1; bra-rn-1,baixa,coleta-brasil
+RC5-632,BR32-N03,bra-ce-1; bra-mg-1; bra-pr-1; bra-rj-1,baixa,coleta-brasil
+RC5-633,BR32-N04,bra-rj-1,baixa,coleta-brasil
+RC5-634,BR32-N05,bra-ce-1; bra-pr-1; bra-rj-1; bra-se-1; bra-copa-do-brasil,baixa,coleta-brasil
+RC5-635,BR33-N01,bra-pr-1; bra-rj-1; bra-pi-1; bra-sp-1,media,coleta-brasil
+RC5-636,BR33-N02,bra-rj-1,media,coleta-brasil
+RC5-637,BR33-N03,bra-se-1; bra-rs-1 (e outras),baixa,coleta-brasil
+RC5-638,BR34-N01,bra-se-1,media,coleta-brasil
+RC5-639,BR34-N02,bra-se-1,baixa,coleta-brasil
+RC5-640,BR34-N03,bra-pi-1; bra-ro-1,baixa,coleta-brasil
+RC5-641,BR34-N04,bra-rj-1,baixa,coleta-brasil
+RC5-642,BR34-N05,bra-pe-1,baixa,coleta-brasil

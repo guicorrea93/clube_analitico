@@ -1,0 +1,99 @@
+#### contra site
+bra-al-1 2007 3o CRB -> ASA
+bra-am-1 2006 3o Rio Negro-AM -> Nacional-AM
+bra-ba-1 1948 3o Ypiranga-BA -> Vitória
+bra-ba-1 2000 3o Camaçari -> Juazeiro
+bra-ba-1 2001 3o Colo Colo-BA -> Vitória
+bra-ba-1 2022 REBAIX ['UNIRB'] -> ['UNIRB', 'Vitória da Conquista']
+bra-ba-1 JOGOS {'1953': (63, 64), '1960': (73, 75)}
+bra-ce-1 1948 3o Fortaleza -> Ferroviário-CE
+bra-ce-1 1994 3o Fortaleza -> Guarany
+bra-ce-1 2014 3o Icasa -> Guarany
+bra-ce-1 2022 3o Iguatu -> Ferroviário-CE
+bra-ce-1 JOGOS {'1928': (19, 20)}
+bra-go-1 1959 3o Campineira -> Goiás
+bra-ma-1 1985 3o Maranhão -> Imperatriz
+bra-ma-1 1986 3o Tupan -> Imperatriz
+bra-ma-1 2022 3o IAPE -> Moto Club
+bra-ma-1 JOGOS {'2008': (105, 104)}
+bra-mg-1 1941 3o América-MG -> Cruzeiro
+bra-mg-1 1952 3o Villa Nova-MG -> Siderúrgica
+bra-mg-1 1956 3o Democrata-SL -> Siderúrgica
+bra-mg-1 1985 3o Valeriodoce -> América-MG
+bra-mg-1 1987 3o Tupi -> Uberlândia
+bra-mg-1 1988 3o Esportivo-MG -> Fabril
+bra-mg-1 1987 REBAIX ['Atlético-MG', 'Democrata-GV'] -> ['Atlético Três Corações', 'Democrata-GV']
+bra-mg-1 JOGOS {'1920': (32, 31), '1933': (72, 71), '1955': (92, 91)}
+bra-ms-1 2003 REBAIX ['Ivinhema AC', 'Maracaju', 'Moreninhas'] -> ['Ivinhema AC', 'Maracaju', 'Moreninhas', 'Paranaibense']
+bra-mt-1 1979 3o União-MT -> Dom Bosco-MT
+bra-mt-1 2020 3o Dom Bosco-MT -> Luverdense
+bra-pa-1 1981 3o Izabelense -> Tuna Luso
+bra-pa-1 1998 3o Tuna Luso -> Bragantino-PA
+bra-pa-1 2002 3o Ananindeua -> Remo
+bra-pa-1 2007 3o Abaeté -> Ananindeua
+bra-pa-1 2008 3o Castanhal -> Paysandu
+bra-pa-1 2016 3o Remo -> São Raimundo-PA
+bra-pb-1 2013 3o CSP -> Campinense
+bra-pb-1 2018 3o Serrano-PB -> Treze
+bra-pe-1 2015 3o Central -> Sport
+bra-pe-1 2019 3o Salgueiro -> Afogados da Ingazeira
+bra-pe-1 2024 3o Santa Cruz -> Retrô FC
+bra-pi-1 1961 3o Auto Esporte-PI -> Comercial-PI
+bra-pr-1 JOGOS {'1941': (43, 44)}
+bra-rj-1 2012 3o Vasco -> Flamengo
+bra-rj-1 2018 REBAIX [] -> ['América-RJ', 'Bonsucesso']
+bra-rj-1 JOGOS {'1924 LMDT': (153, 156), '1971': (92, 91), '1973': (114, 113)}
+bra-rn-1 1943 3o Atlético Potiguar -> ABC
+bra-rn-1 1966 3o Riachuelo-RN -> América-RN
+bra-rn-1 1970 3o Ferroviário-RN -> Alecrim
+bra-rn-1 1972 3o Força e Luz-RN -> América-RN
+bra-rn-1 2017 3o Potiguar -> América-RN
+bra-rn-1 2026 REBAIX ['Globo FC'] -> ['Globo FC', 'Potyguar Seridoense']
+bra-rn-1 JOGOS {'1943': (29, 30), '1972': (43, 44), '1986': (74, 73), '2006': (83, 80)}
+bra-ro-1 1975 3o Ypiranga-RO -> Cruzeiro-RO
+bra-ro-1 JOGOS {'2005': (47, 48)}
+bra-rs-1 1936 3o Novo Hamburgo -> FC Riograndense
+bra-rs-1 1974 3o Caxias -> Atlético-RS
+bra-rs-1 1997 REBAIX ['14 de Julho', 'Esportivo-RS', 'Grêmio', 'SE São Borja'] -> ['14 de Julho', 'Esportivo-RS', 'Grêmio Santanense', 'SE São Borja']
+bra-sc-1 1995 3o Joaçaba EC -> Figueirense
+bra-sc-1 2007 3o Avaí -> Hermann Aichinger
+bra-sc-1 2013 3o Avaí -> Figueirense
+bra-sc-1 2016 3o Figueirense -> Criciúma
+bra-sc-1 2022 3o Figueirense -> Concórdia
+bra-sc-1 2015 REBAIX [] -> ['Guarani-SC', 'Marcílio Dias']
+bra-sc-1 2016 REBAIX ['Camboriú'] -> ['Camboriú', 'Guarani-SC']
+bra-se-1 1999 CAMPEAO/VICE ('Sergipe', 'Coritiba-SE') -> ('Sergipe', 'Lagartense')
+bra-se-1 1953 3o Confiança -> Sergipe
+bra-se-1 1974 3o Cotinguiba -> Itabaiana
+bra-se-1 1997 3o Olímpico-SE -> Sergipe
+bra-se-1 1999 3o Lagartense -> Coritiba-SE
+bra-se-1 2006 3o Itabaiana -> Sergipe
+bra-se-1 2012 3o Socorrense-SE -> São Domingos-SE
+bra-se-1 2013 3o Estanciano -> Confiança
+bra-se-1 2014 3o Estanciano -> Sergipe
+bra-se-1 JOGOS {'1999': (81, 80), '2006': (50, 90)}
+## site: 3os diferentes = 55
+#### contra prev
+bra-al-1 2007 3o CRB -> ASA
+bra-ap-1 1976 3o Macapá -> Amapá
+bra-ba-1 2006 3o Fluminense-BA -> Bahia
+bra-ce-1 2024 3o Maracanã -> Ferroviário-CE
+bra-ma-1 1986 3o Tupan -> Imperatriz
+bra-mg-1 JOGOS {'1920': (32, 31), '1933': (72, 71), '1955': (92, 91)}
+bra-pa-1 2007 3o Abaeté -> Ananindeua
+bra-pb-1 1999 3o Sousa -> Nacional-PB
+bra-pb-1 2013 3o CSP -> Campinense
+bra-pi-1 1961 3o Auto Esporte-PI -> Comercial-PI
+bra-pr-1 1981 3o Matsubara -> Athletico-PR
+bra-pr-1 JOGOS {'1941': (43, 44)}
+bra-rj-1 2022 3o Vasco -> Botafogo
+bra-rj-1 JOGOS {'1924 LMDT': (153, 156), '1971': (92, 91), '1973': (114, 113)}
+bra-rn-1 JOGOS {'1986': (74, 73)}
+bra-ro-1 1975 3o Ypiranga-RO -> Cruzeiro-RO
+bra-ro-1 1997 3o Vila Nova (Ji-Paraná) -> Vilhena
+bra-rs-1 2001 3o Pelotas -> Caxias
+bra-sc-1 1951 3o Hercílio Luz -> Olímpico-SC
+bra-sc-1 1995 3o Imbituba -> Figueirense
+bra-se-1 1953 3o Confiança -> Sergipe
+bra-se-1 2013 3o Estanciano -> Confiança
+## prev: 3os diferentes = 18

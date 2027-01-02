@@ -1,0 +1,106 @@
+
+######## bra-ac-1 (596e7d9d7): 1764 -> 1764
+  TOTAL {}
+
+######## bra-al-1 (596e7d9d7): 3928 -> 3928
+  TOTAL {'gols_texto': 3, 'gols_texto 1983': 1, 'observacao': 1, 'observacao 1983': 1, 'gols_texto 1988': 1, 'gols_texto 2002': 1}
+
+######## bra-am-1 (596e7d9d7): 3755 -> 3755
+  TOTAL {'gols_texto': 24, 'gols_texto 2022': 23, 'gols_texto 2023': 1}
+
+######## bra-ap-1 (596e7d9d7): 1377 -> 1377
+  TOTAL {}
+
+######## bra-ba-1 (596e7d9d7): 8638 -> 8638
+  TOTAL {'gols_texto': 29, 'gols_texto 2006': 8, 'gols_texto 2008': 16, 'gols_texto 2009': 4, 'gols_texto 2013': 1}
+
+######## bra-ce-1 (596e7d9d7): 8604 -> 8604
+  TOTAL {'observacao': 3, 'observacao 2000': 2, 'gols_texto': 3, 'gols_texto 2000': 1, 'gols_texto 2001': 1, 'observacao 2001': 1, 'gols_texto 2002': 1}
+
+######## bra-copa-do-brasil (596e7d9d7): 4165 -> 4165
+  TOTAL {'observacao': 40, 'observacao 2002': 2, 'observacao 2004': 2, 'gols_texto': 4, 'gols_texto 2006': 1, 'observacao 2006': 1, 'observacao 2008': 3, 'observacao 2009': 3, 'observacao 2010': 1, 'observacao 2011': 3, 'observacao 2012': 6, 'observacao 2013': 5, 'observacao 2014': 4, 'observacao 2015': 3, 'observacao 2016': 3, 'gols_texto 2016': 1, 'observacao 2017': 3, 'gols_texto 2017': 1, 'observacao 2018': 1, 'gols_texto 2024': 1}
+
+######## bra-df-1 (596e7d9d7): 4103 -> 4103
+  TOTAL {}
+
+######## bra-es-1 (596e7d9d7): 5527 -> 5527
+  TOTAL {'gols_texto': 7, 'gols_texto 1983': 1, 'gols_texto 1984': 1, 'gols_texto 1988': 1, 'gols_texto 2019': 1, 'gols_texto 2024': 1, 'gols_texto 2025': 2}
+
+######## bra-go-1 (596e7d9d7): 8759 -> 8759
+  TOTAL {'gols_texto': 6, 'gols_texto 1985': 1, 'gols_texto 1999': 1, 'observacao': 5, 'observacao 1999': 1, 'gols_texto 2013': 1, 'observacao 2013': 1, 'gols_texto 2016': 1, 'observacao 2016': 1, 'gols_texto 2021': 1, 'observacao 2021': 1, 'gols_texto 2024': 1, 'observacao 2024': 1}
+
+######## bra-ma-1 (596e7d9d7): 4601 -> 4601
+  TOTAL {'gols_texto': 3, 'gols_texto 1988': 2, 'observacao': 3, 'observacao 1988': 1, 'observacao 2007': 1, 'gols_texto 2021': 1, 'observacao 2021': 1}
+
+######## bra-mg-1 (596e7d9d7): 11516 -> 11513
+  1920 JOGO SAIU: 1920-0031 1921-01-16 Yale-MG 5-6 Sete de Setembro-MG  [Primeira fase - Desempate|]
+  1933 JOGO SAIU: 1933-0060 1933-11-05 Tupynambás 2-2 Tupi  [Fase única|]
+  1955 JOGO SAIU: 1955-0039 1955-09-25 Atlético-MG 1-0 Villa Nova-MG  [Primeira fase - Desempate|]
+  1957 DATA: 1957-0013 1957-07-13 Siderúrgica 5-0 Metalusina  [Primeira fase|]  =>  1957-07-14
+  TOTAL {'saiu': 3, 'gols_texto': 5, 'gols_texto 1928': 1, 'gols_texto 1957': 2, 'data': 1, 'gols_texto 1958': 1, 'gols_texto 2004': 1}
+
+######## bra-ms-1 (596e7d9d7): 3520 -> 3520
+  TOTAL {'gols_texto': 2, 'gols_texto 1988': 2}
+
+######## bra-mt-1 (596e7d9d7): 4034 -> 4034
+  TOTAL {'gols_texto': 2, 'gols_texto 1977': 1, 'gols_texto 1988': 1}
+
+######## bra-pa-1 (596e7d9d7): 4664 -> 4664
+  TOTAL {'gols_texto': 2, 'gols_texto 1989': 1, 'observacao': 1, 'observacao 1989': 1, 'gols_texto 1991': 1}
+
+######## bra-pb-1 (596e7d9d7): 7846 -> 7846
+  TOTAL {'gols_texto': 5, 'gols_texto 1931': 1, 'gols_texto 1932': 4, 'observacao': 3, 'observacao 1960': 2, 'observacao 1992': 1, 'fase': 33, 'fase 1997': 16, 'fase 1999': 17}
+
+######## bra-pe-1 (596e7d9d7): 9329 -> 9329
+  TOTAL {'gols_texto': 5, 'gols_texto 1915': 1, 'gols_texto 1921': 1, 'observacao': 3, 'observacao 1921': 1, 'gols_texto 1937': 1, 'gols_texto 1954': 1, 'observacao 1979': 2, 'gols_texto 1986': 1, 'fase': 8, 'fase 2010': 8}
+
+######## bra-pi-1 (596e7d9d7): 3658 -> 3658
+  TOTAL {'gols_texto': 2, 'gols_texto 1989': 1, 'observacao': 1, 'observacao 1989': 1, 'gols_texto 2004': 1}
+
+######## bra-pr-1 (596e7d9d7): 14570 -> 14571
+  1941 JOGO ENTROU: 1941-0042 1941-10-26 Coritiba 1-0 Athletico-PR  [Primeira fase - Final|]
+  TOTAL {'gols_texto': 6, 'gols_texto 1925': 1, 'gols_texto 1930': 1, 'entrou': 1, 'fase': 36, 'fase 1981': 24, 'fase 1996': 12, 'gols_texto 2000': 1, 'gols_texto 2005': 1, 'gols_texto 2024': 2}
+
+######## bra-rj-1 (596e7d9d7): 14087 -> 14088
+  1924 LMDT JOGO ENTROU: 1924 LMDT-0056 1924-11-02 Carioca FC - Villa Isabel awd [Primeira fase|Série A]
+  1924 LMDT JOGO ENTROU: 1924 LMDT-0111 1924-10-26 Confiança-RJ - Americano FC Rio awd [Primeira fase|Série B]
+  1924 LMDT JOGO ENTROU: 1924 LMDT-0112 1924-11-02 Progresso-RJ - São Paulo-Rio awd [Primeira fase|Série B]
+  1971 JOGO SAIU: 1971-0091 1971-06-27 Bangu 0-0 América-RJ  [Fase final|]
+  1973 JOGO SAIU: 1973-0100 1973-08-15 Olaria 0-0 América-RJ  [2º Turno|]
+  TOTAL {'gols_texto': 29, 'gols_texto 1909': 1, 'gols_texto 1917': 2, 'gols_texto 1918': 2, 'gols_texto 1919': 2, 'gols_texto 1920': 1, 'gols_texto 1922': 1, 'gols_texto 1923': 1, 'entrou': 3, 'gols_texto 1924 LMDT': 5, 'observacao': 6, 'observacao 1924 LMDT': 2, 'observacao 1925': 1, 'gols_texto 1925': 1, 'gols_texto 1928': 1, 'gols_texto 1933 AMEA': 3, 'gols_texto 1934 AMEA': 2, 'gols_texto 1945': 1, 'gols_texto 1953': 1, 'saiu': 2, 'observacao 1971': 1, 'gols_texto 1973': 1, 'gols_texto 1981': 1, 'gols_texto 1986': 1, 'gols_texto 1991': 1, 'observacao 1997': 1, 'gols_texto 2003': 1, 'observacao 2003': 1}
+
+######## bra-rn-1 (596e7d9d7): 5738 -> 5737
+  1986 JOGO SAIU: 1986-0026 1986-04-02 América-RN 0-0 ABC  [1º Turno - Final|]
+  TOTAL {'gols_texto': 11, 'gols_texto 1930': 4, 'gols_texto 1931': 1, 'gols_texto 1934': 4, 'gols_texto 1952': 1, 'saiu': 1, 'gols_texto 2004': 1}
+
+######## bra-ro-1 (596e7d9d7): 2107 -> 2107
+  2005 MUDOU: 2005-0035 2005-05-26 Pimentense - Cruzeiro-RO n/p [Primeira fase|]  =>  2005-0035 2005-05-26 Pimentense - Cruzeiro-RO awd [Primeira fase|]
+  TOTAL {'mudou': 1, 'observacao': 1, 'observacao 2005': 1}
+
+######## bra-rr-1 (596e7d9d7): 1011 -> 1011
+  TOTAL {}
+
+######## bra-rs-1 (596e7d9d7): 12887 -> 12887
+  TOTAL {'gols_texto': 4, 'gols_texto 1935': 2, 'gols_texto 1987': 1, 'gols_texto 1995': 1, 'fase': 162, 'fase 2000': 84, 'fase 2001': 78, 'observacao': 2, 'observacao 2008': 2}
+
+######## bra-sc-1 (596e7d9d7): 10376 -> 10376
+  TOTAL {'gols_texto': 5, 'gols_texto 1948': 2, 'observacao': 2, 'observacao 1948': 2, 'fase': 53, 'fase 1951': 8, 'gols_texto 1988': 1, 'gols_texto 1994': 2, 'fase 1995': 45}
+
+######## bra-se-1 (596e7d9d7): 7227 -> 7227
+  2006 MUDOU: 2006-0057 2006-03-12 Lagartense 1-1 Pirambu  [Fase única|]  =>  2006-0057 2006-03-12 Lagartense - Pirambu awd [Fase única|]
+  TOTAL {'gols_texto': 6, 'gols_texto 1988': 2, 'observacao': 4, 'observacao 1988': 2, 'gols_texto 1990': 1, 'observacao 1990': 1, 'gols_texto 1996': 1, 'mudou': 1, 'gols_texto 2006': 1, 'observacao 2006': 1, 'gols_texto 2024': 1}
+
+######## bra-serie-c (596e7d9d7): 8703 -> 8703
+  TOTAL {}
+
+######## bra-serie-d (596e7d9d7): 6032 -> 6032
+  TOTAL {}
+
+######## bra-sp-1 (596e7d9d7): 21849 -> 21849
+  TOTAL {'observacao': 5, 'observacao 2004': 1, 'gols_texto': 9, 'gols_texto 2014': 2, 'observacao 2014': 2, 'gols_texto 2018': 7, 'observacao 2022': 2}
+
+######## bra-sp-2 (596e7d9d7): 9214 -> 9214
+  TOTAL {'gols_texto': 1, 'gols_texto 2014': 1, 'observacao': 2, 'observacao 2024': 1, 'observacao 2025': 1}
+
+######## bra-to-1 (596e7d9d7): 1874 -> 1874
+  TOTAL {}

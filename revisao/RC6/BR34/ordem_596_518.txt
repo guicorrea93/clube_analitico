@@ -1,0 +1,32 @@
+AL 2007: fonte CALC->PAG; igual ao site: False; 4 posições: 3º CRB->ASA; 4º Penedense->CRB; 5º ASA->Murici; 6º Murici->Penedense
+AP 1976: fonte CALC->CALC; igual ao site: True; 2 posições: 3º Macapá->Amapá; 4º Amapá->Macapá
+BA 2006: fonte PAG->CALC; igual ao site: False; 4 posições: 3º Fluminense-BA->Bahia; 4º Bahia->Ipitanga; 5º Ipitanga->Itabuna-BA; 6º Itabuna-BA->Fluminense-BA
+BA 2011: fonte PAG->CALC; igual ao site: True; 9 posições: 4º Vitória da Conquista->Serrano-BA; 5º Atlético-BA->Fluminense-BA; 6º Colo Colo-BA->Ipitanga; 7º Fluminense-BA->Juazeiro; 8º Serrano-BA->Vitória da Conquista; 9º Feirense->Atlético-BA; 10º Camaçari->Colo Colo-BA; 11º Juazeiro->Feirense; 12º Ipitanga->Camaçari
+CE 2024: fonte CALC->CALC; igual ao site: False; 2 posições: 3º Maracanã->Ferroviário-CE; 4º Ferroviário-CE->Maracanã
+ES 1977: fonte CALC->CALC; igual ao site: False; 2 posições: 10º Leão de São Marcos->Santos de Barra de São Francisco; 11º Santos de Barra de São Francisco->Leão de São Marcos
+ES 1995: fonte CALC->CALC; igual ao site: False; 2 posições: 11º Rio Pardo-ES->Alfredo Chaves; 12º Alfredo Chaves->Rio Pardo-ES
+MA 1986: fonte CALC->GER; igual ao site: False; 2 posições: 3º Tupan->Imperatriz; 4º Imperatriz->Tupan
+MA 2013: fonte PAG->CALC; igual ao site: False; 2 posições: 5º SE Balsas FC->Cordino; 6º Cordino->SE Balsas FC
+MG 1954: fonte CALC->CALC; igual ao site: False; 2 posições: 4º Asas->Siderúrgica; 5º Siderúrgica->Asas
+MG 1958: fonte CALC->CALC; igual ao site: False; 2 posições: 5º Uberaba->Democrata-SL; 6º Democrata-SL->Uberaba
+MS 2017: fonte CALC->CALC; igual ao site: True; 2 posições: 6º Comercial-MS->União-MS; 7º União-MS->Comercial-MS
+PA 2007: fonte GER->CALC; igual ao site: False; 6 posições: 3º Abaeté->Ananindeua; 4º Ananindeua->Paysandu; 5º Águia->Abaeté; 6º Paysandu->Águia; 7º Bragantino-PA->Castanhal; 9º Castanhal->Bragantino-PA
+PA 2021: fonte PAG->CALC; igual ao site: True; 6 posições: 4º Independente Tucuruí->Castanhal; 6º Bragantino-PA->Independente Tucuruí; 7º Castanhal->Bragantino-PA; 9º Paragominas->Tapajós; 10º Carajás->Paragominas; 11º Tapajós->Carajás
+PB 1999: fonte CALC->CALC; igual ao site: False; 6 posições: 3º Sousa->Nacional-PB; 4º Nacional-PB->Sousa; 7º Sociedade->Vila Branca; 8º Serrano-PB->Atlético-PB; 9º Vila Branca->Sociedade; 10º Atlético-PB->Serrano-PB
+PB 2013: fonte GER->CALC; igual ao site: False; 6 posições: 3º CSP->Campinense; 4º Atlético-PB->CSP; 5º Auto Esporte->Atlético-PB; 6º Campinense->Auto Esporte; 7º Nacional-PB->Sousa; 8º Sousa->Nacional-PB
+PE 2010: fonte GER->CALC; igual ao site: False; 4 posições: 4º Cabense->Central; 5º Central->Cabense; 6º Salgueiro->Porto-PE; 8º Porto-PE->Salgueiro
+PI 1961: fonte CALC->GER; igual ao site: False; 2 posições: 3º Auto Esporte-PI->Comercial-PI; 4º Comercial-PI->Auto Esporte-PI
+PR 1941: fonte CALC->PAG; igual ao site: False; 3 posições: 6º Britânia->Palestra Itália; 7º Juventus-PR->Britânia; 8º Palestra Itália->Juventus-PR
+PR 1981: fonte CALC->CALC; igual ao site: False; 8 posições: 3º Matsubara->Athletico-PR; 4º Athletico-PR->Matsubara; 6º Operário-PR->Colorado-PR; 7º Colorado-PR->Cascavel; 8º Pinheiros-PR->Operário-PR; 9º Cascavel->União Bandeirante; 10º União Bandeirante->Paranavaí; 12º Paranavaí->Pinheiros-PR
+RJ 1924 LMDT: fonte CALC->CALC; igual ao site: False; 4 posições: 11º River-RJ->Confiança-RJ; 12º Confiança-RJ->River-RJ; 13º Campo Grande-RJ->Carioca FC; 14º Carioca FC->Campo Grande-RJ
+RJ 1973: fonte CALC->CALC; igual ao site: False; 2 posições: 6º Olaria->Bonsucesso; 7º Bonsucesso->Olaria
+RJ 2022: fonte GER->CALC; igual ao site: False; 4 posições: 3º Vasco->Botafogo; 4º Botafogo->Vasco; 6º Portuguesa-RJ->Resende; 7º Resende->Portuguesa-RJ
+RN 1997: fonte GER->CALC; igual ao site: False; 5 posições: 5º Baraúnas->Parnamirim SC; 6º Pauferrense->Baraúnas; 7º Parnamirim SC->Pauferrense; 8º Força e Luz-RN->Fluminense-RN; 9º Fluminense-RN->Força e Luz-RN
+RO 1975: fonte CALC->GER; igual ao site: False; 2 posições: 3º Ypiranga-RO->Cruzeiro-RO; 4º Cruzeiro-RO->Ypiranga-RO
+RO 1997: fonte CALC->CALC; igual ao site: True; 2 posições: 3º Vila Nova (Ji-Paraná)->Vilhena; 4º Vilhena->Vila Nova (Ji-Paraná)
+RS 2001: fonte CALC->CALC; igual ao site: True; 6 posições: 3º Pelotas->Caxias; 4º São José-RS->Internacional; 5º Santa Cruz-RS->Pelotas; 6º Esportivo-RS->São José-RS; 7º Internacional->Esportivo-RS; 8º Caxias->Santa Cruz-RS
+SC 1951: fonte CALC->PAG; igual ao site: False; 2 posições: 3º Hercílio Luz->Olímpico-SC; 4º Olímpico-SC->Hercílio Luz
+SC 1995: fonte CALC->CALC; igual ao site: False; 14 posições: 3º Imbituba->Figueirense; 5º Tupy-SC->Marcílio Dias; 6º Sombrio->Tubarão FC; 7º Figueirense->Concórdia; 9º Atlético Alto Vale->Araranguá; 11º Marcílio Dias->Avaí; 12º Tubarão FC->Hercílio Luz; 13º Concórdia->Atlético Alto Vale; 14º Araranguá->Internacional-SC; 15º Avaí->Caçadorense; 16º Hercílio Luz->Juventus Jaraguá; 18º Internacional-SC->Imbituba; 19º Caçadorense->Tupy-SC; 20º Juventus Jaraguá->Sombrio
+SE 1953: fonte CALC->PAG; igual ao site: False; 10 posições: 3º Confiança->Sergipe; 4º ADM->Confiança; 6º Sergipe->Cotinguiba; 7º Cotinguiba->Paulistano-SE; 8º Propriá->Atlético-SE; 9º Passagem->Palestra-SE; 10º Paulistano-SE->ADM; 11º América-SE->Propriá; 12º Atlético-SE->Passagem; 13º Palestra-SE->América-SE
+SE 2013: fonte GER->CALC; igual ao site: False; 4 posições: 3º Estanciano->Confiança; 4º Confiança->Estanciano; 6º Lagarto->Olímpico-SE; 7º Olímpico-SE->Lagarto
+TOTAL {'ordem muda 596e->518a': 31, 'CALC->PAG': 4, 'CALC->CALC': 14, 'PAG->CALC': 4, 'CALC->GER': 3, 'GER->CALC': 6}

@@ -1,0 +1,2327 @@
+uf	ano	f_site	f_viu	f_novo	terc_site	terc_viu	terc_novo	reb_site	reb_novo	cv_ok
+ac	1919	CALC	CALC	CALC	Acreano SC	Acreano SC	Acreano SC			True
+ac	1920	CALC	CALC	CALC	Catuaba	Catuaba	Catuaba			True
+ac	1921	GER	GER	GER	Ypiranga-AC	Ypiranga-AC	Ypiranga-AC			True
+ac	1930	GER	GER	GER	None	None	None			True
+ac	1946	GER	GER	GER	Fortaleza-AC	Fortaleza-AC	Fortaleza-AC			True
+ac	1947	GER	GER	GER	Independência	Independência	Independência			True
+ac	1948	GER	GER	GER	Independência	Independência	Independência			True
+ac	1949	CALC	CALC	CALC	None	None	None			True
+ac	1950	CALC	CALC	CALC	América-AC	América-AC	América-AC			True
+ac	1951	GER	GER	GER	Boulevard	Boulevard	Boulevard			True
+ac	1957	CALC	CALC	CALC	Atlético-AC	Atlético-AC	Atlético-AC			True
+ac	1958	CALC	CALC	CALC	Vasco da Gama-AC	Vasco da Gama-AC	Vasco da Gama-AC			True
+ac	1973	CALC	CALC	CALC	None	None	None			True
+ac	1976	GER	GER	GER	Rio Branco-AC	Rio Branco-AC	Rio Branco-AC			True
+ac	1978	CALC	CALC	CALC	Internacional-AC	Internacional-AC	Internacional-AC			True
+ac	1980	CALC	CALC	CALC	None	None	None			True
+ac	1984	CALC	CALC	CALC	Atlético-AC	Atlético-AC	Atlético-AC			True
+ac	1988	CALC	CALC	CALC	None	None	None			True
+ac	1989	CALC	CALC	CALC	Atlético-AC	Atlético-AC	Atlético-AC			True
+ac	1990	GER	GER	GER	Rio Branco-AC	Rio Branco-AC	Rio Branco-AC			True
+ac	1991	CALC	CALC	CALC	Rio Branco-AC	Rio Branco-AC	Rio Branco-AC			True
+ac	1992	CALC	CALC	CALC	Andirá-AC	Andirá-AC	Andirá-AC			True
+ac	1993	CALC	CALC	CALC	Rio Branco-AC	Rio Branco-AC	Rio Branco-AC			True
+ac	1994	CALC	CALC	CALC	Atlético-AC	Atlético-AC	Atlético-AC			True
+ac	1995	CALC	CALC	CALC	Atlético-AC	Atlético-AC	Atlético-AC			True
+ac	1996	CALC	CALC	CALC	Independência	Independência	Independência			True
+ac	1997	CALC	CALC	CALC	Vasco da Gama-AC	Vasco da Gama-AC	Vasco da Gama-AC			True
+ac	1998	CALC	CALC	CALC	ADESG	ADESG	ADESG			True
+ac	1999	CALC	CALC	CALC	Rio Branco-AC	Rio Branco-AC	Rio Branco-AC			True
+ac	2000	CALC	CALC	CALC	Atlético-AC	Atlético-AC	Atlético-AC			True
+ac	2001	CALC	GER	CALC	Independência	Independência	Independência			True
+ac	2002	GER	GER	GER	Atlético-AC	Atlético-AC	Atlético-AC			True
+ac	2003	CALC	CALC	CALC	Juventus-AC	Juventus-AC	Juventus-AC			True
+ac	2004	CALC	CALC	CALC	Vasco da Gama-AC	Vasco da Gama-AC	Vasco da Gama-AC			True
+ac	2005	CALC	CALC	CALC	Juventus-AC	Juventus-AC	Juventus-AC			True
+ac	2006	GER	GER	GER	Independência	Independência	Independência			True
+ac	2007	GER	GER	GER	Vasco da Gama-AC	Vasco da Gama-AC	Vasco da Gama-AC			True
+ac	2008	GER	GER	GER	Náuas	Náuas	Náuas			True
+ac	2009	CALC	CALC	CALC	Atlético-AC	Atlético-AC	Atlético-AC			True
+ac	2010	GER	GER	GER	Atlético-AC	Atlético-AC	Atlético-AC	Andirá-AC;Vasco da Gama-AC	Andirá-AC;Vasco da Gama-AC	True
+ac	2011	GER	GER	GER	Atlético-AC	Atlético-AC	Atlético-AC	Independência	Independência	True
+ac	2012	GER	GER	GER	Independência	Independência	Independência	Alto Acre	Alto Acre	True
+ac	2013	CALC	CALC	CALC	Atlético-AC	Atlético-AC	Atlético-AC	Náuas	Náuas	True
+ac	2014	CALC	CALC	CALC	Plácido de Castro	Plácido de Castro	Plácido de Castro			True
+ac	2015	CALC	CALC	CALC	Atlético-AC	Atlético-AC	Atlético-AC	Náuas	Náuas	True
+ac	2016	CALC	CALC	CALC	Galvez EC	Galvez EC	Galvez EC	Amax	Amax	True
+ac	2017	CALC	CALC	CALC	Plácido de Castro	Plácido de Castro	Plácido de Castro			True
+ac	2018	CALC	CALC	CALC	Atlético-AC	Atlético-AC	Atlético-AC	São Francisco FC-AC	São Francisco FC-AC	True
+ac	2019	CALC	CALC	CALC	Rio Branco-AC	Rio Branco-AC	Rio Branco-AC	Náuas;São Francisco FC-AC	Náuas;São Francisco FC-AC	True
+ac	2020	CALC	CALC	CALC	Rio Branco-AC	Rio Branco-AC	Rio Branco-AC			True
+ac	2021	CALC	CALC	CALC	Atlético-AC	Atlético-AC	Atlético-AC			True
+ac	2022	CALC	CALC	CALC	ADESG	ADESG	ADESG			True
+ac	2023	CALC	CALC	CALC	Galvez EC	Galvez EC	Galvez EC			True
+ac	2024	CALC	CALC	CALC	Vasco da Gama-AC	Vasco da Gama-AC	Vasco da Gama-AC	Andirá-AC;Atlético-AC;Náuas	Andirá-AC;Atlético-AC;Náuas	True
+ac	2025	CALC	CALC	CALC	Vasco da Gama-AC	Vasco da Gama-AC	Vasco da Gama-AC			True
+ac	2026	CALC	CALC	CALC	Galvez EC	Galvez EC	Galvez EC	ADESG;São Francisco FC-AC	ADESG;São Francisco FC-AC	True
+al	1927	CALC	CALC	CALC	Vera Cruz-AL	Vera Cruz-AL	Vera Cruz-AL			True
+al	1938	GER	GER	GER	Nordeste	Nordeste	Nordeste			True
+al	1940	CALC	CALC	CALC	Vasco da Gama-AL	Vasco da Gama-AL	Vasco da Gama-AL			True
+al	1942	GER	GER	GER	Santa Cruz-AL	Santa Cruz-AL	Santa Cruz-AL			True
+al	1947	GER	GER	GER	CRB	CRB	CRB			True
+al	1954	CALC	CALC	CALC	None	None	None			True
+al	1972	GER	GER	GER	São Domingos	São Domingos	São Domingos			True
+al	1973	CALC	CALC	CALC	São Domingos	São Domingos	São Domingos			True
+al	1977	CALC	CALC	CALC	CSA	CSA	CSA			True
+al	1980	CALC	CALC	CALC	CSE	CSE	CSE			True
+al	1983	GER	GER	GER	ASA	ASA	ASA			True
+al	1984	CALC	CALC	CALC	ASA	ASA	ASA			True
+al	1985	CALC	CALC	CALC	São Domingos	São Domingos	São Domingos			True
+al	1986	CALC	PAG	PAG	CSE	CSE	CSE			True
+al	1987	CALC	CALC	CALC	ASA	ASA	ASA			True
+al	1988	CALC	CALC	CALC	ASA	ASA	ASA			True
+al	1995	CALC	CALC	CALC	Capela	Capela	Capela			True
+al	1996	GER	GER	GER	Miguelense	Miguelense	Miguelense	Bom Jesus-AL;CSE;Sporting FC;Zumbi	Bom Jesus-AL;CSE;Sporting FC;Zumbi	True
+al	1997	CALC	CALC	CALC	ASA	ASA	ASA			True
+al	1998	CALC	CALC	CALC	Corinthians-AL	Corinthians-AL	Corinthians-AL	Dínamo EC-AL;São Domingos	Dínamo EC-AL;São Domingos	True
+al	1999	CALC	CALC	CALC	CRB	CRB	CRB	CSE;Sporting FC;Zumbi	CSE;Sporting FC;Zumbi	True
+al	2000	CALC	CALC	CALC	Corinthians-AL	Corinthians-AL	Corinthians-AL			True
+al	2001	CALC	CALC	CALC	Penedense	Penedense	Penedense	Miguelense	Miguelense	True
+al	2002	CALC	CALC	CALC	Corinthians-AL	Corinthians-AL	Corinthians-AL			True
+al	2003	GER	GER	GER	Corinthians-AL	Corinthians-AL	Corinthians-AL	CSA	CSA	True
+al	2004	CALC	CALC	CALC	CRB	CRB	CRB	Capela	Capela	True
+al	2005	CALC	CALC	CALC	CRB	CRB	CRB			True
+al	2006	CALC	CALC	CALC	Corinthians-AL	Corinthians-AL	Corinthians-AL	Bom Jesus-AL	Bom Jesus-AL	True
+al	2007	CALC	CALC	PAG	CRB	CRB	ASA	CSE	CSE	True
+al	2008	CALC	CALC	CALC	Corinthians-AL	Corinthians-AL	Corinthians-AL	Santa Rita	Santa Rita	True
+al	2009	GER	GER	CALC	CRB	CRB	CRB			True
+al	2010	GER	GER	GER	Coruripe	Coruripe	Coruripe	Penedense;União-AL	Penedense;União-AL	True
+al	2011	GER	GER	GER	Murici	Murici	Murici			True
+al	2012	GER	GER	GER	CSA	CSA	CSA	Coruripe;Penedense	Coruripe;Penedense	True
+al	2013	GER	GER	GER	ASA	ASA	ASA	Sport Atalaia;União-AL	Sport Atalaia;União-AL	True
+al	2014	CALC	CALC	CALC	Murici	Murici	Murici			True
+al	2015	CALC	CALC	CALC	ASA	ASA	ASA	CEO	CEO	True
+al	2016	CALC	CALC	CALC	Murici	Murici	Murici	Ipanema-AL;Penedense	Ipanema-AL;Penedense	True
+al	2017	CALC	CALC	CALC	ASA	ASA	ASA			True
+al	2018	CALC	CALC	CALC	ASA	ASA	ASA	CSE;Santa Rita	CSE;Santa Rita	True
+al	2019	CALC	CALC	CALC	Coruripe	Coruripe	Coruripe	Dimensão Saúde	Dimensão Saúde	True
+al	2020	GER	GER	GER	Murici	Murici	Murici	Jaciobá	Jaciobá	True
+al	2021	CALC	CALC	CALC	CSE	CSE	CSE	CEO;Coruripe	CEO;Coruripe	True
+al	2022	CALC	CALC	CALC	CSA	CSA	CSA	Jaciobá	Jaciobá	True
+al	2023	CALC	CALC	CALC	Murici	Murici	Murici			True
+al	2024	CALC	CALC	CALC	CSE	CSE	CSE	Cruzeiro-AL	Cruzeiro-AL	True
+al	2025	CALC	CALC	CALC	CSA	CSA	CSA	Igaci	Igaci	True
+al	2026	CALC	CALC	CALC	CSA	CSA	CSA	CSE	CSE	True
+am	1914	CALC	CALC	CALC	Manáos Sporting	Manáos Sporting	Manáos Sporting			True
+am	1915	CALC	CALC	CALC	Nacional-AM	Nacional-AM	Nacional-AM			True
+am	1958	CALC	CALC	CALC	Guanabara-AM	Guanabara-AM	Guanabara-AM			True
+am	1963	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	1964	CALC	CALC	CALC	América-AM	América-AM	América-AM			True
+am	1965	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	1966	GER	GER	GER	Nacional-AM	Nacional-AM	Nacional-AM			True
+am	1967	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	1968	GER	GER	GER	São Raimundo	São Raimundo	São Raimundo			True
+am	1969	CALC	CALC	CALC	Olímpico-AM	Olímpico-AM	Olímpico-AM			True
+am	1970	GER	GER	GER	Rodoviária	Rodoviária	Rodoviária			True
+am	1971	CALC	CALC	CALC	Nacional-AM	Nacional-AM	Nacional-AM			True
+am	1972	CALC	CALC	CALC	São Raimundo	São Raimundo	São Raimundo			True
+am	1973	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	1974	CALC	CALC	CALC	Sul América	Sul América	Sul América			True
+am	1975	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	1976	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	1977	CALC	CALC	CALC	Sul América	Sul América	Sul América			True
+am	1978	CALC	CALC	CALC	América-AM	América-AM	América-AM			True
+am	1979	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	1980	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	1981	CALC	CALC	CALC	Sul América	Sul América	Sul América			True
+am	1982	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	1983	CALC	CALC	CALC	Penarol-AM	Penarol-AM	Penarol-AM			True
+am	1984	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	1985	CALC	CALC	CALC	Penarol-AM	Penarol-AM	Penarol-AM			True
+am	1986	CALC	CALC	CALC	Penarol-AM	Penarol-AM	Penarol-AM			True
+am	1987	CALC	CALC	CALC	Princesa	Princesa	Princesa			True
+am	1988	CALC	CALC	CALC	Princesa	Princesa	Princesa			True
+am	1989	CALC	CALC	CALC	Sul América	Sul América	Sul América			True
+am	1990	CALC	CALC	CALC	Sul América	Sul América	Sul América			True
+am	1991	CALC	CALC	CALC	São Raimundo	São Raimundo	São Raimundo			True
+am	1992	CALC	CALC	CALC	Nacional-AM	Nacional-AM	Nacional-AM			True
+am	1993	CALC	CALC	CALC	Rio Negro-AM	Rio Negro-AM	Rio Negro-AM			True
+am	1994	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	1995	CALC	CALC	CALC	Libermorro	Libermorro	Libermorro			True
+am	1996	CALC	CALC	CALC	Rio Negro-AM	Rio Negro-AM	Rio Negro-AM			True
+am	1997	CALC	CALC	CALC	Sul América	Sul América	Sul América			True
+am	1998	CALC	CALC	CALC	Nacional-AM	Nacional-AM	Nacional-AM			True
+am	1999	CALC	GER	GER	Nacional-AM	Nacional-AM	Nacional-AM			True
+am	2000	CALC	CALC	CALC	Rio Negro-AM	Rio Negro-AM	Rio Negro-AM			True
+am	2001	CALC	CALC	CALC	São Raimundo	São Raimundo	São Raimundo			True
+am	2002	CALC	CALC	CALC	São Raimundo	São Raimundo	São Raimundo			True
+am	2003	CALC	GER	GER	São Raimundo	São Raimundo	São Raimundo			True
+am	2004	CALC	CALC	CALC	Nacional-AM	Nacional-AM	Nacional-AM			True
+am	2005	CALC	CALC	CALC	São Raimundo	São Raimundo	São Raimundo			True
+am	2006	CALC	GER	GER	Rio Negro-AM	Nacional-AM	Nacional-AM			True
+am	2007	GER	GER	GER	Princesa	Princesa	Princesa			True
+am	2008	GER	GER	GER	Nacional-AM	Nacional-AM	Nacional-AM	Libermorro;Rio Negro-AM	Libermorro;Rio Negro-AM	True
+am	2009	GER	GER	GER	Fast-AM	Fast-AM	Fast-AM	Holanda-AM;Rio Negro-AM	Holanda-AM;Rio Negro-AM	True
+am	2010	GER	GER	GER	Princesa	Princesa	Princesa	ASA-AM;CDC da Amazônia	ASA-AM;CDC da Amazônia	True
+am	2011	GER	GER	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	2012	CALC	CALC	CALC	Penarol-AM	Penarol-AM	Penarol-AM			True
+am	2013	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	2014	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	2015	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM	Operário-AM	Operário-AM	True
+am	2016	CALC	CALC	CALC	Nacional-AM	Nacional-AM	Nacional-AM			True
+am	2017	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	2018	CALC	CALC	CALC	Penarol-AM	Penarol-AM	Penarol-AM			True
+am	2019	CALC	CALC	CALC	Nacional-AM	Nacional-AM	Nacional-AM	Rio Negro-AM;Sul América	Rio Negro-AM;Sul América	True
+am	2020	CALC	CALC	CALC	Fast-AM	Fast-AM	Fast-AM			True
+am	2021	CALC	CALC	CALC	Princesa	Princesa	Princesa			True
+am	2022	CALC	CALC	CALC	Nacional-AM	Nacional-AM	Nacional-AM			True
+am	2023	CALC	CALC	CALC	Princesa	Princesa	Princesa			True
+am	2024	CALC	CALC	CALC	Parintins FC	Parintins FC	Parintins FC			True
+am	2025	CALC	CALC	CALC	Manaus FC	Manaus FC	Manaus FC			True
+am	2026	CALC	CALC	CALC	Manaus FC	Manaus FC	Manaus FC	São Raimundo	São Raimundo	True
+ap	1944	CALC	PAG	PAG	Construção	Construção	Construção			True
+ap	1962	CALC	CALC	CALC	CEA Clube	CEA Clube	CEA Clube			True
+ap	1964	CALC	CALC	CALC	Santana	Santana	Santana			True
+ap	1965	CALC	CALC	CALC	Macapá	Macapá	Macapá			True
+ap	1973	CALC	CALC	CALC	Guarany-AP	Guarany-AP	Guarany-AP			True
+ap	1974	CALC	CALC	CALC	Ypiranga-AP	Ypiranga-AP	Ypiranga-AP			True
+ap	1975	CALC	CALC	CALC	Santana	Santana	Santana			True
+ap	1976	CALC	CALC	CALC	Amapá	Macapá	Amapá			True
+ap	1985	CALC	CALC	CALC	None	None	None			True
+ap	1991	CALC	CALC	CALC	Ypiranga-AP	Ypiranga-AP	Ypiranga-AP			True
+ap	1992	CALC	CALC	CALC	Independente-AP	Independente-AP	Independente-AP			True
+ap	1993	CALC	CALC	CALC	Ypiranga-AP	Ypiranga-AP	Ypiranga-AP			True
+ap	1994	CALC	CALC	CALC	São José-AP	São José-AP	São José-AP			True
+ap	1995	CALC	CALC	CALC	Macapá	Macapá	Macapá			True
+ap	1997	CALC	CALC	CALC	Cristal	Cristal	Cristal			True
+ap	1998	CALC	CALC	CALC	Ypiranga-AP	Ypiranga-AP	Ypiranga-AP			True
+ap	1999	CALC	CALC	CALC	Santos-AP	Santos-AP	Santos-AP			True
+ap	2000	CALC	CALC	CALC	Ruy Barbosa	Ruy Barbosa	Ruy Barbosa			True
+ap	2001	CALC	CALC	CALC	Ypiranga-AP	Ypiranga-AP	Ypiranga-AP			True
+ap	2002	CALC	CALC	CALC	Mazagão	Mazagão	Mazagão			True
+ap	2003	CALC	CALC	CALC	São Paulo-AP	São Paulo-AP	São Paulo-AP			True
+ap	2004	GER	GER	GER	Amapá	Amapá	Amapá	Cristal;Santos-AP	Cristal;Santos-AP	True
+ap	2005	CALC	CALC	CALC	Ypiranga-AP	Ypiranga-AP	Ypiranga-AP	Cristal;Macapá	Cristal;Macapá	True
+ap	2006	CALC	CALC	CALC	Trem	Trem	Trem	Santos-AP;Ypiranga-AP	Santos-AP;Ypiranga-AP	True
+ap	2007	GER	GER	GER	São José-AP	São José-AP	São José-AP			True
+ap	2008	GER	GER	GER	Trem	Trem	Trem			True
+ap	2009	CALC	PAG	CALC	Mazagão	Mazagão	Mazagão			True
+ap	2010	CALC	CALC	CALC	São Paulo-AP	São Paulo-AP	São Paulo-AP			True
+ap	2011	CALC	CALC	CALC	Oratório	Oratório	Oratório			True
+ap	2012	CALC	CALC	CALC	Santos-AP	Santos-AP	Santos-AP			True
+ap	2013	CALC	PAG	CALC	Trem	Trem	Trem			True
+ap	2014	CALC	CALC	CALC	Macapá	Macapá	Macapá			True
+ap	2015	CALC	CALC	CALC	Ypiranga-AP	Ypiranga-AP	Ypiranga-AP			True
+ap	2016	CALC	CALC	CALC	São Paulo-AP	São Paulo-AP	São Paulo-AP			True
+ap	2017	CALC	CALC	CALC	Independente-AP	Independente-AP	Independente-AP			True
+ap	2018	CALC	CALC	CALC	Trem	Trem	Trem			True
+ap	2019	CALC	CALC	CALC	Trem	Trem	Trem			True
+ap	2020	CALC	CALC	CALC	Santos-AP	Santos-AP	Santos-AP			True
+ap	2021	CALC	CALC	CALC	São Paulo-AP	São Paulo-AP	São Paulo-AP			True
+ap	2022	GER	GER	GER	Santos-AP	Santos-AP	Santos-AP			True
+ap	2023	CALC	CALC	CALC	Ypiranga-AP	Ypiranga-AP	Ypiranga-AP			True
+ap	2024	CALC	CALC	CALC	Independente-AP	Independente-AP	Independente-AP	Macapá;São Paulo-AP	Macapá;São Paulo-AP	True
+ap	2025	CALC	CALC	CALC	Independente-AP	Independente-AP	Independente-AP			True
+ap	2026	CALC	CALC	CALC	Oratório	Oratório	Oratório	Cristal;Macapá	Cristal;Macapá	True
+ba	1905	GER	GER	GER	Vitória	Vitória	Vitória			True
+ba	1906	CALC	CALC	CALC	Santos Dumont	Santos Dumont	Santos Dumont			True
+ba	1907	GER	GER	GER	Santos Dumont	Santos Dumont	Santos Dumont			True
+ba	1908	CALC	CALC	CALC	São Salvador-BA	São Salvador-BA	São Salvador-BA			True
+ba	1909	GER	GER	GER	São Salvador-BA	São Salvador-BA	São Salvador-BA			True
+ba	1910	GER	GER	GER	Rio Vermelho	Rio Vermelho	Rio Vermelho			True
+ba	1911	CALC	CALC	CALC	Rio Vermelho	Rio Vermelho	Rio Vermelho			True
+ba	1912	CALC	CALC	CALC	Sport Club Bahia	Sport Club Bahia	Sport Club Bahia			True
+ba	1913	GER	GER	GER	Sul América-BA	Sul América-BA	Sul América-BA			True
+ba	1914	CALC	CALC	CALC	Sul América-BA	Sul América-BA	Sul América-BA			True
+ba	1915	GER	GER	GER	Internacional de Cricket	Internacional de Cricket	Internacional de Cricket			True
+ba	1916	GER	GER	GER	Internacional de Cricket	Internacional de Cricket	Internacional de Cricket			True
+ba	1917	GER	GER	GER	Botafogo-BA	Botafogo-BA	Botafogo-BA			True
+ba	1918	GER	GER	GER	Fluminense de Salvador	Fluminense de Salvador	Fluminense de Salvador			True
+ba	1919	CALC	CALC	CALC	Ypiranga-BA	Ypiranga-BA	Ypiranga-BA			True
+ba	1920	CALC	CALC	CALC	AA da Bahia	AA da Bahia	AA da Bahia	Itapagipe	Itapagipe	True
+ba	1921	CALC	CALC	CALC	Bahiano de Tênis	Bahiano de Tênis	Bahiano de Tênis			True
+ba	1922	CALC	CALC	CALC	AA da Bahia	AA da Bahia	AA da Bahia			True
+ba	1923	CALC	CALC	CALC	AA da Bahia	AA da Bahia	AA da Bahia			True
+ba	1924	CALC	CALC	CALC	Ypiranga-BA	Ypiranga-BA	Ypiranga-BA			True
+ba	1925	CALC	CALC	CALC	Botafogo-BA	Botafogo-BA	Botafogo-BA			True
+ba	1926	CALC	CALC	CALC	Bahiano de Tênis	Bahiano de Tênis	Bahiano de Tênis			True
+ba	1927	CALC	CALC	CALC	Botafogo-BA	Botafogo-BA	Botafogo-BA			True
+ba	1928	CALC	CALC	CALC	Fluminense de Salvador	Fluminense de Salvador	Fluminense de Salvador			True
+ba	1929	CALC	CALC	CALC	AA da Bahia	AA da Bahia	AA da Bahia			True
+ba	1930	CALC	CALC	CALC	Ypiranga-BA	Ypiranga-BA	Ypiranga-BA			True
+ba	1931	CALC	CALC	CALC	Botafogo-BA	Botafogo-BA	Botafogo-BA			True
+ba	1932	CALC	CALC	CALC	Bahia	Bahia	Bahia			True
+ba	1933	CALC	CALC	CALC	Botafogo-BA	Botafogo-BA	Botafogo-BA			True
+ba	1934	CALC	CALC	CALC	Vitória	Vitória	Vitória			True
+ba	1935	CALC	CALC	CALC	Vitória	Vitória	Vitória			True
+ba	1936	GER	GER	GER	Botafogo-BA	Botafogo-BA	Botafogo-BA			True
+ba	1937	GER	GER	GER	Botafogo-BA	Botafogo-BA	Botafogo-BA			True
+ba	1939	GER	GER	GER	Bahia	Bahia	Bahia			True
+ba	1940	GER	GER	GER	Ypiranga-BA	Ypiranga-BA	Ypiranga-BA			True
+ba	1941	GER	GER	GER	Vitória	Vitória	Vitória			True
+ba	1942	CALC	CALC	CALC	Botafogo-BA	Botafogo-BA	Botafogo-BA			True
+ba	1943	CALC	GER	GER	Vitória	Vitória	Vitória			True
+ba	1944	GER	GER	GER	Ypiranga-BA	Ypiranga-BA	Ypiranga-BA			True
+ba	1945	CALC	GER	GER	Vitória	Vitória	Vitória			True
+ba	1946	GER	GER	GER	Vitória	Vitória	Vitória			True
+ba	1947	GER	GER	GER	Guarany-BA	Guarany-BA	Guarany-BA			True
+ba	1948	CALC	GER	GER	Ypiranga-BA	Vitória	Vitória			True
+ba	1949	CALC	CALC	CALC	Vitória	Vitória	Vitória			True
+ba	1950	CALC	CALC	CALC	Galícia	Galícia	Galícia			True
+ba	1951	CALC	GER	CALC	Bahia	Bahia	Bahia			True
+ba	1952	GER	GER	GER	Vitória	Vitória	Vitória			True
+ba	1953	CALC	GER	GER	Bahia	Bahia	Bahia			True
+ba	1954	CALC	CALC	CALC	Vitória	Vitória	Vitória			True
+ba	1955	GER	GER	GER	Galícia	Galícia	Galícia			True
+ba	1956	CALC	CALC	CALC	Ypiranga-BA	Ypiranga-BA	Ypiranga-BA			True
+ba	1957	GER	GER	GER	Fluminense-BA	Fluminense-BA	Fluminense-BA			True
+ba	1958	GER	GER	GER	Ypiranga-BA	Ypiranga-BA	Ypiranga-BA			True
+ba	1959	CALC	CALC	CALC	Fluminense-BA	Fluminense-BA	Fluminense-BA			True
+ba	1960	CALC	CALC	CALC	Leônico-BA	Leônico-BA	Leônico-BA			True
+ba	1961	CALC	CALC	CALC	Fluminense-BA	Fluminense-BA	Fluminense-BA			True
+ba	1962	CALC	CALC	CALC	Fluminense-BA	Fluminense-BA	Fluminense-BA			True
+ba	1963	CALC	CALC	CALC	Ypiranga-BA	Ypiranga-BA	Ypiranga-BA			True
+ba	1964	CALC	CALC	CALC	Leônico-BA	Leônico-BA	Leônico-BA			True
+ba	1965	CALC	CALC	CALC	Fluminense-BA	Fluminense-BA	Fluminense-BA			True
+ba	1966	CALC	CALC	CALC	Ypiranga-BA	Ypiranga-BA	Ypiranga-BA	Guarany-BA;SMTC	Guarany-BA;SMTC	True
+ba	1967	CALC	CALC	CALC	Fluminense-BA	Fluminense-BA	Fluminense-BA			True
+ba	1968	CALC	CALC	CALC	Vitória	Vitória	Vitória			True
+ba	1969	CALC	CALC	CALC	Galícia	Galícia	Galícia			True
+ba	1970	CALC	CALC	CALC	Jequié	Jequié	Jequié			True
+ba	1972	CALC	CALC	CALC	Atlético-BA	Atlético-BA	Atlético-BA			True
+ba	1973	CALC	CALC	CALC	Vitória	Vitória	Vitória			True
+ba	1975	GER	GER	GER	Atlético-BA	Atlético-BA	Atlético-BA			True
+ba	1976	CALC	CALC	CALC	Atlético-BA	Atlético-BA	Atlético-BA			True
+ba	1977	CALC	CALC	CALC	Vitória	Vitória	Vitória			True
+ba	1978	CALC	CALC	CALC	Fluminense-BA	Fluminense-BA	Fluminense-BA			True
+ba	1979	CALC	CALC	CALC	Leônico-BA	Leônico-BA	Leônico-BA			True
+ba	1980	CALC	CALC	CALC	Bahia	Bahia	Bahia			True
+ba	1981	CALC	CALC	CALC	Leônico-BA	Leônico-BA	Leônico-BA			True
+ba	1983	CALC	GER	GER	Fluminense-BA	Fluminense-BA	Fluminense-BA			True
+ba	1984	GER	GER	GER	Catuense	Catuense	Catuense			True
+ba	1985	CALC	CALC	CALC	Catuense	Catuense	Catuense			True
+ba	1986	GER	GER	GER	Vitória	Vitória	Vitória			True
+ba	1987	CALC	CALC	CALC	Vitória	Vitória	Vitória			True
+ba	1988	CALC	CALC	CALC	Fluminense-BA	Fluminense-BA	Fluminense-BA			True
+ba	1989	CALC	CALC	CALC	Catuense	Catuense	Catuense			True
+ba	1990	CALC	CALC	CALC	Bahia	Bahia	Bahia			True
+ba	1991	CALC	CALC	CALC	Vitória	Vitória	Vitória			True
+ba	1992	CALC	CALC	CALC	None	None	None			True
+ba	1993	GER	GER	GER	Fluminense-BA	Fluminense-BA	Fluminense-BA			True
+ba	1994	CALC	CALC	CALC	Camaçari	Camaçari	Camaçari			True
+ba	1995	GER	GER	GER	Bahia	Bahia	Bahia			True
+ba	1996	CALC	CALC	CALC	Poções	Poções	Poções			True
+ba	1997	CALC	CALC	CALC	Juazeiro	Juazeiro	Juazeiro			True
+ba	1998	CALC	CALC	CALC	Camaçari	Camaçari	Camaçari	Catuense;Eunápolis;Fluminense-BA	Catuense;Eunápolis;Fluminense-BA	True
+ba	1999	CALC	CALC	CALC	Juazeiro	Juazeiro	Juazeiro	Ypiranga-BA	Ypiranga-BA	True
+ba	2000	CALC	CALC	CALC	Camaçari	Juazeiro	Juazeiro	Conquista-BA	Conquista-BA	True
+ba	2001	CALC	CALC	CALC	Colo Colo-BA	Vitória	Vitória			True
+ba	2002	CALC	CALC	CALC	Palmeiras Nordeste	Palmeiras Nordeste	Palmeiras Nordeste	Barreiras	Barreiras	True
+ba	2003	CALC	CALC	CALC	Camaçari	Camaçari	Camaçari			True
+ba	2004	CALC	CALC	CALC	Poções	Poções	Poções			True
+ba	2005	CALC	CALC	CALC	Ipitanga	Ipitanga	Ipitanga			True
+ba	2006	CALC	PAG	CALC	Bahia	Fluminense-BA	Bahia	Camaçariense	Camaçariense	True
+ba	2007	CALC	CALC	CALC	Atlético-BA	Atlético-BA	Atlético-BA	Catuense	Catuense	True
+ba	2008	CALC	CALC	CALC	Vitória da Conquista	Vitória da Conquista	Vitória da Conquista	Juazeiro	Juazeiro	True
+ba	2009	CALC	GER	CALC	Fluminense-BA	Fluminense-BA	Fluminense-BA	Poções	Poções	True
+ba	2010	CALC	CALC	CALC	Bahia de Feira	Bahia de Feira	Bahia de Feira	Itabuna-BA;Madre de Deus	Itabuna-BA;Madre de Deus	True
+ba	2011	CALC	PAG	CALC	Bahia	Bahia	Bahia			True
+ba	2012	CALC	CALC	CALC	Feirense	Feirense	Feirense	Camaçari;Itabuna-BA	Camaçari;Itabuna-BA	True
+ba	2013	CALC	CALC	CALC	Juazeirense	Juazeirense	Juazeirense			True
+ba	2014	CALC	CALC	CALC	Vitória da Conquista	Vitória da Conquista	Vitória da Conquista			True
+ba	2015	CALC	CALC	CALC	Juazeirense	Juazeirense	Juazeirense			True
+ba	2016	CALC	CALC	CALC	Juazeirense	Juazeirense	Juazeirense			True
+ba	2017	CALC	CALC	CALC	Fluminense-BA	Fluminense-BA	Fluminense-BA			True
+ba	2018	CALC	CALC	CALC	Juazeirense	Juazeirense	Juazeirense	Atlântico-BA	Atlântico-BA	True
+ba	2019	CALC	CALC	CALC	Atlético-BA	Atlético-BA	Atlético-BA	Jequié	Jequié	True
+ba	2020	CALC	CALC	CALC	Juazeirense	Juazeirense	Juazeirense	Jacobina	Jacobina	True
+ba	2021	GER	GER	GER	Juazeirense	Juazeirense	Juazeirense	Fluminense-BA	Fluminense-BA	True
+ba	2022	CALC	CALC	CALC	Bahia de Feira	Bahia de Feira	Bahia de Feira	UNIRB	UNIRB;Vitória da Conquista	True
+ba	2023	GER	GER	GER	Itabuna-BA	Itabuna-BA	Itabuna-BA	Doce Mel;Jacobinense	Doce Mel;Jacobinense	True
+ba	2024	CALC	CALC	CALC	Barcelona de Ilhéus	Barcelona de Ilhéus	Barcelona de Ilhéus	Bahia de Feira;Itabuna-BA	Bahia de Feira;Itabuna-BA	True
+ba	2025	CALC	CALC	CALC	Jacuipense	Jacuipense	Jacuipense	Colo Colo-BA;Jacobina	Colo Colo-BA;Jacobina	True
+ba	2026	CALC	CALC	CALC	Jacuipense	Jacuipense	Jacuipense			True
+ce	1915	CALC	CALC	CALC	None	None	None			True
+ce	1920	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1921	CALC	CALC	CALC	Botafogo-CE	Botafogo-CE	Botafogo-CE			True
+ce	1922	GER	GER	GER	Guarany de Fortaleza	Guarany de Fortaleza	Guarany de Fortaleza			True
+ce	1923	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1928	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1933	CALC	CALC	CALC	Maguari	Maguari	Maguari			True
+ce	1939	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1940	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1941	GER	GER	GER	Maguari	Maguari	Maguari			True
+ce	1942	CALC	CALC	CALC	Maguari	Maguari	Maguari			True
+ce	1943	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1944	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1945	CALC	CALC	CALC	Flamengo-CE	Flamengo-CE	Flamengo-CE			True
+ce	1946	GER	GER	GER	Ceará	Ceará	Ceará			True
+ce	1947	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1948	CALC	CALC	CALC	Fortaleza	Ferroviário-CE	Ferroviário-CE			True
+ce	1949	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1950	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1951	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	1952	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	1953	CALC	CALC	CALC	América-CE	América-CE	América-CE			True
+ce	1954	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1955	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1956	CALC	CALC	CALC	América-CE	América-CE	América-CE			True
+ce	1957	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	1958	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1959	CALC	CALC	CALC	Usina Ceará	Usina Ceará	Usina Ceará			True
+ce	1960	CALC	CALC	CALC	Calouros do Ar	Calouros do Ar	Calouros do Ar			True
+ce	1961	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	1962	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	1963	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	1964	CALC	CALC	CALC	América-CE	América-CE	América-CE			True
+ce	1965	CALC	CALC	CALC	América-CE	América-CE	América-CE			True
+ce	1966	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	1967	CALC	CALC	CALC	América-CE	América-CE	América-CE			True
+ce	1968	CALC	CALC	CALC	Calouros do Ar	Calouros do Ar	Calouros do Ar			True
+ce	1969	GER	GER	GER	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1970	CALC	CALC	CALC	Guarany	Guarany	Guarany			True
+ce	1971	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1972	CALC	CALC	CALC	Maguari	Maguari	Maguari			True
+ce	1973	GER	GER	GER	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1974	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1975	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1976	CALC	CALC	CALC	Guarany	Guarany	Guarany			True
+ce	1977	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1978	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1979	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	1980	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	1981	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	1982	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1983	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1984	CALC	CALC	CALC	Guarany	Guarany	Guarany			True
+ce	1985	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1986	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1987	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1988	CALC	CALC	CALC	Tiradentes-CE	Tiradentes-CE	Tiradentes-CE			True
+ce	1989	GER	GER	GER	Fortaleza	Fortaleza	Fortaleza			True
+ce	1990	CALC	CALC	CALC	Tiradentes-CE	Tiradentes-CE	Tiradentes-CE			True
+ce	1991	CALC	CALC	CALC	Tiradentes-CE	Tiradentes-CE	Tiradentes-CE			True
+ce	1992	CALC	CALC	CALC	Guarani de Juazeiro	Guarani de Juazeiro	Guarani de Juazeiro			True
+ce	1993	CALC	CALC	CALC	Icasa	Icasa	Icasa			True
+ce	1994	CALC	GER	GER	Fortaleza	Guarany	Guarany			True
+ce	1995	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+ce	1996	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	1997	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+ce	1998	CALC	CALC	CALC	Icasa	Icasa	Icasa	Calouros do Ar;Guarany	Calouros do Ar;Guarany	True
+ce	1999	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	2000	CALC	CALC	CALC	Juazeiro-CE	Juazeiro-CE	Juazeiro-CE	Crato;Quixadá	Crato;Quixadá	True
+ce	2001	CALC	CALC	CALC	Atlético Cearense	Atlético Cearense	Atlético Cearense	Itapipoca;Juazeiro-CE	Itapipoca;Juazeiro-CE	True
+ce	2002	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE	Atlético Cearense;Tiradentes-CE	Atlético Cearense;Tiradentes-CE	True
+ce	2003	GER	GER	GER	Maranguape	Maranguape	Maranguape	Guarany;Itapajé	Guarany;Itapajé	True
+ce	2004	CALC	CALC	CALC	Limoeiro	Limoeiro	Limoeiro	Boa Viagem;Maranguape	Boa Viagem;Maranguape	True
+ce	2005	GER	GER	GER	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE	Guarani de Juazeiro;Tiradentes-CE	Guarani de Juazeiro;Tiradentes-CE	True
+ce	2006	CALC	CALC	CALC	Icasa	Icasa	Icasa	Guarany;Limoeiro	Guarany;Limoeiro	True
+ce	2007	GER	GER	GER	Ceará	Ceará	Ceará	Itapajé;Maranguape	Itapajé;Maranguape	True
+ce	2008	GER	GER	GER	Horizonte	Horizonte	Horizonte	Atlético Cearense;Guarani de Juazeiro	Atlético Cearense;Guarani de Juazeiro	True
+ce	2009	GER	GER	GER	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE	Icasa	Icasa	True
+ce	2010	GER	GER	GER	Guarany	Guarany	Guarany	Boa Viagem;Maranguape	Boa Viagem;Maranguape	True
+ce	2011	GER	GER	GER	Fortaleza	Fortaleza	Fortaleza	Limoeiro;Quixadá	Limoeiro;Quixadá	True
+ce	2012	CALC	CALC	CALC	Horizonte	Horizonte	Horizonte	Crateús;Itapipoca	Crateús;Itapipoca	True
+ce	2013	CALC	CALC	CALC	Icasa	Icasa	Icasa			True
+ce	2014	CALC	CALC	CALC	Icasa	Guarany	Guarany	Crato;Ferroviário-CE;Tiradentes-CE	Crato;Ferroviário-CE;Tiradentes-CE	True
+ce	2015	CALC	CALC	CALC	Icasa	Icasa	Icasa			True
+ce	2016	CALC	CALC	CALC	Guarani de Juazeiro	Guarani de Juazeiro	Guarani de Juazeiro	Icasa;Quixadá	Icasa;Quixadá	True
+ce	2017	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+ce	2018	CALC	CALC	CALC	Floresta-CE	Floresta-CE	Floresta-CE	Maranguape;Tiradentes-CE	Maranguape;Tiradentes-CE	True
+ce	2019	CALC	CALC	CALC	Guarany	Guarany	Guarany	Guarani de Juazeiro;Iguatu	Guarani de Juazeiro;Iguatu	True
+ce	2020	CALC	CALC	CALC	Guarany	Guarany	Guarany	Floresta-CE;Horizonte	Floresta-CE;Horizonte	True
+ce	2021	GER	GER	GER	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE	Barbalha;Guarany	Barbalha;Guarany	True
+ce	2022	CALC	CALC	CALC	Iguatu	Ferroviário-CE	Ferroviário-CE	Crato	Crato	True
+ce	2023	CALC	CALC	CALC	Iguatu	Iguatu	Iguatu			True
+ce	2024	CALC	CALC	CALC	Ferroviário-CE	Maracanã	Ferroviário-CE	Atlético Cearense;Caucaia	Atlético Cearense;Caucaia	True
+ce	2025	CALC	CALC	CALC	Maracanã	Maracanã	Maracanã			True
+ce	2026	CALC	CALC	CALC	Ferroviário-CE	Ferroviário-CE	Ferroviário-CE			True
+df	1959	CALC	CALC	CALC	Brasil Central	Brasil Central	Brasil Central			True
+df	1960	CALC	CALC	CALC	Guará	Guará	Guará			True
+df	1961	GER	GER	GER	Guará	Guará	Guará			True
+df	1962	GER	GER	GER	Rabello-DF	Rabello-DF	Rabello-DF			True
+df	1963	GER	GER	GER	Nacional-DF	Nacional-DF	Nacional-DF			True
+df	1966	GER	GER	GER	Colombo	Colombo	Colombo			True
+df	1967	GER	GER	GER	Defelê-DF	Defelê-DF	Defelê-DF			True
+df	1970	GER	GER	GER	Serviço Gráfico	Serviço Gráfico	Serviço Gráfico			True
+df	1971	GER	GER	GER	CEUB	CEUB	CEUB			True
+df	1972	CALC	CALC	CALC	Colombo	Colombo	Colombo			True
+df	1973	GER	GER	GER	Atlético (Brazlândia)	Atlético (Brazlândia)	Atlético (Brazlândia)			True
+df	1974	RSSSF (classificação	RSSSF (classificação	RSSSF (classificação	CEUB	CEUB	CEUB			True
+df	1975	GER	GER	GER	Relações Exteriores	Relações Exteriores	Relações Exteriores			True
+df	1976	CALC	PAG	PAG	Humaitá (Guará)	Humaitá (Guará)	Humaitá (Guará)			True
+df	1977	GER	GER	GER	Taguatinga	Taguatinga	Taguatinga			True
+df	1978	CALC	CALC	CALC	Guará	Guará	Guará			True
+df	1979	CALC	CALC	CALC	Guará	Guará	Guará			True
+df	1980	GER	GER	GER	Guará	Guará	Guará			True
+df	1981	GER	GER	GER	Brasília	Brasília	Brasília			True
+df	1982	GER	GER	CALC	Tiradentes-DF	Tiradentes-DF	Tiradentes-DF			True
+df	1984	CALC	CALC	CALC	Taguatinga	Taguatinga	Taguatinga			True
+df	1986	CALC	CALC	CALC	Brasília	Brasília	Brasília			True
+df	1987	CALC	GER	CALC	Guará	Guará	Guará			True
+df	1988	CALC	CALC	CALC	Taguatinga	Taguatinga	Taguatinga			True
+df	1989	CALC	CALC	CALC	Ceilândia	Ceilândia	Ceilândia			True
+df	1994	GER	GER	GER	Brasília	Brasília	Brasília			True
+df	1995	CALC	GER	CALC	Guará	Guará	Guará			True
+df	1996	CALC	CALC	CALC	Botafogo Sobradinho	Botafogo Sobradinho	Botafogo Sobradinho			True
+df	1997	CALC	CALC	CALC	Botafogo Sobradinho	Botafogo Sobradinho	Botafogo Sobradinho	Bandeirante-DF;Braz FC	Bandeirante-DF;Braz FC	True
+df	1998	CALC	CALC	CALC	Ceilandense	Ceilandense	Ceilandense	Itapuã;Planaltina	Itapuã;Planaltina	True
+df	1999	CALC	CALC	CALC	Luziânia	Luziânia	Luziânia	Ceilandense;Taguatinga	Ceilandense;Taguatinga	True
+df	2000	CALC	CALC	CALC	Brasília	Brasília	Brasília	Formosa;Luziânia	Formosa;Luziânia	True
+df	2001	CALC	CALC	CALC	Braz FC	Braz FC	Braz FC	Brasília;Real Brasília	Brasília;Real Brasília	True
+df	2002	CALC	CALC	CALC	Brasiliense	Brasiliense	Brasiliense			True
+df	2003	CALC	CALC	CALC	Candango EC	Candango EC	Candango EC	ARUC;Sobradinho	ARUC;Sobradinho	True
+df	2004	CALC	CALC	CALC	Gama	Gama	Gama	Braz FC;Paranoá	Braz FC;Paranoá	True
+df	2005	CALC	CALC	CALC	Paranoá	Paranoá	Paranoá	Bandeirante-DF;Santa Maria-DF;Sobradinho	Bandeirante-DF;Santa Maria-DF;Sobradinho	True
+df	2006	CALC	CALC	CALC	Luziânia	Luziânia	Luziânia	Candango EC;Capital CF;Guará	Candango EC;Capital CF;Guará	True
+df	2007	GER	GER	GER	Ceilândia	Ceilândia	Ceilândia	Luziânia;Paranoá	Luziânia;Paranoá	True
+df	2008	GER	GER	GER	Ceilândia	Ceilândia	Ceilândia	Botafogo-DF;Unaí EC	Botafogo-DF;Unaí EC	True
+df	2009	GER	GER	GER	Real Brasília	Real Brasília	Real Brasília	Braz FC;Legião	Braz FC;Legião	True
+df	2010	GER	GER	GER	Botafogo-DF	Botafogo-DF	Botafogo-DF	Luziânia;Real Brasília	Luziânia;Real Brasília	True
+df	2011	GER	GER	GER	Formosa	Formosa	Formosa	Brasília;Candango EC	Brasília;Candango EC	True
+df	2012	GER	GER	GER	Brasiliense	Brasiliense	Brasiliense	Formosa;Real Brasília	Formosa;Real Brasília	True
+df	2013	CALC	CALC	CALC	Ceilândia	Ceilândia	Ceilândia			True
+df	2014	CALC	CALC	CALC	Brasiliense	Brasiliense	Brasiliense			True
+df	2015	CALC	CALC	CALC	Brasiliense	Brasiliense	Brasiliense			True
+df	2016	CALC	CALC	CALC	Brasiliense	Brasiliense	Brasiliense	Cruzeiro-DF;SESP Brasília	Cruzeiro-DF;SESP Brasília	True
+df	2017	CALC	CALC	CALC	Unaí EC	Unaí EC	Unaí EC			True
+df	2018	CALC	CALC	CALC	Ceilândia	Ceilândia	Ceilândia			True
+df	2019	CALC	CALC	CALC	Unaí EC	Unaí EC	Unaí EC			True
+df	2020	CALC	CALC	CALC	Real Brasília	Real Brasília	Real Brasília			True
+df	2021	GER	GER	GER	Gama	Gama	Gama	Formosa;Real Brasília;Samambaia;Sobradinho	Formosa;Real Brasília;Samambaia;Sobradinho	True
+df	2022	CALC	CALC	CALC	Capital CF	Capital CF	Capital CF	Luziânia;Unaí EC	Luziânia;Unaí EC	True
+df	2023	GER	GER	GER	Paranoá	Paranoá	Paranoá	Brasília;Taguatinga	Brasília;Taguatinga	True
+df	2024	GER	GER	GER	Gama	Gama	Gama	Planaltina;Santa Maria-DF	Planaltina;Santa Maria-DF	True
+df	2025	CALC	CALC	CALC	Brasiliense	Brasiliense	Brasiliense			True
+df	2026	CALC	CALC	CALC	Samambaia	Samambaia	Samambaia	ARUC;Brasília	ARUC;Brasília	True
+es	1917	CALC	CALC	CALC	Barroso-ES	Barroso-ES	Barroso-ES			True
+es	1919	CALC	CALC	CALC	Moscoso	Moscoso	Moscoso			True
+es	1921	CALC	CALC	CALC	Moscoso	Moscoso	Moscoso			True
+es	1926	CALC	CALC	CALC	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	1927	CALC	CALC	CALC	Vitória-ES	Vitória-ES	Vitória-ES			True
+es	1929	CALC	CALC	CALC	Floriano	Floriano	Floriano			True
+es	1932	CALC	CALC	CALC	Santo Antônio-ES	Santo Antônio-ES	Santo Antônio-ES			True
+es	1936	CALC	CALC	CALC	Americano-ES	Americano-ES	Americano-ES			True
+es	1940	CALC	CALC	CALC	Centenário-ES	Centenário-ES	Centenário-ES			True
+es	1942	CALC	CALC	CALC	Leopoldina Railway	Leopoldina Railway	Leopoldina Railway			True
+es	1944	CALC	CALC	CALC	Santo Antônio-ES	Santo Antônio-ES	Santo Antônio-ES			True
+es	1945	CALC	CALC	CALC	Vitória-ES	Vitória-ES	Vitória-ES			True
+es	1947	GER	GER	GER	Vale do Rio Doce	Vale do Rio Doce	Vale do Rio Doce			True
+es	1948	CALC	CALC	CALC	None	None	None			True
+es	1950	CALC	CALC	CALC	None	None	None			True
+es	1951	CALC	CALC	CALC	AC Colatinense	AC Colatinense	AC Colatinense			True
+es	1953	CALC	CALC	CALC	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	1954	CALC	CALC	CALC	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	1955	CALC	CALC	CALC	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	1956	CALC	CALC	CALC	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	1957	CALC	CALC	CALC	Santo Antônio-ES	Santo Antônio-ES	Santo Antônio-ES			True
+es	1958	CALC	CALC	CALC	Vitória-ES	Vitória-ES	Vitória-ES			True
+es	1959	CALC	CALC	CALC	Vitória-ES	Vitória-ES	Vitória-ES			True
+es	1960	CALC	CALC	CALC	None	None	None			True
+es	1964	CALC	CALC	CALC	Vitória-ES	Vitória-ES	Vitória-ES			True
+es	1969	CALC	CALC	CALC	Ferroviária de João Neiva	Ferroviária de João Neiva	Ferroviária de João Neiva			True
+es	1970	CALC	CALC	CALC	Caxias-ES	Caxias-ES	Caxias-ES			True
+es	1971	CALC	CALC	CALC	Cachoeiro	Cachoeiro	Cachoeiro			True
+es	1972	GER	GER	GER	Vitória-ES	Vitória-ES	Vitória-ES			True
+es	1973	CALC	CALC	CALC	Vitória-ES	Vitória-ES	Vitória-ES			True
+es	1974	GER	GER	GER	Vitória-ES	Vitória-ES	Vitória-ES			True
+es	1975	CALC	CALC	CALC	Vitória-ES	Vitória-ES	Vitória-ES			True
+es	1976	CALC	CALC	CALC	Desportiva-ES	Desportiva-ES	Desportiva-ES			True
+es	1977	CALC	CALC	CALC	Estrela do Norte	Estrela do Norte	Estrela do Norte			True
+es	1978	CALC	CALC	CALC	Colatina	Colatina	Colatina			True
+es	1979	CALC	CALC	CALC	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	1980	GER	GER	GER	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	1981	CALC	CALC	CALC	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	1982	CALC	CALC	CALC	Colatina	Colatina	Colatina			True
+es	1983	CALC	CALC	CALC	Colatina	Colatina	Colatina			True
+es	1984	CALC	CALC	CALC	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	1985	CALC	CALC	CALC	Estrela do Norte	Estrela do Norte	Estrela do Norte			True
+es	1986	GER	GER	GER	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	1987	CALC	CALC	CALC	Desportiva-ES	Desportiva-ES	Desportiva-ES			True
+es	1988	CALC	CALC	CALC	Desportiva-ES	Desportiva-ES	Desportiva-ES	São Mateus	São Mateus	True
+es	1989	CALC	CALC	CALC	Estrela do Norte	Estrela do Norte	Estrela do Norte			True
+es	1990	CALC	CALC	CALC	Desportiva-ES	Desportiva-ES	Desportiva-ES			True
+es	1991	CALC	CALC	CALC	Linhares EC	Linhares EC	Linhares EC			True
+es	1992	CALC	CALC	CALC	Linhares EC	Linhares EC	Linhares EC			True
+es	1993	CALC	CALC	CALC	Comercial de Alegre	Comercial de Alegre	Comercial de Alegre			True
+es	1994	GER	GER	GER	Estrela do Norte	Estrela do Norte	Estrela do Norte			True
+es	1995	CALC	CALC	CALC	Desportiva-ES	Desportiva-ES	Desportiva-ES	AA Nova Venécia;Aracruz;Castelo;Estrela do Norte;Guarapari;Santa Tereza	AA Nova Venécia;Aracruz;Castelo;Estrela do Norte;Guarapari;Santa Tereza	True
+es	1996	CALC	CALC	CALC	Alfredo Chaves	Alfredo Chaves	Alfredo Chaves			True
+es	1997	CALC	CALC	CALC	Desportiva-ES	Desportiva-ES	Desportiva-ES			True
+es	1998	CALC	CALC	CALC	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	1999	CALC	CALC	CALC	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES	Rio Branco de Venda Nova;São Gabriel-ES	Rio Branco de Venda Nova;São Gabriel-ES	True
+es	2000	CALC	CALC	CALC	Estrela do Norte	Estrela do Norte	Estrela do Norte			True
+es	2001	CALC	CALC	CALC	Serra	Serra	Serra	Riachuelo-ES;Santa Maria-ES	Riachuelo-ES;Santa Maria-ES	True
+es	2002	CALC	CALC	CALC	Estrela do Norte	Estrela do Norte	Estrela do Norte	Desportiva-ES;Linhares EC	Desportiva-ES;Linhares EC	True
+es	2003	CALC	CALC	CALC	Estrela do Norte	Estrela do Norte	Estrela do Norte	Cachoeiro;Veneciano	Cachoeiro;Veneciano	True
+es	2004	CALC	GER	GER	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES	Tupy-ES	Tupy-ES	True
+es	2005	CALC	GER	CALC	São Mateus	São Mateus	São Mateus			True
+es	2006	CALC	PAG	CALC	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES	Cachoeiro;São Mateus	Cachoeiro;São Mateus	True
+es	2007	CALC	CALC	CALC	Colatinense	Colatinense	Colatinense	Estrela do Norte;Vitória-ES	Estrela do Norte;Vitória-ES	True
+es	2008	CALC	PAG	PAG	Linhares FC	Linhares FC	Linhares FC	CTE Colatina;Pinheiros-ES	CTE Colatina;Pinheiros-ES	True
+es	2009	GER	GER	GER	Jaguaré	Jaguaré	Jaguaré	Colatinense;GEL	Colatinense;GEL	True
+es	2010	GER	GER	GER	Rio Bananal	Rio Bananal	Rio Bananal	Desportiva-ES	Desportiva-ES	True
+es	2011	GER	GER	GER	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	2012	GER	GER	GER	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES	Colatina SE;Serra	Colatina SE;Serra	True
+es	2013	GER	GER	GER	Conilon	Conilon	Conilon	Espírito Santo FC;Rio Branco-ES	Espírito Santo FC;Rio Branco-ES	True
+es	2014	CALC	CALC	CALC	São Mateus	São Mateus	São Mateus	Conilon	Conilon	True
+es	2015	GER	GER	GER	Real Noroeste	Real Noroeste	Real Noroeste	São Mateus;Vitória-ES	São Mateus;Vitória-ES	True
+es	2016	GER	GER	GER	Real Noroeste	Real Noroeste	Real Noroeste	Estrela do Norte;Sport Capixaba	Estrela do Norte;Sport Capixaba	True
+es	2017	CALC	CALC	CALC	Espírito Santo FC	Espírito Santo FC	Espírito Santo FC			True
+es	2018	CALC	CALC	CALC	Rio Branco de Venda Nova	Rio Branco de Venda Nova	Rio Branco de Venda Nova	Doze;São Mateus	Doze;São Mateus	True
+es	2019	CALC	CALC	CALC	Rio Branco-ES	Rio Branco-ES	Rio Branco-ES			True
+es	2020	CALC	CALC	CALC	Vitória-ES	Vitória-ES	Vitória-ES			True
+es	2021	CALC	CALC	CALC	Vitória-ES	Vitória-ES	Vitória-ES	Pinheiros-ES;São Mateus	Pinheiros-ES;São Mateus	True
+es	2022	CALC	CALC	CALC	Nova Venécia FC	Nova Venécia FC	Nova Venécia FC	CTE Colatina;Rio Branco de Venda Nova	CTE Colatina;Rio Branco de Venda Nova	True
+es	2023	GER	GER	GER	Vitória-ES	Vitória-ES	Vitória-ES	At. Itapemirim;Vilavelhense	At. Itapemirim;Vilavelhense	True
+es	2024	CALC	CALC	CALC	Porto Vitória	Porto Vitória	Porto Vitória	Estrela do Norte;Serra	Estrela do Norte;Serra	True
+es	2025	CALC	CALC	CALC	Desportiva-ES	Desportiva-ES	Desportiva-ES	Jaguaré;Nova Venécia FC	Jaguaré;Nova Venécia FC	True
+es	2026	CALC	CALC	CALC	Vitória-ES	Vitória-ES	Vitória-ES	Capixaba;Rio Branco de Venda Nova	Capixaba;Rio Branco de Venda Nova	True
+go	1944	GER	GER	GER	Goiás	Goiás	Goiás			True
+go	1945	CALC	CALC	CALC	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO			True
+go	1947	CALC	CALC	CALC	Anápolis	Anápolis	Anápolis			True
+go	1948	GER	GER	GER	Goiás	Goiás	Goiás			True
+go	1949	GER	GER	GER	Goiás	Goiás	Goiás			True
+go	1952	GER	GER	GER	Goiás	Goiás	Goiás			True
+go	1953	CALC	CALC	CALC	Atlético-GO	Atlético-GO	Atlético-GO			True
+go	1954	GER	GER	GER	Botafogo de Goiânia	Botafogo de Goiânia	Botafogo de Goiânia			True
+go	1955	CALC	CALC	CALC	Goiás	Goiás	Goiás			True
+go	1956	CALC	CALC	CALC	Atlético-GO	Atlético-GO	Atlético-GO			True
+go	1957	GER	GER	GER	Goiás	Goiás	Goiás			True
+go	1958	CALC	CALC	CALC	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO			True
+go	1959	CALC	PAG	PAG	Campineira	Goiás	Goiás			True
+go	1961	GER	GER	GER	Goiânia	Goiânia	Goiânia			True
+go	1962	CALC	CALC	CALC	Inhumas	Inhumas	Inhumas			True
+go	1964	CALC	CALC	CALC	Inhumas	Inhumas	Inhumas	São Luís	São Luís	True
+go	1967	GER	GER	GER	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO	Ceres	Ceres	True
+go	1968	CALC	CALC	CALC	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO	Nacional-GO	Nacional-GO	True
+go	1969	CALC	CALC	CALC	Goiás	Goiás	Goiás			True
+go	1970	GER	GER	GER	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO			True
+go	1971	GER	GER	GER	Atlético-GO	Atlético-GO	Atlético-GO			True
+go	1972	GER	GER	GER	Goiânia	Goiânia	Goiânia	América-GO;Inhumas	América-GO;Inhumas	True
+go	1973	GER	GER	GER	Goiatuba EC	Goiatuba EC	Goiatuba EC	Novo Horizonte	Novo Horizonte	True
+go	1974	GER	GER	GER	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO			True
+go	1975	GER	GER	GER	Itumbiara	Itumbiara	Itumbiara			True
+go	1976	CALC	PAG	PAG	Atlético-GO	Atlético-GO	Atlético-GO			True
+go	1977	CALC	CALC	CALC	Goiânia	Goiânia	Goiânia			True
+go	1978	GER	GER	GER	Atlético-GO	Atlético-GO	Atlético-GO			True
+go	1979	GER	GER	GER	Anapolina	Anapolina	Anapolina			True
+go	1980	GER	GER	GER	Atlético-GO	Atlético-GO	Atlético-GO			True
+go	1981	GER	GER	GER	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO			True
+go	1982	GER	GER	GER	Atlético-GO	Atlético-GO	Atlético-GO	CRAC;Goiatuba EC;Monte Cristo;Rio Verde-GO	CRAC;Goiatuba EC;Monte Cristo;Rio Verde-GO	True
+go	1983	GER	GER	GER	Itumbiara	Itumbiara	Itumbiara	Rio Verde-GO	Rio Verde-GO	True
+go	1984	GER	GER	GER	Goiás	Goiás	Goiás	Goianésia;Jataiense	Goianésia;Jataiense	True
+go	1985	CALC	CALC	CALC	Goiás	Goiás	Goiás	Monte Cristo	Monte Cristo	True
+go	1986	GER	GER	GER	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO	América-GO;Goianésia	América-GO;Goianésia	True
+go	1987	CALC	CALC	CALC	Santa Helena	Santa Helena	Santa Helena	CRAC;Goiatuba EC	CRAC;Goiatuba EC	True
+go	1988	GER	GER	GER	Goiatuba EC	Goiatuba EC	Goiatuba EC	Jataiense;Rio Verde-GO	Jataiense;Rio Verde-GO	True
+go	1989	GER	GER	GER	Atlético-GO	Atlético-GO	Atlético-GO	Anápolis;Ceres	Anápolis;Ceres	True
+go	1990	GER	GER	GER	Goiânia	Goiânia	Goiânia	Itumbiara;Rio Verde-GO	Itumbiara;Rio Verde-GO	True
+go	1991	CALC	CALC	CALC	Pires do Rio	Pires do Rio	Pires do Rio			True
+go	1992	GER	GER	GER	Atlético-GO	Atlético-GO	Atlético-GO			True
+go	1993	GER	GER	GER	Mineiros	Mineiros	Mineiros	América-GO;CRAC	América-GO;CRAC	True
+go	1994	CALC	CALC	CALC	Goiatuba EC	Goiatuba EC	Goiatuba EC	Piracanjuba;Pires do Rio	Piracanjuba;Pires do Rio	True
+go	1995	CALC	CALC	CALC	Rio Verde-GO	Rio Verde-GO	Rio Verde-GO			True
+go	1996	CALC	CALC	CALC	Anápolis	Anápolis	Anápolis	Caldas;Goiatuba EC	Caldas;Goiatuba EC	True
+go	1997	CALC	CALC	CALC	Jataiense	Jataiense	Jataiense	América-GO;Aparecidense;Goiânia	América-GO;Aparecidense;Goiânia	True
+go	1998	CALC	CALC	CALC	Anápolis	Anápolis	Anápolis	Anapolina;Caldas	Anapolina;Caldas	True
+go	1999	GER	GER	GER	Anapolina	Anapolina	Anapolina	Anápolis;Bom Jesus EC;CRAC;Goiatuba EC;Itumbiara;Jataiense	Anápolis;Bom Jesus EC;CRAC;Goiatuba EC;Itumbiara;Jataiense	True
+go	2000	CALC	CALC	CALC	Anápolis	Anápolis	Anápolis	Aparecida-GO;Atlético-GO;Goiatuba EC;Itumbiara;Minaçu;Vila Nova-GO	Aparecida-GO;Atlético-GO;Goiatuba EC;Itumbiara;Minaçu;Vila Nova-GO	True
+go	2001	CALC	CALC	CALC	Anapolina	Anapolina	Anapolina	Anápolis;Caldas;Goianésia;União Inhumas	Anápolis;Caldas;Goianésia;União Inhumas	True
+go	2002	GER	GER	GER	Anapolina	Anapolina	Anapolina	CRAC;Santa Helena	CRAC;Santa Helena	True
+go	2003	GER	GER	GER	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO	Atlético-GO;Goiânia	Atlético-GO;Goiânia	True
+go	2004	CALC	CALC	CALC	Goiás	Goiás	Goiás	Real-GO;Rioverdense	Real-GO;Rioverdense	True
+go	2005	GER	GER	GER	Mineiros	Mineiros	Mineiros	Anápolis;Goiânia	Anápolis;Goiânia	True
+go	2006	CALC	CALC	CALC	Anapolina	Anapolina	Anapolina	Goiatuba EC;Grêmio Anápolis	Goiatuba EC;Grêmio Anápolis	True
+go	2007	CALC	CALC	CALC	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO	Goiânia;Rioverdense	Goiânia;Rioverdense	True
+go	2008	GER	GER	GER	Atlético-GO	Atlético-GO	Atlético-GO	Canedense;Novo Horizonte	Canedense;Novo Horizonte	True
+go	2009	GER	GER	GER	Itumbiara	Itumbiara	Itumbiara	Anápolis;Aparecidense;Jataiense;Mineiros	Anápolis;Aparecidense;Jataiense;Mineiros	True
+go	2010	GER	GER	GER	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO	Canedense;Itumbiara	Canedense;Itumbiara	True
+go	2011	GER	GER	GER	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO	Santa Helena;Trindade	Santa Helena;Trindade	True
+go	2012	GER	GER	GER	CRAC	CRAC	CRAC	Anapolina;Morrinhos	Anapolina;Morrinhos	True
+go	2013	GER	GER	GER	Goianésia	Goianésia	Goianésia	Itumbiara;Rio Verde-GO	Itumbiara;Rio Verde-GO	True
+go	2014	GER	GER	GER	Anapolina	Anapolina	Anapolina	Anápolis;Vila Nova-GO	Anápolis;Vila Nova-GO	True
+go	2015	GER	GER	GER	Goianésia	Goianésia	Goianésia	Caldas Novas;Grêmio Anápolis	Caldas Novas;Grêmio Anápolis	True
+go	2016	GER	GER	GER	Atlético-GO	Atlético-GO	Atlético-GO	Anapolina;Trindade	Anapolina;Trindade	True
+go	2017	CALC	CALC	CALC	Aparecidense	Aparecidense	Aparecidense			True
+go	2018	CALC	CALC	CALC	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO			True
+go	2019	CALC	CALC	CALC	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO			True
+go	2020	GER	GER	GER	Jaraguá	Jaraguá	Jaraguá	Anapolina;Goiânia	Anapolina;Goiânia	True
+go	2021	GER	GER	GER	Atlético-GO	Atlético-GO	Atlético-GO	Itumbiara;Jaraguá	Itumbiara;Jaraguá	True
+go	2022	GER	GER	GER	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO	Goiatuba EC;Jataiense	Goiatuba EC;Jataiense	True
+go	2023	GER	GER	GER	Aparecidense	Aparecidense	Aparecidense	Grêmio Anápolis;Inhumas	Grêmio Anápolis;Inhumas	True
+go	2024	GER	GER	GER	Aparecidense	Aparecidense	Aparecidense	Iporá;Morrinhos	Iporá;Morrinhos	True
+go	2025	GER	GER	GER	Atlético-GO	Atlético-GO	Atlético-GO	Goianésia;Goiânia	Goianésia;Goiânia	True
+go	2026	CALC	CALC	CALC	Vila Nova-GO	Vila Nova-GO	Vila Nova-GO			True
+ma	1919	GER	GER	GER	Vasco da Gama-MA	Vasco da Gama-MA	Vasco da Gama-MA			True
+ma	1920	CALC	CALC	CALC	Vasco da Gama-MA	Vasco da Gama-MA	Vasco da Gama-MA			True
+ma	1921	GER	GER	GER	Vasco da Gama-MA	Vasco da Gama-MA	Vasco da Gama-MA			True
+ma	1924	GER	GER	GER	Guarany-MA	Guarany-MA	Guarany-MA			True
+ma	1925	GER	GER	GER	Diamante Negro	Diamante Negro	Diamante Negro			True
+ma	1933	CALC	CALC	CALC	América-MA	América-MA	América-MA			True
+ma	1934	CALC	CALC	CALC	América-MA	América-MA	América-MA			True
+ma	1935	CALC	CALC	CALC	Sampaio Corrêa	Sampaio Corrêa	Sampaio Corrêa			True
+ma	1947	CALC	CALC	CALC	Maranhão	Maranhão	Maranhão			True
+ma	1948	CALC	CALC	CALC	Maranhão	Maranhão	Maranhão			True
+ma	1962	GER	GER	GER	Moto Club	Moto Club	Moto Club			True
+ma	1964	GER	GER	GER	Ícaro	Ícaro	Ícaro			True
+ma	1967	CALC	CALC	CALC	Graça Aranha	Graça Aranha	Graça Aranha			True
+ma	1972	CALC	CALC	CALC	Moto Club	Moto Club	Moto Club			True
+ma	1973	CALC	CALC	CALC	Sampaio Corrêa	Sampaio Corrêa	Sampaio Corrêa			True
+ma	1974	CALC	CALC	CALC	Sampaio Corrêa	Sampaio Corrêa	Sampaio Corrêa			True
+ma	1975	CALC	CALC	CALC	Moto Club	Moto Club	Moto Club			True
+ma	1977	CALC	CALC	CALC	Maranhão	Maranhão	Maranhão			True
+ma	1978	CALC	CALC	CALC	Maranhão	Maranhão	Maranhão			True
+ma	1979	CALC	PAG	PAG	Moto Club	Moto Club	Moto Club			True
+ma	1980	GER	GER	GER	Moto Club	Moto Club	Moto Club			True
+ma	1981	GER	GER	GER	Maranhão	Maranhão	Maranhão			True
+ma	1982	CALC	PAG	PAG	Maranhão	Maranhão	Maranhão			True
+ma	1983	CALC	GER	GER	Sampaio Corrêa	Sampaio Corrêa	Sampaio Corrêa			True
+ma	1984	CALC	CALC	CALC	Moto Club	Moto Club	Moto Club			True
+ma	1985	CALC	GER	GER	Maranhão	Imperatriz	Imperatriz			True
+ma	1986	CALC	CALC	GER	Tupan	Tupan	Imperatriz			True
+ma	1987	CALC	CALC	CALC	Maranhão	Maranhão	Maranhão			True
+ma	1988	CALC	CALC	CALC	Imperatriz	Imperatriz	Imperatriz			True
+ma	1989	CALC	GER	GER	Sampaio Corrêa	Sampaio Corrêa	Sampaio Corrêa			True
+ma	1990	CALC	GER	GER	Bacabal	Bacabal	Bacabal			True
+ma	1991	CALC	CALC	CALC	Bacabal	Bacabal	Bacabal			True
+ma	1992	CALC	CALC	CALC	Moto Club	Moto Club	Moto Club			True
+ma	1993	CALC	CALC	CALC	Moto Club	Moto Club	Moto Club			True
+ma	1994	CALC	CALC	CALC	Moto Club	Moto Club	Moto Club			True
+ma	1995	CALC	CALC	CALC	Bacabal	Bacabal	Bacabal			True
+ma	1996	CALC	CALC	CALC	Codó	Codó	Codó			True
+ma	1997	CALC	CALC	CALC	Caxiense	Caxiense	Caxiense			True
+ma	1998	CALC	CALC	CALC	Viana	Viana	Viana			True
+ma	1999	CALC	CALC	CALC	Moto Club	Moto Club	Moto Club			True
+ma	2000	CALC	CALC	CALC	Maranhão	Maranhão	Maranhão			True
+ma	2001	CALC	CALC	CALC	Viana	Viana	Viana	Expressinho;Tocantins-MA	Expressinho;Tocantins-MA	True
+ma	2002	CALC	CALC	CALC	Moto Club	Moto Club	Moto Club			True
+ma	2003	CALC	CALC	CALC	Imperatriz	Imperatriz	Imperatriz	Falcão	Falcão	True
+ma	2004	CALC	CALC	CALC	São Bento-MA	São Bento-MA	São Bento-MA	Caxiense;Lago Verde	Caxiense;Lago Verde	True
+ma	2005	CALC	CALC	CALC	Maranhão	Maranhão	Maranhão			True
+ma	2006	GER	GER	GER	Imperatriz	Imperatriz	Imperatriz			True
+ma	2007	CALC	PAG	CALC	Bacabal	Bacabal	Bacabal			True
+ma	2008	CALC	GER	GER	Bacabal	Bacabal	Bacabal	Chapadinha;Luminense	Chapadinha;Luminense	True
+ma	2009	CALC	GER	GER	Nacional-MA	Nacional-MA	Nacional-MA	Itinga;Moto Club	Itinga;Moto Club	True
+ma	2010	CALC	GER	CALC	IAPE	IAPE	IAPE			True
+ma	2011	CALC	CALC	CALC	Imperatriz	Imperatriz	Imperatriz			True
+ma	2012	CALC	CALC	CALC	Viana	Viana	Viana	Cordino;Sabiá	Cordino;Sabiá	True
+ma	2013	CALC	PAG	CALC	Sampaio Corrêa	Sampaio Corrêa	Sampaio Corrêa			True
+ma	2014	CALC	CALC	CALC	Luminense	Luminense	Luminense			True
+ma	2015	CALC	CALC	CALC	Moto Club	Moto Club	Moto Club			True
+ma	2016	CALC	CALC	CALC	Maranhão	Maranhão	Maranhão			True
+ma	2017	CALC	CALC	CALC	Imperatriz	Imperatriz	Imperatriz			True
+ma	2018	CALC	CALC	CALC	Maranhão	Maranhão	Maranhão	Bacabal	Bacabal	True
+ma	2019	CALC	CALC	CALC	Sampaio Corrêa	Sampaio Corrêa	Sampaio Corrêa			True
+ma	2020	CALC	CALC	CALC	Juventude-MA	Juventude-MA	Juventude-MA	Cordino;Maranhão	Cordino;Maranhão	True
+ma	2021	CALC	CALC	CALC	Pinheiro-MA	Pinheiro-MA	Pinheiro-MA	Bacabal;Imperatriz	Bacabal;Imperatriz	True
+ma	2022	CALC	CALC	CALC	IAPE	Moto Club	Moto Club	Juventude-MA;Tuntum	Juventude-MA;Tuntum	True
+ma	2023	CALC	CALC	CALC	Sampaio Corrêa	Sampaio Corrêa	Sampaio Corrêa			True
+ma	2024	CALC	CALC	CALC	Imperatriz	Imperatriz	Imperatriz	Chapadinha;Cordino	Chapadinha;Cordino	True
+ma	2025	CALC	CALC	CALC	IAPE	IAPE	IAPE			True
+ma	2026	CALC	CALC	CALC	Sampaio Corrêa	Sampaio Corrêa	Sampaio Corrêa	ITZ Sport;Tuntum	ITZ Sport;Tuntum	True
+mg	1915	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1916	GER	GER	GER	Yale-MG	Yale-MG	Yale-MG			True
+mg	1917	GER	GER	GER	Yale-MG	Yale-MG	Yale-MG			True
+mg	1918	CALC	CALC	CALC	Yale-MG	Yale-MG	Yale-MG			True
+mg	1919	CALC	CALC	CALC	Atlético-MG	Atlético-MG	Atlético-MG			True
+mg	1920	CALC	CALC	CALC	Yale-MG	Yale-MG	Yale-MG			True
+mg	1921	CALC	CALC	CALC	Luzitano-MG	Luzitano-MG	Luzitano-MG			True
+mg	1922	CALC	CALC	CALC	Yale-MG	Yale-MG	Yale-MG			True
+mg	1923	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro			True
+mg	1924	GER	GER	GER	Sete de Setembro-MG	Sete de Setembro-MG	Sete de Setembro-MG			True
+mg	1925	CALC	CALC	CALC	Sete de Setembro-MG	Sete de Setembro-MG	Sete de Setembro-MG			True
+mg	1926	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1927	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro			True
+mg	1928	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1929	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1930	CALC	CALC	CALC	Villa Nova-MG	Villa Nova-MG	Villa Nova-MG			True
+mg	1931	CALC	CALC	CALC	Fluminense-BH	Fluminense-BH	Fluminense-BH			True
+mg	1932 AMEG	CALC	CALC	CALC	Sete de Setembro-MG	Sete de Setembro-MG	Sete de Setembro-MG			True
+mg	1932 LMDT	CALC	CALC	CALC	Guarany B. Horizonte	Guarany B. Horizonte	Guarany B. Horizonte			True
+mg	1933	CALC	CALC	CALC	Siderúrgica	Siderúrgica	Siderúrgica			True
+mg	1934	CALC	CALC	CALC	Atlético-MG	Atlético-MG	Atlético-MG			True
+mg	1935	GER	GER	GER	Siderúrgica	Siderúrgica	Siderúrgica			True
+mg	1936	CALC	CALC	CALC	Retiro	Retiro	Retiro			True
+mg	1937	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro			True
+mg	1938	CALC	CALC	CALC	Villa Nova-MG	Villa Nova-MG	Villa Nova-MG			True
+mg	1939	CALC	CALC	CALC	Siderúrgica	Siderúrgica	Siderúrgica			True
+mg	1940	CALC	CALC	CALC	Siderúrgica	Siderúrgica	Siderúrgica			True
+mg	1941	CALC	CALC	CALC	América-MG	Cruzeiro	Cruzeiro			True
+mg	1942	GER	GER	GER	Siderúrgica	Siderúrgica	Siderúrgica			True
+mg	1943	GER	GER	GER	América-MG	América-MG	América-MG			True
+mg	1944	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1945	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1946	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro			True
+mg	1947	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1948	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro			True
+mg	1949	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro			True
+mg	1950	GER	GER	GER	Cruzeiro	Cruzeiro	Cruzeiro			True
+mg	1951	GER	GER	GER	Cruzeiro	Cruzeiro	Cruzeiro			True
+mg	1952	CALC	PAG	PAG	Villa Nova-MG	Siderúrgica	Siderúrgica			True
+mg	1953	CALC	CALC	CALC	Siderúrgica	Siderúrgica	Siderúrgica			True
+mg	1954	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1955	CALC	GER	GER	Villa Nova-MG	Villa Nova-MG	Villa Nova-MG			True
+mg	1956	CALC	PAG	PAG	Democrata-SL	Siderúrgica	Siderúrgica			True
+mg	1957	CALC	CALC	CALC	Siderúrgica	Siderúrgica	Siderúrgica			True
+mg	1958	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro			True
+mg	1959	CALC	CALC	CALC	Democrata-SL	Democrata-SL	Democrata-SL			True
+mg	1960	CALC	CALC	CALC	América-MG	América-MG	América-MG	Curvelo;Metalusina	Curvelo;Metalusina	True
+mg	1961	CALC	GER	GER	Atlético-MG	Atlético-MG	Atlético-MG	Meridional;Sete de Setembro-MG	Meridional;Sete de Setembro-MG	True
+mg	1962	CALC	CALC	CALC	América-MG	América-MG	América-MG	Bela Vista-MG	Bela Vista-MG	True
+mg	1963	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro	Valeriodoce	Valeriodoce	True
+mg	1964	GER	GER	GER	Cruzeiro	Cruzeiro	Cruzeiro	Pedro Leopoldo FC	Pedro Leopoldo FC	True
+mg	1965	CALC	CALC	CALC	Siderúrgica	Siderúrgica	Siderúrgica	Guarani-MG	Guarani-MG	True
+mg	1966	CALC	CALC	CALC	Uberaba	Uberaba	Uberaba	Renascença;Siderúrgica	Renascença;Siderúrgica	True
+mg	1967	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1968	GER	GER	GER	Uberlândia	Uberlândia	Uberlândia	Independente-MG	Independente-MG	True
+mg	1969	GER	GER	GER	Valeriodoce	Valeriodoce	Valeriodoce			True
+mg	1970	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1971	CALC	CALC	CALC	Atlético-MG	Atlético-MG	Atlético-MG			True
+mg	1972	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1973	CALC	CALC	CALC	Uberaba	Uberaba	Uberaba			True
+mg	1974	CALC	GER	GER	Caldense	Caldense	Caldense			True
+mg	1975	CALC	CALC	CALC	Caldense	Caldense	Caldense			True
+mg	1976	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1977	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1978	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1979	CALC	CALC	CALC	Uberlândia	Uberlândia	Uberlândia			True
+mg	1980	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1981	CALC	CALC	CALC	América-MG	América-MG	América-MG	Esportiva Guaxupé	Esportiva Guaxupé	True
+mg	1982	CALC	CALC	CALC	Uberlândia	Uberlândia	Uberlândia	Tupi	Tupi	True
+mg	1983	CALC	CALC	CALC	América-MG	América-MG	América-MG	Caldense	Caldense	True
+mg	1984	CALC	CALC	CALC	América-MG	América-MG	América-MG	Alfenense;Caldense	Alfenense;Caldense	True
+mg	1985	CALC	GER	GER	Valeriodoce	América-MG	América-MG			True
+mg	1986	CALC	GER	GER	Uberlândia	Uberlândia	Uberlândia	Guarani-MG;XV Uber	Guarani-MG;XV Uber	True
+mg	1987	CALC	GER	GER	Atlético-MG	Uberlândia	Uberlândia	Atlético-MG;Democrata-GV	Atlético Três Corações;Democrata-GV	False
+mg	1988	CALC	GER	GER	Esportivo-MG	Fabril	Fabril	Minas EC;Sport-MG	Minas EC;Sport-MG	True
+mg	1989	CALC	CALC	CALC	Esportivo-MG	Esportivo-MG	Esportivo-MG			True
+mg	1990	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+mg	1991	GER	GER	GER	Cruzeiro	Cruzeiro	Cruzeiro	Fabril;Ribeiro Junqueira	Fabril;Ribeiro Junqueira	True
+mg	1992	CALC	CALC	CALC	Atlético-MG	Atlético-MG	Atlético-MG			True
+mg	1993	CALC	GER	GER	Cruzeiro	Cruzeiro	Cruzeiro			True
+mg	1994	GER	GER	GER	América-MG	América-MG	América-MG	Alfenense;Atl. Três Corações;CA Patrocinense;Villa Nova-MG	Alfenense;Atlético Três Corações;CA Patrocinense;Villa Nova-MG	True
+mg	1995	GER	GER	GER	Cruzeiro	Cruzeiro	Cruzeiro	Democrata-SL;Manchester Tupi	Democrata-SL;Manchester Tupi	True
+mg	1996	CALC	CALC	CALC	Villa Nova-MG	Villa Nova-MG	Villa Nova-MG	Paraisense;URT	Paraisense;URT	True
+mg	1997	CALC	CALC	CALC	América-MG	América-MG	América-MG	Mamoré;Uberlândia	Mamoré;Uberlândia	True
+mg	1998	CALC	CALC	CALC	Villa Nova-MG	Villa Nova-MG	Villa Nova-MG	Montes Claros;Nacional Uberaba	Montes Claros;Nacional Uberaba	True
+mg	1999	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro	Guarani-MG;Social	Guarani-MG;Social	True
+mg	2000	CALC	CALC	CALC	América-MG	América-MG	América-MG	Ipiranga;Valeriodoce	Ipiranga;Valeriodoce	True
+mg	2001	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro	Democrata-GV;Guarani-MG	Democrata-GV;Guarani-MG	True
+mg	2002	GER	GER	GER	Villa Nova-MG	Villa Nova-MG	Villa Nova-MG	Uberlândia	Uberlândia	True
+mg	2003	GER	GER	GER	América-MG	América-MG	América-MG	Nacional Uberaba	Nacional Uberaba	True
+mg	2004	CALC	CALC	CALC	América-MG	América-MG	América-MG	Rio Branco-MG;Social;Tupi;Uberaba	Rio Branco-MG;Social;Tupi;Uberaba	True
+mg	2005	CALC	CALC	CALC	URT	URT	URT	Mamoré;Valeriodoce	Mamoré;Valeriodoce	True
+mg	2006	CALC	CALC	CALC	Atlético-MG	Atlético-MG	Atlético-MG	URT;Uberlândia	URT;Uberlândia	True
+mg	2007	GER	GER	GER	Democrata-GV	Democrata-GV	Democrata-GV	América-MG;Caldense	América-MG;Caldense	True
+mg	2008	GER	GER	GER	Tupi	Tupi	Tupi	Democrata-SL;Ipatinga	Democrata-SL;Ipatinga	True
+mg	2009	CALC	GER	GER	Boa Esporte	Boa Esporte	Boa Esporte	Guarani-MG;Social	Guarani-MG;Social	True
+mg	2010	GER	GER	GER	Cruzeiro	Cruzeiro	Cruzeiro	Boa Esporte;Uberlândia	Boa Esporte;Uberlândia	True
+mg	2011	GER	GER	GER	América-MG	América-MG	América-MG	Funorte;Ipatinga	Funorte;Ipatinga	True
+mg	2012	GER	GER	GER	Cruzeiro	Cruzeiro	Cruzeiro	Democrata-GV;Uberaba	Democrata-GV;Uberaba	True
+mg	2013	CALC	CALC	CALC	Tombense	Tombense	Tombense	América T.O.;Araxá	América T.O.;Araxá	True
+mg	2014	GER	GER	GER	América-MG	América-MG	América-MG	Minas Boca;Nacional-MG	Minas Boca;Nacional-MG	True
+mg	2015	GER	GER	GER	Cruzeiro	Cruzeiro	Cruzeiro	Democrata-GV;Mamoré	Democrata-GV;Mamoré	True
+mg	2016	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro	Boa Esporte;Guarani-MG	Boa Esporte;Guarani-MG	True
+mg	2017	GER	GER	GER	América-MG	América-MG	América-MG	América T.O.;Tricordiano	América T.O.;Tricordiano	True
+mg	2018	GER	GER	GER	América-MG	América-MG	América-MG	Democrata-GV;Uberlândia	Democrata-GV;Uberlândia	True
+mg	2019	GER	GER	GER	América-MG	América-MG	América-MG	Guarani-MG;Tupi	Guarani-MG;Tupi	True
+mg	2020	CALC	CALC	CALC	América-MG	América-MG	América-MG	Tupynambás;Villa Nova-MG	Tupynambás;Villa Nova-MG	True
+mg	2021	GER	GER	GER	Tombense	Tombense	Tombense	Boa Esporte;Coimbra-MG	Boa Esporte;Coimbra-MG	True
+mg	2022	CALC	CALC	CALC	Athletic Club	Athletic Club	Athletic Club	URT;Uberlândia	URT;Uberlândia	True
+mg	2023	CALC	CALC	CALC	Athletic Club	Athletic Club	Athletic Club	Caldense;Democrata-SL	Caldense;Democrata-SL	True
+mg	2024	CALC	CALC	CALC	América-MG	América-MG	América-MG	CA Patrocinense;Ipatinga	CA Patrocinense;Ipatinga	True
+mg	2025	CALC	CALC	CALC	Tombense	Tombense	Tombense	Aymorés;Villa Nova-MG	Aymorés;Villa Nova-MG	True
+mg	2026	CALC	CALC	CALC	América-MG	América-MG	América-MG	Athletic Club;Democrata-GV	Athletic Club;Democrata-GV	True
+ms	1979	GER	GER	GER	Operário de Dourados	Operário de Dourados	Operário de Dourados			True
+ms	1980	CALC	CALC	CALC	EC Aquidauana	EC Aquidauana	EC Aquidauana			True
+ms	1981	GER	GER	GER	Corumbaense	Corumbaense	Corumbaense			True
+ms	1982	GER	GER	GER	Corumbaense	Corumbaense	Corumbaense			True
+ms	1983	GER	GER	GER	Corumbaense	Corumbaense	Corumbaense			True
+ms	1985	GER	GER	GER	Douradense	Douradense	Douradense			True
+ms	1987	CALC	CALC	CALC	Operário-MS	Operário-MS	Operário-MS			True
+ms	1988	CALC	CALC	CALC	Douradense	Douradense	Douradense			True
+ms	1994	CALC	CALC	CALC	Dourados EC	Dourados EC	Dourados EC			True
+ms	1995	CALC	CALC	CALC	Operário-MS	Operário-MS	Operário-MS			True
+ms	1996	CALC	CALC	CALC	Marítimos	Marítimos	Marítimos			True
+ms	1997	CALC	CALC	CALC	Taveirópolis	Taveirópolis	Taveirópolis			True
+ms	1998	CALC	CALC	CALC	Ivinhema EC	Ivinhema EC	Ivinhema EC			True
+ms	1999	CALC	CALC	CALC	União-MS	União-MS	União-MS			True
+ms	2000	CALC	CALC	CALC	Corinthians (Bataguassu)	Corinthians (Bataguassu)	Corinthians (Bataguassu)			True
+ms	2001	CALC	CALC	CALC	CENE	CENE	CENE			True
+ms	2002	CALC	CALC	CALC	SERC	SERC	SERC			True
+ms	2003	CALC	PAG	PAG	Taveirópolis	Taveirópolis	Taveirópolis	Ivinhema AC;Maracaju;Moreninhas	Ivinhema AC;Maracaju;Moreninhas;Paranaibense	True
+ms	2004	CALC	CALC	CALC	Operário-MS	Operário-MS	Operário-MS	União-MS	União-MS	True
+ms	2005	GER	GER	GER	SERC	SERC	SERC			True
+ms	2006	CALC	PAG	PAG	CENE	CENE	CENE	Maracaju;Pantanal	Maracaju;Pantanal	True
+ms	2007	CALC	CALC	CALC	Operário-MS	Operário-MS	Operário-MS	UMJEC	UMJEC	True
+ms	2008	CALC	CALC	CALC	Costa Rica EC	Costa Rica EC	Costa Rica EC	Aquidauanense;Coxim	Aquidauanense;Coxim	True
+ms	2009	CALC	CALC	CALC	Itaporã	Itaporã	Itaporã			True
+ms	2010	CALC	CALC	CALC	SERC	SERC	SERC	Guaicurus;Misto;Pantanal;União-MS	Guaicurus;Misto;Pantanal;União-MS	True
+ms	2011	CALC	CALC	CALC	Comercial-MS	Comercial-MS	Comercial-MS	Corumbaense;Operário-MS;Ponta Porã;Rio Verde-MS	Corumbaense;Operário-MS;Ponta Porã;Rio Verde-MS	True
+ms	2012	CALC	CALC	CALC	SERC	SERC	SERC	Colorado-MS;MS Saad	Colorado-MS;MS Saad	True
+ms	2013	CALC	CALC	CALC	Ivinhema	Ivinhema	Ivinhema	Corumbaense;SERC	Corumbaense;SERC	True
+ms	2014	CALC	CALC	CALC	Naviraiense	Naviraiense	Naviraiense			True
+ms	2015	CALC	CALC	CALC	Corumbaense	Corumbaense	Corumbaense	CENE;Ubiratan	CENE;Ubiratan	True
+ms	2016	CALC	CALC	CALC	Operário-MS	Operário-MS	Operário-MS	Aquidauanense;Misto	Aquidauanense;Misto	True
+ms	2017	CALC	CALC	CALC	Operário-MS	Operário-MS	Operário-MS			True
+ms	2018	CALC	CALC	CALC	7 de Setembro-MS	7 de Setembro-MS	7 de Setembro-MS			True
+ms	2019	CALC	CALC	CALC	7 de Setembro-MS	7 de Setembro-MS	7 de Setembro-MS	Novoperário;Operário de Dourados;URSO Mundo Novo;União-MS	Novoperário;Operário de Dourados;URSO Mundo Novo;União-MS	True
+ms	2020	CALC	CALC	CALC	SERC	SERC	SERC	Nova Andradina;Pontaporanense	Nova Andradina;Pontaporanense	True
+ms	2021	GER	GER	GER	Operário-MS	Operário-MS	Operário-MS	Novoperário;Três Lagoas-MS	Novoperário;Três Lagoas-MS	True
+ms	2022	GER	GER	GER	Costa Rica EC	Costa Rica EC	Costa Rica EC	União-MS;Águia Negra	União-MS;Águia Negra	True
+ms	2023	CALC	CALC	CALC	Dourados AC	Dourados AC	Dourados AC	Comercial-MS;Operário de Dourados	Comercial-MS;Operário de Dourados	True
+ms	2024	CALC	CALC	CALC	FC Pantanal	FC Pantanal	FC Pantanal	Novoperário;Náutico-MS	Novoperário;Náutico-MS	True
+ms	2025	CALC	CALC	CALC	FC Pantanal	FC Pantanal	FC Pantanal			True
+ms	2026	CALC	CALC	CALC	Naviraiense	Naviraiense	Naviraiense	Costa Rica EC;Águia Negra	Costa Rica EC;Águia Negra	True
+mt	1936	GER	GER	GER	Dom Bosco-MT	Dom Bosco-MT	Dom Bosco-MT			True
+mt	1937	GER	GER	GER	Comércio-MT	Comércio-MT	Comércio-MT			True
+mt	1938	GER	GER	GER	None	None	None			True
+mt	1941	GER	GER	GER	Paulistano-MT	Paulistano-MT	Paulistano-MT			True
+mt	1942	GER	GER	GER	Paulistano-MT	Paulistano-MT	Paulistano-MT			True
+mt	1943	GER	GER	GER	Dom Bosco-MT	Dom Bosco-MT	Dom Bosco-MT			True
+mt	1944	GER	GER	GER	Dom Bosco-MT	Dom Bosco-MT	Dom Bosco-MT			True
+mt	1945	GER	GER	GER	Paulistano-MT	Paulistano-MT	Paulistano-MT			True
+mt	1947	GER	GER	GER	Paulistano-MT	Paulistano-MT	Paulistano-MT			True
+mt	1948	GER	GER	GER	Paulistano-MT	Paulistano-MT	Paulistano-MT			True
+mt	1949	GER	GER	GER	Moto Clube-MT	Moto Clube-MT	Moto Clube-MT			True
+mt	1950	GER	GER	GER	Dom Bosco-MT	Dom Bosco-MT	Dom Bosco-MT			True
+mt	1951	GER	GER	GER	Atlético-MT	Atlético-MT	Atlético-MT			True
+mt	1952	GER	GER	GER	Mato Grosso EC	Mato Grosso EC	Mato Grosso EC			True
+mt	1953	CALC	CALC	CALC	Dom Bosco-MT	Dom Bosco-MT	Dom Bosco-MT			True
+mt	1974	CALC	CALC	CALC	Mixto	Mixto	Mixto			True
+mt	1976	CALC	CALC	CALC	União-MT	União-MT	União-MT			True
+mt	1977	CALC	CALC	CALC	Dom Bosco-MT	Dom Bosco-MT	Dom Bosco-MT			True
+mt	1978	CALC	CALC	CALC	Dom Bosco-MT	Dom Bosco-MT	Dom Bosco-MT			True
+mt	1979	CALC	CALC	CALC	União-MT	Dom Bosco-MT	Dom Bosco-MT			True
+mt	1980	GER	GER	GER	CEOV Operário	CEOV Operário	CEOV Operário			True
+mt	1983	CALC	CALC	CALC	União-MT	União-MT	União-MT			True
+mt	1984	CALC	CALC	CALC	CEOV Operário	CEOV Operário	CEOV Operário			True
+mt	1985	GER	GER	GER	Barra do Garças	Barra do Garças	Barra do Garças			True
+mt	1986	GER	GER	GER	Dom Bosco-MT	Dom Bosco-MT	Dom Bosco-MT			True
+mt	1987	GER	GER	GER	Dom Bosco-MT	Dom Bosco-MT	Dom Bosco-MT			True
+mt	1988	CALC	CALC	CALC	Grêmio Jaciara	Grêmio Jaciara	Grêmio Jaciara			True
+mt	1990	CALC	CALC	CALC	Mixto	Mixto	Mixto			True
+mt	1991	CALC	CALC	CALC	Juventude-MT	Juventude-MT	Juventude-MT			True
+mt	1994	GER	GER	GER	Sorriso EC	Sorriso EC	Sorriso EC			True
+mt	1995	CALC	CALC	CALC	Sinop	Sinop	Sinop			True
+mt	1996	CALC	CALC	CALC	EC Operário-MT	EC Operário-MT	EC Operário-MT			True
+mt	1997	CALC	CALC	CALC	Cáceres	Cáceres	Cáceres			True
+mt	1998	CALC	GER	CALC	Barra do Garças	Barra do Garças	Barra do Garças			True
+mt	1999	CALC	CALC	CALC	Mato Grosso EC	Mato Grosso EC	Mato Grosso EC			True
+mt	2000	CALC	CALC	CALC	Berga	Berga	Berga			True
+mt	2001	CALC	CALC	CALC	Mixto	Mixto	Mixto			True
+mt	2002	CALC	CALC	CALC	União-MT	União-MT	União-MT			True
+mt	2003	GER	GER	GER	Santa Cruz-MT	Santa Cruz-MT	Santa Cruz-MT			True
+mt	2004	CALC	CALC	CALC	Mixto	Mixto	Mixto			True
+mt	2005	CALC	CALC	CALC	União-MT	União-MT	União-MT			True
+mt	2006	CALC	CALC	CALC	União-MT	União-MT	União-MT	Dom Bosco-MT;Sorriso EC	Dom Bosco-MT;Sorriso EC	True
+mt	2007	GER	GER	GER	Vila Aurora	Vila Aurora	Vila Aurora	Dom Bosco-MT;Sinop	Dom Bosco-MT;Sinop	True
+mt	2008	GER	GER	GER	Luverdense	Luverdense	Luverdense	Ação;EC Primavera-MT;Mato Grosso EC;Nova Ubiratã;Nova Xavantina;Parecis	Ação;EC Primavera-MT;Mato Grosso EC;Nova Ubiratã;Nova Xavantina;Parecis	True
+mt	2009	CALC	PAG	PAG	Sorriso EC	Sorriso EC	Sorriso EC	Cacerense;Sinop;Tangará	Cacerense;Sinop;Tangará	True
+mt	2010	GER	GER	GER	Vila Aurora	Vila Aurora	Vila Aurora	Cacerense;Cáceres;Mato Grosso EC;Rondonópolis	Cacerense;Cáceres;Mato Grosso EC;Rondonópolis	True
+mt	2011	CALC	CALC	CALC	União-MT	União-MT	União-MT	CRAC-MT;EC Primavera-MT;Operário-MT;Sinop	CRAC-MT;EC Primavera-MT;Operário-MT;Sinop	True
+mt	2012	GER	GER	GER	Vila Aurora	Vila Aurora	Vila Aurora	Barra do Garças;Sorriso EC	Barra do Garças;Sorriso EC	True
+mt	2013	CALC	PAG	CALC	Luverdense	Luverdense	Luverdense			True
+mt	2014	CALC	CALC	CALC	CEOV Operário	CEOV Operário	CEOV Operário			True
+mt	2015	CALC	CALC	CALC	Luverdense	Luverdense	Luverdense			True
+mt	2016	CALC	CALC	CALC	Cuiabá	Cuiabá	Cuiabá	Chapada;Operário-MT	Chapada;Operário-MT	True
+mt	2017	CALC	CALC	CALC	Luverdense	Luverdense	Luverdense			True
+mt	2018	CALC	CALC	CALC	Luverdense	Luverdense	Luverdense			True
+mt	2019	CALC	CALC	CALC	União-MT	União-MT	União-MT	Juara;Operário-MT	Juara;Operário-MT	True
+mt	2020	CALC	CALC	CALC	Dom Bosco-MT	Luverdense	Luverdense			True
+mt	2021	CALC	CALC	CALC	Nova Mutum	Nova Mutum	Nova Mutum	Chapada;Sinop	Chapada;Sinop	True
+mt	2022	CALC	CALC	CALC	Luverdense	Luverdense	Luverdense	Ação;Sorriso FC	Ação;Sorriso FC	True
+mt	2023	CALC	CALC	CALC	CEOV Operário	CEOV Operário	CEOV Operário	Cacerense;Sport Sinop	Cacerense;Sport Sinop	True
+mt	2024	CALC	CALC	CALC	Luverdense	Luverdense	Luverdense	AA Araguaia;Dom Bosco-MT	AA Araguaia;Dom Bosco-MT	True
+mt	2025	CALC	CALC	CALC	Mixto	Mixto	Mixto			True
+mt	2026	CALC	CALC	CALC	Sport Sinop	Sport Sinop	Sport Sinop	Operário-MT;Primavera AC	Operário-MT;Primavera AC	True
+pa	1908	CALC	CALC	CALC	Pará Club	Pará Club	Pará Club			True
+pa	1913	CALC	CALC	CALC	União Sportiva	União Sportiva	União Sportiva			True
+pa	1914	CALC	CALC	CALC	Panther	Panther	Panther			True
+pa	1917	CALC	CALC	CALC	Brasil-PA	Brasil-PA	Brasil-PA			True
+pa	1920	CALC	CALC	CALC	Nacional-PA	Nacional-PA	Nacional-PA			True
+pa	1921	CALC	CALC	CALC	Luso Brasileiro	Luso Brasileiro	Luso Brasileiro			True
+pa	1922	CALC	CALC	CALC	Brasil-PA	Brasil-PA	Brasil-PA			True
+pa	1923	CALC	PAG	PAG	Brasil-PA	Brasil-PA	Brasil-PA			True
+pa	1924	CALC	CALC	CALC	União Sportiva	União Sportiva	União Sportiva			True
+pa	1929	CALC	CALC	CALC	Remo	Remo	Remo			True
+pa	1937	CALC	CALC	CALC	União Sportiva	União Sportiva	União Sportiva			True
+pa	1938	CALC	CALC	CALC	Paysandu	Paysandu	Paysandu			True
+pa	1939	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1942	GER	GER	GER	Transviário	Transviário	Transviário			True
+pa	1947	GER	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1952	GER	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1953	GER	GER	GER	Paysandu	Paysandu	Paysandu			True
+pa	1956	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1968	CALC	CALC	CALC	Combatentes	Combatentes	Combatentes			True
+pa	1969	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1970	CALC	CALC	CALC	Remo	Remo	Remo			True
+pa	1972	CALC	CALC	CALC	Remo	Remo	Remo			True
+pa	1973	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1974	CALC	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1975	GER	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1976	GER	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1977	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1978	GER	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1979	CALC	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1980	GER	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1981	CALC	GER	GER	Izabelense	Tuna Luso	Tuna Luso			True
+pa	1982	CALC	CALC	CALC	Izabelense	Izabelense	Izabelense			True
+pa	1983	CALC	CALC	CALC	Paysandu	Paysandu	Paysandu			True
+pa	1984	CALC	CALC	CALC	Remo	Remo	Remo			True
+pa	1985	GER	GER	GER	Sport Belém	Sport Belém	Sport Belém			True
+pa	1986	CALC	CALC	CALC	Paysandu	Paysandu	Paysandu			True
+pa	1987	GER	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1988	CALC	CALC	CALC	Remo	Remo	Remo			True
+pa	1989	CALC	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1990	GER	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1991	CALC	GER	GER	Paysandu	Paysandu	Paysandu			True
+pa	1992	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1993	CALC	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1994	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	1995	CALC	CALC	CALC	Pedreira-PA	Pedreira-PA	Pedreira-PA			True
+pa	1996	CALC	CALC	CALC	Bragantino-PA	Bragantino-PA	Bragantino-PA	Pedreira-PA;Vila Rica	Pedreira-PA;Vila Rica	True
+pa	1997	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso	Pinheirense;Tiradentes-PA	Pinheirense;Tiradentes-PA	True
+pa	1998	CALC	CALC	CALC	Tuna Luso	Bragantino-PA	Bragantino-PA			True
+pa	1999	GER	GER	GER	Castanhal	Castanhal	Castanhal	Ananindeua;Bragantino-PA	Ananindeua;Bragantino-PA	True
+pa	2000	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso			True
+pa	2001	CALC	CALC	CALC	Tiradentes-PA	Tiradentes-PA	Tiradentes-PA	Santa Rosa;São Francisco-PA	Santa Rosa;São Francisco-PA	True
+pa	2002	CALC	CALC	CALC	Ananindeua	Remo	Remo			True
+pa	2003	CALC	CALC	CALC	Paysandu	Paysandu	Paysandu	Castanhal;Vila Rica	Castanhal;Vila Rica	True
+pa	2004	CALC	CALC	CALC	Castanhal	Castanhal	Castanhal	Tiradentes-PA;Vila Rica	Tiradentes-PA;Vila Rica	True
+pa	2005	CALC	GER	GER	Abaeté	Abaeté	Abaeté	Independente Tucuruí;Vênus-PA	Independente Tucuruí;Vênus-PA	True
+pa	2006	CALC	CALC	CALC	Remo	Remo	Remo	Izabelense;Tiradentes-PA	Izabelense;Tiradentes-PA	True
+pa	2007	GER	GER	CALC	Abaeté	Abaeté	Ananindeua			True
+pa	2008	CALC	PAG	PAG	Castanhal	Paysandu	Paysandu	Vênus-PA	Vênus-PA	True
+pa	2009	CALC	CALC	CALC	Remo	Remo	Remo			True
+pa	2010	CALC	CALC	CALC	Remo	Remo	Remo			True
+pa	2011	CALC	CALC	CALC	Remo	Remo	Remo			True
+pa	2012	GER	GER	GER	Tuna Luso	Tuna Luso	Tuna Luso	Ananindeua;Sport Belém	Ananindeua;Sport Belém	True
+pa	2013	CALC	PAG	CALC	Remo	Remo	Remo			True
+pa	2014	CALC	CALC	CALC	Independente Tucuruí	Independente Tucuruí	Independente Tucuruí			True
+pa	2015	CALC	CALC	CALC	Parauapebas	Parauapebas	Parauapebas			True
+pa	2016	CALC	CALC	CALC	Remo	São Raimundo-PA	São Raimundo-PA			True
+pa	2017	CALC	CALC	CALC	Independente Tucuruí	Independente Tucuruí	Independente Tucuruí			True
+pa	2018	CALC	CALC	CALC	Bragantino-PA	Bragantino-PA	Bragantino-PA			True
+pa	2019	CALC	CALC	CALC	Paysandu	Paysandu	Paysandu			True
+pa	2020	CALC	CALC	CALC	Castanhal	Castanhal	Castanhal			True
+pa	2021	CALC	PAG	CALC	Remo	Remo	Remo	Carajás;Gavião Kyikatejê	Carajás;Gavião Kyikatejê	True
+pa	2022	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso	Amazônia Independente;Paragominas	Amazônia Independente;Paragominas	True
+pa	2023	CALC	CALC	CALC	Paysandu	Paysandu	Paysandu	Independente Tucuruí;Itupiranga	Independente Tucuruí;Itupiranga	True
+pa	2024	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso	Canaã FC;Tapajós	Canaã FC;Tapajós	True
+pa	2025	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso	Caeté;Independente Tucuruí	Caeté;Independente Tucuruí	True
+pa	2026	CALC	CALC	CALC	Cametá	Cametá	Cametá	Bragantino-PA;São Francisco-PA	Bragantino-PA;São Francisco-PA	True
+pb	1919	CALC	CALC	CALC	Royal-PB	Royal-PB	Royal-PB			True
+pb	1923	CALC	CALC	CALC	Pitaguares	Pitaguares	Pitaguares			True
+pb	1928	GER	GER	GER	América (João Pessoa)	América (João Pessoa)	América (João Pessoa)			True
+pb	1929	CALC	CALC	CALC	Vasco da Gama-PB	Vasco da Gama-PB	Vasco da Gama-PB			True
+pb	1931	CALC	CALC	CALC	Santa Cruz (João Pessoa)	Santa Cruz (João Pessoa)	Santa Cruz (João Pessoa)			True
+pb	1932	CALC	CALC	CALC	Pitaguares	Pitaguares	Pitaguares			True
+pb	1933	CALC	CALC	CALC	Sol Levante	Sol Levante	Sol Levante			True
+pb	1934	CALC	CALC	CALC	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+pb	1935	CALC	PAG	PAG	Sol Levante	Sol Levante	Sol Levante			True
+pb	1936	GER	GER	GER	Pitaguares	Pitaguares	Pitaguares			True
+pb	1937	GER	GER	GER	Sport-PB	Sport-PB	Sport-PB			True
+pb	1938	GER	GER	GER	Auto Esporte	Auto Esporte	Auto Esporte			True
+pb	1939	CALC	CALC	CALC	Brasil SC	Brasil SC	Brasil SC			True
+pb	1940	GER	GER	GER	Auto Esporte	Auto Esporte	Auto Esporte			True
+pb	1941	CALC	CALC	CALC	Palmeiras-PB	Palmeiras-PB	Palmeiras-PB			True
+pb	1942	GER	GER	GER	Dolaport	Dolaport	Dolaport			True
+pb	1943	CALC	PAG	PAG	19 de Março	19 de Março	19 de Março			True
+pb	1944	CALC	CALC	CALC	Dolaport	Dolaport	Dolaport			True
+pb	1945	GER	GER	GER	Palmeiras-PB	Palmeiras-PB	Palmeiras-PB			True
+pb	1946	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+pb	1947	CALC	CALC	CALC	Equador-PB	Equador-PB	Equador-PB			True
+pb	1948	CALC	PAG	PAG	Ipiranga-PB	Ipiranga-PB	Ipiranga-PB			True
+pb	1949	CALC	PAG	PAG	AFA	AFA	AFA			True
+pb	1950	CALC	CALC	CALC	Palmeiras-PB	Palmeiras-PB	Palmeiras-PB			True
+pb	1952	GER	GER	GER	Auto Esporte	Auto Esporte	Auto Esporte			True
+pb	1953	CALC	CALC	CALC	União-PB	União-PB	União-PB			True
+pb	1954	GER	GER	GER	União-PB	União-PB	União-PB			True
+pb	1955	GER	GER	GER	Oitizeiro	Oitizeiro	Oitizeiro			True
+pb	1956	GER	GER	GER	Santos-PB	Santos-PB	Santos-PB			True
+pb	1957	CALC	CALC	CALC	Estrela do Mar-PB	Estrela do Mar-PB	Estrela do Mar-PB			True
+pb	1958	GER	GER	GER	Comerciários	Comerciários	Comerciários			True
+pb	1959	GER	GER	GER	Santos-PB	Santos-PB	Santos-PB			True
+pb	1960	GER	GER	GER	Auto Esporte	Auto Esporte	Auto Esporte			True
+pb	1961	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+pb	1962	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+pb	1963	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+pb	1964	CALC	PAG	PAG	Guarabira EC	Guarabira EC	Guarabira EC			True
+pb	1965	CALC	PAG	PAG	Treze	Treze	Treze			True
+pb	1966	GER	GER	GER	Esporte de Patos	Esporte de Patos	Esporte de Patos			True
+pb	1967	CALC	CALC	CALC	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+pb	1968	GER	GER	GER	Campinense	Campinense	Campinense			True
+pb	1969	GER	GER	GER	Guarabira EC	Guarabira EC	Guarabira EC			True
+pb	1970	GER	GER	GER	Auto Esporte	Auto Esporte	Auto Esporte			True
+pb	1971	GER	GER	GER	Treze	Treze	Treze			True
+pb	1972	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+pb	1973	CALC	CALC	CALC	Nacional-PB	Nacional-PB	Nacional-PB			True
+pb	1974	CALC	CALC	CALC	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+pb	1975	GER	GER	GER	Auto Esporte	Auto Esporte	Auto Esporte			True
+pb	1976	CALC	PAG	PAG	Treze	Treze	Treze			True
+pb	1977	CALC	CALC	CALC	Treze	Treze	Treze			True
+pb	1978	GER	GER	GER	Santa Cruz-PB	Santa Cruz-PB	Santa Cruz-PB			True
+pb	1979	GER	GER	GER	Treze	Treze	Treze			True
+pb	1980	GER	GER	GER	Nacional-PB	Nacional-PB	Nacional-PB			True
+pb	1981	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+pb	1982	GER	GER	GER	Nacional-PB	Nacional-PB	Nacional-PB			True
+pb	1983	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+pb	1984	CALC	CALC	CALC	Treze	Treze	Treze			True
+pb	1986	GER	GER	GER	Campinense	Campinense	Campinense			True
+pb	1987	CALC	CALC	CALC	Treze	Treze	Treze			True
+pb	1988	GER	GER	GER	Campinense	Campinense	Campinense			True
+pb	1989	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+pb	1990	GER	GER	GER	Esporte de Patos	Esporte de Patos	Esporte de Patos			True
+pb	1991	CALC	CALC	CALC	Auto Esporte	Auto Esporte	Auto Esporte			True
+pb	1992	GER	GER	GER	Nacional-PB	Nacional-PB	Nacional-PB	Nacional de Cabedelo;Santos-PB	Nacional de Cabedelo;Santos-PB	True
+pb	1993	CALC	PAG	PAG	Botafogo-PB	Botafogo-PB	Botafogo-PB	Atalaia;Santa Cruz-PB	Atalaia;Santa Cruz-PB	True
+pb	1994	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB	Guarabira EC;Treze	Guarabira EC;Treze	True
+pb	1995	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB	Auto Esporte;Mil Réis	Auto Esporte;Mil Réis	True
+pb	1996	CALC	CALC	CALC	Sousa	Sousa	Sousa			True
+pb	1997	GER	GER	GER	Atlético-PB	Atlético-PB	Atlético-PB			True
+pb	1998	GER	GER	GER	Treze	Treze	Treze			True
+pb	1999	CALC	CALC	CALC	Nacional-PB	Sousa	Nacional-PB			True
+pb	2000	CALC	CALC	CALC	Auto Esporte	Auto Esporte	Auto Esporte			True
+pb	2001	CALC	CALC	CALC	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+pb	2002	CALC	CALC	CALC	Treze	Treze	Treze			True
+pb	2003	CALC	CALC	CALC	América-PB	América-PB	América-PB			True
+pb	2004	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB	Auto Esporte	Auto Esporte	True
+pb	2005	CALC	CALC	CALC	Botafogo-PB	Botafogo-PB	Botafogo-PB	Perilima	Perilima	True
+pb	2006	GER	GER	GER	Campinense	Campinense	Campinense	Nacional de Cabedelo	Nacional de Cabedelo	True
+pb	2007	GER	GER	GER	Sousa	Sousa	Sousa	Auto Esporte;Perilima	Auto Esporte;Perilima	True
+pb	2008	CALC	CALC	CALC	Sousa	Sousa	Sousa	Atlético-PB;Cruzeiro-PB;Desportiva Guarabira	Atlético-PB;Cruzeiro-PB;Desportiva Guarabira	True
+pb	2009	GER	GER	GER	Campinense	Campinense	Campinense	Internacional-PB	Internacional-PB	True
+pb	2010	GER	GER	GER	Campinense	Campinense	Campinense	Atlético-PB;Queimadense	Atlético-PB;Queimadense	True
+pb	2011	GER	GER	GER	Campinense	Campinense	Campinense	Desportiva Guarabira;Miramar-PB	Desportiva Guarabira;Miramar-PB	True
+pb	2012	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB	Esporte de Patos;Flamengo-PB	Esporte de Patos;Flamengo-PB	True
+pb	2013	GER	GER	CALC	CSP	CSP	Campinense			True
+pb	2014	CALC	CALC	CALC	Auto Esporte	Auto Esporte	Auto Esporte			True
+pb	2015	CALC	CALC	CALC	Treze	Treze	Treze			True
+pb	2016	GER	GER	GER	Sousa	Sousa	Sousa	Esporte de Patos;Santa Cruz-PB	Esporte de Patos;Santa Cruz-PB	True
+pb	2017	CALC	CALC	CALC	Campinense	Campinense	Campinense	Internacional-PB;Serra Branca-PB	Internacional-PB;Serra Branca-PB	True
+pb	2018	CALC	CALC	CALC	Serrano-PB	Treze	Treze	Auto Esporte;Desportiva Guarabira	Auto Esporte;Desportiva Guarabira	True
+pb	2019	CALC	CALC	CALC	Atlético-PB	Atlético-PB	Atlético-PB			True
+pb	2020	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB	CSP;Sport Jacaraú	CSP;Sport Jacaraú	True
+pb	2021	CALC	CALC	CALC	Botafogo-PB	Botafogo-PB	Botafogo-PB	Perilima	Perilima	True
+pb	2022	GER	GER	GER	Sousa	Sousa	Sousa	Atlético-PB;Sport Jacaraú	Atlético-PB;Sport Jacaraú	True
+pb	2023	GER	GER	GER	Botafogo-PB	Botafogo-PB	Botafogo-PB	Auto Esporte;Queimadense	Auto Esporte;Queimadense	True
+pb	2024	CALC	CALC	CALC	Treze	Treze	Treze	São Paulo Crystal	São Paulo Crystal	True
+pb	2025	CALC	CALC	CALC	Serra Branca-PB	Serra Branca-PB	Serra Branca-PB			True
+pb	2026	CALC	CALC	CALC	Campinense	Campinense	Campinense	Confiança-PB;Pombal EC	Confiança-PB;Pombal EC	True
+pe	1915	CALC	CALC	CALC	Torre	Torre	Torre			True
+pe	1916	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1917	CALC	CALC	CALC	Casa Forte	Casa Forte	Casa Forte			True
+pe	1918	GER	GER	GER	Sport	Sport	Sport			True
+pe	1919	GER	GER	GER	Náutico	Náutico	Náutico			True
+pe	1920	CALC	CALC	CALC	Torre	Torre	Torre			True
+pe	1921	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1922	GER	GER	GER	Torre	Torre	Torre			True
+pe	1923	CALC	CALC	CALC	Torre	Torre	Torre			True
+pe	1924	CALC	CALC	CALC	Torre	Torre	Torre			True
+pe	1925	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1926	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1927	GER	GER	GER	Flamengo Recife	Flamengo Recife	Flamengo Recife			True
+pe	1928	GER	GER	GER	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1929	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1930	GER	GER	GER	Encruzilhada	Encruzilhada	Encruzilhada			True
+pe	1931	GER	GER	GER	Flamengo Recife	Flamengo Recife	Flamengo Recife			True
+pe	1932	CALC	CALC	CALC	Flamengo Recife	Flamengo Recife	Flamengo Recife			True
+pe	1933	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1934	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1935	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1936	GER	GER	GER	Náutico	Náutico	Náutico			True
+pe	1937	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1938	CALC	CALC	CALC	Great Western	Great Western	Great Western			True
+pe	1939	CALC	CALC	CALC	Tramways-PE	Tramways-PE	Tramways-PE			True
+pe	1940	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1941	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1942	CALC	CALC	CALC	América-PE	América-PE	América-PE			True
+pe	1943	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1944	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1945	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1946	CALC	CALC	CALC	América-PE	América-PE	América-PE			True
+pe	1947	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1948	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1949	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1950	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1951	CALC	CALC	CALC	América-PE	América-PE	América-PE			True
+pe	1952	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1953	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1954	CALC	CALC	CALC	Auto Esporte-PE	Auto Esporte-PE	Auto Esporte-PE			True
+pe	1955	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1956	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1957	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1958	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1959	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1960	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1961	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1962	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1963	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1964	CALC	CALC	CALC	Central	Central	Central			True
+pe	1965	CALC	CALC	CALC	Íbis	Íbis	Íbis			True
+pe	1966	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1967	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1968	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1969	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1970	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1971	GER	GER	GER	Náutico	Náutico	Náutico			True
+pe	1972	GER	GER	GER	Náutico	Náutico	Náutico			True
+pe	1973	GER	GER	GER	Náutico	Náutico	Náutico			True
+pe	1974	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1975	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1976	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1977	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1978	CALC	CALC	CALC	América-PE	América-PE	América-PE			True
+pe	1979	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1980	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1981	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1982	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1983	GER	GER	GER	Sport	Sport	Sport			True
+pe	1984	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1985	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1986	GER	GER	GER	Central	Central	Central			True
+pe	1987	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1988	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1989	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1990	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1991	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1992	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1993	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1994	GER	GER	GER	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	1995	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	1996	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1997	CALC	CALC	CALC	Santo Amaro-PE	Santo Amaro-PE	Santo Amaro-PE			True
+pe	1998	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	1999	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	2000	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	2001	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	2002	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	2003	CALC	CALC	CALC	Náutico	Náutico	Náutico	Intercontinental	Intercontinental	True
+pe	2004	CALC	CALC	CALC	Sport	Sport	Sport	AGA;Central	AGA;Central	True
+pe	2005	GER	GER	GER	Sport	Sport	Sport	Petrolina;Santo Amaro-PE	Petrolina;Santo Amaro-PE	True
+pe	2006	CALC	CALC	CALC	Ypiranga-PE	Ypiranga-PE	Ypiranga-PE	Estudantes	Estudantes	True
+pe	2007	GER	GER	GER	Náutico	Náutico	Náutico	Belo Jardim;Cabense	Belo Jardim;Cabense	True
+pe	2008	CALC	CALC	CALC	Central	Central	Central	Centro Limoeirense;Vera Cruz-PE	Centro Limoeirense;Vera Cruz-PE	True
+pe	2009	GER	GER	GER	Santa Cruz	Santa Cruz	Santa Cruz	Petrolina;Serrano-PE	Petrolina;Serrano-PE	True
+pe	2010	GER	GER	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	2011	GER	GER	GER	Náutico	Náutico	Náutico	Cabense;Vitória das Tabocas	Cabense;Vitória das Tabocas	True
+pe	2012	GER	GER	GER	Salgueiro	Salgueiro	Salgueiro	América-PE;Araripina	América-PE;Araripina	True
+pe	2013	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+pe	2014	CALC	CALC	CALC	Salgueiro	Salgueiro	Salgueiro			True
+pe	2015	CALC	CALC	CALC	Central	Sport	Sport			True
+pe	2016	CALC	CALC	CALC	Náutico	Náutico	Náutico	Pesqueira;Porto-PE	Pesqueira;Porto-PE	True
+pe	2017	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+pe	2018	CALC	CALC	CALC	Sport	Sport	Sport			True
+pe	2019	CALC	CALC	CALC	Salgueiro	Afogados da Ingazeira	Afogados da Ingazeira	América-PE;Flamengo-PE	América-PE;Flamengo-PE	True
+pe	2020	CALC	CALC	CALC	Náutico	Náutico	Náutico	Decisão;Petrolina	Decisão;Petrolina	True
+pe	2021	GER	GER	GER	Salgueiro	Salgueiro	Salgueiro	Central;Vitória das Tabocas	Central;Vitória das Tabocas	True
+pe	2022	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz	Sete de Setembro-PE;Vera Cruz-PE	Sete de Setembro-PE;Vera Cruz-PE	True
+pe	2023	CALC	CALC	CALC	Petrolina	Petrolina	Petrolina	Belo Jardim;Caruaru City;Íbis	Belo Jardim;Caruaru City;Íbis	True
+pe	2024	CALC	CALC	CALC	Santa Cruz	Retrô FC	Retrô FC	Flamengo-PE;Porto-PE	Flamengo-PE;Porto-PE	True
+pe	2025	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz	Afogados da Ingazeira;Central;Petrolina	Afogados da Ingazeira;Central;Petrolina	True
+pe	2026	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz	Jaguar	Jaguar	True
+pi	1950	CALC	CALC	CALC	Artístico	Artístico	Artístico			True
+pi	1955	CALC	CALC	CALC	Auto Esporte-PI	Auto Esporte-PI	Auto Esporte-PI			True
+pi	1960	GER	GER	GER	Flamengo-PI	Flamengo-PI	Flamengo-PI			True
+pi	1961	CALC	CALC	GER	Auto Esporte-PI	Auto Esporte-PI	Comercial-PI			True
+pi	1962	GER	GER	GER	Piauí	Piauí	Piauí			True
+pi	1963	GER	GER	GER	Flamengo-PI	Flamengo-PI	Flamengo-PI	Rio Negro-PI	Rio Negro-PI	True
+pi	1964	GER	GER	GER	Caiçara	Caiçara	Caiçara	Auto Esporte-PI	Auto Esporte-PI	True
+pi	1965	GER	GER	GER	Comercial-PI	Comercial-PI	Comercial-PI	Caiçara	Caiçara	True
+pi	1970	GER	GER	GER	River-PI	River-PI	River-PI			True
+pi	1971	GER	GER	GER	Piauí	Piauí	Piauí			True
+pi	1973	CALC	CALC	CALC	Flamengo-PI	Flamengo-PI	Flamengo-PI			True
+pi	1974	GER	GER	GER	Parnaíba	Parnaíba	Parnaíba			True
+pi	1975	CALC	CALC	CALC	Flamengo-PI	Flamengo-PI	Flamengo-PI			True
+pi	1976	CALC	CALC	CALC	Tiradentes-PI	Tiradentes-PI	Tiradentes-PI			True
+pi	1977	CALC	CALC	CALC	Botafogo-PI	Botafogo-PI	Botafogo-PI			True
+pi	1978	CALC	CALC	CALC	Tiradentes-PI	Tiradentes-PI	Tiradentes-PI			True
+pi	1980	CALC	CALC	CALC	Flamengo-PI	Flamengo-PI	Flamengo-PI			True
+pi	1981	GER	GER	GER	Tiradentes-PI	Tiradentes-PI	Tiradentes-PI			True
+pi	1983	CALC	CALC	CALC	Flamengo-PI	Flamengo-PI	Flamengo-PI			True
+pi	1984	CALC	CALC	CALC	Auto Esporte-PI	Auto Esporte-PI	Auto Esporte-PI			True
+pi	1986	GER	GER	GER	Piauí	Piauí	Piauí			True
+pi	1987	CALC	CALC	CALC	River-PI	River-PI	River-PI			True
+pi	1988	CALC	CALC	CALC	River-PI	River-PI	River-PI			True
+pi	1989	CALC	CALC	CALC	Flamengo-PI	Flamengo-PI	Flamengo-PI			True
+pi	1990	GER	GER	GER	Auto Esporte-PI	Auto Esporte-PI	Auto Esporte-PI			True
+pi	1991	CALC	CALC	CALC	Flamengo-PI	Flamengo-PI	Flamengo-PI			True
+pi	1995	CALC	CALC	CALC	Parnaíba	Parnaíba	Parnaíba			True
+pi	1996	CALC	CALC	CALC	Paysandu-PI	Paysandu-PI	Paysandu-PI			True
+pi	1997	CALC	CALC	CALC	River-PI	River-PI	River-PI			True
+pi	1998	CALC	CALC	CALC	Oeiras AC	Oeiras AC	Oeiras AC			True
+pi	1999	CALC	CALC	CALC	Flamengo-PI	Flamengo-PI	Flamengo-PI			True
+pi	2000	CALC	CALC	CALC	Flamengo-PI	Flamengo-PI	Flamengo-PI			True
+pi	2001	CALC	CALC	CALC	Flamengo-PI	Flamengo-PI	Flamengo-PI			True
+pi	2002	CALC	CALC	CALC	Piauí	Piauí	Piauí			True
+pi	2003	CALC	CALC	CALC	River-PI	River-PI	River-PI	4 de Julho;Corisabbá;Oeiras AC;Picos	4 de Julho;Corisabbá;Oeiras AC;Picos	True
+pi	2004	GER	GER	GER	4 de Julho	4 de Julho	4 de Julho	Comercial-PI;Oeiras AC	Comercial-PI;Oeiras AC	True
+pi	2005	CALC	CALC	CALC	River-PI	River-PI	River-PI	Flamengo-PI;Oeiras AC	Flamengo-PI;Oeiras AC	True
+pi	2006	CALC	CALC	CALC	4 de Julho	4 de Julho	4 de Julho			True
+pi	2007	GER	GER	GER	Parnaíba	Parnaíba	Parnaíba	Corisabbá;Flamengo-PI	Corisabbá;Flamengo-PI	True
+pi	2008	GER	GER	GER	Comercial-PI	Comercial-PI	Comercial-PI	Caiçara;Piauí	Caiçara;Piauí	True
+pi	2009	CALC	CALC	CALC	Picos	Picos	Picos			True
+pi	2010	GER	GER	CALC	Picos	Picos	Picos			True
+pi	2011	GER	GER	GER	Parnaíba	Parnaíba	Parnaíba			True
+pi	2012	GER	GER	GER	Comercial-PI	Comercial-PI	Comercial-PI			True
+pi	2013	GER	GER	GER	Flamengo-PI	Flamengo-PI	Flamengo-PI			True
+pi	2014	CALC	CALC	CALC	Parnaíba	Parnaíba	Parnaíba			True
+pi	2015	CALC	CALC	CALC	Parnaíba	Parnaíba	Parnaíba			True
+pi	2016	CALC	CALC	CALC	Parnaíba	Parnaíba	Parnaíba	Caiçara;Corisabbá	Caiçara;Corisabbá	True
+pi	2017	CALC	CALC	CALC	River-PI	River-PI	River-PI			True
+pi	2018	CALC	CALC	CALC	4 de Julho	4 de Julho	4 de Julho			True
+pi	2019	CALC	CALC	CALC	4 de Julho	4 de Julho	4 de Julho			True
+pi	2020	CALC	CALC	CALC	Altos	Altos	Altos	Piauí;Timon-PI	Piauí;Timon-PI	True
+pi	2021	CALC	CALC	CALC	4 de Julho	4 de Julho	4 de Julho	Picos;Tiradentes-PI	Picos;Tiradentes-PI	True
+pi	2022	CALC	CALC	CALC	Altos	Altos	Altos			True
+pi	2023	CALC	CALC	CALC	Altos	Altos	Altos	Comercial-PI;Ferroviário-PI	Comercial-PI;Ferroviário-PI	True
+pi	2024	CALC	CALC	CALC	River-PI	River-PI	River-PI	Corisabbá;Picos	Corisabbá;Picos	True
+pi	2025	CALC	CALC	CALC	Altos	Altos	Altos			True
+pi	2026	CALC	CALC	CALC	Fluminense-PI	Fluminense-PI	Fluminense-PI	Parnaíba	Parnaíba	True
+pr	1915	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba			True
+pr	1916	CALC	CALC	CALC	Água Verde	Água Verde	Água Verde			True
+pr	1917	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba			True
+pr	1918	CALC	CALC	CALC	Internacional-PR	Internacional-PR	Internacional-PR			True
+pr	1919	CALC	CALC	CALC	Água Verde FBC	Água Verde FBC	Água Verde FBC			True
+pr	1920	GER	GER	GER	Água Verde	Água Verde	Água Verde			True
+pr	1921	CALC	CALC	CALC	Água Verde	Água Verde	Água Verde			True
+pr	1922	CALC	CALC	CALC	Internacional-PR	Internacional-PR	Internacional-PR			True
+pr	1923	CALC	CALC	CALC	Palestra Itália	Palestra Itália	Palestra Itália			True
+pr	1924	CALC	CALC	CALC	Água Verde	Água Verde	Água Verde			True
+pr	1925	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba			True
+pr	1926	GER	GER	GER	Coritiba	Coritiba	Coritiba			True
+pr	1927	CALC	CALC	CALC	Palestra Itália	Palestra Itália	Palestra Itália			True
+pr	1928	GER	GER	GER	Coritiba	Coritiba	Coritiba			True
+pr	1929	CALC	CALC	CALC	Paranaguá	Paranaguá	Paranaguá			True
+pr	1930	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba			True
+pr	1931	CALC	CALC	CALC	Palestra Itália	Palestra Itália	Palestra Itália			True
+pr	1932	CALC	CALC	CALC	Operário-PR	Operário-PR	Operário-PR			True
+pr	1933	CALC	CALC	CALC	Britânia	Britânia	Britânia			True
+pr	1934	CALC	CALC	CALC	Britânia	Britânia	Britânia			True
+pr	1935	CALC	CALC	CALC	Oceania	Oceania	Oceania			True
+pr	1936	CALC	CALC	CALC	Guarani-PR	Guarani-PR	Guarani-PR			True
+pr	1937	CALC	CALC	CALC	Iraty	Iraty	Iraty			True
+pr	1938	CALC	CALC	CALC	Rio Branco-PR	Rio Branco-PR	Rio Branco-PR			True
+pr	1939	CALC	CALC	CALC	Ferroviário-PR	Ferroviário-PR	Ferroviário-PR			True
+pr	1940	GER	GER	GER	Ferroviário-PR	Ferroviário-PR	Ferroviário-PR			True
+pr	1941	CALC	CALC	PAG	Jacarezinho	Jacarezinho	Jacarezinho			True
+pr	1942	GER	GER	GER	Athletico-PR	Athletico-PR	Athletico-PR			True
+pr	1943	GER	GER	GER	Água Verde	Água Verde	Água Verde			True
+pr	1944	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba			True
+pr	1945	CALC	CALC	CALC	Água Verde	Água Verde	Água Verde			True
+pr	1946	CALC	CALC	CALC	Athletico-PR	Athletico-PR	Athletico-PR			True
+pr	1947	CALC	CALC	CALC	Ferroviário-PR	Ferroviário-PR	Ferroviário-PR			True
+pr	1948	CALC	CALC	CALC	Jacarezinho	Jacarezinho	Jacarezinho			True
+pr	1949	GER	GER	GER	Água Verde	Água Verde	Água Verde			True
+pr	1950	GER	GER	GER	Jacarezinho	Jacarezinho	Jacarezinho			True
+pr	1951	GER	GER	GER	Água Verde	Água Verde	Água Verde			True
+pr	1952	GER	GER	GER	Jacarezinho	Jacarezinho	Jacarezinho			True
+pr	1953	CALC	CALC	CALC	Athletico-PR	Athletico-PR	Athletico-PR			True
+pr	1954	CALC	CALC	CALC	Água Verde	Água Verde	Água Verde			True
+pr	1955	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba			True
+pr	1956	GER	GER	GER	Monte Alegre	Monte Alegre	Monte Alegre			True
+pr	1957	GER	GER	GER	Athletico-PR	Athletico-PR	Athletico-PR			True
+pr	1958	GER	GER	GER	Coritiba	Coritiba	Coritiba			True
+pr	1959	CALC	CALC	CALC	Arapongas FC	Arapongas FC	Arapongas FC			True
+pr	1960	CALC	CALC	CALC	Água Verde	Água Verde	Água Verde			True
+pr	1961	GER	GER	GER	Jacarezinho	Jacarezinho	Jacarezinho			True
+pr	1962	GER	GER	GER	Cambaraense	Cambaraense	Cambaraense			True
+pr	1963	CALC	CALC	CALC	Cambará	Cambará	Cambará			True
+pr	1964	CALC	CALC	CALC	Cambará	Cambará	Cambará			True
+pr	1965	CALC	CALC	CALC	Londrina	Londrina	Londrina	Arapongas FC;Britânia;CAFE;Cambará;Cambé;Caramuru;Comercial-PR;Estrela do Norte-PR;Guarani-PR;Jacarezinho;Jandaia;Mandaguari;Nacional-PR;Operário-PR;Palestra Itália;Ribeirão Claro;Rio Branco-PR;União Olímpico	Arapongas FC;Britânia;CAFE;Cambará;Cambé;Caramuru;Comercial-PR;Estrela do Norte-PR;Guarani-PR;Jacarezinho;Jandaia;Mandaguari;Nacional-PR;Operário-PR;Palestra Itália;Ribeirão Claro;Rio Branco-PR;União Olímpico	True
+pr	1966	GER	GER	GER	São Paulo-PR	São Paulo-PR	São Paulo-PR	Arapongas FC	Arapongas FC	True
+pr	1967	GER	GER	GER	Coritiba	Coritiba	Coritiba			True
+pr	1968	CALC	CALC	CALC	Apucarana	Apucarana	Apucarana			True
+pr	1969	CALC	CALC	CALC	União Bandeirante	União Bandeirante	União Bandeirante			True
+pr	1970	CALC	CALC	CALC	Grêmio Oeste	Grêmio Oeste	Grêmio Oeste			True
+pr	1971	CALC	CALC	CALC	Colorado-PR	Colorado-PR	Colorado-PR			True
+pr	1972	GER	GER	GER	Colorado-PR	Colorado-PR	Colorado-PR			True
+pr	1973	CALC	CALC	CALC	Pontagrossense	Pontagrossense	Pontagrossense			True
+pr	1974	CALC	CALC	CALC	Athletico-PR	Athletico-PR	Athletico-PR			True
+pr	1975	CALC	CALC	CALC	Athletico-PR	Athletico-PR	Athletico-PR			True
+pr	1976	CALC	PAG	PAG	Londrina	Londrina	Londrina			True
+pr	1977	CALC	CALC	CALC	Athletico-PR	Athletico-PR	Athletico-PR			True
+pr	1978	CALC	CALC	CALC	Londrina	Londrina	Londrina			True
+pr	1979	CALC	PAG	PAG	Athletico-PR	Athletico-PR	Athletico-PR	Rio Branco-PR	Rio Branco-PR	True
+pr	1980	CALC	CALC	CALC	Londrina	Londrina	Londrina			True
+pr	1981	CALC	CALC	CALC	Athletico-PR	Matsubara	Athletico-PR			True
+pr	1982	CALC	CALC	CALC	Londrina	Londrina	Londrina	Paranavaí	Paranavaí	True
+pr	1983	GER	GER	GER	Londrina	Londrina	Londrina	Operário-PR	Operário-PR	True
+pr	1984	CALC	CALC	CALC	Colorado-PR	Colorado-PR	Colorado-PR			True
+pr	1985	GER	GER	GER	Coritiba	Coritiba	Coritiba	Pato Branco	Pato Branco	True
+pr	1986	GER	GER	GER	Londrina	Londrina	Londrina	Toledo FC	Toledo FC	True
+pr	1987	CALC	CALC	CALC	Londrina	Londrina	Londrina	União Bandeirante	União Bandeirante	True
+pr	1988	CALC	CALC	CALC	Cascavel	Cascavel	Cascavel	Matsubara	Matsubara	True
+pr	1989	CALC	CALC	CALC	Athletico-PR	Athletico-PR	Athletico-PR			True
+pr	1990	CALC	CALC	CALC	Paraná	Paraná	Paraná			True
+pr	1991	CALC	CALC	CALC	Grêmio Maringá	Grêmio Maringá	Grêmio Maringá	Arapongas;Batel;Goioerê;Iguaçu;Mixto Bordô;Paranavaí;Pato Branco;Platinense;Umuarama;União Bandeirante	Arapongas;Batel;Goioerê;Iguaçu;Mixto Bordô;Paranavaí;Pato Branco;Platinense;Umuarama;União Bandeirante	True
+pr	1992	CALC	CALC	CALC	Paraná	Paraná	Paraná	Comercial-PR;Pato Branco	Comercial-PR;Pato Branco	True
+pr	1993	CALC	CALC	CALC	Athletico-PR	Athletico-PR	Athletico-PR			True
+pr	1994	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba	Iguaçu;Operário-PR	Iguaçu;Operário-PR	True
+pr	1995	CALC	CALC	CALC	Matsubara	Matsubara	Matsubara	Apucarana	Apucarana	True
+pr	1996	CALC	CALC	CALC	Athletico-PR	Athletico-PR	Athletico-PR			True
+pr	1997	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba	Mixto Bordô;Platinense	Mixto Bordô;Platinense	True
+pr	1998	CALC	CALC	CALC	Paraná	Paraná	Paraná	Londrina;Maringá FC 1995	Londrina;Maringá FC 1995	True
+pr	1999	CALC	CALC	CALC	Athletico-PR	Athletico-PR	Athletico-PR	Iraty;Matsubara	Iraty;Matsubara	True
+pr	2000	CALC	CALC	CALC	Paraná	Paraná	Paraná			True
+pr	2001	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba	Francisco Beltrão	Francisco Beltrão	True
+pr	2002	GER	GER	GER	Londrina	Londrina	Londrina			True
+pr	2002 Supercampeonato	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba			True
+pr	2003	GER	GER	GER	Londrina	Londrina	Londrina	Cascavel CR;Portuguesa Londrinense	Cascavel CR;Portuguesa Londrinense	True
+pr	2004	CALC	CALC	CALC	Cianorte	Cianorte	Cianorte	Grêmio Maringá;Prudentópolis EC	Grêmio Maringá;Prudentópolis EC	True
+pr	2005	CALC	CALC	CALC	Iraty	Iraty	Iraty	Engenheiro Beltrão;Império Toledo	Engenheiro Beltrão;Império Toledo	True
+pr	2006	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba	Francisco Beltrão;Toledo	Francisco Beltrão;Toledo	True
+pr	2007	GER	GER	GER	Coritiba	Coritiba	Coritiba	Nacional-PR;Roma Apucarana	Nacional-PR;Roma Apucarana	True
+pr	2008	CALC	CALC	CALC	Toledo	Toledo	Toledo	Iguaçu;Portuguesa Londrinense	Iguaçu;Portuguesa Londrinense	True
+pr	2009	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba	Foz do Iguaçu;Iguaçu;Londrina	Foz do Iguaçu;Iguaçu;Londrina	True
+pr	2010	GER	GER	GER	Iraty	Iraty	Iraty	Engenheiro Beltrão;Nacional-PR;Serrano-PR;Toledo	Engenheiro Beltrão;Nacional-PR;Serrano-PR;Toledo	True
+pr	2011	GER	GER	GER	Operário-PR	Operário-PR	Operário-PR	Cascavel CR;Paraná	Cascavel CR;Paraná	True
+pr	2012	GER	GER	GER	Arapongas	Arapongas	Arapongas	Iraty;Roma Apucarana	Iraty;Roma Apucarana	True
+pr	2013	GER	GER	GER	Londrina	Londrina	Londrina	Nacional-PR;Paranavaí	Nacional-PR;Paranavaí	True
+pr	2014	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba	Cianorte;Toledo	Cianorte;Toledo	True
+pr	2015	CALC	CALC	CALC	Londrina	Londrina	Londrina			True
+pr	2016	CALC	CALC	CALC	Paraná	Paraná	Paraná	Maringá;Operário-PR	Maringá;Operário-PR	True
+pr	2017	CALC	CALC	CALC	Londrina	Londrina	Londrina			True
+pr	2018	CALC	CALC	CALC	Foz do Iguaçu	Foz do Iguaçu	Foz do Iguaçu			True
+pr	2019	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba			True
+pr	2020	CALC	CALC	CALC	FC Cascavel	FC Cascavel	FC Cascavel			True
+pr	2021	GER	GER	GER	Operário-PR	Operário-PR	Operário-PR	Cascavel CR;Toledo	Cascavel CR;Toledo	True
+pr	2022	CALC	CALC	CALC	Operário-PR	Operário-PR	Operário-PR	Paraná;União Beltrão	Paraná;União Beltrão	True
+pr	2023	CALC	CALC	CALC	Operário-PR	Operário-PR	Operário-PR	Foz do Iguaçu;Rio Branco-PR	Foz do Iguaçu;Rio Branco-PR	True
+pr	2024	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba	Galo Maringá 2020;PSTC	Galo Maringá 2020;PSTC	True
+pr	2025	GER	GER	GER	Londrina	Londrina	Londrina	Paraná;Rio Branco-PR	Paraná;Rio Branco-PR	True
+pr	2026	CALC	CALC	CALC	Athletico-PR	Athletico-PR	Athletico-PR			True
+rj	1906	CALC	CALC	CALC	Rio Cricket	Rio Cricket	Rio Cricket			True
+rj	1907	CALC	CALC	CALC	Football and Athletic	Football and Athletic	Football and Athletic			True
+rj	1908	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1909	CALC	CALC	CALC	América-RJ	América-RJ	América-RJ			True
+rj	1910	GER	GER	GER	América-RJ	América-RJ	América-RJ			True
+rj	1911	CALC	CALC	CALC	Rio Cricket	Rio Cricket	Rio Cricket			True
+rj	1912 AFRJ	CALC	CALC	CALC	Paulistano-RJ	Paulistano-RJ	Paulistano-RJ			True
+rj	1912 LMSA	CALC	CALC	CALC	América-RJ	América-RJ	América-RJ			True
+rj	1913	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1914	GER	GER	GER	Botafogo	Botafogo	Botafogo			True
+rj	1915	CALC	CALC	CALC	América-RJ	América-RJ	América-RJ			True
+rj	1916	CALC	CALC	CALC	Bangu	Bangu	Bangu			True
+rj	1917	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo			True
+rj	1918	CALC	CALC	CALC	São Cristóvão	São Cristóvão	São Cristóvão			True
+rj	1919	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo	Carioca FC	Carioca FC	True
+rj	1920	GER	GER	GER	América-RJ	América-RJ	América-RJ			True
+rj	1921	CALC	CALC	CALC	Andarahy	Andarahy	Andarahy			True
+rj	1922	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+rj	1923	CALC	CALC	CALC	São Cristóvão	São Cristóvão	São Cristóvão			True
+rj	1924 AMEA	CALC	CALC	CALC	São Cristóvão	São Cristóvão	São Cristóvão			True
+rj	1924 LMDT	CALC	CALC	CALC	Engenho de Dentro	Engenho de Dentro	Engenho de Dentro			True
+rj	1925	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+rj	1926	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+rj	1927	GER	GER	GER	América-RJ	América-RJ	América-RJ			True
+rj	1928	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo			True
+rj	1929	CALC	CALC	CALC	São Cristóvão	São Cristóvão	São Cristóvão			True
+rj	1930	CALC	CALC	CALC	América-RJ	América-RJ	América-RJ			True
+rj	1931	CALC	CALC	CALC	Bangu	Bangu	Bangu			True
+rj	1932	CALC	CALC	CALC	Andarahy	Andarahy	Andarahy			True
+rj	1933 AMEA	CALC	CALC	CALC	Andarahy	Andarahy	Andarahy			True
+rj	1933 LCF	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+rj	1934 AMEA	CALC	PAG	PAG	Olaria	Olaria	Olaria			True
+rj	1934 LCF	CALC	CALC	CALC	Bangu	Bangu	Bangu			True
+rj	1935 FMD	CALC	CALC	CALC	Andarahy	Andarahy	Andarahy			True
+rj	1935 LCF	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo			True
+rj	1936 FMD	CALC	CALC	CALC	São Cristóvão	São Cristóvão	São Cristóvão			True
+rj	1936 LCF	CALC	CALC	CALC	América-RJ	América-RJ	América-RJ			True
+rj	1937	GER	GER	GER	Vasco	Vasco	Vasco			True
+rj	1937 FMD	GER	GER	GER	Vasco	Vasco	Vasco			True
+rj	1938	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1939	GER	GER	GER	São Cristóvão	São Cristóvão	São Cristóvão			True
+rj	1940	GER	GER	GER	Vasco	Vasco	Vasco			True
+rj	1941	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1942	GER	GER	GER	Fluminense	Fluminense	Fluminense			True
+rj	1943	GER	GER	GER	São Cristóvão	São Cristóvão	São Cristóvão			True
+rj	1944	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1945	CALC	CALC	CALC	América-RJ	América-RJ	América-RJ			True
+rj	1946	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo			True
+rj	1947	GER	GER	GER	América-RJ	América-RJ	América-RJ			True
+rj	1948	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo			True
+rj	1949	GER	GER	GER	Flamengo	Flamengo	Flamengo			True
+rj	1950	GER	GER	GER	Bangu	Bangu	Bangu			True
+rj	1951	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1952	GER	GER	GER	Fluminense	Fluminense	Fluminense			True
+rj	1953	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1954	CALC	CALC	CALC	Bangu	Bangu	Bangu			True
+rj	1955	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+rj	1956	GER	GER	GER	Botafogo	Botafogo	Botafogo			True
+rj	1957	GER	GER	GER	Flamengo	Flamengo	Flamengo			True
+rj	1958	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1959	CALC	CALC	CALC	Bangu	Bangu	Bangu			True
+rj	1960	GER	GER	GER	Botafogo	Botafogo	Botafogo			True
+rj	1961	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+rj	1962	GER	GER	GER	Fluminense	Fluminense	Fluminense			True
+rj	1963	CALC	CALC	CALC	Bangu	Bangu	Bangu			True
+rj	1964	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo	Campo Grande-RJ;Canto do Rio;Madureira;Olaria;São Cristóvão	Campo Grande-RJ;Canto do Rio;Madureira;Olaria;São Cristóvão	True
+rj	1965	GER	GER	GER	Fluminense	Fluminense	Fluminense			True
+rj	1966	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+rj	1967	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+rj	1968	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo			True
+rj	1969	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1970	CALC	CALC	CALC	América-RJ	América-RJ	América-RJ			True
+rj	1971	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo			True
+rj	1972	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+rj	1973	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+rj	1974	CALC	CALC	CALC	América-RJ	América-RJ	América-RJ			True
+rj	1975	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+rj	1976	CALC	CALC	CALC	América-RJ	América-RJ	América-RJ			True
+rj	1977	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+rj	1978	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+rj	1979	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1979 Especial	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+rj	1980	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo			True
+rj	1981	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1982	CALC	CALC	CALC	América-RJ	América-RJ	América-RJ			True
+rj	1983	CALC	CALC	CALC	Bangu	Bangu	Bangu	Bonsucesso;São Cristóvão	Bonsucesso;São Cristóvão	True
+rj	1984	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+rj	1985	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo	Bonsucesso;Volta Redonda	Bonsucesso;Volta Redonda	True
+rj	1986	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+rj	1987	CALC	CALC	CALC	Bangu	Bangu	Bangu			True
+rj	1988	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+rj	1989	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+rj	1990	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+rj	1991	CALC	CALC	CALC	Mesquita	Mesquita	Mesquita			True
+rj	1992	CALC	CALC	CALC	Entrerriense	Entrerriense	Entrerriense			True
+rj	1993	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo	América de Três Rios;Bonsucesso;Entrerriense;Goytacaz;São Cristóvão	América de Três Rios;Bonsucesso;Entrerriense;Goytacaz;São Cristóvão	True
+rj	1994	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense	Campo Grande-RJ;Itaperuna	Campo Grande-RJ;Itaperuna	True
+rj	1995	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1996	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+rj	1997	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo			True
+rj	1998	CALC	PAG	PAG	Fluminense	Fluminense	Fluminense	Itaperuna	Itaperuna	True
+rj	1999	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+rj	2000	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo	Itaperuna;Serrano	Itaperuna;Serrano	True
+rj	2001	CALC	CALC	CALC	Americano-RJ	Americano-RJ	Americano-RJ	Cabofriense	Cabofriense	True
+rj	2002	CALC	CALC	CALC	Bangu	Bangu	Bangu			True
+rj	2003	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo	Volta Redonda	Volta Redonda	True
+rj	2004	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense	Bangu	Bangu	True
+rj	2005	CALC	CALC	CALC	Americano-RJ	Americano-RJ	Americano-RJ	Olaria	Olaria	True
+rj	2006	CALC	GER	GER	América-RJ	América-RJ	América-RJ	Portuguesa-RJ	Portuguesa-RJ	True
+rj	2007	CALC	CALC	CALC	Madureira	Madureira	Madureira	Nova Iguaçu	Nova Iguaçu	True
+rj	2008	GER	GER	GER	Fluminense	Fluminense	Fluminense	América-RJ;Cardoso Moreira	América-RJ;Cardoso Moreira	True
+rj	2009	GER	GER	GER	Vasco	Vasco	Vasco	Cabofriense;Mesquita	Cabofriense;Mesquita	True
+rj	2010	GER	GER	GER	Fluminense	Fluminense	Fluminense	Friburguense;Tigres do Brasil	Friburguense;Tigres do Brasil	True
+rj	2011	GER	GER	GER	Botafogo	Botafogo	Botafogo	América-RJ;Cabofriense	América-RJ;Cabofriense	True
+rj	2012	CALC	GER	GER	Vasco	Flamengo	Flamengo	Americano-RJ;Bonsucesso	Americano-RJ;Bonsucesso	True
+rj	2013	GER	GER	GER	Fluminense	Fluminense	Fluminense	Olaria;Quissamã	Olaria;Quissamã	True
+rj	2014	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense	Audax Rio;Duque de Caxias	Audax Rio;Duque de Caxias	True
+rj	2015	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo	Barra Mansa;Nova Iguaçu	Barra Mansa;Nova Iguaçu	True
+rj	2016	GER	GER	GER	Flamengo	Flamengo	Flamengo	América-RJ;Friburguense	América-RJ;Friburguense	True
+rj	2017	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+rj	2018	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo		América-RJ;Bonsucesso	True
+rj	2019	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense	América-RJ;Goytacaz	América-RJ;Goytacaz	True
+rj	2020	CALC	CALC	CALC	Volta Redonda	Volta Redonda	Volta Redonda			True
+rj	2021	CALC	CALC	CALC	Portuguesa-RJ	Portuguesa-RJ	Portuguesa-RJ	Americano-RJ;América-RJ;Cabofriense;Friburguense;Macaé;Sampaio Corrêa-RJ	Americano-RJ;América-RJ;Cabofriense;Friburguense;Macaé;Sampaio Corrêa-RJ	True
+rj	2022	CALC	GER	CALC	Botafogo	Vasco	Botafogo	Volta Redonda	Volta Redonda	True
+rj	2023	CALC	CALC	CALC	Vasco	Vasco	Vasco	Resende	Resende	True
+rj	2024	GER	GER	GER	Vasco	Vasco	Vasco	Audax Rio	Audax Rio	True
+rj	2025	CALC	CALC	CALC	Volta Redonda	Volta Redonda	Volta Redonda			True
+rj	2026	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+rn	1919	GER	GER	GER	ABC	ABC	ABC			True
+rn	1920	GER	GER	GER	Atlético Potiguar	Atlético Potiguar	Atlético Potiguar			True
+rn	1927	GER	GER	GER	Natal Sport Club	Natal Sport Club	Natal Sport Club			True
+rn	1928	GER	GER	GER	Alecrim	Alecrim	Alecrim			True
+rn	1929	CALC	CALC	CALC	Sport Club Natal	Sport Club Natal	Sport Club Natal			True
+rn	1930	CALC	CALC	CALC	Sport Club Natal	Sport Club Natal	Sport Club Natal			True
+rn	1931	CALC	CALC	CALC	Sport Club Natal	Sport Club Natal	Sport Club Natal			True
+rn	1932	CALC	CALC	CALC	América-RN	América-RN	América-RN			True
+rn	1933	CALC	CALC	CALC	Sport Club Natal	Sport Club Natal	Sport Club Natal			True
+rn	1934	CALC	CALC	CALC	Sport Club Natal	Sport Club Natal	Sport Club Natal			True
+rn	1939	CALC	CALC	CALC	Paissandu	Paissandu	Paissandu			True
+rn	1941	CALC	CALC	CALC	América-RN	América-RN	América-RN			True
+rn	1943	CALC	GER	GER	Atlético Potiguar	ABC	ABC			True
+rn	1944	CALC	PAG	PAG	Santa Cruz Esporte e Cultura	Santa Cruz Esporte e Cultura	Santa Cruz Esporte e Cultura			True
+rn	1945	CALC	CALC	CALC	Santa Cruz Esporte e Cultura	Santa Cruz Esporte e Cultura	Santa Cruz Esporte e Cultura			True
+rn	1947	CALC	CALC	CALC	América-RN	América-RN	América-RN			True
+rn	1948	CALC	CALC	CALC	Potiguar de Parnamirim	Potiguar de Parnamirim	Potiguar de Parnamirim			True
+rn	1949	GER	GER	GER	União de Parnamirim	União de Parnamirim	União de Parnamirim			True
+rn	1950	CALC	CALC	CALC	América-RN	América-RN	América-RN			True
+rn	1951	CALC	CALC	CALC	Santa Cruz Esporte e Cultura	Santa Cruz Esporte e Cultura	Santa Cruz Esporte e Cultura			True
+rn	1952	CALC	CALC	CALC	Riachuelo-RN	Riachuelo-RN	Riachuelo-RN			True
+rn	1953	CALC	GER	CALC	Santa Cruz Esporte e Cultura	Santa Cruz Esporte e Cultura	Santa Cruz Esporte e Cultura			True
+rn	1954	GER	GER	GER	Alecrim	Alecrim	Alecrim			True
+rn	1955	GER	GER	GER	Alecrim	Alecrim	Alecrim			True
+rn	1956	CALC	CALC	CALC	Riachuelo-RN	Riachuelo-RN	Riachuelo-RN			True
+rn	1957	CALC	CALC	CALC	Alecrim	Alecrim	Alecrim			True
+rn	1958	CALC	GER	GER	Riachuelo-RN	Riachuelo-RN	Riachuelo-RN			True
+rn	1959	GER	GER	GER	Santa Cruz Esporte e Cultura	Santa Cruz Esporte e Cultura	Santa Cruz Esporte e Cultura			True
+rn	1960	CALC	GER	GER	Riachuelo-RN	Riachuelo-RN	Riachuelo-RN			True
+rn	1961	CALC	GER	GER	Riachuelo-RN	Riachuelo-RN	Riachuelo-RN			True
+rn	1962	GER	GER	GER	Riachuelo-RN	Riachuelo-RN	Riachuelo-RN			True
+rn	1963	CALC	GER	GER	Globo SC	Globo SC	Globo SC			True
+rn	1964	CALC	GER	GER	Ferroviário-RN	Ferroviário-RN	Ferroviário-RN			True
+rn	1965	CALC	GER	GER	Ferroviário-RN	Ferroviário-RN	Ferroviário-RN			True
+rn	1966	CALC	GER	GER	Riachuelo-RN	América-RN	América-RN			True
+rn	1967	CALC	CALC	CALC	ABC	ABC	ABC			True
+rn	1968	GER	GER	GER	América-RN	América-RN	América-RN			True
+rn	1969	CALC	GER	GER	Alecrim	Alecrim	Alecrim	Racing-RN	Racing-RN	True
+rn	1970	CALC	PAG	PAG	Ferroviário-RN	Alecrim	Alecrim			True
+rn	1971	CALC	GER	GER	Força e Luz-RN	Força e Luz-RN	Força e Luz-RN			True
+rn	1972	CALC	GER	GER	Força e Luz-RN	América-RN	América-RN			True
+rn	1973	CALC	GER	GER	Força e Luz-RN	Força e Luz-RN	Força e Luz-RN			True
+rn	1974	CALC	CALC	CALC	Força e Luz-RN	Força e Luz-RN	Força e Luz-RN			True
+rn	1975	GER	GER	GER	Potiguar	Potiguar	Potiguar			True
+rn	1976	CALC	GER	GER	Potiguar	Potiguar	Potiguar			True
+rn	1977	CALC	CALC	CALC	Potiguar	Potiguar	Potiguar			True
+rn	1978	GER	GER	GER	Potiguar	Potiguar	Potiguar			True
+rn	1979	CALC	GER	GER	Baraúnas	Baraúnas	Baraúnas			True
+rn	1980	CALC	GER	GER	Baraúnas	Baraúnas	Baraúnas	Potiguar	Potiguar	True
+rn	1981	CALC	GER	GER	Baraúnas	Baraúnas	Baraúnas			True
+rn	1982	GER	GER	GER	ABC	ABC	ABC			True
+rn	1983	CALC	CALC	CALC	Alecrim	Alecrim	Alecrim			True
+rn	1984	GER	GER	GER	Baraúnas	Baraúnas	Baraúnas			True
+rn	1985	GER	GER	GER	ABC	ABC	ABC			True
+rn	1986	CALC	GER	GER	América-RN	América-RN	América-RN			True
+rn	1987	CALC	CALC	CALC	Potiguar	Potiguar	Potiguar			True
+rn	1988	CALC	CALC	CALC	Baraúnas	Baraúnas	Baraúnas			True
+rn	1989	CALC	GER	GER	Alecrim	Alecrim	Alecrim			True
+rn	1990	GER	GER	GER	Alecrim	Alecrim	Alecrim			True
+rn	1991	CALC	GER	GER	Potiguar	Potiguar	Potiguar			True
+rn	1992	CALC	CALC	CALC	Desportiva Vale do Açu	Desportiva Vale do Açu	Desportiva Vale do Açu			True
+rn	1993	GER	GER	GER	Coríntians-RN	Coríntians-RN	Coríntians-RN			True
+rn	1994	CALC	CALC	CALC	Coríntians-RN	Coríntians-RN	Coríntians-RN			True
+rn	1995	CALC	CALC	CALC	América-RN	América-RN	América-RN			True
+rn	1996	CALC	CALC	CALC	Caicó	Caicó	Caicó			True
+rn	1997	CALC	GER	CALC	Potiguar	Potiguar	Potiguar			True
+rn	1998	GER	GER	GER	Baraúnas	Baraúnas	Baraúnas			True
+rn	1999	CALC	CALC	CALC	Baraúnas	Baraúnas	Baraúnas			True
+rn	2000	CALC	CALC	CALC	América-RN	América-RN	América-RN			True
+rn	2001	CALC	CALC	CALC	ABC	ABC	ABC			True
+rn	2002	CALC	CALC	CALC	São Gonçalo-RN	São Gonçalo-RN	São Gonçalo-RN			True
+rn	2003	CALC	CALC	CALC	Coríntians-RN	Coríntians-RN	Coríntians-RN			True
+rn	2004	CALC	CALC	CALC	São Gonçalo-RN	São Gonçalo-RN	São Gonçalo-RN	Atlético Piranhas;Potengi	Atlético Piranhas;Potengi	True
+rn	2005	CALC	CALC	CALC	ASSU	ASSU	ASSU	Pauferrense	Pauferrense	True
+rn	2006	CALC	CALC	CALC	América-RN	América-RN	América-RN	Potyguar Seridoense	Potyguar Seridoense	True
+rn	2007	CALC	CALC	CALC	Potiguar	Potiguar	Potiguar	São Gonçalo-RN	São Gonçalo-RN	True
+rn	2008	CALC	CALC	CALC	América-RN	América-RN	América-RN			True
+rn	2009	CALC	CALC	CALC	ABC	ABC	ABC			True
+rn	2010	GER	GER	GER	América-RN	América-RN	América-RN	Potyguar Seridoense	Potyguar Seridoense	True
+rn	2011	GER	GER	GER	América-RN	América-RN	América-RN	Centenário Pauferrense	Centenário Pauferrense	True
+rn	2012	CALC	CALC	CALC	Baraúnas	Baraúnas	Baraúnas			True
+rn	2013	CALC	CALC	CALC	ABC	ABC	ABC	Potyguar Seridoense	Potyguar Seridoense	True
+rn	2014	CALC	CALC	CALC	Alecrim	Alecrim	Alecrim	ASSU	ASSU	True
+rn	2015	CALC	CALC	CALC	Globo FC	Globo FC	Globo FC			True
+rn	2016	CALC	CALC	CALC	Globo FC	Globo FC	Globo FC			True
+rn	2017	CALC	CALC	CALC	Potiguar	América-RN	América-RN			True
+rn	2018	CALC	CALC	CALC	Santa Cruz de Natal	Santa Cruz de Natal	Santa Cruz de Natal			True
+rn	2019	CALC	CALC	CALC	Potiguar	Potiguar	Potiguar			True
+rn	2020	CALC	CALC	CALC	Força e Luz-RN	Força e Luz-RN	Força e Luz-RN			True
+rn	2021	CALC	CALC	CALC	Santa Cruz de Natal	Santa Cruz de Natal	Santa Cruz de Natal			True
+rn	2022	CALC	CALC	CALC	Potiguar	Potiguar	Potiguar			True
+rn	2023	CALC	CALC	CALC	Potiguar	Potiguar	Potiguar			True
+rn	2024	CALC	CALC	CALC	Potiguar	Potiguar	Potiguar			True
+rn	2025	CALC	CALC	CALC	Laguna	Laguna	Laguna			True
+rn	2026	CALC	CALC	CALC	Potiguar	Potiguar	Potiguar	Globo FC	Globo FC;Potyguar Seridoense	True
+ro	1946	GER	GER	GER	Nacional-RO	Nacional-RO	Nacional-RO			True
+ro	1951	GER	GER	GER	Bancrévea	Bancrévea	Bancrévea			True
+ro	1954	CALC	CALC	CALC	Ypiranga-RO	Ypiranga-RO	Ypiranga-RO			True
+ro	1955	CALC	CALC	CALC	Ypiranga-RO	Ypiranga-RO	Ypiranga-RO			True
+ro	1973	CALC	CALC	CALC	None	None	None			True
+ro	1975	CALC	CALC	GER	Ypiranga-RO	Ypiranga-RO	Cruzeiro-RO			True
+ro	1976	GER	GER	GER	Ferroviário-RO	Ferroviário-RO	Ferroviário-RO			True
+ro	1982	CALC	CALC	CALC	Ypiranga-RO	Ypiranga-RO	Ypiranga-RO			True
+ro	1983	CALC	CALC	CALC	São Domingos-RO	São Domingos-RO	São Domingos-RO			True
+ro	1984	CALC	CALC	CALC	Moto Clube-RO	Moto Clube-RO	Moto Clube-RO			True
+ro	1985	GER	GER	GER	Moto Clube-RO	Moto Clube-RO	Moto Clube-RO	CAV;Grêmio (Pimenta Bueno)	CAV;Grêmio (Pimenta Bueno)	True
+ro	1986	GER	GER	GER	Moto Clube-RO	Moto Clube-RO	Moto Clube-RO			True
+ro	1987	CALC	CALC	CALC	Botafogo-RO	Botafogo-RO	Botafogo-RO			True
+ro	1991	GER	GER	GER	Rio Branco-RO	Rio Branco-RO	Rio Branco-RO			True
+ro	1992	CALC	CALC	CALC	Vilhena	Vilhena	Vilhena			True
+ro	1993	CALC	CALC	CALC	Ji-Paraná	Ji-Paraná	Ji-Paraná			True
+ro	1994	GER	GER	GER	Flamengo-RO	Flamengo-RO	Flamengo-RO			True
+ro	1995	GER	GER	GER	SE Ariquemes	SE Ariquemes	SE Ariquemes			True
+ro	1996	GER	GER	GER	Grêmio (Espigão do Oeste)	Grêmio (Espigão do Oeste)	Grêmio (Espigão do Oeste)			True
+ro	1997	CALC	CALC	CALC	Vilhena	Vila Nova (Ji-Paraná)	Vilhena			True
+ro	1998	CALC	CALC	CALC	Guajará	Guajará	Guajará			True
+ro	1999	CALC	CALC	CALC	Genus	Genus	Genus			True
+ro	2000	CALC	CALC	CALC	Pinheiros-RO	Pinheiros-RO	Pinheiros-RO			True
+ro	2001	CALC	CALC	CALC	Genus	Genus	Genus			True
+ro	2002	CALC	CALC	CALC	Ji-Paraná	Ji-Paraná	Ji-Paraná			True
+ro	2003	CALC	CALC	CALC	Guajará	Guajará	Guajará			True
+ro	2004	CALC	CALC	CALC	Cruzeiro-RO	Cruzeiro-RO	Cruzeiro-RO			True
+ro	2005	CALC	CALC	CALC	União Cacoalense	União Cacoalense	União Cacoalense	Cruzeiro-RO	Cruzeiro-RO	True
+ro	2006	CALC	CALC	CALC	União Cacoalense	União Cacoalense	União Cacoalense	Shallon	Shallon	True
+ro	2007	GER	GER	GER	Vilhena	Vilhena	Vilhena	Ji-Paraná	Ji-Paraná	True
+ro	2008	GER	GER	GER	Jaruense	Jaruense	Jaruense	União Cacoalense	União Cacoalense	True
+ro	2009	GER	GER	GER	Ariquemes	Ariquemes	Ariquemes	Pimentense	Pimentense	True
+ro	2010	CALC	PAG	CALC	Rolim de Moura	Rolim de Moura	Rolim de Moura	Cruzeiro-RO;Genus	Cruzeiro-RO;Genus	True
+ro	2011	GER	GER	GER	Vilhena	Vilhena	Vilhena			True
+ro	2012	GER	GER	GER	Vilhena	Vilhena	Vilhena	Rolim de Moura;União Cacoalense	Rolim de Moura;União Cacoalense	True
+ro	2013	GER	GER	GER	Genus	Genus	Genus	Ji-Paraná	Ji-Paraná	True
+ro	2014	CALC	CALC	CALC	Pimentense	Pimentense	Pimentense			True
+ro	2015	CALC	CALC	CALC	Ji-Paraná	Ji-Paraná	Ji-Paraná			True
+ro	2016	CALC	CALC	CALC	Real Ariquemes	Real Ariquemes	Real Ariquemes			True
+ro	2017	CALC	CALC	CALC	Vilhena	Vilhena	Vilhena			True
+ro	2018	CALC	CALC	CALC	Rondoniense	Rondoniense	Rondoniense			True
+ro	2019	CALC	CALC	CALC	Real Ariquemes	Real Ariquemes	Real Ariquemes			True
+ro	2020	CALC	CALC	CALC	Ji-Paraná	Ji-Paraná	Ji-Paraná			True
+ro	2021	CALC	CALC	CALC	União Cacoalense	União Cacoalense	União Cacoalense	Genus;Ji-Paraná	Genus;Ji-Paraná	True
+ro	2022	CALC	CALC	CALC	Genus	Genus	Genus	Pimentense	Pimentense	True
+ro	2023	CALC	CALC	CALC	Real Ariquemes	Real Ariquemes	Real Ariquemes	Rondoniense	Rondoniense	True
+ro	2024	CALC	CALC	CALC	Vilhena	Vilhena	Vilhena			True
+ro	2025	CALC	CALC	CALC	Ji-Paraná	Ji-Paraná	Ji-Paraná			True
+ro	2026	CALC	CALC	CALC	Ji-Paraná	Ji-Paraná	Ji-Paraná			True
+rr	1953	CALC	CALC	CALC	Operário-RR	Operário-RR	Operário-RR			True
+rr	1954	CALC	CALC	CALC	Rio Branco-RR	Rio Branco-RR	Rio Branco-RR			True
+rr	1961	GER	GER	GER	Flamengo-RR	Flamengo-RR	Flamengo-RR			True
+rr	1970	CALC	CALC	CALC	None	None	None			True
+rr	1974	CALC	CALC	CALC	GAS	GAS	GAS			True
+rr	1977	CALC	CALC	CALC	None	None	None			True
+rr	1978	CALC	CALC	CALC	Baré	Baré	Baré			True
+rr	1981	CALC	CALC	CALC	GAS	GAS	GAS			True
+rr	1983	CALC	CALC	CALC	River-RR	River-RR	River-RR			True
+rr	1984	CALC	CALC	CALC	River-RR	River-RR	River-RR			True
+rr	1985	CALC	CALC	CALC	Náutico-RR	Náutico-RR	Náutico-RR			True
+rr	1986	GER	GER	GER	Atlético Roraima	Atlético Roraima	Atlético Roraima			True
+rr	1995	CALC	CALC	CALC	Progresso-RR	Progresso-RR	Progresso-RR			True
+rr	1996	CALC	CALC	CALC	Atlético Roraima	Atlético Roraima	Atlético Roraima			True
+rr	1997	CALC	CALC	CALC	Progresso-RR	Progresso-RR	Progresso-RR			True
+rr	1998	CALC	CALC	CALC	Progresso-RR	Progresso-RR	Progresso-RR			True
+rr	1999	CALC	CALC	CALC	Atlético Roraima	Atlético Roraima	Atlético Roraima			True
+rr	2000	CALC	CALC	CALC	Baré	Baré	Baré			True
+rr	2001	CALC	CALC	CALC	Baré	Baré	Baré			True
+rr	2002	CALC	CALC	CALC	Rio Negro-RR	Rio Negro-RR	Rio Negro-RR			True
+rr	2003	CALC	CALC	CALC	São Raimundo-RR	São Raimundo-RR	São Raimundo-RR			True
+rr	2004	GER	GER	GER	River-RR	River-RR	River-RR			True
+rr	2005	CALC	CALC	CALC	Baré	Baré	Baré			True
+rr	2006	CALC	CALC	CALC	Náutico-RR	Náutico-RR	Náutico-RR			True
+rr	2007	GER	GER	GER	São Raimundo-RR	São Raimundo-RR	São Raimundo-RR			True
+rr	2008	GER	GER	GER	Baré	Baré	Baré			True
+rr	2009	GER	GER	GER	Progresso-RR	Progresso-RR	Progresso-RR			True
+rr	2010	GER	GER	GER	São Raimundo-RR	São Raimundo-RR	São Raimundo-RR			True
+rr	2011	CALC	CALC	CALC	Atlético Roraima	Atlético Roraima	Atlético Roraima			True
+rr	2012	GER	GER	GER	Real-RR	Real-RR	Real-RR			True
+rr	2013	CALC	PAG	CALC	Baré	Baré	Baré			True
+rr	2014	CALC	CALC	CALC	Baré	Baré	Baré			True
+rr	2015	CALC	CALC	CALC	Baré	Baré	Baré			True
+rr	2016	CALC	CALC	CALC	Náutico-RR	Náutico-RR	Náutico-RR			True
+rr	2017	CALC	CALC	CALC	Atlético Roraima	Atlético Roraima	Atlético Roraima			True
+rr	2018	CALC	CALC	CALC	Baré	Baré	Baré			True
+rr	2019	CALC	CALC	CALC	Atlético Roraima	Atlético Roraima	Atlético Roraima			True
+rr	2020	CALC	CALC	CALC	Rio Negro-RR	Rio Negro-RR	Rio Negro-RR			True
+rr	2021	CALC	CALC	CALC	Atlético Roraima	Atlético Roraima	Atlético Roraima			True
+rr	2022	CALC	CALC	CALC	Real-RR	Real-RR	Real-RR			True
+rr	2023	CALC	CALC	CALC	Real-RR	Real-RR	Real-RR			True
+rr	2024	CALC	CALC	CALC	Monte Roraima	Monte Roraima	Monte Roraima			True
+rr	2025	CALC	CALC	CALC	Baré	Baré	Baré			True
+rr	2026	CALC	CALC	CALC	São Raimundo-RR	São Raimundo-RR	São Raimundo-RR	Atlético Roraima	Atlético Roraima	True
+rs	1919	CALC	CALC	CALC	None	None	None			True
+rs	1920	CALC	CALC	CALC	Uruguaiana	Uruguaiana	Uruguaiana			True
+rs	1921	CALC	CALC	CALC	Brasil de Pelotas	Brasil de Pelotas	Brasil de Pelotas			True
+rs	1922	CALC	CALC	CALC	Guarany-RS	Guarany-RS	Guarany-RS			True
+rs	1925	CALC	CALC	CALC	Guarany de Bagé	Guarany de Bagé	Guarany de Bagé			True
+rs	1926	CALC	CALC	CALC	Guarany (Cachoeira do Sul)	Guarany (Cachoeira do Sul)	Guarany (Cachoeira do Sul)			True
+rs	1927	CALC	CALC	CALC	14 de Julho	14 de Julho	14 de Julho			True
+rs	1928	CALC	CALC	CALC	Gaúcho	Gaúcho	Gaúcho			True
+rs	1929	CALC	CALC	CALC	Riograndense	Riograndense	Riograndense			True
+rs	1930	CALC	CALC	CALC	Guarani de Alegrete	Guarani de Alegrete	Guarani de Alegrete			True
+rs	1931	CALC	CALC	CALC	Brasil de Pelotas	Brasil de Pelotas	Brasil de Pelotas			True
+rs	1932	CALC	CALC	CALC	Santa Cruz-RS	Santa Cruz-RS	Santa Cruz-RS			True
+rs	1933	CALC	CALC	CALC	Novo Hamburgo	Novo Hamburgo	Novo Hamburgo			True
+rs	1934	CALC	CALC	CALC	FC Riograndense	FC Riograndense	FC Riograndense			True
+rs	1935	CALC	CALC	CALC	Grêmio Santanense	Grêmio Santanense	Grêmio Santanense			True
+rs	1936	CALC	CALC	CALC	Novo Hamburgo	FC Riograndense	FC Riograndense			True
+rs	1937	CALC	CALC	CALC	Novo Hamburgo	Novo Hamburgo	Novo Hamburgo			True
+rs	1938	CALC	CALC	CALC	Riograndense	Riograndense	Riograndense			True
+rs	1939	CALC	CALC	CALC	Gaúcho	Gaúcho	Gaúcho			True
+rs	1940	CALC	CALC	CALC	Riograndense	Riograndense	Riograndense			True
+rs	1941	CALC	CALC	CALC	Riograndense	Riograndense	Riograndense			True
+rs	1942	CALC	CALC	CALC	Brasil de Pelotas	Brasil de Pelotas	Brasil de Pelotas			True
+rs	1943	CALC	CALC	CALC	Guarany de Bagé	Guarany de Bagé	Guarany de Bagé			True
+rs	1944	CALC	CALC	CALC	Cachoeira	Cachoeira	Cachoeira			True
+rs	1945	CALC	CALC	CALC	Esperança-RS	Esperança-RS	Esperança-RS			True
+rs	1946	CALC	CALC	CALC	Grêmio Santanense	Grêmio Santanense	Grêmio Santanense			True
+rs	1947	CALC	CALC	CALC	Guarany de Bagé	Guarany de Bagé	Guarany de Bagé			True
+rs	1948	CALC	CALC	CALC	Cachoeira	Cachoeira	Cachoeira			True
+rs	1949	CALC	CALC	CALC	Brasil de Pelotas	Brasil de Pelotas	Brasil de Pelotas			True
+rs	1950	CALC	CALC	CALC	Brasil de Pelotas	Brasil de Pelotas	Brasil de Pelotas			True
+rs	1951	CALC	CALC	CALC	Rio Grande	Rio Grande	Rio Grande			True
+rs	1952	CALC	CALC	CALC	Brasil de Pelotas	Brasil de Pelotas	Brasil de Pelotas			True
+rs	1953	CALC	CALC	CALC	Uruguaiana	Uruguaiana	Uruguaiana			True
+rs	1954	CALC	CALC	CALC	Ferro Carril	Ferro Carril	Ferro Carril			True
+rs	1955	CALC	CALC	CALC	Cruzeiro (São Gabriel)	Cruzeiro (São Gabriel)	Cruzeiro (São Gabriel)			True
+rs	1956	CALC	CALC	CALC	Cruzeiro (São Gabriel)	Cruzeiro (São Gabriel)	Cruzeiro (São Gabriel)			True
+rs	1957	CALC	CALC	CALC	FC Riograndense	FC Riograndense	FC Riograndense			True
+rs	1958	CALC	CALC	CALC	14 de Julho	14 de Julho	14 de Julho			True
+rs	1959	CALC	CALC	CALC	Santa Cruz-RS	Santa Cruz-RS	Santa Cruz-RS			True
+rs	1960	CALC	CALC	CALC	Nacional (São Leopoldo)	Nacional (São Leopoldo)	Nacional (São Leopoldo)			True
+rs	1961	CALC	CALC	CALC	Farroupilha	Farroupilha	Farroupilha			True
+rs	1962	CALC	CALC	CALC	Flamengo-RS	Flamengo-RS	Flamengo-RS			True
+rs	1963	CALC	CALC	CALC	Brasil de Pelotas	Brasil de Pelotas	Brasil de Pelotas			True
+rs	1964	CALC	CALC	CALC	Juventude	Juventude	Juventude			True
+rs	1965	GER	GER	GER	Novo Hamburgo	Novo Hamburgo	Novo Hamburgo			True
+rs	1966	CALC	CALC	CALC	Juventude	Juventude	Juventude	Flamengo-RS	Flamengo-RS	True
+rs	1967	GER	GER	GER	Farroupilha	Farroupilha	Farroupilha	Novo Hamburgo	Novo Hamburgo	True
+rs	1968	CALC	CALC	CALC	Cruzeiro-RS	Cruzeiro-RS	Cruzeiro-RS	Riograndense	Riograndense	True
+rs	1969	CALC	CALC	CALC	Flamengo-RS	Flamengo-RS	Flamengo-RS			True
+rs	1970	CALC	CALC	CALC	Flamengo-RS	Flamengo-RS	Flamengo-RS			True
+rs	1971	CALC	CALC	CALC	Esportivo-RS	Esportivo-RS	Esportivo-RS			True
+rs	1972	CALC	CALC	CALC	Brasil de Pelotas	Brasil de Pelotas	Brasil de Pelotas			True
+rs	1973	CALC	CALC	CALC	Inter de Santa Maria	Inter de Santa Maria	Inter de Santa Maria			True
+rs	1974	CALC	CALC	CALC	Caxias	Atlético-RS	Atlético-RS			True
+rs	1975	CALC	CALC	CALC	Santa Cruz-RS	Santa Cruz-RS	Santa Cruz-RS			True
+rs	1976	CALC	CALC	CALC	Esportivo-RS	Esportivo-RS	Esportivo-RS			True
+rs	1977	CALC	CALC	CALC	Juventude	Juventude	Juventude	Cachoeira;Estrela-RS;Gaúcho;Riograndense;São Paulo-RS;Ypiranga-RS	Cachoeira;Estrela-RS;Gaúcho;Riograndense;São Paulo-RS;Ypiranga-RS	True
+rs	1978	CALC	CALC	CALC	Caxias	Caxias	Caxias			True
+rs	1979	CALC	CALC	CALC	Internacional	Internacional	Internacional			True
+rs	1980	CALC	CALC	CALC	Inter de Santa Maria	Inter de Santa Maria	Inter de Santa Maria			True
+rs	1981	CALC	CALC	CALC	Inter de Santa Maria	Inter de Santa Maria	Inter de Santa Maria	São Gabriel	São Gabriel	True
+rs	1982	CALC	CALC	CALC	Esportivo-RS	Esportivo-RS	Esportivo-RS			True
+rs	1983	CALC	CALC	CALC	Grêmio	Grêmio	Grêmio			True
+rs	1984	CALC	CALC	CALC	Brasil de Pelotas	Brasil de Pelotas	Brasil de Pelotas			True
+rs	1985	CALC	CALC	CALC	Novo Hamburgo	Novo Hamburgo	Novo Hamburgo			True
+rs	1986	CALC	CALC	CALC	Juventude	Juventude	Juventude			True
+rs	1987	CALC	GER	GER	Esportivo-RS	Esportivo-RS	Esportivo-RS			True
+rs	1988	CALC	CALC	CALC	Pelotas	Pelotas	Pelotas	Brasil de Pelotas;Guarany-RS	Brasil de Pelotas;Guarany-RS	True
+rs	1989	CALC	CALC	CALC	Juventude	Juventude	Juventude	Inter de Santa Maria	Inter de Santa Maria	True
+rs	1990	CALC	CALC	CALC	Internacional	Internacional	Internacional	Novo Hamburgo	Novo Hamburgo	True
+rs	1991	CALC	CALC	CALC	Juventude	Juventude	Juventude			True
+rs	1992	CALC	CALC	CALC	Pelotas	Pelotas	Pelotas			True
+rs	1993	CALC	CALC	CALC	Juventude	Juventude	Juventude			True
+rs	1994	GER	GER	GER	Ypiranga-RS	Ypiranga-RS	Ypiranga-RS			True
+rs	1995	CALC	CALC	CALC	Juventude	Juventude	Juventude	Bagé;Brasil de Pelotas;Lajeadense;Santa Cruz-RS	Bagé;Brasil de Pelotas;Lajeadense;Santa Cruz-RS	True
+rs	1996	CALC	CALC	CALC	Santo Ângelo	Santo Ângelo	Santo Ângelo	Atlético-RS;Guarani V. Aires;Pratense;Rio Grande	Atlético-RS;Guarani V. Aires;Pratense;Rio Grande	True
+rs	1997	CALC	CALC	CALC	Grêmio	Brasil de Pelotas	Brasil de Pelotas	14 de Julho;Esportivo-RS;Grêmio;SE São Borja	14 de Julho;Esportivo-RS;Grêmio Santanense;SE São Borja	False
+rs	1998	CALC	CALC	CALC	Veranópolis	Veranópolis	Veranópolis	Brasil de Pelotas;Farroupilha;Glória;Taquariense	Brasil de Pelotas;Farroupilha;Glória;Taquariense	True
+rs	1999	CALC	CALC	CALC	Veranópolis	Veranópolis	Veranópolis			True
+rs	2000	CALC	CALC	CALC	Internacional	Internacional	Internacional	Avenida;Inter de Santa Maria;Rio Grande	Avenida;Inter de Santa Maria;Rio Grande	True
+rs	2001	CALC	CALC	CALC	Caxias	Pelotas	Caxias	Avenida;Novo Hamburgo	Avenida;Novo Hamburgo	True
+rs	2002	CALC	CALC	CALC	Juventude	Juventude	Juventude	São Paulo-RS	São Paulo-RS	True
+rs	2003	CALC	CALC	CALC	São Gabriel	São Gabriel	São Gabriel	Palmeirense;São Luiz	Palmeirense;São Luiz	True
+rs	2004	CALC	CALC	CALC	Glória	Glória	Glória	Pelotas;Santo Ângelo	Pelotas;Santo Ângelo	True
+rs	2005	CALC	CALC	CALC	Glória	Glória	Glória			True
+rs	2006	CALC	CALC	CALC	Juventude	Juventude	Juventude			True
+rs	2007	CALC	PAG	PAG	Veranópolis	Veranópolis	Veranópolis	Gaúcho;Glória;Grêmio São José;Guarani V. Aires	Gaúcho;Glória;Grêmio São José;Guarani V. Aires	True
+rs	2008	CALC	PAG	PAG	Inter de Santa Maria	Inter de Santa Maria	Inter de Santa Maria	Guarany de Bagé	Guarany de Bagé	True
+rs	2009	GER	GER	GER	Ypiranga-RS	Ypiranga-RS	Ypiranga-RS	Brasil de Pelotas;Sapucaiense	Brasil de Pelotas;Sapucaiense	True
+rs	2010	GER	GER	GER	Caxias	Caxias	Caxias	Avenida;Esportivo-RS	Avenida;Esportivo-RS	True
+rs	2011	CALC	CALC	CALC	Juventude	Juventude	Juventude	Porto Alegre-RS	Porto Alegre-RS	True
+rs	2012	CALC	CALC	CALC	Grêmio	Grêmio	Grêmio	Avenida;Ypiranga-RS	Avenida;Ypiranga-RS	True
+rs	2013	CALC	CALC	CALC	São Luiz	São Luiz	São Luiz			True
+rs	2014	CALC	CALC	CALC	Brasil de Pelotas	Brasil de Pelotas	Brasil de Pelotas			True
+rs	2015	GER	GER	GER	Brasil de Pelotas	Brasil de Pelotas	Brasil de Pelotas	Avenida;Caxias;União Frederiquense	Avenida;Caxias;União Frederiquense	True
+rs	2016	GER	GER	GER	Grêmio	Grêmio	Grêmio	Aimoré;Glória;Lajeadense	Aimoré;Glória;Lajeadense	True
+rs	2017	CALC	CALC	CALC	Caxias	Caxias	Caxias			True
+rs	2018	CALC	CALC	CALC	São José-RS	São José-RS	São José-RS			True
+rs	2019	CALC	CALC	CALC	Caxias	Caxias	Caxias	Avenida;Veranópolis	Avenida;Veranópolis	True
+rs	2020	CALC	CALC	CALC	Internacional	Internacional	Internacional			True
+rs	2021	GER	GER	GER	Juventude	Juventude	Juventude	Esportivo-RS;Pelotas	Esportivo-RS;Pelotas	True
+rs	2022	CALC	CALC	CALC	Internacional	Internacional	Internacional	Guarany de Bagé;União Frederiquense	Guarany de Bagé;União Frederiquense	True
+rs	2023	GER	GER	GER	Internacional	Internacional	Internacional	Aimoré;Esportivo-RS	Aimoré;Esportivo-RS	True
+rs	2024	GER	GER	GER	Internacional	Internacional	Internacional	Novo Hamburgo;Santa Cruz-RS	Novo Hamburgo;Santa Cruz-RS	True
+rs	2025	CALC	CALC	CALC	Ypiranga-RS	Ypiranga-RS	Ypiranga-RS			True
+rs	2026	CALC	CALC	CALC	São Luiz	São Luiz	São Luiz			True
+sc	1924	CALC	CALC	CALC	Internato	Internato	Internato			True
+sc	1927	CALC	CALC	CALC	Figueirense	Figueirense	Figueirense			True
+sc	1929	CALC	CALC	CALC	None	None	None			True
+sc	1930	CALC	CALC	CALC	Brusquense	Brusquense	Brusquense			True
+sc	1931	CALC	CALC	CALC	Brasil de Tijucas	Brasil de Tijucas	Brasil de Tijucas			True
+sc	1932	CALC	CALC	CALC	Brasil de Tijucas	Brasil de Tijucas	Brasil de Tijucas			True
+sc	1935	CALC	CALC	CALC	Avaí	Avaí	Avaí			True
+sc	1936	CALC	CALC	CALC	Atlético Catarinense de Florianópolis	Atlético Catarinense de Florianópolis	Atlético Catarinense de Florianópolis			True
+sc	1937	CALC	CALC	CALC	Avaí	Avaí	Avaí			True
+sc	1938	CALC	CALC	CALC	Avaí	Avaí	Avaí			True
+sc	1939	CALC	CALC	CALC	Caxias-SC	Caxias-SC	Caxias-SC			True
+sc	1940	CALC	CALC	CALC	Paysandu-SC	Paysandu-SC	Paysandu-SC			True
+sc	1941	CALC	CALC	CALC	Brusquense	Brusquense	Brusquense			True
+sc	1942	CALC	CALC	CALC	Brusquense	Brusquense	Brusquense			True
+sc	1944	CALC	CALC	CALC	Blumenau	Blumenau	Blumenau			True
+sc	1947	CALC	CALC	CALC	Operário-SC	Operário-SC	Operário-SC			True
+sc	1948	CALC	CALC	CALC	Ipiranga-SC	Ipiranga-SC	Ipiranga-SC			True
+sc	1949	CALC	CALC	CALC	Juventus (Porto União)	Juventus (Porto União)	Juventus (Porto União)			True
+sc	1950	CALC	CALC	CALC	Duque de Caxias-SC	Duque de Caxias-SC	Duque de Caxias-SC			True
+sc	1951	CALC	CALC	PAG	Olímpico-SC	Hercílio Luz	Olímpico-SC			True
+sc	1952	CALC	CALC	CALC	Grêmio-SC	Grêmio-SC	Grêmio-SC			True
+sc	1953	CALC	CALC	CALC	Baependi	Baependi	Baependi			True
+sc	1954	CALC	CALC	CALC	Cruzeiro-SC	Cruzeiro-SC	Cruzeiro-SC			True
+sc	1955	CALC	CALC	CALC	None	None	None			True
+sc	1956	CALC	CALC	CALC	América-SC	América-SC	América-SC			True
+sc	1957	CALC	CALC	CALC	Ypiranga-SC	Ypiranga-SC	Ypiranga-SC			True
+sc	1958	CALC	CALC	CALC	Marcílio Dias	Marcílio Dias	Marcílio Dias			True
+sc	1959	CALC	CALC	CALC	América-SC	América-SC	América-SC			True
+sc	1960	CALC	CALC	CALC	Avaí	Avaí	Avaí			True
+sc	1961	CALC	CALC	CALC	América-SC	América-SC	América-SC			True
+sc	1962	CALC	CALC	CALC	Carlos Renaux	Carlos Renaux	Carlos Renaux			True
+sc	1963	CALC	CALC	CALC	Caxias-SC	Caxias-SC	Caxias-SC			True
+sc	1964	CALC	CALC	CALC	Metropol	Metropol	Metropol			True
+sc	1965	CALC	CALC	CALC	Marcílio Dias	Marcílio Dias	Marcílio Dias			True
+sc	1966	CALC	CALC	CALC	Metropol	Metropol	Metropol			True
+sc	1967	CALC	CALC	CALC	Guarani (Lages)	Guarani (Lages)	Guarani (Lages)			True
+sc	1968	CALC	CALC	CALC	Metropol	Metropol	Metropol			True
+sc	1969	CALC	CALC	CALC	Blumenau	Blumenau	Blumenau			True
+sc	1970	CALC	CALC	CALC	Próspera	Próspera	Próspera			True
+sc	1971	CALC	CALC	CALC	Juventus de Rio do Sul	Juventus de Rio do Sul	Juventus de Rio do Sul			True
+sc	1972	CALC	CALC	CALC	América-SC	América-SC	América-SC			True
+sc	1973	CALC	CALC	CALC	Figueirense	Figueirense	Figueirense			True
+sc	1974	CALC	CALC	CALC	Avaí	Avaí	Avaí			True
+sc	1975	CALC	CALC	CALC	Chapecoense	Chapecoense	Chapecoense			True
+sc	1976	CALC	CALC	CALC	Avaí	Avaí	Avaí			True
+sc	1977	CALC	CALC	CALC	Criciúma	Criciúma	Criciúma			True
+sc	1978	CALC	CALC	CALC	Internacional-SC	Internacional-SC	Internacional-SC			True
+sc	1979	CALC	CALC	CALC	Criciúma	Criciúma	Criciúma			True
+sc	1980	CALC	CALC	CALC	Joaçaba EC	Joaçaba EC	Joaçaba EC			True
+sc	1981	CALC	CALC	CALC	Figueirense	Figueirense	Figueirense			True
+sc	1982	CALC	CALC	CALC	Marcílio Dias	Marcílio Dias	Marcílio Dias			True
+sc	1983	CALC	CALC	CALC	Criciúma	Criciúma	Criciúma			True
+sc	1984	CALC	CALC	CALC	Blumenau	Blumenau	Blumenau			True
+sc	1985	CALC	CALC	CALC	Figueirense	Figueirense	Figueirense	Blumenau;Juventus de Rio do Sul;Paysandu-SC	Blumenau;Juventus de Rio do Sul;Paysandu-SC	True
+sc	1986	CALC	CALC	CALC	Joinville	Joinville	Joinville	Figueirense	Figueirense	True
+sc	1987	CALC	CALC	CALC	Chapecoense	Chapecoense	Chapecoense			True
+sc	1988	CALC	CALC	CALC	Criciúma	Criciúma	Criciúma	Internacional-SC	Internacional-SC	True
+sc	1989	CALC	CALC	CALC	Marcílio Dias	Marcílio Dias	Marcílio Dias			True
+sc	1990	CALC	CALC	CALC	Chapecoense	Chapecoense	Chapecoense	Caçadorense	Caçadorense	True
+sc	1991	CALC	CALC	CALC	Blumenau	Blumenau	Blumenau			True
+sc	1992	CALC	CALC	CALC	Criciúma	Criciúma	Criciúma			True
+sc	1993	CALC	CALC	CALC	Marcílio Dias	Marcílio Dias	Marcílio Dias			True
+sc	1994	CALC	CALC	CALC	Juventus Jaraguá	Juventus Jaraguá	Juventus Jaraguá			True
+sc	1995	CALC	CALC	CALC	Joaçaba EC	Imbituba	Figueirense	Imbituba;Sombrio;Tupy-SC	Imbituba;Sombrio;Tupy-SC	True
+sc	1996	CALC	CALC	CALC	Tubarão FC	Tubarão FC	Tubarão FC	Brusque	Brusque	True
+sc	1997	CALC	CALC	CALC	Chapecoense	Chapecoense	Chapecoense	Jaraguá-SC	Jaraguá-SC	True
+sc	1998	CALC	GER	CALC	Avaí	Avaí	Avaí	Marcílio Dias	Marcílio Dias	True
+sc	1999	CALC	CALC	CALC	Criciúma	Criciúma	Criciúma	Botafogo-SC	Botafogo-SC	True
+sc	2000	CALC	CALC	CALC	Figueirense	Figueirense	Figueirense			True
+sc	2001	CALC	CALC	CALC	Tubarão FC	Tubarão FC	Tubarão FC	Chapecoense	Chapecoense	True
+sc	2002	CALC	CALC	CALC	Chapecoense	Chapecoense	Chapecoense			True
+sc	2003	CALC	CALC	CALC	Criciúma	Criciúma	Criciúma	Tubarão FC	Tubarão FC	True
+sc	2004	CALC	CALC	CALC	Chapecoense	Chapecoense	Chapecoense			True
+sc	2005	CALC	CALC	CALC	Avaí	Avaí	Avaí			True
+sc	2006	CALC	CALC	CALC	Juventus Jaraguá	Juventus Jaraguá	Juventus Jaraguá			True
+sc	2007	CALC	CALC	CALC	Avaí	Hermann Aichinger	Hermann Aichinger	Joinville;Próspera	Joinville;Próspera	True
+sc	2008	CALC	GER	GER	Avaí	Avaí	Avaí			True
+sc	2009	CALC	GER	GER	Joinville	Joinville	Joinville	Atlético Tubarão;Marcílio Dias	Atlético Tubarão;Marcílio Dias	True
+sc	2010	GER	GER	GER	Figueirense	Figueirense	Figueirense	Hermann Aichinger;Juventus Jaraguá	Hermann Aichinger;Juventus Jaraguá	True
+sc	2011	GER	GER	GER	Figueirense	Figueirense	Figueirense	Concórdia;Imbituba	Concórdia;Imbituba	True
+sc	2012	GER	GER	GER	Chapecoense	Chapecoense	Chapecoense	Brusque;Marcílio Dias	Brusque;Marcílio Dias	True
+sc	2013	CALC	CALC	CALC	Avaí	Figueirense	Figueirense	Camboriú;Guarani-SC	Camboriú;Guarani-SC	True
+sc	2014	CALC	CALC	CALC	Criciúma	Criciúma	Criciúma	Brusque;Juventus Jaraguá	Brusque;Juventus Jaraguá	True
+sc	2015	CALC	CALC	CALC	Chapecoense	Chapecoense	Chapecoense		Guarani-SC;Marcílio Dias	True
+sc	2016	CALC	CALC	CALC	Figueirense	Criciúma	Criciúma	Camboriú	Camboriú;Guarani-SC	True
+sc	2017	CALC	CALC	CALC	Criciúma	Criciúma	Criciúma			True
+sc	2018	CALC	CALC	CALC	Atlético Tubarão	Atlético Tubarão	Atlético Tubarão	Concórdia;Internacional-SC	Concórdia;Internacional-SC	True
+sc	2019	CALC	CALC	CALC	Figueirense	Figueirense	Figueirense	Hercílio Luz;Metropolitano	Hercílio Luz;Metropolitano	True
+sc	2020	CALC	CALC	CALC	Criciúma	Criciúma	Criciúma			True
+sc	2021	CALC	CALC	CALC	Brusque	Brusque	Brusque	Criciúma;Metropolitano	Criciúma;Metropolitano	True
+sc	2022	CALC	CALC	CALC	Figueirense	Concórdia	Concórdia	Juventus Jaraguá;Próspera	Juventus Jaraguá;Próspera	True
+sc	2023	CALC	CALC	CALC	Hercílio Luz	Hercílio Luz	Hercílio Luz	Atlético Catarinense;Camboriú	Atlético Catarinense;Camboriú	True
+sc	2024	CALC	CALC	CALC	Avaí	Avaí	Avaí			True
+sc	2025	CALC	CALC	CALC	Santa Catarina	Santa Catarina	Santa Catarina	Caravaggio;Hercílio Luz	Caravaggio;Hercílio Luz	True
+sc	2026	CALC	CALC	CALC	Criciúma	Criciúma	Criciúma	Carlos Renaux;Figueirense;Joinville	Carlos Renaux;Figueirense;Joinville	True
+se	1918	CALC	CALC	CALC	Industrial-SE	Industrial-SE	Industrial-SE			True
+se	1943	CALC	CALC	CALC	Pirambu	Pirambu	Pirambu			True
+se	1944	CALC	CALC	CALC	Pirambu	Pirambu	Pirambu			True
+se	1945	CALC	CALC	CALC	Vasco-SE	Vasco-SE	Vasco-SE			True
+se	1946	CALC	CALC	CALC	Palestra-SE	Palestra-SE	Palestra-SE			True
+se	1947	CALC	CALC	CALC	Vasco-SE	Vasco-SE	Vasco-SE			True
+se	1948	CALC	CALC	CALC	Pirambu	Pirambu	Pirambu			True
+se	1949	CALC	CALC	CALC	Sergipe	Sergipe	Sergipe			True
+se	1950	CALC	CALC	CALC	Pirambu	Pirambu	Pirambu			True
+se	1951	CALC	CALC	CALC	Pirambu	Pirambu	Pirambu			True
+se	1952	CALC	CALC	CALC	Confiança	Confiança	Confiança			True
+se	1953	CALC	CALC	PAG	Confiança	Confiança	Sergipe			True
+se	1954	CALC	CALC	CALC	Pirambu	Pirambu	Pirambu			True
+se	1955	CALC	CALC	CALC	None	None	None			True
+se	1956	CALC	CALC	CALC	Sergipe	Sergipe	Sergipe			True
+se	1957	CALC	CALC	CALC	Pirambu	Pirambu	Pirambu			True
+se	1958	CALC	CALC	CALC	Paulistano-SE	Paulistano-SE	Paulistano-SE			True
+se	1959	CALC	CALC	CALC	Confiança	Confiança	Confiança			True
+se	1960	GER	GER	GER	Confiança	Confiança	Confiança			True
+se	1961	GER	GER	GER	Confiança	Confiança	Confiança			True
+se	1968	CALC	CALC	CALC	Itabaiana	Itabaiana	Itabaiana			True
+se	1969	CALC	CALC	CALC	Sergipe	Sergipe	Sergipe			True
+se	1970	CALC	CALC	CALC	Confiança	Confiança	Confiança			True
+se	1971	CALC	CALC	CALC	Lagarto EC	Lagarto EC	Lagarto EC			True
+se	1972	CALC	CALC	CALC	Itabaiana	Itabaiana	Itabaiana			True
+se	1973	CALC	CALC	CALC	Vasco-SE	Vasco-SE	Vasco-SE			True
+se	1974	CALC	GER	GER	Cotinguiba	Itabaiana	Itabaiana			True
+se	1975	CALC	CALC	CALC	Confiança	Confiança	Confiança			True
+se	1976	CALC	PAG	PAG	Itabaiana	Itabaiana	Itabaiana			True
+se	1977	CALC	CALC	CALC	Cotinguiba	Cotinguiba	Cotinguiba			True
+se	1978	CALC	GER	GER	Vasco-SE	Vasco-SE	Vasco-SE			True
+se	1979	GER	GER	GER	Vasco-SE	Vasco-SE	Vasco-SE			True
+se	1980	CALC	PAG	PAG	Sergipe	Sergipe	Sergipe	América-SE;Lagarto EC;Maruinense;Santa Cruz-SE	América-SE;Lagarto EC;Maruinense;Santa Cruz-SE	True
+se	1981	CALC	PAG	PAG	Confiança	Confiança	Confiança	Propriá	Propriá	True
+se	1982	CALC	PAG	PAG	Confiança	Confiança	Confiança	Pirambu	Pirambu	True
+se	1983	CALC	CALC	CALC	Itabaiana	Itabaiana	Itabaiana			True
+se	1984	CALC	CALC	CALC	Santa Cruz-SE	Santa Cruz-SE	Santa Cruz-SE			True
+se	1985	CALC	GER	GER	Vasco-SE	Vasco-SE	Vasco-SE	Lagarto EC	Lagarto EC	True
+se	1986	CALC	CALC	CALC	Vasco-SE	Vasco-SE	Vasco-SE			True
+se	1987	CALC	CALC	CALC	Confiança	Confiança	Confiança	Santa Cruz-SE	Santa Cruz-SE	True
+se	1988	CALC	CALC	CALC	Maruinense	Maruinense	Maruinense			True
+se	1989	CALC	CALC	CALC	Lagarto EC	Lagarto EC	Lagarto EC			True
+se	1990	CALC	CALC	CALC	Itabaiana	Itabaiana	Itabaiana			True
+se	1991	CALC	GER	GER	Itabaiana	Itabaiana	Itabaiana	Lagarto EC;Pirambu	Lagarto EC;Pirambu	True
+se	1992	CALC	PAG	PAG	São Cristóvão (Carmópolis)	São Cristóvão (Carmópolis)	São Cristóvão (Carmópolis)	Estanciano;União-SE	Estanciano;União-SE	True
+se	1993	GER	GER	GER	Itabaiana	Itabaiana	Itabaiana	Olímpico-SE;Riachuelo-SE	Olímpico-SE;Riachuelo-SE	True
+se	1994	GER	GER	GER	Itabaiana	Itabaiana	Itabaiana			True
+se	1995	CALC	GER	CALC	Itabaiana	Itabaiana	Itabaiana	Gararu;São Cristóvão (Carmópolis)	Gararu;São Cristóvão (Carmópolis)	True
+se	1996	CALC	CALC	CALC	Vasco-SE	Vasco-SE	Vasco-SE	Cotinguiba;Propriá	Cotinguiba;Propriá	True
+se	1997	CALC	CALC	CALC	Olímpico-SE	Sergipe	Sergipe			True
+se	1998	CALC	CALC	CALC	Sergipe	Sergipe	Sergipe	Guarany-SE;Maruinense	Guarany-SE;Maruinense	True
+se	1999	CALC	CALC	CALC	Lagartense	Coritiba-SE	Coritiba-SE			False
+se	2000	CALC	CALC	CALC	Lagartense	Lagartense	Lagartense	Pirambu;Propriá	Pirambu;Propriá	True
+se	2001	CALC	CALC	CALC	Dorense	Dorense	Dorense	Lagartense;Maruinense	Lagartense;Maruinense	True
+se	2002	CALC	CALC	CALC	Sergipe	Sergipe	Sergipe			True
+se	2003	CALC	CALC	CALC	Olímpico-SE	Olímpico-SE	Olímpico-SE	Estanciano;Propriá;São Cristóvão (Carmópolis)	Estanciano;Propriá;São Cristóvão (Carmópolis)	True
+se	2004	CALC	CALC	CALC	Riachuelo-SE	Riachuelo-SE	Riachuelo-SE	Amadense;Dorense	Amadense;Dorense	True
+se	2005	CALC	CALC	CALC	Lagartense	Lagartense	Lagartense	América-SE;Maruinense	América-SE;Maruinense	True
+se	2006	CALC	CALC	CALC	Itabaiana	Sergipe	Sergipe	Boca Júnior-SE;Riachuelo-SE	Boca Júnior-SE;Riachuelo-SE	True
+se	2007	GER	GER	GER	Sergipe	Sergipe	Sergipe	Amadense;Lagartense	Amadense;Lagartense	True
+se	2008	CALC	GER	GER	São Cristóvão-SE	São Cristóvão-SE	São Cristóvão-SE	Boca Júnior-SE;Pirambu	Boca Júnior-SE;Pirambu	True
+se	2009	CALC	GER	GER	Sete de Junho	Sete de Junho	Sete de Junho	Canindé;São Cristóvão-SE	Canindé;São Cristóvão-SE	True
+se	2010	GER	GER	GER	Olímpico-SE	Olímpico-SE	Olímpico-SE	Riachuelo-SE;Sete de Junho	Riachuelo-SE;Sete de Junho	True
+se	2011	CALC	GER	GER	Sergipe	Sergipe	Sergipe	América-SE;Estanciano	América-SE;Estanciano	True
+se	2012	CALC	CALC	CALC	Socorrense-SE	São Domingos-SE	São Domingos-SE			True
+se	2013	GER	GER	CALC	Estanciano	Estanciano	Confiança			True
+se	2014	CALC	CALC	CALC	Estanciano	Sergipe	Sergipe			True
+se	2015	CALC	CALC	CALC	Lagarto	Lagarto	Lagarto	Boquinhense;Coritiba-SE	Boquinhense;Coritiba-SE	True
+se	2016	CALC	CALC	CALC	Confiança	Confiança	Confiança	Guarany-SE;Socorrense-SE	Guarany-SE;Socorrense-SE	True
+se	2017	CALC	CALC	CALC	Sergipe	Sergipe	Sergipe			True
+se	2018	CALC	CALC	CALC	Confiança	Confiança	Confiança	Amadense;Socorrense-SE	Amadense;Socorrense-SE	True
+se	2019	CALC	CALC	CALC	Confiança	Confiança	Confiança	Guarany-SE;Olímpico-SE	Guarany-SE;Olímpico-SE	True
+se	2020	CALC	CALC	CALC	Frei Paulistano	Frei Paulistano	Frei Paulistano			True
+se	2021	CALC	CALC	CALC	Confiança	Confiança	Confiança			True
+se	2022	CALC	CALC	CALC	Itabaiana	Itabaiana	Itabaiana	Boca Júnior-SE;Maruinense	Boca Júnior-SE;Maruinense	True
+se	2023	CALC	CALC	CALC	Sergipe	Sergipe	Sergipe			True
+se	2024	CALC	CALC	CALC	Lagarto	Lagarto	Lagarto	AD Carmópolis;América-SE;Atlético Gloriense;Olímpico-SE	AD Carmópolis;América-SE;Atlético Gloriense;Olímpico-SE	True
+se	2025	CALC	CALC	CALC	América-SE	América-SE	América-SE	AD Carmópolis;Barra-SE	AD Carmópolis;Barra-SE	True
+se	2026	CALC	CALC	CALC	Itabaiana	Itabaiana	Itabaiana	Desportiva Aracaju;Dorense	Desportiva Aracaju;Dorense	True
+sp	1902	CALC	CALC	CALC	Mackenzie-SP	Mackenzie-SP	Mackenzie-SP			True
+sp	1903	CALC	CALC	CALC	Mackenzie-SP	Mackenzie-SP	Mackenzie-SP			True
+sp	1904	CALC	CALC	CALC	SC Internacional-SP	SC Internacional-SP	SC Internacional-SP			True
+sp	1905	GER	GER	GER	SC Internacional-SP	SC Internacional-SP	SC Internacional-SP			True
+sp	1906	CALC	CALC	CALC	AA das Palmeiras	AA das Palmeiras	AA das Palmeiras			True
+sp	1907	GER	GER	GER	Americano-SP	Americano-SP	Americano-SP			True
+sp	1908	CALC	CALC	CALC	Americano-SP	Americano-SP	Americano-SP			True
+sp	1909	CALC	CALC	CALC	SC Internacional-SP	SC Internacional-SP	SC Internacional-SP			True
+sp	1910	CALC	CALC	CALC	São Paulo Athletic	São Paulo Athletic	São Paulo Athletic			True
+sp	1911	CALC	CALC	CALC	Paulistano-SP	Paulistano-SP	Paulistano-SP			True
+sp	1912	GER	GER	GER	Germânia	Germânia	Germânia			True
+sp	1913 APEA	CALC	CALC	CALC	AA das Palmeiras	AA das Palmeiras	AA das Palmeiras			True
+sp	1913 LPF	GER	GER	GER	SC Internacional-SP	SC Internacional-SP	SC Internacional-SP			True
+sp	1914 APEA	CALC	CALC	CALC	Mackenzie-SP	Mackenzie-SP	Mackenzie-SP			True
+sp	1914 LPF	GER	GER	GER	Minas Gerais FC	Minas Gerais FC	Minas Gerais FC			True
+sp	1915 APEA	CALC	CALC	CALC	Ypiranga-SP	Ypiranga-SP	Ypiranga-SP			True
+sp	1915 LPF	CALC	CALC	CALC	SC Internacional-SP	SC Internacional-SP	SC Internacional-SP			True
+sp	1916 APEA	CALC	CALC	CALC	Mackenzie-SP	Mackenzie-SP	Mackenzie-SP			True
+sp	1916 LPF	CALC	CALC	CALC	Alumni-SP	Alumni-SP	Alumni-SP			True
+sp	1917	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1918	CALC	CALC	CALC	AA das Palmeiras	AA das Palmeiras	AA das Palmeiras			True
+sp	1919	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1920	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1921	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1922	CALC	CALC	CALC	EC Sírio	EC Sírio	EC Sírio			True
+sp	1923	CALC	CALC	CALC	EC Sírio	EC Sírio	EC Sírio			True
+sp	1924	CALC	CALC	CALC	AA São Bento	AA São Bento	AA São Bento			True
+sp	1925	CALC	CALC	CALC	Paulistano-SP	Paulistano-SP	Paulistano-SP			True
+sp	1926 APEA	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1926 LAF	CALC	CALC	CALC	Independência-SP	Independência-SP	Independência-SP			True
+sp	1927 APEA	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1927 LAF	CALC	CALC	CALC	Paulista	Paulista	Paulista			True
+sp	1928 APEA	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras			True
+sp	1928 LAF	CALC	CALC	CALC	Jabaquara	Jabaquara	Jabaquara			True
+sp	1929 APEA	GER	GER	GER	Palmeiras	Palmeiras	Palmeiras			True
+sp	1929 LAF	CALC	CALC	CALC	SC Internacional-SP	SC Internacional-SP	SC Internacional-SP			True
+sp	1930	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras			True
+sp	1931	CALC	CALC	CALC	Santos	Santos	Santos			True
+sp	1932	CALC	CALC	CALC	Juventus-SP	Juventus-SP	Juventus-SP			True
+sp	1933	GER	GER	GER	Portuguesa	Portuguesa	Portuguesa			True
+sp	1934	CALC	CALC	CALC	Portuguesa	Portuguesa	Portuguesa			True
+sp	1935 APEA	CALC	CALC	CALC	Estudantes de São Paulo	Estudantes de São Paulo	Estudantes de São Paulo			True
+sp	1935 LPF	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1936 APEA	CALC	CALC	CALC	São Caetano EC	São Caetano EC	São Caetano EC			True
+sp	1936 LPF	CALC	CALC	CALC	Portuguesa Santista	Portuguesa Santista	Portuguesa Santista			True
+sp	1937	CALC	CALC	CALC	Portuguesa Santista	Portuguesa Santista	Portuguesa Santista			True
+sp	1938	CALC	CALC	CALC	Portuguesa Santista	Portuguesa Santista	Portuguesa Santista			True
+sp	1939	CALC	CALC	CALC	Portuguesa	Portuguesa	Portuguesa			True
+sp	1940	CALC	CALC	CALC	Ypiranga-SP	Ypiranga-SP	Ypiranga-SP			True
+sp	1941	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras			True
+sp	1942	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo			True
+sp	1943	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras			True
+sp	1944	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1945	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras			True
+sp	1946	CALC	CALC	CALC	Portuguesa	Portuguesa	Portuguesa			True
+sp	1947	CALC	CALC	CALC	Portuguesa	Portuguesa	Portuguesa			True
+sp	1948	CALC	CALC	CALC	Ypiranga-SP	Ypiranga-SP	Ypiranga-SP			True
+sp	1949	CALC	CALC	CALC	Portuguesa	Portuguesa	Portuguesa	Comercial Paulistano	Comercial Paulistano	True
+sp	1950	CALC	CALC	CALC	Santos	Santos	Santos			True
+sp	1951	CALC	CALC	CALC	Portuguesa	Portuguesa	Portuguesa			True
+sp	1952	CALC	CALC	CALC	Portuguesa	Portuguesa	Portuguesa	Jabaquara	Jabaquara	True
+sp	1953	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians	Portuguesa Santista	Portuguesa Santista	True
+sp	1954	CALC	CALC	CALC	Santos	Santos	Santos	Juventus-SP	Juventus-SP	True
+sp	1955	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo			True
+sp	1956	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1957	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1958	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1959	CALC	CALC	CALC	Ferroviária-SP	Ferroviária-SP	Ferroviária-SP	Comercial Paulistano;Nacional-SP;XV de Jaú	Comercial Paulistano;Nacional-SP;XV de Jaú	True
+sp	1960	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians	América-SP;Corinthians Prudente;Ponte Preta	América-SP;Corinthians Prudente;Ponte Preta	True
+sp	1961	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo	Portuguesa Santista	Portuguesa Santista	True
+sp	1962	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians	Taubaté	Taubaté	True
+sp	1963	CALC	CALC	CALC	Santos	Santos	Santos	Jabaquara	Jabaquara	True
+sp	1964	CALC	CALC	CALC	Portuguesa	Portuguesa	Portuguesa	Esportiva Guaratinguetá	Esportiva Guaratinguetá	True
+sp	1965	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians	Ferroviária-SP;XV de Piracicaba	Ferroviária-SP;XV de Piracicaba	True
+sp	1966	CALC	CALC	CALC	Santos	Santos	Santos	Bragantino;Noroeste	Bragantino;Noroeste	True
+sp	1967	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians	Prudentina	Prudentina	True
+sp	1968	CALC	CALC	CALC	Ferroviária-SP	Ferroviária-SP	Ferroviária-SP	Comercial-RP	Comercial-RP	True
+sp	1969	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo			True
+sp	1970	CALC	CALC	CALC	Ponte Preta	Ponte Preta	Ponte Preta			True
+sp	1971	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1972	CALC	CALC	CALC	Santos	Santos	Santos			True
+sp	1973	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras			True
+sp	1974	CALC	CALC	CALC	Santos	Santos	Santos			True
+sp	1975	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras	Saad S. Caetano	Saad S. Caetano	True
+sp	1976	CALC	CALC	CALC	Guarani	Guarani	Guarani			True
+sp	1977	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras			True
+sp	1978	CALC	CALC	CALC	Guarani	Guarani	Guarani	Paulista;Portuguesa Santista	Paulista;Portuguesa Santista	True
+sp	1979	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras	Velo Clube	Velo Clube	True
+sp	1980	CALC	CALC	CALC	Ponte Preta	Ponte Preta	Ponte Preta	XV de Piracicaba	XV de Piracicaba	True
+sp	1981	CALC	CALC	CALC	Guarani	Guarani	Guarani			True
+sp	1982	GER	GER	GER	Palmeiras	Palmeiras	Palmeiras			True
+sp	1983	CALC	CALC	CALC	Santos	Santos	Santos	São José-SP	São José-SP	True
+sp	1984	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo	Taquaritinga;Taubaté	Taquaritinga;Taubaté	True
+sp	1985	CALC	CALC	CALC	Guarani	Guarani	Guarani	Marília;Noroeste	Marília;Noroeste	True
+sp	1986	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians	Comercial-RP;Paulista	Comercial-RP;Paulista	True
+sp	1987	CALC	CALC	CALC	Santos	Santos	Santos	Bandeirante-SP;Ponte Preta	Bandeirante-SP;Ponte Preta	True
+sp	1988	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo			True
+sp	1989	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1990	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+sp	1991	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras	São Bento	São Bento	True
+sp	1992	CALC	CALC	CALC	Mogi Mirim	Mogi Mirim	Mogi Mirim			True
+sp	1993	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo	Araçatuba;Botafogo-SP;Catanduvense;Inter de Limeira;Juventus-SP;Marília;Noroeste;Olímpia;São Caetano;São José-SP;Sãocarlense;Taquaritinga;XV de Jaú;XV de Piracicaba	Araçatuba;Botafogo-SP;Catanduvense;Inter de Limeira;Juventus-SP;Marília;Noroeste;Olímpia;São Caetano;São José-SP;Sãocarlense;Taquaritinga;XV de Jaú;XV de Piracicaba	True
+sp	1994	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians	Ituano;Santo André	Ituano;Santo André	True
+sp	1995	CALC	CALC	CALC	Portuguesa	Portuguesa	Portuguesa	Bragantino;Ponte Preta;XV de Piracicaba	Bragantino;Ponte Preta;XV de Piracicaba	True
+sp	1996	CALC	CALC	CALC	Portuguesa	Portuguesa	Portuguesa	Ferroviária-SP;GE Novorizontino;XV de Jaú	Ferroviária-SP;GE Novorizontino;XV de Jaú	True
+sp	1997	CALC	CALC	CALC	Santos	Santos	Santos	América-SP;Botafogo-SP	América-SP;Botafogo-SP	True
+sp	1998	CALC	CALC	CALC	Portuguesa	Portuguesa	Portuguesa	Juventus-SP	Juventus-SP	True
+sp	1999	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo	Ituano;São José-SP	Ituano;São José-SP	True
+sp	2000	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians	América-SP;Araçatuba	América-SP;Araçatuba	True
+sp	2001	CALC	CALC	CALC	Ponte Preta	Ponte Preta	Ponte Preta	Guarani	Guarani	True
+sp	2002	CALC	CALC	CALC	Rio Branco-SP	Rio Branco-SP	Rio Branco-SP	Matonense	Matonense	True
+sp	2003	CALC	CALC	CALC	Portuguesa Santista	Portuguesa Santista	Portuguesa Santista	Botafogo-SP;Inter de Limeira	Botafogo-SP;Inter de Limeira	True
+sp	2004	CALC	CALC	CALC	Santos	Santos	Santos	Juventus-SP;Oeste	Juventus-SP;Oeste	True
+sp	2005	CALC	CALC	CALC	Santos	Santos	Santos	Atlético Sorocaba;Inter de Limeira;União Barbarense;União São João	Atlético Sorocaba;Inter de Limeira;União Barbarense;União São João	True
+sp	2006	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras	Guarani;Mogi Mirim;Portuguesa;Portuguesa Santista	Guarani;Mogi Mirim;Portuguesa;Portuguesa Santista	True
+sp	2007	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo	América-SP;Rio Branco-SP;Santo André;São Bento	América-SP;Rio Branco-SP;Santo André;São Bento	True
+sp	2008	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo	Juventus-SP;Rio Claro;Rio Preto;Sertãozinho	Juventus-SP;Rio Claro;Rio Preto;Sertãozinho	True
+sp	2009	GER	GER	GER	Palmeiras	Palmeiras	Palmeiras	Guarani;Guaratinguetá;Marília;Noroeste	Guarani;Guaratinguetá;Marília;Noroeste	True
+sp	2010	CALC	CALC	CALC	Barueri	Barueri	Barueri	Monte Azul;Rio Branco-SP;Rio Claro;Sertãozinho	Monte Azul;Rio Branco-SP;Rio Claro;Sertãozinho	True
+sp	2011	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras	Barueri;Noroeste;Santo André;São Bernardo	Barueri;Noroeste;Santo André;São Bernardo	True
+sp	2012	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo	Comercial-RP;Grêmio Catanduvense;Guaratinguetá;Portuguesa	Comercial-RP;Grêmio Catanduvense;Guaratinguetá;Portuguesa	True
+sp	2013	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo	Guarani;Mirassol;São Caetano;União Barbarense	Guarani;Mirassol;São Caetano;União Barbarense	True
+sp	2014	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras	Atlético Sorocaba;Comercial-RP;Oeste;Paulista	Atlético Sorocaba;Comercial-RP;Oeste;Paulista	True
+sp	2015	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians	Bragantino;Marília;Penapolense;Portuguesa	Bragantino;Marília;Penapolense;Portuguesa	True
+sp	2016	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians	Capivariano;EC Água Santa;Mogi Mirim;Oeste;Rio Claro;XV de Piracicaba	Capivariano;EC Água Santa;Mogi Mirim;Oeste;Rio Claro;XV de Piracicaba	True
+sp	2017	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras	Osasco Audax;São Bernardo	Osasco Audax;São Bernardo	True
+sp	2018	GER	GER	GER	São Paulo	São Paulo	São Paulo	Linense;Santo André	Linense;Santo André	True
+sp	2019	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras	São Bento;São Caetano	São Bento;São Caetano	True
+sp	2020	CALC	CALC	CALC	Mirassol	Mirassol	Mirassol	EC Água Santa;Oeste	EC Água Santa;Oeste	True
+sp	2021	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians	São Bento;São Caetano	São Bento;São Caetano	True
+sp	2022	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians	Novorizontino;Ponte Preta	Novorizontino;Ponte Preta	True
+sp	2023	CALC	CALC	CALC	Bragantino	Bragantino	Bragantino	Ferroviária-SP;São Bento	Ferroviária-SP;São Bento	True
+sp	2024	GER	GER	GER	Bragantino	Bragantino	Bragantino	Ituano;Santo André	Ituano;Santo André	True
+sp	2025	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo	EC Água Santa;Inter de Limeira	EC Água Santa;Inter de Limeira	True
+sp	2026	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo	Ponte Preta;Velo Clube	Ponte Preta;Velo Clube	True
+to	1993	GER	GER	GER	Alvorada-TO	Alvorada-TO	Alvorada-TO			True
+to	1994	GER	GER	GER	Gurupi	Gurupi	Gurupi			True
+to	1995	GER	GER	GER	Kaburé	Kaburé	Kaburé			True
+to	1996	GER	GER	GER	União Atlético	União Atlético	União Atlético			True
+to	1997	GER	GER	GER	Araguaína	Araguaína	Araguaína			True
+to	1998	GER	GER	GER	Interporto	Interporto	Interporto			True
+to	1999	CALC	CALC	CALC	Palmas	Palmas	Palmas			True
+to	2000	GER	GER	GER	Intercap	Intercap	Intercap			True
+to	2001	CALC	CALC	CALC	Interporto	Interporto	Interporto			True
+to	2002	CALC	CALC	CALC	Interporto	Interporto	Interporto			True
+to	2003	CALC	GER	GER	Tocantinópolis	Tocantinópolis	Tocantinópolis			True
+to	2004	CALC	CALC	CALC	Tocantinópolis	Tocantinópolis	Tocantinópolis			True
+to	2005	CALC	CALC	CALC	Gurupi	Gurupi	Gurupi			True
+to	2006	CALC	CALC	CALC	Palmas	Palmas	Palmas			True
+to	2007	GER	GER	GER	Gurupi	Gurupi	Gurupi			True
+to	2008	GER	GER	GER	Palmas	Palmas	Palmas	Interporto;São José-TO	Interporto;São José-TO	True
+to	2009	CALC	CALC	CALC	Gurupi	Gurupi	Gurupi	Ipiranga-TO;Juventude-TO;Kaburé;Tocantins-TO	Ipiranga-TO;Juventude-TO;Kaburé;Tocantins-TO	True
+to	2010	GER	GER	GER	Interporto	Interporto	Interporto	Palmas;Tubarão-TO	Palmas;Tubarão-TO	True
+to	2011	GER	GER	GER	Guaraí	Guaraí	Guaraí	Araguaína;São José-TO	Araguaína;São José-TO	True
+to	2012	GER	GER	GER	Colinas	Colinas	Colinas	Palmas;Paraíso	Palmas;Paraíso	True
+to	2013	GER	GER	GER	Palmas	Palmas	Palmas			True
+to	2014	CALC	CALC	CALC	Gurupi	Gurupi	Gurupi			True
+to	2015	GER	GER	GER	Palmas	Palmas	Palmas	Guaraí;Tocantins Miracema	Guaraí;Tocantins Miracema	True
+to	2016	CALC	CALC	CALC	Interporto	Interporto	Interporto	Palmas	Palmas	True
+to	2017	CALC	CALC	CALC	Tocantinópolis	Tocantinópolis	Tocantinópolis			True
+to	2018	CALC	CALC	CALC	Interporto	Interporto	Interporto	Paraíso	Paraíso	True
+to	2019	CALC	CALC	CALC	Força Jovem-TO	Força Jovem-TO	Força Jovem-TO			True
+to	2020	CALC	CALC	CALC	Interporto	Interporto	Interporto	Atlético Cerrado;Sparta-TO	Atlético Cerrado;Sparta-TO	True
+to	2021	GER	GER	GER	Interporto	Interporto	Interporto	Capital FC;Gurupi	Capital FC;Gurupi	True
+to	2022	GER	GER	GER	Capital FC	Capital FC	Capital FC	Araguacema;Gurupi;Nova Conquista;Tocantins Miracema	Araguacema;Gurupi;Nova Conquista;Tocantins Miracema	True
+to	2023	CALC	CALC	CALC	Bela Vista-TO	Bela Vista-TO	Bela Vista-TO	Interporto;Palmas	Interporto;Palmas	True
+to	2024	CALC	CALC	CALC	Araguaína	Araguaína	Araguaína			True
+to	2025	CALC	CALC	CALC	Capital FC	Capital FC	Capital FC			True
+to	2026	CALC	CALC	CALC	Gurupi	Gurupi	Gurupi	Guaraí;Palmas	Guaraí;Palmas	True
+bra-sp-2	1947	RSSSF (tabela final 	RSSSF (tabela final 	RSSSF (tabela final 	Ponte Preta	Ponte Preta	Ponte Preta			True
+bra-sp-2	1948	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Rio Pardo FC	Rio Pardo FC	Rio Pardo FC			True
+bra-sp-2	1949	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Linense	Linense	Linense			True
+bra-sp-2	1950	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Francana	Francana	Francana			True
+bra-sp-2	1951	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	São Bento (Marília)	São Bento (Marília)	São Bento (Marília)			True
+bra-sp-2	1952	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Sanjoanense	Sanjoanense	Sanjoanense			True
+bra-sp-2	1953	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Marília	Marília	Marília			True
+bra-sp-2	1954	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	São Bento	São Bento	São Bento			True
+bra-sp-2	1955	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Marília	Marília	Marília			True
+bra-sp-2	1956	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	São Bento	São Bento	São Bento			True
+bra-sp-2	1957	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Catanduva EC	Catanduva EC	Catanduva EC			True
+bra-sp-2	1958	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Bragantino	Bragantino	Bragantino			True
+bra-sp-2	1959	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Batatais	Batatais	Batatais			True
+bra-sp-2	1960	RSSSF (tabela final 	RSSSF (tabela final 	RSSSF (tabela final 	Batatais	Batatais	Batatais			True
+bra-sp-2	1961	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Batatais	Batatais	Batatais			True
+bra-sp-2	1962	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Corinthians Prudente	Corinthians Prudente	Corinthians Prudente			True
+bra-sp-2	1963	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Portuguesa Santista	Portuguesa Santista	Portuguesa Santista			True
+bra-sp-2	1964	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Bragantino	Bragantino	Bragantino			True
+bra-sp-2	1965	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Ponte Preta	Ponte Preta	Ponte Preta			True
+bra-sp-2	1966	RSSSF (tabelas de po	RSSSF (tabelas de po	RSSSF (tabelas de po	Santacruzense	Santacruzense	Santacruzense			True
+bra-sp-2	1967	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Paulista	Paulista	Paulista			True
+bra-sp-2	1968	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Ferroviário-SP	Ferroviário-SP	Ferroviário-SP			True
+bra-sp-2	1969	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Noroeste	Noroeste	Noroeste			True
+bra-sp-2	1970	RSSSF (sp2list.htm) 	RSSSF (sp2list.htm) 	RSSSF (sp2list.htm) 	Bragantino	Bragantino	Bragantino			True
+bra-sp-2	1971	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Catanduvense	Catanduvense	Catanduvense			True
+bra-sp-2	1972	RSSSF (sp2list.htm) 	RSSSF (sp2list.htm) 	RSSSF (sp2list.htm) 	Estrela (Piquete)	Estrela (Piquete)	Estrela (Piquete)			True
+bra-sp-2	1973	RSSSF (sp2list.htm) 	RSSSF (sp2list.htm) 	RSSSF (sp2list.htm) 	Catanduvense	Catanduvense	Catanduvense			True
+bra-sp-2	1974	RSSSF (sp2list.htm) 	RSSSF (sp2list.htm) 	RSSSF (sp2list.htm) 	Nacional-SP	Nacional-SP	Nacional-SP			True
+bra-sp-2	1975	RSSSF (sp2list.htm) 	RSSSF (sp2list.htm) 	RSSSF (sp2list.htm) 	União Barbarense	União Barbarense	União Barbarense			True
+bra-sp-2	1976	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Santo André	Santo André	Santo André			True
+bra-sp-2	1977	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	São José-SP	São José-SP	São José-SP			True
+bra-sp-2	1978	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Velo Clube	Velo Clube	Velo Clube			True
+bra-sp-2	1979	CALC	CALC	CALC	São José-SP	São José-SP	São José-SP			True
+bra-sp-2	1980	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Aliança-SP	Aliança-SP	Aliança-SP			True
+bra-sp-2	1981	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Paulista	Paulista	Paulista			True
+bra-sp-2	1982	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Araçatuba	Araçatuba	Araçatuba			True
+bra-sp-2	1983	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Bandeirante-SP	Bandeirante-SP	Bandeirante-SP			True
+bra-sp-2	1984	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Paulista	Paulista	Paulista			True
+bra-sp-2	1985	CALC	CALC	CALC	GE Novorizontino	GE Novorizontino	GE Novorizontino			True
+bra-sp-2	1986	CALC	CALC	CALC	Noroeste	Noroeste	Noroeste			True
+bra-sp-2	1987	CALC	CALC	CALC	São José-SP	São José-SP	São José-SP			True
+bra-sp-2	1988	CALC	CALC	CALC	Catanduvense	Catanduvense	Catanduvense			True
+bra-sp-2	1989	CALC	CALC	CALC	Ponte Preta	Ponte Preta	Ponte Preta			True
+bra-sp-2	1990	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Wikipédia (pt) (tabe	Rio Branco-SP	Rio Branco-SP	Rio Branco-SP			True
+bra-sp-2	1991	CALC	CALC	CALC	Independente de Limeira	Independente de Limeira	Independente de Limeira			True
+bra-sp-2	1992	RSSSF (ordem final p	RSSSF (ordem final p	RSSSF (ordem final p	São Caetano	São Caetano	São Caetano			True
+bra-sp-2	1993	RSSSF (ordem final p	RSSSF (ordem final p	RSSSF (ordem final p	Bandeirante-SP	Bandeirante-SP	Bandeirante-SP			True
+bra-sp-2	1994	RSSSF (tabela final 	RSSSF (tabela final 	RSSSF (tabela final 	Juventus-SP	Juventus-SP	Juventus-SP	Marília;Noroeste;São Caetano	Marília;Noroeste;São Caetano	True
+bra-sp-2	1995	CALC	CALC	CALC	XV de Jaú	XV de Jaú	XV de Jaú	Catanduvense;Nacional-SP;Taquaritinga	Catanduvense;Nacional-SP;Taquaritinga	True
+bra-sp-2	1996	CALC	CALC	CALC	Portuguesa Santista	Portuguesa Santista	Portuguesa Santista	Bandeirante-SP;Olímpia;Rio Preto	Bandeirante-SP;Olímpia;Rio Preto	True
+bra-sp-2	1997	CALC	CALC	CALC	Ituano	Ituano	Ituano			True
+bra-sp-2	1998	CALC	CALC	CALC	Ponte Preta	Ponte Preta	Ponte Preta	XV de Piracicaba	XV de Piracicaba	True
+bra-sp-2	1999	CALC	CALC	CALC	Ponte Preta	Ponte Preta	Ponte Preta	Corinthians Prudente;Noroeste	Corinthians Prudente;Noroeste	True
+bra-sp-2	2000	CALC	CALC	CALC	Santo André	Santo André	Santo André	Oeste;XV de Piracicaba	Oeste;XV de Piracicaba	True
+bra-sp-2	2001	CALC	CALC	CALC	Santo André	Santo André	Santo André			True
+bra-sp-2	2002	CALC	CALC	CALC	Flamengo-SP	Flamengo-SP	Flamengo-SP	Araçatuba;Paraguaçuense	Araçatuba;Paraguaçuense	True
+bra-sp-2	2003	CALC	CALC	CALC	Atlético Sorocaba	Atlético Sorocaba	Atlético Sorocaba	Mirassol;Sãocarlense	Mirassol;Sãocarlense	True
+bra-sp-2	2004	CALC	CALC	CALC	Taquaritinga	Taquaritinga	Taquaritinga	São José-SP	São José-SP	True
+bra-sp-2	2005	CALC	CALC	CALC	Noroeste	Noroeste	Noroeste	Botafogo-SP;Flamengo-SP;Francana;Matonense	Botafogo-SP;Flamengo-SP;Francana;Matonense	True
+bra-sp-2	2006	CALC	CALC	CALC	Sertãozinho	Sertãozinho	Sertãozinho	Araçatuba;Olímpia;União Barbarense;XV de Piracicaba	Araçatuba;Olímpia;União Barbarense;XV de Piracicaba	True
+bra-sp-2	2007	CALC	CALC	CALC	Rio Preto	Rio Preto	Rio Preto	Nacional-SP;Osvaldo Cruz;Palmeiras (B);Taubaté	Nacional-SP;Osvaldo Cruz;Palmeiras (B);Taubaté	True
+bra-sp-2	2008	GER	GER	GER	Oeste	Oeste	Oeste	Bandeirante-SP;Inter de Limeira;Olímpia;XV de Jaú	Bandeirante-SP;Inter de Limeira;Olímpia;XV de Jaú	True
+bra-sp-2	2009	CALC	CALC	CALC	Rio Branco-SP	Rio Branco-SP	Rio Branco-SP	Comercial-RP;Ferroviária-SP;Juventus-SP;Portuguesa Santista	Comercial-RP;Ferroviária-SP;Juventus-SP;Portuguesa Santista	True
+bra-sp-2	2010	CALC	CALC	CALC	Noroeste	Noroeste	Noroeste	Flamengo-SP;Grêmio Osasco;Osvaldo Cruz;Taquaritinga	Flamengo-SP;Grêmio Osasco;Osvaldo Cruz;Taquaritinga	True
+bra-sp-2	2011	GER	GER	GER	Guarani	Guarani	Guarani	Marília;Rio Branco-SP;Sertãozinho;São Bento	Marília;Rio Branco-SP;Sertãozinho;São Bento	True
+bra-sp-2	2012	CALC	CALC	CALC	União Barbarense	União Barbarense	União Barbarense	América-SP;Palmeiras (B);Rio Preto;União São João	América-SP;Palmeiras (B);Rio Preto;União São João	True
+bra-sp-2	2013	GER	GER	GER	Rio Claro	Rio Claro	Rio Claro	Juventus-SP;Noroeste;Santacruzense;São Carlos	Juventus-SP;Noroeste;Santacruzense;São Carlos	True
+bra-sp-2	2014	CALC	CALC	CALC	Red Bull Bragantino II	Red Bull Bragantino II	Red Bull Bragantino II	Barueri;Grêmio Osasco;Itapirense;São José-SP	Barueri;Grêmio Osasco;Itapirense;São José-SP	True
+bra-sp-2	2015	GER	GER	GER	Novorizontino	Novorizontino	Novorizontino	Comercial-RP;Grêmio Catanduvense;Guaratinguetá;Matonense	Comercial-RP;Grêmio Catanduvense;Guaratinguetá;Matonense	True
+bra-sp-2	2016	CALC	CALC	CALC	Mirassol	Mirassol	Mirassol	Atlético Sorocaba;Independente de Limeira;Marília;Monte Azul;Paulista;Rio Branco-SP	Atlético Sorocaba;Independente de Limeira;Marília;Monte Azul;Paulista;Rio Branco-SP	True
+bra-sp-2	2017	CALC	CALC	CALC	Bragantino	Bragantino	Bragantino	Barretos;Capivariano;Mogi Mirim;Rio Preto;União Barbarense;Velo Clube	Barretos;Capivariano;Mogi Mirim;Rio Preto;União Barbarense;Velo Clube	True
+bra-sp-2	2018	CALC	CALC	CALC	Oeste	Oeste	Oeste	Batatais;Osasco Audax	Batatais;Osasco Audax	True
+bra-sp-2	2019	CALC	CALC	CALC	Inter de Limeira	Inter de Limeira	Inter de Limeira	Linense;Nacional-SP	Linense;Nacional-SP	True
+bra-sp-2	2020	CALC	CALC	CALC	São Bento	São Bento	São Bento	CA Votuporanguense;Penapolense	CA Votuporanguense;Penapolense	True
+bra-sp-2	2021	CALC	CALC	CALC	EC Água Santa	EC Água Santa	EC Água Santa	EC São Bernardo;Sertãozinho	EC São Bernardo;Sertãozinho	True
+bra-sp-2	2022	CALC	CALC	CALC	São Bento	São Bento	São Bento	Osasco Audax;Red Bull Bragantino II	Osasco Audax;Red Bull Bragantino II	True
+bra-sp-2	2023	CALC	CALC	CALC	Novorizontino	Novorizontino	Novorizontino	Lemense;São Caetano	Lemense;São Caetano	True
+bra-sp-2	2024	CALC	CALC	CALC	Noroeste	Noroeste	Noroeste	Comercial-RP;Monte Azul	Comercial-RP;Monte Azul	True
+bra-sp-2	2025	CALC	CALC	CALC	Primavera-SP	Primavera-SP	Primavera-SP	Portuguesa Santista;Rio Claro	Portuguesa Santista;Rio Claro	True
+bra-sp-2	2026	CALC	CALC	CALC	Ituano	Ituano	Ituano	Grêmio Prudente;São Bento	Grêmio Prudente;São Bento	True
+bra-serie-c	1981	CALC	CALC	CALC	SE São Borja	SE São Borja	SE São Borja			True
+bra-serie-c	1987 Azul	CALC	CALC	CALC	Juventude	Juventude	Juventude			True
+bra-serie-c	1987 Branco	CALC	CALC	CALC	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+bra-serie-c	1988	CALC	CALC	CALC	Botafogo-PB	Botafogo-PB	Botafogo-PB			True
+bra-serie-c	1990	CALC	CALC	CALC	Paraná	Paraná	Paraná			True
+bra-serie-c	1992	CALC	CALC	CALC	Nacional-AM	Nacional-AM	Nacional-AM			True
+bra-serie-c	1994	GER	GER	GER	Ferroviária-SP	Ferroviária-SP	Ferroviária-SP			True
+bra-serie-c	1995	CALC	CALC	CALC	Volta Redonda	Volta Redonda	Volta Redonda			True
+bra-serie-c	1996	CALC	CALC	CALC	Botafogo-SP	Botafogo-SP	Botafogo-SP			True
+bra-serie-c	1997	CALC	CALC	CALC	Juventus-SP	Juventus-SP	Juventus-SP			True
+bra-serie-c	1998	CALC	CALC	CALC	São Caetano	São Caetano	São Caetano			True
+bra-serie-c	1999	CALC	CALC	CALC	São Raimundo	São Raimundo	São Raimundo			True
+bra-serie-c	2000	CALC	CALC	CALC	Tuna Luso	Tuna Luso	Tuna Luso			True
+bra-serie-c	2001	CALC	CALC	CALC	Mogi Mirim	Mogi Mirim	Mogi Mirim			True
+bra-serie-c	2002	CALC	CALC	CALC	Marília	Marília	Marília			True
+bra-serie-c	2003	CALC	CALC	CALC	Santo André	Santo André	Santo André			True
+bra-serie-c	2004	CALC	CALC	CALC	Gama	Gama	Gama			True
+bra-serie-c	2005	CALC	CALC	CALC	América-RN	América-RN	América-RN			True
+bra-serie-c	2006	CALC	CALC	CALC	Vitória	Vitória	Vitória			True
+bra-serie-c	2007	CALC	CALC	CALC	Bahia	Bahia	Bahia			True
+bra-serie-c	2008	CALC	CALC	CALC	Guarani	Guarani	Guarani			True
+bra-serie-c	2009	GER	GER	GER	ASA	ASA	ASA	Confiança;Marcílio Dias;Mixto;Sampaio Corrêa	Confiança;Marcílio Dias;Mixto;Sampaio Corrêa	True
+bra-serie-c	2010	GER	GER	GER	Boa Esporte	Boa Esporte	Boa Esporte	Alecrim;Gama;Juventude;São Raimundo-PA	Alecrim;Gama;Juventude;São Raimundo-PA	True
+bra-serie-c	2011	CALC	CALC	CALC	CRB	CRB	CRB	Araguaína;Brasil de Pelotas;Campinense;Marília	Araguaína;Brasil de Pelotas;Campinense;Marília	True
+bra-serie-c	2012	GER	GER	GER	Icasa	Icasa	Icasa	Guarany;Salgueiro;Santo André;Tupi	Guarany;Salgueiro;Santo André;Tupi	True
+bra-serie-c	2013	CALC	CALC	CALC	Sampaio Corrêa	Sampaio Corrêa	Sampaio Corrêa	Baraúnas;Barueri;Brasiliense;Ipatinga;Rio Branco-AC	Baraúnas;Barueri;Brasiliense;Ipatinga;Rio Branco-AC	True
+bra-serie-c	2014	GER	GER	GER	Paysandu	Paysandu	Paysandu	CRAC;Duque de Caxias;São Caetano;Treze	CRAC;Duque de Caxias;São Caetano;Treze	True
+bra-serie-c	2015	CALC	CALC	CALC	Londrina	Londrina	Londrina	Caxias;Icasa;Madureira;Águia	Caxias;Icasa;Madureira;Águia	True
+bra-serie-c	2016	CALC	CALC	CALC	Guarani	Guarani	Guarani	América-RN;Guaratinguetá;Portuguesa;River-PI	América-RN;Guaratinguetá;Portuguesa;River-PI	True
+bra-serie-c	2017	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza	ASA;Macaé;Mogi Mirim;Moto Club	ASA;Macaé;Mogi Mirim;Moto Club	True
+bra-serie-c	2018	CALC	CALC	CALC	Cuiabá	Cuiabá	Cuiabá	Joinville;Juazeirense;Salgueiro;Tupi	Joinville;Juazeirense;Salgueiro;Tupi	True
+bra-serie-c	2019	CALC	CALC	CALC	Sampaio Corrêa	Sampaio Corrêa	Sampaio Corrêa	ABC;Atlético-AC;Globo FC;Luverdense	ABC;Atlético-AC;Globo FC;Luverdense	True
+bra-serie-c	2020	CALC	CALC	CALC	Remo	Remo	Remo	Boa Esporte;Imperatriz;São Bento;Treze	Boa Esporte;Imperatriz;São Bento;Treze	True
+bra-serie-c	2021	CALC	CALC	CALC	Tombense	Tombense	Tombense	Jacuipense;Oeste;Paraná;Santa Cruz	Jacuipense;Oeste;Paraná;Santa Cruz	True
+bra-serie-c	2022	GER	GER	GER	ABC	ABC	ABC	Atlético Cearense;Brasil de Pelotas;Campinense;Ferroviário-CE	Atlético Cearense;Brasil de Pelotas;Campinense;Ferroviário-CE	True
+bra-serie-c	2023	CALC	CALC	CALC	Brusque	Brusque	Brusque	Altos;América-RN;Manaus FC;Pouso Alegre	Altos;América-RN;Manaus FC;Pouso Alegre	True
+bra-serie-c	2024	CALC	CALC	CALC	Athletic Club	Athletic Club	Athletic Club	Aparecidense;Ferroviário-CE;Sampaio Corrêa;São José-RS	Aparecidense;Ferroviário-CE;Sampaio Corrêa;São José-RS	True
+bra-serie-c	2025	CALC	CALC	CALC	Londrina	Londrina	Londrina	ABC;CSA;Retrô FC;Tombense	ABC;CSA;Retrô FC;Tombense	True
+bra-serie-c	2026	CALC	CALC	CALC	Ferroviária-SP	Ferroviária-SP	Ferroviária-SP	Confiança;Itabaiana	Confiança;Itabaiana	True
+bra-serie-d	2009	GER	GER	GER	Macaé	Macaé	Macaé			True
+bra-serie-d	2010	GER	GER	GER	Madureira	Madureira	Madureira			True
+bra-serie-d	2011	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+bra-serie-d	2012	GER	GER	GER	CRAC	CRAC	CRAC			True
+bra-serie-d	2013	CALC	CALC	CALC	Juventude	Juventude	Juventude			True
+bra-serie-d	2014	CALC	CALC	CALC	Brasil de Pelotas	Brasil de Pelotas	Brasil de Pelotas			True
+bra-serie-d	2015	CALC	CALC	CALC	River-PI	River-PI	River-PI			True
+bra-serie-d	2016	CALC	CALC	CALC	CSA	CSA	CSA			True
+bra-serie-d	2017	CALC	CALC	CALC	Globo FC	Globo FC	Globo FC			True
+bra-serie-d	2018	CALC	CALC	CALC	Treze	Treze	Treze			True
+bra-serie-d	2019	CALC	CALC	CALC	Manaus FC	Manaus FC	Manaus FC			True
+bra-serie-d	2020	CALC	CALC	CALC	Floresta-CE	Floresta-CE	Floresta-CE			True
+bra-serie-d	2021	CALC	CALC	CALC	Campinense	Campinense	Campinense			True
+bra-serie-d	2022	CALC	CALC	CALC	Pouso Alegre	Pouso Alegre	Pouso Alegre			True
+bra-serie-d	2023	CALC	CALC	CALC	Ferroviária-SP	Ferroviária-SP	Ferroviária-SP			True
+bra-serie-d	2024	CALC	CALC	CALC	Anápolis	Anápolis	Anápolis			True
+bra-serie-d	2025	CALC	CALC	CALC	Santa Cruz	Santa Cruz	Santa Cruz			True
+bra-serie-d	2026	CALC	CALC	CALC	ASA	ASA	ASA			True
+bra-copa-do-brasil	1989	CALC	CALC	CALC	Goiás	Goiás	Goiás			True
+bra-copa-do-brasil	1990	CALC	CALC	CALC	Náutico	Náutico	Náutico			True
+bra-copa-do-brasil	1991	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba			True
+bra-copa-do-brasil	1992	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras			True
+bra-copa-do-brasil	1993	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+bra-copa-do-brasil	1994	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+bra-copa-do-brasil	1995	CALC	CALC	CALC	Flamengo	Flamengo	Flamengo			True
+bra-copa-do-brasil	1996	CALC	CALC	CALC	Grêmio	Grêmio	Grêmio			True
+bra-copa-do-brasil	1997	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras			True
+bra-copa-do-brasil	1998	CALC	CALC	CALC	Santos	Santos	Santos			True
+bra-copa-do-brasil	1999	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras			True
+bra-copa-do-brasil	2000	CALC	CALC	CALC	Santos	Santos	Santos			True
+bra-copa-do-brasil	2001	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba			True
+bra-copa-do-brasil	2002	CALC	CALC	CALC	São Paulo	São Paulo	São Paulo			True
+bra-copa-do-brasil	2003	CALC	CALC	CALC	Sport	Sport	Sport			True
+bra-copa-do-brasil	2004	CALC	CALC	CALC	15 de Novembro	15 de Novembro	15 de Novembro			True
+bra-copa-do-brasil	2005	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro			True
+bra-copa-do-brasil	2006	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+bra-copa-do-brasil	2007	CALC	CALC	CALC	Botafogo	Botafogo	Botafogo			True
+bra-copa-do-brasil	2008	CALC	CALC	CALC	Vasco	Vasco	Vasco			True
+bra-copa-do-brasil	2009	CALC	CALC	CALC	Coritiba	Coritiba	Coritiba			True
+bra-copa-do-brasil	2010	CALC	CALC	CALC	Grêmio	Grêmio	Grêmio			True
+bra-copa-do-brasil	2011	CALC	CALC	CALC	Ceará	Ceará	Ceará			True
+bra-copa-do-brasil	2012	CALC	CALC	CALC	Grêmio	Grêmio	Grêmio			True
+bra-copa-do-brasil	2013	CALC	CALC	CALC	Goiás	Goiás	Goiás			True
+bra-copa-do-brasil	2014	CALC	CALC	CALC	Santos	Santos	Santos			True
+bra-copa-do-brasil	2015	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+bra-copa-do-brasil	2016	CALC	CALC	CALC	Cruzeiro	Cruzeiro	Cruzeiro			True
+bra-copa-do-brasil	2017	CALC	CALC	CALC	Grêmio	Grêmio	Grêmio			True
+bra-copa-do-brasil	2018	CALC	CALC	CALC	Palmeiras	Palmeiras	Palmeiras			True
+bra-copa-do-brasil	2019	CALC	CALC	CALC	Grêmio	Grêmio	Grêmio			True
+bra-copa-do-brasil	2020	CALC	CALC	CALC	América-MG	América-MG	América-MG			True
+bra-copa-do-brasil	2021	CALC	CALC	CALC	Fortaleza	Fortaleza	Fortaleza			True
+bra-copa-do-brasil	2022	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+bra-copa-do-brasil	2023	CALC	CALC	CALC	Grêmio	Grêmio	Grêmio			True
+bra-copa-do-brasil	2024	CALC	CALC	CALC	Corinthians	Corinthians	Corinthians			True
+bra-copa-do-brasil	2025	CALC	CALC	CALC	Fluminense	Fluminense	Fluminense			True
+bra-copa-do-brasil	2026	CALC	CALC	CALC	Vasco	Vasco	Vasco			True

@@ -1,0 +1,23 @@
+bra-go-1 frase 1982-0131 1982-07-18 Nacional-GO 3-1 Itumbiara | [cancelled]
+bra-pb-1 frase 1932-0015 1932-07-24 Cabo Branco - Internacional (João Pessoa) | [cancelled]
+bra-pb-1 frase 1932-0017 1932-07-31 Miramar-PB - Vencedor | [cancelled]
+bra-pb-1 frase 1933-0043  Sol Levante - Vencedor | [cancelled]
+bra-pb-1 frase 1949-0016 1949-09-11 Botafogo-PB 9-0 19 de Março | [not played]
+bra-pb-1 frase 1983-0199 1983-10-23 Santos-PB 1-2 Campinense | [cancelled]
+bra-pe-1 frase 1921-0028 1921-07-31 Flamengo Recife - Varzeano | [Varzeano abandoned the championship
+bra-pi-1 publico 2004-0034 2004-05-02 River-PI 0-1 Parnaíba | [Jean; Wagner] att:1,834 [Cipó 67']
+bra-pr-1 frase 1961-0208 1961-11-25 Primavera-PR 0-3 Ferroviário-PR | [cancelled]
+bra-pr-1 frase 1962-0438 1963-03-10 Caramuru 2-3 Operário-PR | [Cancelados]
+bra-pr-1 outro_jogo 2021-0011 2021-03-21 Londrina 3-3 Cianorte | [ 9-Luiz Henrique Pachu Lira 23' 1T,  9-Luiz Henrique Pachu Lira 27' 1T,  9-Luiz Henrique Pachu Lira 2' 2T;  - 5.1 - Retificação De Gols,  Registrado Em-Ötem Motivo,  30/04/2021 - 13:45:31 Solicitante
+bra-rj-1 outro_jogo 1991-0260 1991-12-19 Flamengo 4-2 Fluminense | [1-1 Uidemar, 2-1 Gaucho, 3-1 Zinho, 4-1 Junior; 0-1 and 4-2 Ezio]
+bra-rn-1 publico 2004-0098 2004-04-17 América-RN 1-0 Potiguar | [Chiquinho (2), Bartô, Canindezinho]  att: 10,534 [Helinho 81']  att: 14,045
+bra-sc-1 frase 1955-0002  Caxias-SC 2-2 Blumenau | [date non available]
+TOTAL ('bra-go-1', 'frase') 1
+TOTAL ('bra-pb-1', 'frase') 5
+TOTAL ('bra-pe-1', 'frase') 1
+TOTAL ('bra-pi-1', 'publico') 1
+TOTAL ('bra-pr-1', 'frase') 2
+TOTAL ('bra-pr-1', 'outro_jogo') 1
+TOTAL ('bra-rj-1', 'outro_jogo') 1
+TOTAL ('bra-rn-1', 'publico') 1
+TOTAL ('bra-sc-1', 'frase') 1

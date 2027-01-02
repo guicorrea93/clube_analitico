@@ -1,0 +1,49 @@
+bra-am-1 PERDEU 2022 2022-02-02 Princesa x Operário-AM (3-0) | saiu: {('Princesa', 'Feb'): 3} | entrou: {}
+bra-am-1 PERDEU 2022 2022-02-06 Manauara EC x Cliper (3-0) | saiu: {('Manauara EC', 'Feb'): 3} | entrou: {}
+bra-am-1 PERDEU 2022 2022-02-10 Nacional-AM x Manaus FC (3-0) | saiu: {('Nacional-AM', 'Feb'): 3} | entrou: {}
+bra-am-1 PERDEU 2022 2022-03-19 Nacional-AM x Iranduba (2-0) | saiu: {('Nacional-AM', 'Mar'): 2} | entrou: {}
+bra-ba-1 PERDEU 1959 1959-12-10 Ypiranga-BA x São Cristóvão-BA (3-0) | saiu: {('Ypiranga-BA', 'Dec'): 3} | entrou: {}
+bra-ba-1 GANHOU 2009 2009-01-21 Vitória da Conquista x Ipitanga (2-0) | saiu: {} | entrou: {('Vitória da Conquista', 'Diogo'): 1, ('Vitória da Conquista', 'Fernando Belém'): 1}
+bra-ba-1 GANHOU 2009 2009-03-25 Poções x Colo Colo-BA (2-1) | saiu: {} | entrou: {('Poções', 'Ewerton'): 2, ('Colo Colo-BA', 'Alex Santos'): 1}
+bra-ba-1 GANHOU 2009 2009-03-28 Madre de Deus x Poções (2-2) | saiu: {} | entrou: {('Madre de Deus', 'Claudemir'): 1, ('Madre de Deus', 'Val'): 1, ('Poções', 'Alan'): 1, ('Poções', 'Ewerton'): 1}
+bra-ba-1 GANHOU 2009 2009-04-01 Vitória x Colo Colo-BA (4-0) | saiu: {} | entrou: {('Vitória', 'Jackson'): 2, ('Vitória', 'Neto Baiano'): 1, ('Vitória', 'Washington'): 1}
+bra-ba-1 GANHOU 2013 2013-03-31 Bahia de Feira x Bahia (2-2) | saiu: {} | entrou: {('Bahia de Feira', 'Rômulo'): 2, ('Bahia', 'Obina'): 2}
+bra-ce-1 GANHOU 2002 2002-07-16 Maranguape x Limoeiro (4-1) | saiu: {} | entrou: {('Maranguape', 'Litônio'): 1, ('Maranguape', 'Wisley'): 1, ('Maranguape', 'Maradona'): 2, ('Limoeiro', 'Wilsinho'): 1}
+bra-es-1 GANHOU 2019 2019-03-16 Estrela do Norte x Desportiva-ES (3-1) | saiu: {} | entrou: {('Estrela do Norte', 'Henrique'): 1, ('Estrela do Norte', 'Luã Lúcio'): 1, ('Estrela do Norte', 'Thiago Rômulo'): 1, ('Desportiva-ES', 'Deyvison'): 1}
+bra-go-1 GANHOU 2021 2021-04-15 Jataiense x Anápolis (1-0) | saiu: {} | entrou: {('Jataiense', 'Lelo'): 1}
+bra-go-1 GANHOU 2024 2024-02-09 Atlético-GO x CRAC (1-0) | saiu: {} | entrou: {('Atlético-GO', 'Daniel Lima'): 1}
+bra-mg-1 GANHOU 1957 1957-07-13 Sete de Setembro-MG x Cruzeiro (1-4) | saiu: {} | entrou: {('Sete de Setembro-MG', 'Márcio'): 1, ('Cruzeiro', 'Aires'): 2, ('Cruzeiro', 'Jair'): 1, ('Cruzeiro', 'Venâncio'): 1}
+bra-mg-1 PERDEU 1957 1957-07-13 Siderúrgica x Metalusina (?-?) | saiu: {('Siderúrgica', 'Silvestre'): 2, ('Siderúrgica', 'Ziza'): 2, ('Siderúrgica', 'Dino'): 1} | entrou: {}
+bra-mg-1 GANHOU 1958 1959-03-29 Uberaba x América-MG (1-2) | saiu: {} | entrou: {('Uberaba', 'Paulinho'): 1, ('América-MG', 'Ernani'): 1, ('América-MG', 'Gunga'): 1}
+bra-pr-1 PERDEU 1992 1992-10-05 Londrina x Athletico-PR (2-0) | saiu: {('Londrina', 'a] O livro "Futebol do Paraná -'): 1, ('Londrina', 'Levi Mulford Chrestenzen'): 1} | entrou: {}
+bra-rj-1 PERDEU 1924 LMDT 1924-10-26 SC Everest-RJ x Modesto (0-2) | saiu: {('Modesto', 'Oct'): 2} | entrou: {}
+bra-rj-1 PERDEU 1925 1925-10-25 SC Brasil-RJ x Syrio e Libanez (2-0) | saiu: {('SC Brasil-RJ', 'Nov'): 2} | entrou: {}
+bra-rj-1 PERDEU 1971 1971-06-27 Botafogo x Fluminense (0-1) | saiu: {('Fluminense', 'Jun'): 1} | entrou: {}
+bra-rj-1 PERDEU 1993 1993-06-27 Friburguense x Madureira (0-1) | saiu: {('Madureira', 'Jun'): 1} | entrou: {}
+bra-rn-1 PERDEU 1983 1983-09-18 ABC x América-RN (0-1) | saiu: {('América-RN', 'Sep'): 1} | entrou: {}
+bra-se-1 PERDEU 2006 2006-03-12 Lagartense x Pirambu (-) | saiu: {('Lagartense', 'Jadson'): 1, ('Pirambu', 'Fabian'): 1} | entrou: {}
+bra-sp-1 GANHOU 2014 2014-01-29 Mogi Mirim x Atlético Sorocaba (3-3) | saiu: {} | entrou: {('Mogi Mirim', 'Morato'): 1, ('Mogi Mirim', 'Everton Sena'): 1, ('Mogi Mirim', 'Serginho'): 1, ('Atlético Sorocaba', 'Fabão'): 1, ('Atlético Sorocaba', 'Allan'): 1, ('Atlético Sorocaba', 'Michel'): 1}
+bra-sp-1 GANHOU 2014 2014-01-29 Oeste x Comercial-RP (1-1) | saiu: {} | entrou: {('Oeste', 'Adriano Alves'): 1, ('Comercial-RP', 'Patrick'): 1}
+bra-sp-1 GANHOU 2014 2014-01-29 Paulista x Ituano (2-3) | saiu: {} | entrou: {('Paulista', 'David'): 2, ('Ituano', 'Anderson Sales'): 1, ('Ituano', 'Rafael Silva'): 1, ('Ituano', 'Gian'): 1}
+bra-sp-1 GANHOU 2014 2014-02-09 Mogi Mirim x Corinthians (1-1) | saiu: {} | entrou: {('Mogi Mirim', 'Mirita'): 1, ('Corinthians', 'Mirita'): 1}
+bra-sp-1 GANHOU 2014 2014-02-09 Portuguesa x Linense (4-0) | saiu: {} | entrou: {('Portuguesa', 'Willian Magrão'): 1, ('Portuguesa', 'Leandro'): 1, ('Portuguesa', 'Wanderson'): 1, ('Portuguesa', 'Henrique'): 1}
+bra-sp-1 GANHOU 2018 2018-02-03 Red Bull Bragantino II x Bragantino (1-1) | saiu: {} | entrou: {('Red Bull Bragantino II', 'Claudinho'): 1, ('Bragantino', 'Matheus'): 1}
+bra-sp-1 GANHOU 2018 2018-02-24 Corinthians x Palmeiras (2-0) | saiu: {} | entrou: {('Corinthians', 'Rodriguinho'): 1, ('Corinthians', 'Clayson'): 1}
+bra-sp-1 GANHOU 2025 2025-01-16 Santos x Mirassol (2-1) | saiu: {} | entrou: {('Santos', 'Guilherme'): 2, ('Mirassol', 'Iuri Castilho'): 1}
+bra-sp-2 GANHOU 2014 2014-03-16 Guaratinguetá x Batatais (4-0) | saiu: {} | entrou: {('Guaratinguetá', 'Dewide'): 2, ('Guaratinguetá', 'Bruno'): 1, ('Guaratinguetá', 'De Lazzari'): 1}
+bra-sp-2 GANHOU 2014 2014-03-16 Mirassol x Monte Azul (3-1) | saiu: {} | entrou: {('Mirassol', 'Ricardinho'): 1, ('Mirassol', 'David Dener'): 1, ('Mirassol', 'Teco'): 1, ('Monte Azul', 'Renan Mota'): 1}
+TOTAL ('bra-am-1', 'PERDEU') 4
+TOTAL ('bra-ba-1', 'GANHOU') 5
+TOTAL ('bra-ba-1', 'PERDEU') 1
+TOTAL ('bra-ce-1', 'GANHOU') 1
+TOTAL ('bra-es-1', 'GANHOU') 1
+TOTAL ('bra-go-1', 'GANHOU') 2
+TOTAL ('bra-mg-1', 'GANHOU') 2
+TOTAL ('bra-mg-1', 'PERDEU') 1
+TOTAL ('bra-mg-1', 'jogo novo') 5
+TOTAL ('bra-pr-1', 'PERDEU') 1
+TOTAL ('bra-rj-1', 'PERDEU') 4
+TOTAL ('bra-rn-1', 'PERDEU') 1
+TOTAL ('bra-se-1', 'PERDEU') 1
+TOTAL ('bra-sp-1', 'GANHOU') 8
+TOTAL ('bra-sp-2', 'GANHOU') 2

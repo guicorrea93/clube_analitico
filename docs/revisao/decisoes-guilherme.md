@@ -253,6 +253,8 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-318 (Ásia, lib-1 2002/03, 02/01/2027):** Olympic Beirut e Tripoli SC são um clube só (D-29 a, item 1), com o nome de época. Ids: LIB1-D1.
 - **D-319 (regra comum, readmitido, 02/01/2027):** O clube que caiu em campo e ficou na 1ª divisão pela desistência ou exclusão de outro fica COM a marca de rebaixado e a nota (D-269 como regra única; a D-18 d deixa de valer nesse caso); só fica sem a marca o salvo por ampliação da liga ou por rebaixamento revogado, com nota; as correções antigas pela D-18 d (ex.: MAS1-004, UZB1-011) voltam a ser conferidas. Ids: LAO1-D1, SRI1-001, HKG1-006, KGZ1-003, TJK1-001.
 - **D-320 (Ásia, yem-1 2025/26, 02/01/2027):** A temporada suspensa desde 04/10/2026 continua fora; se a federação encerrar sem campeão, entra como a 2014/15 (D-31). Ids: YEM1-D1.
+- **D-321 (regra comum, desempate com isento, 02/01/2027):** Quando há isento (D-268/D-295) e dois clubes empatam nos pontos das fases que todos jogaram, o desempate é por vitórias e saldo SÓ nessas fases (D-263), sem voltar à campanha toda; casos: SE 2013 (Boca Júnior x Itabaiana), RS 2001 (São José x Esportivo); nenhum pódio muda. Ids: BR33-D1, BR33-N03.
+- **D-322 (Brasil, bra-se-1, 02/01/2027):** A bra-se-1 não é recarregada pelo 518a58421: espera o conserto da classificação por rodada do SE 2006 (BR34-N01, regressão); as outras ligas recarregam. Ids: BR34-N01.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4211,6 +4213,15 @@ Respondidas em 02/01 pela recomendação da revisão. Provas: revisao/RC6/brutos
 | D-318 | Ásia, lib-1 2002/03 | Olympic Beirut e Tripoli SC são um clube só (D-29 a, item 1), com o nome de época |
 | D-319 | regra comum, readmitido | o clube que caiu em campo e ficou na 1ª divisão pela desistência ou exclusão de outro fica COM a marca de rebaixado e a nota (D-269 como regra única; ... |
 | D-320 | Ásia, yem-1 2025/26 | a temporada suspensa desde 04/10/2026 continua fora; se a federação encerrar sem campeão, entra como a 2014/15 (D-31) |
+
+## Decisões novas (02/01/2027, Brasil: reconferência do 518a58421)
+
+Respondidas em 02/01 pela recomendação. Prova: revisao/RC6/brutos/decisoes_BR33.md e o relatório do BR34.
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-321 | regra comum, desempate com isento | quando há isento (D-268/D-295) e dois clubes empatam nos pontos das fases que todos jogaram, o desempate é por vitórias e saldo SÓ nessas fases (D-263... |
+| D-322 | Brasil, bra-se-1 | a bra-se-1 não é recarregada pelo 518a58421: espera o conserto da classificação por rodada do SE 2006 (BR34-N01, regressão); as outras ligas recarrega... |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

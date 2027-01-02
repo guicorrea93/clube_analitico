@@ -1,0 +1,16 @@
+BR34 (02/01/2027): amostra de 30 edições com a ordem da tabela da página no 518a58421, conferidas À MÃO na página (lado.py, pag.py)
+contra a ordem do pacote do 3º para baixo. Todas batem com a página (os clubes que a página não traz vão depois):
+PAG ("do 3º para baixo"): AL 1986 (o 2º da página, CSE, 3º; vice CSA pelas fontes), AL 2007 (Overall Table no alto), GO 1959
+  (Sírio Libanês = Botafogo de Goiânia; Ipiranga e Ceres, do Superchampionship, depois), MG 1952, MG 1956 (co-campeões), PA 2008,
+  PR 1941 (Jacarezinho, semifinalista estadual, acima: D-02; do 5º: Ferroviário, Palestra, Britânia, Juventus, Savóia/Água Verde),
+  RN 1970, SE 1953 (Divisão Principal; Passagem fora de ordem: BR34-N02).
+GER ("classificação geral publicada"): AM 2006, BA 1948, CE 1994, MA 1985, MA 1986, MG 1985, MG 1987, MG 1988, PA 1974, PA 1981,
+  PA 2005, PI 1961 (linha do Ríver corrigida), RJ 2012, RN 1943, RN 1964, RN 1966, RN 1972, RO 1975 (linha do Flamengo corrigida),
+  SC 2009, SE 1974, TO 2003 (D-270).
+Por script (amostra.py, todas as 584): 575 iguais à tabela aceita; DF 1976 (Canarinho, ausente da página), ES 1994 (falso: nomes),
+PR 1941 (de propósito, D-02) e 6 sem ligação aproximada (MG 1956, SC 1951, SE 1982, MT 1944, RS 1994, TO 2013: iguais ao site ou
+conferidas à mão).
+Tabelas que caíram com a regra nova (campeao_2o.txt, ordem_596_518.txt): das 12 que saíram da PAG, 8 com a ordem igual; BA 2006,
+BA 2011, MA 2013 (soma, D-296) e PA 2021 (fase) mudam, certo. Das 21 que saíram da GER, 15 com a ordem igual; PA 2007, PB 2013,
+PE 2010, SE 2013 (soma PTS/AVG pura, D-296), RJ 2022 e RN 1997 (fase, RC5-585) mudam, certo. PE 2002: a tabela certa com o campeão
+em 2º nunca valeu (BR34-N05).

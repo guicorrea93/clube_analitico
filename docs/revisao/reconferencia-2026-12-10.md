@@ -935,3 +935,16 @@ Abertos por dono: coleta-europa 141, coleta-asia 123, banco-painel 77, coleta-br
 
 `achados.csv` em 02/01 (11): 4030 achados: 456 abertos (33 altos, 150 médios, 273 baixos), 2979 corrigidos, 588 `nao-e-erro`, 7 `sem-prova`.
 Abertos por dono: coleta-europa 141, coleta-asia 123, banco-painel 77, coleta-brasil 70, coleta-africa 20, coleta-sulamerica 18, coleta-concacaf 6, inventario 1.
+
+## 59. Brasil: reconferência do 518a58421 (BR32 a BR34), 02/01/2027
+
+- Dos 24 ids, 18 corrigidos (os altos RC5-580, 585, 587, 517 e as tabelas); nenhum campeão nem vice mudou; nenhuma tabela certa caiu.
+  Abertos: RC5-570 (alto: os pacotes de bra-serie-c e bra-pi-1 ficaram fora do commit), 509, 583, 482, 483, 490. Novos RC5-630 a 642
+  (1 regressão: RC5-638, SE 2006 sem a classificação por rodada). **O Brasil fica com 65 abertos, 1 alto.**
+- **Decisões:** D-321 (desempate com isento pelas fases em comum), D-322 (a bra-se-1 espera).
+- **Recarregam pelo 518a58421 28 ligas** (todas menos bra-serie-c, bra-pi-1 e bra-se-1). Lista de partida_id contra o site:
+  revisao/RC6/BR32/ids_lista.csv. Roteiro: `revisao/RC6/brutos/brief-br-02-01.md`. Recados: Brasil (2º) e agente 1 (21º).
+- Em curso: Ásia, as 47 (AS28 a AS32) e CONCACAF (CC20, CC21; `brief-cc-02-01.md`).
+
+`achados.csv` em 02/01 (12): 4043 achados: 451 abertos (29 altos, 145 médios, 277 baixos), 2997 corrigidos, 588 `nao-e-erro`, 7 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 123, banco-painel 77, coleta-brasil 65, coleta-africa 20, coleta-sulamerica 18, coleta-concacaf 6, inventario 1.
