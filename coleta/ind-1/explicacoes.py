@@ -120,7 +120,11 @@ ARTILHEIRO_CONFERE: dict[str, str] = {
     "2003/04": _EN.format("Cristiano Júnior (15 goals)"),
     "2004/05": _EN.format("Dudu Omagbemi (21 goals)"),
     "2005/06": _EN.format("Ranti Martins (13 goals)"),
-    "2007/08": _EN.format("Odafa Onyeka Okolie") + ", só o nome; o número é o da soma, que cobre todos os gols (D-253)",
+    # D-324 (recado 3 da revisão de 02/01/2027): a soma (226 de 226) e a lista com o mesmo número, a tabela de
+    # artilheiros do artigo da temporada e a lista "I-League Golden Boot" do artigo I-League (data/coleta/ind-1/wikipedia)
+    "2007/08": "Wikipédia en (artigo da temporada: \"top_goalscorer = Odafa Onyeka Okolie\" e a tabela de artilheiros: "
+               "\"Odafe Onyeka Okolie\", Churchill Brothers, 22) e a lista \"I-League Golden Boot\" da Wikipédia en (artigo I-League, com a referência "
+               "\"From the history books\" do the-aiff.com: Odafa Onyeka Okolie, Churchill Brothers, 22)",
 }
 TABELA_RSSSF: dict[str, str] = {
     "2014": "a matriz de resultados da Wikipédia dá ATK 0-1 Chennaiyin (14/11/2014); fica o 0-0 da RSSSF, que fecha a "
@@ -173,4 +177,44 @@ NAO_REBAIXADO: dict = {
     "2020/21 I-League": {"NEROCA": "sem a marca de rebaixado: o último do grupo do rebaixamento, reintegrado pela AIFF pela "
                                    "pandemia (Wikipédia: \"were relegated, but were reinstated by AIFF after the viewing "
                                    "the situation of the COVID-19 pandemic\"); rebaixamento revogado"},
+}
+
+# RC5-670 (recado 3 da revisão de 02/01/2027; D-313, regra comum d): as grafias a uma letra do mesmo jogador no mesmo
+# clube e temporada (letra trocada, a mais ou a menos), aplicadas depois da junção automática (importar.grafias). Fica a
+# grafia mais usada; no empate, a sem erro de digitação. Ficam separados: a inicial a mais sem prova do nome curto ("S
+# Venkatesh"/"Venkatesh", Salgaocar 1998/99; "Shabir Ali"/"T Shabir Ali", SBT 2000/01; "Asif Saheer"/"T Asif Saheer",
+# SBT 2004/05; "M Mohammed Rafi"/"Mohammed Rafi", Mahindra 2007/08) e os prenomes diferentes ("Sukhjinder"/"Sukhwinder
+# Singh", JCT 2004/05). (temporada, clube, grafia) -> grafia que fica
+GRAFIA_UMA_LETRA: dict = {
+    ("1997/98", "Air India", "Nitan Shetty"): "Nitin Shetty",
+    ("1997/98", "Churchill Brothers", "Chibuzor Nwakama"): "Chibuzor Nwakanma",
+    ("1997/98", "Churchill Brothers", "Khasif Jamal"): "Kasif Jamal",
+    ("1997/98", "Churchill Brothers", "Khasit Jamal"): "Kasif Jamal",
+    ("1997/98", "East Bengal", "Bhaichang Bhutia"): "Bhaichung Bhutia",
+    ("1997/98", "Indian Bank", "Amul Raj"): "Amal Raj",
+    ("1997/98", "JCT", "Stephen Abarowei"): "Stephan Abarowei",
+    ("1997/98", "JCT", "Stephen Abrowei"): "Stephan Abarowei",
+    ("1997/98", "Mahindra United", "Khalid Jamal"): "Khalid Jamil",
+    ("1997/98", "Salgaocar", "Omolaja Olaleklan"): "Omolaja Olalekan",
+    ("1998/99", "Churchill Brothers", "Somazai Shaiza"): "Somatai Shaiza",
+    ("1999/00", "East Bengal", "Jackson Egygpong"): "Jackson Egypong",
+    ("1999/00", "FC Kochin", "K Naudhad"): "K Naushad",
+    ("2000/01", "Churchill Brothers", "Ior Shkvyrin"): "Igor Shkvyrin",
+    ("2000/01", "East Bengal", "Omalaja Olalekan"): "Omolaja Olalekan",
+    ("2000/01", "Vasco Sports Club", "Kashimov Avazbek"): "Kashimov Awazbek",
+    ("2001/02", "FC Kochin", "Kalia Kulothungan"): "Kalia Kulothongan",
+    ("2001/02", "Vasco Sports Club", "Rui Wanderly Weis"): "Rui Wanderley Weis",
+    ("2002/03", "Indian Bank", "Imran Mohamed"): "Imran Mohammed",
+    ("2002/03", "Mahindra United", "Monga Aby Samson"): "Mongba Aby Samson",
+    ("2002/03", "Mahindra United", "Odartey Lawswon"): "Odartey Lawson",
+    ("2002/03", "Salgaocar", "Sabastiao Endro"): "Sebastiao Endro",
+    ("2002/03", "Vasco Sports Club", "Rui Wanderlei Weis"): "Rui Wanderley Weis",
+    ("2003/04", "Mahindra United", "Abhiskek Yadav"): "Abhishek Yadav",
+    ("2003/04", "Tollygunge Agragami", "Gouranda Datta"): "Gouranga Datta",
+    ("2004/05", "Tollygunge Agragami", "Surajit Bose"): "Surojit Bose",
+    ("2006/07", "Air India", "Kumar Samson Sing"): "Kumar Samson Singh",
+    ("2006/07", "Churchill Brothers", "Odafa Onyeka Okolie"): "Odafe Onyeka Okolie",
+    ("2007/08", "JCT", "Eduardo de Silva Escobar"): "Eduardo da Silva Escobar",
+    ("2008/09", "Air India", "Emanuel Ovieghara"): "Emmanuel Ovieghara",
+    ("2008/09", "Air India", "Singbam Subash Singh"): "Singam Subash Singh",
 }

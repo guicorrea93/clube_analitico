@@ -3,7 +3,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199798-0003,Air India,P J Jose,88,,normal,RSSSF
 199798-0004,FC Kochin,Mohammed Salissu,,,normal,RSSSF
 199798-0004,FC Kochin,I M Vijayan,,,normal,RSSSF
-199798-0004,East Bengal,Bhaichang Bhutia,,,normal,RSSSF
+199798-0004,East Bengal,Bhaichung Bhutia,,,normal,RSSSF
 199798-0006,Mohun Bagan,Dipendu Biswa,16,,normal,RSSSF
 199798-0006,Mohun Bagan,Chima Okiere,61,,normal,RSSSF
 199798-0006,Churchill Brothers,Rashit Jamal,44,,normal,RSSSF
@@ -30,7 +30,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199798-0019,Churchill Brothers,Bibian Fernandes,84,,normal,RSSSF
 199798-0020,Air India,Khambiton Singh,18,,normal,RSSSF
 199798-0020,Air India,Jenanpen Subir Sinha,38,,normal,RSSSF
-199798-0020,Indian Bank,Amul Raj,33,,normal,RSSSF
+199798-0020,Indian Bank,Amal Raj,33,,normal,RSSSF
 199798-0022,East Bengal,Renedy Singh,73,,normal,RSSSF
 199798-0023,Churchill Brothers,Chibuzor Nwakanma,68,,normal,RSSSF
 199798-0023,Salgaocar,Jude Odegah,13,,normal,RSSSF
@@ -68,7 +68,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199798-0035,Mohun Bagan,Chima Okiere,61,,normal,RSSSF
 199798-0036,Salgaocar,Francis Coleho,90,,normal,RSSSF
 199798-0037,Churchill Brothers,Samuel Harneiki,22,,normal,RSSSF
-199798-0037,Churchill Brothers,Khasit Jamal,83,,normal,RSSSF
+199798-0037,Churchill Brothers,Kasif Jamal,83,,normal,RSSSF
 199798-0037,Dempo,Matthew Rodrigues,62,,normal,RSSSF
 199798-0038,Air India,Jacinto da Silva,45,,penalti,RSSSF
 199798-0039,Indian Bank,J Kumareshan,17,,normal,RSSSF
@@ -86,7 +86,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199798-0046,Indian Bank,Syed Sabir Pasha,64,,normal,RSSSF
 199798-0046,Indian Bank,Syed Sabir Pasha,75,,normal,RSSSF
 199798-0046,JCT,Emeka Achilefu,9,,normal,RSSSF
-199798-0046,JCT,Stephen Abrowei,89,,normal,RSSSF
+199798-0046,JCT,Stephan Abarowei,89,,normal,RSSSF
 199798-0048,Dempo,Joao Soares,75,,normal,RSSSF
 199798-0048,Churchill Brothers,Chibuzor Nwakanma,45,,normal,RSSSF
 199798-0049,Air India,P J Jose,14,,normal,RSSSF
@@ -98,7 +98,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199798-0053,Churchill Brothers,Chibuzor,65,,normal,RSSSF
 199798-0054,JCT,Harjinder Singh,47,,normal,RSSSF
 199798-0054,Dempo,Marcelo Antonio,63,,normal,RSSSF
-199798-0056,Salgaocar,Omolaja Olaleklan,22,,normal,RSSSF
+199798-0056,Salgaocar,Omolaja Olalekan,22,,normal,RSSSF
 199798-0058,Salgaocar,Robert Fernandes,4,,normal,RSSSF
 199798-0058,Salgaocar,Amir Abbas,17,,normal,RSSSF
 199798-0058,Salgaocar,Omolaja Olalekan,58,,normal,RSSSF
@@ -106,10 +106,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199798-0059,Dempo,Francis Silveira,10,,normal,RSSSF
 199798-0059,Dempo,Marcelo Antonio,62,,normal,RSSSF
 199798-0059,Indian Bank,Amal Raj,34,,penalti,RSSSF
-199798-0060,JCT,Stephen Abarowei,63,,normal,RSSSF
+199798-0060,JCT,Stephan Abarowei,63,,normal,RSSSF
 199798-0060,Churchill Brothers,Marcus Carvalho,35,,normal,RSSSF
 199798-0061,Dempo,Francis Silveira,32,,normal,RSSSF
-199798-0063,Churchill Brothers,Chibuzor Nwakama,55,,normal,RSSSF
+199798-0063,Churchill Brothers,Chibuzor Nwakanma,55,,normal,RSSSF
 199798-0063,Mohun Bagan,David Dako,45,,normal,RSSSF
 199798-0064,Salgaocar,Olalekan Omolaja,87,,normal,RSSSF
 199798-0065,East Bengal,Somatai Shaiza,78,,penalti,RSSSF
@@ -123,11 +123,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199798-0074,Mohun Bagan,Chima Okiere,9,,normal,RSSSF
 199798-0075,Air India,Abbas Ali-Rivzi,57,,normal,RSSSF
 199798-0075,Air India,P J Jose,80,,normal,RSSSF
-199798-0075,Mahindra United,Khalid Jamal,45,,normal,RSSSF
+199798-0075,Mahindra United,Khalid Jamil,45,,normal,RSSSF
 199798-0076,FC Kochin,I M Vijayan,,,normal,RSSSF
 199798-0076,FC Kochin,Raman Vijayan,,,normal,RSSSF
 199798-0076,FC Kochin,Mohammed Salissu,,,normal,RSSSF
-199798-0076,Churchill Brothers,Khasif Jamal,,,normal,RSSSF
+199798-0076,Churchill Brothers,Kasif Jamal,,,normal,RSSSF
 199798-0078,Air India,P J Jose,,,normal,RSSSF
 199798-0078,Indian Bank,Mahesh Singh,,,normal,RSSSF
 199798-0079,Indian Bank,Karunakur Raj,2,,normal,RSSSF
@@ -137,7 +137,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199798-0082,Mohun Bagan,P J Jose,43,,normal,RSSSF
 199798-0082,Mohun Bagan,Roshan Pereira,66,,normal,RSSSF
 199798-0083,East Bengal,Bhaichung Bhutia,90,,normal,RSSSF
-199798-0085,Air India,Nitan Shetty,85,,normal,RSSSF
+199798-0085,Air India,Nitin Shetty,85,,normal,RSSSF
 199798-0085,East Bengal,Bhaichung Bhutia,13,,normal,RSSSF
 199798-0085,East Bengal,Abayomi Telix,67,,normal,RSSSF
 199798-0086,Mohun Bagan,Chima Okiere,45,,penalti,RSSSF
@@ -352,7 +352,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0089,Mohun Bagan,Adebayo Gbadabo,74,,normal,RSSSF
 199899-0090,East Bengal,Baichung Bhutia,71,,normal,RSSSF
 199899-0090,East Bengal,Suley Musah,84,,normal,RSSSF
-199899-0090,Churchill Brothers,Somazai Shaiza,7,,normal,RSSSF
+199899-0090,Churchill Brothers,Somatai Shaiza,7,,normal,RSSSF
 199900-0001,Salgaocar,Dennis Cabral,29,,normal,RSSSF
 199900-0002,Mohun Bagan,Abdul Khalique,75,,normal,RSSSF
 199900-0003,Tollygunge Agragami,Chandan Das,29,,normal,RSSSF
@@ -542,7 +542,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0099,JCT,Jaswinder Singh,44,,normal,RSSSF
 199900-0099,JCT,Harinder Singh,53,,normal,RSSSF
 199900-0100,East Bengal,Sheikh Sanjib,44,,normal,RSSSF
-199900-0100,East Bengal,Jackson Egygpong,90,,normal,RSSSF
+199900-0100,East Bengal,Jackson Egypong,90,,normal,RSSSF
 199900-0100,East Bengal,Dipankar Roy,90,,normal,RSSSF
 199900-0100,Border Security Force,DS Negi,82,,normal,RSSSF
 199900-0101,FC Kochin,Isaac Tondo,20,,normal,RSSSF
@@ -606,7 +606,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0130,Mohun Bagan,Rashmohan Mallick,75,,contra,RSSSF
 199900-0131,State Bank of Travancore,Asif Saheer,13,,normal,RSSSF
 199900-0131,Dempo,Levy Coelho,19,,normal,RSSSF
-199900-0132,FC Kochin,K Naudhad,11,,normal,RSSSF
+199900-0132,FC Kochin,K Naushad,11,,normal,RSSSF
 199900-0132,East Bengal,Emmanuel Opoku,12,,normal,RSSSF
 199900-0132,East Bengal,Carlton Chapman,75,,normal,RSSSF
 200001-0001,JCT,Hardip Gill,55,,normal,RSSSF
@@ -640,7 +640,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0013,FC Kochin,Jo Paul Ancheri,43,,normal,RSSSF
 200001-0013,FC Kochin,TS Anoj,87,,normal,RSSSF
 200001-0013,Churchill Brothers,Francis Silveira,60,,normal,RSSSF
-200001-0014,Vasco Sports Club,Kashimov Avazbek,30,,normal,RSSSF
+200001-0014,Vasco Sports Club,Kashimov Awazbek,30,,normal,RSSSF
 200001-0014,Air India,Narender Meetei,54,,normal,RSSSF
 200001-0015,East Bengal,Dipendu Biswas,27,,normal,RSSSF
 200001-0015,East Bengal,Dipankar Roy,35,,normal,RSSSF
@@ -692,7 +692,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0041,East Bengal,Omolaja Olalekan,48,,normal,RSSSF
 200001-0042,Salgaocar,Alvito D'Cunha,12,,normal,RSSSF
 200001-0045,East Bengal,Dipankar Roy,40,,normal,RSSSF
-200001-0045,East Bengal,Omalaja Olalekan,69,,normal,RSSSF
+200001-0045,East Bengal,Omolaja Olalekan,69,,normal,RSSSF
 200001-0045,East Bengal,Suley Musah,85,,normal,RSSSF
 200001-0046,State Bank of Travancore,Shabir Ali,10,,normal,RSSSF
 200001-0046,FC Kochin,TS Anoj,17,,normal,RSSSF
@@ -824,7 +824,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0103,Air India,Shabir Ali Mondal,25,,normal,RSSSF
 200001-0104,JCT,Hardip Gill,61,,normal,RSSSF
 200001-0105,Salgaocar,Dennis Cabral,7,,normal,RSSSF
-200001-0105,Churchill Brothers,Ior Shkvyrin,83,,normal,RSSSF
+200001-0105,Churchill Brothers,Igor Shkvyrin,83,,normal,RSSSF
 200001-0105,Churchill Brothers,Osumanu Husseini,90,,normal,RSSSF
 200001-0106,Tollygunge Agragami,Abdullatif Seriki,58,,normal,RSSSF
 200001-0106,Tollygunge Agragami,Abdul Wastu Saliu,,,normal,RSSSF
@@ -939,7 +939,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0025,FC Kochin,VP Shaji,60,,normal,RSSSF
 200102-0028,Hindustan Aeronautics,Dayanand,8,,normal,RSSSF
 200102-0029,East Bengal,Suley Musah,80,,normal,RSSSF
-200102-0030,Vasco Sports Club,Rui Wanderly Weis,7,,normal,RSSSF
+200102-0030,Vasco Sports Club,Rui Wanderley Weis,7,,normal,RSSSF
 200102-0030,Vasco Sports Club,Satish Minz,28,,normal,RSSSF
 200102-0031,JCT,Hardip Singh Gill,70,,normal,RSSSF
 200102-0031,Mahindra United,Khalid Jamil,27,,normal,RSSSF
@@ -1095,7 +1095,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0095,Churchill Brothers,Somatai Shaiza,77,,normal,RSSSF
 200102-0095,Punjab Police,Praveen Kumar,50,,normal,RSSSF
 200102-0096,East Bengal,Jose Carlos da Silva,49,,normal,RSSSF
-200102-0097,FC Kochin,Kalia Kulothungan,77,,normal,RSSSF
+200102-0097,FC Kochin,Kalia Kulothongan,77,,normal,RSSSF
 200102-0098,ITI,John Kennethraj,57,,normal,RSSSF
 200102-0098,Salgaocar,Dennis Cabral,71,,normal,RSSSF
 200102-0099,JCT,Hardip Singh Saini,61,,normal,RSSSF
@@ -1207,7 +1207,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0008,Tollygunge Agragami,Laltu Das,54,,normal,RSSSF
 200203-0008,Tollygunge Agragami,Akeem Abul Alem,67,,normal,RSSSF
 200203-0008,Mahindra United,Odartey Lawson,42,,normal,RSSSF
-200203-0008,Mahindra United,Monga Aby Samson,90,,normal,RSSSF
+200203-0008,Mahindra United,Mongba Aby Samson,90,,normal,RSSSF
 200203-0009,Churchill Brothers,Isa Muash Eroje,45,,contra,RSSSF
 200203-0009,Churchill Brothers,Roque Barreto,58,,normal,RSSSF
 200203-0009,Mohun Bagan,Baichung Bhutia,20,,normal,RSSSF
@@ -1235,7 +1235,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0019,JCT,Kwabena Yeboah,62,,normal,RSSSF
 200203-0020,Salgaocar,MacPherlin Dudu Omagbemi,27,,normal,RSSSF
 200203-0020,Salgaocar,Alex Ambrose,64,,normal,RSSSF
-200203-0021,Mahindra United,Odartey Lawswon,23,,normal,RSSSF
+200203-0021,Mahindra United,Odartey Lawson,23,,normal,RSSSF
 200203-0021,Mohun Bagan,Baichung Bhutia,90,,normal,RSSSF
 200203-0022,Vasco Sports Club,Marcos Pereira,2,,normal,RSSSF
 200203-0022,Vasco Sports Club,Marcos Pereira,35,,normal,RSSSF
@@ -1268,7 +1268,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0035,Dempo,Francis Silveira,90,,normal,RSSSF
 200203-0035,Tollygunge Agragami,Akeem Abul Alem,49,,normal,RSSSF
 200203-0036,Indian Bank,Syed Shabir Pasha,12,,normal,RSSSF
-200203-0036,Indian Bank,Imran Mohamed,90,,normal,RSSSF
+200203-0036,Indian Bank,Imran Mohammed,90,,normal,RSSSF
 200203-0036,Salgaocar,Dharamjit Singh,3,,normal,RSSSF
 200203-0036,Salgaocar,MacPherlin Dudu Omagbemi,20,,normal,RSSSF
 200203-0036,Salgaocar,MacPherlin Dudu Omagbemi,25,,normal,RSSSF
@@ -1342,7 +1342,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0061,JCT,Harvinder Singh Jr,56,,normal,RSSSF
 200203-0061,JCT,Harvinder Singh Jr,78,,normal,RSSSF
 200203-0061,Mahindra United,Ednei Jose Damasio,19,,normal,RSSSF
-200203-0061,Mahindra United,Monga Aby Samson,60,,normal,RSSSF
+200203-0061,Mahindra United,Mongba Aby Samson,60,,normal,RSSSF
 200203-0062,Churchill Brothers,Yakubu Yusif,55,,normal,RSSSF
 200203-0062,Churchill Brothers,Yakubu Yusif,64,,normal,RSSSF
 200203-0063,Hindustan Aeronautics,Kenneth Onu,37,,normal,RSSSF
@@ -1461,7 +1461,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0105,Hindustan Aeronautics,Raja Baliev Nurlan,37,,normal,RSSSF
 200203-0106,Salgaocar,Sunday Seah,7,,normal,RSSSF
 200203-0106,Salgaocar,Jatin Singh Bisht,18,,normal,RSSSF
-200203-0106,Salgaocar,Sabastiao Endro,32,,normal,RSSSF
+200203-0106,Salgaocar,Sebastiao Endro,32,,normal,RSSSF
 200203-0106,Dempo,Mario Soares,85,,normal,RSSSF
 200203-0107,Churchill Brothers,Nascimento Silveira,17,,normal,RSSSF
 200203-0107,Churchill Brothers,Yakubu Yusif,28,,normal,RSSSF
@@ -1491,7 +1491,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0112,Vasco Sports Club,Agnelo Jose Gomes,56,,normal,RSSSF
 200203-0112,Vasco Sports Club,Agnelo Jose Gomes,58,,normal,RSSSF
 200203-0112,Vasco Sports Club,Menino Fernandes,35,,normal,RSSSF
-200203-0112,Vasco Sports Club,Rui Wanderlei Weis,82,,normal,RSSSF
+200203-0112,Vasco Sports Club,Rui Wanderley Weis,82,,normal,RSSSF
 200203-0113,Salgaocar,Jatin Singh Bisht,73,,normal,RSSSF
 200203-0113,Salgaocar,Climax Lawrence,80,,normal,RSSSF
 200203-0113,Salgaocar,Dharamjit Singh,90,,normal,RSSSF
@@ -1593,7 +1593,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0016,Mahindra United,Felix Aboagye,23,,normal,RSSSF
 200304-0016,Mahindra United,Raphael Patron Akakpo,50,,normal,RSSSF
 200304-0016,Mahindra United,Khalid Jamil,60,,normal,RSSSF
-200304-0016,Mahindra United,Abhiskek Yadav,73,,normal,RSSSF
+200304-0016,Mahindra United,Abhishek Yadav,73,,normal,RSSSF
 200304-0016,Mohammedan de Calcutá,Amjad Ali Khan,9,,normal,RSSSF
 200304-0016,Mohammedan de Calcutá,Chidi Edeh,70,,normal,RSSSF
 200304-0016,Mohammedan de Calcutá,Dipendu Biswas,80,,normal,RSSSF
@@ -1742,7 +1742,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0081,Sporting Clube de Goa,Abdullatif Seriki,69,,normal,RSSSF
 200304-0082,Mohammedan de Calcutá,Syed Rahim Nabi,74,,normal,RSSSF
 200304-0082,Salgaocar,Jatin Singh Bisht,42,,normal,RSSSF
-200304-0084,Tollygunge Agragami,Gouranda Datta,73,,normal,RSSSF
+200304-0084,Tollygunge Agragami,Gouranga Datta,73,,normal,RSSSF
 200304-0084,Dempo,Clifford Miranda,68,,normal,RSSSF
 200304-0084,Dempo,Wilton Gomes,77,,normal,RSSSF
 200304-0085,East Bengal,Cristiano Junior,43,,normal,RSSSF
@@ -1877,7 +1877,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0006,Dempo,Riston Rodrigues,63,,normal,RSSSF
 200405-0007,Salgaocar,Felix Ibrebru,90,1,normal,RSSSF
 200405-0008,Churchill Brothers,IM Vijayan,87,,normal,RSSSF
-200405-0008,Tollygunge Agragami,Surajit Bose,2,,normal,RSSSF
+200405-0008,Tollygunge Agragami,Surojit Bose,2,,normal,RSSSF
 200405-0008,Tollygunge Agragami,Dinesh Swar,47,,normal,RSSSF
 200405-0009,Mahindra United,Flavio de Oliveira Rodrigues,87,,normal,RSSSF
 200405-0010,Dempo,Ranty Martins Soleye,6,,normal,RSSSF
@@ -1935,7 +1935,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0034,Mohun Bagan,Ashim Biswas,16,,normal,RSSSF
 200405-0035,Fransa-Pax,Sebastiao Endro,70,,normal,RSSSF
 200405-0036,Mahindra United,Rodrigo Calisto de Almeida,10,,normal,RSSSF
-200405-0036,Tollygunge Agragami,Surajit Bose,8,,normal,RSSSF
+200405-0036,Tollygunge Agragami,Surojit Bose,8,,normal,RSSSF
 200405-0037,State Bank of Travancore,MA Abdul Hakkim,49,,normal,RSSSF
 200405-0037,State Bank of Travancore,MA Abdul Hakkim,68,,normal,RSSSF
 200405-0037,State Bank of Travancore,KM Abdul Naushad,80,,normal,RSSSF
@@ -2354,7 +2354,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0007,East Bengal,Bibiano Fernandes,20,,normal,RSSSF
 200607-0007,East Bengal,Izumi Arata,80,,normal,RSSSF
 200607-0008,Mahindra United,Andrews Mensah Pomeyie,38,,normal,RSSSF
-200607-0008,Churchill Brothers,Odafa Onyeka Okolie,79,,normal,RSSSF
+200607-0008,Churchill Brothers,Odafe Onyeka Okolie,79,,normal,RSSSF
 200607-0009,Dempo,Anthony Pereira,1,,normal,RSSSF
 200607-0009,Dempo,Anthony Pereira,41,,normal,RSSSF
 200607-0009,Dempo,Ranty Martins Soleye,11,,normal,RSSSF
@@ -2440,7 +2440,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0046,Air India,Kumar Samson Singh,73,,normal,RSSSF
 200607-0047,Mahindra United,M Mohammed Rafi,73,,normal,RSSSF
 200607-0048,Sporting Clube de Goa,MacPherlin Dudu Omagbemi,41,,normal,RSSSF
-200607-0048,Churchill Brothers,Odafa Onyeka Okolie,,,normal,RSSSF
+200607-0048,Churchill Brothers,Odafe Onyeka Okolie,,,normal,RSSSF
 200607-0049,JCT,Baldeep Singh Sr,9,,normal,RSSSF
 200607-0049,JCT,Sunil Chetri,43,,normal,RSSSF
 200607-0050,Mohun Bagan,Lal Kamal Bhowmick,15,,normal,RSSSF
@@ -2520,8 +2520,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0072,East Bengal,Edmilson Marques Pardal,46,,normal,RSSSF
 200607-0072,East Bengal,Ashim Biswas,44,,normal,RSSSF
 200607-0073,Churchill Brothers,D Raju,61,,normal,RSSSF
-200607-0074,Air India,Kumar Samson Sing,20,,normal,RSSSF
-200607-0074,Air India,Kumar Samson Sing,45,2,normal,RSSSF
+200607-0074,Air India,Kumar Samson Singh,20,,normal,RSSSF
+200607-0074,Air India,Kumar Samson Singh,45,2,normal,RSSSF
 200607-0074,Mohammedan de Calcutá,Eric Bolwe Mputu,37,,normal,RSSSF
 200607-0074,Mohammedan de Calcutá,Eric Bolwe Mputu,81,,normal,RSSSF
 200607-0075,Sporting Clube de Goa,Earnest Jeremiah,6,,normal,RSSSF
@@ -2713,7 +2713,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0052,Mohun Bagan,Ishfaq Ahmed,88,,normal,RSSSF
 200708-0053,JCT,Baljit Singh Sahni,5,,normal,RSSSF
 200708-0053,JCT,Baldeep Singh Sr,8,,normal,RSSSF
-200708-0053,JCT,Eduardo de Silva Escobar,38,,normal,RSSSF
+200708-0053,JCT,Eduardo da Silva Escobar,38,,normal,RSSSF
 200708-0054,Air India,Paresh Shivalkar,29,,normal,RSSSF
 200708-0054,Air India,Kumar Samson Singh,44,,normal,RSSSF
 200708-0054,Salgaocar,Felix Chimaokwu,23,,normal,RSSSF
@@ -2946,7 +2946,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0074,JCT,Baljit Singh Sahni,62,,normal,RSSSF
 200809-0074,Vasco Sports Club,Agnelo Colaco,23,,normal,RSSSF
 200809-0075,Sporting Clube de Goa,Joseph Pereira,16,,normal,RSSSF
-200809-0076,Air India,Singbam Subash Singh,19,,normal,RSSSF
+200809-0076,Air India,Singam Subash Singh,19,,normal,RSSSF
 200809-0076,Mohun Bagan,Jose Ramirez Barreto,45,,normal,RSSSF
 200809-0076,Mohun Bagan,Jose Ramirez Barreto,69,,normal,RSSSF
 200809-0077,Mahindra United,Steven Dias,51,,normal,RSSSF
@@ -3003,7 +3003,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0098,United SC,Denson Debdas,49,,normal,RSSSF
 200809-0098,United SC,Subair Muritala Ali,85,,normal,RSSSF
 200809-0099,Mumbai FC,Kalia Kulothungan,38,,normal,RSSSF
-200809-0099,Air India,Emanuel Ovieghara,63,,normal,RSSSF
+200809-0099,Air India,Emmanuel Ovieghara,63,,normal,RSSSF
 200809-0100,East Bengal,Nirmal Chetri,49,,normal,RSSSF
 200809-0100,East Bengal,Sunil Chetri,54,,normal,RSSSF
 200809-0100,Mohammedan de Calcutá,Mike Okoro,4,,normal,RSSSF

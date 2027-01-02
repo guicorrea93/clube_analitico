@@ -135,7 +135,7 @@ I-League de 2026/27 (em andamento).
 - Jogos: RSSSF (90 de 90 esperados).
 - Churchill Brothers x Mahindra United (1998-01-08): divergência: a RSSSF e o ogol dão 08/01/1998, o mesmo dia do FC Kochin x Mahindra United (4ª rodada); pela rodada (a 9ª, de 25 a 30/01) deve ser 28/01, mas fica a data das duas fontes.
 - Liga: em 17 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (JCT x Churchill Brothers, Salgaocar x Mahindra United, Air India x Mohun Bagan, JCT x East Bengal...); o ogol também (17 deles); sem outra fonte do mando, fica a ordem da RSSSF.
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 4 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 4 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada); 10 a uma letra, a letra trocada (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 89 placares iguais, 0 diferentes (o ogol tem 90 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
@@ -147,7 +147,7 @@ I-League de 2026/27 (em andamento).
 - Jogos: RSSSF (90 de 90 esperados).
 - dois grupos de 6 em turno e returno e a "Super League" com os 3 primeiros de cada, em turno e returno (o primeiro turno em Margao e o segundo em Calcutá), sem os pontos da primeira fase.
 - Segunda fase: em 2 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (Salgaocar x FC Kochin, JCT x FC Kochin); o ogol também (2 deles); sem outra fonte do mando, fica a ordem da RSSSF.
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada); 1 a uma letra, a letra trocada (fica a mais usada).
 - Tabelas da RSSSF x jogos: 3 conferida(s), 0 com diferença.
 - RSSSF x ogol: 30 placares iguais, 0 diferentes (o ogol tem 30 jogos).
 - Tabelas da RSSSF x Wikipédia: 2 tabela(s) conferida(s), 0 linha(s) diferente(s).
@@ -158,7 +158,7 @@ I-League de 2026/27 (em andamento).
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF (132 de 132 esperados).
 - Liga: em 2 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (East Bengal x Tollygunge Agragami, FC Kochin x State Bank of Travancore); sem outra fonte do mando, fica a ordem da RSSSF.
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada); 2 a uma letra, a letra trocada (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 50 placares iguais, 0 diferentes (o ogol tem 50 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
@@ -168,6 +168,7 @@ I-League de 2026/27 (em andamento).
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF (132 de 132 esperados).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 3 a uma letra, a letra trocada (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 132 placares iguais, 0 diferentes (o ogol tem 132 jogos).
 - Artilheiro: Jose Barreto (Mohun Bagan), 14 (RSSSF (india01: Topscorers); Wikipédia en (artigo da temporada: "top_goalscorer = José Ramirez Barreto (14 goals)") e a lista de artilheiros da RSSSF (indiatops: "Jose Barreto (Mohun Bagan) 14")).
@@ -176,7 +177,7 @@ I-League de 2026/27 (em andamento).
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF (132 de 132 esperados).
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada); 2 a uma letra, a letra trocada (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 132 placares iguais, 0 diferentes (o ogol tem 132 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
@@ -187,7 +188,7 @@ I-League de 2026/27 (em andamento).
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF (132 de 132 esperados).
 - Liga: em 1 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (East Bengal x Tollygunge Agragami); o ogol também (1 deles); sem outra fonte do mando, fica a ordem da RSSSF.
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada); 5 a uma letra, a letra trocada (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 132 placares iguais, 0 diferentes (o ogol tem 132 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
@@ -197,7 +198,7 @@ I-League de 2026/27 (em andamento).
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF (132 de 132 esperados).
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada); 2 a uma letra, a letra trocada (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 132 placares iguais, 0 diferentes (o ogol tem 132 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
@@ -207,6 +208,7 @@ I-League de 2026/27 (em andamento).
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF (132 de 132 esperados).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 a uma letra, a letra trocada (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 132 placares iguais, 0 diferentes (o ogol tem 132 jogos).
 - Artilheiro: MacPherlin Dudu Omagbemi (Sporting Clube de Goa), 21 (RSSSF (india05: Topscorers); Wikipédia en (artigo da temporada: "top_goalscorer = Dudu Omagbemi (21 goals)")).
@@ -227,7 +229,7 @@ I-League de 2026/27 (em andamento).
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF (90 de 90 esperados).
 - a última NFL (a RSSSF já conta como I-League, a Wikipédia ainda como NFL).
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada); 2 a uma letra, a letra trocada (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 90 placares iguais, 0 diferentes (o ogol tem 90 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
@@ -237,11 +239,12 @@ I-League de 2026/27 (em andamento).
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF (90 de 90 esperados).
 - primeira I-League (a RSSSF chama de "12th National Football League").
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 a uma letra, a letra trocada (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 90 placares iguais, 0 diferentes (o ogol tem 90 jogos).
 - Matriz de resultados da Wikipédia: 90 placares iguais, 0 diferentes.
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Artilheiro: Odafe Onyeka Okolie (Churchill Brothers), 22 (soma dos gols com autor (226 de 226); Wikipédia en (artigo da temporada: "top_goalscorer = Odafa Onyeka Okolie"), só o nome; o número é o da soma, que cobre todos os gols (D-253)).
+- Artilheiro: Odafe Onyeka Okolie (Churchill Brothers), 22 (soma dos gols com autor (226 de 226); Wikipédia en (artigo da temporada: "top_goalscorer = Odafa Onyeka Okolie" e a tabela de artilheiros: "Odafe Onyeka Okolie", Churchill Brothers, 22) e a lista "I-League Golden Boot" da Wikipédia en (artigo I-League, com a referência "From the history books" do the-aiff.com: Odafa Onyeka Okolie, Churchill Brothers, 22)).
 
 ### 2008/09
 
@@ -249,6 +252,7 @@ I-League de 2026/27 (em andamento).
 - Jogos: RSSSF (132 de 132 esperados).
 - Mahindra United x Dempo (2009-01-19): corrigido: a RSSSF dá "19-Jan-08", mas a temporada começou em 26/09/2008; o worldfootball.net (calendário do Mahindra United na I-League 2008/2009) dá 19/01/2009, Mahindra United 3-1 Dempo.
 - Mumbai FC x Mohammedan de Calcutá (2009-01-20): corrigido: a RSSSF dá "20-Jan-08", mas a temporada começou em 26/09/2008 (e os dois clubes subiram para a I-League de 2008/09); o worldfootball.net dá 20/01/2009, Mumbai FC 3-0 Mohammedan.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 a uma letra, a letra trocada (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 132 placares iguais, 0 diferentes (o ogol tem 132 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
