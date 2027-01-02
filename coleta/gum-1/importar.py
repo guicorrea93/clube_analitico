@@ -10,7 +10,8 @@
     torneio do ano, que perdeu a final geral; sem o placar);
   - em fases (parte2.py): de 2000 a 2006, a Spring League e a Fall League na mesma edição, com a final geral de 2000
     como fase à parte (decisão do Guilherme (3)); com o que houver: os jogos com placar e os W.O. com placar dado (o
-    "quem ganhou, sem placar" na observação), as tabelas da RSSSF em tabelas_publicadas (decisão (2)); 2017/18 (fase
+    "quem ganhou, sem placar" entra como jogo sem gols, com vit_m/vit_v/emp ou wo_m/wo_v, no fim da temporada: código
+    comum (a) de 02/01/2027, no lugar da observação da decisão (2)), as tabelas da RSSSF em tabelas_publicadas (decisão (2)); 2017/18 (fase
     regular e playoff: o Rovers campeão pelo playoff, a Isla de Ladrones 1ª da fase regular, decisão (4)), 2024 (três
     fases de grupos com os números levados e os playoffs) e 2025 (fase de grupo e playoff; os jogos da U16 National
     Academy anulados);
@@ -427,11 +428,13 @@ def main() -> None:
                          "criterio": "pontos, confronto direto, saldo de gols" if tipo != "mata_mata" else ""})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], (j["data_ordem"] if "data_ordem" in j else j["data"]) or "9999", j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (j.get("_fim", 0), ordem_fase[j["fase"]],
+                                                   (j["data_ordem"] if "data_ordem" in j else j["data"]) or "9999",
+                                                   j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
-            esp = ""
+            esp = j.get("esp", "")   # o código do jogo sem placar (parte2.jogos_sem_placar, código comum (a))
             if j.get("ambos"):
                 esp = "awd"
             elif j.get("awd"):

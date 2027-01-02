@@ -12,7 +12,8 @@ Decisões do Guilherme (23/12/2026): (1) as seleções de base (U-19, U-18, U-17
 National Academy) entram cada uma como clube à parte, com o nome da época; a Guam U-18 fica com o título de 2004; os
 jogos "hors concours" da Fall de 2005 entram só com placar e fora da tabela; (2) de 2002 a 2006 entram os jogos com
 placar e os W.O. com placar dado; as tabelas da RSSSF vão em tabelas_publicadas; o "quem ganhou, sem placar" ("bt",
-"lt", "drw", "w/o") vai na observação da edição; (3) de 1998 a 2006 a Spring League e a Fall League ficam na mesma
+"lt", "drw", "w/o") ia na observação da edição e, desde 02/01/2027 (código comum (a) da revisão), entra como jogo sem
+gols, com o código vit_m/vit_v/emp ou wo_m/wo_v; (3) de 1998 a 2006 a Spring League e a Fall League ficam na mesma
 edição, como fases, com a final geral de 2000 como fase à parte (a de 1998 e a de 1999 não têm o placar: o campeão e o
 vice na edição); (4) 2017/18 com o NAPA Rovers campeão pelo playoff e a Isla de Ladrones (1ª da fase regular) na
 observação; (5) o torneio de pré-temporada de 2022/23 fica fora; (6) a Fall Classic de 2010/11 e a GFA Cup ficam fora.
@@ -48,7 +49,9 @@ B, Strykers B, Bobcat Rovers), o Haya United, o RII Wolverines, o Carpet Masters
 Beercelona (o "Strykers FC Beercelona" de 2024) e cada seleção de base.
 
 **Regras:** placar oficial; o jogo dado ("awd") com o placar dado e o de campo na observação; a derrota por 0-3 dada
-aos dois clubes (2017/18) sem placar, com `resultado_especial` "awd"; os jogos sem placar fora, na observação; os
+aos dois clubes (2017/18) sem placar, com `resultado_especial` "awd"; o resultado sem placar ("bt"/"lt" = `vit_m`/`vit_v`,
+"drw" = `emp`; o W.O. sem placar dado, "w/o", "o/w", "[by forfeit]", "[X dns]" = `wo_m`/`wo_v`) entra com os gols vazios,
+no fim da temporada (os ids de antes não mudam); os "-", "ppd", "abd" e os duvidosos "lt (or drw)" fora, na observação; os
 jogos anulados da U16 National Academy (2025) fora, na observação; o jogo não jogado ("n/p") fora. Mando: o da lista da
 RSSSF (os jogos são quase todos no mesmo campo, o da GFA em Dededo e Harmon; os turnos repetidos dão o mesmo par com o
 mesmo mando, daí os avisos "mesmo mando repetido" da varredura). Classificação: a tabela final da RSSSF, com o campeão em
@@ -65,7 +68,7 @@ explicados); a matriz de resultados da Wikipédia de 2016/17.
 
 **Edições sem jogos:** 10 (1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999).
 
-**Resumo:** 1328 jogos, 12 gols com autor; sem cartões (nenhuma fonte os tem).
+**Resumo:** 1386 jogos, 12 gols com autor; sem cartões (nenhuma fonte os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -81,11 +84,11 @@ explicados); a matriz de resultados da Wikipédia de 2016/17.
 | 1999 |  | 0 | 0 | 0 | nenhuma | Guam Shipyard | Carpet One |
 | 2000 | 8 | 9 | 54 | 0 | RSSSF | Guam Shipyard | Navy (Guam) |
 | 2001 | 8 | 8 | 31 | 0 | RSSSF | Guam Shipyard | — |
-| 2002 | 10 | 41 | 230 | 0 | RSSSF | Guam Shipyard | — |
-| 2003 | 14 | 62 | 471 | 0 | RSSSF | Guam Shipyard | — |
-| 2004 | 9 | 42 | 228 | 0 | RSSSF | Guam U-18 | — |
-| 2005 | 10 | 23 | 175 | 0 | RSSSF | Guam Shipyard | — |
-| 2006 | 14 | 80 | 544 | 0 | RSSSF | Guam Shipyard | — |
+| 2002 | 10 | 51 | 230 | 0 | RSSSF | Guam Shipyard | — |
+| 2003 | 14 | 73 | 471 | 0 | RSSSF | Guam Shipyard | — |
+| 2004 | 9 | 57 | 228 | 0 | RSSSF | Guam U-18 | — |
+| 2005 | 10 | 35 | 175 | 0 | RSSSF | Guam Shipyard | — |
+| 2006 | 14 | 90 | 544 | 0 | RSSSF | Guam Shipyard | — |
 | 2007 | 4 | 18 | 122 | 0 | RSSSF | Quality Distributors | Guam Shipyard |
 | 2007/08 | 5 | 50 | 302 | 0 | RSSSF | Quality Distributors | Guam Shipyard |
 | 2008/09 | 6 | 60 | 369 | 0 | RSSSF | Quality Distributors | Strykers FC |
@@ -191,41 +194,21 @@ explicados); a matriz de resultados da Wikipédia de 2016/17.
 - o Guam Shipyard (os Coors Light com outro nome; "possibly reorganised") ganhou a Spring e a Fall; a fase regular da Spring não tem nenhum placar na RSSSF (só a "Presumable Final Ranking" e o mata-mata); a Fall foi interrompida pela destruição do estádio pelo tufão Pongsona (dezembro de 2002), e a final foi em 26/01/2003; a tabela da Fall é "based on known/inferred results" (sem os gols da 1ª rodada).
 - Spring League: fase regular: Quality Distributors não jogou com Blue Dragons (2002-02-10) [withdrew] (RSSSF, sem placar).
 - Spring League: fase regular: 28 jogo(s) da lista da RSSSF sem resultado ("-"): Guam Shipyard x Pumas (Guam) (2002-02-10); Crushers FC x Carpet Masters (2002-02-10); University of Guam x Toyota 4-Runners (2002-02-10); Quality Distributors x Guam Insurance Adjusters (2002-04-14); Guam Shipyard x Crushers FC (2002-02-17); University of Guam x Carpet Masters (2002-02-17); Pumas (Guam) x Guam Insurance Adjusters (2002-02-17); Quality Distributors x Toyota 4-Runners (2002-02-17); Pumas (Guam) x Quality Distributors (2002-03-03); Guam Shipyard x Guam Insurance Adjusters (2002-03-03); Crushers FC x University of Guam (2002-03-03); Toyota 4-Runners x Carpet Masters (2002-03-03); University of Guam x Guam Shipyard (2002-03-10); Carpet Masters x Quality Distributors (2002-03-10); Guam Insurance Adjusters x Toyota 4-Runners (2002-03-10); Pumas (Guam) x Crushers FC (2002-03-10); Carpet Masters x Pumas (Guam) (2002-03-17); Quality Distributors x University of Guam (2002-03-17); Toyota 4-Runners x Guam Shipyard (2002-03-17); Guam Insurance Adjusters x Crushers FC (2002-03-17); University of Guam x Guam Insurance Adjusters (2002-03-24); Pumas (Guam) x Toyota 4-Runners (2002-03-24); Guam Shipyard x Carpet Masters (2002-03-24); Crushers FC x Quality Distributors (2002-03-24); Carpet Masters x Guam Insurance Adjusters (2002-04-07); Crushers FC x Toyota 4-Runners (2002-04-07); University of Guam x Pumas (Guam) (2002-04-07); Quality Distributors x Guam Shipyard (2002-04-07).
-- Spring League: disputa do 7º lugar: Quality Distributors ganhou de Carpet Masters (2002-05-05) (RSSSF, sem placar).
-- Fall League: fase regular: Guam Shipyard ganhou de Guam Insurance Adjusters (RSSSF, sem placar).
-- Fall League: fase regular: Pumas (Guam) ganhou de Quality Distributors (RSSSF, sem placar).
-- Fall League: fase regular: Crushers FC ganhou de Toyota 4-Runners (RSSSF, sem placar).
-- Fall League: fase regular: Carpet Masters ganhou de Blue Dragons (RSSSF, sem placar).
-- Fall League: fase regular: Toyota 4-Runners perdeu para Carpet Masters (2002-09-15) (RSSSF, sem placar).
-- Fall League: fase regular: Guam Insurance Adjusters ganhou de Toyota 4-Runners (2002-10-27) (RSSSF, sem placar).
-- Fall League: fase regular: Toyota 4-Runners jogo dado, sem o placar, contra Pumas (Guam) (2002-11-03) [Pumas dns] (RSSSF, sem placar).
 - Fall League: fase regular: 2 jogo(s) da lista da RSSSF sem resultado ("-"): Quality Distributors x Tigers FC (Guam) (2002-10-27); Crushers FC x Blue Dragons (2002-10-27).
 - Fall League: fase regular: 27 dos 34 jogos da tabela na RSSSF.
-- Fall League: repescagem: Blue Dragons perdeu para Tigers FC (Guam) (2002-11-17) (RSSSF, sem placar).
-- Fall League: semifinais: Crushers FC perdeu para Guam Shipyard (2002-12-01) (RSSSF, sem placar).
 - classificação: a Fall League (o mata-mata, depois a tabela), depois os clubes que só jogaram a Spring League; sem os números (as tabelas da RSSSF, parciais, estão em tabelas_publicadas).
 - sem o vice do ano: o mesmo clube ganhou a Spring e a Fall (não houve a final geral).
-- fases sem nenhum jogo com placar na RSSSF (fora de fases.csv; os resultados sem placar na observação): Spring League: fase regular, Spring League: disputa do 7º lugar, Fall League: repescagem.
+- fases sem nenhum jogo com placar na RSSSF (fora de fases.csv; os resultados sem placar na observação): Spring League: fase regular.
+- fases só com jogos sem placar ("bt", "lt", "drw", W.O.): Spring League: disputa do 7º lugar, Fall League: repescagem.
 
 ### 2003
 
 - Formato: Spring League: fase regular (12 clubes), quartas de final, semifinais, disputa do 3º lugar, final; Fall League: fase regular (8 clubes).
 - Jogos: RSSSF.
 - o Guam Shipyard ganhou a Spring (com 12 clubes, mata-mata dos 8 primeiros) e a Fall ("Premier Division 2003/04", de novembro de 2003 a janeiro de 2004, a primeira vez com duas divisões; "apparently no playoffs"); a página da RSSSF se chama "Guam 2003/04"; vale o rótulo da lista, 2003.
-- Spring League: fase regular: Tigers FC (Guam) perdeu para Crushers FC (2003-03-16) (RSSSF, sem placar).
-- Spring League: fase regular: Pumas (Guam) ganhou de Blue Dragons B (2003-03-16) (RSSSF, sem placar).
-- Spring League: fase regular: Quality Distributors ganhou de Frank Cable (2003-05-25) [by forfeit] (RSSSF, sem placar).
-- Spring League: fase regular: Dededo A ganhou de Blue Dragons (2003-06-01) [by forfeit] (RSSSF, sem placar).
-- Spring League: fase regular: Blue Dragons B ganhou de Frank Cable (2003-06-01) [by forfeit] (RSSSF, sem placar).
-- Spring League: fase regular: Dededo B perdeu para Quality Distributors (2003-06-08) (RSSSF, sem placar).
 - Spring League: fase regular: Frank Cable abandonado contra Tigers FC (Guam) (2003-06-15) [abandoned at 0-9 at half-time; Frank Cable started with only 7 players] (RSSSF, sem placar).
-- Spring League: fase regular: Tigers FC (Guam) ganhou de Blue Dragons (2003-06-22) [forfeit Dragons] (RSSSF, sem placar).
 - Spring League: fase regular: 6 jogo(s) da lista da RSSSF sem resultado ("-"): Carpet Masters x Toyota 4-Runners (2003-03-16); Dededo A x Frank Cable (2003-05-18); Crushers FC x Blue Dragons (2003-05-25); Frank Cable x Crushers FC (2003-06-08); Guam Shipyard x Carpet Masters (2003-06-08); Toyota 4-Runners x Dededo A (2003-06-08).
-- Spring League: semifinais: Guam Shipyard empatou com Crushers FC (2003-08-10) [aet, 5-4 pen] (RSSSF, sem placar).
-- Fall League: fase regular: Tigers FC (Guam) jogo dado, sem o placar, contra Carpet Masters (2003-12-07) [forfeit Tigers] (RSSSF, sem placar).
 - Fall League: fase regular: Quality Distributors adiado contra Guam Korea TV (2003-12-07) (RSSSF, sem placar).
-- Fall League: fase regular: Pumas (Guam) ganhou de Tigers FC (Guam) (2003-12-28) [by forfeit] (RSSSF, sem placar).
-- Fall League: fase regular: Guam U-19 ganhou de Toyota 4-Runners (2003-12-28) [by forfeit] (RSSSF, sem placar).
 - Fall League: fase regular: Guam Shipyard adiado contra Guam U-19 (2004-01-04) (RSSSF, sem placar).
 - Fall League: fase regular: 15 jogo(s) da lista da RSSSF sem resultado ("-"): Quality Distributors x Pumas (Guam) (2003-11-02); Toyota 4-Runners x Carpet Masters (2003-11-02); Guam U-19 x Tigers FC (Guam) (2003-11-02); Guam Shipyard x Guam Korea TV (2003-11-02); Pumas (Guam) x Tigers FC (Guam) (2003-11-09); Quality Distributors x Guam U-19 (2003-11-09); Guam Korea TV x Pumas (Guam) (2003-11-30); Toyota 4-Runners x Quality Distributors (2003-11-30); Pumas (Guam) x Guam Shipyard (2003-12-14); Guam Korea TV x Tigers FC (Guam) (2003-12-14); Toyota 4-Runners x Carpet Masters (2004-01-04); Pumas (Guam) x Guam Korea TV (2004-01-04); Quality Distributors x Guam Korea TV (2004-01-18); Guam Shipyard x Guam U-19 (2004-01-18); Guam Korea TV x Guam U-19 (2004-01-25).
 - classificação: a Fall League (o mata-mata, depois a tabela), depois os clubes que só jogaram a Spring League; sem os números (as tabelas da RSSSF, parciais, estão em tabelas_publicadas).
@@ -236,26 +219,11 @@ explicados); a matriz de resultados da Wikipédia de 2016/17.
 - Formato: Spring League: fase regular (7 clubes), quartas de final, semifinais, disputa do 3º lugar, final; Fall League: fase regular (6 clubes), disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - a seleção sub-18 (Guam U-18) ganhou a Spring (final 5-0 contra o IT&E Pumas) e a Fall (final 4-0 contra o Guam Shipyard, em 30/01/2005), como a RSSSF e a Wikipédia contam (decisão do Guilherme (1)); Crushers, Carpet Masters e GKTV não entraram na Fall ("presumably relegated": presumido, sem prova, por isso sem a marca de rebaixado; os Crushers voltaram na Spring de 2005); Blue Dragons e Big Blue subiram.
-- Spring League: fase regular: Guam Korea TV perdeu para Carpet Masters (2004-04-18) (RSSSF, sem placar).
-- Spring League: fase regular: Quality Distributors ganhou de Carpet Masters (2004-04-25) (RSSSF, sem placar).
 - Spring League: fase regular: Guam Korea TV perdeu (ou empatou) para Guam U-18 (2004-04-25) (RSSSF, sem placar).
-- Spring League: fase regular: Guam U-18 ganhou de Crushers FC (2004-05-02) (RSSSF, sem placar).
-- Spring League: fase regular: Pumas (Guam) ganhou de Guam Korea TV (2004-05-02) (RSSSF, sem placar).
-- Spring League: fase regular: Carpet Masters perdeu para Guam Shipyard (2004-05-02) (RSSSF, sem placar).
-- Spring League: fase regular: Guam Korea TV perdeu para Crushers FC (2004-05-09) (RSSSF, sem placar).
-- Spring League: fase regular: Guam Shipyard empatou com Pumas (Guam) (2004-05-09) (RSSSF, sem placar).
 - Spring League: fase regular: Quality Distributors empatou com (ou perdeu para) Guam U-18 (2004-05-09) (RSSSF, sem placar).
-- Spring League: fase regular: Guam Korea TV perdeu para Quality Distributors (2004-05-16) [by default] (RSSSF, sem placar).
-- Spring League: fase regular: Pumas (Guam) ganhou de Carpet Masters (2004-05-16) (RSSSF, sem placar).
-- Spring League: fase regular: Guam Shipyard ganhou de Crushers FC (2004-05-16) (RSSSF, sem placar).
-- Spring League: fase regular: Guam Korea TV perdeu para Guam Shipyard (2004-05-23) (RSSSF, sem placar).
-- Spring League: fase regular: Crushers FC ganhou de Carpet Masters (2004-06-13) [by default] (RSSSF, sem placar).
-- Spring League: quartas de final: Quality Distributors ganhou de Carpet Masters (2004-07-04) (RSSSF, sem placar).
-- Spring League: quartas de final: Guam U-18 ganhou de Crushers FC (2004-07-04) (RSSSF, sem placar).
-- Spring League: semifinais: Pumas (Guam) ganhou de Quality Distributors (2004-07-11) (RSSSF, sem placar).
 - classificação: a Fall League (o mata-mata, depois a tabela), depois os clubes que só jogaram a Spring League; sem os números (as tabelas da RSSSF, parciais, estão em tabelas_publicadas).
 - sem o vice do ano: o mesmo clube ganhou a Spring e a Fall (não houve a final geral).
-- fases sem nenhum jogo com placar na RSSSF (fora de fases.csv; os resultados sem placar na observação): Spring League: quartas de final.
+- fases só com jogos sem placar ("bt", "lt", "drw", W.O.): Spring League: quartas de final.
 
 ### 2005
 
@@ -263,29 +231,18 @@ explicados); a matriz de resultados da Wikipédia de 2016/17.
 - Jogos: RSSSF.
 - o Guam Shipyard ganhou a Spring (final 6-0 contra o Quality Distributors) e a Fall (4-3 na prorrogação contra os Crushers); na Spring a RSSSF tem só parte dos jogos ("FSM Recycling played only 3 matches, all others were forfeits"); na Fall a seleção sub-19 e a sub-16 jogaram "hors concours": os jogos com placar entram, fora da tabela (decisão do Guilherme (1)).
 - a tabela da Fall League da RSSSF não fecha ("W-D-L records do not add up for any teams bar Crushers; 5 more wins than losses; total goal difference +15"): parece contar só as vitórias contra as seleções de base ("hors concours"), sem os empates e as derrotas; e a RSSSF só tem 6 dos 15 jogos entre os 5 clubes da tabela; fica a tabela da RSSSF em tabelas_publicadas; os artilheiros da fase regular da Fall (Randy Espinosa, da sub-19, e Eric Sotto, da sub-16, com 12) ficam fora da tabela de artilheiros (um torneio só).
-- Spring League: fase regular: Quality Distributors ganhou de Military United (2005-04-15) (RSSSF, sem placar).
-- Spring League: fase regular: Crushers FC ganhou de Pumas (Guam) (2005-04-17) (RSSSF, sem placar).
-- Spring League: fase regular: Big Blue perdeu para Guam Shipyard (2005-04-17) (RSSSF, sem placar).
-- Spring League: fase regular: FSM Recycling perdeu por W.O. para Military United (2005-04-23) (RSSSF, sem placar).
-- Spring League: fase regular: Crushers FC ganhou por W.O. de Big Blue (2005-04-23) (RSSSF, sem placar).
 - Spring League: fase regular: Military United adiado contra Crushers FC (2005-05-01) (RSSSF, sem placar).
-- Spring League: fase regular: Pumas (Guam) perdeu por W.O. para FSM Recycling (2005-06-17) (RSSSF, sem placar).
-- Spring League: fase regular: Guam U-16 perdeu para Quality Distributors (2005-05-06) (RSSSF, sem placar).
 - Spring League: fase regular: FSM Recycling adiado contra Crushers FC (2005-05-07) (RSSSF, sem placar).
 - Spring League: fase regular: Big Blue adiado contra Pumas (Guam) (2005-05-07) (RSSSF, sem placar).
 - Spring League: fase regular: Military United adiado contra Guam Shipyard (2005-05-07) (RSSSF, sem placar).
-- Spring League: fase regular: Pumas (Guam) ganhou por W.O. de Military United (2005-06-12) (RSSSF, sem placar).
-- Spring League: fase regular: Crushers FC ganhou por W.O. de FSM Recycling (2005-06-04) (RSSSF, sem placar).
-- Spring League: fase regular: Big Blue ganhou por W.O. de Pumas (Guam) (2005-06-05) [Pumas could field only 6 players] (RSSSF, sem placar).
 - Spring League: fase regular: 9 jogo(s) da lista da RSSSF sem resultado ("-"): Guam U-16 x FSM Recycling (2005-04-17); Military United x Guam U-16 (2005-05-15); Guam Shipyard x Crushers FC (2005-05-20); Quality Distributors x FSM Recycling (2005-05-21); Military United x Big Blue (2005-05-21); Pumas (Guam) x Guam U-16 (2005-05-21); Guam U-16 x Crushers FC (2005-05-29); Big Blue x Quality Distributors (2005-05-29); Guam Shipyard x FSM Recycling (2005-05-29).
-- Spring League: disputa do 5º lugar: Big Blue ganhou por W.O. de FSM Recycling (2005-06-18) (RSSSF, sem placar).
 - Fall League: fase regular: 11 jogo(s) da lista da RSSSF sem resultado ("-"): Guam U-16 x Guam U-19 (2005-10-11); Guam U-19 x Big Blue (2005-09-30); Crushers FC x Guam U-16 (2005-10-02); Quality Distributors x Big Blue (2005-10-12); Guam U-19 x Crushers FC (2005-10-14); Guam U-19 x Quality Distributors (2005-10-21); Crushers FC x Blue Dragons (2005-11-09); Quality Distributors x Crushers FC (2005-10-26); Blue Dragons x Guam U-16 (2005-10-28); Guam U-16 x Quality Distributors (2005-11-06); Big Blue x Blue Dragons (2005-11-11).
 - Fall League: fase regular: 6 dos 15 jogos da tabela na RSSSF.
-- Fall League: rodada preliminar: Big Blue ganhou de Blue Dragons (2005-12-01) (RSSSF, sem placar).
 - Fall League: disputa do 3º lugar: 1 jogo(s) da lista da RSSSF sem resultado ("-"): Quality Distributors x Big Blue (2005-12-07).
 - classificação: a Fall League (o mata-mata, depois a tabela), depois os clubes que só jogaram a Spring League; sem os números (as tabelas da RSSSF, parciais, estão em tabelas_publicadas).
 - sem o vice do ano: o mesmo clube ganhou a Spring e a Fall (não houve a final geral).
-- fases sem nenhum jogo com placar na RSSSF (fora de fases.csv; os resultados sem placar na observação): Spring League: disputa do 5º lugar, Fall League: rodada preliminar, Fall League: disputa do 3º lugar.
+- fases sem nenhum jogo com placar na RSSSF (fora de fases.csv; os resultados sem placar na observação): Fall League: disputa do 3º lugar.
+- fases só com jogos sem placar ("bt", "lt", "drw", W.O.): Spring League: disputa do 5º lugar, Fall League: rodada preliminar.
 
 ### 2006
 
@@ -293,16 +250,6 @@ explicados); a matriz de resultados da Wikipédia de 2016/17.
 - Jogos: RSSSF.
 - o Guam Shipyard ganhou a Spring (5 clubes, semifinais e final) e a Fall (12 clubes em turno único, sem playoff; a 2ª divisão foi extinta); na Fall a seleção sub-17 e a sub-15 jogaram como clubes.
 - a tabela da Fall League da RSSSF fecha com os 66 jogos; a federação dava outros gols a três clubes ("[46-12?]" ao Quality Distributors, "[43-44?]" à sub-15 e "[6-68?]" ao Han Ma Um): a RSSSF explica que a GFA contou a vitória do Quality sobre a sub-15 na 1ª rodada como 2-0 para a sub-15 e o 8-0 sobre o Han Ma Um como 16-0; ficam os números da RSSSF; artilheiros só de um torneio (a Spring: Zach Pangelinan, do Shipyard, 10; a Fall, pela Wikipédia: Eric Sotto, da sub-17, 32), fora da tabela de artilheiros.
-- Spring League: fase regular: Crushers FC perdeu para Guam Shipyard (2006-04-30) (RSSSF, sem placar).
-- Spring League: fase regular: Quality Distributors ganhou de Samurai Restaurant (2006-04-30) (RSSSF, sem placar).
-- Spring League: fase regular: Guam Shipyard ganhou de Samurai Restaurant (2006-05-02) (RSSSF, sem placar).
-- Spring League: fase regular: Crushers FC perdeu para Quality Distributors (2006-05-11) (RSSSF, sem placar).
-- Spring League: fase regular: Guam Shipyard ganhou de Dodge Rams (2006-05-12) (RSSSF, sem placar).
-- Spring League: fase regular: Samurai Restaurant perdeu para Crushers FC (2006-06-01) (RSSSF, sem placar).
-- Spring League: fase regular: Samurai Restaurant perdeu para Dodge Rams (2006-05-14) (RSSSF, sem placar).
-- Spring League: fase regular: Crushers FC perdeu para Guam Shipyard (2006-05-16) (RSSSF, sem placar).
-- Spring League: fase regular: Quality Distributors ganhou de Samurai Restaurant (2006-05-16) (RSSSF, sem placar).
-- Spring League: fase regular: Samurai Restaurant perdeu para Crushers FC (2006-06-01) (RSSSF, sem placar).
 - Spring League: fase regular: 10 dos 20 jogos da tabela na RSSSF.
 - classificação: a Fall League (o mata-mata, depois a tabela), depois os clubes que só jogaram a Spring League; sem os números (as tabelas da RSSSF, parciais, estão em tabelas_publicadas).
 - sem o vice do ano: o mesmo clube ganhou a Spring e a Fall (não houve a final geral).

@@ -57,6 +57,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0039,2002,Fall League: semifinais,,,2002-12-01,,Pumas (Guam),Guam Insurance Adjusters,6,3,,,,,,,RSSSF,guam02,,
 2002-0040,2002,Fall League: disputa do 3º lugar,,,2003-01-26,,Crushers FC,Guam Insurance Adjusters,5,1,,,,,,,RSSSF,guam02,,
 2002-0041,2002,Fall League: final,,,2003-01-26,,Guam Shipyard,Pumas (Guam),4,2,,,,,,,RSSSF,guam02,,
+2002-0042,2002,Spring League: disputa do 7º lugar,,,2002-05-05,,Quality Distributors,Carpet Masters,,,,,vit_m,,,,RSSSF,guam02,,"vitória do Quality Distributors sem placar conhecido (a RSSSF diz só ""bt"")"
+2002-0043,2002,Fall League: fase regular,,2,2002-09-15,,Toyota 4-Runners,Carpet Masters,,,,,vit_v,,,,RSSSF,guam02,,"vitória do Carpet Masters sem placar conhecido (a RSSSF diz só ""lt"")"
+2002-0044,2002,Fall League: fase regular,,8,2002-10-27,,Guam Insurance Adjusters,Toyota 4-Runners,,,,,vit_m,,,,RSSSF,guam02,,"vitória do Guam Insurance Adjusters sem placar conhecido (a RSSSF diz só ""bt"")"
+2002-0045,2002,Fall League: fase regular,,9,2002-11-03,,Toyota 4-Runners,Pumas (Guam),,,,,wo_m,,,,RSSSF,guam02,,"W.O.: vitória do Toyota 4-Runners (RSSSF: ""awd"", ""Pumas dns"")"
+2002-0046,2002,Fall League: fase regular,,1,,,Guam Shipyard,Guam Insurance Adjusters,,,,,vit_m,,,,RSSSF,guam02,,"vitória do Guam Shipyard sem placar conhecido (a RSSSF diz só ""bt""); sem a data (a RSSSF não dá a data do jogo)"
+2002-0047,2002,Fall League: fase regular,,1,,,Pumas (Guam),Quality Distributors,,,,,vit_m,,,,RSSSF,guam02,,"vitória do Pumas (Guam) sem placar conhecido (a RSSSF diz só ""bt""); sem a data (a RSSSF não dá a data do jogo)"
+2002-0048,2002,Fall League: fase regular,,1,,,Crushers FC,Toyota 4-Runners,,,,,vit_m,,,,RSSSF,guam02,,"vitória do Crushers FC sem placar conhecido (a RSSSF diz só ""bt""); sem a data (a RSSSF não dá a data do jogo)"
+2002-0049,2002,Fall League: fase regular,,1,,,Carpet Masters,Blue Dragons,,,,,vit_m,,,,RSSSF,guam02,,"vitória do Carpet Masters sem placar conhecido (a RSSSF diz só ""bt""); sem a data (a RSSSF não dá a data do jogo)"
+2002-0050,2002,Fall League: repescagem,,,2002-11-17,,Blue Dragons,Tigers FC (Guam),,,,,vit_v,,,,RSSSF,guam02,,"vitória do Tigers FC (Guam) sem placar conhecido (a RSSSF diz só ""lt"")"
+2002-0051,2002,Fall League: semifinais,,,2002-12-01,,Crushers FC,Guam Shipyard,,,,,vit_v,,,,RSSSF,guam02,,"vitória do Guam Shipyard sem placar conhecido (a RSSSF diz só ""lt"")"
 2003-0001,2003,Spring League: fase regular,,1,2003-03-16,,Frank Cable,Blue Dragons,2,5,,,,,,,RSSSF,guam03,,
 2003-0002,2003,Spring League: fase regular,,2,2003-03-23,,Blue Dragons,Toyota 4-Runners,6,1,,,,,,,RSSSF,guam03,,
 2003-0003,2003,Spring League: fase regular,,2,2003-03-23,,Crushers FC,Carpet Masters,3,0,,,,,,,RSSSF,guam03,,
@@ -119,6 +129,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0060,2003,Fall League: fase regular,,,2003-12-21,,Guam Shipyard,Carpet Masters,3,1,,,,,,,RSSSF,guam03,,
 2003-0061,2003,Fall League: fase regular,,,2003-12-28,,Guam Shipyard,Quality Distributors,1,0,,,,,,,RSSSF,guam03,,
 2003-0062,2003,Fall League: fase regular,,,2004-01-25,,Pumas (Guam),Guam Shipyard,0,5,,,,,,,RSSSF,guam03,,
+2003-0063,2003,Spring League: fase regular,,1,2003-03-16,,Tigers FC (Guam),Crushers FC,,,,,vit_v,,,,RSSSF,guam03,,"vitória do Crushers FC sem placar conhecido (a RSSSF diz só ""lt"")"
+2003-0064,2003,Spring League: fase regular,,1,2003-03-16,,Pumas (Guam),Blue Dragons B,,,,,vit_m,,,,RSSSF,guam03,,"vitória do Pumas (Guam) sem placar conhecido (a RSSSF diz só ""bt"")"
+2003-0065,2003,Spring League: fase regular,,,2003-05-25,,Quality Distributors,Frank Cable,,,,,wo_m,,,,RSSSF,guam03,,"W.O.: vitória do Quality Distributors (RSSSF: ""bt"", ""by forfeit"")"
+2003-0066,2003,Spring League: fase regular,,,2003-06-01,,Dededo A,Blue Dragons,,,,,wo_m,,,,RSSSF,guam03,,"W.O.: vitória do Dededo A (RSSSF: ""bt"", ""by forfeit"")"
+2003-0067,2003,Spring League: fase regular,,,2003-06-01,,Blue Dragons B,Frank Cable,,,,,wo_m,,,,RSSSF,guam03,,"W.O.: vitória do Blue Dragons B (RSSSF: ""bt"", ""by forfeit"")"
+2003-0068,2003,Spring League: fase regular,,,2003-06-08,,Dededo B,Quality Distributors,,,,,vit_v,,,,RSSSF,guam03,,"vitória do Quality Distributors sem placar conhecido (a RSSSF diz só ""lt"")"
+2003-0069,2003,Spring League: fase regular,,,2003-06-22,,Tigers FC (Guam),Blue Dragons,,,,,wo_m,,,,RSSSF,guam03,,"W.O.: vitória do Tigers FC (Guam) (RSSSF: ""bt"", ""forfeit Dragons"")"
+2003-0070,2003,Spring League: semifinais,,,2003-08-10,,Guam Shipyard,Crushers FC,,,5,4,emp,,,,RSSSF,guam03,,"empate sem placar conhecido (a RSSSF diz só ""drw""); RSSSF: ""aet, 5-4 pen"""
+2003-0071,2003,Fall League: fase regular,,,2003-12-07,,Tigers FC (Guam),Carpet Masters,,,,,wo_v,,,,RSSSF,guam03,,"W.O.: vitória do Carpet Masters (RSSSF: ""awd"", ""forfeit Tigers"")"
+2003-0072,2003,Fall League: fase regular,,,2003-12-28,,Pumas (Guam),Tigers FC (Guam),,,,,wo_m,,,,RSSSF,guam03,,"W.O.: vitória do Pumas (Guam) (RSSSF: ""bt"", ""by forfeit"")"
+2003-0073,2003,Fall League: fase regular,,,2003-12-28,,Guam U-19,Toyota 4-Runners,,,,,wo_m,,,,RSSSF,guam03,,"W.O.: vitória do Guam U-19 (RSSSF: ""bt"", ""by forfeit"")"
 2004-0001,2004,Spring League: fase regular,,,2004-04-04,,Guam Shipyard,Quality Distributors,2,1,,,,,,,RSSSF,guam04,,
 2004-0002,2004,Spring League: fase regular,,,2004-04-04,,Pumas (Guam),Guam U-18,6,4,,,,,,,RSSSF,guam04,,
 2004-0003,2004,Spring League: fase regular,,,2004-05-23,,Carpet Masters,Guam U-18,2,9,,,,,,,RSSSF,guam04,,
@@ -161,6 +182,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0040,2004,Fall League: fase regular,,9,2005-01-24,,Guam U-18,Guam Shipyard,0,3,,,,,,,RSSSF,guam04,,
 2004-0041,2004,Fall League: disputa do 3º lugar,,,2005-01-30,,Blue Dragons,Quality Distributors,0,7,,,,,,,RSSSF,guam04,,
 2004-0042,2004,Fall League: final,,,2005-01-30,,Guam Shipyard,Guam U-18,0,4,,,,,,,RSSSF,guam04,,
+2004-0043,2004,Spring League: fase regular,,,2004-04-18,,Guam Korea TV,Carpet Masters,,,,,vit_v,,,,RSSSF,guam04,,"vitória do Carpet Masters sem placar conhecido (a RSSSF diz só ""lt"")"
+2004-0044,2004,Spring League: fase regular,,,2004-04-25,,Quality Distributors,Carpet Masters,,,,,vit_m,,,,RSSSF,guam04,,"vitória do Quality Distributors sem placar conhecido (a RSSSF diz só ""bt"")"
+2004-0045,2004,Spring League: fase regular,,,2004-05-02,,Guam U-18,Crushers FC,,,,,vit_m,,,,RSSSF,guam04,,"vitória do Guam U-18 sem placar conhecido (a RSSSF diz só ""bt"")"
+2004-0046,2004,Spring League: fase regular,,,2004-05-02,,Pumas (Guam),Guam Korea TV,,,,,vit_m,,,,RSSSF,guam04,,"vitória do Pumas (Guam) sem placar conhecido (a RSSSF diz só ""bt"")"
+2004-0047,2004,Spring League: fase regular,,,2004-05-02,,Carpet Masters,Guam Shipyard,,,,,vit_v,,,,RSSSF,guam04,,"vitória do Guam Shipyard sem placar conhecido (a RSSSF diz só ""lt"")"
+2004-0048,2004,Spring League: fase regular,,,2004-05-09,,Guam Korea TV,Crushers FC,,,,,vit_v,,,,RSSSF,guam04,,"vitória do Crushers FC sem placar conhecido (a RSSSF diz só ""lt"")"
+2004-0049,2004,Spring League: fase regular,,,2004-05-09,,Guam Shipyard,Pumas (Guam),,,,,emp,,,,RSSSF,guam04,,"empate sem placar conhecido (a RSSSF diz só ""drw"")"
+2004-0050,2004,Spring League: fase regular,,,2004-05-16,,Guam Korea TV,Quality Distributors,,,,,wo_v,,,,RSSSF,guam04,,"W.O.: vitória do Quality Distributors (RSSSF: ""lt"", ""by default"")"
+2004-0051,2004,Spring League: fase regular,,,2004-05-16,,Pumas (Guam),Carpet Masters,,,,,vit_m,,,,RSSSF,guam04,,"vitória do Pumas (Guam) sem placar conhecido (a RSSSF diz só ""bt"")"
+2004-0052,2004,Spring League: fase regular,,,2004-05-16,,Guam Shipyard,Crushers FC,,,,,vit_m,,,,RSSSF,guam04,,"vitória do Guam Shipyard sem placar conhecido (a RSSSF diz só ""bt"")"
+2004-0053,2004,Spring League: fase regular,,,2004-05-23,,Guam Korea TV,Guam Shipyard,,,,,vit_v,,,,RSSSF,guam04,,"vitória do Guam Shipyard sem placar conhecido (a RSSSF diz só ""lt"")"
+2004-0054,2004,Spring League: fase regular,,,2004-06-13,,Crushers FC,Carpet Masters,,,,,wo_m,,,,RSSSF,guam04,,"W.O.: vitória do Crushers FC (RSSSF: ""bt"", ""by default"")"
+2004-0055,2004,Spring League: quartas de final,,,2004-07-04,,Quality Distributors,Carpet Masters,,,,,vit_m,,,,RSSSF,guam04,,"vitória do Quality Distributors sem placar conhecido (a RSSSF diz só ""bt"")"
+2004-0056,2004,Spring League: quartas de final,,,2004-07-04,,Guam U-18,Crushers FC,,,,,vit_m,,,,RSSSF,guam04,,"vitória do Guam U-18 sem placar conhecido (a RSSSF diz só ""bt"")"
+2004-0057,2004,Spring League: semifinais,,,2004-07-11,,Pumas (Guam),Quality Distributors,,,,,vit_m,,,,RSSSF,guam04,,"vitória do Pumas (Guam) sem placar conhecido (a RSSSF diz só ""bt"")"
 2005-0001,2005,Spring League: fase regular,,2,2005-04-22,,Guam U-16,Guam Shipyard,2,7,,,,,,,RSSSF,guam05,,
 2005-0002,2005,Spring League: fase regular,,2,2005-04-23,,Quality Distributors,Pumas (Guam),9,1,,,,,,,RSSSF,guam05,,
 2005-0003,2005,Spring League: fase regular,,3,2005-05-01,,Big Blue,Guam U-16,3,3,,,,,,,RSSSF,guam05,,
@@ -184,6 +220,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0021,2005,Fall League: semifinais,,,2005-12-02,,Crushers FC,Quality Distributors,4,1,,,,,,,RSSSF,guam05,,
 2005-0022,2005,Fall League: semifinais,,,2005-12-04,,Guam Shipyard,Big Blue,8,0,,,,,,,RSSSF,guam05,,
 2005-0023,2005,Fall League: final,,,2005-12-08,,Guam Shipyard,Crushers FC,4,3,,,,,,,RSSSF,guam05,,"RSSSF: ""aet"""
+2005-0024,2005,Spring League: fase regular,,1,2005-04-15,,Quality Distributors,Military United,,,,,vit_m,,,,RSSSF,guam05,,"vitória do Quality Distributors sem placar conhecido (a RSSSF diz só ""bt"")"
+2005-0025,2005,Spring League: fase regular,,1,2005-04-17,,Crushers FC,Pumas (Guam),,,,,vit_m,,,,RSSSF,guam05,,"vitória do Crushers FC sem placar conhecido (a RSSSF diz só ""bt"")"
+2005-0026,2005,Spring League: fase regular,,1,2005-04-17,,Big Blue,Guam Shipyard,,,,,vit_v,,,,RSSSF,guam05,,"vitória do Guam Shipyard sem placar conhecido (a RSSSF diz só ""lt"")"
+2005-0027,2005,Spring League: fase regular,,2,2005-04-23,,FSM Recycling,Military United,,,,,wo_v,,,,RSSSF,guam05,,"W.O.: vitória do Military United (RSSSF: ""o/w"")"
+2005-0028,2005,Spring League: fase regular,,2,2005-04-23,,Crushers FC,Big Blue,,,,,wo_m,,,,RSSSF,guam05,,"W.O.: vitória do Crushers FC (RSSSF: ""w/o"")"
+2005-0029,2005,Spring League: fase regular,,4,2005-05-06,,Guam U-16,Quality Distributors,,,,,vit_v,,,,RSSSF,guam05,,"vitória do Quality Distributors sem placar conhecido (a RSSSF diz só ""lt""); jogo contra seleção de base ""hors concours"": fora da tabela (RSSSF)"
+2005-0030,2005,Spring League: fase regular,,8,2005-06-04,,Crushers FC,FSM Recycling,,,,,wo_m,,,,RSSSF,guam05,,"W.O.: vitória do Crushers FC (RSSSF: ""w/o"")"
+2005-0031,2005,Spring League: fase regular,,8,2005-06-05,,Big Blue,Pumas (Guam),,,,,wo_m,,,,RSSSF,guam05,,"W.O.: vitória do Big Blue (RSSSF: ""w/o"", ""Pumas could field only 6 players"")"
+2005-0032,2005,Spring League: fase regular,,,2005-06-12,,Pumas (Guam),Military United,,,,,wo_m,,,,RSSSF,guam05,,"W.O.: vitória do Pumas (Guam) (RSSSF: ""w/o"")"
+2005-0033,2005,Spring League: fase regular,,3,2005-06-17,,Pumas (Guam),FSM Recycling,,,,,wo_v,,,,RSSSF,guam05,,"W.O.: vitória do FSM Recycling (RSSSF: ""o/w"")"
+2005-0034,2005,Spring League: disputa do 5º lugar,,,2005-06-18,,Big Blue,FSM Recycling,,,,,wo_m,,,,RSSSF,guam05,,"W.O.: vitória do Big Blue (RSSSF: ""w/o"")"
+2005-0035,2005,Fall League: rodada preliminar,,,2005-12-01,,Big Blue,Blue Dragons,,,,,vit_m,,,,RSSSF,guam05,,"vitória do Big Blue sem placar conhecido (a RSSSF diz só ""bt"")"
 2006-0001,2006,Spring League: fase regular,,4,2006-05-09,,Dodge Rams,Quality Distributors,3,4,,,,,,,RSSSF,guam06,,
 2006-0002,2006,Spring League: fase regular,,5,2006-05-14,,Quality Distributors,Guam Shipyard,3,0,,,,,,,RSSSF,guam06,,
 2006-0003,2006,Spring League: fase regular,,8,2006-05-23,,Crushers FC,Quality Distributors,1,0,,,,,,,RSSSF,guam06,,"RSSSF: ""2-1?"""
@@ -264,6 +312,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0078,2006,Fall League: fase regular,,2,,,Guam U-15,Tigers FC (Guam),4,2,,,,,,,RSSSF,guam06,,data entre 15 e 17/09 (a página dá só o intervalo)
 2006-0079,2006,Fall League: fase regular,,2,,,Toyota 4-Runners,Crushers FC,2,1,,,,,,,RSSSF,guam06,,data entre 15 e 17/09 (a página dá só o intervalo)
 2006-0080,2006,Fall League: fase regular,,2,,,Han Ma Um,Blue Dragons,1,1,,,,,,,RSSSF,guam06,,data entre 15 e 17/09 (a página dá só o intervalo)
+2006-0081,2006,Spring League: fase regular,,1,2006-04-30,,Crushers FC,Guam Shipyard,,,,,vit_v,,,,RSSSF,guam06,,"vitória do Guam Shipyard sem placar conhecido (a RSSSF diz só ""lt"")"
+2006-0082,2006,Spring League: fase regular,,1,2006-04-30,,Quality Distributors,Samurai Restaurant,,,,,vit_m,,,,RSSSF,guam06,,"vitória do Quality Distributors sem placar conhecido (a RSSSF diz só ""bt"")"
+2006-0083,2006,Spring League: fase regular,,2,2006-05-02,,Guam Shipyard,Samurai Restaurant,,,,,vit_m,,,,RSSSF,guam06,,"vitória do Guam Shipyard sem placar conhecido (a RSSSF diz só ""bt"")"
+2006-0084,2006,Spring League: fase regular,,3,2006-05-11,,Crushers FC,Quality Distributors,,,,,vit_v,,,,RSSSF,guam06,,"vitória do Quality Distributors sem placar conhecido (a RSSSF diz só ""lt"")"
+2006-0085,2006,Spring League: fase regular,,3,2006-05-12,,Guam Shipyard,Dodge Rams,,,,,vit_m,,,,RSSSF,guam06,,"vitória do Guam Shipyard sem placar conhecido (a RSSSF diz só ""bt"")"
+2006-0086,2006,Spring League: fase regular,,5,2006-05-14,,Samurai Restaurant,Dodge Rams,,,,,vit_v,,,,RSSSF,guam06,,"vitória do Dodge Rams sem placar conhecido (a RSSSF diz só ""lt"")"
+2006-0087,2006,Spring League: fase regular,,6,2006-05-16,,Crushers FC,Guam Shipyard,,,,,vit_v,,,,RSSSF,guam06,,"vitória do Guam Shipyard sem placar conhecido (a RSSSF diz só ""lt"")"
+2006-0088,2006,Spring League: fase regular,,6,2006-05-16,,Quality Distributors,Samurai Restaurant,,,,,vit_m,,,,RSSSF,guam06,,"vitória do Quality Distributors sem placar conhecido (a RSSSF diz só ""bt"")"
+2006-0089,2006,Spring League: fase regular,,4,2006-06-01,,Samurai Restaurant,Crushers FC,,,,,vit_v,,,,RSSSF,guam06,,"vitória do Crushers FC sem placar conhecido (a RSSSF diz só ""lt"")"
+2006-0090,2006,Spring League: fase regular,,9,2006-06-01,,Samurai Restaurant,Crushers FC,,,,,vit_v,,,,RSSSF,guam06,,"vitória do Crushers FC sem placar conhecido (a RSSSF diz só ""lt"")"
 2007-0001,2007,Liga,,,2007-02-18,,Guam Shipyard,Southern Cobras,9,2,,,,,,,RSSSF,guam07,,
 2007-0002,2007,Liga,,,2007-03-08,,Guam U-19,Southern Cobras,7,0,,,,,,,RSSSF,guam07,,
 2007-0003,2007,Liga,,,2007-03-08,,Quality Distributors,Guam Shipyard,2,1,,,,,,,RSSSF,guam07,,

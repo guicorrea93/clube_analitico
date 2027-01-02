@@ -29,7 +29,8 @@ Decisões do Guilherme (23/12/2026): (1) as seleções de base (U-19, U-18, U-17
 National Academy) entram cada uma como clube à parte, com o nome da época; a Guam U-18 fica com o título de 2004; os
 jogos "hors concours" da Fall de 2005 entram só com placar e fora da tabela; (2) de 2002 a 2006 entram os jogos com
 placar e os W.O. com placar dado; as tabelas da RSSSF vão em tabelas_publicadas; o "quem ganhou, sem placar" ("bt",
-"lt", "drw", "w/o") vai na observação da edição; (3) de 1998 a 2006 a Spring League e a Fall League ficam na mesma
+"lt", "drw", "w/o") ia na observação da edição e, desde 02/01/2027 (código comum (a) da revisão), entra como jogo sem
+gols, com o código vit_m/vit_v/emp ou wo_m/wo_v; (3) de 1998 a 2006 a Spring League e a Fall League ficam na mesma
 edição, como fases, com a final geral de 2000 como fase à parte (a de 1998 e a de 1999 não têm o placar: o campeão e o
 vice na edição); (4) 2017/18 com o NAPA Rovers campeão pelo playoff e a Isla de Ladrones (1ª da fase regular) na
 observação; (5) o torneio de pré-temporada de 2022/23 fica fora; (6) a Fall Classic de 2010/11 e a GFA Cup ficam fora.
@@ -65,7 +66,9 @@ B, Strykers B, Bobcat Rovers), o Haya United, o RII Wolverines, o Carpet Masters
 Beercelona (o "Strykers FC Beercelona" de 2024) e cada seleção de base.
 
 **Regras:** placar oficial; o jogo dado ("awd") com o placar dado e o de campo na observação; a derrota por 0-3 dada
-aos dois clubes (2017/18) sem placar, com `resultado_especial` "awd"; os jogos sem placar fora, na observação; os
+aos dois clubes (2017/18) sem placar, com `resultado_especial` "awd"; o resultado sem placar ("bt"/"lt" = `vit_m`/`vit_v`,
+"drw" = `emp`; o W.O. sem placar dado, "w/o", "o/w", "[by forfeit]", "[X dns]" = `wo_m`/`wo_v`) entra com os gols vazios,
+no fim da temporada (os ids de antes não mudam); os "-", "ppd", "abd" e os duvidosos "lt (or drw)" fora, na observação; os
 jogos anulados da U16 National Academy (2025) fora, na observação; o jogo não jogado ("n/p") fora. Mando: o da lista da
 RSSSF (os jogos são quase todos no mesmo campo, o da GFA em Dededo e Harmon; os turnos repetidos dão o mesmo par com o
 mesmo mando, daí os avisos "mesmo mando repetido" da varredura). Classificação: a tabela final da RSSSF, com o campeão em

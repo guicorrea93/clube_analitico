@@ -3,7 +3,8 @@
 - de 2000 a 2006, a Spring League e a Fall League na mesma edição (decisão do Guilherme (3): um título por ano, como a
   lista da RSSSF), cada uma com a fase regular e o mata-mata, e a final geral de 2000 como fase à parte; de 2001 a 2006
   o mesmo clube ganhou as duas (o campeão do ano). Os dados são falhos: entram os jogos com placar e os W.O. com placar
-  dado; o "quem ganhou, sem placar" ("bt", "lt", "drw", "w/o") vai para a observação; as tabelas da RSSSF (às vezes
+  dado; o "quem ganhou, sem placar" ("bt", "lt", "drw", "w/o") entra como jogo sem gols, com o código vit_m/vit_v/emp
+  ou wo_m/wo_v (código comum (a), 02/01/2027; antes ia para a observação), no fim da temporada; as tabelas da RSSSF (às vezes
   parciais, "presumidas" ou só com a ordem) vão para tabelas_publicadas (decisão (2)). A Spring de 2000 só tem o campeão
   (Coors Light) e a de 2002 só os jogos do mata-mata (a fase regular sem nenhum placar);
 - 2017/18: fase regular com 17 clubes e o playoff dos 8 primeiros (quartas, semifinais e final): o NAPA Rovers campeão
@@ -177,7 +178,7 @@ def edicao(of: dict, I) -> dict:
     for k, (f, d) in enumerate(fases_d):
         r["ordem_fase"][f["fase"]] = k
         I.corrigir(r, d["jogos"])
-        I.notas_sem_placar(r, d["sem_placar"], f["fase"])
+        I.notas_sem_placar(r, [x for x in d["sem_placar"] if _codigo_sem_placar(x) is None], f["fase"])
         for x in d["anulados"]:
             r["obs"].append(f"{f['fase']}: anulado, fora dos jogos: {x['mandante']} {x['gm']}-{x['gv']} {x['visitante']}"
                             + (f" ({x['data']})" if x["data"] else "") + f" [RSSSF: \"{x['obs_fonte'].strip('[] ')}\"]")
@@ -283,9 +284,10 @@ def edicao(of: dict, I) -> dict:
         chave_fase[f["fase"]] = ult
     fases_d = sorted(fases_d, key=lambda fd: chave_fase[fd[0]["fase"]])
     r["ordem_fase"] = {f["fase"]: k for k, (f, _) in enumerate(fases_d)}
+    novas = jogos_sem_placar(tp, fases_d, r, fora_hc)
     vistas = []
     for f, d in fases_d:
-        if not d["jogos"]:
+        if not d["jogos"] and f["fase"] not in novas:
             continue
         if f["tipo"] == "grupos":
             vistas.append((f["fase"], "grupos", "pontos_corridos", len(d["grupos"])))
@@ -294,12 +296,73 @@ def edicao(of: dict, I) -> dict:
         else:
             vistas.append((f["fase"], "mata_mata", "jogo_unico", ""))
     r["fases"] = vistas
-    sem_jogos = [f["fase"] for f, d in fases_d if not d["jogos"]]
+    sem_jogos = [f["fase"] for f, d in fases_d if not d["jogos"] and f["fase"] not in novas]
     if sem_jogos:
         r["obs"].append("fases sem nenhum jogo com placar na RSSSF (fora de fases.csv; os resultados sem placar na "
                         "observação): " + ", ".join(sem_jogos))
+    so_sem = [f["fase"] for f, d in fases_d if not d["jogos"] and f["fase"] in novas]
+    if so_sem:
+        r["obs"].append("fases só com jogos sem placar (\"bt\", \"lt\", \"drw\", W.O.): " + ", ".join(so_sem))
     r["formato"] = formato(tp, fases_d)
     return r
+
+
+# código comum (a), 02/01/2027: o resultado sem placar da RSSSF entra como jogo, com os gols vazios e o código: "bt"/"lt"
+# (só o vencedor) -> vit_m/vit_v; "drw" -> emp; o W.O. de verdade (quem não compareceu: "w/o"/"o/w", o "bt"/"lt" com
+# "[by forfeit]", "[by default]", "[forfeit X]", o "awd" com "[X dns]" ou "[forfeit X]") -> wo_m/wo_v. Ficam fora (na
+# observação, como antes): "-", "n/p", "ppd", "abd" e os duvidosos "lt (or drw)"/"drw (or lt)". Os jogos novos vão no fim
+# da temporada (_fim): os ids de antes não mudam.
+_FORFEIT = re.compile(r"(?i)\b(forfeit|by default|dns|could field only|could not field)\b")
+
+
+def _codigo_sem_placar(x: dict) -> tuple[str, str] | None:
+    """(resultado_especial, a nota) do jogo sem placar, ou None quando ele fica fora."""
+    tipo, o = x["tipo"], (x.get("obs") or "").strip("[] ")
+    m, v = x["mandante"], x["visitante"]
+    if tipo in ("bt", "lt", "w/o", "o/w"):
+        ganha_m = tipo in ("bt", "w/o")
+        venc = m if ganha_m else v
+        if tipo in ("w/o", "o/w") or _FORFEIT.search(o):
+            return ("wo_m" if ganha_m else "wo_v"), f"W.O.: vitória do {venc} (RSSSF: \"{tipo}\"" + (f", \"{o}\")" if o else ")")
+        return ("vit_m" if ganha_m else "vit_v"), (f"vitória do {venc} sem placar conhecido (a RSSSF diz só \"{tipo}\")"
+                                                  + (f"; RSSSF: \"{o}\"" if o else ""))
+    if tipo == "drw":
+        return "emp", "empate sem placar conhecido (a RSSSF diz só \"drw\")" + (f"; RSSSF: \"{o}\"" if o else "")
+    if tipo == "awd":
+        d = re.search(r"(?i)(?:forfeit\s+(.+)|(.+?)\s+dns)$", o)
+        perdeu = (d.group(1) or d.group(2)).strip() if d else ""
+        if perdeu and (perdeu.lower() in m.lower() or perdeu.lower() in v.lower()):
+            ganha_m = perdeu.lower() in v.lower()
+            return ("wo_m" if ganha_m else "wo_v"), f"W.O.: vitória do {m if ganha_m else v} (RSSSF: \"awd\", \"{o}\")"
+    return None
+
+
+def jogos_sem_placar(tp: str, fases_d: list, r: dict, fora_hc: set) -> set:
+    """Os jogos novos do código comum (a), no fim da temporada; devolve as fases que ganharam jogo."""
+    fid = L.ARQUIVO[tp][:-5]
+    fases = set()
+    for f, d in fases_d:
+        for x in d["sem_placar"]:
+            c = _codigo_sem_placar(x)
+            if not c:
+                continue
+            esp, nota = c
+            j = F._novo(x["mandante"], x["visitante"], None, None, x["data"], "RSSSF", fid, fase=f["fase"],
+                        rodada=x.get("rodada") if f["tipo"] != "mata_mata" else None, esp=esp, _fim=1,
+                        grupo=x.get("grupo") or "" if f["tipo"] == "grupos" else "")
+            j["obs"].append(nota)
+            pen = F.PEN.search(x.get("obs") or "")
+            if pen and esp == "emp":
+                j["pm"], j["pv"] = int(pen.group(1)), int(pen.group(2))
+                j["prorrogacao"] = bool(re.search(r"(?i)\baet\b", x.get("obs") or ""))
+            if x["data"] is None and f["tipo"] != "mata_mata":
+                j["obs"].append("sem a data (a RSSSF não dá a data do jogo)")
+            if j["mandante"] in fora_hc or j["visitante"] in fora_hc:
+                j["obs"].append("jogo contra seleção de base \"hors concours\": fora da tabela (RSSSF)")
+            x["_entrou"] = True
+            r["jogos"].append(j)
+            fases.add(f["fase"])
+    return fases
 
 
 def formato(tp: str, fases_d: list) -> str:
