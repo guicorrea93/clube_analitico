@@ -31,6 +31,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date, timedelta
 from pathlib import Path
@@ -46,7 +47,7 @@ from clubes_kor import CLUBES, clube  # noqa: E402
 from competicoes import eh_primeira  # noqa: E402
 from edicoes import ANOS, FASES, nome_oficial, pontos  # noqa: E402
 from explicacoes import (AWD, DATA_CORRIGIDA, FONTE_GOL, GOL_FALTANDO, OBS_CLASSIFICACAO, REBAIXADO_ULTIMA, SORTEIO,  # noqa: E402
-                         TABELA_RSSSF, WO)
+                         TABELA_RSSSF, WO, ZONA_REBAIXADOS)
 from nomes_kor import NOME_POR_CODIGO, _palavra, nome as nome_jog, romanizar  # noqa: E402
 from nomes_wiki_ko import nome_wiki_ko  # noqa: E402
 
@@ -560,6 +561,50 @@ def nomear_mata_mata(ano: int, mm: list[dict]) -> dict[int, str]:
 
 
 # ----------------------------------------------------------------------------------------------------- saída
+def _chave_grafia(nome: str) -> str:
+    """Sem acento, maiúscula, apóstrofo, hífen, ponto e espaço: "Lúcio" = "Lucio", "Éder" = "Eder",
+    "Yoo Byeong-su" = "Yoo Byeongsu"."""
+    s = unicodedata.normalize("NFKD", nome)
+    return re.sub(r"[^a-z0-9]", "", "".join(ch for ch in s if not unicodedata.combining(ch)).lower())
+
+
+def juntar_grafias(itens: list[tuple[str, dict]], ordem: list[str]) -> tuple[dict, Counter]:
+    """Parecer da revisão de 02/01/2027 (RC5-661, D-313): o mesmo jogador com 2 ou mais grafias no mesmo clube (gols e
+    cartões juntos), na mesma temporada ou em temporadas seguidas, fica com um nome só, o mais usado no trecho (no
+    empate, o com acento, depois o mais longo). itens: [(temporada, gol ou cartão)], mudados no lugar. Devolve
+    {(temporada, clube, chave): nome que fica} e {temporada: jogadores juntados}. Os gols e cartões não mudam."""
+    idx = {t: i for i, t in enumerate(ordem)}
+    grupos: dict = defaultdict(lambda: defaultdict(Counter))
+    for tp, d in itens:
+        k = _chave_grafia(d.get("jogador") or "")
+        if k:
+            grupos[(d["clube"], k)][tp][d["jogador"]] += 1
+    troca, juntados = {}, Counter()
+    for (cl, _), por in grupos.items():
+        tps = sorted(por, key=lambda t: idx[t])
+        trechos = [[tps[0]]]
+        for t in tps[1:]:
+            (trechos[-1].append(t) if idx[t] == idx[trechos[-1][-1]] + 1 else trechos.append([t]))
+        for tr in trechos:
+            tot = Counter()
+            for t in tr:
+                tot.update(por[t])
+            if len(tot) < 2:
+                continue
+            fica = max(tot, key=lambda n: (tot[n], sum(1 for ch in n if ord(ch) > 127), len(n), n))
+            for t in tr:
+                if set(por[t]) != {fica}:
+                    juntados[t] += 1
+                for n in por[t]:
+                    if n != fica:
+                        troca[(t, cl, n)] = fica
+    for tp, d in itens:
+        if d.get("jogador"):
+            d["jogador"] = troca.get((tp, d["clube"], d["jogador"]), d["jogador"])
+    final = {(tp, d["clube"], _chave_grafia(d["jogador"])): d["jogador"] for tp, d in itens if d.get("jogador")}
+    return final, juntados
+
+
 def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
     with (PACOTE / f"{nome}.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore", lineterminator="\n")
@@ -572,6 +617,7 @@ def por_rodada(temporada: str, ano: int, jogos: list[dict], clf: list[dict]) -> 
     clubes = [c["clube"] for c in clf]
     n = len(clubes)
     rebaixados = sum(1 for c in clf if c["situacao"] == "rebaixado")
+    rebaixados = ZONA_REBAIXADOS.get(ano, rebaixados)   # RC5-665: 2026 sem rebaixado pela posição
     acum = {c: [0, 0, 0, 0, 0, 0, 0] for c in clubes}   # pts, j, v, e, d, gp, gc
     saida = []
     for r in sorted({j["rodada"] for j in jogos}):
@@ -698,6 +744,23 @@ def main() -> None:
                 c["observacao"] = "; ".join(filter(None, [c["observacao"], REBAIXADO_ULTIMA[(a, c["clube"])]]))
             if (a, c["clube"]) in OBS_CLASSIFICACAO:
                 c["observacao"] = "; ".join(filter(None, [c["observacao"], OBS_CLASSIFICACAO[(a, c["clube"])]]))
+    # RC5-661 (D-313): um nome por jogador no clube nos gols e nos cartões ("Lúcio" e "Lucio"); a soma da liga por
+    # jogador (por_jog, art) vai para o nome que fica
+    nome_final, juntados = juntar_grafias([(str(a), x) for a in so for j in res[a]["jogos"]
+                                           for x in [*j["gols"], *j["cartoes"]]], [str(a) for a in so])
+    for a in so:
+        r = res[a]
+        if juntados[str(a)]:
+            r["obs"].append(f"autores e cartões: {juntados[str(a)]} jogador(es) com 2 grafias no mesmo clube (acento, "
+                            "hífen ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no "
+                            "clube (D-313, os gols e cartões não mudam)")
+        novo = defaultdict(Counter)
+        for p_, cl in r["por_jog"].items():
+            for c_, n_ in cl.items():
+                novo[nome_final.get((str(a), c_, _chave_grafia(p_)), p_)][c_] += n_
+        r["por_jog"] = novo
+        for x in r["art"]:
+            x["jogador"] = nome_final.get((str(a), x["clube"], _chave_grafia(x["jogador"])), x["jogador"])
     wiki = podio()
     wiki_art = artilheiros()
     ed_l, fa_l, pa_l, go_l, ca_l, cf_l, cr_l, pu_l, ar_l, co_l, rel = [], [], [], [], [], [], [], [], [], [], []
@@ -747,11 +810,43 @@ def main() -> None:
             r["rodada_ok"] = True
             cr_l += por_rodada(tp, a, liga_j, r["clf"])
         oficial = wiki_art.get(a, [])
+        # D-324 (02/01/2027): a lista (Wikipédia en, K League Top Scorer Award) e a soma dos gols dos boletins do portal
+        # (conferida: 95% ou mais dos gols da liga com autor; os jogos decididos fora de campo não entram na conta)
+        liga_fs = {f for f, t, _ in r["fases"] if t == "liga"}
+        gols_l = aut_l = 0
+        tot_jog = Counter()
+        for j in r["jogos"]:
+            if j["fase"] in liga_fs and not j.get("awd") and not j.get("wo"):
+                gols_l += (j["gm"] or 0) + (j["gv"] or 0)
+                aut_l += len(j["gols"])
+            for x in j["gols"]:
+                if x["tipo"] != "contra":
+                    tot_jog[(x["jogador"], x["clube"])] += 1
+        cobre = f"{aut_l} de {gols_l} gols da liga com autor"
         for jog, cod, g in oficial:
             # o nome como no gols.csv: o jogador do clube com mais gols na soma dos boletins (no máximo 2 a menos)
             cands = sorted(((n, cl[clube(cod)]) for n, cl in r["por_jog"].items() if cl[clube(cod)] >= g - 2), key=lambda x: -x[1])
-            ar_l.append({"temporada": tp, "jogador": cands[0][0] if cands else jog, "clube": clube(cod), "gols": g,
-                         "fonte": "Wikipédia (K League Top Scorer Award)" + (f"; lá: {jog}" if cands and cands[0][0] != jog else "")})
+            # sem candidato no clube (mudou de clube no meio do ano, ou a lista conta o playoff): o jogador pelo nome
+            pelo_nome = [n for n in r["por_jog"] if _chave_grafia(n) == _chave_grafia(jog)]
+            nome_ = cands[0][0] if cands else pelo_nome[0] if pelo_nome else jog
+            # a soma do jogador em todos os clubes (a lista conta o ano todo dele), na liga e com o playoff
+            s_liga = sum(r["por_jog"].get(nome_, Counter()).values())
+            s_tot = sum(n_ for (p_, _), n_ in tot_jog.items() if p_ == nome_)
+            la = f"; lá: {jog}" if nome_ != jog else ""
+            if not s_tot or aut_l < 0.95 * gols_l:
+                r["obs"].append(f"artilheiro fora: só a Wikipédia en (K League Top Scorer Award) dá {jog} ({g}); a soma dos "
+                                f"boletins não confere ({cobre}) (D-324)")
+                ed_l[-1]["observacao"] = "; ".join(r["obs"])
+                continue
+            if s_liga == g:
+                fonte = f"Wikipédia en (K League Top Scorer Award) e soma dos gols dos boletins do portal da K League ({cobre}) (D-324)"
+            elif s_tot == g:
+                fonte = (f"Wikipédia en (K League Top Scorer Award) e soma dos gols dos boletins do portal da K League com o "
+                         f"playoff ({s_tot}; na liga, {s_liga}; {cobre}) (D-324)")
+            else:   # D-253: o mesmo jogador nas duas, o número da lista oficial
+                fonte = (f"Wikipédia en (K League Top Scorer Award), o número da lista oficial da K League (D-253); a soma dos "
+                         f"gols dos boletins do portal dá o mesmo jogador com {s_liga} ({cobre}) (D-324)")
+            ar_l.append({"temporada": tp, "jogador": nome_, "clube": clube(cod), "gols": g, "fonte": fonte + la})
         if {(clube(cod), g) for _, cod, g in oficial} != {(x["clube"], x["gols"]) for x in r["art"]}:
             r["art_dif"] = ("Wikipédia: " + "; ".join(f"{j} ({clube(c)}) {g}" for j, c, g in oficial) + "; soma dos boletins: " +
                             "; ".join(f"{x['jogador']} ({x['clube']}) {x['gols']}" for x in r["art"]))

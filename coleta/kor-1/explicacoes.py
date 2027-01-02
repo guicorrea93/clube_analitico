@@ -133,6 +133,13 @@ REBAIXADO_ULTIMA = {
                                "\"순위에 상관 없이 K리그2(2027년 시즌)로 자동강등\")",
 }
 
+# parecer da revisão de 02/01/2027 (RC5-665): a zona de rebaixamento da classificação por rodada vem da posição (os
+# últimos, tantos quantos os rebaixados). Em 2026 ninguém caiu pela posição: o Gimcheon Sangmu (10º) caiu por decisão da
+# liga e o 12º foi à repescagem e ficou (Wikipédia en, modelo 2026 K League 1 table: "result10=REL", "result12=RPO";
+# wikipedia/en_Template_2026_K_League_1_table.txt). O pacote não tem zona de repescagem (as zonas da liga são titulo,
+# meio e rebaixamento): o 12º fica "meio". {ano: rebaixados pela posição}
+ZONA_REBAIXADOS = {2026: 0}
+
 # jogos decididos fora de campo: placar oficial (gm_of, gv_of); os autores de campo vão para o gols_texto
 AWD = {
     "1996_1_111": {"esp": "awd", "gm_of": 3, "gv_of": 0, "campo": "1-1, parado aos 68'",

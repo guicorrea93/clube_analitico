@@ -346,6 +346,7 @@ esses gols têm a fonte de onde vieram ("Wikipédia ko (NNNN년 K리그의 경�
 
 - campeão FC Seoul (igual à Wikipédia).
 - Formato: pontos corridos (15 clubes) e playoff do título.
+- autores e cartões: 1 jogador(es) com 2 grafias no mesmo clube (acento, hífen ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 188 placares iguais.
 - ogol: 216 placares iguais.
 - 6 cartão(ões) de técnico ou comissão (sem número de camisa) fora do pacote.
@@ -355,6 +356,7 @@ esses gols têm a fonte de onde vieram ("Wikipédia ko (NNNN년 K리그의 경�
 
 - campeão Jeonbuk Hyundai Motors (igual à Wikipédia).
 - Formato: pontos corridos (16 clubes) e playoff do título.
+- autores e cartões: 2 jogador(es) com 2 grafias no mesmo clube (acento, hífen ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam).
 - RSSSF: 6 placares iguais.
 - ogol: 243 placares iguais; diferentes: 2011-04-03 Gangwon FC 0-3 Daejeon Hana Citizen (ogol 0-2).
 - 9 cartão(ões) de técnico ou comissão (sem número de camisa) fora do pacote.
