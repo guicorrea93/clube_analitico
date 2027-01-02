@@ -79,13 +79,18 @@ Sayaboury Province, Khammouan Province, Champasak Province).
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2005: National University x Na Video, 0-3); jogo
 abandonado e jogado de novo (2014, 2017) com o placar final, e o abandonado fora; o terminado depois (2019) é um jogo
 só, com o placar final, a data do início e "suspenso em ... e completado em ..." (D-259);
-resultados sem placar ("bt", "lt", "-", "abd") e de adversário desconhecido (2008: "MIC/Ezra") fora dos jogos, na
-observação da edição; o dia com "?" ("[Oct 23?]") fica, com "data incerta (a página: 23/10?)", ou com o dia do ogol
+os resultados só com o vencedor ("bt", "lt") entram sem gols, com resultado_especial vit_m/vit_v, no fim da temporada
+(código comum de 02/01/2027: 2001, 2002 e 2006/07); os sem placar ("-", "abd") e os de adversário desconhecido (2008:
+"MIC/Ezra"; 2005/06: "[unknown] bt") ficam fora dos jogos, na observação da edição; o dia com "?" ("[Oct 23?]") fica, com "data incerta (a página: 23/10?)", ou com o dia do ogol
 quando ele tem o jogo (D-246); o jogo com só o intervalo ("[Jan 5,6]", "[Jun 6-14?]") fica sem data, com "data entre ...
 (a página dá só o intervalo)" (D-228); as outras datas incertas ("[Oct?]", "[date?]") deixam o jogo sem a data, com o
 texto na observação. O mando: o da lista da RSSSF; nos pares em que ela põe o mesmo clube na frente nos dois jogos (2004, 2005,
-2013 a 2015), o mando do ogol quando ele tem o jogo com o mesmo placar (3 jogos), senão a ordem da RSSSF, com a nota.
-Classificação: a tabela final da RSSSF, com o campeão em cima. Pontos por vitória: 3. Artilheiro: o publicado (RSSSF em
+2013 a 2015), o mando do ogol quando ele tem o jogo com o mesmo placar (3 jogos, que o Soccerway confirma), senão a ordem
+da RSSSF, com a nota; onde o transfermarkt dá outro mando ou outra data, a nota diz o que o Soccerway dá
+(`explicacoes.MANDO_NOTA`); o placar de 2022 Master 7 2-2 Ezra e a data de 18/01/2026 da 10ª rodada de 2025/26 pelo
+transfermarkt e pelo Soccerway (`explicacoes.JOGO_CORRIGE`). Classificação: a tabela final da RSSSF, com o campeão em
+cima; os rebaixados das edições sem tabela (2003, 2005/06) sem posição; o rebaixado no campo que ficou porque outros não
+entraram fica com a marca e a nota (D-319: 2012 Eastern Star); a cidade de época (D-29 a: o SHB em Pakse em 2013 e 2014). Pontos por vitória: 3. Artilheiro: o publicado (RSSSF em
 2004, 2005 e 2010; Wikipédia em 2015, 2016, 2020 e de 2022 em diante).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com os jogos inteiros: 2004,

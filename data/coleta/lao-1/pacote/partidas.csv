@@ -1,8 +1,13 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
 2001-0001,2001,Final,,,2001-03-22,,Bank of Laos,Ministry of the Interior,3,1,,,,,,,RSSSF,laos01,,
+2001-0002,2001,Semifinais,,,,,Bank of Laos,Vientiane Municipality,,,,,vit_m,,,,RSSSF,laos01,,"vitória do Bank of Laos sem placar conhecido (RSSSF: ""Banks                       bt  Vientiance Municipality"")"
+2001-0003,2001,Semifinais,,,,,Ministry of the Interior,Champasak Province,,,,,vit_m,,,,RSSSF,laos01,,"vitória do Ministry of the Interior sem placar conhecido (RSSSF: ""Ministry of the Interior    bt  Champassak Province"")"
+2001-0004,2001,Disputa do 3º lugar,,,,,Champasak Province,Vientiane Municipality,,,,,vit_v,,,,RSSSF,laos01,,"vitória do Vientiane Municipality sem placar conhecido (RSSSF: ""Champassak Province         lt  Vientiane Municipality"")"
 2002-0001,2002,Liga,,,2002-11-02,,Yotha,National University of Laos,2,1,,,,,,,RSSSF,laos02,,
 2002-0002,2002,Liga,,,,,Ministry of Information and Culture,Vientiane Municipality,1,0,,,,,,,RSSSF,laos02,,"data incerta na RSSSF: ""[Oct?]"""
 2002-0003,2002,Liga,,,,,Vientiane Municipality,Ministry of Information and Culture,4,3,,,,,,,RSSSF,laos02,,"data incerta na RSSSF: ""[Oct?]"""
+2002-0004,2002,Liga,,,2002-11-09,,Vientiane Municipality,Yotha,,,,,vit_v,,,,RSSSF,laos02,,"vitória do Yotha sem placar conhecido (RSSSF: ""Vientiane Municipality        lt  MCTPC"")"
+2002-0005,2002,Liga,,,,,Yotha,Vientiane Municipality,,,,,vit_m,,,,RSSSF,laos02,,"vitória do Yotha sem placar conhecido (RSSSF: ""MCTPC                         bt  Vientiane Municipality""); data incerta na RSSSF: ""[date?]"""
 2003-0001,2003,Liga,,1,2003-05-03,,Bank of Laos,Ministry of Information and Culture,4,2,,,,,,,RSSSF,laos03,,
 2003-0002,2003,Liga,,1,2003-05-03,,National University of Laos,Lao Army,0,0,,,,,,,RSSSF,laos03,,
 2003-0003,2003,Liga,,1,2003-05-03,,Yotha,Lao Police,1,0,,,,,,,RSSSF,laos03,,
@@ -256,6 +261,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200607-0011,2006/07,Liga,,12,2007-03-11,,Lao-American College,Yotha,2,1,,,,,,,RSSSF,laos07,,
 200607-0012,2006/07,Liga,,12,2007-03-11,,Bank of Laos,Vientiane FC,5,2,,,,,,,RSSSF,laos07,,
 200607-0013,2006/07,Liga,,13,,,Bank of Laos,Lao Army,5,1,,,,,,,RSSSF,laos07,,
+200607-0014,2006/07,Liga,,14,2007-03-25,,Lao-American College,Lao Police,,,,,vit_m,,,,RSSSF,laos07,,"vitória do Lao-American College sem placar conhecido (RSSSF: ""Lao-American College            bt  Ministry of Public Security"")"
+200607-0015,2006/07,Liga,,14,2007-03-25,,Ministry of Information and Culture,National University of Laos,,,,,vit_m,,,,RSSSF,laos07,,"vitória do Ministry of Information and Culture sem placar conhecido (RSSSF: ""Lao Journalists' Association FC bt  National University"")"
 2008-0001,2008,Liga,,1,2008-01-10,,Lao-American College,Vientiane FC,1,0,,,,,,,RSSSF,laos08,,
 2008-0002,2008,Liga,,1,2008-01-10,,Lao Police,Ministry of Information and Culture,0,2,,,,,,,RSSSF,laos08,,
 2008-0003,2008,Liga,,2,2008-01-16,,National University of Laos,Lao Police,2,2,,,,,,,RSSSF,laos08,,
@@ -308,7 +315,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0002,2013,Liga,,1,2013-03-16,16:00,Pheuanphatthana,Hoang Anh Attapeu,0,4,,,,,,,RSSSF,laos2013,,
 2013-0003,2013,Liga,,1,2013-03-17,16:00,Ezra,SHB Vientiane,1,1,,,,,,,RSSSF,laos2013,,
 2013-0004,2013,Liga,,2,2013-03-23,15:00,Lanexang United,Yotha,2,2,,,,,,,RSSSF,laos2013,,
-2013-0005,2013,Liga,,2,2013-03-23,17:15,Hoang Anh Attapeu,Ezra,1,0,,,,,,,RSSSF,laos2013,,
+2013-0005,2013,Liga,,2,2013-03-23,17:15,Hoang Anh Attapeu,Ezra,1,0,,,,,,,RSSSF,laos2013,,"o transfermarkt dá o mando trocado (Ezra FC 0-1 Hoang Ahn Attapeu); o Soccerway dá o mando daqui (""Hoang Anh Attapeu 1-0 Ezra""), como a RSSSF"
 2013-0006,2013,Liga,,2,2013-03-24,16:00,Eastern Star (Laos),Lao Police,1,3,,,,,,,RSSSF,laos2013,,
 2013-0007,2013,Liga,,2,2013-03-24,16:00,SHB Vientiane,Pheuanphatthana,6,0,,,,,,,RSSSF,laos2013,,
 2013-0008,2013,Liga,,3,2013-03-30,17:00,Lao Police,SHB Vientiane,1,3,,,,,,,RSSSF,laos2013,,
@@ -331,7 +338,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0025,2013,Liga,,7,2013-05-04,15:00,Lanexang United,Eastern Star (Laos),1,0,,,,,,,RSSSF,laos2013,,
 2013-0026,2013,Liga,,7,2013-05-04,17:15,Ezra,Pheuanphatthana,4,1,,,,,,,RSSSF,laos2013,,
 2013-0027,2013,Liga,,7,2013-05-05,16:00,Lao Police,Yotha,1,2,,,,,,,RSSSF,laos2013,,
-2013-0028,2013,Liga,,7,2013-05-05,,SHB Vientiane,Hoang Anh Attapeu,1,0,,,,,,,RSSSF,laos2013,,"mando do ogol (SHB Vientiane 1-0 Hoang Anh Attapeu, 2013-05-05): a lista da RSSSF põe o Hoang Anh Attapeu na frente nos dois jogos do par"
+2013-0028,2013,Liga,,7,2013-05-05,,SHB Vientiane,Hoang Anh Attapeu,1,0,,,,,,,RSSSF,laos2013,,"mando do ogol (SHB Vientiane 1-0 Hoang Anh Attapeu, 2013-05-05): a lista da RSSSF põe o Hoang Anh Attapeu na frente nos dois jogos do par; o transfermarkt dá o mando trocado (Hoang Ahn Attapeu 0-1 SHB Champasak, a ordem da RSSSF); o Soccerway dá o mando do ogol (""Champasak Avenir 1-0 Hoang Anh Attapeu"", o nome de hoje que o Soccerway dá ao SHB)"
 2013-0029,2013,Liga,,8,2013-05-11,15:00,Lanexang United,Lao Police,0,3,,,,,,,RSSSF,laos2013,,
 2013-0030,2013,Liga,,8,2013-05-11,17:15,Hoang Anh Attapeu,Pheuanphatthana,14,0,,,,,,,RSSSF,laos2013,,
 2013-0031,2013,Liga,,8,2013-05-12,16:00,SHB Vientiane,Ezra,2,0,,,,,,,RSSSF,laos2013,,
@@ -339,7 +346,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0033,2013,Liga,,9,2013-05-18,15:00,Yotha,Lanexang United,10,2,,,,,,,RSSSF,laos2013,,
 2013-0034,2013,Liga,,9,2013-05-18,16:00,Pheuanphatthana,SHB Vientiane,1,7,,,,,,,RSSSF,laos2013,,
 2013-0035,2013,Liga,,9,2013-05-19,22:00,Lao Police,Eastern Star (Laos),9,0,,,,,,,RSSSF,laos2013,,
-2013-0036,2013,Liga,,9,2013-05-19,16:00,Ezra,Hoang Anh Attapeu,0,0,,,,,,,RSSSF,laos2013,,
+2013-0036,2013,Liga,,9,2013-05-19,16:00,Ezra,Hoang Anh Attapeu,0,0,,,,,,,RSSSF,laos2013,,"o transfermarkt dá o mando trocado (Hoang Ahn Attapeu 0-0 Ezra FC); o Soccerway dá o mando daqui (""Ezra 0-0 Hoang Anh Attapeu""), como a RSSSF"
 2013-0037,2013,Liga,,10,2013-05-25,15:00,Lanexang United,Ezra,1,1,,,,,,,RSSSF,laos2013,,
 2013-0038,2013,Liga,,10,2013-05-25,17:15,Hoang Anh Attapeu,Yotha,0,0,,,,,,,RSSSF,laos2013,,
 2013-0039,2013,Liga,,10,2013-05-26,16:00,Eastern Star (Laos),Pheuanphatthana,4,0,,,,,,,RSSSF,laos2013,,
@@ -489,11 +496,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0037,2015,Liga,,9,2015-05-10,,Savan United,EDL,2,3,,,,,,,RSSSF,laos2015,,"o ogol dá o mando trocado (EDL 3-2 Savan United, 2015-05-10)"
 2015-0038,2015,Liga,,10,2015-05-16,,EDL,Eastern Star (Laos),1,1,,,,,,,RSSSF,laos2015,,
 2015-0039,2015,Liga,,10,2015-05-16,,SHB Vientiane,Champasak Avenir,1,0,,,,,,,RSSSF,laos2015,,
-2015-0040,2015,Liga,,11,2015-05-24,,Savan United,Eastern Star (Laos),2,1,,,,,,,RSSSF,laos2015,,"mando do ogol (Savan United 2-1 Eastern Star (Laos), 2015-05-24): a lista da RSSSF põe o Eastern Star (Laos) na frente nos dois jogos do par"
+2015-0040,2015,Liga,,11,2015-05-24,,Savan United,Eastern Star (Laos),2,1,,,,,,,RSSSF,laos2015,,"mando do ogol (Savan United 2-1 Eastern Star (Laos), 2015-05-24): a lista da RSSSF põe o Eastern Star (Laos) na frente nos dois jogos do par; o transfermarkt dá o mando trocado (Eastern Star FC 1-2 Savan FC, a ordem da RSSSF); o Soccerway dá o mando do ogol (""Savan United 2-1 Eastern Star"")"
 2015-0041,2015,Liga,,3,2015-06-20,,FC Chanthabouly,Champasak Avenir,1,2,,,,,,,RSSSF,laos2015,,
 2015-0042,2015,Liga,,11,2015-06-20,16:00,Young Elephant,Lanexang United,1,5,,,,,,,RSSSF,laos2015,,
 2015-0043,2015,Liga,,10,2015-06-24,,Hoang Anh Attapeu,Savan United,4,3,,,,,,,RSSSF,laos2015,,
-2015-0044,2015,Liga,,11,2015-06-24,,FC Chanthabouly,EDL,3,1,,,,,,,RSSSF,laos2015,,"mando do ogol (FC Chanthabouly 3-1 EDL, 2015-06-24): a lista da RSSSF põe o EDL na frente nos dois jogos do par"
+2015-0044,2015,Liga,,11,2015-06-24,,FC Chanthabouly,EDL,3,1,,,,,,,RSSSF,laos2015,,"mando do ogol (FC Chanthabouly 3-1 EDL, 2015-06-24): a lista da RSSSF põe o EDL na frente nos dois jogos do par; o transfermarkt dá o mando trocado (Electricite du Laos FC 1-3 Lao Toyota FC, a ordem da RSSSF); o Soccerway dá o mando do ogol (""Chanthabouly 3-1 Electricite du Laos"")"
 2015-0045,2015,Liga,,9,2015-06-27,16:00,Eastern Star (Laos),Lanexang United,0,1,,,,,,,RSSSF,laos2015,,
 2015-0046,2015,Liga,,6,2015-06-28,15:00,Lao Police,FC Chanthabouly,1,1,,,,,,,RSSSF,laos2015,,
 2015-0047,2015,Liga,,9,2015-06-28,16:00,Hoang Anh Attapeu,SHB Vientiane,2,2,,,,,,,RSSSF,laos2015,,
@@ -787,7 +794,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0043,2017,Liga,,11,2017-06-28,,FC Chanthabouly,Lao Police,1,0,,,,,,,RSSSF,laos2017,,
 2017-0044,2017,Liga,,12,2017-07-01,,FC Chanthabouly,Champasak Avenir,5,0,,,,,,,RSSSF,laos2017,,
 2017-0045,2017,Liga,,12,2017-07-02,,Savan United,Vientiane United,6,0,,,,,,,RSSSF,laos2017,,
-2017-0046,2017,Liga,,12,2017-07-02,,National University of Laos,DK FC,3,2,,,,,,,RSSSF,laos2017,,
+2017-0046,2017,Liga,,12,2017-07-02,,National University of Laos,DK FC,3,2,,,,,,,RSSSF,laos2017,,"o transfermarkt dá 01/07/2017; a RSSSF, o ogol e o Soccerway, 02/07"
 2017-0047,2017,Liga,,11,2017-07-05,,Champasak Avenir,Savan United,5,0,,,,,,,RSSSF,laos2017,,
 2017-0048,2017,Liga,,14,2017-07-09,,Vientiane United,Champasak Avenir,3,1,,,,,,,RSSSF,laos2017,,
 2017-0049,2017,Liga,,13,2017-07-15,,Champasak Avenir,DK FC,3,3,,,,,,,RSSSF,laos2017,,
@@ -888,11 +895,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0032,2019,Liga,,11,2019-07-21,,Master 7,Young Elephant,2,1,,,,,,,RSSSF,laos2019,,
 2019-0033,2019,Liga,,5,2019-07-24,,FC Chanthabouly,Lao Police,4,0,,,,,,,RSSSF,laos2019,,
 2019-0034,2019,Liga,,12,2019-07-27,,FC Chanthabouly,Lao Army,2,1,,,,,,,RSSSF,laos2019,,
-2019-0035,2019,Liga,,12,2019-07-27,,Master 7,Evo United,6,1,,,,,,,RSSSF,laos2019,,
-2019-0036,2019,Liga,,12,2019-07-28,,Lao Police,Young Elephant,1,3,,,,,,,RSSSF,laos2019,,
+2019-0035,2019,Liga,,12,2019-07-27,,Master 7,Evo United,6,1,,,,,,,RSSSF,laos2019,,"o mando não é conhecido: a RSSSF e o ogol dão Master 7 x Evo United; o transfermarkt e o Soccerway, Evo United x Master 7 (3º turno)"
+2019-0036,2019,Liga,,12,2019-07-28,,Lao Police,Young Elephant,1,3,,,,,,,RSSSF,laos2019,,"o mando não é conhecido: a RSSSF e o ogol dão Lao Police x Young Elephant; o transfermarkt e o Soccerway, Young Elephant x Lao Police (3º turno)"
 2019-0037,2019,Liga,,13,2019-08-03,,FC Chanthabouly,Young Elephant,1,0,,,,,,,RSSSF,laos2019,,
-2019-0038,2019,Liga,,13,2019-08-03,,Lao Army,Evo United,3,2,,,,,,,RSSSF,laos2019,,
-2019-0039,2019,Liga,,13,2019-08-04,,Lao Police,Master 7,1,3,,,,,,,RSSSF,laos2019,,
+2019-0038,2019,Liga,,13,2019-08-03,,Lao Army,Evo United,3,2,,,,,,,RSSSF,laos2019,,"o mando não é conhecido: a RSSSF e o ogol dão Lao Army x Evo United; o transfermarkt e o Soccerway, Evo United x Lao Army (3º turno)"
+2019-0039,2019,Liga,,13,2019-08-04,,Lao Police,Master 7,1,3,,,,,,,RSSSF,laos2019,,"o mando não é conhecido: a RSSSF e o ogol dão Lao Police x Master 7; o transfermarkt e o Soccerway, Master 7 x Lao Police (3º turno)"
 2019-0040,2019,Liga,,14,2019-08-17,,FC Chanthabouly,Master 7,2,4,,,,,,,RSSSF,laos2019,,
 2019-0041,2019,Liga,,14,2019-08-18,,Lao Police,Evo United,5,0,,,,,,,RSSSF,laos2019,,
 2019-0042,2019,Liga,,14,2019-08-17,,Young Elephant,Lao Army,4,1,,,,,,,RSSSF,laos2019,,"suspenso em 17/08/2019 e completado em 20/08/2019 (os 9' que faltavam; RSSSF: ""[remaining 9']""); o placar é o final"
@@ -1004,7 +1011,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0055,2022,Liga,,19,2022-08-13,,Ezra,Lao Army,2,1,,,,,,,RSSSF,laos2022,,
 2022-0056,2022,Liga,,19,2022-08-14,,Master 7,Luang Prabang FC,3,4,,,,,,,RSSSF,laos2022,,
 2022-0057,2022,Liga,,19,2022-08-14,,Young Elephant,Viengchanh,8,0,,,,,,,RSSSF,laos2022,,
-2022-0058,2022,Liga,,20,2022-08-17,,Master 7,Ezra,1,1,,,,,,,RSSSF,laos2022,,
+2022-0058,2022,Liga,,20,2022-08-17,,Master 7,Ezra,2,2,,,,,,,RSSSF,laos2022,,"corrigido: 2-2 pelo transfermarkt (gesamtspielplan LAO1 2021, ""Master 7 FC 2-2 Ezra FC"") e pelo Soccerway (""BIS 2-2 Ezra"", 17/08/2022); a RSSSF dá 1-1 (e a tabela dela fecha com o 1-1)"
 2022-0059,2022,Liga,,20,2022-08-17,,Champasak Avenir,Lao Army,1,4,,,,,,,RSSSF,laos2022,,
 2022-0060,2022,Liga,,20,2022-08-17,,Young Elephant,Luang Prabang FC,2,2,,,,,,,RSSSF,laos2022,,
 2022-0061,2022,Liga,,21,2022-08-20,,Viengchanh,Lao Army,2,2,,,,,,,RSSSF,laos2022,,
@@ -1167,9 +1174,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202526-0043,2025/26,Liga,,9,2025-11-06,15:30,Luang Prabang FC,Savannakhet FC,1,0,,,,,,,RSSSF,laos2026,,
 202526-0044,2025/26,Liga,,9,2025-11-06,,Salavan United,Master 7,3,0,,,,,,,RSSSF,laos2026,,sem hora: o ogol dá 15:30 e o transfermarkt 16:00
 202526-0045,2025/26,Liga,,9,2025-11-06,,Young Elephant,Ezra,0,1,,,,,,,RSSSF,laos2026,,sem hora: o ogol dá 15:30 e o transfermarkt 16:00
-202526-0046,2025/26,Liga,,10,2026-01-17,15:30,Champasak Avenir,Master 7,2,0,,,,,,,RSSSF,laos2026,,
-202526-0047,2025/26,Liga,,10,2026-01-17,15:30,Viengchanh,Luang Prabang FC,1,1,,,,,,,RSSSF,laos2026,,
-202526-0048,2025/26,Liga,,10,2026-01-17,15:30,Savannakhet FC,Young Elephant,0,5,,,,,,,RSSSF,laos2026,,
+202526-0046,2025/26,Liga,,10,2026-01-18,15:30,Champasak Avenir,Master 7,2,0,,,,,,,RSSSF,laos2026,,"corrigido: data 18/01/2026 pelo ogol (""2026-01-18""), pelo transfermarkt e pelo Soccerway (""Round 10"", 18/01/2026 15:30); a RSSSF dá 17/01"
+202526-0047,2025/26,Liga,,10,2026-01-18,15:30,Viengchanh,Luang Prabang FC,1,1,,,,,,,RSSSF,laos2026,,"corrigido: data 18/01/2026 pelo ogol (""2026-01-18""), pelo transfermarkt e pelo Soccerway (""Round 10"", 18/01/2026 15:30); a RSSSF dá 17/01"
+202526-0048,2025/26,Liga,,10,2026-01-18,15:30,Savannakhet FC,Young Elephant,0,5,,,,,,,RSSSF,laos2026,,"corrigido: data 18/01/2026 pelo ogol (""2026-01-18""), pelo transfermarkt e pelo Soccerway (""Round 10"", 18/01/2026 15:30); a RSSSF dá 17/01"
 202526-0049,2025/26,Liga,,11,2026-01-24,15:30,Lao Army,Young Elephant,0,1,,,,,,,RSSSF,laos2026,,
 202526-0050,2025/26,Liga,,11,2026-01-24,15:30,Ezra,Champasak Avenir,0,2,,,,,,,RSSSF,laos2026,,
 202526-0051,2025/26,Liga,,11,2026-01-25,15:30,Viengchanh,Savannakhet FC,10,2,,,,,,,RSSSF,laos2026,,

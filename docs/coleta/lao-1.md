@@ -62,13 +62,18 @@ Sayaboury Province, Khammouan Province, Champasak Province).
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2005: National University x Na Video, 0-3); jogo
 abandonado e jogado de novo (2014, 2017) com o placar final, e o abandonado fora; o terminado depois (2019) é um jogo
 só, com o placar final, a data do início e "suspenso em ... e completado em ..." (D-259);
-resultados sem placar ("bt", "lt", "-", "abd") e de adversário desconhecido (2008: "MIC/Ezra") fora dos jogos, na
-observação da edição; o dia com "?" ("[Oct 23?]") fica, com "data incerta (a página: 23/10?)", ou com o dia do ogol
+os resultados só com o vencedor ("bt", "lt") entram sem gols, com resultado_especial vit_m/vit_v, no fim da temporada
+(código comum de 02/01/2027: 2001, 2002 e 2006/07); os sem placar ("-", "abd") e os de adversário desconhecido (2008:
+"MIC/Ezra"; 2005/06: "[unknown] bt") ficam fora dos jogos, na observação da edição; o dia com "?" ("[Oct 23?]") fica, com "data incerta (a página: 23/10?)", ou com o dia do ogol
 quando ele tem o jogo (D-246); o jogo com só o intervalo ("[Jan 5,6]", "[Jun 6-14?]") fica sem data, com "data entre ...
 (a página dá só o intervalo)" (D-228); as outras datas incertas ("[Oct?]", "[date?]") deixam o jogo sem a data, com o
 texto na observação. O mando: o da lista da RSSSF; nos pares em que ela põe o mesmo clube na frente nos dois jogos (2004, 2005,
-2013 a 2015), o mando do ogol quando ele tem o jogo com o mesmo placar (3 jogos), senão a ordem da RSSSF, com a nota.
-Classificação: a tabela final da RSSSF, com o campeão em cima. Pontos por vitória: 3. Artilheiro: o publicado (RSSSF em
+2013 a 2015), o mando do ogol quando ele tem o jogo com o mesmo placar (3 jogos, que o Soccerway confirma), senão a ordem
+da RSSSF, com a nota; onde o transfermarkt dá outro mando ou outra data, a nota diz o que o Soccerway dá
+(`explicacoes.MANDO_NOTA`); o placar de 2022 Master 7 2-2 Ezra e a data de 18/01/2026 da 10ª rodada de 2025/26 pelo
+transfermarkt e pelo Soccerway (`explicacoes.JOGO_CORRIGE`). Classificação: a tabela final da RSSSF, com o campeão em
+cima; os rebaixados das edições sem tabela (2003, 2005/06) sem posição; o rebaixado no campo que ficou porque outros não
+entraram fica com a marca e a nota (D-319: 2012 Eastern Star); a cidade de época (D-29 a: o SHB em Pakse em 2013 e 2014). Pontos por vitória: 3. Artilheiro: o publicado (RSSSF em
 2004, 2005 e 2010; Wikipédia em 2015, 2016, 2020 e de 2022 em diante).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com os jogos inteiros: 2004,
@@ -78,7 +83,7 @@ Wikipédia (iguais).
 
 **Edições sem jogos:** 10 (1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000).
 
-**Resumo:** 1213 jogos, 14 gols com autor (3 jogos de 2003 e 1 de 2010); sem cartões (nenhuma fonte os tem).
+**Resumo:** 1220 jogos, 14 gols com autor (3 jogos de 2003 e 1 de 2010); sem cartões (nenhuma fonte os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -92,13 +97,13 @@ Wikipédia (iguais).
 | 1997 |  | 0 | 0 | 0 | nenhuma | Lao Army / Sayaboury Province | — |
 | 1998 |  | 0 | 0 | 0 | nenhuma | Khammouan Province | — |
 | 2000 |  | 0 | 0 | 0 | nenhuma | Vientiane Municipality | Champasak Province |
-| 2001 |  | 1 | 4 | 0 | RSSSF | Bank of Laos | Ministry of the Interior |
-| 2002 |  | 3 | 11 | 0 | RSSSF | Yotha | Vientiane Municipality |
+| 2001 |  | 4 | 4 | 0 | RSSSF | Bank of Laos | Ministry of the Interior |
+| 2002 |  | 5 | 11 | 0 | RSSSF | Yotha | Vientiane Municipality |
 | 2003 | 8 | 11 | 52 | 11 | RSSSF | Yotha | — |
 | 2004 | 11 | 110 | 425 | 0 | RSSSF | Yotha | Lao-American College |
 | 2005 | 11 | 110 | 395 | 0 | RSSSF | Vientiane FC | Yotha |
 | 2005/06 | 12 | 9 | 25 | 0 | RSSSF | Vientiane FC | — |
-| 2006/07 | 10 | 13 | 51 | 0 | RSSSF | Lao-American College | — |
+| 2006/07 | 10 | 15 | 51 | 0 | RSSSF | Lao-American College | — |
 | 2008 | 10 | 11 | 34 | 0 | RSSSF | Lao Army | — |
 | 2010 | 8 | 18 | 53 | 3 | RSSSF | Bank of Laos | Lao Police |
 | 2011 | 10 | 11 | 40 | 0 | RSSSF | Yotha | Bank of Laos |
@@ -112,7 +117,7 @@ Wikipédia (iguais).
 | 2019 | 6 | 45 | 172 | 0 | RSSSF | FC Chanthabouly | Master 7 |
 | 2020 | 7 | 42 | 149 | 0 | RSSSF | FC Chanthabouly | Master 7 |
 | 2021 | 5 | 6 | 16 | 0 | RSSSF | — | — |
-| 2022 | 7 | 63 | 197 | 0 | RSSSF | Young Elephant | Master 7 |
+| 2022 | 7 | 63 | 199 | 0 | RSSSF | Young Elephant | Master 7 |
 | 2023 | 8 | 56 | 207 | 0 | RSSSF | Young Elephant | Master 7 |
 | 2024/25 | 8 | 56 | 245 | 0 | RSSSF | Ezra | Young Elephant |
 | 2025/26 | 10 | 90 | 323 | 0 | RSSSF | Ezra | Young Elephant |
@@ -186,21 +191,16 @@ Wikipédia (iguais).
 
 ### 2001
 
-- Formato: só o pódio e a final (a RSSSF não tem os números dos grupos).
+- Formato: só o pódio, as semifinais, a disputa do 3º e a final (a RSSSF não tem os números dos grupos).
 - Jogos: RSSSF.
 - a National Club Championship de 2001 (o campeão da lista é o Banks, que ganhou a final de 22/03): dois grupos (Pool 1: Banks, Interior Ministry, Luang Prabang Province, Education Ministry e Army; Pool 2: Champassak Province, Vientiane Municipality, Industry Ministry, Khammuan Province e Savannakhet Province), dos quais a RSSSF só tem os dois primeiros de cada, sem números; semifinais "Banks bt Vientiance Municipality" e "Ministry of the Interior bt Champassak Province", sem o placar; a "Championship League 2001" de outubro a dezembro (grupos de 4, sem resultados; "National Bank apparently finished second") fica fora.
-- sem placar na RSSSF, fora dos jogos: Bank of Laos "bt" Vientiane Municipality.
-- sem placar na RSSSF, fora dos jogos: Ministry of the Interior "bt" Champasak Province.
-- sem placar na RSSSF, fora dos jogos: Champasak Province "lt" Vientiane Municipality.
 
 ### 2002
 
 - Formato: pontos corridos (sem a tabela final: só o campeão e o vice e parte dos jogos).
 - Jogos: RSSSF.
 - a RSSSF só tem 3 jogos com placar da "L League (First Division) 2002", o campeão e o vice; não há tabela.
-- sem placar na RSSSF, fora dos jogos: Yotha "bt" Vientiane Municipality ([date?]).
 - sem placar na RSSSF, fora dos jogos: Ministry of Information and Culture "-" Lao Army (2002-11-09).
-- sem placar na RSSSF, fora dos jogos: Vientiane Municipality "lt" Yotha (2002-11-09).
 - sem placar na RSSSF, fora dos jogos: Lao Army "-" National University of Laos (2002-11-20).
 - sem placar na RSSSF, fora dos jogos: Yotha "-" Ministry of the Interior (2002-11-20).
 
@@ -268,8 +268,6 @@ Wikipédia (iguais).
 - sem placar na RSSSF, fora dos jogos: Yotha "-" Vientiane Province (2006-12-10).
 - sem placar na RSSSF, fora dos jogos: Vientiane FC "-" Lao Army (2007-03-24).
 - sem placar na RSSSF, fora dos jogos: Yotha "-" Bank of Laos (2007-03-24).
-- sem placar na RSSSF, fora dos jogos: Lao-American College "bt" Lao Police (2007-03-25).
-- sem placar na RSSSF, fora dos jogos: Ministry of Information and Culture "bt" National University of Laos (2007-03-25).
 
 ### 2008
 
@@ -426,11 +424,12 @@ Wikipédia (iguais).
 - Formato: pontos corridos, 7 clubes, três turnos.
 - Jogos: RSSSF.
 - 7 clubes, três turnos (21 rodadas).
-- o ogol não tem jogos; a tabela da Wikipédia ("update=20 August 2022") tem outros gols em todos os 7 clubes, com as mesmas vitórias, empates e derrotas; com os placares da RSSSF a tabela dela fecha; fica a RSSSF.
+- o ogol não tem jogos; a tabela da Wikipédia ("update=20 August 2022") tem outros gols em todos os 7 clubes, com as mesmas vitórias, empates e derrotas; com os placares da RSSSF a tabela dela fecha; fica a RSSSF, menos o Master 7 x Ezra de 17/08/2022, 2-2 pelo transfermarkt e pelo Soccerway (a RSSSF 1-1): a tabela da RSSSF fica com um gol pró e um contra a menos no Master 7 (36-22) e no Ezra (28-24) (LAO1-003).
+- Master 7 x Ezra: corrigido: 2-2 pelo transfermarkt (gesamtspielplan LAO1 2021, "Master 7 FC 2-2 Ezra FC") e pelo Soccerway ("BIS 2-2 Ezra", 17/08/2022); a RSSSF dá 1-1 (e a tabela dela fecha com o 1-1).
 - correção na página da RSSSF: o índice do topo da página escreve "LFF Lao Ford Cup Cup 2022" ("Cup" repetido) e o título da copa é "LFF Lao Ford Cup 2022": sem a correção, os jogos da copa entravam na liga.
 - correção na página da RSSSF: "Rouund 17" é a 17ª rodada.
 - Wikipédia: 0 linhas da tabela iguais às da RSSSF.
-- Diferenças: tabela RSSSF x Wikipédia, Young Elephant: (18, 13, 5, 0, 44, 12) x (18, 13, 5, 0, 41, 9); tabela RSSSF x Wikipédia, Master 7: (18, 9, 6, 3, 36, 22) x (18, 9, 6, 3, 31, 17); tabela RSSSF x Wikipédia, Ezra: (18, 8, 5, 5, 28, 24) x (18, 8, 5, 5, 25, 21); tabela RSSSF x Wikipédia, Luang Prabang FC: (18, 5, 4, 9, 27, 31) x (18, 5, 4, 9, 21, 25); tabela RSSSF x Wikipédia, Lao Army: (18, 5, 4, 9, 19, 25) x (18, 5, 4, 9, 15, 21); tabela RSSSF x Wikipédia, Viengchanh: (18, 3, 6, 9, 20, 47) x (18, 3, 6, 9, 17, 44); tabela RSSSF x Wikipédia, Champasak Avenir: (18, 3, 4, 11, 23, 36) x (18, 3, 4, 11, 21, 34).
+- Diferenças: tabela, Master 7: RSSSF {'jogos': 18, 'vitorias': 9, 'empates': 6, 'derrotas': 3, 'gols_pro': 36, 'gols_contra': 22}, jogos {'jogos': 18, 'vitorias': 9, 'empates': 6, 'derrotas': 3, 'gols_pro': 37, 'gols_contra': 23}; tabela, Ezra: RSSSF {'jogos': 18, 'vitorias': 8, 'empates': 5, 'derrotas': 5, 'gols_pro': 28, 'gols_contra': 24}, jogos {'jogos': 18, 'vitorias': 8, 'empates': 5, 'derrotas': 5, 'gols_pro': 29, 'gols_contra': 25}; tabela RSSSF x Wikipédia, Young Elephant: (18, 13, 5, 0, 44, 12) x (18, 13, 5, 0, 41, 9); tabela RSSSF x Wikipédia, Master 7: (18, 9, 6, 3, 36, 22) x (18, 9, 6, 3, 31, 17); tabela RSSSF x Wikipédia, Ezra: (18, 8, 5, 5, 28, 24) x (18, 8, 5, 5, 25, 21); tabela RSSSF x Wikipédia, Luang Prabang FC: (18, 5, 4, 9, 27, 31) x (18, 5, 4, 9, 21, 25); tabela RSSSF x Wikipédia, Lao Army: (18, 5, 4, 9, 19, 25) x (18, 5, 4, 9, 15, 21); tabela RSSSF x Wikipédia, Viengchanh: (18, 3, 6, 9, 20, 47) x (18, 3, 6, 9, 17, 44); tabela RSSSF x Wikipédia, Champasak Avenir: (18, 3, 4, 11, 23, 36) x (18, 3, 4, 11, 21, 34).
 - Artilheiro: Keoviengphet Liththideth (Master 7), 15.
 
 ### 2023
@@ -456,8 +455,12 @@ Wikipédia (iguais).
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
+- o Master 7 joga como BIS Master ("Master 7 FC were renamed BIS Master FC", RSSSF); o transfermarkt dá um id novo ao BIS Master e a Wikipédia en ("BIS Football Club") dá "founded 2025", mas também "formerly known as Master": fica o mesmo clube (LAO1-005).
 - o ogol não tem o Savannakhet FC 0-4 Lao Army de 14/02/2026; a matriz da Wikipédia dá Master 7 1-2 Namtha United (a RSSSF e o ogol 0-2); a tabela da Wikipédia tem um gol a mais ou a menos em 4 clubes; com os placares da RSSSF a tabela dela fecha; fica a RSSSF.
-- ogol: 89 jogos; 89 placares iguais, 0 diferentes, 0 com o mando trocado, 1 jogos da RSSSF sem par no ogol; 5 datas diferentes.
+- Champasak Avenir x Master 7: corrigido: data 18/01/2026 pelo ogol ("2026-01-18"), pelo transfermarkt e pelo Soccerway ("Round 10", 18/01/2026 15:30); a RSSSF dá 17/01.
+- Viengchanh x Luang Prabang FC: corrigido: data 18/01/2026 pelo ogol ("2026-01-18"), pelo transfermarkt e pelo Soccerway ("Round 10", 18/01/2026 15:30); a RSSSF dá 17/01.
+- Savannakhet FC x Young Elephant: corrigido: data 18/01/2026 pelo ogol ("2026-01-18"), pelo transfermarkt e pelo Soccerway ("Round 10", 18/01/2026 15:30); a RSSSF dá 17/01.
+- ogol: 89 jogos; 89 placares iguais, 0 diferentes, 0 com o mando trocado, 1 jogos da RSSSF sem par no ogol; 2 datas diferentes.
 - Matriz da Wikipédia: 72 casas; 71 iguais aos jogos da RSSSF, 1 sem igual.
 - Wikipédia: 6 linhas da tabela iguais às da RSSSF.
 - Diferenças: matriz da Wikipédia Master 7 1-2 Namtha United sem igual na RSSSF (0-2); tabela RSSSF x Wikipédia, Champasak Avenir: (18, 8, 4, 6, 34, 20) x (18, 8, 4, 6, 34, 19); tabela RSSSF x Wikipédia, Lao Army: (18, 8, 3, 7, 25, 32) x (18, 8, 3, 7, 24, 32); tabela RSSSF x Wikipédia, Luang Prabang FC: (18, 5, 5, 8, 26, 30) x (18, 5, 5, 8, 25, 30); tabela RSSSF x Wikipédia, Savannakhet FC: (18, 0, 1, 17, 10, 86) x (18, 0, 1, 17, 10, 85).

@@ -1,5 +1,7 @@
 temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
-2001,1,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2001,1,Semifinais,mata_mata,,jogo_unico,prorrogação e pênaltis
+2001,2,Disputa do 3º lugar,mata_mata,,jogo_unico,prorrogação e pênaltis
+2001,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
 2002,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 2003,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 2004,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"

@@ -21,6 +21,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002,1,Yotha,,,,,,,,,campeao,RSSSF (lista de campeões),
 2002,2,Vientiane Municipality,,,,,,,,,,"RSSSF (laos02: ""Runners-Up"")",vice
 2003,1,Yotha,,,,,,,,,campeao,RSSSF (lista de campeões),
+2003,,Ministry of Information and Culture,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF (laos03: ""Relegated: National Radio and Education Ministry""; o National Radio é o Ministry of Information and Culture de hoje)"
+2003,,Education Ministry (Laos),,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF (laos03: ""Relegated: National Radio and Education Ministry"")"
 2004,1,Yotha,20,18,1,1,94,10,55,,campeao,RSSSF (com o campeão da lista em cima),
 2004,2,Lao-American College,20,12,5,3,48,11,41,,,RSSSF (com o campeão da lista em cima),
 2004,3,Lao Army,20,8,9,3,40,26,33,,,RSSSF (com o campeão da lista em cima),
@@ -44,6 +46,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005,10,Na Video,20,2,2,16,14,67,8,,rebaixado,RSSSF (com o campeão da lista em cima),
 2005,11,No. 8 Road Construction,20,1,2,17,10,71,5,,rebaixado,RSSSF (com o campeão da lista em cima),a RSSSF anota os gols 9-68 (tabela do site do Kanlagna FC)
 2005/06,1,Vientiane FC,,,,,,,,,campeao,RSSSF (lista de campeões),
+2005/06,,Vilakone,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF (laos06: ""Relegated: Vilakone FC"")"
 2006/07,1,Lao-American College,,,,,,,,,campeao,RSSSF (lista de campeões),
 2008,1,Lao Army,,,,,,,,,campeao,RSSSF (lista de campeões),
 2010,1,Bank of Laos,14,9,2,3,,,29,,campeao,"RSSSF (laos2010: ""Final Ranking"", só a ordem e os números do campeão)",
@@ -73,8 +76,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012,7,Lao-American College,18,6,0,12,37,38,18,,,RSSSF (com o campeão da lista em cima),
 2012,8,Pheuanphatthana,18,5,0,13,16,76,15,,,RSSSF (com o campeão da lista em cima),
 2012,9,Lanexang United,18,2,1,15,16,152,7,,,RSSSF (com o campeão da lista em cima),
-2012,10,Eastern Star (Laos),18,1,1,16,14,97,4,,,RSSSF (com o campeão da lista em cima),"a RSSSF (laos2012) o dá como ""Relegated"", mas ele foi readmitido: ""top level extended to 12 clubs 2013; ... as Eastern Star FC were readmitted"" (jogou a liga de 2013)"
-2013,1,SHB Vientiane,14,12,2,0,54,12,38,,campeao,RSSSF (com o campeão da lista em cima),
+2012,10,Eastern Star (Laos),18,1,1,16,14,97,4,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (""10.Eastern Star FC ... Relegated"", RSSSF laos2012); ficou na liga de 2013, readmitido porque cinco clubes não entraram: ""top level extended to 12 clubs 2013; however, eventually Vientiane FC, Lao Army FC, Lao Airlines, LAC FC and Savannakhet did not enter; as Eastern Star FC were readmitted, this left the league with 8 clubs""; D-319"
+2013,1,SHB Vientiane,14,12,2,0,54,12,38,,campeao,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Pakse (Champasak), como SHB Champasak (RSSSF laos2015: ""SHB Champasak were relocated to Vientiane"")"
 2013,2,Hoang Anh Attapeu,14,8,3,3,47,13,27,,,RSSSF (com o campeão da lista em cima),
 2013,3,Yotha,14,8,2,4,61,23,26,,,RSSSF (com o campeão da lista em cima),
 2013,4,Ezra,14,7,4,3,24,12,25,,,RSSSF (com o campeão da lista em cima),
@@ -84,7 +87,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013,8,Pheuanphatthana,14,0,0,14,8,115,0,,rebaixado,RSSSF (com o campeão da lista em cima),
 2014,1,Hoang Anh Attapeu,18,13,3,2,63,29,42,,campeao,RSSSF (com o campeão da lista em cima),
 2014,2,FC Chanthabouly,18,12,2,4,56,19,38,,,RSSSF (com o campeão da lista em cima),
-2014,3,SHB Vientiane,18,11,3,4,43,19,36,,,RSSSF (com o campeão da lista em cima),
+2014,3,SHB Vientiane,18,11,3,4,43,19,36,,,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Pakse (Champasak), como SHB Champasak (RSSSF laos2015: ""SHB Champasak were relocated to Vientiane"")"
 2014,4,Lao Police,18,10,3,5,45,24,33,,,RSSSF (com o campeão da lista em cima),
 2014,5,Lanexang United,18,10,3,5,28,23,33,,,RSSSF (com o campeão da lista em cima),
 2014,6,Ezra,18,8,3,7,30,31,27,,,RSSSF (com o campeão da lista em cima),

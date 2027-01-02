@@ -21,6 +21,11 @@
   "[Oct 23?]", fica, com "data incerta (a página: 23/10?)"; 2005/06, 2011 e 2014, este com o dia do ogol); D-259 (o jogo
   completado depois do minuto em que parou fica com a data do início e "suspenso em ... e completado em ..."; 2019). A
   ordem dos ids não muda (data_ordem). Sem caso de ordem da classificação (D-263): as edições são de fase única.
+- Recado da revisão de 02/01/2027: os resultados sem placar "bt"/"lt" entram como jogo sem gols (vit_m/vit_v), no fim da
+  temporada (LAO1-004: 2001 semifinais e disputa do 3º, 2002 e 2006/07); 2012 Eastern Star rebaixado, com a nota (D-319,
+  LAO1-001); os rebaixados de 2003 e 2005/06 sem posição (REBAIXADO_FORA, LAO1-002); o placar de 2022 Master 7 x Ezra e
+  as datas da 10ª rodada de 2025/26 pelo transfermarkt e o Soccerway, e as notas de mando (LAO1-003); a nota do BIS
+  Master (LAO1-005); a cidade de época do SHB (D-29 a).
 
 Uso: python coleta/lao-1/importar.py [temporada ...]   (ex.: 2004 2025/26)
 """
@@ -39,8 +44,8 @@ import fontes as F  # noqa: E402
 import ler_rsssf  # noqa: E402
 from campeoes import lista, wiki_lista  # noqa: E402
 from clubes_lao import CLUBES, clube  # noqa: E402
-from explicacoes import (ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, REBAIXADO, SEM_ARTILHEIRO, SEM_HORA,  # noqa: E402
-                         TABELA_RSSSF)
+from explicacoes import (ARTILHEIRO, CIDADE_EPOCA, CONSERTA_TEXTO, JOGO_CORRIGE, MANDO_NOTA, REBAIXADO,  # noqa: E402
+                         REBAIXADO_FORA, SEM_ARTILHEIRO, SEM_HORA, TABELA_RSSSF)
 from ler_rsssf import ARQUIVO, anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -121,7 +126,12 @@ TEXTO_TEMPORADA = {
     "2021": "abandonada pela covid-19 depois de 3 rodadas, sem campeão; a classificação é a tabela do abandono (\"Table at "
             "abandonment\", 6 jogos; 4 jogos da 3ª rodada não foram jogados)",
     "2022": "7 clubes, três turnos (21 rodadas)",
+    "2025/26": "o Master 7 joga como BIS Master (\"Master 7 FC were renamed BIS Master FC\", RSSSF); o transfermarkt dá um "
+               "id novo ao BIS Master e a Wikipédia en (\"BIS Football Club\") dá \"founded 2025\", mas também "
+               "\"formerly known as Master\": fica o mesmo clube (LAO1-005)",
 }
+SEM_PLACAR_JOGO = {"bt": "vit_m", "lt": "vit_v", "drw": "emp"}
+FASE_SECAO = {"Semifinals": "Semifinais", "Third Place Match": "Disputa do 3º lugar"}
 
 
 def tabela(jogos: list[dict], pv: int) -> dict[str, dict]:
@@ -318,12 +328,26 @@ def edicao(of: dict) -> dict:
         c = JOGO_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
         if c:
             muda = {k: v for k, v in c.items() if k in ("gm", "gv", "data", "mandante", "visitante")}
+            if "data" in muda:   # a ordem dos ids fica pela data da página
+                j["data_ordem"] = j["data"]
             j.update(muda)
             j["obs"].append(("corrigido: " if muda else "") + c["motivo"])
             r["obs"].append(f"{j['mandante']} x {j['visitante']}: " + ("corrigido: " if muda else "") + c["motivo"])
     if liga:
         r["fonte_jogos"] = "RSSSF"
     for x in F.rsssf_sem_placar(tp):
+        if x["tipo"] in SEM_PLACAR_JOGO and x["mandante"] in CLUBES and x["visitante"] in CLUBES:
+            # código comum (a), 02/01/2027 (LAO1-004): "A bt B" = vitória sem placar; entra no fim da temporada
+            venc = x["mandante"] if x["tipo"] == "bt" else x["visitante"]
+            j = F._novo(x["mandante"], x["visitante"], None, None, x["data"], "RSSSF", ARQUIVO[tp][:-5],
+                        rodada=x["rodada"], secao=x["secao"], esp=SEM_PLACAR_JOGO[x["tipo"]], novo=True,
+                        fase=FASE_SECAO.get(x["secao"], "Liga") if tp in PODIO else "Liga")
+            j["obs"].append(f"vitória do {venc} sem placar conhecido (RSSSF: \"{x['linha'].strip()}\")" if x["tipo"] != "drw"
+                            else f"empate sem placar conhecido (RSSSF: \"{x['linha'].strip()}\")")
+            if x.get("data_texto"):
+                j["obs"].append(f"data incerta na RSSSF: \"{x['data_texto']}\"")
+            liga.append(j)
+            continue
         r["obs"].append(f"sem placar na RSSSF, fora dos jogos: {x['mandante']} \"{x['tipo']}\" {x['visitante']}"
                         + (f" ({x['data']})" if x["data"] else f" ({x['data_texto']})" if x.get("data_texto") else "")
                         + (f" [{x['obs'].strip('[] ')}]" if x["obs"] else ""))
@@ -334,13 +358,15 @@ def edicao(of: dict) -> dict:
     fid = ARQUIVO[tp][:-5]
     if tp in PODIO:
         for j in liga:
-            j["fase"] = "Final"
+            if not j.get("novo"):
+                j["fase"] = "Final"
         r["clf"] = [linha_clf(k, c, None, "campeao" if k == 1 else "", f"RSSSF ({fid}: a final e o pódio)", nota)
                     for k, (c, nota) in enumerate(PODIO[tp], 1)]
         assert r["clf"][0]["clube"] == of["campeao"]
-        r["fases"] = [("Final", "mata_mata", "jogo_unico", "")]
-        r["ordem_fase"] = {"Final": 0}
-        r["formato"] = "só o pódio e a final (a RSSSF não tem os números dos grupos)"
+        r["fases"] = [(f, "mata_mata", "jogo_unico", "") for f in ("Semifinais", "Disputa do 3º lugar", "Final")
+                      if any(j["fase"] == f for j in liga)]
+        r["ordem_fase"] = {"Final": 0, "Semifinais": 1, "Disputa do 3º lugar": 2}   # a final fica com o id de antes
+        r["formato"] = "só o pódio, as semifinais, a disputa do 3º e a final (a RSSSF não tem os números dos grupos)"
         return r
     r["fases"] = [("Liga", "liga", "pontos_corridos", "")]
     if tp in COM_JOGOS:
@@ -350,6 +376,8 @@ def edicao(of: dict) -> dict:
         r["clf"].append(linha_clf(1, of["campeao"], None, "campeao", "RSSSF (lista de campeões)", ""))
         if of["vice"]:
             r["clf"].append(linha_clf(2, of["vice"], None, "", f"RSSSF ({fid}: \"Runners-Up\")", "vice"))
+        for c, nota in REBAIXADO_FORA.get(tp, []):   # código comum (e): sem posição e sem números, com a marca
+            r["clf"].append(linha_clf(None, c, None, "rebaixado", "RSSSF (rebaixado fora da classificação parcial)", nota))
         conferir_wiki(r, [])
         r["formato"] = "pontos corridos (sem a tabela final: só o campeão" + (" e o vice" if of["vice"] else "") + \
                        " e parte dos jogos)"
@@ -459,6 +487,10 @@ def classificacao(tp: str, of: dict, tab: list, r: dict) -> tuple[list, list]:
         if (tp, x["clube"]) in REBAIXADO:   # conferido com a página e a temporada seguinte (explicacoes.REBAIXADO)
             caiu, nota_r = REBAIXADO[(tp, x["clube"])]
             obs = f"{obs}; {nota_r}" if obs else nota_r
+        a = anos(tp)[0]
+        for de, ate, cid, prova in CIDADE_EPOCA.get(x["clube"], []):   # D-29 a: a cidade de época
+            if de <= a <= ate:
+                obs = (f"{obs}; " if obs else "") + f"cidade do clube nesta temporada: {cid} ({prova})"
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append(linha_clf(i, x["clube"], x, sit, "RSSSF" + (" (com o campeão da lista em cima)" if camp else
                                                               " (a tabela do abandono)"), obs, ajuste))
@@ -525,7 +557,7 @@ def main() -> None:
         ini, fim = anos(tp)
         usados |= {c for c in (of["campeao"], of["vice"], of["co_campeao"]) if c}
         vice = "" if of["co_campeao"] or of["sem_campeao"] else of["vice"] or (
-            r["clf"][1]["clube"] if len(r["clf"]) > 1 else "")
+            r["clf"][1]["clube"] if len(r["clf"]) > 1 and r["clf"][1]["posicao"] == 2 else "")
         obs = list(r["obs"])
         tem_numeros = any(x.get("vitorias") is not None for x in r["clf"]) or bool(r["jogos"])
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp),
@@ -541,14 +573,18 @@ def main() -> None:
         gols_ed = autores_ed = 0
         # a ordem dos ids pela data lida da página (o dia da D-246 e o dia em que o jogo suspenso foi completado, D-259,
         # ficam só por dentro, em data_ordem)
-        jogos = sorted(r["jogos"], key=lambda j: (r["ordem_fase"][j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "9999",
-                                                  j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (bool(j.get("novo")), r["ordem_fase"][j["fase"]], j["grupo"],
+                                                  j.get("data_ordem") or j["data"] or "9999", j.get("rodada") or 0))
+        # os novos (resultado sem placar, 02/01/2027) no fim: os ids dos outros não mudam
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs_j = list(j["obs"])
             if j["prorrogacao"]:
                 obs_j.append("com prorrogação")
-            esp = ""
+            esp = j.get("esp") or ""
+            nota_m = MANDO_NOTA.get((tp, j["data"], j["mandante"], j["visitante"]))
+            if nota_m:   # LAO1-003: o mando (ou a data) do transfermarkt e do Soccerway
+                obs_j.append(nota_m)
             if j.get("awd"):
                 esp = "awd"
                 obs_j.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo"

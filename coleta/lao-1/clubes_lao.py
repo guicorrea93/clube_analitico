@@ -66,7 +66,11 @@ Os casos:
 - Viengchanh = Mazda Laos GB (2025/26): "Viengchanh FC were renamed Mazda Laos GB FC" (RSSSF 2025/26); nome sem o
   patrocinador (Mazda). O artigo da Wikipédia diz que é "a separate entity from the historical Vientiane F.C.".
 - Master 7 = BIS Master (2025/26): "Master 7 FC were renamed BIS Master FC" (RSSSF 2025/26); fica o nome das 6 temporadas
-  de 2018 a 2024/25 (o "BIS" entrou com o novo dono).
+  de 2018 a 2024/25 (o "BIS" entrou com o novo dono). O transfermarkt dá um id novo em 2025/26 ("BIS Master FC" 133178;
+  o Master 7 é o 66242) e a Wikipédia en ("BIS Football Club") diz "formerly known as Master", mas "founded = 2025" no
+  quadro: fica a junção (a RSSSF e o "formerly known as Master" contam uma história só; o Soccerway chama o Master 7 de
+  "BIS" também em 2019 e 2022), com a nota na edição de 2025/26 (LAO1-005, 02/01/2027); se aparecer prova de compra da
+  vaga, D-29 a (outro clube).
 - Luang Prabang FC (Luangprabang FC, 2022 em diante) ≠ Luang Prabang United (2018): o artigo da Wikipédia diz que o
   Luang Prabang FC foi fundado em 2022 pela província; o ogol usa o nome e o código do Luang Prabang United (231238) nas
   duas fases. Confirmado em 24/12/2026: o site do clube (luangprabangfc.com) diz "Founded in 2022", e a lista de
