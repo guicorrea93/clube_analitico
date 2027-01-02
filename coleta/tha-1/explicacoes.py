@@ -14,6 +14,7 @@
   com a da RSSSF): chave temporada -> {clube: {"gp", "gc", "motivo"}}.
 - REBAIXADOS: rebaixados que a tabela da RSSSF não marca: chave temporada -> {clube: motivo}.
 - SAIDAS: clubes que saíram da liga sem rebaixamento: chave (temporada, clube) -> nota na classificação.
+- SALVOS: salvos pela ampliação da liga, sem a marca de rebaixado (D-319): chave (temporada, clube) -> nota.
 - PUNICOES: motivo dos pontos tirados ou dados na tabela: chave (temporada, clube) -> motivo.
 - ARTILHEIROS: temporadas em que o artilheiro da lista de campeões da Wikipédia en (campeoes.py) confere com uma 2ª
   fonte (regra D-75): chave temporada -> a 2ª fonte.
@@ -277,6 +278,30 @@ REBAIXADOS = {
     "2001/02": {c: "rebaixado: a liga passou de 12 para 10 clubes (Wikipédia en: \"relegated = Navy, Police, Rattana "
                    "Bundit\"; th igual)" for c in ("Navy", "Police United", "RBAC")},
     "2010": {"Bangkok United": "rebaixado: perdeu a repescagem (Wikipédia en: \"relegated = Bangkok United\")"},
+    # D-319 (02/01/2027): caiu em campo e ficou na 1ª divisão pela saída de outro: COM a marca de rebaixado e a nota
+    "2015": {"Police Tero": "16º, caiu em campo (D-269) e ficou na 1ª divisão em 2016 pela saída do Saraburi, 14º (RSSSF "
+                            "thai2015: \"due to the withdrawal of Saraburi from the 2016 season, BEC Tero Sasana remained at "
+                            "the top level\"; Wikipédia en, 2016 Thai League: \"sparing BEC Tero Sasana from relegation\"); "
+                            "jogava como BEC Tero Sasana; D-319"},
+    "2019": {"Suphanburi": "14º, caiu em campo (D-269) e ficou na 1ª divisão em 2020 pela saída do PTT Rayong, 11º e "
+                           "desfeito (RSSSF thai2019: \"PTT Rayong withdraw after the season; because of this, Suphanburi "
+                           "remained at the top level\"; Wikipédia en, 2020–21 Thai League 1: \"sparing Suphanburi from "
+                           "relegation\"); D-319"},
+}
+
+# D-319 (02/01/2027): o salvo pela ampliação da liga, abaixo da linha de corte, fica sem a marca de rebaixado, com a nota:
+# chave (temporada, clube) -> nota na classificação
+SALVOS = {
+    ("2010", "Sisaket"): "14º, abaixo da linha de corte da tabela da RSSSF (thai2010), sem a marca de rebaixado: salvo pela "
+                         "ampliação da liga a 18 clubes (\"after the end of the season (sic!) it was decided to extend the "
+                         "top level to 18 clubs, thereby saving the bottom-3 from immediate relegation\"), venceu o grupo A "
+                         "da repescagem; D-319",
+    ("2010", "Army United"): "16º e último, abaixo da linha de corte da tabela da RSSSF (thai2010), sem a marca de "
+                             "rebaixado: salvo pela ampliação da liga a 18 clubes (\"thereby saving the bottom-3 from "
+                             "immediate relegation\"), venceu o grupo B da repescagem; D-319",
+    ("2013", "Samut Songkhram"): "16º, abaixo da linha de corte da tabela da RSSSF (thai2013), sem a marca de rebaixado: "
+                                 "salvo pela ampliação da liga (\"Samut Songkhram escaped relegation due to extension top "
+                                 "level to 20 clubs\"); D-319",
 }
 
 # THA1-016: saídas sem rebaixamento

@@ -45,7 +45,7 @@ from baixar_wikipedia import temporadas as titulos_wiki  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_tha import CLUBES, cidade_da_epoca, clube  # noqa: E402
 from explicacoes import (ARTILHEIROS, ARTILHEIROS_SEM_EN, AWD, JOGO_CORRIGE, JOGO_NOVO, PUBLICO_CORRIGE,  # noqa: E402
-                         PUNICOES, REBAIXADOS, SAIDAS, TABELA_CORRIGE, TABELA_RSSSF, TABELA_WIKI)
+                         PUNICOES, REBAIXADOS, SAIDAS, SALVOS, TABELA_CORRIGE, TABELA_RSSSF, TABELA_WIKI)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -547,6 +547,8 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             notas.append(corrige[x["clube"]]["motivo"])
         if (tp, x["clube"]) in SAIDAS:   # THA1-016
             notas.append(SAIDAS[(tp, x["clube"])])
+        if (tp, x["clube"]) in SALVOS:   # D-319: salvo pela ampliação da liga, sem a marca
+            notas.append(SALVOS[(tp, x["clube"])])
         notas.append(cidade_da_epoca(x["clube"], tp))
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],

@@ -180,9 +180,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010,11,Police United,30,9,6,15,40,45,33,,,RSSSF (com o campeão e o vice da lista em cima),
 2010,12,TOT,30,9,6,15,23,42,33,,,RSSSF (com o campeão e o vice da lista em cima),
 2010,13,Thailand Tobacco Monopoly,30,7,11,12,32,46,32,,,RSSSF (com o campeão e o vice da lista em cima),jogava em Phichit
-2010,14,Sisaket,30,6,8,16,36,54,26,,,RSSSF (com o campeão e o vice da lista em cima),jogava em Sisaket
+2010,14,Sisaket,30,6,8,16,36,54,26,,,RSSSF (com o campeão e o vice da lista em cima),"14º, abaixo da linha de corte da tabela da RSSSF (thai2010), sem a marca de rebaixado: salvo pela ampliação da liga a 18 clubes (""after the end of the season (sic!) it was decided to extend the top level to 18 clubs, thereby saving the bottom-3 from immediate relegation""), venceu o grupo A da repescagem; D-319; jogava em Sisaket"
 2010,15,Bangkok United,30,5,9,16,25,52,24,,rebaixado,RSSSF (com o campeão e o vice da lista em cima),"rebaixado: perdeu a repescagem (Wikipédia en: ""relegated = Bangkok United"")"
-2010,16,Army United,30,5,7,18,27,54,22,,,RSSSF (com o campeão e o vice da lista em cima),
+2010,16,Army United,30,5,7,18,27,54,22,,,RSSSF (com o campeão e o vice da lista em cima),"16º e último, abaixo da linha de corte da tabela da RSSSF (thai2010), sem a marca de rebaixado: salvo pela ampliação da liga a 18 clubes (""thereby saving the bottom-3 from immediate relegation""), venceu o grupo B da repescagem; D-319"
 2011,1,Buriram United,34,26,7,1,64,15,85,,campeao,RSSSF (com o campeão e o vice da lista em cima),jogava em Buriram
 2011,2,Chonburi,34,20,9,5,60,30,69,,,RSSSF (com o campeão e o vice da lista em cima),
 2011,3,Muangthong United,34,17,9,8,54,32,60,,,RSSSF (com o campeão e o vice da lista em cima),
@@ -234,7 +234,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013,13,Bangkok United,32,8,7,17,38,61,31,,,RSSSF (com o campeão e o vice da lista em cima),
 2013,14,TOT,32,8,7,17,27,54,31,,,RSSSF (com o campeão e o vice da lista em cima),
 2013,15,Ratchaburi Mitr Phol,32,6,12,14,31,39,30,,,RSSSF (com o campeão e o vice da lista em cima),
-2013,16,Samut Songkhram,32,6,12,14,22,41,30,,,RSSSF (com o campeão e o vice da lista em cima),
+2013,16,Samut Songkhram,32,6,12,14,22,41,30,,,RSSSF (com o campeão e o vice da lista em cima),"16º, abaixo da linha de corte da tabela da RSSSF (thai2013), sem a marca de rebaixado: salvo pela ampliação da liga (""Samut Songkhram escaped relegation due to extension top level to 20 clubs""); D-319"
 2013,17,Samut Prakan City,32,9,2,21,39,66,29,,rebaixado,RSSSF (com o campeão e o vice da lista em cima),"jogava em Pattaya, como Pattaya United"
 2014,1,Buriram United,38,23,10,5,69,26,79,,campeao,RSSSF (com o campeão e o vice da lista em cima),jogava em Buriram
 2014,2,Chonburi,38,21,13,4,62,33,76,,,RSSSF (com o campeão e o vice da lista em cima),
@@ -271,7 +271,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015,13,Sisaket,34,9,9,16,30,47,36,,,RSSSF (com o campeão e o vice da lista em cima),jogava em Sisaket
 2015,14,Saraburi,34,8,11,15,41,56,35,,,RSSSF (com o campeão e o vice da lista em cima),"saiu da liga depois da temporada, e o BEC Tero Sasana escapou do rebaixamento (Wikipédia en, 2016 Thai League: ""14th-placed Saraburi withdrew from the league after the season"")"
 2015,15,Navy,34,10,5,19,42,65,35,,,RSSSF (com o campeão e o vice da lista em cima),
-2015,16,Police Tero,34,7,14,13,42,51,35,,,RSSSF (com o campeão e o vice da lista em cima),
+2015,16,Police Tero,34,7,14,13,42,51,35,,rebaixado,RSSSF (com o campeão e o vice da lista em cima),"16º, caiu em campo (D-269) e ficou na 1ª divisão em 2016 pela saída do Saraburi, 14º (RSSSF thai2015: ""due to the withdrawal of Saraburi from the 2016 season, BEC Tero Sasana remained at the top level""; Wikipédia en, 2016 Thai League: ""sparing BEC Tero Sasana from relegation""); jogava como BEC Tero Sasana; D-319"
 2015,17,Port,34,10,3,21,31,49,33,,rebaixado,RSSSF (com o campeão e o vice da lista em cima),
 2015,18,TOT,34,3,7,24,25,71,16,,rebaixado,RSSSF (com o campeão e o vice da lista em cima),
 2016,1,Muangthong United,31,26,2,3,73,24,80,,campeao,RSSSF (com o campeão e o vice da lista em cima),
@@ -341,7 +341,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019,11,PTT Rayong,30,9,8,13,33,46,35,,,RSSSF (com o campeão e o vice da lista em cima),"clube desfeito depois da temporada (Wikipédia en, ""PTT Rayong F.C."": ""dissolved = 2019"", ""PTT Public Company Limited decided to dissolve"")"
 2019,12,Sukhothai,30,6,16,8,37,37,34,,,RSSSF (com o campeão e o vice da lista em cima),
 2019,13,Nakhon Ratchasima,30,9,7,14,45,51,34,,,RSSSF (com o campeão e o vice da lista em cima),
-2019,14,Suphanburi,30,7,11,12,29,44,32,,,RSSSF (com o campeão e o vice da lista em cima),
+2019,14,Suphanburi,30,7,11,12,29,44,32,,rebaixado,RSSSF (com o campeão e o vice da lista em cima),"14º, caiu em campo (D-269) e ficou na 1ª divisão em 2020 pela saída do PTT Rayong, 11º e desfeito (RSSSF thai2019: ""PTT Rayong withdraw after the season; because of this, Suphanburi remained at the top level""; Wikipédia en, 2020–21 Thai League 1: ""sparing Suphanburi from relegation""); D-319"
 2019,15,Chainat Hornbill,30,8,6,16,31,50,30,,rebaixado,RSSSF (com o campeão e o vice da lista em cima),
 2019,16,Chiangmai FC,30,7,7,16,39,62,28,,rebaixado,RSSSF (com o campeão e o vice da lista em cima),
 2020/21,1,BG Pathum United,30,24,5,1,54,13,77,,campeao,RSSSF (com o campeão e o vice da lista em cima),
