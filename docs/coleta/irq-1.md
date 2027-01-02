@@ -237,7 +237,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - Formato: fase regional (4 grupos), fase final (2 grupos), semifinais, disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - quatro grupos regionais (a RSSSF só tem os resultados do grupo de Bagdá; dos outros, os classificados e os participantes) e uma fase nacional em Bagdá (dois grupos de turno único, semifinais, 3º lugar e final); no grupo de Bagdá, empate ia para a prorrogação e os pênaltis, e a vitória por 2 gols ou mais valia 3 pontos, a por 1 gol ou na prorrogação 2 e a nos pênaltis 1 (a tabela da RSSSF separa as vitórias e os empates: aqui eles vêm somados e os pênaltis ficam no jogo).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Artilheiro: Karim Saddam (Al-Zawraa), 22.
 
 ### 1989/90
@@ -406,7 +406,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - primeira fase, grupo 2: a RSSSF dá a mesma data (03/03/2005) às rodadas 12 e 16, e o Al-Jaish e o Babil ficam com dois jogos no dia; sem outra fonte, fica assim.
 - primeira fase, grupo 3: o Al-Ramadi aparece como mandante nos dois jogos contra Al-Karkh, Al-Naft e Al-Kahrabaa (jogos em campo neutro, em Bagdá: "[at Zawraa]", "[at Sinaa]"); o mando do 2º jogo, como nos outros pares com o mesmo clube em casa duas vezes, pela matriz de resultados da Wikipédia; Al-Kut x Al-Minaa (grupo 4, o Al-Kut em casa nos dois) fica como na RSSSF (a matriz não tem o par).
 - 8 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - 14 jogo(s) sem data: o cabeçalho da rodada na RSSSF dá vários dias (D-228; "data entre ..." na observação).
 - Diferenças: tabela, Primeira fase Grupo 2 (Centro 1), Karbalaa: RSSSF {'jogos': 16, 'vitorias': 8, 'empates': 4, 'derrotas': 4, 'gols_pro': 24, 'gols_contra': 19}, jogos {'jogos': 16, 'vitorias': 8, 'empates': 4, 'derrotas': 4, 'gols_pro': 24, 'gols_contra': 18}; tabela, Primeira fase Grupo 2 (Centro 1), Al-Sinaa: RSSSF {'jogos': 16, 'vitorias': 7, 'empates': 3, 'derrotas': 6, 'gols_pro': 23, 'gols_contra': 19}, jogos {'jogos': 16, 'vitorias': 7, 'empates': 3, 'derrotas': 6, 'gols_pro': 23, 'gols_contra': 20}.
 - Artilheiro: Mustafa Karim (Al-Kahrabaa), 16.
@@ -416,7 +416,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - Formato: primeira fase (4 grupos), segunda fase (4 grupos), semifinais, final.
 - Jogos: RSSSF.
 - a disputa do 3º lugar (Erbil x Al-Quwa Al-Jawiya) foi cancelada (o Al-Quwa Al-Jawiya foi desclassificado).
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Artilheiro: Sahib Abbas (Karbalaa), 17.
 
 ### 2006/07
@@ -424,20 +424,20 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - Formato: primeira fase (4 grupos), fase de elite (2 grupos), semifinais, disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - 2 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 2007/08
 
 - Formato: primeira fase (3 grupos), fase de elite (3 grupos), repescagem das semifinais, desempate da repescagem, semifinais, disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - o melhor 2º da fase de elite saiu de uma repescagem de três (Al-Quwa Al-Jawiya, Al-Najaf e Karbala), com um jogo de desempate (Al-Quwa Al-Jawiya 1-1 Al-Najaf, 8-7 nos pênaltis), jogado no mesmo dia, logo depois do jogo da 3ª rodada entre os dois (RSSSF: "extra time match round 3").
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 2008/09
 
 - Formato: primeira fase (2 grupos), disputa do 3º lugar, final.
 - Jogos: RSSSF.
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 2009/10
 
@@ -445,7 +445,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - Jogos: RSSSF.
 - a rodada de acesso de dezembro de 2009 (seis clubes por duas vagas) fica fora, como a repescagem; na primeira fase, clubes que saíram nas rodadas 12 e 13 voltaram depois (RSSSF).
 - 8 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Artilheiro: Amjad Radhi (Al-Quwa Al-Jawiya), 31.
 
 ### 2010/11
@@ -456,7 +456,7 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - grupo sul: Al-Diwaniya 3-0 Al-Hasanain (29/04/2011), como a tabela da RSSSF e a matriz da Wikipédia; a lista da RSSSF dá 3-2, com cinco autores (na observação do jogo).
 - 3 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par).
 - Samarra 1-2 Zakho: o returno que falta na RSSSF, da matriz de resultados da Wikipédia (sem a data); com ele os 182 jogos do grupo fecham a tabela da RSSSF.
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Artilheiro: Loay Salah (Erbil), 17.
 
 ### 2011/12
@@ -486,14 +486,14 @@ acessível os tem; o transfermarkt só mostra o vermelho).
 - Formato: primeira fase (2 grupos), segunda fase (2 grupos), disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - 1 jogo(s) com o mando pela matriz de resultados da Wikipédia (a RSSSF põe o mesmo clube em casa nos dois jogos do par).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 2015/16
 
 - Formato: primeira fase (2 grupos), fase final.
 - Jogos: RSSSF.
 - o Duhok desistiu no meio da primeira fase (os dois últimos jogos dele anulados; RSSSF: sem posição).
-- classificação: cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 2016/17
 
