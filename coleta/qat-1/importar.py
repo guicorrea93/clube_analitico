@@ -144,11 +144,12 @@ def edicao(of: dict) -> dict:
         c = JOGO_CORRIGE.get((fim, j["data"], j["mandante"], j["visitante"]))
         if c:
             muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data", "hora", "data_ordem")}
-            r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): " + ("corrigido: " if muda else "divergência: ")
-                            + c["motivo"])
             # só a hora (ou a data_ordem) não trava o placar e a data das conferências de baixo
             j.update(muda, corrigido=bool(set(muda) - {"hora", "data_ordem"}))
-            j["obs"].append(("corrigido: " if muda else "divergência: ") + c["motivo"])
+            # nota da edição com o jogo como ficou (mandante e data depois da correção) e sem o "corrigido:" (RC5-615)
+            r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data'][8:]}/{j['data'][5:7]}/{j['data'][:4]}): "
+                            + ("" if muda else "divergência: ") + c["motivo"])
+            j["obs"].append(("" if muda else "divergência: ") + c["motivo"])
         d = AWD.get((fim, j["mandante"], j["visitante"]))
         if d and not j["awd"]:
             j.update(gm=d["gm"], gv=d["gv"], awd=True, campo=d.get("campo"), corrigido=True)

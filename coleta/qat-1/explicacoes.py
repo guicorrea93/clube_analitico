@@ -352,4 +352,7 @@ OBS_CLASSIFICACAO = {
     (1996, "Al-Ahli de Doha"): _T96,
     (1996, "Al-Khor"): "a tabela da RSSSF (qat96) dá ao Al-Taawon 12 pontos com 3-2-11 (11 pelas vitórias e empates): "
                        "erro da tabela ou bônus, sem outra fonte",
+    # saída sem rebaixamento (revisão de 02/01/2027, conferência do rebaixamento)
+    (2017, "El Jaish"): "não foi rebaixado: fundiu-se com o Lekhwiya (Al-Duhail) depois da temporada (RSSSF qat2017: "
+                        "\"after the season, Lekhwiya and Al-Jaish merged into Al-Duhail\")",
 }
