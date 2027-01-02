@@ -279,7 +279,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Jogos: RSSSF.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
 - Wikipédia: 90 placares iguais, 0 diferentes.
-- Artilheiro: Sahil Ghazawy (Al-Hussein de Irbid), 14 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Sahil Ghazawy (Al-Hussein de Irbid), 14 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 1981
 
@@ -287,14 +287,14 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Jogos: RSSSF.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
 - Wikipédia: 90 placares iguais, 0 diferentes.
-- Artilheiro: Khalid Alzaabi (Al-Ramtha), 14 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Khalid Alzaabi (Al-Ramtha), 14 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 1982
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
-- Artilheiro: Munir Misbah (Al-Hussein de Irbid), 9 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Munir Misbah (Al-Hussein de Irbid), 9 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 1983
 
@@ -302,7 +302,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Jogos: RSSSF.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
 - Al-Hussein de Irbid: +2 ponto(s) na tabela (RSSSF; punição ou bônus).
-- Artilheiro: Ibrahim Sadiya (Amman), 13 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Ibrahim Sadiya (Amman), 13 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 1984
 
@@ -311,14 +311,14 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - os jogos da tabela de confrontos dão ao Al-Nasr 4-9-9, 27-34 e ao Ain Karem 6-7-9, 19-28, e a tabela da RSSSF, 5-8-9, 27-33 e 6-6-10, 18-28 (um dos jogos entre os dois, empatado na tabela de confrontos, vale vitória do Al-Nasr na tabela); sem outra fonte, ficam os jogos.
 - 132 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
 - Diferenças: tabela, Al-Nasr de Amman: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 8, 'derrotas': 9, 'gols_pro': 27, 'gols_contra': 33}, jogos {'jogos': 22, 'vitorias': 4, 'empates': 9, 'derrotas': 9, 'gols_pro': 27, 'gols_contra': 34}; tabela, Ain Karem: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 6, 'derrotas': 10, 'gols_pro': 18, 'gols_contra': 28}, jogos {'jogos': 22, 'vitorias': 6, 'empates': 7, 'derrotas': 9, 'gols_pro': 19, 'gols_contra': 28}.
-- Artilheiro: Jamal Ibrahim (Al-Nasr de Amman), 12 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Jamal Ibrahim (Al-Nasr de Amman), 12 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 1985
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
 - 132 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
-- Artilheiro: Jamal Ibrahim (Al-Nasr de Amman), 15 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Jamal Ibrahim (Al-Nasr de Amman), 15 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 1986
 
@@ -326,21 +326,21 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Jogos: RSSSF.
 - título decidido num desempate entre o Al-Faisaly e o Al-Wehdat (os dois com 25 pontos), abandonado com 2-0 para o Al-Faisaly no 1º tempo (RSSSF: "abandoned after serious crowd disturbances"); o jogo fica fora (sem placar final); o Al-Wehdat, com saldo melhor, fica em 2º.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
-- Artilheiro: Ratib Al-Dawood (Al-Ramtha), 12 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Ratib Al-Dawood (Al-Ramtha), 12 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 1987
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
-- Artilheiro: Faiz Bidaiwi (Al-Ramtha), 9 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Faiz Bidaiwi (Al-Ramtha), 9 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 1988
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
-- Artilheiro: Faiz Bidaiwi (Al-Ramtha), 10 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Faiz Bidaiwi (Al-Ramtha), 10 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 1989
 
@@ -353,7 +353,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - 81 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
-- Artilheiro: Arif Hussain (Al-Hussein de Irbid), 11 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Arif Hussain (Al-Hussein de Irbid), 11 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 1991/92
 
@@ -370,7 +370,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Formato: pontos corridos (só os dois primeiros, com os jogos e os pontos).
 - Jogos: nenhuma.
 - a RSSSF só tem os dois primeiros, com os jogos e os pontos (a tabela da Wikipédia, sem fonte, dá outra ordem: não entra).
-- Artilheiro: Jeries Tadros (Al-Faisaly de Amman), 19 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Jeries Tadros (Al-Faisaly de Amman), 19 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 1994/95
 
@@ -413,13 +413,13 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - 28 jogos sem data: a rodada da RSSSF dá só o intervalo de dias ("Round 1 [Apr 20-22]"; regra D-228, 25/12/2026: "data entre ..." na observação do jogo).
 - 3 gol(s) com a grafia do jogador unificada no clube (D-313: Ayman Abou Habla -> Ayman Abou-Habla; Jamal Abou Abed -> Jamal Abou-Abed; Jamal Al-wahidi -> Jamal Al-Wahidi).
 - Diferenças: tabela RSSSF x Wikipédia, Al-Ahli de Amman: 22 11-4-7 54-48 x 22 11-4-7 47-29.
-- Artilheiro: Bassam Al-Khatib (Al-Ahli de Amman), 22 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Bassam Al-Khatib (Al-Ahli de Amman), 22 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 2000
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Jeries Tadros (Al-Faisaly de Amman), 23 (soma dos gols com autor (299 de 304) e lista de artilheiros da RSSSF (D-75)).
+- Artilheiro: Jeries Tadros (Al-Faisaly de Amman), 23 (soma dos gols com autor (299 de 304) e lista de artilheiros da RSSSF (a mesma página dos jogos); Wikipédia en (top_goalscorer) dá 24 ("Jeris Tadrus"): o mesmo jogador, fica a soma, que cobre 95% (D-324, D-253)).
 
 ### 2001
 
@@ -427,7 +427,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Jogos: RSSSF.
 - a página da RSSSF começa pelo "League Shield" de pré-temporada (fica fora); a liga é a "League Championship 2001".
 - 1 gol(s) com a grafia do jogador unificada no clube (D-313: Abdullah Abou Zama'a -> Abdullah Abou-Zama'a).
-- Artilheiro: Fadi Lafi (Al-Wehdat), 16 (soma dos gols com autor (261 de 263) e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Fadi Lafi (Al-Wehdat), 16 (soma dos gols com autor (261 de 263) e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 2002/03
 
@@ -449,7 +449,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - 6 gol(s) com a grafia do jogador unificada no clube (D-313: Alaa Al-Moumny -> Ala'a Al-Moumny; Alaa Ibrahim -> Ala'a Ibrahim; Raafat Ali -> Ra'afat Ali).
-- Artilheiro: Ala'a Ibrahim (Al-Wehdat), 14 (soma dos gols com autor (281 de 288) e Wikipédia en (top_goalscorer) (D-75)).
+- Artilheiro: Ala'a Ibrahim (Al-Wehdat), 14 (soma dos gols com autor (281 de 288) e Wikipédia en (top_goalscorer) (D-324)).
 
 ### 2005/06
 

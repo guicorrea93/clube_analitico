@@ -30,6 +30,8 @@
 - Grafias (D-313, RC5-593; reconferência de 02/01/2027): o mesmo jogador escrito com outro apóstrofo, hífen, espaço, ponto,
   acento ou maiúscula no mesmo clube fica com uma grafia só no gols.csv (juntar_grafias), na mesma temporada e nas
   temporadas seguidas do clube; na dúvida (temporadas não seguidas, outra transliteração), ficam separados.
+- D-324 (02/01/2027, RC5-647): a soma dos autores da RSSSF e a lista de artilheiros da mesma página não se conferem
+  (uma fonte só); o mesmo jogador com outro número numa lista de outra página: fica a soma (D-253; 2000).
 
 Uso: python coleta/jor-1/importar.py [temporada ...]   (ex.: 1980 2011/12)
 """
@@ -689,12 +691,30 @@ def artilheiro(tp: str, soma: list[tuple[str, str, int]] | None) -> tuple[list[d
     w = F.wiki_artilheiro(tp)
     if w:
         fontes.append(("Wikipédia en (top_goalscorer)", w[0], w[1], w[2]))
+    # D-324 (02/01/2027, RC5-647): a soma dos autores da RSSSF e a lista de artilheiros da mesma página da RSSSF são uma
+    # fonte só (não se conferem); a soma só fica com outra lista (a Wikipédia en)
+    mesma = {"soma dos gols com autor", "lista de artilheiros da RSSSF"}
     for i in range(len(fontes)):
-        bate = [f for f in fontes[i + 1:] if f[3] == fontes[i][3] and F.mesmo_jogador(f[1], fontes[i][1])]
+        bate = [f for f in fontes[i + 1:] if f[3] == fontes[i][3] and F.mesmo_jogador(f[1], fontes[i][1]) and
+                {f[0], fontes[i][0]} != mesma]
         if bate:
             nome, cl = fontes[i][1], fontes[i][2] or next((f[2] for f in bate if f[2]), "")
+            junto = [f for f in fontes if f not in bate and f is not fontes[i] and f[3] == fontes[i][3] and
+                     F.mesmo_jogador(f[1], fontes[i][1])]
             return [{"temporada": tp, "jogador": nome, "clube": cl, "gols": fontes[i][3],
-                     "fonte": " e ".join([fontes[i][0]] + [f[0] for f in bate]) + " (D-75)"}], ""
+                     "fonte": " e ".join([fontes[i][0]] + [f[0] for f in bate]) + " (D-324)" +
+                              "".join(f"; {f[0]} também dá {f[3]} (a mesma página dos jogos)" for f in junto)}], ""
+    # D-324, 3 (D-253): a soma (95% dos gols com autor e a temporada com todos os jogos) e uma lista de outra página dão
+    # o mesmo jogador com outro número: fica a soma, com as outras fontes na fonte
+    if soma and len(soma) == 1:
+        outras = [f for f in fontes[1:] if f[0] not in mesma and F.mesmo_jogador(f[1], soma[0][0])]
+        if outras:
+            iguais = [f for f in fontes[1:] if f[0] in mesma and f[3] == soma[0][2]]
+            return [{"temporada": tp, "jogador": soma[0][0], "clube": soma[0][1], "gols": soma[0][2],
+                     "fonte": "soma dos gols com autor" +
+                              "".join(f" e {f[0]} (a mesma página dos jogos)" for f in iguais) + "; " +
+                              "; ".join(f"{f[0]} dá {f[3]} (\"{f[1]}\")" for f in outras) +
+                              ": o mesmo jogador, fica a soma, que cobre 95% (D-324, D-253)"}], ""
     return [], "; ".join(f"{f[0]}: {f[1]} {f[3]}" for f in fontes)
 
 
