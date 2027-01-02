@@ -1,0 +1,79 @@
+### arg-1
+== 1930 tabelas: [(('Fase única', ''), 36), (('classificação final', 'EVEN'), 36)]
+  fase ('Fase única', '') DIFERE
+    25: página Defensores de Belgrano (28 50:75) | pacote El Porvenir (pos 25 35J 28 52:77)
+    26: página El Porvenir (28 52:77) | pacote Defensores de Belgrano (pos 26 35J 28 50:75)
+  fase ('classificação final', 'EVEN') IGUAL
+== 1959 tabelas: [(('Fase única', ''), 16), (('classificação final', ''), 16)]
+  fase ('Fase única', '') DIFERE
+    8: página Boca Juniors (30 51:44) | pacote Huracán (pos 8 30J 30 46:57)
+    9: página Huracán (30 46:57) | pacote Boca Juniors (pos 9 30J 30 51:44)
+    13: página Argentinos Juniors (25 46:45) | pacote Gimnasia La Plata (pos 13 30J 25 49:62)
+    14: página Gimnasia La Plata (25 49:62) | pacote Argentinos Juniors (pos 14 30J 25 46:45)
+  fase ('classificação final', '') DIFERE
+    4: página River Plate (32 49:45) | pacote Ferro Carril Oeste (pos 4 30J 33 47:41)
+    5: página Boca Juniors (30 51:44) | pacote River Plate (pos 5 30J 32 49:45)
+    6: página Estudiantes (28 52:62) | pacote Atlanta (pos 6 30J 32 34:35)
+    7: página Lanús (27 54:59) | pacote Newell's Old Boys (pos 7 30J 32 35:36)
+    8: página Vélez Sarsfield (26 43:46) | pacote Huracán (pos 8 30J 30 46:57)
+    9: página Argentinos Juniors (25 46:45) | pacote Boca Juniors (pos 9 30J 30 51:44)
+    10: página Rosario Central (23 38:50) | pacote Estudiantes (pos 10 30J 28 52:62)
+    11: página Central Córdoba de Rosario (21 32:66) | pacote Lanús (pos 11 30J 27 54:59)
+    12: página Ferro Carril Oeste (33 47:41) | pacote Vélez Sarsfield (pos 12 30J 26 43:46)
+    13: página Atlanta (32 34:35) | pacote Gimnasia La Plata (pos 13 30J 25 49:62)
+    14: página Newell's Old Boys (32 35:36) | pacote Argentinos Juniors (pos 14 30J 25 46:45)
+    15: página Huracán (30 46:57) | pacote Rosario Central (pos 15 30J 23 38:50)
+    16: página Gimnasia La Plata (25 49:62) | pacote Central Córdoba de Rosario (pos 16 30J 21 32:66)
+### arg-2
+== 1927 tabelas: [(('Fase única', ''), 18)]
+  fase ('Fase única', '') DIFERE
+    7: página Sportivo Dock Sud (37 36:28) | pacote Colegiales (pos 7 34J 37 46:43)
+    8: página Colegiales (37 46:43) | pacote Sportivo Dock Sud (pos 8 34J 35 39:31)
+    14: página Alvear (27 35:46) | pacote Del Plata (pos 14 34J 27 44:54)
+    15: página Del Plata (27 44:54) | pacote Alvear (pos 15 34J 27 35:46)
+== 1941 tabelas: [(('Fase única', ''), 18)]
+  fase ('Fase única', '') DIFERE
+    14: página Argentinos Juniors (29 66:79) | pacote Quilmes (pos 14 34J 29 51:58)
+    15: página Quilmes (29 51:58) | pacote Argentinos Juniors (pos 15 34J 29 67:80)
+== 1955 tabelas: [(('Fase única', ''), 18)]
+  fase ('Fase única', '') DIFERE
+    8: página Quilmes (33 60:62) | pacote Sarmiento (pos 8 34J 33 56:49)
+    9: página Nueva Chicago (33 57:61) | pacote Quilmes (pos 9 34J 33 60:62)
+    10: página Temperley (33 71:77) | pacote Nueva Chicago (pos 10 34J 33 57:61)
+    11: página Sarmiento (33 56:49) | pacote Temperley (pos 11 34J 33 71:77)
+== 1960 tabelas: [(('Fase única', ''), 18)]
+  fase ('Fase única', '') DIFERE
+    4: página Deportivo Morón (40 61:57) | pacote Quilmes (pos 4 34J 40 62:51)
+    5: página Quilmes (40 62:51) | pacote Deportivo Morón (pos 5 34J 40 61:57)
+    14: página Central Córdoba de Rosario (28 49:72) | pacote Sarmiento (pos 14 34J 28 67:80)
+    15: página El Porvenir (28 45:67) | pacote Central Córdoba de Rosario (pos 15 34J 28 49:68)
+    16: página Sarmiento (28 67:80) | pacote El Porvenir (pos 16 34J 28 45:67)
+== 1962 tabelas: [(('Fase única', ''), 18)]
+  fase ('Fase única', '') DIFERE
+    12: página All Boys (32 58:79) | pacote Lanús (pos 12 34J 32 49:56)
+    13: página Lanús (32 49:56) | pacote All Boys (pos 13 34J 32 58:79)
+== 1965 tabelas: [(('Fase única', ''), 23)]
+  fase ('Fase única', '') DIFERE
+    14: página Defensores de Belgrano (43 64:68) | pacote Sarmiento (pos 14 44J 43 58:61)
+    15: página Sarmiento (43 58:61) | pacote Defensores de Belgrano (pos 15 44J 43 64:68)
+    18: página Deportivo Italiano (33 50:70) | pacote Sportivo Dock Sud (pos 18 44J 33 38:60)
+    20: página Sportivo Dock Sud (33 38:60) | pacote Deportivo Italiano (pos 20 44J 32 50:70)
+### uru-1
+== 1965 tabelas: [(('Fase única', ''), 10)]
+  fase ('Fase única', '') DIFERE
+    6: página Rampla Juniors (17 21:22) | pacote Danubio (pos 6 18J 17 26:27)
+    7: página Danubio (17 26:27) | pacote Rampla Juniors (pos 7 18J 17 21:22)
+### chi-1
+== 1964 tabelas: [(('Fase única', ''), 18)]
+  fase ('Fase única', '') DIFERE
+    16: página Palestino (25 44:68) | pacote San Luis de Quillota (pos 16 34J 25 22:43)
+    17: página San Luis de Quillota (25 22:43) | pacote Palestino (pos 17 34J 25 44:68)
+### chi-2
+== 1960 tabelas: [(('Fase única', ''), 12)]
+  fase ('Fase única', '') DIFERE
+    5: página Trasandino (23 33:28) | pacote Unión La Calera (pos 5 22J 23 42:37)
+    6: página Unión La Calera (23 42:37) | pacote Trasandino (pos 6 22J 23 33:28)
+== 1967 tabelas: [(('Fase única', ''), 14)]
+  fase ('Fase única', '') DIFERE
+    13: página Iberia (20 30:52) | pacote Deportes Ovalle (pos 13 26J 20 24:42)
+    14: página Deportes Ovalle (20 24:42) | pacote Iberia (pos 14 26J 20 30:52)

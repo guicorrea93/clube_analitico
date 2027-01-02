@@ -587,3 +587,10 @@ RC5-585,BR31-N01,bra-rj-1; bra-rn-1,alta,coleta-brasil
 RC5-586,BR31-N02,bra-ba-1; bra-ma-1,media,coleta-brasil
 RC5-587,BR31-N03,bra-ba-1,alta,coleta-brasil
 RC5-588,BR31-N04,bra-al-1; bra-pi-1; bra-ro-1; bra-se-1; bra-ma-1,media,coleta-brasil
+RC5-589,SA18-N01,arg-2,baixa,coleta-sulamerica
+RC5-590,SA18-N02,uru-1; chi-1; chi-2,baixa,coleta-sulamerica
+RC5-591,SA19-N01,per-3,baixa,coleta-sulamerica
+RC5-592,SA19-N02,per-1,baixa,coleta-sulamerica
+RC5-593,AS21-N01,jor-1,baixa,coleta-asia
+RC5-594,AS21-N02,sgp-1,baixa,coleta-asia
+RC5-595,AS21-N03,tkm-1,baixa,coleta-asia

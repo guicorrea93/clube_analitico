@@ -1,0 +1,34 @@
+### oma-1 db3f88213 -> 43947e98e
+## edições: observação mudada
+  [1985/86] ANTES: "Super League": dois grupos de 5 (ida e volta) e o grupo do título com os dois primeiros de cada um (turno único); a RSSSF só tem as tabelas; classificação: o grupo do título, depois a primeira fase, pela posição no grupo e pelos pontos; os números somam as tabelas das duas fases
+        AGORA: "Super League": dois grupos de 5 (ida e volta) e o grupo do título com os dois primeiros de cada um (turno único); a RSSSF só tem as tabelas; classificação: o grupo do título, depois a primeira fase; entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela); os números somam as tabelas das duas fases
+## classificação: observação ou situação mudada
+  [2000/01] 10 Bosher sit=''->'rebaixado' | ANTES:  | AGORA: RSSSF (oman01): "Relegated: Rowi and Boshar" depois da tabela, com a linha de corte abaixo do 8º
+  [2000/01] 9 Muscat sit=''->'rebaixado' | ANTES:  | AGORA: RSSSF (oman01): "Relegated: Rowi and Boshar" depois da tabela (o Rowi, hoje Muscat), com a linha de corte abaixo do 8º
+  [2007/08] 10 Al-Wahda de Sur sit=''->'rebaixado' | ANTES: foi à repescagem contra a 1ª divisão ("Relegation Playoff") | AGORA: perdeu a repescagem contra o Sohar (2ª divisão; RSSSF oman08: "NB: Al-Wahda lost promotion/relegation playoff against Sohar"); a repescagem fica fora da tabela
+  [2010/11] 10 Muscat sit=''->'rebaixado' | ANTES: foi à repescagem contra a 1ª divisão ("Relegation Playoff") | AGORA: perdeu a repescagem contra o Fanja (2ª divisão; RSSSF oman2011: "Fanja 0-1 Muscat / Muscat 1-2 Fanja [aet] NB: Muscat relegated"); a repescagem fica fora da tabela
+  [2011/12] 11 Al-Musannah sit='rebaixado'->'' | ANTES:  | AGORA: terminou na zona de rebaixamento e ficou pela ampliação da liga a 14 clubes (RSSSF oman2012: "afterwards it was decided to extend the top level to 14 clubs; due to this, Salalah and Al-Masnaa regained their place at the top level"); jogou a 1ª divisão de 2012/13
+  [2011/12] 10 Salalah sit=''->'' | ANTES: foi à repescagem contra a 1ª divisão ("Relegation Playoff") | AGORA: perdeu a repescagem contra o Al-Seeb (RSSSF oman2012: "Salalah 2-3 Seeb NB: Salalah relegated"), mas ficou pela ampliação da liga a 14 clubes ("Salalah and Al-Masnaa regained their place at the top level"); jogou a 1ª divisão de 2012/13
+  [2012/13] 12 Al-Tali'aa sit=''->'rebaixado' | ANTES: foi à repescagem contra a 1ª divisão ("Relegation Playoff") | AGORA: perdeu a repescagem contra o Sohar (2ª divisão; RSSSF oman2013: "Sohar 0-0 Talee'a / Talee'a 1-1 Sohar NB: Sohar promoted on away goal"); a repescagem fica fora da tabela
+  [2015/16] 12 Al-Musannah sit=''->'rebaixado' | ANTES: foi à repescagem contra a 1ª divisão ("Relegation Playoff") | AGORA: perdeu a repescagem contra o Ja'lan (2ª divisão; RSSSF oman2016: "Jalan 2-1 Masnaah NB: Jalan promoted, Masnaah relegated"); a repescagem fica fora da tabela
+  [2016/17] 12 Al-Khaburah sit=''->'rebaixado' | ANTES: foi à repescagem contra a 1ª divisão ("Relegation Playoff") | AGORA: perdeu a repescagem contra o Mirbat (2ª divisão; RSSSF oman2017: "Khabourah 1-1 Mirbat NB: Mirbat promoted, Al-Khabourah relegated"); a repescagem fica fora da tabela
+## partidas: observação mudada
+## gols: nomes trocados (mesma linha) 680 680
+   ('1998/99', 'Al-Ittihad de Salalah', "Majdi Sha'ban", "Majdi Sha'aban") 1
+   ('1998/99', 'Al-Seeb', 'Younes al-Fahdi', 'Younes Al-Fahidi') 1
+   ('1998/99', 'Sohar', 'Dawood Sleyman', 'Dawood Suleyman') 1
+   ('1998/99', 'Sohar', 'Dawood Soleyman', 'Dawood Suleyman') 1
+   ('1999/00', 'Al-Nasr de Salalah', 'Aabdulghani Bouamira', 'Abdulghani Abou-Amira') 1
+   ('1999/00', 'Al-Nasr de Salalah', 'Hassan Mostaheel', 'Hassan Mostahil') 1
+   ('1999/00', 'Al-Oruba de Sur', "Ya'aqoub Juma'a", "Yaakoub Juma'a") 1
+   ('1999/00', 'Al-Seeb', 'Hmood Khlfan', 'Hmoud Khalfan') 2
+   ('1999/00', 'Al-Seeb', "Moussa N'gay", "Moussa N'Gay") 1
+   ('1999/00', 'Al-Suwaiq', 'Abdulrsazzaq Khairi', 'Abdulrazzaq Khairi') 1
+   ('1999/00', 'Fanja', 'Hamdan Hmoud', 'Hamdan Hmood') 1
+   ('1999/00', 'Muscat', 'JJaber Al-Mas', 'Jaber El-Mas') 1
+   ('1999/00', 'Muscat', 'Zafer Dahi', 'Zafer Al-Dahi') 1
+   ('2001/02', 'Dhofar', 'Ahmed Farroq', 'Ahmed Farooq') 1
+   ('2003/04', 'Al-Nasr de Salalah', 'Majdi Shabaa', 'Majdi Shaban') 2
+   ('2004/05', 'Al-Ittihad de Salalah', 'Mahfouz Ramez', 'Mahfouz Rames') 1
+   ('2004/05', 'Al-Nasr de Salalah', 'Majdi Shaabane', 'Majdi Shaaban') 1
+  total linhas com nome trocado: 19

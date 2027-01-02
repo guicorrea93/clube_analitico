@@ -1,0 +1,55 @@
+### oma-1: db3f88213 -> 43947e98e
+  edicoes: 51 -> 51
+  partidas: 4087 -> 4087
+  classificacao_final: 431 -> 431
+  gols: 680 -> 680
+  artilheiros: 3 -> 0
+  clubes: 40 -> 40
+  cartoes: 0 -> 0
+  fases: 42 -> 42
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+  2000/01:
+    - ('9', 'Muscat', '18', '2', '7', '9', '10', '30', '13', '', '')
+    - ('10', 'Bosher', '18', '1', '2', '15', '10', '42', '5', '', '')
+    + ('9', 'Muscat', '18', '2', '7', '9', '10', '30', '13', '', 'rebaixado')
+    + ('10', 'Bosher', '18', '1', '2', '15', '10', '42', '5', '', 'rebaixado')
+  2007/08:
+    - ('10', 'Al-Wahda de Sur', '22', '6', '7', '9', '25', '34', '25', '', '')
+    + ('10', 'Al-Wahda de Sur', '22', '6', '7', '9', '25', '34', '25', '', 'rebaixado')
+  2010/11:
+    - ('10', 'Muscat', '22', '6', '8', '8', '23', '30', '26', '', '')
+    + ('10', 'Muscat', '22', '6', '8', '8', '23', '30', '26', '', 'rebaixado')
+  2011/12:
+    - ('11', 'Al-Musannah', '22', '6', '4', '12', '35', '39', '22', '', 'rebaixado')
+    + ('11', 'Al-Musannah', '22', '6', '4', '12', '35', '39', '22', '', '')
+  2012/13:
+    - ('12', "Al-Tali'aa", '26', '8', '3', '15', '26', '38', '27', '', '')
+    + ('12', "Al-Tali'aa", '26', '8', '3', '15', '26', '38', '27', '', 'rebaixado')
+  2015/16:
+    - ('12', 'Al-Musannah', '26', '8', '5', '13', '21', '31', '29', '', '')
+    + ('12', 'Al-Musannah', '26', '8', '5', '13', '21', '31', '29', '', 'rebaixado')
+  2016/17:
+    - ('12', 'Al-Khaburah', '26', '7', '9', '10', '28', '35', '30', '', '')
+    + ('12', 'Al-Khaburah', '26', '7', '9', '10', '28', '35', '30', '', 'rebaixado')
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+  - ('1994/95', 'Hammoud Khalfan') 1
+  - ('1994/95', 'Mohamed Khamis') 1
+  - ('1994/95', 'Yousef Saleh') 1
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

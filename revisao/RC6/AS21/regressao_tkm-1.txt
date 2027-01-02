@@ -1,0 +1,96 @@
+### tkm-1: 330f3215b -> 4019502ac
+  edicoes: 34 -> 34
+  partidas: 3740 -> 3740
+  classificacao_final: 315 -> 315
+  gols: 2091 -> 2091
+  artilheiros: 3 -> 3
+  clubes: 33 -> 33
+  cartoes: 0 -> 0
+  fases: 36 -> 36
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+  1997/98 vice: 'Nisa' -> 'Dagdan'
+  1997/98 fontes: 'lista de campeões (RSSSF); jogos: RSSSF; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: RSSSF; tabela: RSSSF e Sport-Express (a tabela final do campeonato)'
+
+## classificação mudada
+  1992: só observação mudou
+  1993: só observação mudou
+  1994: só observação mudou
+  1996: só observação mudou
+  1997/98:
+    - ('1', 'Köpetdag', '19', '18', '1', '0', '70', '7', '55', '', 'campeao')
+    - ('6', 'Büzmeýin', '19', '5', '4', '10', '19', '30', '19', '', '')
+    - ('7', 'Merw', '20', '5', '2', '13', '23', '47', '17', '', '')
+    - ('3', 'Dagdan', '20', '13', '1', '6', '44', '18', '40', '', '')
+    - ('4', 'Nebitçi', '20', '9', '1', '10', '29', '35', '28', '', '')
+    - ('5', 'Lebap', '20', '7', '2', '11', '21', '42', '23', '', '')
+    - ('8', 'Şagadam', '20', '1', '1', '18', '10', '76', '4', '', '')
+    - ('2', 'Nisa', '20', '13', '4', '3', '51', '12', '43', '', '')
+    + ('8', 'Şagadam', '28', '1', '2', '25', '10', '97', '5', '', '')
+    + ('6', 'Büzmeýin', '28', '7', '5', '16', '29', '52', '26', '', 'rebaixado')
+    + ('2', 'Dagdan', '28', '21', '1', '6', '63', '24', '64', '', '')
+    + ('4', 'Nebitçi', '28', '13', '2', '13', '43', '48', '41', '', '')
+    + ('7', 'Merw', '28', '7', '3', '18', '33', '64', '24', '', '')
+    + ('5', 'Lebap', '28', '9', '2', '17', '26', '64', '29', '', '')
+    + ('1', 'Köpetdag', '28', '24', '3', '1', '105', '20', '75', '', 'campeao')
+    + ('3', 'Nisa', '28', '18', '6', '4', '77', '17', '60', '', '')
+  2000: só observação mudou
+  2002:
+    - ('9', 'Ahal', '32', '2', '3', '27', '17', '102', '9', '', 'rebaixado')
+    + ('9', 'Ahal', '32', '2', '3', '27', '17', '102', '9', '', '')
+  2003: só observação mudou
+  2004: só observação mudou
+  2005: só observação mudou
+  2006:
+    - ('8', 'Nisa', '28', '4', '7', '17', '22', '44', '19', '', '')
+    + ('8', 'Nisa', '28', '4', '7', '17', '22', '44', '19', '', 'rebaixado')
+  2007: só observação mudou
+  2008: só observação mudou
+  2010:
+    - ('10', 'Talyp Sporty', '18', '0', '4', '14', '4', '40', '4', '', '')
+    + ('10', 'Talyp Sporty', '18', '0', '4', '14', '4', '40', '4', '', 'rebaixado')
+  2011: só observação mudou
+  2014:
+    - ('8', 'Talyp Sporty', '36', '6', '7', '23', '24', '70', '25', '', '')
+    - ('10', 'Lebap', '36', '2', '3', '31', '18', '166', '9', '', '')
+    + ('8', 'Talyp Sporty', '36', '6', '7', '23', '24', '70', '25', '', 'rebaixado')
+    + ('10', 'Lebap', '36', '2', '3', '31', '18', '166', '9', '', 'rebaixado')
+  2015: só observação mudou
+  2016: só observação mudou
+  2017: só observação mudou
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+   observacao: 20   ex: 2006-0078: '' -> 'data incerta (a página: 02/12?)'; 2006-0079: '' -> 'data incerta (a página: 02/12?)'; 2006-0080: 'decidido fora de campo: placar dado (RSSSF: awarded 0-3; Mer' -> 'data incerta (a página: 02/12?); decidido fora de campo: pla'
+   gols_mandante: 1   ex: 2015-0123: '3' -> '2'
+   mandante: 1   ex: 2012-0122: 'Ahal' -> 'Altyn Asyr'
+   visitante: 1   ex: 2012-0122: 'Altyn Asyr' -> 'Ahal'
+   gols_visitante: 1   ex: 2015-0070: '2' -> '1'
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 1
+    2012-0122 2012-10-03 Ahal 2 x 2 Altyn Asyr -> 2012-10-03 Altyn Asyr 2 x 2 Ahal
+  placares mudados (sem inversão): 2
+    2015-0070 Ahal 0 x 2 Altyn Asyr -> 0 x 1
+    2015-0123 Ahal 3 x 5 FK Aşgabat -> 2 x 5
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+  2015: gols 526->524
+
+## artilheiros
+  ~ ('2005', 'Berdimyrat Samyradow') {'temporada': '2005', 'jogador': 'Berdimyrat Samyradow', 'clube': 'HTTU', 'gols': '30', 'fonte': 'RSSSF (turkm05, "Top scorers": 30 gols; a soma dos gols com autor dá 27, com a grafia de alguns jogos e 15 gols sem autor)'} -> {'temporada': '2005', 'jogador': 'Berdimyrat Samyradow', 'clube': 'HTTU', 'gols': '30', 'fonte': 'RSSSF (turkm05, "Top scorers": 30 gols; a soma dos gols com autor dá 27, com a grafia de alguns jogos e 15 gols sem autor); confere com a Wikipédia en (artigo de 2005, top_goalscorer: Berdi Şamyradow, 30; revisão de 30/12/2026, TKM1-007: as duas fontes, D-75)'}
+  ~ ('2025', 'Didar Durdyýew') {'temporada': '2025', 'jogador': 'Didar Durdyýew', 'clube': 'Arkadag', 'gols': '27', 'fonte': 'soma dos gols com autor (316 de 327)'} -> {'temporada': '2025', 'jogador': 'Didar Durdyýew', 'clube': 'Arkadag', 'gols': '27', 'fonte': 'soma dos gols com autor (316 de 327); confere com a Wikipédia en (artigo de 2025, "Top scorers", do globalsportsarchive: Didar Durdyýew, Arkadag, 27)'}
+  ~ ('2026', 'Didar Durdyýew') {'temporada': '2026', 'jogador': 'Didar Durdyýew', 'clube': 'Arkadag', 'gols': '24', 'fonte': 'soma dos gols com autor (360 de 360)'} -> {'temporada': '2026', 'jogador': 'Didar Durdyýew', 'clube': 'Arkadag', 'gols': '24', 'fonte': 'soma dos gols com autor (360 de 360); confere com a Wikipédia en (artigo de 2026, "Top scorers" e top_goalscorer: Didar Durdyýew, Arkadag, 24)'}
+
+## clubes: sumidos [] novos []
+  ~ Büzmeýin nomes_fonte rsssf:Sport Byuzmeyin:1992|rsssf:Byuzmeyin:1993-1994|rsssf:Bezmeyin:1995-1997|rsssf:Bezmein:1996 -> rsssf:Sport Byuzmeyin:1992|rsssf:Byuzmeyin:1993-1994|rsssf:Bezmeyin:1995-1997|rsssf:Bezmein:1996|sport-express:Бюзмейин:
+  ~ Dagdan nomes_fonte rsssf:Dagdam:1997|rsssf:Dagdan Ashkhabad:1997-1998|rsssf:Dagdan Ashgabat:2000 -> rsssf:Dagdam:1997|rsssf:Dagdan Ashkhabad:1997-1998|rsssf:Dagdan Ashgabat:2000|sport-express:Дагдан:1997
+  ~ Köpetdag nomes_fonte ogol:Kopetdag FC:2017-2026|rsssf:Kopetdag Ashabad:1992-1994|rsssf:Kopet-Dag Ashgabat:1995-2000|rsssf:Kopet-Dag Ashkhabad -> ogol:Kopetdag FC:2017-2026|rsssf:Kopetdag Ashabad:1992-1994|rsssf:Kopet-Dag Ashgabat:1995-2000|rsssf:Kopet-Dag Ashkhabad
+  ~ Lebap nomes_fonte ogol:Lebap:2012-2014|rsssf:Lebap Chardzhou:1992-1994|rsssf:Exkavatorshchik-Lebap Charjou:1996|rsssf:Jeykhun Charjou:1997 -> ogol:Lebap:2012-2014|rsssf:Lebap Chardzhou:1992-1994|rsssf:Exkavatorshchik-Lebap Charjou:1996|rsssf:Jeykhun Charjou:1997
+  ~ Merw nomes_fonte ogol:Merw:2012-2026|rsssf:Merv Mary:1992-1998|rsssf:FK Merv (Mary):2000|rsssf:FK Merv Mari:2001|rsssf:FK Merv:2002-2003| -> ogol:Merw:2012-2026|rsssf:Merv Mary:1992-1998|rsssf:FK Merv (Mary):2000|rsssf:FK Merv Mari:2001|rsssf:FK Merv:2002-2003|
+  ~ Nebitçi nomes_fonte ogol:Nebitci Balkanabat:2012-2019|ogol:Nebitci FT:2020-2026|rsssf:Nebitchi Nebit-Dag:1992-1998|rsssf:Nebitchi Balkanabat -> ogol:Nebitci Balkanabat:2012-2019|ogol:Nebitci FT:2020-2026|rsssf:Nebitchi Nebit-Dag:1992-1998|rsssf:Nebitchi Balkanabat
+  ~ Nisa nomes_fonte rsssf:Nissa Ashabad:1994|rsssf:Nissa Ashgabat:1995|rsssf:Nisa Ashkhabad:1996-1998|rsssf:Nissa Ashkhabad:1997|rsssf:Nisa  -> rsssf:Nissa Ashabad:1994|rsssf:Nissa Ashgabat:1995|rsssf:Nisa Ashkhabad:1996-1998|rsssf:Nissa Ashkhabad:1997|rsssf:Nisa 
+  ~ Şagadam nomes_fonte ogol:FK Sagadam:2012-2026|rsssf:Shagadam Turkmenbashi:1994-2002|rsssf:Shagadam Krasnovodsk:1997-1998|rsssf:Shagadam Turk -> ogol:FK Sagadam:2012-2026|rsssf:Shagadam Turkmenbashi:1994-2002|rsssf:Shagadam Krasnovodsk:1997-1998|rsssf:Shagadam Turk
+
+## cartões 0 -> 0

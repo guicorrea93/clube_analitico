@@ -1,0 +1,95 @@
+### sgp-1: 825d66321 -> eb0ca76e4
+  edicoes: 51 -> 51
+  partidas: 4197 -> 4197
+  classificacao_final: 440 -> 448
+  gols: 10737 -> 10737
+  artilheiros: 18 -> 18
+  clubes: 45 -> 45
+  cartoes: 0 -> 0
+  fases: 48 -> 49
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+  1987 vice: '' -> 'Tampines Rovers'
+  1987 fontes: 'lista de campeões (RSSSF); tabela: GIFFA' -> 'lista de campeões (RSSSF); vice: Wikipédia; tabela: GIFFA'
+  1988 vice: '' -> 'Balestier Khalsa'
+  1988 num_clubes: '' -> '8'
+  1988 pontos_vitoria: '' -> '2'
+  1988 formato: 'pontos corridos (sem a tabela: só o campeão)' -> 'pontos corridos, 8 clubes (sem jogos: só a tabela final)'
+  1988 fontes: 'lista de campeões (RSSSF)' -> 'lista de campeões (RSSSF); vice: GIFFA (D-286); tabela: GIFFA'
+  1990 vice: '' -> 'Jurong FC'
+  1990 fontes: 'lista de campeões (RSSSF)' -> 'lista de campeões (RSSSF); vice: GIFFA (D-286)'
+
+## classificação mudada
+  1976:
+    - ('10', 'Jurong FC', '18', '1', '2', '15', '24', '76', '4', '', '')
+    - ('9', 'Jalan Besar', '18', '1', '4', '13', '30', '52', '6', '', '')
+    + ('10', 'Jurong FC', '18', '1', '2', '15', '24', '76', '4', '', 'rebaixado')
+    + ('9', 'Jalan Besar', '18', '1', '4', '13', '30', '52', '6', '', 'rebaixado')
+  1979:
+    - ('9', 'Cairnhill', '18', '2', '6', '10', '21', '35', '10', '', '')
+    - ('10', 'Ponggol', '18', '3', '2', '13', '27', '46', '8', '', '')
+    + ('10', 'Ponggol', '18', '3', '2', '13', '27', '46', '8', '', 'rebaixado')
+    + ('9', 'Cairnhill', '18', '2', '6', '10', '21', '35', '10', '', 'rebaixado')
+  1985:
+    - ('10', 'South Avenue', '18', '3', '3', '12', '20', '41', '12', '', '')
+    - ('9', 'Changi United', '18', '3', '5', '10', '17', '36', '14', '', '')
+    + ('10', 'South Avenue', '18', '3', '3', '12', '20', '41', '12', '', 'rebaixado')
+    + ('9', 'Changi United', '18', '3', '5', '10', '17', '36', '14', '', 'rebaixado')
+  1987:
+    - ('2', 'Lion City Sailors', '9', '5', '2', '2', '17', '7', '17', '', '')
+    - ('3', 'Pioneer Arsenal', '9', '5', '2', '2', '13', '6', '17', '', '')
+    - ('5', 'Tampines Rovers', '9', '4', '2', '3', '16', '11', '14', '', '')
+    - ('4', 'Warriors', '9', '5', '2', '2', '16', '12', '17', '', '')
+    + ('3', 'Lion City Sailors', '9', '5', '2', '2', '17', '7', '17', '', '')
+    + ('2', 'Tampines Rovers', '9', '4', '2', '3', '16', '11', '14', '', '')
+    + ('4', 'Pioneer Arsenal', '9', '5', '2', '2', '13', '6', '17', '', '')
+    + ('5', 'Warriors', '9', '5', '2', '2', '16', '12', '17', '', '')
+  1988:
+    + ('1', 'Geylang International', '14', '8', '4', '2', '23', '8', '20', '', 'campeao')
+    + ('6', 'Changi CSC', '14', '4', '4', '6', '12', '17', '12', '', '')
+    + ('8', 'Tampines Rovers', '14', '0', '4', '10', '9', '40', '4', '', 'rebaixado')
+    + ('7', 'Tanjong Pagar United', '14', '4', '0', '10', '21', '23', '8', '', '')
+    + ('3', 'Jurong FC', '14', '7', '3', '4', '18', '13', '17', '', '')
+    + ('4', 'Lion City Sailors', '14', '7', '3', '4', '17', '13', '17', '', '')
+    + ('5', 'Warriors', '14', '7', '2', '5', '20', '14', '16', '', '')
+    + ('2', 'Balestier Khalsa', '14', '7', '4', '3', '22', '14', '18', '', '')
+  1991:
+    - ('8', 'Jurong FC', '14', '2', '2', '10', '6', '34', '6', '', '')
+    + ('8', 'Jurong FC', '14', '2', '2', '10', '6', '34', '6', '', 'rebaixado')
+  1992: só observação mudou
+  1994: só observação mudou
+  1999:
+    - ('12', 'Hougang United', '22', '3', '3', '16', '21', '56', '12', '', 'rebaixado')
+    + ('12', 'Hougang United', '22', '3', '3', '16', '21', '56', '12', '', '')
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+   data: 7   ex: 2005-0053: '2005-05-18' -> '2005-05-19'; 2005-0054: '2005-05-18' -> '2005-05-19'; 2014-0007: '2014-02-26' -> '2014-02-27'
+   observacao: 7   ex: 2005-0053: '' -> 'a data da página da RSSSF ("[May 19}", com chave) passou a s'; 2005-0054: '' -> 'a data da página da RSSSF ("[May 19}", com chave) passou a s'; 2014-0007: '' -> 'data do transfermarkt (id 2437872) e ogol (jogo 3345337) (a '
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 7, ganharam 0
+    mudou 2005-0053 2005-05-18 -> 2005-05-19 Tampines Rovers x Young Lions
+    mudou 2005-0054 2005-05-18 -> 2005-05-19 Lion City Sailors x Warriors
+    mudou 2014-0007 2014-02-26 -> 2014-02-27 Tanjong Pagar United x Hougang United
+    mudou 2019-0083 2019-08-13 -> 2019-08-14 Geylang International x Tampines Rovers
+    mudou 2019-0084 2019-08-13 -> 2019-08-14 Lion City Sailors x Balestier Khalsa
+    mudou 2022-0083 2022-08-20 -> 2022-08-21 Geylang International x Balestier Khalsa
+    mudou 2023-0098 2023-08-11 -> 2023-08-12 Geylang International x Balestier Khalsa
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+  ~ ('2002', 'Mirko Grabovac') {'temporada': '2002', 'jogador': 'Mirko Grabovac', 'clube': 'Warriors', 'gols': '34', 'fonte': 'soma dos gols com autor (742 de 742)'} -> {'temporada': '2002', 'jogador': 'Mirko Grabovac', 'clube': 'Warriors', 'gols': '34', 'fonte': 'soma dos gols com autor (742 de 742); a Wikipédia en dá 36, "all domestic competitions"'}
+  ~ ('2003', 'Peres De Oliveira') {'temporada': '2003', 'jogador': 'Peres De Oliveira', 'clube': 'Lion City Sailors', 'gols': '30', 'fonte': 'soma dos gols com autor (614 de 626)'} -> {'temporada': '2003', 'jogador': 'Peres De Oliveira', 'clube': 'Lion City Sailors', 'gols': '30', 'fonte': 'soma dos gols com autor (614 de 626); a Wikipédia en dá 37 ("Top scorers"; parece contar outras competições)'}
+
+## clubes: sumidos [] novos []
+  ~ Balestier Khalsa nomes_fonte ogol:Balestier Khalsa:2008-2025|rsssf:Balestier United:1989-1995|rsssf:Balestier Central:1996-2002|rsssf:Balestier Khals -> ogol:Balestier Khalsa:2008-2025|rsssf:Balestier United:1988-1995|rsssf:Balestier Central:1996-2002|rsssf:Balestier Khals
+  ~ Changi CSC nomes_fonte rsssf:Changi Constituency:1976|rsssf:Changi CSC:1979-1987 -> rsssf:Changi Constituency:1976|rsssf:Changi CSC:1979-1988
+
+## fases mudadas
+  + ('1988', '1', 'Liga', 'liga', '', 'pontos_corridos', 'pontos, saldo de gols, gols pró')
+
+## cartões 0 -> 0

@@ -240,6 +240,7 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-305 (Oceania, ncl-1, 30/12):** O Championnat des Îles de 2001 a 2011 fica fora, como fase classificatória de ilha não coletada (como Bahamas e Ilhas Virgens Americanas); a relação passa a dizer "fora, decidido". Ids: IR4-D2.
 - **D-306 (Brasil, ES 1977, 02/01/2027):** Dentro de cada bloco da D-294, vale a campanha toda (D-295, sem isento), como o pacote: Vitória 5º; o Santos fica à frente do Leão; nenhum pódio muda. Ids: BR30-D1, RC5-491.
 - **D-307 (Brasil, jogos "cancelled"/"annulled", 02/01/2027):** Caso a caso: os 4 anulados de fato saem da conta (MG 1920-0031 e MG 1955-0039, jogados de novo; MG 1933-0060 e RN 1986-0026, sem novo jogo; D-59); os 8 em que a palavra é de outra linha da página (GO 1985-0153, MG 1958-0177, PB 1931-0026, PB 1932-0019, 0023, 0025, 0037, PE 1986-0071) ficam e contam, só sem a nota no texto dos autores; nenhum campeão nem vice muda. Ids: BR29-D1, RC5-509.
+- **D-308 (América do Sul, per-1 1931 e 1933, 02/01/2027):** o bônus fracionário da liga de reservas (D-267) fica na observação de cada clube, com a ordem e o 3º pela tabela oficial, como o CO-016, até o agente 1 aceitar fração no banco. Ids: SA19-D1, RC5-476.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4164,6 +4165,14 @@ Respondidas em 02/01 pela recomendação. Provas: revisao/RC6/brutos/decisoes_BR
 |---|---|---|
 | D-306 | Brasil, ES 1977 | dentro de cada bloco da D-294, vale a campanha toda (D-295, sem isento), como o pacote: Vitória 5º; o Santos fica à frente do Leão; nenhum pódio muda |
 | D-307 | Brasil, jogos "cancelled"/"annulled" | caso a caso: os 4 anulados de fato saem da conta (MG 1920-0031 e MG 1955-0039, jogados de novo; MG 1933-0060 e RN 1986-0026, sem novo jogo; D-59); os ... |
+
+## Decisões novas (02/01/2027, América do Sul: reconferência do 29166d9b6)
+
+Respondida em 02/01 pela recomendação. Prova: revisao/RC6/brutos/decisoes_SA19.md.
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-308 | América do Sul, per-1 1931 e 1933 | O bônus fracionário (D-267) fica na observação, como o CO-016, até o banco aceitar fração |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

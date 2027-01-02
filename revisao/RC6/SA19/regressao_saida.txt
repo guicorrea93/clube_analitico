@@ -1,0 +1,331 @@
+==================== per-1
+  CLASS 1931: 11 difs; top3 base ['Alianza Lima', 'Sporting Tabaco', 'Atlético Chalaco'] novo ['Alianza Lima', 'Sporting Tabaco', 'Alianza Frigorífico']
+      Alianza Frigorífico: 4->3
+      Atlético Chalaco: 3->5
+      Ciclista Lima: 11->12
+      Ciclista Lima pontos 16->15
+      Ciclista Lima ajuste_pontos 0->-1
+      Hidroaviación: 7->9
+      Lawn Tennis de la Exposición: 12->11
+      Universitario: 5->4
+      Universitario pontos 22->21
+      Universitario ajuste_pontos 0->-1
+      Unión Buenos Aires: 9->7
+  CLASS 1933: 3 difs; top3 base ['Alianza Lima', 'Universitario', 'Mariscal Sucre'] novo ['Alianza Lima', 'Universitario', 'Ciclista Lima']
+      Ciclista Lima: 5->3
+      Mariscal Sucre: 3->4
+      Sport Boys: 4->5
+  CLASS 1934: 2 difs; top3 base ['Universitario', 'Alianza Lima', 'Mariscal Sucre'] novo ['Universitario', 'Alianza Lima', 'Mariscal Sucre']
+      Circolo Sportivo Italiano pontos 9->4
+      Circolo Sportivo Italiano ajuste_pontos 0->-5
+  jogos base 17370 novo 17370
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+==================== per-3
+  EDICAO 2025 formato: '4 grupos + mata-mata + pontos corridos + mata-mata + desempate' -> '4 grupos + mata-mata + 4 grupos + mata-mata + desempate'
+  EDICAO 2026 formato: '4 grupos + mata-mata + pontos corridos + mata-mata' -> '4 grupos + mata-mata + 4 grupos + mata-mata'
+  CLASS 2015: 8 difs; top3 base ['Defensor La Bocana', 'Academia Cantolao', 'Alfredo Salinas'] novo ['Defensor La Bocana', 'Academia Cantolao', 'Alfredo Salinas']
+      Coronel Bolognesi: 14->13
+      Deportivo Municipal Kimbiri: 16->15
+      José Chiroque Cielo: 12->16
+      Juventud Barrio Nuevo: 10->12
+      La Colina FC: 15->14
+      Los Chankas: 13->10
+      Sport La Vid: 7->5
+      Sport Áncash: 5->7
+  CLASS 2016: 8 difs; top3 base ['Sport Rosario', 'Deportivo Hualgayoc', 'Binacional'] novo ['Sport Rosario', 'Deportivo Hualgayoc', 'Binacional']
+      Carlos Orellana: 6->5
+      Comercial Aguas Verdes: 14->11
+      Credicoop San Román: 11->14
+      Deportivo Venus: 13->16
+      EGB Tacna Heroica: 5->6
+      Octavio Espinosa: 16->15
+      San José (Tumbes): 12->13
+      Sport Águila: 15->12
+  CLASS 2017: 7 difs; top3 base ['Binacional', 'Atlético Grau', 'CNI'] novo ['Binacional', 'Atlético Grau', 'CNI']
+      Carlos Stein: 10->14
+      Defensor Laure Sur: 14->12
+      Independiente Aguas Verdes: 13->10
+      José María Arguedas: 7->6
+      Juan Aurich Pastor: 12->11
+      Sport La Vid: 11->13
+      Unión San Martín (Pisco): 6->7
+  CLASS 2018: 11 difs; top3 base ['Pirata FC', 'Alianza Universidad', 'Santos FC (Peru)'] novo ['Pirata FC', 'Alianza Universidad', 'Santos FC (Peru)']
+      Alfonso Ugarte: 12->9
+      Atlético Torino: 7->8
+      Credicoop San Cristóbal: 8->6
+      Credicoop San Román: 11->16
+      Defensor Laure Sur: 10->13
+      Deportivo Garcilaso: 9->10
+      Deportivo Venus: 6->7
+      FC Retamoso: 15->14
+      Sport Marino: 13->11
+      Sportivo Huracán: 14->12
+      Unión Alfonso Ugarte: 16->15
+  CLASS 2025: 6 difs; top3 base ['Sport Huancayo (reservas)', 'CNI', 'Universitario (reservas)'] novo ['Sport Huancayo (reservas)', 'CNI', 'Universitario (reservas)']
+      Alianza Lima (reservas): 7->8
+      Deportivo Lute: 15->16
+      Juventud Cautivo: 9->10
+      Nuevo San Cristóbal: 16->15
+      Unión Santo Domingo: 8->7
+      Valle Sagrado FC: 10->9
+  CLASS 2026: 8 difs; top3 base ['Alianza Lima (reservas)', 'Ecosem Pasco', 'Sporting Cristal (reservas)'] novo ['Alianza Lima (reservas)', 'Ecosem Pasco', 'Sporting Cristal (reservas)']
+      Amigos Siempre Amigos: 5->6
+      Cultural Volante: 16->15
+      Deportivo Ucrania: 14->13
+      Juan Aurich: 13->14
+      Melgar (reservas): 6->5
+      Sporting Company: 12->11
+      UD Ascensión: 15->16
+      Universitario (reservas): 11->12
+  jogos base 1474 novo 1474
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo observacao: 2
+        2010-0023: 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0,' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0, ADT qualified'
+        2010-0024: 'ADT qualified]' -> ''
+   campo grupo: 142
+        2025-0315: '4' -> 'C'
+        2025-0316: '4' -> 'B'
+        2025-0317: '4' -> 'D'
+        2025-0318: '4' -> 'A'
+        2025-0319: '4' -> 'A'
+        2025-0320: '4' -> 'B'
+        2025-0321: '4' -> 'C'
+        2025-0322: '4' -> 'D'
+        2025-0323: '4' -> 'A'
+        2025-0324: '4' -> 'B'
+        2025-0325: '4' -> 'A'
+        2025-0326: '4' -> 'B'
+        2025-0327: '4' -> 'C'
+        2025-0328: '4' -> 'C'
+        2025-0329: '4' -> 'D'
+        2025-0330: '4' -> 'D'
+        2025-0331: '4' -> 'A'
+        2025-0332: '4' -> 'B'
+        2025-0333: '4' -> 'C'
+        2025-0334: '4' -> 'D'
+        2025-0335: '4' -> 'A'
+        2025-0336: '4' -> 'B'
+        2025-0337: '4' -> 'C'
+        2025-0338: '4' -> 'D'
+        2025-0339: '4' -> 'D'
+        2025-0340: '4' -> 'C'
+        2025-0341: '4' -> 'A'
+        2025-0342: '4' -> 'A'
+        2025-0343: '4' -> 'B'
+        2025-0344: '4' -> 'D'
+        2025-0345: '4' -> 'B'
+        2025-0346: '4' -> 'C'
+        2025-0347: '4' -> 'D'
+        2025-0348: '4' -> 'A'
+        2025-0349: '4' -> 'A'
+        2025-0350: '4' -> 'B'
+        2025-0351: '4' -> 'B'
+        2025-0352: '4' -> 'C'
+        2025-0353: '4' -> 'C'
+        2025-0354: '4' -> 'D'
+  ARQ fases: 88->88 linhas; saíram 2, entraram 2
+     - {'criterio': '', 'fase': 'Liguillas', 'formato_serie': 'pontos_corridos', 'num_grupos': '', 'ordem': '3', 'temporada': '2025', 'tipo': 'liga'}
+     - {'criterio': '', 'fase': 'Liguillas', 'formato_serie': 'pontos_corridos', 'num_grupos': '', 'ordem': '3', 'temporada': '2026', 'tipo': 'liga'}
+     + {'criterio': '', 'fase': 'Liguillas', 'formato_serie': 'pontos_corridos', 'num_grupos': '4', 'ordem': '3', 'temporada': '2025', 'tipo': 'grupos'}
+     + {'criterio': '', 'fase': 'Liguillas', 'formato_serie': 'pontos_corridos', 'num_grupos': '4', 'ordem': '3', 'temporada': '2026', 'tipo': 'grupos'}
+==================== bol-2
+  CLASS 2024: 8 difs; top3 base ['ABB', 'Real Oruro', 'Universitario de Sucre'] novo ['ABB', 'Real Oruro', 'Universitario de Sucre']
+      3 de Febrero de Riberalta: 11->12
+      Amanecer: 12->15
+      Ciudad Nueva Santa Cruz: 6->7
+      Deportivo Alemán de Chuquisaca: 15->14
+      Deportivo FATIC: 16->11
+      Deportivo Nueva Santa Cruz: 7->8
+      Oruro Royal: 8->6
+      Stormers: 14->16
+  CLASS 2026: 20 difs; top3 base ['Integración del Norte San Juan', 'Mineros Potosí', 'Virginia USC'] novo ['Integración del Norte San Juan', 'Mineros Potosí', 'Virginia USC']
+      Amanecer: 39->40
+      Atlético Minero Amayapampa: 65->61
+      Atlético del Beni: 67->68
+      Chaco Petrolero: 25->28
+      Chapaquito Nacional SENAC: 33->34
+      Deportivo A y B: 31->27
+      Deportivo El Sena: 68->67
+      Deportivo Kivón: 41->33
+      Deportivo Nueva Santa Cruz: 28->31
+      Esperanza de Santa Cruz: 63->64
+      Highland Players: 30->25
+      Impacto Deportivo: 40->41
+      Ingenio Fútbol: 36->37
+      Israel University: 37->38
+      Municipal Pucarani: 38->39
+      Nacional La Pampa: 62->63
+      Río San Juan Humi: 34->36
+      Tomina Lions: 64->65
+      Universitario de Pando: 27->30
+      Virgen de Chijipata: 61->62
+  jogos base 2490 novo 2490
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+==================== ven-2
+  CLASS 2007/08: 7 difs; top3 base ['Zulia FC', 'Minervén', 'Atlético PDVSA Gas'] novo ['Zulia FC', 'Minervén', 'Atlético PDVSA Gas']
+      América FC (Venezuela) jogos 17->16
+      América FC (Venezuela) derrotas 16->15
+      América FC (Venezuela) gols_contra 58->55
+      Minervén jogos 32->31
+      Minervén vitorias 13->12
+      Minervén gols_pro 69->66
+      Minervén pontos 51->48
+  jogos base 4295 novo 4295
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo gols_mandante: 1
+        2007-08-0102: '3' -> ''
+   campo gols_visitante: 1
+        2007-08-0102: '0' -> ''
+   campo resultado_especial: 1
+        2007-08-0102: 'awd' -> 'n/p'
+   campo observacao: 1
+        2007-08-0102: 'decidido fora de campo; awarded 3-0, America dns; annulled, América withdrew' -> 'decidido fora de campo; jogo anulado; awarded 3-0, America dns; annulled, América withdrew'
+  ARQ conferencia: 48->48 linhas; saíram 1, entraram 1
+     - {'gols': '572', 'gols_com_autor': '534', 'jogos': '181', 'jogos_esperados': '181', 'observacao': 'campeão Zulia FC (RSSSF: Zulia FC; Wikipédia: Zulia); divergências explicadas no relatório', 'tabelas_conferidas': '1', 'tabelas_divergentes': '5', 'temporada': '2007/08'}
+     + {'gols': '569', 'gols_com_autor': '534', 'jogos': '181', 'jogos_esperados': '181', 'observacao': 'campeão Zulia FC (RSSSF: Zulia FC; Wikipédia: Zulia); divergências explicadas no relatório', 'tabelas_conferidas': '2', 'tabelas_divergentes': '4', 'temporada': '2007/08'}
+==================== ven-3
+  CLASS 2005/06: 2 difs; top3 base ['Zulia FC', 'Iberoamericano FC', 'Atlético Turén'] novo ['Zulia FC', 'Iberoamericano FC', 'Atlético Turén']
+      Cenfemaca FC: novo (32)
+      Cenfemeca FC: sumiu (32)
+  CLASS 2007/08: 2 difs; top3 base ['Yaracuyanos', 'Unión Atlético Piar', 'Deportivo Táchira (reservas)'] novo ['Yaracuyanos', 'Unión Atlético Piar', 'Deportivo Táchira (reservas)']
+      Cenfemaca FC: novo (7)
+      Cenfemeca FC: sumiu (7)
+  jogos base 2927 novo 2927
+   SUMIU ('2005/06', 'Primeira fase', '2005-09-18', 'Cenfemeca FC', 'Club Atlético Táchira') 1
+   SUMIU ('2005/06', 'Primeira fase', '2005-09-25', 'Deportivo Padre Noguera', 'Cenfemeca FC') 1
+   SUMIU ('2005/06', 'Primeira fase', '2005-10-02', 'Cenfemeca FC', 'Deportivo La Fría') 1
+   SUMIU ('2005/06', 'Primeira fase', '2005-10-16', 'Atlético El Piñal', 'Cenfemeca FC') 1
+   SUMIU ('2005/06', 'Primeira fase', '2005-10-23', 'Academia Emeritense', 'Cenfemeca FC') 1
+   SUMIU ('2005/06', 'Primeira fase', '2005-10-30', 'Club Atlético Táchira', 'Cenfemeca FC') 1
+   SUMIU ('2005/06', 'Primeira fase', '2005-11-13', 'Deportivo La Fría', 'Cenfemeca FC') 1
+   SUMIU ('2005/06', 'Primeira fase', '2005-11-20', 'Cenfemeca FC', 'Atlético El Piñal') 1
+   SUMIU ('2005/06', 'Primeira fase', '2005-11-27', 'Cenfemeca FC', 'Academia Emeritense') 1
+   SUMIU ('2007/08', 'Apertura', '2007-08-18', 'Unión Liga Municipal', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Apertura', '2007-08-25', 'Cenfemeca FC', 'Deportivo Táchira (reservas)') 1
+   SUMIU ('2007/08', 'Apertura', '2007-09-01', 'UCV Aragua', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Apertura', '2007-09-19', 'Yaracuyanos', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Apertura', '2007-09-16', 'Cenfemeca FC', 'Deportivo Barinas') 1
+   SUMIU ('2007/08', 'Apertura', '2007-09-22', 'Cenfemeca FC', 'Unión Atlético Piar') 1
+   SUMIU ('2007/08', 'Apertura', '2007-09-29', 'Unión Atlético Falcón', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Apertura', '2007-12-04', 'Cenfemeca FC', 'Carabobo FC (reservas)') 1
+   SUMIU ('2007/08', 'Apertura', '2007-11-15', 'Cenfemeca FC', 'Unión Liga Municipal') 1
+   SUMIU ('2007/08', 'Apertura', '', 'Deportivo Táchira (reservas)', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Apertura', '2007-10-27', 'Universitario de Monagas', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Apertura', '2007-11-03', 'Cenfemeca FC', 'Yaracuyanos') 1
+   SUMIU ('2007/08', 'Apertura', '2007-11-10', 'Deportivo Barinas', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Apertura', '2007-11-18', 'Orinoco FC', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Apertura', '2007-11-24', 'Cenfemeca FC', 'Unión Atlético Falcón') 1
+   SUMIU ('2007/08', 'Clausura', '2008-02-09', 'Cenfemeca FC', 'Unión Liga Municipal') 1
+   SUMIU ('2007/08', 'Clausura', '2008-02-13', 'Deportivo Táchira (reservas)', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Clausura', '2008-02-16', 'Cenfemeca FC', 'UCV Aragua') 1
+   SUMIU ('2007/08', 'Clausura', '2008-02-23', 'Cenfemeca FC', 'Yaracuyanos') 1
+   SUMIU ('2007/08', 'Clausura', '2008-03-02', 'Deportivo Barinas', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Clausura', '2008-03-09', 'Unión Atlético Piar', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Clausura', '2008-03-15', 'Cenfemeca FC', 'Unión Atlético Falcón') 1
+   SUMIU ('2007/08', 'Clausura', '2008-03-29', 'Carabobo FC (reservas)', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Clausura', '2008-04-05', 'Unión Liga Municipal', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Clausura', '2008-04-09', 'Cenfemeca FC', 'Deportivo Táchira (reservas)') 1
+   SUMIU ('2007/08', 'Clausura', '2008-04-20', 'Yaracuyanos', 'Cenfemeca FC') 1
+   SUMIU ('2007/08', 'Clausura', '2008-04-26', 'Cenfemeca FC', 'Deportivo Barinas') 1
+   SUMIU ('2007/08', 'Clausura', '2008-05-03', 'Cenfemeca FC', 'Orinoco FC') 1
+   SUMIU ('2007/08', 'Clausura', '2008-05-10', 'Unión Atlético Falcón', 'Cenfemeca FC') 1
+   NOVO  ('2005/06', 'Primeira fase', '2005-09-18', 'Cenfemaca FC', 'Club Atlético Táchira') 1
+   NOVO  ('2005/06', 'Primeira fase', '2005-09-25', 'Deportivo Padre Noguera', 'Cenfemaca FC') 1
+   NOVO  ('2005/06', 'Primeira fase', '2005-10-02', 'Cenfemaca FC', 'Deportivo La Fría') 1
+   NOVO  ('2005/06', 'Primeira fase', '2005-10-16', 'Atlético El Piñal', 'Cenfemaca FC') 1
+   NOVO  ('2005/06', 'Primeira fase', '2005-10-23', 'Academia Emeritense', 'Cenfemaca FC') 1
+   NOVO  ('2005/06', 'Primeira fase', '2005-10-30', 'Club Atlético Táchira', 'Cenfemaca FC') 1
+   NOVO  ('2005/06', 'Primeira fase', '2005-11-13', 'Deportivo La Fría', 'Cenfemaca FC') 1
+   NOVO  ('2005/06', 'Primeira fase', '2005-11-20', 'Cenfemaca FC', 'Atlético El Piñal') 1
+   NOVO  ('2005/06', 'Primeira fase', '2005-11-27', 'Cenfemaca FC', 'Academia Emeritense') 1
+   NOVO  ('2007/08', 'Apertura', '2007-08-18', 'Unión Liga Municipal', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Apertura', '2007-08-25', 'Cenfemaca FC', 'Deportivo Táchira (reservas)') 1
+   NOVO  ('2007/08', 'Apertura', '2007-09-01', 'UCV Aragua', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Apertura', '2007-09-19', 'Yaracuyanos', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Apertura', '2007-09-16', 'Cenfemaca FC', 'Deportivo Barinas') 1
+   NOVO  ('2007/08', 'Apertura', '2007-09-22', 'Cenfemaca FC', 'Unión Atlético Piar') 1
+   NOVO  ('2007/08', 'Apertura', '2007-09-29', 'Unión Atlético Falcón', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Apertura', '2007-12-04', 'Cenfemaca FC', 'Carabobo FC (reservas)') 1
+   NOVO  ('2007/08', 'Apertura', '2007-11-15', 'Cenfemaca FC', 'Unión Liga Municipal') 1
+   NOVO  ('2007/08', 'Apertura', '', 'Deportivo Táchira (reservas)', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Apertura', '2007-10-27', 'Universitario de Monagas', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Apertura', '2007-11-03', 'Cenfemaca FC', 'Yaracuyanos') 1
+   NOVO  ('2007/08', 'Apertura', '2007-11-10', 'Deportivo Barinas', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Apertura', '2007-11-18', 'Orinoco FC', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Apertura', '2007-11-24', 'Cenfemaca FC', 'Unión Atlético Falcón') 1
+   NOVO  ('2007/08', 'Clausura', '2008-02-09', 'Cenfemaca FC', 'Unión Liga Municipal') 1
+   NOVO  ('2007/08', 'Clausura', '2008-02-13', 'Deportivo Táchira (reservas)', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Clausura', '2008-02-16', 'Cenfemaca FC', 'UCV Aragua') 1
+   NOVO  ('2007/08', 'Clausura', '2008-02-23', 'Cenfemaca FC', 'Yaracuyanos') 1
+   NOVO  ('2007/08', 'Clausura', '2008-03-02', 'Deportivo Barinas', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Clausura', '2008-03-09', 'Unión Atlético Piar', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Clausura', '2008-03-15', 'Cenfemaca FC', 'Unión Atlético Falcón') 1
+   NOVO  ('2007/08', 'Clausura', '2008-03-29', 'Carabobo FC (reservas)', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Clausura', '2008-04-05', 'Unión Liga Municipal', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Clausura', '2008-04-09', 'Cenfemaca FC', 'Deportivo Táchira (reservas)') 1
+   NOVO  ('2007/08', 'Clausura', '2008-04-20', 'Yaracuyanos', 'Cenfemaca FC') 1
+   NOVO  ('2007/08', 'Clausura', '2008-04-26', 'Cenfemaca FC', 'Deportivo Barinas') 1
+   NOVO  ('2007/08', 'Clausura', '2008-05-03', 'Cenfemaca FC', 'Orinoco FC') 1
+   NOVO  ('2007/08', 'Clausura', '2008-05-10', 'Unión Atlético Falcón', 'Cenfemaca FC') 1
+  partida_id trocados 38; ids sumidos 0; ids novos 0 [] []
+    ex.: ['2005-06-0090', '2005-06-0093', '2005-06-0098', '2005-06-0101', '2005-06-0104'] ['2007-08-0154', '2007-08-0160', '2007-08-0164']
+   campo gols_texto: 1
+        2009-10-0097: 'Mar ?' -> ''
+  ARQ clubes: 242->242 linhas; saíram 1, entraram 1
+     - {'cidade': 'Santa Bárbara', 'clube': 'Cenfemeca FC', 'nomes_fonte': 'rsssf:CENFEMACA FC:2007|rsssf:CENFEMECA FC:2005', 'pais': 'VEN', 'regiao': 'Zulia'}
+     + {'cidade': 'Santa Bárbara', 'clube': 'Cenfemaca FC', 'nomes_fonte': 'rsssf:CENFEMACA FC:2007|rsssf:CENFEMECA FC:2005', 'pais': 'VEN', 'regiao': 'Zulia'}
+  ARQ tabelas_publicadas: 807->807 linhas; saíram 3, entraram 3
+     - {'clube': 'Cenfemeca FC', 'derrotas': '6', 'empates': '0', 'fase': 'Primeira fase', 'fonte': 'RSSSF (venez06, linha 1777)', 'gols_contra': '18', 'gols_pro': '12', 'grupo': 'Andino', 'jogos': '9', 'nome_fonte': 'CENFEMECA FC', 'pontos': '9', 'posicao': '5', 'temporada': '2005/06', 'vitorias': '3'}
+     - {'clube': 'Cenfemeca FC', 'derrotas': '6', 'empates': '3', 'fase': 'Apertura', 'fonte': 'RSSSF (venez08, linha 1780)', 'gols_contra': '23', 'gols_pro': '14', 'grupo': 'Centro Occidente', 'jogos': '15', 'nome_fonte': 'CENFEMACA FC', 'pontos': '21', 'posicao': '4', 'temporada': '2007/08', 'vitorias': '6'}
+     - {'clube': 'Cenfemeca FC', 'derrotas': '8', 'empates': '3', 'fase': 'Clausura', 'fonte': 'RSSSF (venez08, linha 2000)', 'gols_contra': '26', 'gols_pro': '11', 'grupo': 'Centro Occidente', 'jogos': '14', 'nome_fonte': 'CENFEMACA FC', 'pontos': '12', 'posicao': '4', 'temporada': '2007/08', 'vitorias': '3'}
+     + {'clube': 'Cenfemaca FC', 'derrotas': '6', 'empates': '0', 'fase': 'Primeira fase', 'fonte': 'RSSSF (venez06, linha 1777)', 'gols_contra': '18', 'gols_pro': '12', 'grupo': 'Andino', 'jogos': '9', 'nome_fonte': 'CENFEMECA FC', 'pontos': '9', 'posicao': '5', 'temporada': '2005/06', 'vitorias': '3'}
+     + {'clube': 'Cenfemaca FC', 'derrotas': '6', 'empates': '3', 'fase': 'Apertura', 'fonte': 'RSSSF (venez08, linha 1780)', 'gols_contra': '23', 'gols_pro': '14', 'grupo': 'Centro Occidente', 'jogos': '15', 'nome_fonte': 'CENFEMACA FC', 'pontos': '21', 'posicao': '4', 'temporada': '2007/08', 'vitorias': '6'}
+     + {'clube': 'Cenfemaca FC', 'derrotas': '8', 'empates': '3', 'fase': 'Clausura', 'fonte': 'RSSSF (venez08, linha 2000)', 'gols_contra': '26', 'gols_pro': '11', 'grupo': 'Centro Occidente', 'jogos': '14', 'nome_fonte': 'CENFEMACA FC', 'pontos': '12', 'posicao': '4', 'temporada': '2007/08', 'vitorias': '3'}
+==================== ven-copa
+  CLASS 2008: 4 difs; top3 base ['Deportivo Anzoátegui', 'Estudiantes de Mérida', 'Unión Atlético San Antonio'] novo ['Deportivo Anzoátegui', 'Estudiantes de Mérida', 'Unión Atlético San Antonio']
+      Atlético Córdoba (Venezuela): novo (38)
+      Atlético Córdova: sumiu (38)
+      Marineros FC: sumiu (34)
+      Marineros de Margarita: novo (34)
+  CLASS 2009: 2 difs; top3 base ['Caracas FC', 'Trujillanos', 'Deportivo Táchira'] novo ['Caracas FC', 'Trujillanos', 'Deportivo Táchira']
+      Atlético Córdoba (Venezuela): novo (44)
+      Atlético Córdova: sumiu (44)
+  CLASS 2017: 2 difs; top3 base ['Mineros de Guayana', 'Zamora FC', 'Ureña SC'] novo ['Mineros de Guayana', 'Zamora FC', 'Ureña SC']
+      Pacairigua: sumiu (27)
+      Pacairigua SC: novo (27)
+  jogos base 1462 novo 1462
+   SUMIU ('2008', 'Primeira fase', '2008-08-27', 'Marineros FC', 'SD Centro Ítalo') 1
+   SUMIU ('2008', 'Primeira fase', '2008-08-27', 'Atlético Córdova', 'Atlético Varyná') 1
+   SUMIU ('2009', 'Primeira fase', '2009-09-02', 'Atlético Córdova', 'Unión Atlético San Antonio') 1
+   SUMIU ('2017', 'Segunda fase', '2017-05-24', 'Pacairigua', 'Tucanes de Amazonas') 1
+   SUMIU ('2017', 'Segunda fase', '2017-05-28', 'Tucanes de Amazonas', 'Pacairigua') 1
+   SUMIU ('2017', 'Terceira fase', '', 'Pacairigua', 'Atlético Venezuela') 1
+   SUMIU ('2017', 'Terceira fase', '', 'Atlético Venezuela', 'Pacairigua') 1
+   NOVO  ('2008', 'Primeira fase', '2008-08-27', 'Marineros de Margarita', 'SD Centro Ítalo') 1
+   NOVO  ('2008', 'Primeira fase', '2008-08-27', 'Atlético Córdoba (Venezuela)', 'Atlético Varyná') 1
+   NOVO  ('2009', 'Primeira fase', '2009-09-02', 'Atlético Córdoba (Venezuela)', 'Unión Atlético San Antonio') 1
+   NOVO  ('2017', 'Segunda fase', '2017-05-24', 'Pacairigua SC', 'Tucanes de Amazonas') 1
+   NOVO  ('2017', 'Segunda fase', '2017-05-28', 'Tucanes de Amazonas', 'Pacairigua SC') 1
+   NOVO  ('2017', 'Terceira fase', '', 'Pacairigua SC', 'Atlético Venezuela') 1
+   NOVO  ('2017', 'Terceira fase', '', 'Atlético Venezuela', 'Pacairigua SC') 1
+  partida_id trocados 7; ids sumidos 0; ids novos 0 [] []
+    ex.: ['2008-0001', '2008-0013', '2009-0010', '2017-0004', '2017-0018'] ['2017-0018', '2017-0037', '2017-0038']
+   campo resultado_especial: 1
+        2014-0007: 'awd' -> 'wo_v'
+   campo observacao: 1
+        2014-0007: 'data entre 05/08/2014 e 13/08/2014 (a página dá só o intervalo)' -> 'W.O.: vitória do Ureña SC (a página dá "w/o"; o Ureña SC joga a rodada seguinte e o Lotería del Táchira não joga mais); data entre 05/08/2014 e 13/08/2014 (a página dá só o intervalo)'
+  ARQ clubes: 165->165 linhas; saíram 4, entraram 4
+     - {'cidade': '', 'clube': 'Atlético Córdova', 'nomes_fonte': 'rsssf:Atl. Córdova:2008|rsssf:Atlético Córdova:2009', 'pais': 'VEN', 'regiao': ''}
+     - {'cidade': '', 'clube': 'Cenfemaca FC', 'nomes_fonte': 'rsssf:Cenfemaca FC:2007', 'pais': 'VEN', 'regiao': ''}
+     - {'cidade': '', 'clube': 'Marineros FC', 'nomes_fonte': 'rsssf:Marineros FC:2008', 'pais': 'VEN', 'regiao': ''}
+     - {'cidade': 'Guatire', 'clube': 'Pacairigua', 'nomes_fonte': 'rsssf:Pacairigua:2017', 'pais': 'VEN', 'regiao': 'Miranda'}
+     + {'cidade': 'Santa Ana', 'clube': 'Atlético Córdoba (Venezuela)', 'nomes_fonte': 'rsssf:Atl. Córdova:2008|rsssf:Atlético Córdova:2009', 'pais': 'VEN', 'regiao': 'Táchira'}
+     + {'cidade': 'Santa Bárbara', 'clube': 'Cenfemaca FC', 'nomes_fonte': 'rsssf:Cenfemaca FC:2007', 'pais': 'VEN', 'regiao': 'Zulia'}
+     + {'cidade': 'Porlamar', 'clube': 'Marineros de Margarita', 'nomes_fonte': 'rsssf:Marineros FC:2008', 'pais': 'VEN', 'regiao': 'Nueva Esparta'}
+     + {'cidade': 'Guatire', 'clube': 'Pacairigua SC', 'nomes_fonte': 'rsssf:Pacairigua:2017', 'pais': 'VEN', 'regiao': 'Miranda'}
+  ARQ gols: 258->258 linhas; saíram 1, entraram 1
+     - {'acrescimo': '', 'clube': 'Atlético Córdova', 'fonte': 'RSSSF', 'jogador': 'Gilbert Bermúdez', 'minuto': '33', 'partida_id': '2008-0013', 'tipo': 'normal'}
+     + {'acrescimo': '', 'clube': 'Atlético Córdoba (Venezuela)', 'fonte': 'RSSSF', 'jogador': 'Gilbert Bermúdez', 'minuto': '33', 'partida_id': '2008-0013', 'tipo': 'normal'}
+  ARQ tabelas_publicadas: 373->373 linhas; saíram 1, entraram 1
+     - {'clube': 'Pacairigua', 'derrotas': '1', 'empates': '0', 'fase': 'Fase de grupos', 'fonte': 'RSSSF (venez2017, linha 719)', 'gols_contra': '6', 'gols_pro': '7', 'grupo': '4', 'jogos': '2', 'nome_fonte': 'Pacairigua', 'pontos': '3', 'posicao': '1', 'temporada': '2017', 'vitorias': '1'}
+     + {'clube': 'Pacairigua SC', 'derrotas': '1', 'empates': '0', 'fase': 'Fase de grupos', 'fonte': 'RSSSF (venez2017, linha 719)', 'gols_contra': '6', 'gols_pro': '7', 'grupo': '4', 'jogos': '2', 'nome_fonte': 'Pacairigua', 'pontos': '3', 'posicao': '1', 'temporada': '2017', 'vitorias': '1'}

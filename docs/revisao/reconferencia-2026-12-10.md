@@ -834,3 +834,17 @@ Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-br
 
 `achados.csv` em 02/01 (2): 3840 achados: 459 abertos (49 altos, 157 médios, 253 baixos), 2853 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
 Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 70, coleta-sulamerica 35, coleta-africa 20, coleta-concacaf 6, inventario 1.
+
+## 50. América do Sul 29166d9b6 (SA18, SA19) e Ásia lote 1, parte 2 (AS21), 02/01/2027
+
+- **América do Sul:** 76d1f5d49 e 29166d9b6 reconferidos contra o d7c683376: nenhuma regressão; os 2 altos (RC5-474, 475)
+  corrigidos; 14 corrigidos, RC5-503 não-é-erro; novos RC5-589 a 592 (baixos). **A coleta fica com 24 abertos e nenhum alto.**
+  D-308 (o bônus fracionário da D-267 na observação). Recarregam pelo 29166d9b6: arg-1, arg-2, arg-3, bol-2, chi-1, chi-2, chi-3,
+  chi-copa, per-1, per-3, uru-3, ven-2, ven-3, ven-copa. Roteiro: `revisao/RC6/brutos/brief-sa-02-01.md`.
+- **Ásia, AS21 (sgp-1, oma-1, jor-1, bhr-1, tkm-1):** 33 de 34 corrigidos (todos os altos), sem regressão; novos RC5-593 a 595
+  (grafias). As 5 sobem pelo commit de cada pacote. Perguntas da Ásia ao Guilherme esperam o AS20 e o AS22. Roteiro:
+  `revisao/RC6/brutos/brief-as-02-01.md`.
+- Recados: 02/01 à América do Sul e ao agente 1 (14º).
+
+`achados.csv` em 02/01 (3): 3847 achados: 418 abertos (39 altos, 144 médios, 235 baixos), 2900 corrigidos, 527 `nao-e-erro`, 2 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 84, banco-painel 72, coleta-brasil 70, coleta-sulamerica 24, coleta-africa 20, coleta-concacaf 6, inventario 1.

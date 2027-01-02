@@ -1,0 +1,62 @@
+### bhr-1: 8e36434a8 -> 0faf1f256
+  edicoes: 70 -> 70
+  partidas: 2875 -> 2875
+  classificacao_final: 354 -> 354
+  gols: 306 -> 306
+  artilheiros: 0 -> 0
+  clubes: 25 -> 25
+  cartoes: 0 -> 0
+  fases: 38 -> 38
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+  1998/99:
+    - ('10', 'Al-Najma de Manama', '18', '3', '4', '11', '17', '34', '13', '', 'rebaixado')
+    + ('10', 'Al-Najma de Manama', '18', '3', '4', '11', '17', '34', '13', '', '')
+  2000/01: só observação mudou
+  2003/04:
+    - ('10', 'Al-Hidd', '18', '2', '4', '12', '16', '45', '10', '', '')
+    + ('10', 'Al-Hidd', '18', '2', '4', '12', '16', '45', '10', '', 'rebaixado')
+  2004/05:
+    - ('9', 'Manama Club', '18', '4', '3', '11', '22', '41', '15', '', '')
+    + ('9', 'Manama Club', '18', '4', '3', '11', '22', '41', '15', '', 'rebaixado')
+  2005/06:
+    - ('10', 'Bahrain Club', '18', '3', '4', '11', '16', '36', '13', '', 'rebaixado')
+    + ('10', 'Bahrain Club', '18', '3', '4', '11', '16', '36', '13', '', '')
+  2006/07:
+    - ('10', 'Malkiya', '22', '4', '10', '8', '22', '30', '22', '', '')
+    + ('10', 'Malkiya', '22', '4', '10', '8', '22', '30', '22', '', 'rebaixado')
+  2008/09:
+    - ('11', 'Al-Hidd', '18', '8', '4', '6', '35', '32', '28', '', '')
+    + ('11', 'Al-Hidd', '18', '8', '4', '6', '35', '32', '28', '', 'rebaixado')
+  2009/10: só observação mudou
+  2023/24:
+    - ('9', 'Al-Hidd', '22', '6', '8', '8', '29', '33', '26', '', '')
+    + ('9', 'Al-Hidd', '22', '6', '8', '8', '29', '33', '26', '', 'rebaixado')
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+   mandante: 5   ex: 201415-0049: 'Busaiteen' -> 'Al-Hala'; 201516-0004: 'Al-Riffa' -> 'East Riffa'; 201516-0078: 'Manama Club' -> 'Al-Ahli de Manama'
+   visitante: 5   ex: 201415-0049: 'Al-Hala' -> 'Busaiteen'; 201516-0004: 'East Riffa' -> 'Al-Riffa'; 201516-0078: 'Al-Ahli de Manama' -> 'Manama Club'
+   observacao: 5   ex: 201415-0049: '' -> 'mando do Soccerway (o Soccerway dá o Al-Hala em casa no mesm'; 201516-0004: '' -> 'mando do Soccerway (o Soccerway dá o East Riffa em casa no m'; 201516-0078: '' -> 'mando do Soccerway (o Soccerway dá o Al-Ahli de Manama em ca'
+   gols_mandante: 1   ex: 201516-0004: '1' -> '0'
+   gols_visitante: 1   ex: 201516-0004: '0' -> '1'
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 5
+    201415-0049 2015-02-07 Busaiteen 0 x 0 Al-Hala -> 2015-02-07 Al-Hala 0 x 0 Busaiteen
+    201516-0004 2015-10-27 Al-Riffa 1 x 0 East Riffa -> 2015-10-27 East Riffa 0 x 1 Al-Riffa
+    201516-0078 2016-04-23 Manama Club 0 x 0 Al-Ahli de Manama -> 2016-04-23 Al-Ahli de Manama 0 x 0 Manama Club
+    202223-0113 2023-04-19 Bahrain Club 0 x 0 Al-Muharraq -> 2023-04-19 Al-Muharraq 0 x 0 Bahrain Club
+    202223-0119 2023-04-27 Al-Ahli de Manama 0 x 0 Al-Shabab de Manama -> 2023-04-27 Al-Shabab de Manama 0 x 0 Al-Ahli de Manama
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

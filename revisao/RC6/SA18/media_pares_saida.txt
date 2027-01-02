@@ -1,0 +1,54 @@
+arg-1 1917 20/21 Banfield 17:33 > Gimnasia de Buenos Aires 23:44 | página: como o pacote
+arg-1 1921 Amateurs 2/3 River Plate 70:31 > Independiente 65:28 | página: como o pacote
+arg-1 1923 Amateurs 10/11 Argentino del Sud 13:19 > Sportivo Buenos Aires 21:29 | página: como a média
+arg-1 1924 Amateurs 3/4 Independiente 48:10 > Platense 30:6 | página: como o pacote
+arg-1 1926 Amateurs 7/8 Sportivo Palermo 51:38 > Vélez Sarsfield 38:27 | página: como o pacote
+arg-1 1927 8/9 Sportivo Barracas 56:39 > Sportivo Palermo 50:34 | página: como o pacote
+arg-1 1927 10/11 Estudiantes 69:46 > River Plate 53:35 | página: como o pacote
+arg-1 1957 6/7 Estudiantes 46:50 > Huracán 46:39 | página: como o pacote
+arg-1 1957 8/9 Newell's Old Boys 38:39 > Independiente 35:31 | página: como o pacote
+arg-1 1958 5/6 Rosario Central 50:43 > River Plate 62:45 | página: como o pacote
+arg-1 1958 10/11 Central Córdoba de Rosario 57:65 > Huracán 46:51 | página: como o pacote
+arg-1 1959 6/7 Atlanta 34:35 > Newell's Old Boys 35:36 | página: como o pacote
+arg-1 1959 8/9 Huracán 46:57 > Boca Juniors 51:44 | página: como a média
+arg-1 1959 13/14 Gimnasia La Plata 49:62 > Argentinos Juniors 46:45 | página: como a média
+arg-1 1960 9/10 Chacarita Juniors 50:53 > Huracán 48:45 | página: como o pacote
+arg-1 1961 15/16 Los Andes 38:65 > Ferro Carril Oeste 38:55 | página: como o pacote
+arg-1 1962 7/8 Huracán 36:35 > Atlanta 34:28 | página: como o pacote
+arg-1 1963 7/8 San Lorenzo 37:46 > Banfield 36:27 | página: como o pacote
+arg-1 1964 6/7 Banfield 34:32 > Racing Club 45:37 | página: como o pacote
+arg-1 1966 16/17 Platense 25:51 > Ferro Carril Oeste 37:64 | página: como o pacote
+arg-1 1967 Nacional 7/8 Lanús 23:26 > Boca Juniors 21:20 | página: como o pacote
+arg-1 1968 Nacional 4/5 Rosario Central 28:11 > Boca Juniors 25:7 | página: como o pacote
+arg-1 1969 Metropolitano 11/12 Platense 33:32 > Gimnasia La Plata 28:27 | sem tabela da página
+arg-1 1969 Nacional 5/6 Quilmes 35:30 > Vélez Sarsfield 22:14 | página: como o pacote
+arg-1 1970 Metropolitano 7/8 Atlanta 29:26 > Banfield 17:14 | página: como o pacote
+arg-1 1970 Metropolitano 10/11 Vélez Sarsfield 27:26 > Racing Club 26:22 | página: como o pacote
+arg-1 1970 Metropolitano 15/16 Quilmes 24:32 > Estudiantes 22:26 | página: como o pacote
+arg-1 {'página: como o pacote': 23, 'página: como a média': 3, 'sem tabela da página': 1}
+arg-2 1928 2/3 Temperley 56:30 > All Boys 67:32 | página: como o pacote
+arg-2 1929 4/5 General San Martín 34:20 > Sportivo Dock Sud 22:9 | página: como o pacote
+arg-2 1929 7/8 Palermo 27:21 > All Boys 25:19 | página: como a média
+arg-2 1929 10/11 Sportivo Acassuso 30:25 > Liberal Argentino 21:16 | página: como o pacote
+arg-2 1931 3/4 Progresista 40:22 > Boca Alumni 31:16 | página: como a média
+arg-2 1935 7/8 Gimnasia La Plata (reservas) 97:49 > Vélez Sarsfield (reservas) 87:41 | página: como o pacote
+arg-2 1935 31/32 Barracas Central 34:80 > Estudiantes de Buenos Aires 42:98 | página: como a média
+arg-2 1936 27/28 Estudiantes de Buenos Aires 43:78 > All Boys 54:95 | página: como a média
+arg-2 1937 7/8 Estudiantes de Buenos Aires 33:32 > Defensores de Belgrano 30:29 | página: como o pacote
+arg-2 1937 12/13 Barracas Central 24:29 > Estudiantil Porteño 26:29 | página: como o pacote
+arg-2 1946 4/5 Sportivo Dock Sud 89:65 > Quilmes 77:52 | página: como o pacote
+arg-2 1947 12/13 Excursionistas 58:68 > Nueva Chicago 77:90 | página: como o pacote
+arg-2 1947 15/16 Almagro 57:77 > Defensores de Belgrano 67:89 | página: como a média
+arg-2 1948 14/15 Unión 46:42 > Central Córdoba de Rosario 54:34 | página: como o pacote
+arg-2 1958 4/5 Los Andes 84:66 > Quilmes 85:62 | página: como o pacote
+arg-2 1958 12/13 Almagro 58:82 > Banfield 77:81 | página: como o pacote
+arg-2 1959 3/4 Unión 63:50 > All Boys 69:54 | página: como o pacote
+arg-2 1959 6/7 Sarmiento 64:68 > Platense 60:50 | página: como o pacote
+arg-2 1959 9/10 Los Andes 58:58 > Nueva Chicago 70:63 | página: como o pacote
+arg-2 1963 2/3 Sarmiento 46:28 > Unión 63:37 | página: como a média
+arg-2 1965 7/8 Temperley 94:62 > Nueva Chicago 75:46 | página: como o pacote
+arg-2 1967 14/15 Nueva Chicago 19:22 > Temperley 27:31 | página: como a média
+arg-2 1968 4/5 Deportivo Morón 34:21 > Arsenal de Sarandí 33:19 | página: como o pacote
+arg-2 1968 14/15 Sarmiento 24:36 > San Telmo 18:26 | página: como o pacote
+arg-2 1968 16/17 Almirante Brown 18:30 > Villa Dálmine 16:25 | página: como o pacote
+arg-2 {'página: como o pacote': 18, 'página: como a média': 7}

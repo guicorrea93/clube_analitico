@@ -1,0 +1,219 @@
+==================== arg-1
+  CLASS 1919 Amateurs: 2 difs; top3 base ['Racing Club', 'Vélez Sarsfield', 'River Plate'] novo ['Racing Club', 'Vélez Sarsfield', 'Atlanta']
+      Atlanta: 4->3
+      River Plate: 3->4
+  jogos base 43695 novo 43695
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo observacao: 32
+        1905-0022: 'W.O.: vitória do Quilmes (a tabela conta a vitória sem gols); awarded lp:wp; jogo repetido (o primeiro foi suspenso)' -> 'W.O.: vitória do Quilmes (a tabela conta a vitória sem gols); awarded lp:wp'
+        1912-federacion-0058: 'W.O.: vitória do Porteño (a tabela conta a vitória sem gols); awarded wp:lp; jogo repetido (o primeiro foi suspenso)' -> 'W.O.: vitória do Porteño (a tabela conta a vitória sem gols); awarded wp:lp'
+        1931-liga-0100: 'W.O.: vitória do Estudiantes (a tabela conta a vitória sem gols); awarded lp:wp; jogo repetido (o primeiro foi suspenso)' -> 'W.O.: vitória do Estudiantes (a tabela conta a vitória sem gols); awarded lp:wp'
+        1931-liga-0155: 'W.O.: vitória do Boca Juniors (a tabela conta a vitória sem gols); awarded wp:lp; jogo repetido (o primeiro foi suspenso)' -> 'W.O.: vitória do Boca Juniors (a tabela conta a vitória sem gols); awarded wp:lp'
+        1931-liga-0183: 'awarded; jogo repetido (o primeiro foi suspenso)' -> 'awarded'
+        1931-asociacion-0110: 'awarded; jogo repetido (o primeiro foi suspenso)' -> 'awarded'
+        1931-asociacion-0111: 'awarded; jogo repetido (o primeiro foi suspenso)' -> 'awarded'
+        1931-asociacion-0127: 'awarded; jogo repetido (o primeiro foi suspenso)' -> 'awarded'
+        1932-liga-0118: 'W.O.: vitória do Vélez Sarsfield (a tabela conta a vitória sem gols); awarded; jogo repetido (o primeiro foi suspenso)' -> 'W.O.: vitória do Vélez Sarsfield (a tabela conta a vitória sem gols); awarded'
+        1932-liga-0130: 'W.O.: vitória do Racing Club (a tabela conta a vitória sem gols); awarded; jogo repetido (o primeiro foi suspenso)' -> 'W.O.: vitória do Racing Club (a tabela conta a vitória sem gols); awarded'
+        1934-liga-0078: 'W.O.: vitória do Gimnasia La Plata (a tabela conta a vitória sem gols); awarded; jogo repetido (o primeiro foi suspenso)' -> 'W.O.: vitória do Gimnasia La Plata (a tabela conta a vitória sem gols); awarded'
+        1934-liga-0079: 'awarded; jogo repetido (o primeiro foi suspenso)' -> 'awarded'
+        1939-0307: 'W.O.: vitória do Boca Juniors (a tabela conta a vitória sem gols); awarded; jogo repetido (o primeiro foi suspenso)' -> 'W.O.: vitória do Boca Juniors (a tabela conta a vitória sem gols); awarded'
+        1955-0202: 'awarded; jogo repetido (o primeiro foi suspenso)' -> 'awarded'
+        1955-0219: 'awarded; jogo repetido (o primeiro foi suspenso)' -> 'awarded'
+        1969-metropolitano-0226: 'W.O.: vitória do Unión (a tabela conta a vitória sem gols); awarded wp-lp; jogo repetido (o primeiro foi suspenso); jogo interzonal' -> 'W.O.: vitória do Unión (a tabela conta a vitória sem gols); awarded wp-lp; jogo interzonal'
+        1970-nacional-0056: 'W.O.: vitória do Chacarita Juniors (a tabela conta a vitória sem gols); awarded lp-wp; jogo repetido (o primeiro foi suspenso); jogo interzonal' -> 'W.O.: vitória do Chacarita Juniors (a tabela conta a vitória sem gols); awarded lp-wp; jogo interzonal'
+        1972-nacional-0109: 'W.O.: vitória do Huracán (a tabela conta a vitória sem gols); awarded lp-wp; jogo repetido (o primeiro foi suspenso)' -> 'W.O.: vitória do Huracán (a tabela conta a vitória sem gols); awarded lp-wp'
+        1974-metropolitano-0170: 'decidido fora de campo; awarded 2-2; jogo repetido (o primeiro foi suspenso)' -> 'decidido fora de campo; awarded 2-2'
+        1974-nacional-0054: 'abandonado ou suspenso; não vale na tabela; at Gimnasia y Tiro,' -> "abandonado ou suspenso; não vale na tabela; at Gimnasia y Tiro, abandoned at 0-3 in 84'"
+        1974-nacional-0194: 'abandonado ou suspenso; não vale na tabela; at General San Martín,' -> "abandonado ou suspenso; não vale na tabela; at General San Martín, abandoned at 0-2 in 74'"
+        1976-nacional-0129: 'awarded; jogo repetido (o primeiro foi suspenso); jogo interzonal' -> 'awarded; jogo interzonal'
+        1997-98-clausura-0061: '{at Ferro Carril Oeste]' -> 'at Ferro Carril Oeste'
+        1997-98-clausura-0189: '{at Vélez Sarsfield]' -> 'at Vélez Sarsfield'
+        2005-06-clausura-0159: 'decidido fora de campo; awarded 0-3; abandoned' -> "decidido fora de campo; awarded 0-3; abandoned at 2-3 in 87'"
+        2005-06-clausura-0190: 'decidido fora de campo; awarded 0-3; abandoned' -> "decidido fora de campo; awarded 0-3; abandoned at 1-3 in 67'"
+        2006-07-clausura-0014: 'decidido fora de campo; awarded 0-2; abandoned' -> "decidido fora de campo; awarded 0-2; abandoned at 1-2 in 88'"
+        2007-08-clausura-0038: 'abandonado ou suspenso; não vale na tabela; abandoned at 3-2' -> "abandonado ou suspenso; não vale na tabela; abandoned at 3-2 in 82' due to rain"
+        2008-09-apertura-0170: "at Boca Juniors, remaining 74']; jogo repetido (o primeiro foi suspenso)" -> "at Boca Juniors, remaining 74'; jogo repetido (o primeiro foi suspenso)"
+        2009-10-clausura-0014: 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0' -> "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 7' due to rain"
+        2009-10-clausura-0015: "in 7' due to rain]" -> ''
+        2014-0042: '{Marcelo A. Bielsa]' -> 'Marcelo A. Bielsa'
+   campo estadio: 4
+        1969-metropolitano-0230: "Quilmes, remaining 38'" -> 'Estádio do Quilmes'
+        1974-nacional-0194: 'General San Martín,' -> 'General San Martín'
+        1997-98-clausura-0061: '' -> 'Estádio do Ferro Carril Oeste'
+        1997-98-clausura-0189: '' -> 'Estádio do Vélez Sarsfield'
+   campo gols_texto: 3
+        2005-06-clausura-0159: "Sebastián Ereros, Mauro Zárate; Martín Palermo,         at 2-3 in 87'" -> 'Sebastián Ereros, Mauro Zárate; Martín Palermo, Matías Silvestre, Daniel Bilos'
+        2005-06-clausura-0190: "Silvio Carrario; Marcelo Gallardo (2), Danilo Ge]       at 1-3 in 67'" -> 'Silvio Carrario; Marcelo Gallardo (2), Danilo Ge'
+        2007-08-clausura-0038: "Sebastián Abreu 17, Diego Buonanotte 27,          in 82' due to rain" -> 'Sebastián Abreu 17, Diego Buonanotte 27, Cristian Nasuti 57; Sebastián Brusco 26, Martín Bravo 62'
+==================== arg-2
+  CLASS 1931: 2 difs; top3 base ['Liberal Argentino', 'All Boys', 'Progresista'] novo ['Liberal Argentino', 'All Boys', 'Progresista']
+      Gutenberg: 13->14
+      San Telmo: 14->13
+  CLASS 1932: 7 difs; top3 base ['Sportivo Dock Sud', 'Sportivo Balcarce', '25 de Mayo'] novo ['Sportivo Dock Sud', 'Sportivo Balcarce', 'Sportivo Acassuso']
+      25 de Mayo: 3->4
+      25 de Mayo jogos 26->25
+      25 de Mayo vitorias 15->14
+      25 de Mayo pontos 35->33
+      Sportivo Acassuso: 4->3
+      Sportsman jogos 1->0
+      Sportsman derrotas 1->0
+  CLASS 1933: 2 difs; top3 base ['Ramsar', '25 de Mayo', 'Marplatense'] novo ['Ramsar', '25 de Mayo', 'Marplatense']
+      Estrella Blanca: 11->10
+      Lomas (Argentina): 10->11
+  CLASS 1940: 2 difs; top3 base ['Argentinos Juniors', 'Sportivo Acassuso', 'Temperley'] novo ['Argentinos Juniors', 'Sportivo Acassuso', 'Temperley']
+      Talleres de Remedios de Escalada: 9->10
+      Unión: 10->9
+  CLASS 1949: 2 difs; top3 base ['Quilmes', 'Colón', 'Unión'] novo ['Quilmes', 'Colón', 'Unión']
+      Sportivo Dock Sud: 6->5
+      Talleres de Remedios de Escalada: 5->6
+  CLASS 1959: 7 difs; top3 base ['Chacarita Juniors', 'Quilmes', 'All Boys'] novo ['Chacarita Juniors', 'Quilmes', 'Unión']
+      All Boys: 3->4
+      Los Andes: 10->9
+      Nueva Chicago: 9->10
+      Platense: 5->7
+      Sarmiento: 7->6
+      Tigre: 6->5
+      Unión: 4->3
+  CLASS 1971: 2 difs; top3 base ['Lanús', 'Arsenal de Sarandí', 'San Telmo'] novo ['Lanús', 'Arsenal de Sarandí', 'San Telmo']
+      Almirante Brown: 8->7
+      Deportivo Morón: 7->8
+  jogos base 39168 novo 39168
+   SUMIU ('2009/10', 'Fase única', '2010-05-12', 'Atlético Rafaela', 'Comisión de Actividades Infantiles') 1
+   NOVO  ('2009/10', 'Fase única', '2010-05-11', 'Atlético Rafaela', 'Comisión de Actividades Infantiles') 1
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo resultado_especial: 1
+        1932-0033: 'wo' -> 'n/p'
+   campo observacao: 7
+        1932-0033: 'W.O.: vitória do 25 de Mayo (a tabela conta a vitória sem gols); annulled' -> 'jogo anulado; annulled'
+        2006-07-0224: "abandonado ou suspenso; não vale na tabela; at Newell's Old Boys, abandoned" -> "abandonado ou suspenso; não vale na tabela; at Newell's Old Boys, abandoned at 1-1 in 88'"
+        2008-09-0354: 'decidido fora de campo; awarded 0-4; abandoned at' -> "decidido fora de campo; awarded 0-4; abandoned at 1-4 in 76'"
+        2008-09-0355: "1-4 in 76']" -> ''
+        2009-10-0260: 'decidido fora de campo; awarded 0-3; abandoned' -> "decidido fora de campo; awarded 0-3; abandoned at 1-3 in 87'"
+        2009-10-0360: 'decidido fora de campo; awarded 0-3; abandoned' -> "decidido fora de campo; awarded 0-3; abandoned at 1-3 in 73'"
+        2009-10-0361: "remaining 45'; jogo repetido (o primeiro foi suspenso); jogo adiado: data da ESPN (a página da RSSSF o põe na rodada original, 2010-05-04)" -> "remaining 45'; jogo repetido (o primeiro foi suspenso)"
+   campo gols_texto: 1
+        2009-10-0360: "May 11]                                             at 1-3 in 73'" -> ''
+   campo data: 1
+        2009-10-0361: '2010-05-12' -> '2010-05-11'
+==================== arg-3
+  jogos base 14341 novo 14341
+   SUMIU ('2006/07', 'Apertura', '2006-09-05', 'San Telmo', 'Temperley') 1
+   NOVO  ('2006/07', 'Apertura', '2006-09-27', 'San Telmo', 'Temperley') 1
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo gols_texto: 1
+        2006-07-0065: "Sep 27]                                   0-0 in 28'" -> ''
+   campo observacao: 3
+        2006-07-0065: 'abandonado ou suspenso; não vale na tabela; at Ferro Carril Oeste, abandoned at' -> "abandonado ou suspenso; não vale na tabela; at Ferro Carril Oeste, abandoned at 0-0 in 28'"
+        2011-12-0279: "[Suspended in 89'; not continued]" -> "Suspended in 89'; not continued"
+        2011-12-0292: 'pontos para o Sarmiento (decisão fora de campo); placar em campo 1-1; [Sarmiento won points 0-1]' -> 'pontos para o Sarmiento (decisão fora de campo); placar em campo 1-1; Sarmiento won points 0-1'
+   campo data: 1
+        2006-07-0066: '2006-09-05' -> '2006-09-27'
+==================== uru-1
+  jogos base 12456 novo 12456
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+==================== uru-2
+  jogos base 6108 novo 6108
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+==================== uru-3
+  CLASS 2000: 2 difs; top3 base ['Colón de Montevideo', 'Oriental de La Paz', 'Huracán de Paso de la Arena'] novo ['Colón de Montevideo', 'Oriental de La Paz', 'Huracán de Paso de la Arena']
+      Colón de Montevideo gols_contra 10->12
+      Platense de Montevideo gols_pro 16->18
+  jogos base 2854 novo 2854
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo observacao: 1
+        2000-0040: 'W.O.: vitória do Colón de Montevideo (a tabela conta a vitória sem gols); terminou 0-2; pontos para o Colón (gols 0-2), porque Carlos López (Platense) não tinha condição de jogo' -> 'pontos para o Colón de Montevideo (decisão fora de campo); placar em campo 0-2; terminou 0-2; pontos para
+==================== chi-1
+  jogos base 22586 novo 22586
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo estadio: 6
+        2005-clausura-0178: 'Juan Canuto Pettengil' -> ''
+        2006-apertura-0065: 'Adolfo López' -> ''
+        2006-apertura-0071: 'Adolfo López' -> ''
+        2006-apertura-0089: 'Arena AufSchalke' -> ''
+        2006-apertura-0126: 'Arena AufSchalke' -> ''
+        2006-clausura-0033: 'Luis Loreto Lira' -> ''
+   campo cidade: 6
+        2005-clausura-0178: 'Itauguá' -> ''
+        2006-apertura-0065: 'Mar del Plata' -> ''
+        2006-apertura-0071: 'Mar del Plata' -> ''
+        2006-apertura-0089: 'Gelsenkirchen' -> ''
+        2006-apertura-0126: 'Gelsenkirchen' -> ''
+        2006-clausura-0033: 'Valera' -> ''
+   campo observacao: 6
+        2005-clausura-0178: '' -> 'a ESPN dá o estádio Juan Canuto Pettengil (Itauguá), fora do Chile (cadastro errado dela): fica sem estádio'
+        2006-apertura-0065: '' -> 'a ESPN dá o estádio Adolfo López (Mar del Plata), fora do Chile (cadastro errado dela): fica sem estádio'
+        2006-apertura-0071: '' -> 'a ESPN dá o estádio Adolfo López (Mar del Plata), fora do Chile (cadastro errado dela): fica sem estádio'
+        2006-apertura-0089: '' -> 'a ESPN dá o estádio Arena AufSchalke (Gelsenkirchen), fora do Chile (cadastro errado dela): fica sem estádio'
+        2006-apertura-0126: '' -> 'a ESPN dá o estádio Arena AufSchalke (Gelsenkirchen), fora do Chile (cadastro errado dela): fica sem estádio'
+        2006-clausura-0033: '' -> 'a ESPN dá o estádio Luis Loreto Lira (Valera), fora do Chile (cadastro errado dela): fica sem estádio'
+==================== chi-2
+  CLASS 2009: 4 difs; top3 base ['Unión San Felipe', 'Santiago Wanderers', 'San Luis de Quillota'] novo ['Unión San Felipe', 'Santiago Wanderers', 'San Luis de Quillota']
+      Deportes Copiapó gols_pro 24->27
+      Deportes Copiapó gols_contra 56->54
+      San Luis de Quillota gols_pro 53->51
+      San Luis de Quillota gols_contra 24->27
+  jogos base 14339 novo 14339
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo observacao: 2
+        1998-0025: 'originally abandoned due to rain' -> 'jogo repetido (o primeiro foi suspenso por chuva)'
+        2009-0002: 'pontos para o Deportes Copiapó (decisão fora de campo); placar em campo 2-0; in Limache; awarded 0-3, originally 2-0' -> 'decidido fora de campo; in Limache; awarded 0-3, originally 2-0; placar em campo 2-0'
+   campo gols_mandante: 1
+        2009-0002: '' -> '0'
+   campo gols_visitante: 1
+        2009-0002: '' -> '3'
+   campo resultado_especial: 1
+        2009-0002: 'wo' -> 'awd'
+==================== chi-3
+  EDICAO 2008 formato: '4 grupos + 2 grupos + pontos corridos' -> '4 grupos + 6 grupos + pontos corridos'
+  jogos base 7564 novo 7564
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo grupo: 86
+        2008-0435: '' -> 'Repechaje'
+        2008-0436: '' -> 'Repechaje'
+        2008-0437: '' -> 'Repechaje'
+        2008-0438: '' -> 'Repechaje'
+        2008-0439: '' -> 'Repechaje'
+        2008-0440: '' -> 'Repechaje'
+        2008-0441: '' -> 'Repechaje'
+        2008-0442: '' -> 'Repechaje'
+        2008-0443: '' -> 'Repechaje'
+        2008-0444: '' -> 'Repechaje'
+        2008-0445: '' -> 'Repechaje'
+        2008-0446: '' -> 'Repechaje'
+        2008-0447: '' -> 'Repechaje'
+        2008-0448: '' -> 'Repechaje'
+        2008-0449: '' -> 'Repechaje'
+        2008-0450: '' -> 'Repechaje'
+        2008-0451: '' -> 'Repechaje'
+        2008-0452: '' -> 'Repechaje'
+        2008-0453: '' -> 'Repechaje'
+        2008-0454: '' -> 'Repechaje'
+        2008-0455: '' -> 'Repechaje'
+        2008-0456: '' -> 'Repechaje'
+        2008-0457: '' -> 'Repechaje'
+        2008-0458: '' -> 'Repechaje'
+        2008-0459: '' -> 'Repechaje'
+        2008-0460: '' -> 'Repechaje'
+        2008-0461: '' -> 'Repechaje'
+        2008-0462: '' -> 'Repechaje'
+        2008-0463: '' -> 'Repechaje'
+        2008-0464: '' -> 'Repechaje'
+        2008-0465: '5' -> 'Repechaje Norte'
+        2008-0466: '5' -> 'Repechaje Norte'
+        2008-0467: '4' -> '1'
+        2008-0468: '4' -> '1'
+        2008-0469: '4' -> '1'
+        2008-0470: '4' -> '2'
+        2008-0473: '4' -> '2'
+        2008-0474: '4' -> '3'
+        2008-0475: '4' -> '3'
+        2008-0477: '4' -> '1'
+   campo observacao: 2
+        2009-0059: 'decidido fora de campo; awarded 0-1, abandoned at' -> "decidido fora de campo; awarded 0-1, abandoned at 1-1 in 30'"
+        2009-0060: "1-1 in 30']" -> ''
+==================== chi-copa
+  jogos base 4199 novo 4199
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo gols_texto: 1
+        2024-0022: 'May ?' -> ''

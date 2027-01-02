@@ -1,0 +1,29 @@
+### jor-1 99cf6ae9f -> 36334c853
+## edições: observação mudada
+  [1986] ANTES: 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
+        AGORA: título decidido num desempate entre o Al-Faisaly e o Al-Wehdat (os dois com 25 pontos), abandonado com 2-0 para o Al-Faisaly no 1º tempo (RSSSF: "abandoned after serious crowd disturbances"); o jogo fica fora (sem placar final); o Al-Wehdat, com saldo melhor, fica em 2º; 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
+  [2002/03] ANTES: 
+        AGORA: rodadas 1 a 4 (20 jogos) em julho de 2002: a página abre com a "Round 1 [Jul 12]", antes das rodadas de agosto de 2002 (antes, julho de 2003)
+  [2003/04] ANTES: fase preliminar em turno único (10 clubes), depois o grupo do título (os 4 primeiros) e o do rebaixamento (os 4 últimos; a RSSSF não tem os resultados: "relegated: Al-Jazeera and Al-Yarmouk"); classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
+        AGORA: fase preliminar em turno único (10 clubes), depois o grupo do título (os 4 primeiros) e o do rebaixamento (os 4 últimos; a RSSSF não tem os resultados: "relegated: Al-Jazeera and Al-Yarmouk"); classificação: cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata)
+  [2025/26] ANTES: três turnos (27 rodadas): cada par joga três vezes, um dos clubes duas em casa; o ogol põe o Al-Baqa'a em dois jogos em 31/10/2025 (o da 9ª rodada, adiado, e o da 10ª)
+        AGORA: três turnos (27 rodadas): cada par joga três vezes, um dos clubes duas em casa; o ogol põe o Al-Baqa'a em dois jogos em 31/10/2025 (o da 9ª rodada, adiado, e o da 10ª): o da 9ª fica com a data do transfermarkt, 20/01/2026 (JOGO_CORRIGE); Shabab Al-Ordon x Al-Ahli de Amman (2025-09-02): corrigido: data do transfermarkt, calendário JO1L 2025 (data/cache/tm-jor-1/2025.html): 2:0 em 25/09/2025 (rodada 8); o ogol dá 02/09/2025; Al-Wehdat x Al-Baqa'a (2025-10-31): corrigido: data do transfermarkt, calendário JO1L 2025 (data/cache/tm-jor-1/2025.html): 4:2 em 20/01/2026 (rodada 9 adiada); o ogol dá 31/10/2025, o dia em que o Al-Baqa'a jogou a rodada 10 com o Al-Sarhan
+## classificação: observação ou situação mudada
+  [1976] 6 Al-Wehdat sit=''->'rebaixado' | ANTES:  | AGORA: rebaixado: perdeu a repescagem para o Al-Jazeera de Amman (RSSSF: "Relegation Playoff Al-Jazira 2-1 Al-Wehdat")
+  [1986] 1 Al-Faisaly de Amman sit='campeao'->'campeao' | ANTES:  | AGORA: campeão num desempate com o Al-Wehdat (os dois com 25 pontos), abandonado com 2-0 para o Al-Faisaly no 1º tempo por briga na torcida (RSSSF: "Faysali won championship after a playoff against Wahdat, which was abandoned after serious crowd disturbances with the score 2-0 to Faysali in the first half"); o jogo fica fora (sem placar final)
+  [1988] 9 Amman sit=''->'rebaixado' | ANTES:  | AGORA: rebaixado: perdeu a repescagem para o Sahab (RSSSF: "Relegation Playoff Sahab w/o Amman [Amman dns]")
+  [1996/97] 10 Al-Qawqazi sit=''->'rebaixado' | ANTES:  | AGORA: rebaixado: RSSSF (jord97): "10.Al Qawqazi 18 7 Relegated"; Wikipédia: "relegated = Al-Qawqazi"; fora de 1997
+  [1996/97] 9 Kfarsoum sit=''->'rebaixado' | ANTES:  | AGORA: rebaixado: RSSSF (jord97): "9.Kfarsum 18 15 Relegated"; Wikipédia: "relegated = Kufrsoum"; fora de 1997
+  [2003/04] 8 Al-Ahli de Amman sit=''->'' | ANTES: primeira fase | AGORA: primeira fase; grupo do rebaixamento (a RSSSF não tem os resultados): ficou na liga
+  [2003/04] 9 Al-Jazeera de Amman sit='rebaixado'->'rebaixado' | ANTES: primeira fase | AGORA: primeira fase; grupo do rebaixamento (a RSSSF não tem os resultados): rebaixado
+  [2003/04] 10 Al-Yarmouk de Amman sit='rebaixado'->'rebaixado' | ANTES: primeira fase | AGORA: primeira fase; grupo do rebaixamento (a RSSSF não tem os resultados): rebaixado
+  [2003/04] 7 Kfarsoum sit=''->'' | ANTES: primeira fase | AGORA: primeira fase; grupo do rebaixamento (a RSSSF não tem os resultados): ficou na liga
+  [2005/06] 8 Shabab Al-Hussein sit=''->'rebaixado' | ANTES:  | AGORA: rebaixado: excluído da liga (RSSSF: "8.Shabab Al-Hussein ... Expelled"; Wikipédia: na lista dos rebaixados, "(expelled)"); fora de 2006/07
+  [2013/14] 11 Al-Arabi de Irbid sit=''->'rebaixado' | ANTES:  | AGORA: rebaixado: perdeu a repescagem para o Mansheyat Bani Hasan (RSSSF: "Relegation Playoff [May 28] Mansheyat 0-0 Arabi [aet, 3-2 pen]")
+## partidas: observação mudada
+  1999-0075 1999-11-04 Al-Jazeera de Amman 1-0 Al-Tura | ANTES:  | AGORA: data incerta (a página: 04/11?)
+  202526-0026 2025-09-25 Shabab Al-Ordon 2-0 Al-Ahli de Amman | ANTES:  | AGORA: corrigido: data do transfermarkt, calendário JO1L 2025 (data/cache/tm-jor-1/2025.html): 2:0 em 25/09/2025 (rodada 8); o ogol dá 02/09/2025
+  202526-0047 2026-01-20 Al-Wehdat 4-2 Al-Baqa'a | ANTES:  | AGORA: corrigido: data do transfermarkt, calendário JO1L 2025 (data/cache/tm-jor-1/2025.html): 4:2 em 20/01/2026 (rodada 9 adiada); o ogol dá 31/10/2025, o dia em que o Al-Baqa'a jogou a rodada 10 com o Al-Sarhan
+## gols: nomes trocados (mesma linha) 1836 1836
+   ('1996/97', 'Al-Faisaly de Amman', 'Jerus Tadrus', 'Jeries Tadros') 1
+  total linhas com nome trocado: 1

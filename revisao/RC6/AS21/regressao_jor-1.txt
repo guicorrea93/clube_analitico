@@ -1,0 +1,102 @@
+### jor-1: 99cf6ae9f -> 36334c853
+  edicoes: 74 -> 74
+  partidas: 4121 -> 4121
+  classificacao_final: 525 -> 525
+  gols: 1836 -> 1836
+  artilheiros: 9 -> 15
+  clubes: 40 -> 40
+  cartoes: 0 -> 0
+  fases: 59 -> 59
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+  1976:
+    - ('6', 'Al-Wehdat', '10', '0', '5', '5', '15', '26', '5', '', '')
+    + ('6', 'Al-Wehdat', '10', '0', '5', '5', '15', '26', '5', '', 'rebaixado')
+  1986: só observação mudou
+  1988:
+    - ('9', 'Amman', '18', '5', '3', '10', '11', '20', '13', '', '')
+    + ('9', 'Amman', '18', '5', '3', '10', '11', '20', '13', '', 'rebaixado')
+  1996/97:
+    - ('10', 'Al-Qawqazi', '18', '1', '4', '13', '12', '47', '7', '', '')
+    - ('9', 'Kfarsoum', '18', '3', '6', '9', '20', '32', '15', '', '')
+    + ('9', 'Kfarsoum', '18', '3', '6', '9', '20', '32', '15', '', 'rebaixado')
+    + ('10', 'Al-Qawqazi', '18', '1', '4', '13', '12', '47', '7', '', 'rebaixado')
+  2003/04:
+    - ('9', 'Al-Yarmouk de Amman', '9', '1', '2', '6', '7', '17', '5', '', 'rebaixado')
+    - ('8', 'Al-Jazeera de Amman', '9', '1', '3', '5', '8', '18', '6', '', 'rebaixado')
+    - ('10', 'Al-Ahli de Amman', '9', '1', '1', '7', '11', '22', '4', '', '')
+    + ('10', 'Al-Yarmouk de Amman', '9', '1', '2', '6', '7', '17', '5', '', 'rebaixado')
+    + ('9', 'Al-Jazeera de Amman', '9', '1', '3', '5', '8', '18', '6', '', 'rebaixado')
+    + ('8', 'Al-Ahli de Amman', '9', '1', '1', '7', '11', '22', '4', '', '')
+  2005/06:
+    - ('8', 'Shabab Al-Hussein', '18', '4', '3', '11', '25', '37', '15', '', '')
+    + ('8', 'Shabab Al-Hussein', '18', '4', '3', '11', '25', '37', '15', '', 'rebaixado')
+  2013/14:
+    - ('11', 'Al-Arabi de Irbid', '22', '7', '4', '11', '29', '36', '25', '', '')
+    + ('11', 'Al-Arabi de Irbid', '22', '7', '4', '11', '29', '36', '25', '', 'rebaixado')
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+   data: 22   ex: 200203-0071: '2003-07-12' -> '2002-07-12'; 200203-0072: '2003-07-12' -> '2002-07-12'; 200203-0073: '2003-07-13' -> '2002-07-13'
+   observacao: 3   ex: 1999-0075: '' -> 'data incerta (a página: 04/11?)'; 202526-0026: '' -> 'corrigido: data do transfermarkt, calendário JO1L 2025 (data'; 202526-0047: '' -> 'corrigido: data do transfermarkt, calendário JO1L 2025 (data'
+   hora: 1   ex: 202526-0047: '17:00' -> ''
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 22, ganharam 0
+    mudou 200203-0071 2003-07-12 -> 2002-07-12 Al-Faisaly de Amman x Ittihad Al-Ramtha
+    mudou 200203-0072 2003-07-12 -> 2002-07-12 Al-Jazeera de Amman x Al-Ramtha
+    mudou 200203-0073 2003-07-13 -> 2002-07-13 Al-Wehdat x Al-Arabi de Irbid
+    mudou 200203-0074 2003-07-13 -> 2002-07-13 Al-Hussein de Irbid x Al-Ahli de Amman
+    mudou 200203-0075 2003-07-13 -> 2002-07-13 Shabab Al-Hussein x Al-Baqa'a
+    mudou 200203-0076 2003-07-19 -> 2002-07-19 Al-Ahli de Amman x Ittihad Al-Ramtha
+    mudou 200203-0077 2003-07-19 -> 2002-07-19 Al-Wehdat x Al-Jazeera de Amman
+    mudou 200203-0078 2003-07-19 -> 2002-07-19 Al-Hussein de Irbid x Shabab Al-Hussein
+    mudou 200203-0079 2003-07-20 -> 2002-07-20 Al-Faisaly de Amman x Al-Arabi de Irbid
+    mudou 200203-0080 2003-07-20 -> 2002-07-20 Al-Ramtha x Al-Baqa'a
+    mudou 200203-0081 2003-07-25 -> 2002-07-25 Al-Wehdat x Al-Baqa'a
+    mudou 200203-0082 2003-07-25 -> 2002-07-25 Ittihad Al-Ramtha x Shabab Al-Hussein
+    mudou 200203-0083 2003-07-26 -> 2002-07-26 Al-Faisaly de Amman x Al-Ahli de Amman
+    mudou 200203-0084 2003-07-26 -> 2002-07-26 Al-Arabi de Irbid x Al-Jazeera de Amman
+    mudou 200203-0085 2003-07-26 -> 2002-07-26 Al-Ramtha x Al-Hussein de Irbid
+    mudou 200203-0086 2003-07-29 -> 2002-07-29 Ittihad Al-Ramtha x Al-Wehdat
+    mudou 200203-0087 2003-07-29 -> 2002-07-29 Al-Jazeera de Amman x Al-Baqa'a
+    mudou 200203-0088 2003-07-30 -> 2002-07-30 Al-Faisaly de Amman x Shabab Al-Hussein
+    mudou 200203-0089 2003-07-30 -> 2002-07-30 Al-Ahli de Amman x Al-Ramtha
+    mudou 200203-0090 2003-07-30 -> 2002-07-30 Al-Hussein de Irbid x Al-Arabi de Irbid
+    mudou 202526-0026 2025-09-02 -> 2025-09-25 Shabab Al-Ordon x Al-Ahli de Amman
+    mudou 202526-0047 2025-10-31 -> 2026-01-20 Al-Wehdat x Al-Baqa'a
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+  2025/26: hora 134->133
+
+## artilheiros
+  - ('1996/97', 'Abdullah Abu Zamaa') 1
+  - ('1996/97', 'Jerus Tadrus') 1
+  - ('2002/03', 'Mahmood Shalabaya') 11
+  - ('2003/04', 'Awadh Ragheb') 6
+  - ('2003/04', 'Hassan Abdulfattah') 6
+  - ('2003/04', 'Thaer Ibrahim') 6
+  - ('2004/05', 'Mustapha Shahda') 12
+  + ('1980', 'Sahil Ghazawy') Al-Hussein de Irbid 14 | lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)
+  + ('1981', 'Khalid Alzaabi') Al-Ramtha 14 | lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)
+  + ('1982', 'Munir Misbah') Al-Hussein de Irbid 9 | lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)
+  + ('1983', 'Ibrahim Sadiya') Amman 13 | lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)
+  + ('1984', 'Jamal Ibrahim') Al-Nasr de Amman 12 | lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)
+  + ('1985', 'Jamal Ibrahim') Al-Nasr de Amman 15 | lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)
+  + ('1986', 'Ratib Al-Dawood') Al-Ramtha 12 | lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)
+  + ('1987', 'Faiz Bidaiwi') Al-Ramtha 9 | lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)
+  + ('1988', 'Faiz Bidaiwi') Al-Ramtha 10 | lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)
+  + ('1990', 'Arif Hussain') Al-Hussein de Irbid 11 | lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)
+  + ('1993/94', 'Jeries Tadros') Al-Faisaly de Amman 19 | lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)
+  + ('1999', 'Bassam Al-Khatib') Al-Ahli de Amman 22 | lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)
+  + ('2004/05', "Ala'a Ibrahim") Al-Wehdat 14 | soma dos gols com autor (281 de 288) e Wikipédia en (top_goalscorer) (D-75)
+  ~ ('2000', 'Jeries Tadros') {'temporada': '2000', 'jogador': 'Jeries Tadros', 'clube': 'Al-Faisaly de Amman', 'gols': '23', 'fonte': 'soma dos gols com autor (299 de 304)'} -> {'temporada': '2000', 'jogador': 'Jeries Tadros', 'clube': 'Al-Faisaly de Amman', 'gols': '23', 'fonte': 'soma dos gols com autor (299 de 304) e lista de artilheiros da RSSSF (D-75)'}
+  ~ ('2001', 'Fadi Lafi') {'temporada': '2001', 'jogador': 'Fadi Lafi', 'clube': 'Al-Wehdat', 'gols': '16', 'fonte': 'soma dos gols com autor (261 de 263)'} -> {'temporada': '2001', 'jogador': 'Fadi Lafi', 'clube': 'Al-Wehdat', 'gols': '16', 'fonte': 'soma dos gols com autor (261 de 263) e Wikipédia en (top_goalscorer) (D-75)'}
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0
