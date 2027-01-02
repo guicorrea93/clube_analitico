@@ -43,7 +43,7 @@ import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_ban import CLUBES, clube  # noqa: E402
 from explicacoes import (ANULADOS_RSSSF, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, GRAFIA_AUTOR, JOGO_CORRIGE,  # noqa: E402
-                         TABELA_RSSSF, VICE, ARTILHEIRO_CONFERE, rebaixamento)
+                         TABELA_RSSSF, VICE, ARTILHEIRO, ARTILHEIRO_CONFERE, GRAFIA_AUTOR_ED, rebaixamento)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -601,7 +601,7 @@ def _da_ficha(x: dict, tp: str) -> dict:
         obs.append(f"data da ficha com o ano errado ({data}): fica o ano da temporada")
         data = tp[:4] + data[4:]
     j = F._novo(x["mandante"], x["visitante"], x["gm"], x["gv"], data, "Wikipédia", "wikipedia:" + tp, obs=obs,
-                publico=x["publico"], awd=bool(vence), vencedor=vence)
+                publico=x["publico"], awd=bool(vence), vencedor=vence, wo=bool(vence))
     g1, g2 = x["gols"]
     sem_nome = any(n.strip("? ") == "" for lado in (g1 or [], g2 or []) for n, _, _ in lado)   # "? {{goal|30}}"
     if x["gm"] is not None and g1 is not None and g2 is not None and (len(g1), len(g2)) == (x["gm"], x["gv"]) \
@@ -804,8 +804,12 @@ def main() -> None:
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
         F.datas_finais(r["jogos"])   # D-259 e D-246 (a data de antes fica em data_ordem: os ids não mudam)
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "",
-                                                  j.get("rodada") or 0))
+        # os jogos acrescentados em 02/01/2027 ficam no fim da temporada (os ids dos outros não mudam)
+        jogos = sorted(r["jogos"], key=lambda j: (bool(j.get("acrescentado")), ordem_fase[j["fase"]], j["grupo"],
+                                                  j.get("data_ordem") or j["data"] or "", j.get("rodada") or 0))
+        for j in jogos:   # as grafias do mesmo jogador num nome só, por temporada e clube (explicacoes.GRAFIA_AUTOR_ED)
+            for g in j["gols"]:
+                g["jogador"] = GRAFIA_AUTOR_ED.get((tp, g["clube"], g["jogador"]), g["jogador"])
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -815,7 +819,19 @@ def main() -> None:
                 obs.append(f"{j['mandante'] if j['pm'] > j['pv'] else j['visitante']} venceu nos pênaltis por "
                            f"{max(j['pm'], j['pv'])}-{min(j['pm'], j['pv'])}")
             esp = ""
-            if j.get("awd"):
+            lado = "m" if j.get("vencedor") == j["mandante"] else "v"
+            if j["gm"] is None and j.get("empate"):   # "drw": empate sem placar (regra comum (a) de 02/01/2027)
+                esp = "emp"
+                if j.get("acrescentado"):
+                    obs.append("acrescentado em 02/01/2027: o id fica depois dos outros da temporada")
+            elif j.get("awd") and j["gm"] is None and j.get("vencedor") and j.get("so_resultado"):
+                esp = f"vit_{lado}"   # "bt": a vitória sem placar conhecido, não W.O. (regra comum (a))
+                obs.append(f"vitória do {j['vencedor']} sem placar conhecido (RSSSF: \"bt\"; a página diz só quem venceu); a "
+                           "tabela conta a vitória sem os gols")
+            elif j.get("awd") and j["gm"] is None and j.get("vencedor") and j.get("wo"):
+                esp = f"wo_{lado}"   # W.O.: o adversário não compareceu (BAN1-003)
+                obs.append(f"vitória do {j['vencedor']} sem gols (o adversário não compareceu); a tabela conta a vitória")
+            elif j.get("awd"):
                 esp = "awd"
                 if j.get("vencedor"):
                     obs.append(f"vitória dada ao {j['vencedor']} sem gols (RSSSF: \"{j['obs_fonte']}\"); fica sem placar")
@@ -846,7 +862,8 @@ def main() -> None:
             nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
         # o artilheiro só com todos os jogos da liga (1987: só o jogo extra do título tem autores)
         n_todos = sum(1 for j in jogos if j["fase"] != "Desempate do título")
-        if gols_ed and autores_ed >= 0.95 * gols_ed and r["esperados"] and n_todos >= r["esperados"]:
+        # (D-75: só com a segunda fonte que confere, explicacoes.ARTILHEIRO_CONFERE)
+        if gols_ed and autores_ed >= 0.95 * gols_ed and r["esperados"] and n_todos >= r["esperados"] and                 tp in ARTILHEIRO_CONFERE:
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:
@@ -857,8 +874,7 @@ def main() -> None:
                 for p_, c in por.items():
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"
-                                              + (f"; {ARTILHEIRO_CONFERE[tp]}" if tp in ARTILHEIRO_CONFERE else "")})
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}); {ARTILHEIRO_CONFERE[tp]}"})
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",
@@ -910,6 +926,15 @@ def main() -> None:
                                       "derrotas", "gols_pro", "gols_contra", "zona"], [])
     escrever("tabelas_publicadas", ["temporada", "fase", "grupo", "posicao", "nome_fonte", "clube", "jogos", "vitorias", "empates",
                                     "derrotas", "gols_pro", "gols_contra", "pontos", "fonte"], pu_l)
+    # o artilheiro pela lista, onde a RSSSF e a Wikipédia se conferem (explicacoes.ARTILHEIRO; BAN1-004)
+    for tp_a, v in ARTILHEIRO.items():
+        if so and tp_a not in so:
+            continue
+        ar_l = [a for a in ar_l if a["temporada"] != tp_a] + [
+            {"temporada": tp_a, "jogador": jog, "clube": clu, "gols": n_a, "fonte": fonte_a}
+            for jog, clu, n_a, fonte_a in (v if isinstance(v, list) else [v])]
+    ordem_tp = {x["tp"]: i for i, x in enumerate(res)}
+    ar_l.sort(key=lambda a: ordem_tp.get(a["temporada"], 0))
     escrever("artilheiros", ["temporada", "jogador", "clube", "gols", "fonte"], ar_l)
     escrever("conferencia", ["temporada", "jogos", "jogos_esperados", "tabelas_conferidas", "tabelas_divergentes", "gols",
                              "gols_com_autor", "observacao"], co_l)

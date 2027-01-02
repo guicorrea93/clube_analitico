@@ -42,8 +42,9 @@ BG Press = Bengal Government Press = EGP Press; Bangladesh Railway = East Bengal
 Bangladesh = East Pakistan Rifles; Adamjee SSC = Adamjee Jute Mills; Fakirerpool YMC = Fakirerpool SC; Mirpur
 Chalantika = Chalantika KC; AFC Uttara = Azampur FC Uttara.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; vitória sem o placar ("bt", o W.O. que a tabela conta
-sem gols) com o vencedor e sem placar; jogo abandonado e repetido: fica o repetido; jogos do clube que desistiu e saiu
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; vitória sem o placar ("bt": `vit_m`, sem gols; 2002 e
+2003/04), empate sem o placar ("drw", "draw": `emp`; 2000 e 1997/98) e W.O. das fichas da Wikipédia (o adversário não
+compareceu: `wo_m`; 1962 a 1964), sem placar, contando na tabela (regra comum de 02/01/2027); jogo abandonado e repetido: fica o repetido; jogos do clube que desistiu e saiu
 da tabela (1962, 1963) ficam de fora; a derrota dada aos dois (2001) fica sem placar. Jogos: a RSSSF; o ogol confere
 e completa o 2º turno de 2010/11 (conferido com o transfermarkt) (o ogol junta os
 dois Mohammedan num clube só de 2008/09 a 2010/11: qual é qual sai da RSSSF, `fontes._mohammedan`); a Wikipédia nas
@@ -53,10 +54,14 @@ temporadas em fases, cada clube com a linha da última fase em que jogou, na ord
 a tabela calculada dos jogos. Pontos por vitória tirados da tabela: 2 até 1983 e de 1987 a 1994, 3 de 1984 a 1986 e de
 1995 em diante; de 2000 a 2002 o empate era decidido nos pênaltis (3, 2 e 1 pontos; o ponto a mais da vitória nos
 pênaltis fica em `ajuste_pontos`). Artilheiro: a soma dos gols com autor quando todos os jogos estão e ao menos 95% dos
-gols têm autor (2008/09 e 2009/10, iguais aos da lista da Wikipédia; as grafias do mesmo jogador juntadas em
-`explicacoes.GRAFIA_AUTOR`). Rebaixado: o marcado na tabela, conferido contra a temporada seguinte e corrigido por prova
-(`explicacoes.REBAIXAMENTO`: 1999 Fakirerpool e Mirpur Chalantika, pela nota da RSSSF depois da repescagem; 2016 Feni e
-Uttar Baridhara, rebaixados pela BFF).
+gols têm autor e a Wikipédia confere (2008/09 e 2009/10; D-75); nas outras, a lista quando a RSSSF e a Wikipédia dão o
+mesmo nome e os mesmos gols (`explicacoes.ARTILHEIRO`: 1987, 1989/90, 1993, 1995, 1997/98, 2001, 2002, 2003/04 e 2007).
+As grafias do mesmo jogador num nome só (`explicacoes.GRAFIA_AUTOR` e `GRAFIA_AUTOR_ED`: no mesmo clube e temporada, e
+entre temporadas seguidas no mesmo clube, D-313). Rebaixado: o marcado na tabela, conferido contra a temporada seguinte e
+corrigido por prova (`explicacoes.REBAIXAMENTO`: 1999 Fakirerpool e Mirpur Chalantika, pela nota da RSSSF depois da
+repescagem; 2016 Feni e Uttar Baridhara, rebaixados pela BFF; 1991/92, os 10 de baixo, pela reforma de 1993, D-113 e
+D-290; 1989/90 Dhaka Wanderers sem a marca, salvo pela ampliação da liga, D-319). Em 1999, o Fakirerpool fica em 9º e o
+Brothers Union em 8º pela posição final da RSSSF (`explicacoes.POSICAO_FINAL`).
 
 **Regras comuns da Ásia (recado da revisão de 30/12/2026):** a rodada só com o intervalo dos dias na página (1999,
 grupo do rebaixamento, 9 jogos) fica sem data, com "data entre 4 e 7/08 (a página dá só o intervalo)" (D-228; nenhuma
@@ -72,7 +77,7 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 
 **Edições sem jogos:** 38 (1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1967, 1968, 1970, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988/89, 1989/90, 1993, 1994, 1995, 1996).
 
-**Resumo:** 3420 jogos, 2878 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 3421 jogos, 2878 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -122,7 +127,7 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 | 1994 | 10 | 0 | 0 | 0 | nenhuma | Abahani de Dhaka | Muktijoddha Sangsad KC |
 | 1995 | 10 | 0 | 0 | 0 | nenhuma | Abahani de Dhaka | Mohammedan de Dhaka |
 | 1996 | 10 | 0 | 0 | 0 | nenhuma | Mohammedan de Dhaka | Abahani de Dhaka |
-| 1997/98 | 10 | 105 | 200 | 0 | RSSSF e Wikipédia | Muktijoddha Sangsad KC | Mohammedan de Dhaka |
+| 1997/98 | 10 | 106 | 200 | 0 | RSSSF e Wikipédia | Muktijoddha Sangsad KC | Mohammedan de Dhaka |
 | 1999 | 10 | 74 | 207 | 0 | RSSSF | Mohammedan de Dhaka | Abahani de Dhaka |
 | 2000 | 10 | 78 | 234 | 0 | RSSSF | Muktijoddha Sangsad KC | Abahani de Dhaka |
 | 2001 | 10 | 78 | 214 | 0 | RSSSF | Abahani de Dhaka | Mohammedan de Dhaka |
@@ -180,11 +185,13 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 
 - Formato: pontos corridos (sem a tabela: só o campeão).
 - Jogos: nenhuma.
+- sem vice: a lista de campeões da Wikipédia en dá o Azad como vice, mas é uma fonte só (a lista da RSSSF não tem o vice de 1953; a Wikipédia bn só lista os campeões).
 
 ### 1954
 
 - Formato: pontos corridos (sem a tabela: só o campeão).
 - Jogos: nenhuma.
+- sem vice: a lista de campeões da Wikipédia en dá o EBG Press como vice, mas é uma fonte só (a lista da RSSSF não tem o vice de 1954; a Wikipédia bn só lista os campeões).
 
 ### 1955
 
@@ -215,6 +222,7 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 
 - Formato: pontos corridos (sem a tabela: só o campeão).
 - Jogos: nenhuma.
+- vice: o Victoria, pela lista da RSSSF; a lista de campeões da Wikipédia en dá o Mohammedan, e não há uma 3ª fonte (a Wikipédia bn só lista os campeões).
 
 ### 1961
 
@@ -381,6 +389,7 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 - Jogos: RSSSF.
 - turno único (15 rodadas, 16 clubes, de 13/05 a 10/09/1987); Abahani e Mohammedan empataram em 27 pontos e jogaram o desempate do título: o jogo do título de 09/09/1987 (0-0) foi anulado: os dois clubes se recusaram a jogar a prorrogação e se declararam campeões juntos; a federação e o comitê da liga não aceitaram, suspenderam os dois capitães por um ano e mandaram repetir o jogo de portões fechados (RSSSF); fica só o jogo extra de 26/10/1987.
 - correção na página da RSSSF: o colchete dos autores do jogo extra do título abre com "{".
+- Artilheiro: Sheikh Mohammad Aslam (Abahani de Dhaka), 14.
 
 ### 1988/89
 
@@ -396,6 +405,7 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 - o Dhaka Wanderers e o Sadharan Bima perderam 1 ponto cada por combinar o resultado (2-2) do jogo entre eles (RSSSF: "1 point deducted for fixing the result").
 - Sadharan Bima CSC: -1 ponto(s) na tabela (RSSSF; punição ou bônus).
 - Dhaka Wanderers: -1 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Artilheiro: Sheikh Mohammad Aslam (Abahani de Dhaka), 11.
 
 ### 1991/92
 
@@ -407,6 +417,7 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 
 - Formato: pontos corridos, 10 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
+- Artilheiro: Oleg Zhivotnikov (Mohammedan de Dhaka), 13.
 
 ### 1994
 
@@ -418,6 +429,7 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 
 - Formato: pontos corridos, 10 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
+- Artilheiro: Imtiaz Ahmed Nakib (Muktijoddha Sangsad KC), 12.
 
 ### 1996
 
@@ -432,11 +444,12 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 
 - Formato: primeira fase em turno e returno (10 clubes), segunda fase em dois grupos (título e rebaixamento) com os pontos da primeira.
 - Jogos: RSSSF e Wikipédia.
-- a tabela da 1ª fase da RSSSF não fecha em si (61 vitórias e 60 derrotas): o Abahani tem 11-6-1, com a vitória do jogo repetido contra o Agrani Bank (13/12/1997), e o Agrani 2-8-8, com o empate do jogo abandonado (10/12/1997); os jogos ficam com o repetido. Brothers Union, Rahmatganj e Fakirerpool têm 1 ou 2 gols de diferença entre a matriz da Wikipédia e a tabela. Na 2ª fase, a RSSSF avisa que os gols do Brothers Union e do Farashganj não batem com a 1ª fase ("[17-24]", "[18-33]"), e o grupo do rebaixamento só tem 5 dos 10 jogos ("Rahmatganj - Victoria" e "Fakirerpool draw Agrani Bank" sem placar).
+- a tabela da 1ª fase da RSSSF não fecha em si (61 vitórias e 60 derrotas): o Abahani tem 11-6-1, com a vitória do jogo repetido contra o Agrani Bank (13/12/1997), e o Agrani 2-8-8, com o empate do jogo abandonado (10/12/1997); os jogos ficam com o repetido. Brothers Union, Rahmatganj e Fakirerpool têm 1 ou 2 gols de diferença entre a matriz da Wikipédia e a tabela. Na 2ª fase, a RSSSF avisa que os gols do Brothers Union e do Farashganj não batem com a 1ª fase ("[17-24]", "[18-33]"), e o grupo do rebaixamento só tem 6 dos 10 jogos (o "Fakirerpool draw Agrani Bank" entra como empate sem placar, regra comum de 02/01/2027; o "Rahmatganj - Victoria", sem resultado, fica de fora).
 - a RSSSF dá 36 pontos ao Abahani na 1ª fase com 11 vitórias e 6 empates (seriam 39) e 42 na tabela final (seriam 45); a Wikipédia também; sem explicação (talvez uma punição).
 - a primeira fase pela matriz de resultados da Wikipédia (a RSSSF só tem parte dos jogos, os "Known results", que dão as datas); as fases finais pela RSSSF.
 - Abahani de Dhaka: -3 ponto(s) na tabela (RSSSF; punição, bônus ou erro da fonte).
-- Diferenças: tabela, Primeira fase, Abahani de Dhaka: RSSSF {'jogos': 18, 'vitorias': 11, 'empates': 6, 'derrotas': 1, 'gols_pro': 19, 'gols_contra': 7}, jogos {'jogos': 18, 'vitorias': 11, 'empates': 6, 'derrotas': 1, 'gols_pro': 20, 'gols_contra': 7}; tabela, Primeira fase, Brothers Union: RSSSF {'jogos': 18, 'vitorias': 6, 'empates': 5, 'derrotas': 7, 'gols_pro': 13, 'gols_contra': 16}, jogos {'jogos': 18, 'vitorias': 6, 'empates': 5, 'derrotas': 7, 'gols_pro': 14, 'gols_contra': 16}; tabela, Primeira fase, Rahmatganj MFS: RSSSF {'jogos': 18, 'vitorias': 3, 'empates': 8, 'derrotas': 7, 'gols_pro': 16, 'gols_contra': 21}, jogos {'jogos': 18, 'vitorias': 3, 'empates': 8, 'derrotas': 7, 'gols_pro': 15, 'gols_contra': 23}; tabela, Primeira fase, Fakirerpool YMC: RSSSF {'jogos': 18, 'vitorias': 4, 'empates': 4, 'derrotas': 10, 'gols_pro': 15, 'gols_contra': 22}, jogos {'jogos': 18, 'vitorias': 4, 'empates': 4, 'derrotas': 10, 'gols_pro': 15, 'gols_contra': 21}; tabela, Primeira fase, Agrani Bank SC: RSSSF {'jogos': 18, 'vitorias': 2, 'empates': 8, 'derrotas': 8, 'gols_pro': 12, 'gols_contra': 20}, jogos {'jogos': 18, 'vitorias': 2, 'empates': 7, 'derrotas': 9, 'gols_pro': 12, 'gols_contra': 21}; tabela, Segunda fase Grupo do título, Abahani de Dhaka: RSSSF {'jogos': 22, 'vitorias': 13, 'empates': 6, 'derrotas': 3, 'gols_pro': 25, 'gols_contra': 11}, jogos {'jogos': 22, 'vitorias': 13, 'empates': 6, 'derrotas': 3, 'gols_pro': 26, 'gols_contra': 11}; tabela, Segunda fase Grupo do título, Farashganj SC: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 5, 'derrotas': 12, 'gols_pro': 18, 'gols_contra': 37}, jogos {'jogos': 22, 'vitorias': 5, 'empates': 5, 'derrotas': 12, 'gols_pro': 18, 'gols_contra': 33}; Segunda fase Grupo do rebaixamento: 5 jogos para 10 esperados; tabela, Segunda fase Grupo do rebaixamento, Rahmatganj MFS: RSSSF {'jogos': 22, 'vitorias': 4, 'empates': 10, 'derrotas': 8, 'gols_pro': 17, 'gols_contra': 24}, jogos {'jogos': 19, 'vitorias': 3, 'empates': 9, 'derrotas': 7, 'gols_pro': 16, 'gols_contra': 24}; tabela, Segunda fase Grupo do rebaixamento, Fakirerpool YMC: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 7, 'derrotas': 10, 'gols_pro': 14, 'gols_contra': 22}, jogos {'jogos': 19, 'vitorias': 4, 'empates': 5, 'derrotas': 10, 'gols_pro': 16, 'gols_contra': 22}; tabela, Segunda fase Grupo do rebaixamento, Arambagh KS: RSSSF {'jogos': 22, 'vitorias': 4, 'empates': 10, 'derrotas': 8, 'gols_pro': 10, 'gols_contra': 19}, jogos {'jogos': 20, 'vitorias': 3, 'empates': 10, 'derrotas': 7, 'gols_pro': 9, 'gols_contra': 18}; tabela, Segunda fase Grupo do rebaixamento, Agrani Bank SC: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 11, 'derrotas': 8, 'gols_pro': 17, 'gols_contra': 22}, jogos {'jogos': 21, 'vitorias': 3, 'empates': 9, 'derrotas': 9, 'gols_pro': 17, 'gols_contra': 23}; tabela, Segunda fase Grupo do rebaixamento, Victoria SC: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 9, 'derrotas': 10, 'gols_pro': 13, 'gols_contra': 25}, jogos {'jogos': 21, 'vitorias': 3, 'empates': 9, 'derrotas': 9, 'gols_pro': 14, 'gols_contra': 24}.
+- Diferenças: tabela, Primeira fase, Abahani de Dhaka: RSSSF {'jogos': 18, 'vitorias': 11, 'empates': 6, 'derrotas': 1, 'gols_pro': 19, 'gols_contra': 7}, jogos {'jogos': 18, 'vitorias': 11, 'empates': 6, 'derrotas': 1, 'gols_pro': 20, 'gols_contra': 7}; tabela, Primeira fase, Brothers Union: RSSSF {'jogos': 18, 'vitorias': 6, 'empates': 5, 'derrotas': 7, 'gols_pro': 13, 'gols_contra': 16}, jogos {'jogos': 18, 'vitorias': 6, 'empates': 5, 'derrotas': 7, 'gols_pro': 14, 'gols_contra': 16}; tabela, Primeira fase, Rahmatganj MFS: RSSSF {'jogos': 18, 'vitorias': 3, 'empates': 8, 'derrotas': 7, 'gols_pro': 16, 'gols_contra': 21}, jogos {'jogos': 18, 'vitorias': 3, 'empates': 8, 'derrotas': 7, 'gols_pro': 15, 'gols_contra': 23}; tabela, Primeira fase, Fakirerpool YMC: RSSSF {'jogos': 18, 'vitorias': 4, 'empates': 4, 'derrotas': 10, 'gols_pro': 15, 'gols_contra': 22}, jogos {'jogos': 18, 'vitorias': 4, 'empates': 4, 'derrotas': 10, 'gols_pro': 15, 'gols_contra': 21}; tabela, Primeira fase, Agrani Bank SC: RSSSF {'jogos': 18, 'vitorias': 2, 'empates': 8, 'derrotas': 8, 'gols_pro': 12, 'gols_contra': 20}, jogos {'jogos': 18, 'vitorias': 2, 'empates': 7, 'derrotas': 9, 'gols_pro': 12, 'gols_contra': 21}; tabela, Segunda fase Grupo do título, Abahani de Dhaka: RSSSF {'jogos': 22, 'vitorias': 13, 'empates': 6, 'derrotas': 3, 'gols_pro': 25, 'gols_contra': 11}, jogos {'jogos': 22, 'vitorias': 13, 'empates': 6, 'derrotas': 3, 'gols_pro': 26, 'gols_contra': 11}; tabela, Segunda fase Grupo do título, Farashganj SC: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 5, 'derrotas': 12, 'gols_pro': 18, 'gols_contra': 37}, jogos {'jogos': 22, 'vitorias': 5, 'empates': 5, 'derrotas': 12, 'gols_pro': 18, 'gols_contra': 33}; Segunda fase Grupo do rebaixamento: 6 jogos para 10 esperados; tabela, Segunda fase Grupo do rebaixamento, Rahmatganj MFS: RSSSF {'jogos': 22, 'vitorias': 4, 'empates': 10, 'derrotas': 8, 'gols_pro': 17, 'gols_contra': 24}, jogos {'jogos': 19, 'vitorias': 3, 'empates': 9, 'derrotas': 7, 'gols_pro': 16, 'gols_contra': 24}; tabela, Segunda fase Grupo do rebaixamento, Fakirerpool YMC: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 7, 'derrotas': 10, 'gols_pro': 14, 'gols_contra': 22}, jogos {'jogos': 20, 'vitorias': 4, 'empates': 6, 'derrotas': 10, 'gols_pro': 16, 'gols_contra': 22}; tabela, Segunda fase Grupo do rebaixamento, Arambagh KS: RSSSF {'jogos': 22, 'vitorias': 4, 'empates': 10, 'derrotas': 8, 'gols_pro': 10, 'gols_contra': 19}, jogos {'jogos': 20, 'vitorias': 3, 'empates': 10, 'derrotas': 7, 'gols_pro': 9, 'gols_contra': 18}; tabela, Segunda fase Grupo do rebaixamento, Agrani Bank SC: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 11, 'derrotas': 8, 'gols_pro': 17, 'gols_contra': 22}, jogos {'jogos': 22, 'vitorias': 3, 'empates': 10, 'derrotas': 9, 'gols_pro': 17, 'gols_contra': 23}; tabela, Segunda fase Grupo do rebaixamento, Victoria SC: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 9, 'derrotas': 10, 'gols_pro': 13, 'gols_contra': 25}, jogos {'jogos': 21, 'vitorias': 3, 'empates': 9, 'derrotas': 9, 'gols_pro': 14, 'gols_contra': 24}.
+- Artilheiro: Imtiaz Ahmed Nakib (Muktijoddha Sangsad KC), 13.
 
 ### 1999
 
@@ -461,24 +474,27 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 - empate decidido nos pênaltis: 3 pontos pela vitória, 2 pela vitória nos pênaltis e 1 pela derrota nos pênaltis ("empates" na tabela = as vitórias e as derrotas nos pênaltis).
 - correção na página da RSSSF: o cabeçalho da data do Abahani 1-0 Mohammedan do grupo do título está sem o colchete de abrir ("Sep 3]"): sem a correção, o jogo herdava a data de cima (31/08, a do jogo repetido).
 - correção na página da RSSSF: o último jogo da repescagem, Farashganj 1-1 Agrani Bank, tem só o mês ("[Sep ?]"): fica sem a data (em setembro, depois de 10/09), em vez de herdar a do jogo de cima.
+- Artilheiro: Emeka Ochilifu (Muktijoddha Sangsad KC), 10; Rezaul Karim Liton (Arambagh KS), 10.
 
 ### 2002
 
 - Formato: primeira fase em turno único (10 clubes), segunda fase em dois grupos (título e rebaixamento) com os pontos da primeira.
 - Jogos: RSSSF.
 - empate decidido nos pênaltis: 3 pontos pela vitória, 2 pela vitória nos pênaltis e 1 pela derrota nos pênaltis ("empates" na tabela = as vitórias e as derrotas nos pênaltis).
+- Artilheiro: Colly Barnes (Abahani de Dhaka), 12.
 
 ### 2003/04
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- a vitória do Arambagh sobre o Dhaka Wanderers na 8ª rodada é um W.O. sem gols ("bt", "[*] w/o goals rd 8"): a tabela da RSSSF não conta gols e a da Wikipédia conta 1-0.
+- a vitória do Arambagh sobre o Dhaka Wanderers na 8ª rodada é uma vitória sem placar conhecido ("bt", "[*] w/o goals rd 8"; vit_m, não W.O.): a tabela da RSSSF não conta gols e a da Wikipédia conta 1-0.
 - o Mohammedan perdeu 1 ponto além do jogo dado ao Muktijoddha, por abandonar o campo na 8ª rodada (RSSSF: "with an additional 1-point deduction for Mohammedan").
 - 5 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
 - Mohammedan de Dhaka: -1 ponto(s) na tabela (RSSSF; punição ou bônus).
 - correção na página da RSSSF: 8ª rodada: o placar dado ("awarded 0-2") está na 2ª linha da nota do jogo abandonado; juntadas numa linha só para o leitor achar o placar dado.
 - Wikipédia: 85 placares iguais, 3 diferentes.
 - Diferenças: 2004-01-19 Arambagh KS 1-0 Victoria SC (Wikipédia 2-0); 2004-01-26 Sheikh Russel KC 2-0 Badda Jagoroni Sangsad (Wikipédia 1-0); 2004-01-27 Abahani de Dhaka 2-1 Mohammedan de Dhaka (Wikipédia 0-1); tabela RSSSF x Wikipédia, Arambagh KS: 18 7-5-6 16-20 x 18 7-5-6 17-20; tabela RSSSF x Wikipédia, Dhaka Wanderers: 18 6-4-8 15-26 x 18 6-4-8 15-27.
+- Artilheiro: Etigo (Mohammedan de Dhaka), 16.
 
 ### 2005
 
@@ -494,6 +510,7 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 - Formato: pontos corridos, 11 clubes.
 - Jogos: RSSSF.
 - correção na página da RSSSF: a posição do Abahani de Chittagong está como "11." (é o 10º; o Rahmatganj é o 11º).
+- Artilheiro: Junior Obagbemiro (Brothers Union), 16.
 
 ### 2008/09
 

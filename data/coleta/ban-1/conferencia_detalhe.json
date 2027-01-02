@@ -44,7 +44,9 @@
 {
 "temporada": "1953",
 "difs": [],
-"obs": [],
+"obs": [
+"sem vice: a lista de campeões da Wikipédia en dá o Azad como vice, mas é uma fonte só (a lista da RSSSF não tem o vice de 1953; a Wikipédia bn só lista os campeões)"
+],
 "conf": {},
 "fonte_jogos": "nenhuma",
 "formato": "pontos corridos (sem a tabela: só o campeão)"
@@ -52,7 +54,9 @@
 {
 "temporada": "1954",
 "difs": [],
-"obs": [],
+"obs": [
+"sem vice: a lista de campeões da Wikipédia en dá o EBG Press como vice, mas é uma fonte só (a lista da RSSSF não tem o vice de 1954; a Wikipédia bn só lista os campeões)"
+],
 "conf": {},
 "fonte_jogos": "nenhuma",
 "formato": "pontos corridos (sem a tabela: só o campeão)"
@@ -100,7 +104,9 @@
 {
 "temporada": "1960",
 "difs": [],
-"obs": [],
+"obs": [
+"vice: o Victoria, pela lista da RSSSF; a lista de campeões da Wikipédia en dá o Mohammedan, e não há uma 3ª fonte (a Wikipédia bn só lista os campeões)"
+],
 "conf": {},
 "fonte_jogos": "nenhuma",
 "formato": "pontos corridos (sem a tabela: só o campeão)"
@@ -444,15 +450,15 @@
 "tabela, Primeira fase, Agrani Bank SC: RSSSF {'jogos': 18, 'vitorias': 2, 'empates': 8, 'derrotas': 8, 'gols_pro': 12, 'gols_contra': 20}, jogos {'jogos': 18, 'vitorias': 2, 'empates': 7, 'derrotas': 9, 'gols_pro': 12, 'gols_contra': 21}",
 "tabela, Segunda fase Grupo do título, Abahani de Dhaka: RSSSF {'jogos': 22, 'vitorias': 13, 'empates': 6, 'derrotas': 3, 'gols_pro': 25, 'gols_contra': 11}, jogos {'jogos': 22, 'vitorias': 13, 'empates': 6, 'derrotas': 3, 'gols_pro': 26, 'gols_contra': 11}",
 "tabela, Segunda fase Grupo do título, Farashganj SC: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 5, 'derrotas': 12, 'gols_pro': 18, 'gols_contra': 37}, jogos {'jogos': 22, 'vitorias': 5, 'empates': 5, 'derrotas': 12, 'gols_pro': 18, 'gols_contra': 33}",
-"Segunda fase Grupo do rebaixamento: 5 jogos para 10 esperados",
+"Segunda fase Grupo do rebaixamento: 6 jogos para 10 esperados",
 "tabela, Segunda fase Grupo do rebaixamento, Rahmatganj MFS: RSSSF {'jogos': 22, 'vitorias': 4, 'empates': 10, 'derrotas': 8, 'gols_pro': 17, 'gols_contra': 24}, jogos {'jogos': 19, 'vitorias': 3, 'empates': 9, 'derrotas': 7, 'gols_pro': 16, 'gols_contra': 24}",
-"tabela, Segunda fase Grupo do rebaixamento, Fakirerpool YMC: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 7, 'derrotas': 10, 'gols_pro': 14, 'gols_contra': 22}, jogos {'jogos': 19, 'vitorias': 4, 'empates': 5, 'derrotas': 10, 'gols_pro': 16, 'gols_contra': 22}",
+"tabela, Segunda fase Grupo do rebaixamento, Fakirerpool YMC: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 7, 'derrotas': 10, 'gols_pro': 14, 'gols_contra': 22}, jogos {'jogos': 20, 'vitorias': 4, 'empates': 6, 'derrotas': 10, 'gols_pro': 16, 'gols_contra': 22}",
 "tabela, Segunda fase Grupo do rebaixamento, Arambagh KS: RSSSF {'jogos': 22, 'vitorias': 4, 'empates': 10, 'derrotas': 8, 'gols_pro': 10, 'gols_contra': 19}, jogos {'jogos': 20, 'vitorias': 3, 'empates': 10, 'derrotas': 7, 'gols_pro': 9, 'gols_contra': 18}",
-"tabela, Segunda fase Grupo do rebaixamento, Agrani Bank SC: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 11, 'derrotas': 8, 'gols_pro': 17, 'gols_contra': 22}, jogos {'jogos': 21, 'vitorias': 3, 'empates': 9, 'derrotas': 9, 'gols_pro': 17, 'gols_contra': 23}",
+"tabela, Segunda fase Grupo do rebaixamento, Agrani Bank SC: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 11, 'derrotas': 8, 'gols_pro': 17, 'gols_contra': 22}, jogos {'jogos': 22, 'vitorias': 3, 'empates': 10, 'derrotas': 9, 'gols_pro': 17, 'gols_contra': 23}",
 "tabela, Segunda fase Grupo do rebaixamento, Victoria SC: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 9, 'derrotas': 10, 'gols_pro': 13, 'gols_contra': 25}, jogos {'jogos': 21, 'vitorias': 3, 'empates': 9, 'derrotas': 9, 'gols_pro': 14, 'gols_contra': 24}"
 ],
 "obs": [
-"a tabela da 1ª fase da RSSSF não fecha em si (61 vitórias e 60 derrotas): o Abahani tem 11-6-1, com a vitória do jogo repetido contra o Agrani Bank (13/12/1997), e o Agrani 2-8-8, com o empate do jogo abandonado (10/12/1997); os jogos ficam com o repetido. Brothers Union, Rahmatganj e Fakirerpool têm 1 ou 2 gols de diferença entre a matriz da Wikipédia e a tabela. Na 2ª fase, a RSSSF avisa que os gols do Brothers Union e do Farashganj não batem com a 1ª fase (\"[17-24]\", \"[18-33]\"), e o grupo do rebaixamento só tem 5 dos 10 jogos (\"Rahmatganj - Victoria\" e \"Fakirerpool draw Agrani Bank\" sem placar)",
+"a tabela da 1ª fase da RSSSF não fecha em si (61 vitórias e 60 derrotas): o Abahani tem 11-6-1, com a vitória do jogo repetido contra o Agrani Bank (13/12/1997), e o Agrani 2-8-8, com o empate do jogo abandonado (10/12/1997); os jogos ficam com o repetido. Brothers Union, Rahmatganj e Fakirerpool têm 1 ou 2 gols de diferença entre a matriz da Wikipédia e a tabela. Na 2ª fase, a RSSSF avisa que os gols do Brothers Union e do Farashganj não batem com a 1ª fase (\"[17-24]\", \"[18-33]\"), e o grupo do rebaixamento só tem 6 dos 10 jogos (o \"Fakirerpool draw Agrani Bank\" entra como empate sem placar, regra comum de 02/01/2027; o \"Rahmatganj - Victoria\", sem resultado, fica de fora)",
 "a RSSSF dá 36 pontos ao Abahani na 1ª fase com 11 vitórias e 6 empates (seriam 39) e 42 na tabela final (seriam 45); a Wikipédia também; sem explicação (talvez uma punição)",
 "a primeira fase pela matriz de resultados da Wikipédia (a RSSSF só tem parte dos jogos, os \"Known results\", que dão as datas); as fases finais pela RSSSF",
 "Abahani de Dhaka: -3 ponto(s) na tabela (RSSSF; punição, bônus ou erro da fonte)"
@@ -521,7 +527,7 @@
 "tabela RSSSF x Wikipédia, Dhaka Wanderers: 18 6-4-8 15-26 x 18 6-4-8 15-27"
 ],
 "obs": [
-"a vitória do Arambagh sobre o Dhaka Wanderers na 8ª rodada é um W.O. sem gols (\"bt\", \"[*] w/o goals rd 8\"): a tabela da RSSSF não conta gols e a da Wikipédia conta 1-0",
+"a vitória do Arambagh sobre o Dhaka Wanderers na 8ª rodada é uma vitória sem placar conhecido (\"bt\", \"[*] w/o goals rd 8\"; vit_m, não W.O.): a tabela da RSSSF não conta gols e a da Wikipédia conta 1-0",
 "o Mohammedan perdeu 1 ponto além do jogo dado ao Muktijoddha, por abandonar o campo na 8ª rodada (RSSSF: \"with an additional 1-point deduction for Mohammedan\")",
 "5 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
 "Mohammedan de Dhaka: -1 ponto(s) na tabela (RSSSF; punição ou bônus)",

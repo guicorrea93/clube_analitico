@@ -69,8 +69,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1962-0031,Ispahani Club,Samad,13,,normal,Wikipédia
 1962-0033,Bangladesh Railway,Mukul,33,,normal,Wikipédia
 1962-0033,Bangladesh Railway,Shankar,54,,normal,Wikipédia
-1962-0034,Wari Club,Mahmood,5,,normal,Wikipédia
-1962-0034,Wari Club,Mahmood,54,,normal,Wikipédia
+1962-0034,Wari Club,Mahmud,5,,normal,Wikipédia
+1962-0034,Wari Club,Mahmud,54,,normal,Wikipédia
 1962-0034,Bangladesh Police,Rouf,12,,normal,Wikipédia
 1962-0035,Azad SC,Batu,24,,normal,Wikipédia
 1962-0036,Ispahani Club,Arun,25,,normal,Wikipédia
@@ -465,7 +465,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1963-0038,Mohammedan de Dhaka,Qayyum,25,,normal,Wikipédia
 1963-0039,Wari Club,Amin,,,normal,Wikipédia
 1963-0039,Wari Club,Mahmud,,,normal,Wikipédia
-1963-0039,Bangladesh Railway,Shankar,,,normal,Wikipédia
+1963-0039,Bangladesh Railway,Shanker,,,normal,Wikipédia
 1963-0040,Dhaka Wanderers,Sikander,2,,normal,Wikipédia
 1963-0040,Dhaka Wanderers,Sikander,9,,normal,Wikipédia
 1963-0040,Dhaka Wanderers,Amin,8,,normal,Wikipédia
@@ -506,9 +506,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1963-0059,Mohammedan de Dhaka,Qayyum,55,,normal,Wikipédia
 1963-0059,Mohammedan de Dhaka,Bashir,56,,normal,Wikipédia
 1963-0059,Azad SC,Muree,14,,normal,Wikipédia
-1963-0061,Central Printing Press,Hossain Ali,,,normal,Wikipédia
-1963-0061,Central Printing Press,Hossain Ali,,,normal,Wikipédia
-1963-0061,Central Printing Press,Hossain Ali,,,normal,Wikipédia
+1963-0061,Central Printing Press,Hussain Ali,,,normal,Wikipédia
+1963-0061,Central Printing Press,Hussain Ali,,,normal,Wikipédia
+1963-0061,Central Printing Press,Hussain Ali,,,normal,Wikipédia
 1963-0061,Central Printing Press,Anil,,,normal,Wikipédia
 1963-0062,Mohammedan de Dhaka,Bashir,2,,normal,Wikipédia
 1963-0062,Mohammedan de Dhaka,Bashir,50,,normal,Wikipédia
@@ -573,7 +573,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1963-0085,Ispahani Club,Samad,21,,normal,Wikipédia
 1963-0085,BG Press,Abul,36,,normal,Wikipédia
 1963-0086,Wari Club,Jamboo,36,,normal,Wikipédia
-1963-0086,Wari Club,Mahmood,52,,normal,Wikipédia
+1963-0086,Wari Club,Mahmud,52,,normal,Wikipédia
 1963-0086,Bangladesh Police,Sattar,12,,normal,Wikipédia
 1963-0087,Dhaka Wanderers,Hanif,12,,normal,Wikipédia
 1963-0087,Dhaka Wanderers,Jamil Akhtar,60,,normal,Wikipédia
@@ -587,7 +587,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1963-0092,Mohammedan de Dhaka,Kabir,48,,normal,Wikipédia
 1963-0092,Mohammedan de Dhaka,Bashir,25,,normal,Wikipédia
 1963-0092,Mohammedan de Dhaka,Qayyum,29,,normal,Wikipédia
-1963-0092,Central Printing Press,Hossain Ali,55,,normal,Wikipédia
+1963-0092,Central Printing Press,Hussain Ali,55,,normal,Wikipédia
 1963-0093,PWD SC,Saiful,,,normal,Wikipédia
 1963-0093,PWD SC,Saiful,,,normal,Wikipédia
 1963-0093,PWD SC,Fakir,,,normal,Wikipédia
@@ -598,7 +598,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1963-0094,Azad SC,Zaman,2,,normal,Wikipédia
 1963-0094,Azad SC,Zaman,58,,normal,Wikipédia
 1963-0094,Azad SC,Batu,35,,normal,Wikipédia
-1963-0095,Ispahani Club,Bistoo,,,normal,Wikipédia
+1963-0095,Ispahani Club,Bishtoo,,,normal,Wikipédia
 1963-0095,Border Guard Bangladesh,Jabbar,,,normal,Wikipédia
 1963-0097,Bangladesh Railway,Bashir,,,normal,Wikipédia
 1963-0097,Bangladesh Railway,Shanker,,,normal,Wikipédia
@@ -735,7 +735,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0024,Dhaka Wanderers,Raymond,22,,normal,Wikipédia
 1964-0024,Dhaka Wanderers,Raymond,40,,normal,Wikipédia
 1964-0024,Dhaka Wanderers,Raymond,52,,normal,Wikipédia
-1964-0024,Dhaka Wanderers,Ameen,30,,penalti,Wikipédia
+1964-0024,Dhaka Wanderers,Amin,30,,penalti,Wikipédia
 1964-0024,Dhaka Wanderers,Aziz,34,,normal,Wikipédia
 1964-0024,Dhaka Wanderers,Khalil,,,normal,Wikipédia
 1964-0026,Bangladesh Railway,Mukul,,,normal,Wikipédia
@@ -898,8 +898,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0083,Fire Service AC,Sharfuddin,48,,normal,Wikipédia
 1964-0083,Fire Service AC,Hafiz,64,,normal,Wikipédia
 1964-0084,Central Printing Press,Shuja,10,,normal,Wikipédia
-1964-0084,Central Printing Press,Hossain Ali,45,,normal,Wikipédia
-1964-0084,Central Printing Press,Hossain Ali,69,,normal,Wikipédia
+1964-0084,Central Printing Press,Hussain Ali,45,,normal,Wikipédia
+1964-0084,Central Printing Press,Hussain Ali,69,,normal,Wikipédia
 1964-0084,Bangladesh Police,Gafur,50,,normal,Wikipédia
 1964-0086,Dhaka Wanderers,Jehangir,48,,normal,Wikipédia
 1964-0086,Dhaka Wanderers,Imam,67,,normal,Wikipédia
@@ -1131,7 +1131,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1965-0040,Victoria SC,Umer,8,,normal,Wikipédia
 1965-0040,Victoria SC,Akbar,60,,normal,Wikipédia
 1965-0040,Dhaka Wanderers,Sattar,27,,normal,Wikipédia
-1965-0040,Dhaka Wanderers,Hasheem Deen,42,,normal,Wikipédia
+1965-0040,Dhaka Wanderers,HashimDeen,42,,normal,Wikipédia
 1965-0041,Mohammedan de Dhaka,Shamsu,33,,normal,Wikipédia
 1965-0041,Mohammedan de Dhaka,Shamsu,68,,normal,Wikipédia
 1965-0041,Mohammedan de Dhaka,Shamsu,69,,normal,Wikipédia
@@ -1228,7 +1228,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1965-0065,Bangladesh Railway,Sudhir,65,,normal,Wikipédia
 1965-0066,Dhaka Wanderers,Jambu,25,,normal,Wikipédia
 1965-0066,Dhaka Wanderers,Jambu,41,,normal,Wikipédia
-1965-0066,Dhaka Wanderers,Ameen,38,,normal,Wikipédia
+1965-0066,Dhaka Wanderers,Amin,38,,normal,Wikipédia
 1965-0066,Dhaka Wanderers,Moosa,,,normal,Wikipédia
 1965-0066,Dhaka Wanderers,Hafiz,,,normal,Wikipédia
 1965-0067,Fire Service AC,Alam,,,normal,Wikipédia
@@ -1253,7 +1253,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1965-0071,Dhaka Wanderers,Ibrahim,67,,normal,Wikipédia
 1965-0072,BG Press,Shahabuddin,27,,normal,Wikipédia
 1965-0072,Central Printing Press,Shuja,49,,normal,Wikipédia
-1965-0073,BG Press,Gazi,12,,normal,Wikipédia
+1965-0073,BG Press,Ghazi,12,,normal,Wikipédia
 1965-0073,BG Press,Selim,22,,normal,Wikipédia
 1965-0074,PWD SC,Saleh,25,,normal,Wikipédia
 1965-0074,PWD SC,Jani,42,,normal,Wikipédia
@@ -1321,7 +1321,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1965-0097,Central Printing Press,Aziz,48,,normal,Wikipédia
 1965-0097,Central Printing Press,Jhunu,,,normal,Wikipédia
 1965-0097,Bangladesh Railway,Mukul,,,normal,Wikipédia
-1965-0098,Wari Club,Muhammad Hussain,12,,penalti,Wikipédia
+1965-0098,Wari Club,Mohammad Hussain,12,,penalti,Wikipédia
 1965-0098,Wari Club,Jamil Akhtar,16,,normal,Wikipédia
 1965-0098,Wari Club,Faiz,22,,normal,Wikipédia
 1965-0098,Dhaka Wanderers,Rahmatullah,65,,normal,Wikipédia
@@ -1350,10 +1350,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1965-0105,Azad SC,Nazrul,55,,normal,Wikipédia
 1965-0105,BG Press,Selim,60,,normal,Wikipédia
 1965-0106,Central Printing Press,Jhunu,25,,normal,Wikipédia
-1965-0106,Central Printing Press,Hossain Ali,30,,normal,Wikipédia
-1965-0106,Central Printing Press,Hossain Ali,40,,normal,Wikipédia
+1965-0106,Central Printing Press,Hussain Ali,30,,normal,Wikipédia
+1965-0106,Central Printing Press,Hussain Ali,40,,normal,Wikipédia
 1965-0106,Rahmatganj MFS,Protul,16,,normal,Wikipédia
-1965-0106,Rahmatganj MFS,Mahmood,50,,normal,Wikipédia
+1965-0106,Rahmatganj MFS,Mahmud,50,,normal,Wikipédia
 1965-0106,Rahmatganj MFS,Afzal,51,,normal,Wikipédia
 1965-0107,Mohammedan de Dhaka,Abid,4,,normal,Wikipédia
 1965-0109,Bangladesh Police,Khokor,3,,normal,Wikipédia
@@ -1421,7 +1421,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1966-0007,Team BJMC,Imam,12,,normal,Wikipédia
 1966-0007,Team BJMC,Imam,25,,normal,Wikipédia
 1966-0007,Team BJMC,Imam,45,,normal,Wikipédia
-1966-0008,BG Press,Mahmood,2,,normal,Wikipédia
+1966-0008,BG Press,Mahmud,2,,normal,Wikipédia
 1966-0009,Dhaka Wanderers,Umer,4,,normal,Wikipédia
 1966-0009,Dhaka Wanderers,Abbas,14,,normal,Wikipédia
 1966-0009,Dhaka Wanderers,Abbas,60,,normal,Wikipédia
@@ -1448,7 +1448,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1966-0019,Bangladesh Railway,Alok,,,normal,Wikipédia
 1966-0020,Dhaka Wanderers,Hafiz,51,,normal,Wikipédia
 1966-0020,PWD SC,Kanu,38,,penalti,Wikipédia
-1966-0021,BG Press,Mahmood,24,,normal,Wikipédia
+1966-0021,BG Press,Mahmud,24,,normal,Wikipédia
 1966-0021,BG Press,Bhutto,50,,normal,Wikipédia
 1966-0022,Team BJMC,Jabbar,17,,normal,Wikipédia
 1966-0022,Team BJMC,Hashim,25,,normal,Wikipédia
@@ -1457,7 +1457,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1966-0023,Mohammedan de Dhaka,Abdullah,36,,normal,Wikipédia
 1966-0023,Mohammedan de Dhaka,Bashir,48,,normal,Wikipédia
 1966-0024,Fire Service AC,Alam,38,,normal,Wikipédia
-1966-0024,Fire Service AC,Abul Hossain,67,,normal,Wikipédia
+1966-0024,Fire Service AC,Abul Hussain,67,,normal,Wikipédia
 1966-0024,Rahmatganj MFS,Nazir,55,,normal,Wikipédia
 1966-0025,Azad SC,Baber,55,,normal,Wikipédia
 1966-0025,Azad SC,Debu,61,,normal,Wikipédia
@@ -1499,7 +1499,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1966-0037,Wari Club,Tapan Chowdhury,43,,normal,Wikipédia
 1966-0039,Rahmatganj MFS,Nazir,47,,normal,Wikipédia
 1966-0039,Rahmatganj MFS,Nazir,65,,normal,Wikipédia
-1966-0041,Fire Service AC,Abul Hossain,,,normal,Wikipédia
+1966-0041,Fire Service AC,Abul Hussain,,,normal,Wikipédia
 1966-0041,Fire Service AC,Samad,,,normal,Wikipédia
 1966-0041,Fire Service AC,Alam,,,normal,Wikipédia
 1966-0041,Bangladesh Police,Sattar,,,normal,Wikipédia
@@ -1596,7 +1596,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1966-0074,Dhaka Wanderers,Abbas,65,,normal,Wikipédia
 1966-0074,Dhaka Wanderers,Umer,55,,normal,Wikipédia
 1966-0074,Dhaka Wanderers,Umer,60,,normal,Wikipédia
-1966-0075,Bangladesh Railway,Wasiur Rahman,34,,normal,Wikipédia
+1966-0075,Bangladesh Railway,Waisur Rahman,34,,normal,Wikipédia
 1966-0075,Wari Club,Jamil,19,,normal,Wikipédia
 1966-0077,Bangladesh Police,Nazir,38,,normal,Wikipédia
 1966-0078,Victoria SC,Khaled,43,,normal,Wikipédia
@@ -1623,7 +1623,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1966-0083,Team BJMC,Salimullah,35,,normal,Wikipédia
 1966-0083,Team BJMC,Akbar,67,,normal,Wikipédia
 1966-0084,BG Press,Mahmud,,,normal,Wikipédia
-1966-0084,BG Press,Shibili,,,normal,Wikipédia
+1966-0084,BG Press,Shibli,,,normal,Wikipédia
 1966-0084,Azad SC,Nazrul,,,normal,Wikipédia
 1966-0085,Mohammedan de Dhaka,Ghafoor,22,,normal,Wikipédia
 1966-0085,Mohammedan de Dhaka,Ghafoor,65,,normal,Wikipédia
@@ -1791,9 +1791,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1966-0130,Bangladesh Police,Mobin,38,,normal,Wikipédia
 1966-0130,Bangladesh Police,Mobin,65,,normal,Wikipédia
 1966-0131,Dhaka Wanderers,Yousuf Jr.,8,,normal,Wikipédia
-1966-0131,Fire Service AC,Sarfuddin,48,,normal,Wikipédia
+1966-0131,Fire Service AC,Sharfuddin,48,,normal,Wikipédia
 1966-0133,BG Press,Mahmud,22,,normal,Wikipédia
-1966-0133,Central Printing Press,Kambil,14,,normal,Wikipédia
+1966-0133,Central Printing Press,Kamil,14,,normal,Wikipédia
 1966-0134,Team BJMC,Habib,16,,normal,Wikipédia
 1966-0134,Team BJMC,Habib,62,,normal,Wikipédia
 1966-0134,Team BJMC,Tulu,26,,normal,Wikipédia
@@ -1809,9 +1809,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1966-0136,Bangladesh Railway,Wasl,30,,normal,Wikipédia
 1966-0137,Mohammedan de Dhaka,Bashir,15,,normal,Wikipédia
 1966-0137,Mohammedan de Dhaka,Abdullah,38,,normal,Wikipédia
-1966-0138,Fire Service AC,Sarfuddin,25,,normal,Wikipédia
+1966-0138,Fire Service AC,Sharfuddin,25,,normal,Wikipédia
 1966-0138,Fire Service AC,Tasilm,60,,normal,Wikipédia
-1966-0138,Fire Service AC,Sova,69,,normal,Wikipédia
+1966-0138,Fire Service AC,Shova,69,,normal,Wikipédia
 1966-0139,Team BJMC,Hashim,15,,normal,Wikipédia
 1966-0139,Team BJMC,Jabbar,26,,normal,Wikipédia
 1966-0139,Team BJMC,Habib,46,,normal,Wikipédia
@@ -1913,7 +1913,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1969-0027,Wari Club,Aziz,13,,normal,Wikipédia
 1969-0027,Wari Club,Jamil,44,,normal,Wikipédia
 1969-0027,BG Press,Tajul,25,,normal,Wikipédia
-1969-0027,BG Press,Subhash,63,,normal,Wikipédia
+1969-0027,BG Press,Subash,63,,normal,Wikipédia
 1969-0028,Dilkusha SC,Abid,3,,normal,Wikipédia
 1969-0028,Dilkusha SC,Moosa,,,normal,Wikipédia
 1969-0028,Dilkusha SC,Moosa,,,normal,Wikipédia
@@ -1929,7 +1929,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1969-0032,Wari Club,Lutfar,24,,normal,Wikipédia
 1969-0032,Bangladesh Police,Fazlu,43,,normal,Wikipédia
 1969-0033,Mohammedan de Dhaka,Shamsu,34,,normal,Wikipédia
-1969-0033,East End Club,Shahabuddin,2,,normal,Wikipédia
+1969-0033,East End Club,Sahabuddin,2,,normal,Wikipédia
 1969-0034,BG Press,Subash,30,,normal,Wikipédia
 1969-0034,BG Press,Subash,37,,normal,Wikipédia
 1969-0034,Azad SC,Nazrul,36,,normal,Wikipédia
@@ -2053,7 +2053,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1969-0071,Team BJMC,Aslam,30,,normal,Wikipédia
 1969-0072,Dilkusha SC,Salahuddin,43,,normal,Wikipédia
 1969-0072,Dilkusha SC,Qadir,61,,normal,Wikipédia
-1969-0072,BG Press,Shubash,21,,normal,Wikipédia
+1969-0072,BG Press,Subash,21,,normal,Wikipédia
 1969-0073,Azad SC,Bilal,12,,normal,Wikipédia
 1969-0073,Azad SC,Bilal,57,,normal,Wikipédia
 1969-0074,Fire Service AC,Amin,48,,normal,Wikipédia
@@ -2117,7 +2117,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1969-0095,Wari Club,Aziz,25,,normal,Wikipédia
 1969-0095,Wari Club,Aziz,57,,normal,Wikipédia
 1969-0096,Rahmatganj MFS,Sultan,13,,normal,Wikipédia
-1969-0096,Rahmatganj MFS,Ghafur,34,,normal,Wikipédia
+1969-0096,Rahmatganj MFS,Gafur,34,,normal,Wikipédia
 1969-0096,Dhaka Wanderers,Kader,,,normal,Wikipédia
 1969-0097,East End Club,Amalesh,13,,normal,Wikipédia
 1969-0097,East End Club,Jahangir,60,,normal,Wikipédia
@@ -2168,7 +2168,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1969-0109,Mohammedan de Dhaka,Idrees Sr.,50,,normal,Wikipédia
 1969-0109,Mohammedan de Dhaka,Idrees Sr.,64,,normal,Wikipédia
 1969-0109,Mohammedan de Dhaka,Tipu,18,,normal,Wikipédia
-1969-0109,East End Club,Amolesh,63,,normal,Wikipédia
+1969-0109,East End Club,Amalesh,63,,normal,Wikipédia
 1969-0110,Rahmatganj MFS,Mala,,,normal,Wikipédia
 1969-0110,Rahmatganj MFS,Sultan,30,,normal,Wikipédia
 1969-0111,Team BJMC,Musa,10,,normal,Wikipédia
@@ -2216,8 +2216,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0003,Abahani de Khulna,Mehdi Hasan Pashbon,78,,normal,RSSSF
 200809-0003,Abahani de Khulna,Kazi Manjurul,1,,normal,RSSSF
 200809-0004,Sheikh Russel KC,Alfaz Ahmed,5,,normal,RSSSF
-200809-0004,Sheikh Russel KC,Youness Touati,55,,normal,RSSSF
-200809-0004,Sheikh Russel KC,Youness Touati,85,,penalti,RSSSF
+200809-0004,Sheikh Russel KC,Touati Youness,55,,normal,RSSSF
+200809-0004,Sheikh Russel KC,Touati Youness,85,,penalti,RSSSF
 200809-0004,Farashganj SC,Kabir Hossain,17,,penalti,RSSSF
 200809-0004,Farashganj SC,Yusuf,77,,normal,RSSSF
 200809-0005,Brothers Union,Michael Oniya,44,,normal,RSSSF
@@ -2226,7 +2226,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0006,Mohammedan de Dhaka,Hedayetullah Robin,13,,normal,RSSSF
 200809-0006,Mohammedan de Dhaka,Arman Aziz,52,,normal,RSSSF
 200809-0007,Abahani de Dhaka,Abul Hossain,42,,normal,RSSSF
-200809-0008,Abahani de Chittagong,Sakhawat Hossain Rony,77,,normal,RSSSF
+200809-0008,Abahani de Chittagong,Shakhawat Hossain Rony,77,,normal,RSSSF
 200809-0009,Mohammedan de Chittagong,Camara,57,,penalti,RSSSF
 200809-0009,Sheikh Russel KC,Alfaz Ahmed,37,,normal,RSSSF
 200809-0010,Abahani de Khulna,Mehdi Hasan Pashbon,74,,normal,RSSSF
@@ -2239,7 +2239,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0012,Abahani de Dhaka,Zahid Hasan Emily,12,,normal,RSSSF
 200809-0012,Abahani de Dhaka,Emeka Christian Jbe,32,,normal,RSSSF
 200809-0013,Brothers Union,Michael Oniya,34,,normal,RSSSF
-200809-0014,Muktijoddha Sangsad KC,Almol Hossain Bidyut,28,,penalti,RSSSF
+200809-0014,Muktijoddha Sangsad KC,Azmal Hossain Biddyut,28,,penalti,RSSSF
 200809-0014,Arambagh KS,Imrul Hossain Emu,86,,normal,RSSSF
 200809-0014,Arambagh KS,Sirajul Karim,90,3,normal,RSSSF
 200809-0015,Sheikh Russel KC,Mohammad Monwar,6,,normal,RSSSF
@@ -2291,12 +2291,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0034,Mohammedan de Dhaka,Alamu Bukola Olalekan,46,,normal,RSSSF
 200809-0034,Sheikh Russel KC,Alfaz Ahmed,76,,normal,RSSSF
 200809-0037,Muktijoddha Sangsad KC,Walid Khan,4,,normal,RSSSF
-200809-0038,Abahani de Chittagong,Sakhawat Hossain Rony,30,,normal,RSSSF
+200809-0038,Abahani de Chittagong,Shakhawat Hossain Rony,30,,normal,RSSSF
 200809-0039,Mohammedan de Chittagong,Raphael Sagno,63,,normal,RSSSF
 200809-0040,Abahani de Dhaka,Emeka Christian Jbe,40,,normal,RSSSF
 200809-0040,Abahani de Dhaka,Emeka Christian Jbe,55,,normal,RSSSF
 200809-0040,Mohammedan de Dhaka,Alamu Bukola Olalekan,20,,normal,RSSSF
-200809-0040,Mohammedan de Dhaka,Hedeyatullah Robin,90,1,normal,RSSSF
+200809-0040,Mohammedan de Dhaka,Hedayetullah Robin,90,1,normal,RSSSF
 200809-0041,Brothers Union,Atiqur Rahman Meshu,72,,normal,RSSSF
 200809-0041,Sheikh Russel KC,Maksudul Alam Bulbul,48,,normal,RSSSF
 200809-0041,Sheikh Russel KC,Touati Youness,90,,normal,RSSSF
@@ -2323,8 +2323,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0050,Rahmatganj MFS,Nche Francis,90,1,normal,RSSSF
 200809-0051,Abahani de Chittagong,Mithun Chowdhury,21,,normal,RSSSF
 200809-0051,Abahani de Chittagong,Mostofa Kaba,52,,contra,RSSSF
-200809-0051,Abahani de Chittagong,Sakhawat Hossain Rony,57,,normal,RSSSF
-200809-0051,Abahani de Chittagong,Sakhawat Hossain Rony,76,,penalti,RSSSF
+200809-0051,Abahani de Chittagong,Shakhawat Hossain Rony,57,,normal,RSSSF
+200809-0051,Abahani de Chittagong,Shakhawat Hossain Rony,76,,penalti,RSSSF
 200809-0052,Mohammedan de Dhaka,Hazem Mahmood,34,,normal,RSSSF
 200809-0053,Brothers Union,Henry Quaye,23,,normal,RSSSF
 200809-0053,Brothers Union,Henry Quaye,31,,normal,RSSSF
@@ -2355,14 +2355,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0065,Abahani de Khulna,Rezaul Karim,81,,normal,RSSSF
 200809-0065,Sheikh Russel KC,Alfaz Ahmed,64,,penalti,RSSSF
 200809-0065,Sheikh Russel KC,Monwar Hossain,67,,normal,RSSSF
-200809-0065,Sheikh Russel KC,Maksudum Alam Bulbul,84,,normal,RSSSF
+200809-0065,Sheikh Russel KC,Maksudul Alam Bulbul,84,,normal,RSSSF
 200809-0066,Mohammedan de Dhaka,Alamu Bukola Olalekan,2,,normal,RSSSF
 200809-0066,Mohammedan de Dhaka,Alamu Bukola Olalekan,8,,normal,RSSSF
 200809-0066,Mohammedan de Dhaka,Alamu Bukola Olalekan,30,,normal,RSSSF
 200809-0066,Mohammedan de Dhaka,Abdul Baten Komol,15,,normal,RSSSF
 200809-0066,Mohammedan de Dhaka,Abdul Baten Komol,63,,normal,RSSSF
 200809-0067,Rahmatganj MFS,Idris Kasirye,41,,normal,RSSSF
-200809-0067,Rahmatganj MFS,Jakir Hossain,62,,normal,RSSSF
+200809-0067,Rahmatganj MFS,Zakir Hossain,62,,normal,RSSSF
 200809-0067,Mohammedan de Chittagong,Akbar Hossain Ridon,4,,normal,RSSSF
 200809-0067,Mohammedan de Chittagong,Raphael Sagno,43,,normal,RSSSF
 200809-0067,Mohammedan de Chittagong,Nur Hossain Doulat,45,,normal,RSSSF
@@ -2384,14 +2384,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0070,Brothers Union,Henry Quaye,22,,normal,RSSSF
 200809-0070,Arambagh KS,Sayeed Hossain Surat,45,,normal,RSSSF
 200809-0071,Mohammedan de Chittagong,Raphael Sagno,54,,normal,RSSSF
-200809-0071,Mohammedan de Chittagong,Tauhidul Islam,71,,normal,RSSSF
+200809-0071,Mohammedan de Chittagong,Touhidul Islam,71,,normal,RSSSF
 200809-0071,Mohammedan de Chittagong,Anthony Pele Doe,88,,normal,RSSSF
 200809-0071,Farashganj SC,Mamun,90,2,normal,RSSSF
 200809-0072,Abahani de Khulna,Kazi Manjurul,12,,normal,RSSSF
 200809-0072,Rahmatganj MFS,Idris Kasirye,51,,normal,RSSSF
 200809-0072,Rahmatganj MFS,Idris Kasirye,72,,normal,RSSSF
 200809-0072,Rahmatganj MFS,Idris Kasirye,80,,normal,RSSSF
-200809-0072,Rahmatganj MFS,Niche Francis,57,,normal,RSSSF
+200809-0072,Rahmatganj MFS,Nche Francis,57,,normal,RSSSF
 200809-0073,Abahani de Dhaka,Waly Faisal,45,,normal,RSSSF
 200809-0074,Mohammedan de Dhaka,Nasir Hossain,24,,normal,RSSSF
 200809-0074,Mohammedan de Dhaka,Alamu Bukola Olalekan,32,,normal,RSSSF
@@ -2401,11 +2401,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0075,Sheikh Russel KC,Samir Omari,66,,normal,RSSSF
 200809-0075,Sheikh Russel KC,Alfaz Ahmed,72,,normal,RSSSF
 200809-0075,Sheikh Russel KC,Alfaz Ahmed,90,,normal,RSSSF
-200809-0076,Farashganj SC,Anamul Haque,36,,normal,RSSSF
-200809-0076,Farashganj SC,Anamul Haque,49,,normal,RSSSF
-200809-0076,Farashganj SC,Anamul Haque,62,,normal,RSSSF
-200809-0076,Farashganj SC,Anamul Haque,63,,normal,RSSSF
-200809-0076,Farashganj SC,Anamul Haque,70,,normal,RSSSF
+200809-0076,Farashganj SC,Enamul Haque,36,,normal,RSSSF
+200809-0076,Farashganj SC,Enamul Haque,49,,normal,RSSSF
+200809-0076,Farashganj SC,Enamul Haque,62,,normal,RSSSF
+200809-0076,Farashganj SC,Enamul Haque,63,,normal,RSSSF
+200809-0076,Farashganj SC,Enamul Haque,70,,normal,RSSSF
 200809-0076,Farashganj SC,Naimur Rahman Shahed,48,,normal,RSSSF
 200809-0076,Farashganj SC,Naimur Rahman Shahed,89,,normal,RSSSF
 200809-0077,Abahani de Chittagong,Ismail Jahed,22,,normal,RSSSF
@@ -2432,7 +2432,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0088,Brothers Union,Shakil Ahmed,10,,normal,RSSSF
 200809-0088,Brothers Union,Zahid Hossain,66,,normal,RSSSF
 200809-0089,Mohammedan de Dhaka,Alamu Bukola Olalekan,62,,normal,RSSSF
-200809-0090,Abahani de Dhaka,Awadu Ibrahim,9,,normal,RSSSF
+200809-0090,Abahani de Dhaka,Awudu Ibrahim,9,,normal,RSSSF
 200809-0091,Abahani de Chittagong,Mithun Chowdhury,21,,normal,RSSSF
 200809-0091,Abahani de Chittagong,Mithun Chowdhury,49,,normal,RSSSF
 200809-0091,Abahani de Chittagong,Mithun Chowdhury,85,,normal,RSSSF
@@ -2509,8 +2509,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0009,Sheikh Russel KC,Mohammad Rony,15,,normal,RSSSF
 200910-0009,Sheikh Russel KC,Mohammad Rony,37,,normal,RSSSF
 200910-0009,Sheikh Russel KC,Samir Omari,65,,penalti,RSSSF
-200910-0010,Farashganj SC,Kalou Johnson,82,,normal,RSSSF
-200910-0010,Farashganj SC,Kalou Johnson,89,,normal,RSSSF
+200910-0010,Farashganj SC,Kalu Johnson,82,,normal,RSSSF
+200910-0010,Farashganj SC,Kalu Johnson,89,,normal,RSSSF
 200910-0011,Abahani de Chittagong,Mithun Chowdhury,52,,normal,RSSSF
 200910-0013,Mohammedan de Dhaka,Abdul Baten Komol,16,,normal,RSSSF
 200910-0013,Mohammedan de Dhaka,Nasir,70,,normal,RSSSF
@@ -2530,7 +2530,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0018,Brothers Union,Enock Bentil,36,,normal,RSSSF
 200910-0018,Brothers Union,Enock Bentil,57,,normal,RSSSF
 200910-0018,Abahani de Chittagong,Mithun Chowdhury,51,,normal,RSSSF
-200910-0018,Abahani de Chittagong,Suman Barua,72,,normal,RSSSF
+200910-0018,Abahani de Chittagong,Sumon Barua,72,,normal,RSSSF
 200910-0019,Abahani de Dhaka,Enamul Haque,17,,normal,RSSSF
 200910-0020,Sheikh Russel KC,Hafun Albarka,17,,normal,RSSSF
 200910-0020,Sheikh Russel KC,Samir Omari,33,,normal,RSSSF
@@ -2549,7 +2549,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0028,Brothers Union,Tanmoy Hossain Toru,24,,normal,RSSSF
 200910-0029,Mohammedan de Chittagong,Shawkat,67,,normal,RSSSF
 200910-0029,Beanibazar SC,Bipul,73,,normal,RSSSF
-200910-0031,Abahani de Dhaka,Sherrif Deen Mohammed,48,,penalti,RSSSF
+200910-0031,Abahani de Dhaka,Sheriff Deen Mohammed,48,,penalti,RSSSF
 200910-0032,Mohammedan de Dhaka,Mamunul Islam,35,,normal,RSSSF
 200910-0033,Farashganj SC,Mezbabul Haque Manik,79,,normal,RSSSF
 200910-0033,Sheikh Russel KC,Samir Omari,4,,normal,RSSSF
@@ -2582,7 +2582,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0047,Suktara Jubo Sangsad,Sohel,33,,normal,RSSSF
 200910-0048,Arambagh KS,Alfaz Ahmed,36,,normal,RSSSF
 200910-0048,Arambagh KS,Nicodemus Anundo Gichana,90,2,normal,RSSSF
-200910-0048,Muktijoddha Sangsad KC,Rokonozzaman Kanchan,50,,normal,RSSSF
+200910-0048,Muktijoddha Sangsad KC,Rokonuzzaman Kanchan,50,,normal,RSSSF
 200910-0048,Muktijoddha Sangsad KC,Azmal Hossain Biddyut,66,,normal,RSSSF
 200910-0048,Muktijoddha Sangsad KC,Furad Ali,90,1,normal,RSSSF
 200910-0049,Abahani de Dhaka,Motiur Munna,80,,normal,RSSSF
@@ -2592,7 +2592,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0052,Suktara Jubo Sangsad,Rezaul Karim Liton,90,,normal,RSSSF
 200910-0053,Muktijoddha Sangsad KC,Eugene Gray,75,,normal,RSSSF
 200910-0053,Abahani de Chittagong,Mithun Chowdhury,60,,normal,RSSSF
-200910-0053,Abahani de Chittagong,Sakhawat Hossain Rony,90,2,normal,RSSSF
+200910-0053,Abahani de Chittagong,Shakhawat Hossain Rony,90,2,normal,RSSSF
 200910-0055,Abahani de Dhaka,Awudu Ibrahim,53,,normal,RSSSF
 200910-0055,Abahani de Dhaka,Sheriff Deen Mohammed,86,,normal,RSSSF
 200910-0056,Feni SC,Mintu Sheikh,,,normal,RSSSF
@@ -2613,7 +2613,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0060,Beanibazar SC,Benjamin Cooper,90,3,normal,RSSSF
 200910-0060,Mohammedan de Dhaka,Alamu Bukola Olalekan,46,,normal,RSSSF
 200910-0061,Abahani de Dhaka,Shahed,44,,normal,RSSSF
-200910-0063,Muktijoddha Sangsad KC,Fuard Ali,28,,normal,RSSSF
+200910-0063,Muktijoddha Sangsad KC,Furad Ali,28,,normal,RSSSF
 200910-0063,Muktijoddha Sangsad KC,Rony Islam,54,,normal,RSSSF
 200910-0063,Mohammedan de Chittagong,Lincoln,25,,normal,RSSSF
 200910-0064,Brothers Union,Didar,50,,normal,RSSSF
@@ -2687,11 +2687,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0091,Mohammedan de Dhaka,Shakil Ahmed,90,,normal,RSSSF
 200910-0092,Abahani de Dhaka,Pranotosh Kumar,61,,normal,RSSSF
 200910-0093,Beanibazar SC,Sohel Rana,90,,normal,RSSSF
-200910-0093,Farashganj SC,Touhidul Alam Sabuj,76,,normal,RSSSF
+200910-0093,Farashganj SC,Towhidul Alam Sobuj,76,,normal,RSSSF
 200910-0093,Farashganj SC,Kalu Johnson,89,,normal,RSSSF
 200910-0094,Arambagh KS,Kabir Hossain,69,,normal,RSSSF
-200910-0094,Sheikh Russel KC,Mohammed Rony,7,,normal,RSSSF
-200910-0094,Sheikh Russel KC,Mohammed Rony,64,,normal,RSSSF
+200910-0094,Sheikh Russel KC,Mohammad Rony,7,,normal,RSSSF
+200910-0094,Sheikh Russel KC,Mohammad Rony,64,,normal,RSSSF
 200910-0094,Sheikh Russel KC,Jamal Nakhle,30,,normal,RSSSF
 200910-0094,Sheikh Russel KC,Salah Maflouh,47,,normal,RSSSF
 200910-0094,Sheikh Russel KC,Salah Maflouh,49,,normal,RSSSF
@@ -2716,7 +2716,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0099,Abahani de Chittagong,Mithun Chowdhury,60,,normal,RSSSF
 200910-0100,Brothers Union,Murad Ahmed Milon,14,,normal,RSSSF
 200910-0100,Brothers Union,Khalilur Rahman,43,,normal,RSSSF
-200910-0100,Rahmatganj MFS,Jakir Hossain,32,,normal,RSSSF
+200910-0100,Rahmatganj MFS,Zakir Hossain,32,,normal,RSSSF
 200910-0100,Rahmatganj MFS,Idris Kasirye,36,,normal,RSSSF
 200910-0100,Rahmatganj MFS,Paul Macjames,84,,normal,RSSSF
 200910-0102,Feni SC,Asif Yousuf,5,,normal,RSSSF
@@ -2729,7 +2729,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0104,Mohammedan de Dhaka,Alamu Bukola Olalekan,45,,normal,RSSSF
 200910-0104,Mohammedan de Dhaka,Alamu Bukola Olalekan,64,,normal,RSSSF
 200910-0105,Rahmatganj MFS,Naimur Rahman,66,,normal,RSSSF
-200910-0105,Sheikh Russel KC,Salah Maslouh,16,,normal,RSSSF
+200910-0105,Sheikh Russel KC,Salah Maflouh,16,,normal,RSSSF
 200910-0106,Farashganj SC,Towhidul Alam Sobuj,9,,normal,RSSSF
 200910-0106,Farashganj SC,Kalu Johnson,44,,normal,RSSSF
 200910-0106,Brothers Union,Moksudul Alam,14,,normal,RSSSF
@@ -2761,11 +2761,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0115,Abahani de Dhaka,Enamul Haque,5,,normal,RSSSF
 200910-0115,Abahani de Dhaka,Enamul Haque,47,,normal,RSSSF
 200910-0115,Abahani de Dhaka,Sheriff Deen Mohammed,26,,normal,RSSSF
-200910-0115,Abahani de Dhaka,Awadu Ibrahim,69,,normal,RSSSF
+200910-0115,Abahani de Dhaka,Awudu Ibrahim,69,,normal,RSSSF
 200910-0115,Abahani de Dhaka,Atiqur Rahman Mishu,73,,normal,RSSSF
 200910-0116,Farashganj SC,Kalu Johnson,78,,normal,RSSSF
 200910-0116,Farashganj SC,Kalu Johnson,82,,normal,RSSSF
-200910-0116,Mohammedan de Dhaka,Mamanul Islam,43,,normal,RSSSF
+200910-0116,Mohammedan de Dhaka,Mamunul Islam,43,,normal,RSSSF
 200910-0116,Mohammedan de Dhaka,Alamu Bukola Olalekan,58,,normal,RSSSF
 200910-0117,Mohammedan de Chittagong,Lamine Soumah,80,,normal,RSSSF
 200910-0117,Mohammedan de Chittagong,Lincoln,83,,normal,RSSSF
@@ -2788,7 +2788,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0123,Rahmatganj MFS,Idris Kasirye,26,,normal,RSSSF
 200910-0124,Suktara Jubo Sangsad,Idris Mutebi,6,,normal,RSSSF
 200910-0125,Sheikh Russel KC,Samir Omari,5,,normal,RSSSF
-200910-0125,Sheikh Russel KC,Mohammed Rony,72,,normal,RSSSF
+200910-0125,Sheikh Russel KC,Mohammad Rony,72,,normal,RSSSF
 200910-0126,Muktijoddha Sangsad KC,Raphael Sagno,67,,normal,RSSSF
 200910-0126,Arambagh KS,Subair Mohammed Omobolaji,49,,normal,RSSSF
 200910-0126,Arambagh KS,Alfaz Ahmed,53,,normal,RSSSF
@@ -2829,7 +2829,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0137,Abahani de Chittagong,Shakhawat Hossain Rony,80,,normal,RSSSF
 200910-0138,Abahani de Dhaka,Shahed,33,,normal,RSSSF
 200910-0138,Abahani de Dhaka,Enamul Haque,88,,normal,RSSSF
-200910-0138,Sheikh Russel KC,Mohammed Rony,85,,normal,RSSSF
+200910-0138,Sheikh Russel KC,Mohammad Rony,85,,normal,RSSSF
 200910-0139,Mohammedan de Chittagong,Lamine Soumah,47,,normal,RSSSF
 200910-0141,Rahmatganj MFS,Kabir Hossain,90,,normal,RSSSF
 200910-0141,Arambagh KS,Khan Sharif,57,,normal,RSSSF
@@ -2860,7 +2860,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0150,Rahmatganj MFS,Pusban Mollah,6,,normal,RSSSF
 200910-0150,Rahmatganj MFS,Idris Kasirye,85,,normal,RSSSF
 200910-0151,Abahani de Dhaka,Awudu Ibrahim,42,,normal,RSSSF
-200910-0151,Mohammedan de Dhaka,Zahad Hasan Emily,30,,normal,RSSSF
+200910-0151,Mohammedan de Dhaka,Zahid Hasan Emily,30,,normal,RSSSF
 200910-0151,Mohammedan de Dhaka,Hasan al Mamun,75,,normal,RSSSF
 200910-0152,Feni SC,Monayem Raju,68,,normal,RSSSF
 200910-0152,Brothers Union,Enock Bentil,16,,normal,RSSSF

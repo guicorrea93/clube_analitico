@@ -30,7 +30,7 @@ sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import ler_rsssf as L  # noqa: E402
 import wiki  # noqa: E402
-from explicacoes import MATRIZ_CORRIGE, rebaixamento  # noqa: E402
+from explicacoes import MATRIZ_CORRIGE, POSICAO_FINAL, rebaixamento  # noqa: E402
 
 _T = "Grupo do título"
 _R = "Grupo do rebaixamento"
@@ -77,7 +77,9 @@ LINHA_PEN = re.compile(r"^(\s*\d+\.\s*\S.*?\s+)(\d+)\s+(\d+)\s+(\d+)\s*/\s*(\d+)
 CONHECIDO = re.compile(r"^(?:\s*(\d{1,2})-\s*(\d{1,2})(?:-(\d{2}))?)?\s+(\S.*?)\s{2,}(\d+-\d+|bt|vs)\s+(\S.*?)\s*(\[.*)?$")
 # "Farashganj      drw     Arambagh        [Farashganj on pen]": o empate sem placar (o "bt", a vitória sem placar,
 # "[*14] w/o goals rd 14", o ler_rsssf já lê)
-SEM_PLACAR = re.compile(r"^\s*(\S.*?)\s{2,}(drw)\s+(\S.*?)(?:\s{2,}(\[.*))?\s*$")
+# 1997/98, grupo do rebaixamento: "Fakirerpool     draw  Agrani Bank" (o mesmo empate sem placar; acrescentado em
+# 02/01/2027, regra comum (a): o id fica depois dos outros da temporada)
+SEM_PLACAR = re.compile(r"^\s*(\S.*?)\s{2,}(drw|draw)\s+(\S.*?)(?:\s{2,}(\[.*))?\s*$")
 # "Muktijoddha     n/p     Dhanmondi               [awarded forfeit loss to both teams]" (2001): a derrota dada aos dois
 DUPLA = re.compile(r"^\s*(\S.*?)\s{2,}n/p\s+(\S.*?)\s{2,}(\[[^\]]*\bboth\b[^\]]*\])\s*$", re.I)
 CAB_DATA = re.compile(r"^\[\s*([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\s*\]")
@@ -172,10 +174,12 @@ def _jogos(tp: str, f: dict, trecho: list[str], p: dict, fid: str) -> list[dict]
         if not a or not b:
             continue
         vp = re.search(r"\[(\w[\w ]*?) on pen\]", m.group(4) or "")
+        novo = m.group(2) == "draw"
         js.append(F._novo(a, b, None, None, None, "RSSSF", fid, fase=f["fase"], grupo=f["grupo"], empate=True,
-                          vence_pen=F._c(vp.group(1), tp) if vp else None,
-                          obs=["empate sem o placar (RSSSF: \"drw\"" + (f", {vp.group(1)} nos pênaltis" if vp else "")
-                               + "; a tabela não conta os gols: \"w/o goals\")"]))
+                          vence_pen=F._c(vp.group(1), tp) if vp else None, acrescentado=novo,
+                          obs=[f"empate sem o placar (RSSSF: \"{m.group(2)}\"" + (f", {vp.group(1)} nos pênaltis" if vp else "")
+                               + ("; a página diz só que foi empate)" if novo else
+                                  "; a tabela não conta os gols: \"w/o goals\")")]))
     # a derrota dada aos dois ("n/p", "[awarded forfeit loss to both teams]"): sem placar, com a data do cabeçalho
     data, rodada = None, None
     for linha in trecho:
@@ -330,7 +334,9 @@ def edicao(of: dict, I) -> dict:
         for x in tab:
             ultima[x["clube"]] = (f, x, pens)
     camp = of["campeao"]
-    ordem = sorted(ultima.values(), key=lambda t: (t[1]["clube"] != camp, t[1]["pos"] or 99))
+    # (a posição final dada pela fonte quando a tabela da página é de antes do fim: explicacoes.POSICAO_FINAL, BAN1-002)
+    ordem = sorted(ultima.values(), key=lambda t: (t[1]["clube"] != camp,
+                                                   POSICAO_FINAL.get((tp, t[1]["clube"]), (t[1]["pos"] or 99,))[0]))
     for i, (f, x, pens) in enumerate(ordem, 1):
         pw, pl = pens.get(x["nome"], (None, None))
         # o ponto a mais de cada vitória nos pênaltis (2 em vez de 1 pelo empate) fica no ajuste, como no sgp-1 de 2003
@@ -343,6 +349,8 @@ def edicao(of: dict, I) -> dict:
         caiu, nota_reb = rebaixamento(tp, x["clube"], caiu)
         nota = f"{f['fase'].lower()}" + (f", {f['grupo'].lower()}" if f["grupo"] else "")
         nota += "".join(f"; {n}" for n in nota_reb)
+        if (tp, x["clube"]) in POSICAO_FINAL:
+            nota += f"; {POSICAO_FINAL[(tp, x['clube'])][1]}"
         if pw is not None and tp in PENALTIS:
             nota += f"; {pw} vitória(s) e {pl} derrota(s) nos pênaltis (o ajuste: +1 ponto por vitória nos pênaltis)"
         r["clf"].append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"],

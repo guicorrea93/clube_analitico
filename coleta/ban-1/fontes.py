@@ -219,6 +219,7 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         if j.get("vencedor"):   # "bt": a vitória sem o placar (o W.O. que a tabela conta sem gols)
             saida[-1]["vencedor"] = _c(j["vencedor"], tp)
             saida[-1]["obs_fonte"] = "bt"
+            saida[-1]["so_resultado"] = True   # vitória sem placar, não W.O. (regra comum (a) de 02/01/2027: vit_m/vit_v)
         if re.search(r"(?i)abandoned", j["obs"]) and re.search(r"(?i)result (apparently )?stood", j["obs"]):
             saida[-1]["obs"].append(f"abandonado, com o resultado mantido (RSSSF: \"{j['obs'].strip('[] ')}\")")
         marca_datas(saida[-1], j, tp)

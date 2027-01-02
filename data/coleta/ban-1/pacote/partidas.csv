@@ -28,7 +28,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1962-0027,1962,Liga,,,1962-05-25,,Wari Club,PWD SC,1,0,,,,,,,Wikipédia,wikipedia:1962,,
 1962-0028,1962,Liga,,,1962-05-26,,DC Mills,Fire Service AC,6,2,,,,,,,Wikipédia,wikipedia:1962,"Badrul 2, Shamsu 15, Shamsu 26, Shamsu 39, Shamsu 42, Gias 34; Sharfuddin ?",
 1962-0029,1962,Liga,,,1962-05-27,,Mohammedan de Dhaka,Bangladesh Police,4,1,,,,,,,Wikipédia,wikipedia:1962,,
-1962-0030,1962,Liga,,,1962-05-27,,BG Press,Bangladesh Railway,,,,,awd,,,,Wikipédia,wikipedia:1962,,"W.O. (Wikipédia: ""The game was awarded to Press as their opponents failed to arrive""); vitória dada ao BG Press sem gols (RSSSF: """"); fica sem placar"
+1962-0030,1962,Liga,,,1962-05-27,,BG Press,Bangladesh Railway,,,,,wo_m,,,,Wikipédia,wikipedia:1962,,"W.O. (Wikipédia: ""The game was awarded to Press as their opponents failed to arrive""); vitória do BG Press sem gols (o adversário não compareceu); a tabela conta a vitória"
 1962-0031,1962,Liga,,,1962-05-28,,Victoria SC,Ispahani Club,7,1,,,,,,,Wikipédia,wikipedia:1962,,
 1962-0032,1962,Liga,,,1962-05-29,,Dhaka Wanderers,BG Press,2,1,,,,,,,Wikipédia,wikipedia:1962,Yaqub 18; Shantu 15,
 1962-0033,1962,Liga,,,1962-05-30,,Bangladesh Railway,DC Mills,2,0,,,,,,,Wikipédia,wikipedia:1962,,
@@ -255,15 +255,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1963-0106,1963,Liga,,,1963-08-16,,Dhaka Wanderers,Bangladesh Railway,4,0,,,,,,,Wikipédia,wikipedia:1963,,
 1963-0107,1963,Liga,,,1963-08-16,,Dhaka Central Jail,Bangladesh Police,1,0,,,,,,,Wikipédia,wikipedia:1963,,
 1963-0108,1963,Liga,,,1963-08-17,,PWD SC,Wari Club,3,0,,,,,,,Wikipédia,wikipedia:1963,"Fakir 3, Fakir 48, ? 43; ",
-1963-0109,1963,Liga,,,1963-08-18,,Mohammedan de Dhaka,Ispahani Club,,,,,awd,,,,Wikipédia,wikipedia:1963,,"W.O. (Wikipédia: ""The game was awarded to Mohammedan as their opponents failed to arrive""); vitória dada ao Mohammedan de Dhaka sem gols (RSSSF: """"); fica sem placar"
+1963-0109,1963,Liga,,,1963-08-18,,Mohammedan de Dhaka,Ispahani Club,,,,,wo_m,,,,Wikipédia,wikipedia:1963,,"W.O. (Wikipédia: ""The game was awarded to Mohammedan as their opponents failed to arrive""); vitória do Mohammedan de Dhaka sem gols (o adversário não compareceu); a tabela conta a vitória"
 1963-0110,1963,Liga,,,1963-08-18,,Bangladesh Police,BG Press,1,0,,,,,,,Wikipédia,wikipedia:1963,,
 1963-0111,1963,Liga,,,1963-08-20,,Mohammedan de Dhaka,Dhaka Central Jail,4,0,,,,,,,Wikipédia,wikipedia:1963,,
-1963-0112,1963,Liga,,,1963-08-20,,Bangladesh Police,Bangladesh Railway,,,,,awd,,,,Wikipédia,wikipedia:1963,,"W.O. (Wikipédia: ""The game was awarded to Police as their opponents failed to arrive""); vitória dada ao Bangladesh Police sem gols (RSSSF: """"); fica sem placar"
+1963-0112,1963,Liga,,,1963-08-20,,Bangladesh Police,Bangladesh Railway,,,,,wo_m,,,,Wikipédia,wikipedia:1963,,"W.O. (Wikipédia: ""The game was awarded to Police as their opponents failed to arrive""); vitória do Bangladesh Police sem gols (o adversário não compareceu); a tabela conta a vitória"
 1963-0113,1963,Liga,,,1963-08-21,,Ispahani Club,PWD SC,2,0,,,,,,,Wikipédia,wikipedia:1963,,
 1963-0114,1963,Liga,,,1963-08-21,,Azad SC,BG Press,2,0,,,,,,,Wikipédia,wikipedia:1963,,
 1963-0115,1963,Liga,,,1963-08-22,,Mohammedan de Dhaka,Dhaka Wanderers,2,1,,,,,,,Wikipédia,wikipedia:1963,,
 1963-0116,1963,Liga,,,1963-08-23,,Bangladesh Police,PWD SC,2,0,,,,,,,Wikipédia,wikipedia:1963,,
-1963-0117,1963,Liga,,,1963-08-23,,Central Printing Press,Dhaka Central Jail,,,,,awd,,,,Wikipédia,wikipedia:1963,,"W.O. (Wikipédia: ""The game was awarded to Central Printing Stationary as their opponents failed to arrive""); vitória dada ao Central Printing Press sem gols (RSSSF: """"); fica sem placar"
+1963-0117,1963,Liga,,,1963-08-23,,Central Printing Press,Dhaka Central Jail,,,,,wo_m,,,,Wikipédia,wikipedia:1963,,"W.O. (Wikipédia: ""The game was awarded to Central Printing Stationary as their opponents failed to arrive""); vitória do Central Printing Press sem gols (o adversário não compareceu); a tabela conta a vitória"
 1963-0118,1963,Liga,,,1963-08-29,,Dhaka Wanderers,Wari Club,3,0,,,,,,,Wikipédia,wikipedia:1963,,
 1963-0119,1963,Liga,,,1963-08-29,,Azad SC,Central Printing Press,2,1,,,,,,,Wikipédia,wikipedia:1963,,
 1964-0001,1964,Liga,,,1964-05-04,,Mohammedan de Dhaka,Fire Service AC,3,0,,,,,,,Wikipédia,wikipedia:1964,,
@@ -344,7 +344,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0076,1964,Liga,,,1964-06-29,,Dhaka Wanderers,Fire Service AC,6,3,,,,,,,Wikipédia,wikipedia:1964,"Jehangir 8, Jehangir 53, Jehangir 58, Imam ?, Imam ?, Imam ?; Amin 14, Samad ?",
 1964-0077,1964,Liga,,,1964-06-29,,Central Printing Press,Bangladesh Railway,2,0,,,,,,,Wikipédia,wikipedia:1964,,
 1964-0078,1964,Liga,,,1964-06-30,,Mohammedan de Dhaka,BG Press,4,2,,,,,,,Wikipédia,wikipedia:1964,,
-1964-0079,1964,Liga,,,1964-06-30,,PWD SC,Dhaka Central Jail,,,,,awd,,,,Wikipédia,wikipedia:1964,,"W.O. (Wikipédia: ""The game was awarded to PWD as their opponents failed to arrive""); vitória dada ao PWD SC sem gols (RSSSF: """"); fica sem placar"
+1964-0079,1964,Liga,,,1964-06-30,,PWD SC,Dhaka Central Jail,,,,,wo_m,,,,Wikipédia,wikipedia:1964,,"W.O. (Wikipédia: ""The game was awarded to PWD as their opponents failed to arrive""); vitória do PWD SC sem gols (o adversário não compareceu); a tabela conta a vitória"
 1964-0080,1964,Liga,,,1964-07-01,,Victoria SC,Wari Club,13,0,,,,,,,Wikipédia,wikipedia:1964,"Umer ?, Umer ?, Umer ?, Umer ?, Umer ?, Umer ?, Umer ?, Umer ?, Umer ?, Umer ?, Abdullah Jr. ?, Murad ?; ",
 1964-0081,1964,Liga,,,1964-07-01,,Azad SC,Bangladesh Police,0,0,,,,,,,Wikipédia,wikipedia:1964,,
 1964-0082,1964,Liga,,,1964-07-02,,Dhaka Wanderers,BG Press,1,0,,,,,,,Wikipédia,wikipedia:1964,,
@@ -352,7 +352,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0084,1964,Liga,,,1964-07-03,,Central Printing Press,Bangladesh Police,3,1,,,,,,,Wikipédia,wikipedia:1964,,
 1964-0085,1964,Liga,,,1964-07-04,,Wari Club,Bangladesh Railway,2,0,,,,,,,Wikipédia,wikipedia:1964,,
 1964-0086,1964,Liga,,,1964-07-05,,Dhaka Wanderers,Mohammedan de Dhaka,2,0,,,,,,,Wikipédia,wikipedia:1964,,
-1964-0087,1964,Liga,,,1964-07-05,,Central Printing Press,Dhaka Central Jail,,,,,awd,,,,Wikipédia,wikipedia:1964,,"W.O. (Wikipédia: ""The game was awarded to Printing Stationary as their opponents failed to arrive""); vitória dada ao Central Printing Press sem gols (RSSSF: """"); fica sem placar"
+1964-0087,1964,Liga,,,1964-07-05,,Central Printing Press,Dhaka Central Jail,,,,,wo_m,,,,Wikipédia,wikipedia:1964,,"W.O. (Wikipédia: ""The game was awarded to Printing Stationary as their opponents failed to arrive""); vitória do Central Printing Press sem gols (o adversário não compareceu); a tabela conta a vitória"
 1964-0088,1964,Liga,,,1964-07-06,,Fire Service AC,PWD SC,1,1,,,,,,,Wikipédia,wikipedia:1964,,
 1964-0089,1964,Liga,,,1964-07-06,,Bangladesh Police,Bangladesh Railway,2,1,,,,,,,Wikipédia,wikipedia:1964,,
 1964-0090,1964,Liga,,,1964-07-07,,Victoria SC,BG Press,8,0,,,,,,,Wikipédia,wikipedia:1964,,
@@ -884,6 +884,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199798-0103,1997/98,Segunda fase,Grupo do título,,,,Mohammedan de Dhaka,Abahani de Dhaka,1,0,,,,,,,RSSSF,bang98,,
 199798-0104,1997/98,Segunda fase,Grupo do título,,,,Muktijoddha Sangsad KC,Abahani de Dhaka,1,0,,,,,,,RSSSF,bang98,,
 199798-0105,1997/98,Segunda fase,Grupo do título,,,,Muktijoddha Sangsad KC,Mohammedan de Dhaka,2,0,,,,,,,RSSSF,bang98,,
+199798-0106,1997/98,Segunda fase,Grupo do rebaixamento,,,,Fakirerpool YMC,Agrani Bank SC,,,,,emp,,,,RSSSF,bang98,,"empate sem o placar (RSSSF: ""draw""; a página diz só que foi empate); acrescentado em 02/01/2027: o id fica depois dos outros da temporada"
 1999-0001,1999,Primeira fase,,2,,,Muktijoddha Sangsad KC,Badda Jagoroni Sangsad,2,1,,,,,,,RSSSF,bang99,,
 1999-0002,1999,Primeira fase,,2,,,Arambagh KS,Mohammedan de Dhaka,0,0,,,,,,,RSSSF,bang99,,
 1999-0003,1999,Primeira fase,,2,,,Abahani de Dhaka,Rahmatganj MFS,3,1,,,,,,,RSSSF,bang99,,
@@ -1003,7 +1004,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0043,2000,Primeira fase,,9,2000-10-04,,Farashganj SC,Dhanmondi SC,3,3,4,2,,,,,RSSSF,bang00,,Farashganj SC venceu nos pênaltis por 4-2
 2000-0044,2000,Primeira fase,,9,2000-10-04,,Badda Jagoroni Sangsad,Brothers Union,0,1,,,,,,,RSSSF,bang00,,
 2000-0045,2000,Primeira fase,,9,2000-10-06,,Mohammedan de Dhaka,Abahani de Dhaka,1,1,4,3,,,,,RSSSF,bang00,,Mohammedan de Dhaka venceu nos pênaltis por 4-3
-2000-0046,2000,Segunda fase,Grupo do rebaixamento,,,,Farashganj SC,Arambagh KS,,,,,,,,,RSSSF,bang00,,"empate sem o placar (RSSSF: ""drw"", Farashganj nos pênaltis; a tabela não conta os gols: ""w/o goals"")"
+2000-0046,2000,Segunda fase,Grupo do rebaixamento,,,,Farashganj SC,Arambagh KS,,,,,emp,,,,RSSSF,bang00,,"empate sem o placar (RSSSF: ""drw"", Farashganj nos pênaltis; a tabela não conta os gols: ""w/o goals"")"
 2000-0047,2000,Segunda fase,Grupo do rebaixamento,11,,,Badda Jagoroni Sangsad,Dhanmondi SC,1,2,,,,,,,RSSSF,bang00,,
 2000-0048,2000,Segunda fase,Grupo do rebaixamento,11,,,Brothers Union,Farashganj SC,2,2,4,5,,,,,RSSSF,bang00,,Farashganj SC venceu nos pênaltis por 5-4
 2000-0049,2000,Segunda fase,Grupo do rebaixamento,10,2000-10-09,,Dhanmondi SC,Victoria SC,2,0,,,,,,,RSSSF,bang00,,
@@ -1165,7 +1166,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0049,2002,Segunda fase,Grupo do rebaixamento,13,2002-09-14,,Victoria SC,Badda Jagoroni Sangsad,1,1,5,3,,,,,RSSSF,bang02,,Victoria SC venceu nos pênaltis por 5-3
 2002-0050,2002,Segunda fase,Grupo do rebaixamento,13,2002-09-18,,Rahmatganj MFS,Brothers Union,0,1,,,,,,,RSSSF,bang02,,
 2002-0051,2002,Segunda fase,Grupo do rebaixamento,10,2002-09-20,,Victoria SC,Brothers Union,1,1,4,2,,,,,RSSSF,bang02,,Victoria SC venceu nos pênaltis por 4-2
-2002-0052,2002,Segunda fase,Grupo do rebaixamento,14,2002-09-21,,Rahmatganj MFS,Farashganj SC,,,,,awd,,,,RSSSF,bang02,,"vitória dada ao Rahmatganj MFS sem gols (RSSSF: ""bt""); fica sem placar"
+2002-0052,2002,Segunda fase,Grupo do rebaixamento,14,2002-09-21,,Rahmatganj MFS,Farashganj SC,,,,,vit_m,,,,RSSSF,bang02,,"vitória do Rahmatganj MFS sem placar conhecido (RSSSF: ""bt""; a página diz só quem venceu); a tabela conta a vitória sem os gols"
 2002-0053,2002,Segunda fase,Grupo do rebaixamento,14,2002-09-22,,Badda Jagoroni Sangsad,Brothers Union,0,0,4,2,,,,,RSSSF,bang02,,Badda Jagoroni Sangsad venceu nos pênaltis por 4-2
 2002-0054,2002,Segunda fase,Grupo do rebaixamento,15,2002-09-23,,Victoria SC,Farashganj SC,5,1,,,,,,,RSSSF,bang02,,
 2002-0055,2002,Segunda fase,Grupo do rebaixamento,15,2002-09-24,,Badda Jagoroni Sangsad,Rahmatganj MFS,1,1,4,1,,,,,RSSSF,bang02,,Badda Jagoroni Sangsad venceu nos pênaltis por 4-1
@@ -1214,7 +1215,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200304-0033,2003/04,Liga,,7,2004-01-12,,Dhaka Wanderers,Dhanmondi SC,1,0,,,,,,,RSSSF,bang-reg03,,
 200304-0034,2003/04,Liga,,7,2004-01-13,,Badda Jagoroni Sangsad,Victoria SC,1,2,,,,,,,RSSSF,bang-reg03,,
 200304-0035,2003/04,Liga,,7,2004-01-13,,Brothers Union,Sheikh Russel KC,2,0,,,,,,,RSSSF,bang-reg03,,
-200304-0036,2003/04,Liga,,8,2004-01-15,,Arambagh KS,Dhaka Wanderers,,,,,awd,,,,RSSSF,bang-reg03,,"vitória dada ao Arambagh KS sem gols (RSSSF: ""bt""); fica sem placar"
+200304-0036,2003/04,Liga,,8,2004-01-15,,Arambagh KS,Dhaka Wanderers,,,,,vit_m,,,,RSSSF,bang-reg03,,"vitória do Arambagh KS sem placar conhecido (RSSSF: ""bt""; a página diz só quem venceu); a tabela conta a vitória sem os gols"
 200304-0037,2003/04,Liga,,8,2004-01-15,,Mohammedan de Dhaka,Muktijoddha Sangsad KC,0,2,,,awd,,,,RSSSF,bang-reg03,,"decidido fora de campo: placar dado (RSSSF: awarded 0-2; abandoned at 1-1 in 84', Mohammedan walked off protesting Muktijoddha's equaliser, with an additional 1-point deduction for Mohammedan)"
 200304-0038,2003/04,Liga,,8,2004-01-16,,Abahani de Dhaka,Sheikh Russel KC,1,1,,,,,,,RSSSF,bang-reg03,,
 200304-0039,2003/04,Liga,,8,2004-01-16,,Victoria SC,Dhanmondi SC,2,1,,,,,,,RSSSF,bang-reg03,,

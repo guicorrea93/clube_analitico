@@ -92,6 +92,69 @@ GRAFIA_AUTOR: dict = {
     "Sheriff Din Mohammed": "Sheriff Deen Mohammed", "Eugene Jiah Gray": "Eugene Gray",
     "Towhidul Alam Sonuj": "Towhidul Alam Sobuj",
 }
+# BAN1-009 e regra comum (d), D-313 (revisão de 02/01/2027): as grafias do mesmo jogador no mesmo clube e temporada
+# (letra trocada, dobrada ou a mais: "Shankar"/"Shanker", "Sakhawat"/"Shakhawat", "Mahmood"/"Mahmud", "Touati
+# Youness"/"Youness Touati") e entre temporadas seguidas no mesmo clube (1962 a 1966 "Mahmood"/"Mahmud", 1963 a 1965
+# "Amin"/"Ameen" e "Hussain Ali"/"Hossain Ali", 1964/1965 "Gazi"/"Ghazi" e "Mohammad"/"Muhammad Hussain", 2008/09 e
+# 2009/10 "Azmal Hossain Biddyut"/"Almol Hossain Bidyut", "Rokonuzzaman"/"Rokonozzaman Kanchan" e "Zakir"/"Jakir
+# Hossain"): fica a grafia mais usada. Ficam separados, na dúvida: os dois jogadores de mesmo nome ("Yousuf
+# Jr."/"Yousuf Sr.", "Selim Jr."/"Selim Sr."), os nomes curtos sem prova ("Akhtar"/"Jamil"/"Jamil Akhtar", "Haque",
+# "Nasir", "Murad", "Imam", "Barman", "Hossain"/"M. Hossain", "Abdullah"), "Abdul"/"Abdullah"/"Abul Hussain" (Fire
+# Service 1965, três nomes), "Pashbon"/"Pusban Mollah" e "Samad"/"Samir Omari" (2009/10), "Manju"/"Manjur" (PWD
+# 1963/1964) e "Moosa"/"Musa" (BJMC 1966/1969, temporadas não seguidas).
+# (temporada, clube, grafia da fonte) -> grafia que fica (vale para os gols da RSSSF e das fichas da Wikipédia)
+GRAFIA_AUTOR_ED: dict = {
+    ("2008/09", "Abahani de Chittagong", "Sakhawat Hossain Rony"): "Shakhawat Hossain Rony",
+    ("2009/10", "Abahani de Chittagong", "Sakhawat Hossain Rony"): "Shakhawat Hossain Rony",
+    ("2009/10", "Abahani de Chittagong", "Suman Barua"): "Sumon Barua",
+    ("2008/09", "Abahani de Dhaka", "Awadu Ibrahim"): "Awudu Ibrahim",
+    ("2009/10", "Abahani de Dhaka", "Awadu Ibrahim"): "Awudu Ibrahim",
+    ("2009/10", "Abahani de Dhaka", "Sherrif Deen Mohammed"): "Sheriff Deen Mohammed",
+    ("1966", "BG Press", "Shibili"): "Shibli",
+    ("1969", "BG Press", "Shubash"): "Subash",
+    ("1969", "BG Press", "Subhash"): "Subash",
+    ("1963", "Bangladesh Railway", "Shankar"): "Shanker",
+    ("1966", "Bangladesh Railway", "Wasiur Rahman"): "Waisur Rahman",
+    ("1964", "Central Printing Press", "Hossain Ali"): "Hussain Ali",
+    ("1966", "Central Printing Press", "Kambil"): "Kamil",
+    ("1969", "East End Club", "Amolesh"): "Amalesh",
+    ("1969", "East End Club", "Shahabuddin"): "Sahabuddin",
+    ("2008/09", "Farashganj SC", "Anamul Haque"): "Enamul Haque",
+    ("2009/10", "Farashganj SC", "Kalou Johnson"): "Kalu Johnson",
+    ("2009/10", "Farashganj SC", "Touhidul Alam Sabuj"): "Towhidul Alam Sobuj",
+    ("1966", "Fire Service AC", "Abul Hossain"): "Abul Hussain",
+    ("1966", "Fire Service AC", "Sarfuddin"): "Sharfuddin",
+    ("1966", "Fire Service AC", "Sova"): "Shova",
+    ("1963", "Ispahani Club", "Bistoo"): "Bishtoo",
+    ("2008/09", "Mohammedan de Chittagong", "Tauhidul Islam"): "Touhidul Islam",
+    ("2008/09", "Mohammedan de Dhaka", "Hedeyatullah Robin"): "Hedayetullah Robin",
+    ("2009/10", "Mohammedan de Dhaka", "Mamanul Islam"): "Mamunul Islam",
+    ("2009/10", "Mohammedan de Dhaka", "Zahad Hasan Emily"): "Zahid Hasan Emily",
+    ("2009/10", "Muktijoddha Sangsad KC", "Fuard Ali"): "Furad Ali",
+    ("1969", "Rahmatganj MFS", "Ghafur"): "Gafur",
+    ("2008/09", "Rahmatganj MFS", "Niche Francis"): "Nche Francis",
+    ("2009/10", "Rahmatganj MFS", "Jakir Hossain"): "Zakir Hossain",
+    ("2008/09", "Sheikh Russel KC", "Maksudum Alam Bulbul"): "Maksudul Alam Bulbul",
+    ("2008/09", "Sheikh Russel KC", "Youness Touati"): "Touati Youness",
+    ("2009/10", "Sheikh Russel KC", "Mohammed Rony"): "Mohammad Rony",
+    ("2009/10", "Sheikh Russel KC", "Salah Maslouh"): "Salah Maflouh",
+    ("1962", "Wari Club", "Mahmood"): "Mahmud",
+    ("1963", "Wari Club", "Mahmood"): "Mahmud",
+    ("1965", "Rahmatganj MFS", "Mahmood"): "Mahmud",
+    ("1966", "BG Press", "Mahmood"): "Mahmud",
+    ("1965", "Dhaka Wanderers", "Hasheem Deen"): "HashimDeen",
+    ("1964", "Dhaka Wanderers", "Ameen"): "Amin",
+    ("1965", "Dhaka Wanderers", "Ameen"): "Amin",
+    ("1963", "Central Printing Press", "Hossain Ali"): "Hussain Ali",
+    ("1965", "Central Printing Press", "Hossain Ali"): "Hussain Ali",
+    ("2008/09", "Rahmatganj MFS", "Jakir Hossain"): "Zakir Hossain",
+    ("1965", "BG Press", "Gazi"): "Ghazi",
+    ("1965", "Wari Club", "Muhammad Hussain"): "Mohammad Hussain",
+    ("2009/10", "Muktijoddha Sangsad KC", "Almol Hossain Bidyut"): "Azmal Hossain Biddyut",
+    ("2008/09", "Muktijoddha Sangsad KC", "Almol Hossain Bidyut"): "Azmal Hossain Biddyut",
+    ("2009/10", "Muktijoddha Sangsad KC", "Rokonozzaman Kanchan"): "Rokonuzzaman Kanchan",
+    ("2008/09", "Muktijoddha Sangsad KC", "Rokonozzaman Kanchan"): "Rokonuzzaman Kanchan",
+}
 TABELA_RSSSF: dict = {
     "1969": "a tabela da Wikipédia (124 jogos) não fecha com as 121 fichas do mesmo artigo: faltam fichas de alguns "
             "jogos e há diferenças de placar em 11 clubes (o Mohammedan, 19-1-0 e 107-15 na tabela, 18-2-0 e 101-14 nas "
@@ -101,8 +164,8 @@ TABELA_RSSSF: dict = {
                "abandonado (10/12/1997); os jogos ficam com o repetido. Brothers Union, Rahmatganj e Fakirerpool têm 1 ou 2 "
                "gols de diferença entre a matriz da Wikipédia e a tabela. Na 2ª fase, a RSSSF avisa que os gols do "
                "Brothers Union e do Farashganj não batem com a 1ª fase (\"[17-24]\", \"[18-33]\"), e o grupo do "
-               "rebaixamento só tem 5 dos 10 jogos (\"Rahmatganj - Victoria\" e \"Fakirerpool draw Agrani Bank\" sem "
-               "placar)",
+               "rebaixamento só tem 6 dos 10 jogos (o \"Fakirerpool draw Agrani Bank\" entra como empate sem placar, regra "
+               "comum de 02/01/2027; o \"Rahmatganj - Victoria\", sem resultado, fica de fora)",
     "1999": "o grupo do rebaixamento: a RSSSF tem a tabela depois da 12ª rodada e mais dois jogos de 18/09/1999 "
             "(Rahmatganj 3-1 Fakirerpool e Mirpur Chalantika 3-2 Fakirerpool, os dois no mesmo dia), com os pontos finais "
             "de só três clubes (\"Rahmatganj MFS 17 23\", \"Fakirerpool SC 17 14\", \"Mirpur Chalantika SC 17 4\"); a "
@@ -111,8 +174,15 @@ TABELA_RSSSF: dict = {
             "a 3ª rodada vai de 6 a 11/09) e dois do Brothers Union em 24/11/2000 (\"[Nov 24]\" e \"[Nov 24?]\" na fase "
             "final do rebaixamento); as datas ficam como estão. O jogo da 12ª rodada Farashganj x Arambagh (\"drw\", "
             "\"Farashganj on pen\") entra sem placar: a tabela conta o empate sem os gols (\"[*12] w/o goals rd 12\")",
-    "2003/04": "a vitória do Arambagh sobre o Dhaka Wanderers na 8ª rodada é um W.O. sem gols (\"bt\", \"[*] w/o goals rd "
-               "8\"): a tabela da RSSSF não conta gols e a da Wikipédia conta 1-0",
+    "2003/04": "a vitória do Arambagh sobre o Dhaka Wanderers na 8ª rodada é uma vitória sem placar conhecido (\"bt\", "
+               "\"[*] w/o goals rd 8\"; vit_m, não W.O.): a tabela da RSSSF não conta gols e a da Wikipédia conta 1-0",
+    # BAN1-005: o vice de uma fonte só ou de fontes que divergem fica como está, com a nota
+    "1953/vice": "sem vice: a lista de campeões da Wikipédia en dá o Azad como vice, mas é uma fonte só (a lista da RSSSF "
+                 "não tem o vice de 1953; a Wikipédia bn só lista os campeões)",
+    "1954/vice": "sem vice: a lista de campeões da Wikipédia en dá o EBG Press como vice, mas é uma fonte só (a lista da "
+                 "RSSSF não tem o vice de 1954; a Wikipédia bn só lista os campeões)",
+    "1960/vice": "vice: o Victoria, pela lista da RSSSF; a lista de campeões da Wikipédia en dá o Mohammedan, e não há uma "
+                 "3ª fonte (a Wikipédia bn só lista os campeões)",
     "1986/pontos": "o Brothers Union perdeu 1 ponto por indisciplina (RSSSF: \"1 point deducted for disciplinary "
                    "reasons\")",
     "1989/90/pontos": "o Dhaka Wanderers e o Sadharan Bima perderam 1 ponto cada por combinar o resultado (2-2) do jogo "
@@ -137,6 +207,20 @@ TABELA_RSSSF: dict = {
 # a conferência do rebaixamento (parecer da revisão de 30/12/2026): o leitor só via "relegated" na linha da tabela; aqui,
 # por prova, quem entra ou sai da marca, conferido contra a temporada seguinte: (temporada, clube) -> (rebaixado, nota)
 REBAIXAMENTO = {
+    # BAN1-001 (revisão de 02/01/2027; D-113, D-290): a reforma de 1993 deixou a Premier Division nova com os 10 primeiros
+    # da 1991/92 e fez da First Division o 2º nível: os 10 de baixo (11º a 20º) caíram pela reforma
+    **{("1991/92", _c): (True, "rebaixado pela reforma de 1993: a Premier Division nova, o 1º nível, ficou com os 10 "
+                               "primeiros da 1991/92 e a First Division passou a ser o 2º nível (Wikipédia en, \"Dhaka "
+                               "Premier Division Football League\": \"featured the ten highest-placed clubs from the "
+                               "1991–92 First Division\"; RSSSF: \"Following the introduction of the Premier Division as "
+                               "the new top level league in 1993, the First Division became the second level\"); D-113, "
+                               "D-290")
+       for _c in ("Fakirerpool YMC", "Farashganj SC", "Dhanmondi SC", "Dhaka Wanderers", "BRTC SC", "Eskaton Sabuj Sangha", "Adamjee SSC", "Sadharan Bima CSC", "Bangladesh Police", "Team BJMC")},
+    # D-319: salvo pela ampliação da liga, sem a marca, com a nota
+    ("1989/90", "Dhaka Wanderers"): (False, "sem a marca de rebaixado: perdeu a repescagem para o BJMC (empate e pênaltis, "
+                                            "\"BJMC drw Dhaka Wanderers [4-3 pen]\"), mas foi salvo pela ampliação da "
+                                            "liga (RSSSF: \"Dhaka Wanderers later reprieved from relegation; top level "
+                                            "extended to 20 clubs\"); D-319"),
     ("1999", "Fakirerpool YMC"): (True, "rebaixado: a RSSSF (\"Fakirerpool SC and Mirpur Chalantika SC relegated.\", depois "
                                         "da repescagem) e a Wikipédia (\"relegated = Fakirerpool, Mirpur Chalantika\"; "
                                         "\"status_FYMC=R\"); não está em 2000"),
@@ -154,6 +238,14 @@ REBAIXAMENTO = {
 }
 
 
+# a posição final dada pela fonte quando a tabela da página é de antes do fim (BAN1-002): (temporada, clube) -> (posição,
+# nota); os números da linha ficam os da tabela
+_P1999 = ("a posição final da RSSSF, depois dos dois jogos de 18/09/1999 do Fakirerpool (\"9.Fakirerpool SC 17 14\", "
+          "\"10.Mirpur Chalantika SC 17 4\", logo depois de \"Fakirerpool SC and Mirpur Chalantika SC relegated.\"): o "
+          "rebaixado fica abaixo de quem ficou; os números são os da tabela da 12ª rodada")
+POSICAO_FINAL = {("1999", "Fakirerpool YMC"): (9, _P1999), ("1999", "Brothers Union"): (8, _P1999)}
+
+
 def rebaixamento(tp: str, c: str, caiu: bool) -> tuple[bool, list[str]]:
     """A marca de rebaixado da linha, com a correção por prova (REBAIXAMENTO) e a nota dela."""
     if (tp, c) in REBAIXAMENTO:
@@ -167,4 +259,20 @@ ARTILHEIRO_CONFERE = {
     "2008/09": "confere com a Wikipédia (\"top_goalscorer = Alamu Bukola Olalekan (18 goals)\")",
     "2009/10": "confere com a Wikipédia (\"top_goalscorer = Enamul Haque (21 goals)\" e as tabelas \"Top scorers\" e "
                "\"Goalscorers\")",
+}
+# BAN1-004 (revisão de 02/01/2027; D-75): o artilheiro pela lista, onde a RSSSF e a Wikipédia en da temporada dão o
+# mesmo nome com os mesmos gols: temporada -> (jogador, clube, gols, fonte), ou a lista deles no empate. Ficam sem: 1994
+# (a RSSSF dá o Kazakov com 11, a Wikipédia com 12), 1996 (o Nakib com 13 e 14), as de uma fonte só (1962 a 1969, 1999,
+# 2000, 2005 e de 2010/11 em diante, só a Wikipédia; 1986, 1988/89 e 1991/92, só a RSSSF).
+ARTILHEIRO: dict = {
+    "1987": ("Sheikh Mohammad Aslam", "Abahani de Dhaka", 14, "RSSSF (\"Top Scorers\": \"Sheikh Mohammad Aslam (Abahani KC) 14 goals\") e Wikipédia en da temporada (\"top_goalscorer = 14 <br/> Sheikh Mohammad Aslam (Dhaka Abahani)\"), que se conferem"),
+    "1989/90": ("Sheikh Mohammad Aslam", "Abahani de Dhaka", 11, "RSSSF (\"Topscorers\": \"11 Sheikh Mohammad Aslam (Abahani Ltd)\") e Wikipédia en da temporada (\"top_goalscorer = 11 <br/> Sheikh Mohammad Aslam (Abahani)\"), que se conferem"),
+    "1993": ("Oleg Zhivotnikov", "Mohammedan de Dhaka", 13, "RSSSF (\"Topscorer: Oleg Jivotnikov (Mohammedan) 13 goals\") e Wikipédia en da temporada (\"top_goalscorer = 13 goals <br/> Oleg Zhivotnikov (Mohammedan)\"), que se conferem"),
+    "1995": ("Imtiaz Ahmed Nakib", "Muktijoddha Sangsad KC", 12, "RSSSF (\"Top scorers\": \"Naguib (Muktijoddha) 12 goals\") e Wikipédia en da temporada (\"top_goalscorer = 12 goals <br/> Imtiaz Ahmed Nakib (Muktijoddha)\"), que se conferem"),
+    "1997/98": ("Imtiaz Ahmed Nakib", "Muktijoddha Sangsad KC", 13, "RSSSF (\"Leading Scorer: 13-Ahmad Nakib [Muktijoddah]\") e Wikipédia en da temporada (\"top_goalscorer = 13 goals <br/> Imtiaz Ahmed Nakib (Muktijoddha)\"), que se conferem"),
+    "2001": [("Emeka Ochilifu", "Muktijoddha Sangsad KC", 10, "RSSSF (\"Topscorers\": \"10 goals: Emeka (Muktijoddha), Liton (Arambagh)\") e Wikipédia en da temporada (\"top_goalscorer = 10 goals <br/> Emeka Ochilifu (Muktijoddha) <br/> Rezaul Karim Liton (Arambagh)\"), que se conferem"),
+              ("Rezaul Karim Liton", "Arambagh KS", 10, "RSSSF (\"Topscorers\": \"10 goals: Emeka (Muktijoddha), Liton (Arambagh)\") e Wikipédia en da temporada (\"top_goalscorer = 10 goals <br/> Emeka Ochilifu (Muktijoddha) <br/> Rezaul Karim Liton (Arambagh)\"), que se conferem")],
+    "2002": ("Colly Barnes", "Abahani de Dhaka", 12, "RSSSF (\"Top scorers\": \"12 goals: Colly Barnes (Abahani)\") e Wikipédia en da temporada (\"top_goalscorer = 12 goals <br/> Colly Barnes (Dhaka Abahani)\"), que se conferem"),
+    "2003/04": ("Etigo", "Mohammedan de Dhaka", 16, "RSSSF (\"Topscorer: Etigo (Mohammedan; Cameroon) 16 goals\") e Wikipédia en da temporada (\"top_goalscorer = 16 goals <br /> Etigo <br /> (Mohammedan)\"), que se conferem"),
+    "2007": ("Junior Obagbemiro", "Brothers Union", 16, "RSSSF (\"Topscorers\": \"16 Junior (Brothers)\") e Wikipédia en da temporada (\"top_goalscorer = Junior Obagbemiro (16 goals)\"), que se conferem"),
 }

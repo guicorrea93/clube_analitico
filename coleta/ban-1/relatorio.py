@@ -60,8 +60,9 @@ BG Press = Bengal Government Press = EGP Press; Bangladesh Railway = East Bengal
 Bangladesh = East Pakistan Rifles; Adamjee SSC = Adamjee Jute Mills; Fakirerpool YMC = Fakirerpool SC; Mirpur
 Chalantika = Chalantika KC; AFC Uttara = Azampur FC Uttara.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; vitória sem o placar ("bt", o W.O. que a tabela conta
-sem gols) com o vencedor e sem placar; jogo abandonado e repetido: fica o repetido; jogos do clube que desistiu e saiu
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; vitória sem o placar ("bt": `vit_m`, sem gols; 2002 e
+2003/04), empate sem o placar ("drw", "draw": `emp`; 2000 e 1997/98) e W.O. das fichas da Wikipédia (o adversário não
+compareceu: `wo_m`; 1962 a 1964), sem placar, contando na tabela (regra comum de 02/01/2027); jogo abandonado e repetido: fica o repetido; jogos do clube que desistiu e saiu
 da tabela (1962, 1963) ficam de fora; a derrota dada aos dois (2001) fica sem placar. Jogos: a RSSSF; o ogol confere
 e completa o 2º turno de 2010/11 (conferido com o transfermarkt) (o ogol junta os
 dois Mohammedan num clube só de 2008/09 a 2010/11: qual é qual sai da RSSSF, `fontes._mohammedan`); a Wikipédia nas
@@ -71,10 +72,14 @@ temporadas em fases, cada clube com a linha da última fase em que jogou, na ord
 a tabela calculada dos jogos. Pontos por vitória tirados da tabela: 2 até 1983 e de 1987 a 1994, 3 de 1984 a 1986 e de
 1995 em diante; de 2000 a 2002 o empate era decidido nos pênaltis (3, 2 e 1 pontos; o ponto a mais da vitória nos
 pênaltis fica em `ajuste_pontos`). Artilheiro: a soma dos gols com autor quando todos os jogos estão e ao menos 95% dos
-gols têm autor (2008/09 e 2009/10, iguais aos da lista da Wikipédia; as grafias do mesmo jogador juntadas em
-`explicacoes.GRAFIA_AUTOR`). Rebaixado: o marcado na tabela, conferido contra a temporada seguinte e corrigido por prova
-(`explicacoes.REBAIXAMENTO`: 1999 Fakirerpool e Mirpur Chalantika, pela nota da RSSSF depois da repescagem; 2016 Feni e
-Uttar Baridhara, rebaixados pela BFF).
+gols têm autor e a Wikipédia confere (2008/09 e 2009/10; D-75); nas outras, a lista quando a RSSSF e a Wikipédia dão o
+mesmo nome e os mesmos gols (`explicacoes.ARTILHEIRO`: 1987, 1989/90, 1993, 1995, 1997/98, 2001, 2002, 2003/04 e 2007).
+As grafias do mesmo jogador num nome só (`explicacoes.GRAFIA_AUTOR` e `GRAFIA_AUTOR_ED`: no mesmo clube e temporada, e
+entre temporadas seguidas no mesmo clube, D-313). Rebaixado: o marcado na tabela, conferido contra a temporada seguinte e
+corrigido por prova (`explicacoes.REBAIXAMENTO`: 1999 Fakirerpool e Mirpur Chalantika, pela nota da RSSSF depois da
+repescagem; 2016 Feni e Uttar Baridhara, rebaixados pela BFF; 1991/92, os 10 de baixo, pela reforma de 1993, D-113 e
+D-290; 1989/90 Dhaka Wanderers sem a marca, salvo pela ampliação da liga, D-319). Em 1999, o Fakirerpool fica em 9º e o
+Brothers Union em 8º pela posição final da RSSSF (`explicacoes.POSICAO_FINAL`).
 
 **Regras comuns da Ásia (recado da revisão de 30/12/2026):** a rodada só com o intervalo dos dias na página (1999,
 grupo do rebaixamento, 9 jogos) fica sem data, com "data entre 4 e 7/08 (a página dá só o intervalo)" (D-228; nenhuma
