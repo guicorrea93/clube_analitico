@@ -51,9 +51,9 @@ Zhashtyk-Ak-Altyn, Lokomotiv Jalal-Abad ≠ FC Jalal-Abad.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; os W.O. da tabela de confrontos ("+:-") como 3-0, como
 as tabelas contam (menos na primeira fase de 1995, em que a tabela não conta os gols: o jogo fica sem placar, com o
-vencedor); a vitória dada sem gols ("awarded 0-0 win", 2026; "awarded a 0-0 loss", 2007) e o resultado sem placar
-("bt", 1998, `vit_m`) ficam sem placar, com o vencedor na observação; a derrota dada aos dois (1994, 2004) fica sem
-placar.
+vencedor, `wo_m`/`wo_v`); a vitória dada sem gols ("awarded 0-0 win", 2007, 2008, 2024 e 2026; "w/o"/"o/w", "awarded a
+0-0 loss", 2007) fica sem placar, `wo_m`/`wo_v` (RC5-668); o resultado sem placar ("bt", 1998) fica `vit_m`; a derrota
+dada aos dois (1994, 2004) fica `awd` sem placar.
 Jogos: a RSSSF, com o ogol completando o que falta (2018 e 2026, um jogo cada) e o mando do ogol onde a lista da RSSSF
 repete o mando do par (5 jogos, em 2012, 2024 e 2026). Correções com prova em `coleta/kgz-1/explicacoes.py`. Classificação: a tabela final da
 RSSSF, com o campeão em cima; nas temporadas em fases, a fase alcançada. Pontos por vitória tirados da tabela (2 até

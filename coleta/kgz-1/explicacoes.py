@@ -270,3 +270,52 @@ MANDO_OGOL: dict = {
     ("2013", "2013-06-07", "Ala-Too (2012)", "FC-95"): "FC 95 1-2 FK Plaza, 07/06/2013",
     ("2013", "2013-06-11", "Abdysh-Ata Kant", "KG United"): "FC 96 0-12 Abdish-Ata Kant, 11/06/2013",
 }
+
+# RC5-671 (recado 3 da revisão de 02/01/2027; D-313, regra comum d): as grafias a uma letra do mesmo jogador no mesmo
+# clube e temporada (letra trocada, a mais ou a menos; e/o do "ё", i/y, j/y, sh/zh na transliteração), aplicadas depois
+# da junção automática (importar.grafias). Fica a grafia mais usada; no empate, a da temporada vizinha no mesmo clube ou
+# a sem erro de digitação. Ficam separados, na dúvida: as iniciais diferentes ("A.Mamatov"/"K.Mamatov", "S.Kutsov"/
+# "V.Kutsov", "A./M./U.Mirzaliyev", "Khas./Khus.Khamdamov" e os outros) e o sobrenome sozinho quando há dois com ele no
+# clube; "Baymakov"/"Baymanov" (Dinamo Alamedin 1998, um gol cada: dois sobrenomes que existem); "Mamanov"/"Mamatov"
+# (Zhashtyk 2001: o Mamatov é do Zhashtyk de 1999 e 2000, antes do Mamanov); "Kulatov"/"Kuvatov" (Kant-77 2007, dois
+# sobrenomes que existem); "Dzhumabaev"/"Dzhumataev" (Sher 2007, sobrenomes diferentes); "Joldashev" x "Yuldashev"
+# (Neftchi 2007: Жолдошев e Юлдашев, sobrenomes diferentes; cada um junta as suas grafias); "Arlen"/"Arsen
+# Şarşenbekov" (AsiaGoal 2025, prenomes diferentes). (temporada, clube, grafia) -> grafia que fica
+GRAFIA_UMA_LETRA: dict = {
+    ("1997", "Alga Bishkek", "Khodkovsky"): "Kholkovsky",
+    ("1998", "Alga Bishkek", "Pelipas"): "Pilipas",
+    ("1998", "Dinamo Bishkek", "Krochmal"): "Krokhmal",
+    ("1998", "FC Nookat", "Begishov"): "Begishev",
+    ("1998", "FC Nookat", "Sharmatov"): "Shermatov",
+    ("1998", "Polyot Bishkek", "Kamyshev"): "Kamyshov",
+    ("1998", "Polyot Bishkek", "Kamyshyov"): "Kamyshov",
+    ("1998", "Polyot Bishkek", "Zhaldoshev"): "Zholdoshev",
+    ("1998", "SKA-Alay Osh", "Bagybay uulu"): "Bargybay uulu",
+    ("1998", "Zhashtyk-Ak-Altyn Kara-Suu", "Bal'dygin"): "Boldygin",
+    ("1999", "Shakhtyor Kyzyl-Kiya", "Batyrov"): "Batirov",
+    ("1999", "Shakhtyor Kyzyl-Kiya", "Datirov"): "Batirov",
+    ("2000", "Alga Bishkek", "Berezovsky"): "Berezovskiy",
+    ("2000", "Alga Bishkek", "Kholkovskiy"): "Kholkovsky",
+    ("2000", "Dinamo-UVD Osh", "Gaizitdinov"): "Gayzitdinov",
+    ("2000", "FC Talas", "Aitbayev"): "Aytbayev",
+    ("2001", "Dinamo-UVD Osh", "Bargybay"): "Bargybai",   # (2002, o mesmo clube: "Bargybai")
+    ("2002", "Ak-Bula Aravan", "Kurbonov"): "Kurbanov",
+    ("2004", "RUOR-Guardia Bishkek", "Chikichev"): "Chikishev",
+    ("2007", "Abdysh-Ata Kant", "Esenkul uulu"): "Esenkil uulu",
+    ("2007", "Abdysh-Ata-99", "Pozilov"): "Pazilov",
+    ("2007", "Alay Osh", "Balmatov"): "Bajmatov",
+    ("2007", "Alay Osh", "Baymatov"): "Bajmatov",
+    ("2007", "Alay Osh", "Elibaev"): "Elebaev",
+    ("2007", "Dordoi Bishkek", "Izhenbaev"): "Ishenbaev",
+    ("2007", "Dordoi Bishkek", "Krashov"): "Krasnov",   # (a página dá "Andrey Krasnov" no Dordoy; "Krashov" uma vez)
+    ("2007", "Dordoi Bishkek", "Mirlan Mirzaev"): "Mirlan Murzaev",
+    ("2007", "Lokomotiv Jalal-Abad", "Manas uuly"): "Manas uulu",
+    ("2007", "Lokomotiv Jalal-Abad", "Turkulov"): "Turakulov",
+    ("2007", "Neftchi Kochkor-Ata", "Jorldashev"): "Joldashev",
+    ("2007", "Neftchi Kochkor-Ata", "Juldashev"): "Yuldashev",
+    ("2007", "Neftchi Kochkor-Ata", "Juldazhev"): "Yuldashev",
+    ("2007", "Sher Bishkek", "Dzhumataev"): "T.Zhumataev",   # (a página dá "Zhumataev" e "T.Zhumataev" no Sher)
+    ("2007", "Sher Bishkek", "Esengulov"): "Esenkulov",
+    ("2022", "Abdysh-Ata Kant", "Mirbek Ahmetaliyev"): "Mirbek Ahmataliyev",
+    ("2022", "Nur-Batken", "Shohjahon Satihonov"): "Şohjahon Satihonov",
+}

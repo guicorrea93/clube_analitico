@@ -33,7 +33,7 @@ from campeoes import lista  # noqa: E402
 from clubes_kgz import CLUBES, clube  # noqa: E402
 from explicacoes import ARTILHEIRO, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF, VICE, notas_clube  # noqa: E402
 from explicacoes import MANDO_OGOL, NAO_REBAIXADO, REBAIXADO  # noqa: E402
-from explicacoes import ARTILHEIRO_CONFERE, DATA_JOGO  # noqa: E402
+from explicacoes import ARTILHEIRO_CONFERE, DATA_JOGO, GRAFIA_UMA_LETRA  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -808,11 +808,16 @@ def main() -> None:
         regras_datas(tp, r)
         data_jogo(tp, r)
         n1, n2 = grafias(r["jogos"], curtos=True)   # KGZ1-006: o sobrenome sozinho, com o nome do único no clube
-        if n1 or n2:
+        for j in r["jogos"]:   # RC5-671: as grafias a uma letra do mesmo jogador (explicacoes.GRAFIA_UMA_LETRA)
+            for g in j.get("gols") or []:
+                g["jogador"] = GRAFIA_UMA_LETRA.get((tp, g["clube"], g.get("jogador")), g.get("jogador"))
+        n_d1 = sum(1 for (t, _, _) in GRAFIA_UMA_LETRA if t == tp)
+        if n1 or n2 or n_d1:
             r["obs"].append("autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): " + "; ".join(
                 t for t in (f"{n1} que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)" if n1 else "",
                             f"{n2} com só o sobrenome, que fica com o nome do único com aquele sobrenome no clube" if n2
-                            else "") if t))
+                            else "",
+                            f"{n_d1} a uma letra, a letra trocada (fica a mais usada)" if n_d1 else "") if t))
         ini, fim = anos(tp)
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp, titulos),
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
@@ -849,6 +854,10 @@ def main() -> None:
                            "conta o resultado e não os gols")
             if j.get("awd"):
                 esp = "awd"
+                if j["gm"] is None and j.get("vencedor"):
+                    # W.O. ou vitória dada sem gols, com vencedor ("+:-", "w/o", "awarded 0-0 win to X"): wo_m/wo_v, não
+                    # "awd" (só a derrota dada aos dois fica "awd" sem placar; regra comum a, D-229; RC5-668)
+                    esp = "wo_m" if j["vencedor"] == j["mandante"] else "wo_v"
                 if j.get("vencedor") and j.get("cruzada"):
                     obs.append(f"W.O. para o {j['vencedor']} (tabela de confrontos da RSSSF: \"{j['obs_fonte'].split(': ')[-1]}\"), "
                                "sem placar: a tabela final conta a vitória e não conta gols")

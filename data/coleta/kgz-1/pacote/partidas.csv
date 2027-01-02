@@ -601,7 +601,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0014,1995,Primeira fase,Zona A,,,,Alga Bishkek,Dinamo Bishkek,5,2,,,,,,,RSSSF,kyrg95,,
 1995-0015,1995,Primeira fase,Zona A,,,,Dinamo-Manas-SKIF Bishkek,Kant-Oil Kant,0,1,,,,,,,RSSSF,kyrg95,,
 1995-0016,1995,Primeira fase,Zona A,,,,Dinamo-Manas-SKIF Bishkek,Alga Bishkek,2,1,,,,,,,RSSSF,kyrg95,,
-1995-0017,1995,Primeira fase,Zona A,,,,Dinamo-Manas-SKIF Bishkek,RUOR-Guardia Bishkek,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o Dinamo-Manas-SKIF Bishkek (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0017,1995,Primeira fase,Zona A,,,,Dinamo-Manas-SKIF Bishkek,RUOR-Guardia Bishkek,,,,,wo_m,,,,RSSSF,kyrg95,,"W.O. para o Dinamo-Manas-SKIF Bishkek (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1995-0018,1995,Primeira fase,Zona A,,,,Dinamo-Manas-SKIF Bishkek,Ak-Maral Tokmak,2,1,,,,,,,RSSSF,kyrg95,,
 1995-0019,1995,Primeira fase,Zona A,,,,Dinamo-Manas-SKIF Bishkek,Rotor Bishkek,3,0,,,,,,,RSSSF,kyrg95,,
 1995-0020,1995,Primeira fase,Zona A,,,,Dinamo-Manas-SKIF Bishkek,Kyrgyzaltyn,2,0,,,,,,,RSSSF,kyrg95,,
@@ -637,7 +637,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0050,1995,Primeira fase,Zona A,,,,Dinamo Bishkek,Kant-Oil Kant,1,4,,,,,,,RSSSF,kyrg95,,
 1995-0051,1995,Primeira fase,Zona A,,,,Dinamo Bishkek,Alga Bishkek,0,3,,,,,,,RSSSF,kyrg95,,
 1995-0052,1995,Primeira fase,Zona A,,,,Dinamo Bishkek,Dinamo-Manas-SKIF Bishkek,1,1,,,,,,,RSSSF,kyrg95,,
-1995-0053,1995,Primeira fase,Zona A,,,,Dinamo Bishkek,RUOR-Guardia Bishkek,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o Dinamo Bishkek (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0053,1995,Primeira fase,Zona A,,,,Dinamo Bishkek,RUOR-Guardia Bishkek,,,,,wo_m,,,,RSSSF,kyrg95,,"W.O. para o Dinamo Bishkek (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1995-0054,1995,Primeira fase,Zona A,,,,Dinamo Bishkek,Ak-Maral Tokmak,0,0,,,,,,,RSSSF,kyrg95,,
 1995-0055,1995,Primeira fase,Zona A,,,,Dinamo Bishkek,Rotor Bishkek,2,0,,,,,,,RSSSF,kyrg95,,
 1995-0056,1995,Primeira fase,Zona A,,,,Dinamo Bishkek,Kyrgyzaltyn,0,0,,,,,,,RSSSF,kyrg95,,
@@ -645,16 +645,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0058,1995,Primeira fase,Zona B,,,,Alay Osh,Shakhtyor Kyzyl-Kiya,3,0,,,,,,,RSSSF,kyrg95,,
 1995-0059,1995,Primeira fase,Zona B,,,,Alay Osh,Dinamo-UVD Osh,1,0,,,,,,,RSSSF,kyrg95,,
 1995-0060,1995,Primeira fase,Zona B,,,,Alay Osh,Zhashtyk-Ak-Altyn Kara-Suu,3,0,,,,,,,RSSSF,kyrg95,,
-1995-0061,1995,Primeira fase,Zona B,,,,Alay Osh,Neftchi Kochkor-Ata,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o Alay Osh (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
-1995-0062,1995,Primeira fase,Zona B,,,,Alay Osh,FC Jalal-Abad,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o Alay Osh (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0061,1995,Primeira fase,Zona B,,,,Alay Osh,Neftchi Kochkor-Ata,,,,,wo_m,,,,RSSSF,kyrg95,,"W.O. para o Alay Osh (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0062,1995,Primeira fase,Zona B,,,,Alay Osh,FC Jalal-Abad,,,,,wo_m,,,,RSSSF,kyrg95,,"W.O. para o Alay Osh (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1995-0063,1995,Primeira fase,Zona B,,,,Alay Osh,Khimik Suzak,7,0,,,,,,,RSSSF,kyrg95,,
-1995-0064,1995,Primeira fase,Zona B,,,,SKA-Alay Osh,Alay Osh,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o SKA-Alay Osh (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0064,1995,Primeira fase,Zona B,,,,SKA-Alay Osh,Alay Osh,,,,,wo_m,,,,RSSSF,kyrg95,,"W.O. para o SKA-Alay Osh (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1995-0065,1995,Primeira fase,Zona B,,,,SKA-Alay Osh,Shakhtyor Kyzyl-Kiya,1,0,,,,,,,RSSSF,kyrg95,,
 1995-0066,1995,Primeira fase,Zona B,,,,SKA-Alay Osh,Dinamo-UVD Osh,3,2,,,,,,,RSSSF,kyrg95,,
 1995-0067,1995,Primeira fase,Zona B,,,,SKA-Alay Osh,Zhashtyk-Ak-Altyn Kara-Suu,3,1,,,,,,,RSSSF,kyrg95,,
 1995-0068,1995,Primeira fase,Zona B,,,,SKA-Alay Osh,Neftchi Kochkor-Ata,2,0,,,,,,,RSSSF,kyrg95,,
 1995-0069,1995,Primeira fase,Zona B,,,,SKA-Alay Osh,FC Jalal-Abad,3,1,,,,,,,RSSSF,kyrg95,,
-1995-0070,1995,Primeira fase,Zona B,,,,SKA-Alay Osh,Khimik Suzak,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o SKA-Alay Osh (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0070,1995,Primeira fase,Zona B,,,,SKA-Alay Osh,Khimik Suzak,,,,,wo_m,,,,RSSSF,kyrg95,,"W.O. para o SKA-Alay Osh (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1995-0071,1995,Primeira fase,Zona B,,,,Shakhtyor Kyzyl-Kiya,Alay Osh,3,3,,,,,,,RSSSF,kyrg95,,
 1995-0072,1995,Primeira fase,Zona B,,,,Shakhtyor Kyzyl-Kiya,SKA-Alay Osh,2,2,,,,,,,RSSSF,kyrg95,,
 1995-0073,1995,Primeira fase,Zona B,,,,Shakhtyor Kyzyl-Kiya,Dinamo-UVD Osh,3,2,,,,,,,RSSSF,kyrg95,,
@@ -682,20 +682,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0095,1995,Primeira fase,Zona B,,,,Neftchi Kochkor-Ata,Dinamo-UVD Osh,0,0,,,,,,,RSSSF,kyrg95,,
 1995-0096,1995,Primeira fase,Zona B,,,,Neftchi Kochkor-Ata,Zhashtyk-Ak-Altyn Kara-Suu,1,2,,,,,,,RSSSF,kyrg95,,
 1995-0097,1995,Primeira fase,Zona B,,,,Neftchi Kochkor-Ata,FC Jalal-Abad,2,1,,,,,,,RSSSF,kyrg95,,
-1995-0098,1995,Primeira fase,Zona B,,,,Neftchi Kochkor-Ata,Khimik Suzak,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o Neftchi Kochkor-Ata (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0098,1995,Primeira fase,Zona B,,,,Neftchi Kochkor-Ata,Khimik Suzak,,,,,wo_m,,,,RSSSF,kyrg95,,"W.O. para o Neftchi Kochkor-Ata (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
 1995-0099,1995,Primeira fase,Zona B,,,,FC Jalal-Abad,Alay Osh,0,5,,,,,,,RSSSF,kyrg95,,
 1995-0100,1995,Primeira fase,Zona B,,,,FC Jalal-Abad,SKA-Alay Osh,1,2,,,,,,,RSSSF,kyrg95,,
 1995-0101,1995,Primeira fase,Zona B,,,,FC Jalal-Abad,Shakhtyor Kyzyl-Kiya,0,4,,,,,,,RSSSF,kyrg95,,
 1995-0102,1995,Primeira fase,Zona B,,,,FC Jalal-Abad,Dinamo-UVD Osh,0,3,,,,,,,RSSSF,kyrg95,,
 1995-0103,1995,Primeira fase,Zona B,,,,FC Jalal-Abad,Zhashtyk-Ak-Altyn Kara-Suu,4,2,,,,,,,RSSSF,kyrg95,,
 1995-0104,1995,Primeira fase,Zona B,,,,FC Jalal-Abad,Neftchi Kochkor-Ata,2,2,,,,,,,RSSSF,kyrg95,,
-1995-0105,1995,Primeira fase,Zona B,,,,FC Jalal-Abad,Khimik Suzak,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o FC Jalal-Abad (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
-1995-0106,1995,Primeira fase,Zona B,,,,Khimik Suzak,Alay Osh,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o Alay Osh (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
-1995-0107,1995,Primeira fase,Zona B,,,,Khimik Suzak,SKA-Alay Osh,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o SKA-Alay Osh (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
-1995-0108,1995,Primeira fase,Zona B,,,,Khimik Suzak,Shakhtyor Kyzyl-Kiya,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o Shakhtyor Kyzyl-Kiya (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
-1995-0109,1995,Primeira fase,Zona B,,,,Khimik Suzak,Dinamo-UVD Osh,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o Dinamo-UVD Osh (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
-1995-0110,1995,Primeira fase,Zona B,,,,Khimik Suzak,Zhashtyk-Ak-Altyn Kara-Suu,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o Zhashtyk-Ak-Altyn Kara-Suu (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
-1995-0111,1995,Primeira fase,Zona B,,,,Khimik Suzak,Neftchi Kochkor-Ata,,,,,awd,,,,RSSSF,kyrg95,,"W.O. para o Neftchi Kochkor-Ata (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0105,1995,Primeira fase,Zona B,,,,FC Jalal-Abad,Khimik Suzak,,,,,wo_m,,,,RSSSF,kyrg95,,"W.O. para o FC Jalal-Abad (tabela de confrontos da RSSSF: ""+:-""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0106,1995,Primeira fase,Zona B,,,,Khimik Suzak,Alay Osh,,,,,wo_v,,,,RSSSF,kyrg95,,"W.O. para o Alay Osh (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0107,1995,Primeira fase,Zona B,,,,Khimik Suzak,SKA-Alay Osh,,,,,wo_v,,,,RSSSF,kyrg95,,"W.O. para o SKA-Alay Osh (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0108,1995,Primeira fase,Zona B,,,,Khimik Suzak,Shakhtyor Kyzyl-Kiya,,,,,wo_v,,,,RSSSF,kyrg95,,"W.O. para o Shakhtyor Kyzyl-Kiya (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0109,1995,Primeira fase,Zona B,,,,Khimik Suzak,Dinamo-UVD Osh,,,,,wo_v,,,,RSSSF,kyrg95,,"W.O. para o Dinamo-UVD Osh (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0110,1995,Primeira fase,Zona B,,,,Khimik Suzak,Zhashtyk-Ak-Altyn Kara-Suu,,,,,wo_v,,,,RSSSF,kyrg95,,"W.O. para o Zhashtyk-Ak-Altyn Kara-Suu (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
+1995-0111,1995,Primeira fase,Zona B,,,,Khimik Suzak,Neftchi Kochkor-Ata,,,,,wo_v,,,,RSSSF,kyrg95,,"W.O. para o Neftchi Kochkor-Ata (tabela de confrontos da RSSSF: ""-:+""), sem placar: a tabela final conta a vitória e não conta gols"
 1995-0112,1995,Primeira fase,Zona B,,,,Khimik Suzak,FC Jalal-Abad,2,4,,,,,,,RSSSF,kyrg95,,
 1995-0113,1995,Segunda fase,,,,,Kant-Oil Kant,RUOR-Guardia Bishkek,2,0,,,,,,,RSSSF,kyrg95,,
 1995-0114,1995,Segunda fase,,,,,Kant-Oil Kant,Shakhtyor Kyzyl-Kiya,1,0,,,,,,,RSSSF,kyrg95,,
@@ -2232,18 +2232,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0117,2007,Liga,,,2007-10-11,,Zhashtyk-Ak-Altyn Kara-Suu,Dordoi Bishkek,2,1,,,,,,,RSSSF,kyrg07,,
 2007-0118,2007,Liga,,,2007-10-11,,Abdysh-Ata Kant,Abdysh-Ata-99,5,1,,,,,,,RSSSF,kyrg07,,
 2007-0119,2007,Liga,,,2007-10-12,,Kant-77,Sher Bishkek,1,2,,,,,,,RSSSF,kyrg07,"?; Orozaliev 25, Kaleutin",
-2007-0120,2007,Liga,,,2007-10-12,,Alay Osh,Neftchi Kochkor-Ata,,,,,awd,,,,RSSSF,kyrg07,,"W.O. para o Alay Osh (RSSSF: ""w/o"", ""awarded a 0-0 loss""): a vitória sem gols; fica sem placar"
-2007-0121,2007,Liga,,,2007-10-13,,Neftchi Kochkor-Ata,Dordoi Bishkek,,,,,awd,,,,RSSSF,kyrg07,,"W.O. para o Dordoi Bishkek (RSSSF: ""o/w"", ""awarded a 0-0 loss""): a vitória sem gols; fica sem placar"
+2007-0120,2007,Liga,,,2007-10-12,,Alay Osh,Neftchi Kochkor-Ata,,,,,wo_m,,,,RSSSF,kyrg07,,"W.O. para o Alay Osh (RSSSF: ""w/o"", ""awarded a 0-0 loss""): a vitória sem gols; fica sem placar"
+2007-0121,2007,Liga,,,2007-10-13,,Neftchi Kochkor-Ata,Dordoi Bishkek,,,,,wo_v,,,,RSSSF,kyrg07,,"W.O. para o Dordoi Bishkek (RSSSF: ""o/w"", ""awarded a 0-0 loss""): a vitória sem gols; fica sem placar"
 2007-0122,2007,Liga,,,2007-10-19,,Kant-77,Alay Osh,0,2,,,,,,,RSSSF,kyrg07,,
 2007-0123,2007,Liga,,,2007-10-19,,Abdysh-Ata-99,Zhashtyk-Ak-Altyn Kara-Suu,2,2,,,,,,,RSSSF,kyrg07,,
 2007-0124,2007,Liga,,,2007-10-20,,Abdysh-Ata Kant,Alay Osh,2,1,,,,,,,RSSSF,kyrg07,Lutfallaev (2); ?,
 2007-0125,2007,Liga,,,2007-10-20,,Sher Bishkek,Zhashtyk-Ak-Altyn Kara-Suu,2,2,,,,,,,RSSSF,kyrg07,"Zhumataev, ?; Boldygin, Timofeev",
-2007-0126,2007,Liga,,,2007-10-20,,Abdysh-Ata Kant,Neftchi Kochkor-Ata,,,,,awd,,,,RSSSF,kyrg07,,"W.O. para o Abdysh-Ata Kant (RSSSF: ""w/o"", ""awarded a 0-0 loss""): a vitória sem gols; fica sem placar"
+2007-0126,2007,Liga,,,2007-10-20,,Abdysh-Ata Kant,Neftchi Kochkor-Ata,,,,,wo_m,,,,RSSSF,kyrg07,,"W.O. para o Abdysh-Ata Kant (RSSSF: ""w/o"", ""awarded a 0-0 loss""): a vitória sem gols; fica sem placar"
 2007-0127,2007,Liga,,,2007-10-21,,Dordoi Bishkek,Lokomotiv Jalal-Abad,3,1,,,,,,,RSSSF,kyrg07,"Andrey Krasnov, Vadim Kharchenko, Mirlan Mirzaev; ?",
-2007-0128,2007,Liga,,,2007-10-23,,Dordoi Bishkek,Neftchi Kochkor-Ata,,,,,awd,,,,RSSSF,kyrg07,,"W.O. para o Dordoi Bishkek (RSSSF: ""w/o"", ""awarded a 0-0 loss""): a vitória sem gols; fica sem placar"
+2007-0128,2007,Liga,,,2007-10-23,,Dordoi Bishkek,Neftchi Kochkor-Ata,,,,,wo_m,,,,RSSSF,kyrg07,,"W.O. para o Dordoi Bishkek (RSSSF: ""w/o"", ""awarded a 0-0 loss""): a vitória sem gols; fica sem placar"
 2007-0129,2007,Liga,,,2007-10-24,,Abdysh-Ata Kant,Lokomotiv Jalal-Abad,2,0,,,,,,,RSSSF,kyrg07,,
 2007-0130,2007,Liga,,,2007-10-24,,Dordoi Bishkek,Kant-77,3,0,,,,,,,RSSSF,kyrg07,,
-2007-0131,2007,Liga,,,2007-10-31,,Neftchi Kochkor-Ata,Alay Osh,,,,,awd,,,,RSSSF,kyrg07,,"W.O. para o Alay Osh (RSSSF: ""o/w"", ""awarded a 0-0 loss""): a vitória sem gols; fica sem placar"
+2007-0131,2007,Liga,,,2007-10-31,,Neftchi Kochkor-Ata,Alay Osh,,,,,wo_v,,,,RSSSF,kyrg07,,"W.O. para o Alay Osh (RSSSF: ""o/w"", ""awarded a 0-0 loss""): a vitória sem gols; fica sem placar"
 2007-0132,2007,Liga,,,2007-11-03,,Sher Bishkek,Dordoi Bishkek,2,2,,,,,,,RSSSF,kyrg07,,
 2007-0133,2007,Liga,,,2007-11-03,,Alay Osh,Lokomotiv Jalal-Abad,1,2,,,,,,,RSSSF,kyrg07,,
 2007-0134,2007,Liga,,,2007-11-03,,Abdysh-Ata Kant,Kant-77,5,0,,,,,,,RSSSF,kyrg07,"A,Mirzaliev 5, 43, 58, 80, Sidorenko 42",
@@ -2251,12 +2251,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0136,2007,Liga,,,2007-11-06,,Alay Osh,Sher Bishkek,2,1,,,,,,,RSSSF,kyrg07,,
 2007-0137,2007,Liga,,,2007-11-06,,Abdysh-Ata-99,Dordoi Bishkek,1,4,,,,,,,RSSSF,kyrg07,,
 2007-0138,2007,Liga,,,2007-11-09,,Zhashtyk-Ak-Altyn Kara-Suu,Sher Bishkek,4,1,,,,,,,RSSSF,kyrg07,,
-2007-0139,2007,Liga,,,2007-11-09,,Lokomotiv Jalal-Abad,Alay Osh,,,,,awd,,,,RSSSF,kyrg07,,"vitória dada ao Lokomotiv Jalal-Abad sem gols (RSSSF: ""awarded 0-0 win to Lokomotiv""); fica sem placar"
+2007-0139,2007,Liga,,,2007-11-09,,Lokomotiv Jalal-Abad,Alay Osh,,,,,wo_m,,,,RSSSF,kyrg07,,"vitória dada ao Lokomotiv Jalal-Abad sem gols (RSSSF: ""awarded 0-0 win to Lokomotiv""); fica sem placar"
 2007-0140,2007,Liga,,,2007-11-10,,Dordoi Bishkek,Abdysh-Ata Kant,0,0,,,,,,,RSSSF,kyrg07,,
 2007-0141,2007,Liga,,,2007-11-13,,Sher Bishkek,Abdysh-Ata Kant,0,1,,,,,,,RSSSF,kyrg07,,
 2007-0142,2007,Liga,,,2007-11-13,,Kant-77,Dordoi Bishkek,1,2,,,,,,,RSSSF,kyrg07,,
 2007-0143,2007,Liga,,,2007-11-17,,Sher Bishkek,Dordoi Bishkek,0,1,,,,,,,RSSSF,kyrg07,,
-2007-0144,2007,Liga,,,2007-11-17,,Lokomotiv Jalal-Abad,Dordoi Bishkek,,,,,awd,,,,RSSSF,kyrg07,,"vitória dada ao Lokomotiv Jalal-Abad sem gols (RSSSF: ""awarded 0-0 win to Lokomotiv""); fica sem placar"
+2007-0144,2007,Liga,,,2007-11-17,,Lokomotiv Jalal-Abad,Dordoi Bishkek,,,,,wo_m,,,,RSSSF,kyrg07,,"vitória dada ao Lokomotiv Jalal-Abad sem gols (RSSSF: ""awarded 0-0 win to Lokomotiv""); fica sem placar"
 2008-0001,2008,Liga,,,2008-04-19,,Abdysh-Ata Kant,Dordoi-Plaza,4,0,,,,,,,RSSSF,kyrg08,,
 2008-0002,2008,Liga,,,2008-04-19,,Alay Osh,Neftchi Kochkor-Ata,2,0,,,,,,,RSSSF,kyrg08,,
 2008-0003,2008,Liga,,,2008-04-20,,Kant-77,Sher Bishkek,0,2,,,,,,,RSSSF,kyrg08,,
@@ -2270,7 +2270,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0011,2008,Liga,,,2008-04-30,,Alay Osh,Abdysh-Ata-99,3,1,,,,,,,RSSSF,kyrg08,,
 2008-0012,2008,Liga,,,2008-05-03,,Zhashtyk-Ak-Altyn Kara-Suu,Abdysh-Ata-99,6,1,,,,,,,RSSSF,kyrg08,,
 2008-0013,2008,Liga,,,2008-05-03,,Alay Osh,Kant-77,2,0,,,,,,,RSSSF,kyrg08,,
-2008-0014,2008,Liga,,,2008-05-03,,Dordoi-Plaza,Sher Bishkek,,,,,awd,,,,RSSSF,kyrg08,,"vitória dada ao Sher Bishkek sem gols (RSSSF: ""awarded 0-0 win to Sher""); fica sem placar"
+2008-0014,2008,Liga,,,2008-05-03,,Dordoi-Plaza,Sher Bishkek,,,,,wo_v,,,,RSSSF,kyrg08,,"vitória dada ao Sher Bishkek sem gols (RSSSF: ""awarded 0-0 win to Sher""); fica sem placar"
 2008-0015,2008,Liga,,,2008-05-16,,Kant-77,Abdysh-Ata Kant,1,5,,,,,,,RSSSF,kyrg08,,
 2008-0016,2008,Liga,,,2008-05-17,,Dordoi Bishkek,Dordoi-Plaza,3,0,,,,,,,RSSSF,kyrg08,,
 2008-0017,2008,Liga,,,2008-05-17,,Neftchi Kochkor-Ata,Zhashtyk-Ak-Altyn Kara-Suu,5,1,,,,,,,RSSSF,kyrg08,,
@@ -3646,7 +3646,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0002,2024,Liga,,1,2024-03-29,,OshMU,Kyrgyzaltyn,1,0,,,,,,,RSSSF,kyrg2024,,
 2024-0003,2024,Liga,,1,2024-03-29,,Abdysh-Ata Kant,Alay Osh,2,1,,,,,,,RSSSF,kyrg2024,,
 2024-0004,2024,Liga,,1,2024-03-30,,Talant,Dordoi Bishkek,0,0,,,,,,,RSSSF,kyrg2024,,mando do ogol (Talant 0-0 Dordoi Bishkek): a lista da RSSSF dá Dordoi Bishkek 0-0 Talant e o mesmo mando no outro jogo do par
-2024-0005,2024,Liga,,1,2024-03-30,,Ilbirs,Alga (2010),,,,,awd,,,,RSSSF,kyrg2024,,"vitória dada ao Ilbirs sem gols (RSSSF: ""awarded 0-0 win to Ilbirs; originally 1-1""); fica sem placar"
+2024-0005,2024,Liga,,1,2024-03-30,,Ilbirs,Alga (2010),,,,,wo_m,,,,RSSSF,kyrg2024,,"vitória dada ao Ilbirs sem gols (RSSSF: ""awarded 0-0 win to Ilbirs; originally 1-1""); fica sem placar"
 2024-0006,2024,Liga,,2,2024-04-02,,Dordoi Bishkek,Alay Osh,2,0,,,,,,,RSSSF,kyrg2024,,
 2024-0007,2024,Liga,,2,2024-04-02,,Muras United,Kyrgyzaltyn,2,1,,,,,,,RSSSF,kyrg2024,,
 2024-0008,2024,Liga,,2,2024-04-03,,Neftchi Kochkor-Ata,Talant,0,1,,,,,,,RSSSF,kyrg2024,,
@@ -4029,7 +4029,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2026-0068,2026,Liga,,7,2026-05-07,,FC Uzgen,Muras United,0,0,,,,,,582,RSSSF,kyrg2026,,
 2026-0069,2026,Liga,,4,2026-05-09,,Alga (2010),Alay Osh,0,0,,,,,,,RSSSF,kyrg2026,,
 2026-0070,2026,Liga,,4,2026-05-09,,Bishkek City,Talant,0,0,,,,,,,RSSSF,kyrg2026,,
-2026-0071,2026,Liga,,4,2026-05-09,,Abdysh-Ata Kant,Bars Issyk-Kul,,,,,awd,,,,RSSSF,kyrg2026,,"vitória dada ao Bars Issyk-Kul sem gols (RSSSF: ""Awarded 0-0 win to Bars, Abdış-Ata fielded a suspended player. Originally 2-1: Manji Williams 39; Nodirbek Bobomurodov 69 - Albert Torras 51. Att: 1,400""); fica sem placar"
+2026-0071,2026,Liga,,4,2026-05-09,,Abdysh-Ata Kant,Bars Issyk-Kul,,,,,wo_v,,,,RSSSF,kyrg2026,,"vitória dada ao Bars Issyk-Kul sem gols (RSSSF: ""Awarded 0-0 win to Bars, Abdış-Ata fielded a suspended player. Originally 2-1: Manji Williams 39; Nodirbek Bobomurodov 69 - Albert Torras 51. Att: 1,400""); fica sem placar"
 2026-0072,2026,Liga,,4,2026-05-11,,Asia Talas,FC Uzgen,4,2,,,,,,210,RSSSF,kyrg2026,,
 2026-0073,2026,Liga,,10,2026-05-15,,AsiaGoal,Alga (2010),1,2,,,,,,235,RSSSF,kyrg2026,,
 2026-0074,2026,Liga,,10,2026-05-15,,Bishkek City,Kyrgyzaltyn,2,0,,,,,,263,RSSSF,kyrg2026,,
