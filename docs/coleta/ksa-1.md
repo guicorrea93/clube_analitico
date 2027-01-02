@@ -38,7 +38,13 @@ observação. Os jogos da fase de liga vêm da RSSSF até 2005/06 quando ela tem
 tabela da fase de liga da RSSSF, com o campeão e o vice oficiais em cima; os números são só da fase de liga (sem o
 playoff); nos anos em que a RSSSF dá só jogos e pontos (1977/78-1981/82) ou só a ordem (1985/86), o resto fica vazio.
 Pontos por vitória: 2 até 1992/93, 3 de 1993/94 em diante (tirado das tabelas). `ajuste_pontos`: punições e bônus da
-tabela da RSSSF. Rebaixado: o marcado na tabela da RSSSF. 1957/58-1973/74: campeão e vice da lista oficial; o jogo da final
+tabela da RSSSF. Rebaixado (RC5-600, 02/01/2027): a linha "Relegated" da tabela da RSSSF (a "Relegation Playoff" não
+conta), o perdedor da repescagem, o "Relegated: X" depois da tabela e a linha de corte com a temporada seguinte
+(`explicacoes.REBAIXADO`); sem a marca quem ganhou a repescagem (`explicacoes.NAO_REBAIXADO`), com a prova na observação.
+1993/94: a 12ª linha da RSSSF ("Al-Ta'ee") é o Ohod (`explicacoes.TABELA_CLUBE`). Nos anos de playoff, os eliminados na
+mesma fase pela campanha toda (liga e playoff; D-295). Autores: as grafias do mesmo jogador que só diferem por acento,
+hífen, apóstrofo ou maiúscula ficam juntas no mesmo clube e temporada e em temporadas seguidas no mesmo clube (D-313).
+1957/58-1973/74: campeão e vice da lista oficial; o jogo da final
 da Copa do Rei da RSSSF quando ela tem o mesmo par (o rótulo da temporada às vezes é o anterior). Artilheiro: o da lista da
 página da RSSSF; sem ela, a soma dos gols com autor quando ao menos 95% dos gols têm autor. Datas (D-228, 25/12/2026):
 jogo da RSSSF em rodada de vários dias ("Round 2 [Oct 20,21]", "[Oct 27,29,30]"; 1997/98 e 1999/00) fica sem data, com

@@ -248,7 +248,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1981-0055,Al-Jabalain,Abdulrahman Al-Ateeq,55,,normal,RSSSF
 1981-0055,Al-Ettifaq,Andreas Papacostas,20,,contra,RSSSF
 1981-0058,Al-Ettifaq,Hameed Al-Hassan,6,,normal,RSSSF
-1981-0058,Al-Ettifaq,Delém,70,,normal,RSSSF
+1981-0058,Al-Ettifaq,Delem,70,,normal,RSSSF
 1981-0058,Al-Nassr,Aílton Lira,18,,normal,RSSSF
 1981-0058,Al-Nassr,Majed Abdullah,77,,normal,RSSSF
 1981-0058,Al-Nassr,Majed Abdullah,85,,normal,RSSSF
@@ -1427,7 +1427,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0117,Al-Ettifaq,Ahmed Khalil,69,,penalti,RSSSF
 1999-0117,Hajer,Mohamed Al-Khalifa,18,,normal,RSSSF
 1999-0118,Al-Tai,Yahya Jako,11,,normal,RSSSF
-1999-0119,Al-Ahli de Jeddah,Talal Al-Mesh'el,45,,normal,RSSSF
+1999-0119,Al-Ahli de Jeddah,Talal Al-Meshel,45,,normal,RSSSF
 1999-0120,Al-Riyadh,Abdulmohsen Al-Obaid,14,,normal,RSSSF
 1999-0121,Al-Wehda de Meca,Obaid Al-Dossari,45,,normal,RSSSF
 1999-0121,Al-Nassr,Hussein Hadi,37,,normal,RSSSF
@@ -2185,7 +2185,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0135,Al-Ahli de Jeddah,Talal Meshel,87,,normal,RSSSF
 2001-0137,Al-Ittihad,Hamza Idriss Falatah,39,,normal,RSSSF
 2002-0001,Al-Shoulla,Ammar Al-Ammar,23,,normal,RSSSF
-2002-0001,Al-Shoulla,Nawaf Al-Daajani,70,,normal,RSSSF
+2002-0001,Al-Shoulla,Nawaf Al-Da'ajani,70,,normal,RSSSF
 2002-0001,Al-Ittihad,Jounior,75,,normal,RSSSF
 2002-0002,Al-Wehda de Meca,Mamado Kita,83,,normal,RSSSF
 2002-0002,Al-Hilal,Mohammed Al-Qahtani,14,,normal,RSSSF
@@ -2216,7 +2216,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0011,Al-Riyadh,Dane Faye,13,,normal,RSSSF
 2002-0011,Al-Riyadh,Faysal Al-Dreyhem,41,,normal,RSSSF
 2002-0012,Al-Hilal,Bandar Al-Mtiri,33,,normal,RSSSF
-2002-0013,Al-Shoulla,Claudio Nunez,7,,normal,RSSSF
+2002-0013,Al-Shoulla,Claudio Núñez,7,,normal,RSSSF
 2002-0013,Al-Shoulla,Nawwaf Al-Da'ajani,44,,normal,RSSSF
 2002-0015,Al-Ahli de Jeddah,Khaled Qahwaji,39,,normal,RSSSF
 2002-0015,Al-Ittihad,Ricardo Sergio,2,,normal,RSSSF
@@ -2701,7 +2701,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0038,Al-Shabab,Naji Majrashi,81,,normal,RSSSF
 2003-0038,Al-Shabab,Abdulaziz Al-Sa'aran,90,,normal,RSSSF
 2003-0038,Al-Nassr,Saleh Al-Dawood,31,,normal,RSSSF
-2003-0038,Al-Nassr,Julio César Baldivieso,45,,normal,RSSSF
+2003-0038,Al-Nassr,Julio Cesar Baldivieso,45,,normal,RSSSF
 2003-0039,Al-Qadsiah de Khobar,Edilton Pereira,2,,normal,RSSSF
 2003-0039,Al-Qadsiah de Khobar,Saleh Al-Qanbar,79,,penalti,RSSSF
 2003-0039,Al-Raed,Abdullah Al-Sallal,31,,normal,RSSSF
@@ -2735,7 +2735,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0048,Al-Ittihad,Marzouq Al-Otaybi,61,,normal,RSSSF
 2003-0048,Al-Ittihad,Hassan Al-Yami,64,,normal,RSSSF
 2003-0048,Al-Ittihad,Manaf Bou-Shqeir,76,,normal,RSSSF
-2003-0049,Al-Riyadh,Omar Traoré,59,,normal,RSSSF
+2003-0049,Al-Riyadh,Omar Traore,59,,normal,RSSSF
 2003-0049,Al-Hilal,Sami Al-Jaber,43,,normal,RSSSF
 2003-0050,Al-Ahli de Jeddah,Hussain Abdulghani,24,,normal,RSSSF
 2003-0050,Al-Ahli de Jeddah,Walid Al-Jizani,33,,normal,RSSSF
@@ -2748,8 +2748,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0051,Al-Shoulla,Claudio Núñez,49,,normal,RSSSF
 2003-0052,Al-Shabab,Naji Majrashi,50,,normal,RSSSF
 2003-0053,Al-Nassr,Ibrahim Mater Al-Harbi,17,,normal,RSSSF
-2003-0053,Al-Nassr,Julio César Baldivieso,41,,penalti,RSSSF
-2003-0053,Al-Nassr,Julio César Baldivieso,86,,penalti,RSSSF
+2003-0053,Al-Nassr,Julio Cesar Baldivieso,41,,penalti,RSSSF
+2003-0053,Al-Nassr,Julio Cesar Baldivieso,86,,penalti,RSSSF
 2003-0054,Al-Qadsiah de Khobar,Abdou Hakmi,34,,normal,RSSSF
 2003-0055,Al-Hilal,Hussain Al-Ali,90,,normal,RSSSF
 2003-0056,Al-Ettifaq,Mubarak Al-Khalifa,1,,normal,RSSSF
@@ -2787,10 +2787,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0064,Al-Qadsiah de Khobar,Yasser Al-Qahtani,37,,normal,RSSSF
 2003-0064,Al-Ahli de Jeddah,Fawzi Al-Shehari,59,,normal,RSSSF
 2003-0064,Al-Ahli de Jeddah,Walid Al-Jizani,87,,normal,RSSSF
-2003-0065,Al-Riyadh,Omar Traoré,62,,normal,RSSSF
+2003-0065,Al-Riyadh,Omar Traore,62,,normal,RSSSF
 2003-0065,Al-Tai,Celsio Costa,48,,penalti,RSSSF
-2003-0066,Al-Nassr,Julio César Balivieso,12,,normal,RSSSF
-2003-0066,Al-Nassr,Julio César Balivieso,33,,normal,RSSSF
+2003-0066,Al-Nassr,Julio Cesar Baldivieso,12,,normal,RSSSF
+2003-0066,Al-Nassr,Julio Cesar Baldivieso,33,,normal,RSSSF
 2003-0066,Al-Nassr,Carlos Tenorio,21,,normal,RSSSF
 2003-0066,Al-Nassr,Rock Buskapa,43,,normal,RSSSF
 2003-0066,Al-Nassr,Rock Buskapa,77,,normal,RSSSF
@@ -2882,7 +2882,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0095,Al-Ittihad,Marzooq Al-Otaibi,90,,normal,RSSSF
 2003-0095,Al-Nassr,Carlos Tenorio,38,,normal,RSSSF
 2003-0095,Al-Nassr,Rock Buskapa,58,,normal,RSSSF
-2003-0095,Al-Nassr,Julio César,75,,normal,RSSSF
+2003-0095,Al-Nassr,Julio Cesar,75,,normal,RSSSF
 2003-0096,Al-Riyadh,Mamoun Diop,26,,normal,RSSSF
 2003-0096,Al-Riyadh,Mamoun Diop,67,,normal,RSSSF
 2003-0096,Al-Riyadh,Alex,56,,contra,RSSSF
@@ -3008,7 +3008,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0006,Al-Ittihad,Mohammed Noor,71,,normal,RSSSF
 2004-0006,Al-Ittihad,Mohammed Noor,82,,normal,RSSSF
 2004-0008,Al-Shoulla,Bandar Al-Obaid,33,,normal,RSSSF
-2004-0008,Al-Shoulla,Nawaf Al-Daajani,37,,normal,RSSSF
+2004-0008,Al-Shoulla,Nawaf Al-Da'ajani,37,,normal,RSSSF
 2004-0008,Al-Shoulla,Ilie Arstika,63,,normal,RSSSF
 2004-0008,Al-Ahli de Jeddah,Talal Al-Meshal,46,,normal,RSSSF
 2004-0009,Al-Tai,Soud Al-Khaibari,27,,penalti,RSSSF
@@ -3064,7 +3064,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0023,Al-Khaleej de Saihat,Saheb Ali,30,,normal,RSSSF
 2004-0023,Al-Khaleej de Saihat,Hussein Turki,73,,normal,RSSSF
 2004-0023,Al-Khaleej de Saihat,Hussein Turki,81,,normal,RSSSF
-2004-0024,Al-Riyadh,Kleber,44,,penalti,RSSSF
+2004-0024,Al-Riyadh,Kléber,44,,penalti,RSSSF
 2004-0025,Al-Ahli de Jeddah,Mohamed Shaliyah Al-Jahani,26,,normal,RSSSF
 2004-0025,Al-Qadsiah de Khobar,Marcos Willington,56,,normal,RSSSF
 2004-0026,Al-Wehda de Meca,Paulo Da Silva,40,,normal,RSSSF
@@ -3138,7 +3138,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0060,Al-Shabab,Godwin Attram,60,,normal,RSSSF
 2004-0060,Al-Shabab,Fahad Falatah,61,,normal,RSSSF
 2004-0060,Al-Shabab,Abdulaziz Al-Sa'aran,73,,normal,RSSSF
-2004-0060,Al-Shoulla,Nawaf Al-Daajani,3,,normal,RSSSF
+2004-0060,Al-Shoulla,Nawaf Al-Da'ajani,3,,normal,RSSSF
 2004-0064,Al-Hilal,Hussein Al-Ali,21,,normal,RSSSF
 2004-0064,Al-Hilal,Hussein Al-Ali,65,,normal,RSSSF
 2004-0065,Al-Shabab,Abdulaziz Al-Khathran,37,,normal,RSSSF
@@ -3390,7 +3390,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0044,Al-Ahli de Jeddah,Saheb Al-Abdullah,49,,normal,RSSSF
 2005-0045,Al-Hilal,Sami Al-Jaber,5,,normal,RSSSF
 2005-0045,Al-Hilal,Sami Al-Jaber,67,,normal,RSSSF
-2005-0047,Al-Shabab,Nasha'at Akram,82,,normal,RSSSF
+2005-0047,Al-Shabab,Nashaat Akram,82,,normal,RSSSF
 2005-0047,Al-Hilal,Marcelo Tavarez,26,,normal,RSSSF
 2005-0047,Al-Hilal,Mohamed Al-Shalhoub,58,,normal,RSSSF
 2005-0048,Al-Tai,Idrissa Coulibaly,13,,normal,RSSSF
@@ -3653,7 +3653,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0008,Al-Ettifaq,Saleh Bashir,40,,normal,RSSSF
 2006-0008,Al-Shabab,George Preciado,77,,normal,RSSSF
 2006-0008,Al-Shabab,Naji Majrashi,90,,normal,RSSSF
-2006-0009,Al-Wehda de Meca,Alaa Al-Kowaykabi,87,,normal,RSSSF
+2006-0009,Al-Wehda de Meca,Ala'a Al-Kowaykabi,87,,normal,RSSSF
 2006-0009,Al-Ittihad,Anderson Chico,73,,normal,RSSSF
 2006-0010,Al-Shabab,Nashaat Akram,23,,normal,RSSSF
 2006-0010,Al-Shabab,Nashaat Akram,69,,normal,RSSSF
@@ -3719,7 +3719,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0032,Al-Hazem,Salaheddine Aqqal,1,,normal,RSSSF
 2006-0032,Al-Hazem,Ali Al-Mesjen,85,,normal,RSSSF
 2006-0032,Al-Hazem,Ali Al-Matroud,88,,normal,RSSSF
-2006-0033,Al-Wehda de Meca,Alaa Al-Kowaykabi,13,,normal,RSSSF
+2006-0033,Al-Wehda de Meca,Ala'a Al-Kowaykabi,13,,normal,RSSSF
 2006-0033,Al-Hilal,Gilson Santos Da Silva,34,,normal,RSSSF
 2006-0033,Al-Hilal,"Marcelo Tavarez ""Camacho""",71,,normal,RSSSF
 2006-0034,Al-Ansar de Medina,Silvio Costa,19,,normal,RSSSF
@@ -3790,7 +3790,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0055,Al-Wehda de Meca,Nasser Al-Shamrani,81,,normal,RSSSF
 2006-0056,Al-Hilal,Omar Al-Ghamdi,18,,normal,RSSSF
 2006-0056,Al-Shabab,Abdou Atif,71,,normal,RSSSF
-2006-0058,Al-Wehda de Meca,Alaa Al-Kowaykabi,88,,normal,RSSSF
+2006-0058,Al-Wehda de Meca,Ala'a Al-Kowaykabi,88,,normal,RSSSF
 2006-0058,Al-Qadsiah de Khobar,Youssef Al-Salem,55,,normal,RSSSF
 2006-0059,Al-Ittihad,Anderson Chico,12,,normal,RSSSF
 2006-0059,Al-Ittihad,Ousama Al-Muwallid,33,,normal,RSSSF
@@ -3829,7 +3829,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0071,Al-Ittihad,Joseph-Desiré Job,77,,normal,RSSSF
 2006-0071,Al-Wehda de Meca,Nasser Al-Shamrani,36,,normal,RSSSF
 2006-0072,Al-Wehda de Meca,Talal Al-Khaybari,9,,normal,RSSSF
-2006-0072,Al-Wehda de Meca,Alaa Al-Kowaykabi,53,,normal,RSSSF
+2006-0072,Al-Wehda de Meca,Ala'a Al-Kowaykabi,53,,normal,RSSSF
 2006-0072,Abha,Alex,45,,normal,RSSSF
 2006-0072,Abha,Mohamed Al-Amiri,61,,normal,RSSSF
 2006-0073,Al-Hazem,Fahad Al-Subayii,61,,normal,RSSSF
@@ -11129,7 +11129,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0139,Al-Wehda de Meca,Youssoufou Niakaté,85,,normal,transfermarkt
 2021-0139,Al-Wehda de Meca,Dimitri Petratos,87,,normal,transfermarkt
 2021-0140,Al-Batin,Aqel Al-Sahbi,47,,contra,transfermarkt
-2021-0140,Al-Batin,Yousef Al-Shammari,59,,normal,transfermarkt
+2021-0140,Al-Batin,Yousef Al Shammari,59,,normal,transfermarkt
 2021-0140,Al-Raed,Ahmad Al-Zain,81,,normal,transfermarkt
 2021-0141,Al-Qadsiah de Khobar,Andria,6,,normal,transfermarkt
 2021-0141,Al-Qadsiah de Khobar,Hassan Al-Omari,54,,penalti,transfermarkt
@@ -11224,7 +11224,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0169,Al-Taawoun,Léandre Tawamba,6,,normal,transfermarkt
 2021-0169,Al-Taawoun,Léandre Tawamba,45,3,normal,transfermarkt
 2021-0169,Al-Batin,Fabio Abreu,77,,normal,transfermarkt
-2021-0169,Al-Batin,Yousef Al-Shammari,84,,normal,transfermarkt
+2021-0169,Al-Batin,Yousef Al Shammari,84,,normal,transfermarkt
 2021-0170,Abha,Saad Bguir,33,,normal,transfermarkt
 2021-0170,Abha,Carlos Strandberg,78,,normal,transfermarkt
 2021-0170,Al-Fateh,Mitchell te Vrede,90,,normal,transfermarkt
@@ -11575,7 +11575,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0036,Al-Hilal,Bafétimbi Gomis,56,,normal,transfermarkt
 2022-0036,Al-Hilal,Bafétimbi Gomis,61,,normal,transfermarkt
 2022-0036,Al-Ettifaq,Hazaa Al-Hazaa,69,,normal,transfermarkt
-2022-0036,Al-Ettifaq,Sanousi Al-Hawsawi,84,,normal,transfermarkt
+2022-0036,Al-Ettifaq,Sanousi Al Hawsawi,84,,normal,transfermarkt
 2022-0037,Al-Hazem,Amine Atouchi,36,,contra,transfermarkt
 2022-0037,Al-Hazem,Ola John,87,,normal,transfermarkt
 2022-0038,Al-Ittihad,Abdulrahman Al-Oboud,11,,normal,transfermarkt
@@ -11615,7 +11615,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0051,Al-Fayha,Ramon Lopes,9,,normal,transfermarkt
 2022-0051,Al-Shabab,Carlos Júnior,23,,normal,transfermarkt
 2022-0051,Al-Shabab,Ahmed Sharahili,27,,normal,transfermarkt
-2022-0052,Al-Batin,Yousef Al-Shammari,7,,normal,transfermarkt
+2022-0052,Al-Batin,Yousef Al Shammari,7,,normal,transfermarkt
 2022-0052,Al-Faisaly de Harmah,Julio Tavarès,52,,normal,transfermarkt
 2022-0052,Al-Batin,Masoud Al-Rubaie,66,,normal,transfermarkt
 2022-0052,Al-Faisaly de Harmah,Khalid Kaabi,90,3,normal,transfermarkt
@@ -11638,7 +11638,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0059,Al-Fateh,Ivan Santini,45,4,penalti,transfermarkt
 2022-0061,Al-Ittihad,Romarinho,23,,normal,transfermarkt
 2022-0061,Damac,Emilio Zelaya,54,,normal,transfermarkt
-2022-0062,Al-Batin,Yousef Al-Shammari,39,,normal,transfermarkt
+2022-0062,Al-Batin,Yousef Al Shammari,39,,normal,transfermarkt
 2022-0062,Al-Batin,Renato Chaves,45,3,normal,transfermarkt
 2022-0063,Al-Ahli de Jeddah,Omar Al-Somah,7,,normal,transfermarkt
 2022-0063,Al-Tai,Lucas,45,2,normal,transfermarkt
@@ -11998,7 +11998,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0199,Al-Fayha,Sami Al-Khaibari,33,,normal,transfermarkt
 2022-0200,Al-Ettifaq,Naïm Sliti,49,,normal,transfermarkt
 2022-0200,Al-Ettifaq,Naïm Sliti,61,,normal,transfermarkt
-2022-0200,Al-Ettifaq,Youssoufou Niakaté,75,,normal,transfermarkt
+2022-0200,Al-Ettifaq,Youssoufou Niakate,75,,normal,transfermarkt
 2022-0200,Al-Ettifaq,Mohammed Al-Kuwaykibi,90,2,penalti,transfermarkt
 2022-0201,Al-Batin,Fabio Abreu,29,,penalti,transfermarkt
 2022-0201,Al-Ahli de Jeddah,Eduardo,65,,normal,transfermarkt
@@ -12075,7 +12075,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0224,Al-Tai,Amir Sayoud,51,,normal,transfermarkt
 2022-0225,Damac,Nono,6,,normal,transfermarkt
 2022-0225,Al-Batin,Mohamed Rayhi,12,,penalti,transfermarkt
-2022-0225,Al-Batin,Yousef Al-Shammari,30,,normal,transfermarkt
+2022-0225,Al-Batin,Yousef Al Shammari,30,,normal,transfermarkt
 2022-0226,Al-Faisaly de Harmah,Julio Tavarès,24,,normal,transfermarkt
 2022-0227,Al-Shabab,Hattan Bahebri,29,,normal,transfermarkt
 2022-0227,Al-Taawoun,Aschraf El Mahdioui,53,,normal,transfermarkt
@@ -12112,11 +12112,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0002,Al-Hilal,Odion Ighalo,3,,normal,ESPN
 2023-0002,Al-Hilal,Moussa Marega,25,,normal,ESPN
 2023-0003,Al-Tai,Guy Mbenza,6,,normal,ESPN
-2023-0003,Al-Ettifaq,Mohammed Al Kuwaykibi,22,,normal,ESPN
+2023-0003,Al-Ettifaq,Mohammed Al-Kuwaykibi,22,,normal,ESPN
 2023-0003,Al-Tai,Mohammed Al-Qunaian,65,,normal,ESPN
 2023-0004,Al-Ittihad,Ahmed Sharahili,15,,normal,ESPN
 2023-0004,Al-Ittihad,Haroune Camara,90,,normal,ESPN
-2023-0004,Al-Ittihad,Hamdan Al Shamrani,90,5,normal,ESPN
+2023-0004,Al-Ittihad,Hamdan Al-Shamrani,90,5,normal,ESPN
 2023-0005,Al-Shabab,Aaron-Salem Boupendza,22,,normal,ESPN
 2023-0005,Al-Shabab,Carlos,48,,normal,ESPN
 2023-0005,Al-Shabab,Santi Mina,75,,normal,ESPN
@@ -12623,7 +12623,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0196,Al-Tai,Amir Sayoud,6,,normal,ESPN
 2023-0196,Al-Fayha,Alfa Semedo,19,,contra,ESPN
 2023-0196,Al-Tai,Alfa Semedo,38,,normal,ESPN
-2023-0197,Al-Ettifaq,Mohammed Al Kuwaykibi,22,,normal,ESPN
+2023-0197,Al-Ettifaq,Mohammed Al-Kuwaykibi,22,,normal,ESPN
 2023-0197,Al-Khaleej de Saihat,Sokol Cikalleshi,34,,penalti,ESPN
 2023-0197,Al-Khaleej de Saihat,Fábio Martins,71,,normal,ESPN
 2023-0198,Al-Taawoun,Fahad Alrashidi,17,,normal,ESPN
@@ -13219,7 +13219,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0157,Al-Nassr,Alex Telles,43,,normal,ESPN
 2024-0157,Al-Nassr,Marcelo Brozovic,59,,normal,ESPN
 2024-0157,Al-Nassr,Cristiano Ronaldo,73,,penalti,ESPN
-2024-0157,Al-Ettifaq,Mohammed Al Kuwaykibi,85,,normal,ESPN
+2024-0157,Al-Ettifaq,Mohammed Al-Kuwaykibi,85,,normal,ESPN
 2024-0158,Al-Ahli de Jeddah,Riyad Mahrez,45,1,normal,ESPN
 2024-0158,Al-Ahli de Jeddah,Gabri Veiga,58,,normal,ESPN
 2024-0158,Al-Ahli de Jeddah,Feras Al-Brikan,81,,normal,ESPN

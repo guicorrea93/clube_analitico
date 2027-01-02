@@ -161,8 +161,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1985/86,8,Al-Shabab,,,,,,,,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1985/86,9,Al-Qadsiah de Khobar,,,,,,,,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1985/86,10,Al-Nahda de Dammam,,,,,,,,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1985/86,11,Al-Kawkab,,,,,,,,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1985/86,12,Al-Riyadh,,,,,,,,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+1985/86,11,Al-Kawkab,,,,,,,,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"rebaixado: abaixo da linha de corte da RSSSF (sau86: ""11.Al-Kawkab"" e ""12.Al-Riyadh"" depois do ""-----"" do grupo do rebaixamento) e ""Promoted: Al-Raed and Al-Ansar""; fora de 1986/87"
+1985/86,12,Al-Riyadh,,,,,,,,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"rebaixado: abaixo da linha de corte da RSSSF (sau86: ""11.Al-Kawkab"" e ""12.Al-Riyadh"" depois do ""-----"" do grupo do rebaixamento) e ""Promoted: Al-Raed and Al-Ansar""; fora de 1986/87"
 1986/87,1,Al-Ettifaq,22,13,8,1,38,9,34,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1986/87,2,Al-Hilal,22,12,7,3,37,13,31,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1986/87,3,Al-Nassr,22,14,3,5,40,17,31,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
@@ -246,7 +246,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992/93,9,Al-Nassr,22,7,5,10,20,31,19,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1992/93,10,Al-Wehda de Meca,22,5,7,10,16,22,17,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1992/93,11,Al-Najma de Unaizah,22,4,7,11,20,33,15,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1992/93,12,Al-Tai,22,1,12,9,15,34,14,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+1992/93,12,Al-Tai,22,1,12,9,15,34,14,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"rebaixado (RSSSF sau93: ""Relegated: Al Nejmeh, Al Tai.""; Wikipédia en 1992–93: relegated Al-Najma e Al-Tai); a tabela de 1993/94 da RSSSF (sau94) põe o ""Al-Ta'ee"" em 12º, mas é o Ohod (""Promoted: Ouhod, Al Nahda"" na sau93; Wikipédia en e ar de 1993–94 com os mesmos números para o Ohod)"
 1993/94,1,Al-Nassr,22,10,8,4,31,24,38,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1993/94,2,Al-Riyadh,22,11,6,5,29,17,39,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1993/94,3,Al-Hilal,22,12,8,2,36,14,44,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
@@ -257,8 +257,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993/94,8,Al-Wehda de Meca,22,5,11,6,33,34,26,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1993/94,9,Al-Ettifaq,22,6,8,8,21,26,26,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1993/94,10,Al-Raed,22,5,7,10,25,43,22,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1993/94,11,Al-Nahda de Dammam,22,5,6,11,22,32,21,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1993/94,12,Al-Tai,22,0,5,17,12,41,5,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+1993/94,11,Al-Nahda de Dammam,22,5,6,11,22,32,21,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"rebaixado: abaixo da linha de corte da RSSSF (sau94: ""11.Al-Nahda"" depois do ""-----"") e ""Promoted: Al-Nejmeh and Al-Rawda""; Wikipédia en e ar (1993–94): relegated Al-Nahda e Ohod; fora de 1994/95"
+1993/94,12,Ohod,22,0,5,17,12,41,5,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"a RSSSF (sau94) escreve ""Al-Ta'ee"" na 12ª linha (0-5-17, 12-41, 5 pontos), mas o clube é o Ohod: a sau93 dá ""Relegated: Al Nejmeh, Al Tai"" e ""Promoted: Ouhod, Al Nahda"", e a Wikipédia en e a ar (1993–94) dão o Ohod na tabela com os mesmos números (RC5-600); rebaixado: abaixo da linha de corte da RSSSF (sau94, 12º depois do ""-----""; a página escreve ""Al-Ta'ee"", ver TABELA_CLUBE) e ""Promoted: Al-Nejmeh and Al-Rawda""; Wikipédia en e ar (1993–94): relegated Al-Nahda e Ohod; fora de 1994/95"
 1994/95,1,Al-Nassr,22,11,7,4,35,19,40,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1994/95,2,Al-Hilal,22,12,7,3,40,17,43,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1994/95,3,Al-Riyadh,22,11,8,3,36,21,41,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,3º pela disputa do 3º lugar (venceu o Al-Ettifaq; D-02)
@@ -269,8 +269,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994/95,8,Al-Qadsiah de Khobar,22,8,5,9,32,36,29,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1994/95,9,Al-Raed,22,6,5,11,24,38,23,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1994/95,10,Al-Najma de Unaizah,22,5,6,11,31,42,21,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1994/95,11,Al-Wehda de Meca,22,6,3,13,25,49,21,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1994/95,12,Al-Rawdhah,22,1,4,17,19,57,7,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+1994/95,11,Al-Wehda de Meca,22,6,3,13,25,49,21,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"rebaixado: Wikipédia en (1994–95 Saudi Premier League): relegated Al-Wehda e Al-Rawdhah; RSSSF sau96: ""Promoted: Al Wahda, Al Ansar"" (estava na 2ª divisão em 1995/96); fora de 1995/96 (a sau95 não marca o rebaixamento)"
+1994/95,12,Al-Rawdhah,22,1,4,17,19,57,7,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,rebaixado: Wikipédia en (1994–95 Saudi Premier League): relegated Al-Wehda e Al-Rawdhah; fora da tabela de 1995/96 da RSSSF (a sau95 não marca o rebaixamento)
 1995/96,1,Al-Hilal,22,8,8,6,20,18,32,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1995/96,2,Al-Ahli de Jeddah,22,9,11,2,35,20,38,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1995/96,3,Al-Ittihad,22,12,5,5,37,23,41,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
@@ -293,8 +293,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996/97,8,Al-Wehda de Meca,22,8,4,10,37,49,28,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1996/97,9,Al-Najma de Unaizah,22,6,8,8,28,30,26,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1996/97,10,Al-Tai,22,7,5,10,27,34,26,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1996/97,11,Al-Ansar de Medina,22,7,4,11,23,34,25,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1996/97,12,Al-Qadsiah de Khobar,22,5,4,13,26,44,19,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+1996/97,11,Al-Ansar de Medina,22,7,4,11,23,34,25,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"rebaixado: RSSSF sau97: ""Relegated: Al-Ansar and Al-Qadeseya."" (e a linha de corte depois do 10º); fora de 1997/98"
+1996/97,12,Al-Qadsiah de Khobar,22,5,4,13,26,44,19,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"rebaixado: RSSSF sau97: ""Relegated: Al-Ansar and Al-Qadeseya."" (e a linha de corte depois do 10º); fora de 1997/98"
 1997/98,1,Al-Hilal,22,14,3,5,40,24,45,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1997/98,2,Al-Shabab,22,10,9,3,46,29,39,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1997/98,3,Al-Ahli de Jeddah,22,12,2,8,38,30,38,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,3º pela disputa do 3º lugar (venceu o Al-Najma de Unaizah; D-02)
@@ -316,8 +316,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998/99,7,Al-Riyadh,22,7,6,9,30,32,27,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1998/99,8,Al-Tai,22,7,4,11,24,40,25,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1998/99,9,Al-Najma de Unaizah,22,6,5,11,26,33,23,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1998/99,10,Al-Wehda de Meca,22,6,3,13,32,46,21,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1998/99,11,Al-Ansar de Medina,22,5,6,11,20,34,21,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+1998/99,10,Al-Wehda de Meca,22,6,3,13,32,46,21,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"não rebaixado: ganhou a repescagem (RSSSF sau99: ""Relegation Playoff [Apr 9, Dammam] Wahda 1-0 Ansar"", ""Ansar relegated.""); joga 1999/00"
+1998/99,11,Al-Ansar de Medina,22,5,6,11,20,34,21,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"rebaixado: perdeu a repescagem (RSSSF sau99: ""Relegation Playoff [Apr 9, Dammam] Wahda 1-0 Ansar"" e ""Ansar relegated.""); fora de 1999/00"
 1998/99,12,Hajer,22,2,7,13,21,39,13,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1999/00,1,Al-Ittihad,22,16,3,3,69,23,51,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1999/00,2,Al-Ahli de Jeddah,22,15,6,1,64,20,51,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
@@ -436,8 +436,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008/09,7,Al-Wehda de Meca,22,7,5,10,33,39,26,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2008/09,8,Al-Hazem,22,6,7,9,25,31,25,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2008/09,9,Najran,22,6,3,13,22,42,21,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-2008/09,10,Al-Raed,22,6,1,15,28,43,19,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-2008/09,11,Abha,22,4,7,11,19,40,19,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+2008/09,10,Al-Raed,22,6,1,15,28,43,19,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"não rebaixado: ganhou a repescagem (RSSSF sau09: Abha 1-1 Ra'ed e Ra'ed 3-2 Abha, ""NB: Abha relegated""); joga 2009/10"
+2008/09,11,Abha,22,4,7,11,19,40,19,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"rebaixado: perdeu a repescagem (RSSSF sau09: ""Relegation Playoff"" Abha 1-1 Ra'ed e Ra'ed 3-2 Abha, ""NB: Abha relegated""); fora de 2009/10"
 2008/09,12,Al-Watani,22,2,6,14,22,48,12,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2009/10,1,Al-Hilal,22,18,2,2,56,18,56,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2009/10,2,Al-Ittihad,22,14,3,5,46,30,45,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
@@ -532,7 +532,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015/16,9,Al-Wehda de Meca,26,8,7,11,30,37,31,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2015/16,10,Al-Faisaly de Harmah,26,7,8,11,28,37,29,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2015/16,11,Al-Qadsiah de Khobar,26,6,10,10,26,32,28,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-2015/16,12,Al-Raed,26,6,6,14,30,45,24,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+2015/16,12,Al-Raed,26,6,6,14,30,45,24,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"não rebaixado: ganhou a repescagem (RSSSF sau2016: ""Promotion/Relegation Playoff"" Baten 2-1 Ra'ed e Ra'ed 4-1 Baten, ""NB: both remain at former level""); joga 2016/17"
 2015/16,13,Najran,26,5,6,15,36,53,21,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2015/16,14,Hajer,26,2,3,21,15,56,9,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2016/17,1,Al-Hilal,26,21,3,2,63,16,66,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
@@ -546,7 +546,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016/17,9,Al-Faisaly de Harmah,26,6,10,10,30,41,28,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2016/17,10,Al-Qadsiah de Khobar,26,6,10,10,38,38,28,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2016/17,11,Al-Ettifaq,26,7,6,13,31,45,27,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-2016/17,12,Al-Batin,26,6,8,12,31,43,26,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+2016/17,12,Al-Batin,26,6,8,12,31,43,26,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"não rebaixado: ganhou a repescagem (RSSSF sau2017: ""Promotion/Relegation Playoff"" Najran 0-1 Batin e Batin 2-2 Najran, ""NB: both remain at former level""); joga 2017/18"
 2016/17,13,Al-Khaleej de Saihat,26,5,8,13,32,51,23,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2016/17,14,Al-Wehda de Meca,26,5,2,19,35,65,17,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2017/18,1,Al-Hilal,26,16,8,2,47,23,56,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
@@ -575,7 +575,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2018/19,10,Al-Ittihad,30,9,7,14,44,45,34,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2018/19,11,Al-Ettifaq,30,8,9,13,40,55,33,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2018/19,12,Al-Fayha,30,9,5,16,36,52,32,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-2018/19,13,Al-Hazem,30,7,10,13,33,50,31,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+2018/19,13,Al-Hazem,30,7,10,13,33,50,31,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"não rebaixado: ganhou a repescagem (RSSSF sau2019: ""Promotion/Relegation Playoff"" Hazm 1-0 Khaleej e Khaleej 2-1 Hazm [aet, 3-4 pen], ""NB: both remain at former level""); joga 2019/20"
 2018/19,14,Al-Qadsiah de Khobar,30,8,4,18,34,51,28,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2018/19,15,Al-Batin,30,7,4,19,29,53,25,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2018/19,16,Ohod,30,5,6,19,25,62,21,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,

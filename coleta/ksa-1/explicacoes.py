@@ -218,3 +218,67 @@ EXTRAS = {
 DATA_INCERTA = {
     (2002, "Al-Ittihad", "Al-Hilal"): "2001-12-11",   # sau02, Round 9 "[Dec 11?]"; o ogol dá 22/11/2001
 }
+
+# ----------------------------------------------------------------------------------------------------- rebaixamento
+# Recado da revisão de 02/01/2027 (RC5-600). O leitor só marca a linha com "Relegated" (não a "Relegation Playoff"); a
+# repescagem, o "Relegated: X" depois da tabela e a linha de corte com a temporada seguinte ficam aqui, cada um com a
+# prova (a página da RSSSF, a temporada seguinte do pacote, a Wikipédia en/ar da temporada quando dá o campo "relegated").
+# Chave: ano em que a temporada termina -> {clube do pacote: prova}.
+REBAIXADO = {
+    1986: {"Al-Kawkab": "abaixo da linha de corte da RSSSF (sau86: \"11.Al-Kawkab\" e \"12.Al-Riyadh\" depois do \"-----\" "
+                        "do grupo do rebaixamento) e \"Promoted: Al-Raed and Al-Ansar\"; fora de 1986/87",
+           "Al-Riyadh": "abaixo da linha de corte da RSSSF (sau86: \"11.Al-Kawkab\" e \"12.Al-Riyadh\" depois do \"-----\" "
+                        "do grupo do rebaixamento) e \"Promoted: Al-Raed and Al-Ansar\"; fora de 1986/87"},
+    1994: {"Al-Nahda de Dammam": "abaixo da linha de corte da RSSSF (sau94: \"11.Al-Nahda\" depois do \"-----\") e "
+                                 "\"Promoted: Al-Nejmeh and Al-Rawda\"; Wikipédia en e ar (1993–94): relegated Al-Nahda e "
+                                 "Ohod; fora de 1994/95",
+           "Ohod": "abaixo da linha de corte da RSSSF (sau94, 12º depois do \"-----\"; a página escreve \"Al-Ta'ee\", ver "
+                   "TABELA_CLUBE) e \"Promoted: Al-Nejmeh and Al-Rawda\"; Wikipédia en e ar (1993–94): relegated Al-Nahda "
+                   "e Ohod; fora de 1994/95"},
+    1995: {"Al-Wehda de Meca": "Wikipédia en (1994–95 Saudi Premier League): relegated Al-Wehda e Al-Rawdhah; RSSSF sau96: "
+                               "\"Promoted: Al Wahda, Al Ansar\" (estava na 2ª divisão em 1995/96); fora de 1995/96 (a "
+                               "sau95 não marca o rebaixamento)",
+           "Al-Rawdhah": "Wikipédia en (1994–95 Saudi Premier League): relegated Al-Wehda e Al-Rawdhah; fora da tabela de "
+                         "1995/96 da RSSSF (a sau95 não marca o rebaixamento)"},
+    1997: {"Al-Ansar de Medina": "RSSSF sau97: \"Relegated: Al-Ansar and Al-Qadeseya.\" (e a linha de corte depois do 10º); "
+                                 "fora de 1997/98",
+           "Al-Qadsiah de Khobar": "RSSSF sau97: \"Relegated: Al-Ansar and Al-Qadeseya.\" (e a linha de corte depois do "
+                                   "10º); fora de 1997/98"},
+    1999: {"Al-Ansar de Medina": "perdeu a repescagem (RSSSF sau99: \"Relegation Playoff [Apr 9, Dammam] Wahda 1-0 Ansar\" "
+                                 "e \"Ansar relegated.\"); fora de 1999/00"},
+    2009: {"Abha": "perdeu a repescagem (RSSSF sau09: \"Relegation Playoff\" Abha 1-1 Ra'ed e Ra'ed 3-2 Abha, \"NB: Abha "
+                   "relegated\"); fora de 2009/10"},
+}
+# marcado "Relegation Playoff" na tabela e ficou na 1ª divisão (sem a marca, com a nota)
+NAO_REBAIXADO = {
+    1999: {"Al-Wehda de Meca": "ganhou a repescagem (RSSSF sau99: \"Relegation Playoff [Apr 9, Dammam] Wahda 1-0 Ansar\", "
+                               "\"Ansar relegated.\"); joga 1999/00"},
+    2009: {"Al-Raed": "ganhou a repescagem (RSSSF sau09: Abha 1-1 Ra'ed e Ra'ed 3-2 Abha, \"NB: Abha relegated\"); joga "
+                      "2009/10"},
+    2016: {"Al-Raed": "ganhou a repescagem (RSSSF sau2016: \"Promotion/Relegation Playoff\" Baten 2-1 Ra'ed e Ra'ed 4-1 "
+                      "Baten, \"NB: both remain at former level\"); joga 2016/17"},
+    2017: {"Al-Batin": "ganhou a repescagem (RSSSF sau2017: \"Promotion/Relegation Playoff\" Najran 0-1 Batin e Batin 2-2 "
+                       "Najran, \"NB: both remain at former level\"); joga 2017/18"},
+    2019: {"Al-Hazem": "ganhou a repescagem (RSSSF sau2019: \"Promotion/Relegation Playoff\" Hazm 1-0 Khaleej e Khaleej 2-1 "
+                       "Hazm [aet, 3-4 pen], \"NB: both remain at former level\"); joga 2019/20"},
+}
+# nota na linha da classificação (sem mudar a marca)
+NOTA_LINHA = {
+    1993: {"Al-Tai": "rebaixado (RSSSF sau93: \"Relegated: Al Nejmeh, Al Tai.\"; Wikipédia en 1992–93: relegated Al-Najma "
+                     "e Al-Tai); a tabela de 1993/94 da RSSSF (sau94) põe o \"Al-Ta'ee\" em 12º, mas é o Ohod (\"Promoted: "
+                     "Ouhod, Al Nahda\" na sau93; Wikipédia en e ar de 1993–94 com os mesmos números para o Ohod)"},
+}
+# clube de uma linha da tabela da RSSSF que a página escreve errado: (ano em que a temporada termina, nome da página) ->
+# (clube do pacote, prova)
+TABELA_CLUBE = {
+    (1994, "Al-Ta'ee"): ("Ohod", "a RSSSF (sau94) escreve \"Al-Ta'ee\" na 12ª linha (0-5-17, 12-41, 5 pontos), mas o clube é "
+                                 "o Ohod: a sau93 dá \"Relegated: Al Nejmeh, Al Tai\" e \"Promoted: Ouhod, Al Nahda\", e a "
+                                 "Wikipédia en e a ar (1993–94) dão o Ohod na tabela com os mesmos números (RC5-600)"),
+}
+# grafia do mesmo jogador que não é só acento, hífen, apóstrofo ou maiúscula (RC5-608, D-313): (temporada, clube, grafia) ->
+# (grafia que fica, prova)
+GRAFIA = {
+    ("2002/03", "Al-Nassr", "Julio César Balivieso"): ("Julio César Baldivieso",
+                                                       "sau03 escreve 'Baldivieso' 3 vezes e 'Balivieso' 1, no mesmo clube e "
+                                                       "temporada (RC5-608)"),
+}

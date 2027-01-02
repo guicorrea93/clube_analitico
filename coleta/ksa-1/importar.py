@@ -9,7 +9,11 @@
 - Classificação final: o campeão e o vice oficiais em cima; os outros pela ordem da tabela da RSSSF (nos anos de dois
   grupos, por pontos e saldo); nos anos de playoff, a fase alcançada nele vem antes (D-02/D-263, bloco de 30/12/2026:
   a disputa do 3º lugar decide o 3º e o 4º; na escadinha, o eliminado na 2ª fase acima do da 1ª). Os números são os da tabela da RSSSF (só a fase de liga); quando a RSSSF dá só jogos e
-  pontos, ou só a ordem, o resto fica vazio.
+  pontos, ou só a ordem, o resto fica vazio. Entre os eliminados na mesma fase do playoff, a campanha toda (liga e
+  playoff: pontos, saldo, gols pró; D-295, recado de 02/01/2027, RC5-597).
+- Rebaixado (RC5-600, 02/01/2027): a linha da tabela da RSSSF com "Relegated" (a "Relegation Playoff" não conta), mais
+  explicacoes.REBAIXADO (perdeu a repescagem, "Relegated: X" depois da tabela, linha de corte com a temporada seguinte),
+  sem a marca quem ganhou a repescagem (explicacoes.NAO_REBAIXADO), sempre com a prova na observação.
 - Datas (D-228, 25/12/2026): jogo da RSSSF em rodada de vários dias ("[Oct 20,21]", 1997/98 e 1999/00) fica sem data,
   com "data entre ... (a página dá só o intervalo)" na observação, ou com o dia do ogol quando ele tem o mesmo par e
   placar dentro do intervalo (d228).
@@ -24,6 +28,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date, timedelta
 from pathlib import Path
@@ -31,7 +36,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
-from explicacoes import DATA_INCERTA, EXTRAS  # noqa: E402
+from explicacoes import DATA_INCERTA, EXTRAS, GRAFIA, NAO_REBAIXADO, NOTA_LINHA, REBAIXADO, TABELA_CLUBE  # noqa: E402
 from campeoes_wiki import lista  # noqa: E402
 from clubes_ksa import CLUBES, clube  # noqa: E402
 from edicoes import GRUPOS, nome_oficial  # noqa: E402
@@ -63,14 +68,20 @@ def nome_jogador(s: str) -> str:
 
 
 def _chave_nome(s: str) -> str:
-    return re.sub(r"\s+", " ", re.sub(r"['\"()]", "", s)).strip().lower()
+    """Sem apóstrofo, aspas, parênteses, hífen, acento e maiúscula (RC5-343, RC5-608, D-313)."""
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"\s+", " ", re.sub(r"['\"()]", "", s.replace("-", " "))).strip().lower()
 
 
-def unificar_nomes(jogos: list[dict], geral: Counter) -> None:
-    """RC5-343: no mesmo clube e na mesma temporada, os nomes do autor que só diferem por apóstrofo, aspas, parênteses ou
-    maiúscula ("Saeed Al-Wadaani" 5 x "Saeed Al-Wada'ani" 2; 'Marcelo Tavarez "Camacho"' x "Marcelo Tavarez Camacho")
+def unificar_nomes(jogos: list[dict], geral: Counter, tp: str = "") -> None:
+    """RC5-343, RC5-608 e D-313: no mesmo clube e na mesma temporada, os nomes do autor que só diferem por apóstrofo,
+    aspas, parênteses, hífen, acento ou maiúscula ("Saeed Al-Wadaani" 5 x "Saeed Al-Wada'ani" 2; "Delem" 2 x "Delém" 1)
     viram a grafia mais usada no clube na temporada (no empate, a mais usada no clube em todas as
-    temporadas; depois, a que aparece primeiro)."""
+    temporadas; depois, a que aparece primeiro). Antes, as grafias de explicacoes.GRAFIA (outra letra, com a prova)."""
+    for j in jogos:
+        for g in j["gols"]:
+            if (tp, g["clube"], g["jogador"]) in GRAFIA:
+                g["jogador"] = GRAFIA[(tp, g["clube"], g["jogador"])][0]
     por = defaultdict(Counter)
     for j in jogos:
         for g in j["gols"]:
@@ -83,6 +94,44 @@ def unificar_nomes(jogos: list[dict], geral: Counter) -> None:
     for j in jogos:
         for g in j["gols"]:
             g["jogador"] = troca.get((g["clube"], g["jogador"]), g["jogador"])
+
+
+def unificar_entre_temporadas(res: list[dict]) -> list[tuple]:
+    """D-313: a mesma chave de nome (_chave_nome) no mesmo clube em temporadas seguidas é o mesmo jogador; a sequência de
+    temporadas seguidas fica com a grafia mais usada nela (no empate, a que aparece primeiro). Fora disso (outro clube, ou
+    temporada no meio sem ele), ficam separados. Devolve as trocas (clube, grafias, temporadas)."""
+    por = defaultdict(lambda: defaultdict(Counter))   # (clube, chave) -> fim -> grafia -> gols
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                por[(g["clube"], _chave_nome(g["jogador"]))][r["fim"]][g["jogador"]] += 1
+    troca, log = {}, []
+    for (cl, _), anos in por.items():
+        if len({n_ for c in anos.values() for n_ in c}) < 2:
+            continue
+        corridas = []
+        for a in sorted(anos):
+            if corridas and a == corridas[-1][-1] + 1:
+                corridas[-1].append(a)
+            else:
+                corridas.append([a])
+        for cor in corridas:
+            tot = Counter()
+            for a in cor:
+                tot.update(anos[a])
+            if len(tot) < 2:
+                continue
+            fica = max(tot, key=lambda n_: tot[n_])
+            for a in cor:
+                for n_ in anos[a]:
+                    if n_ != fica:
+                        troca[(a, cl, n_)] = fica
+            log.append((cl, dict(tot), cor))
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                g["jogador"] = troca.get((r["fim"], g["clube"], g["jogador"]), g["jogador"])
+    return log
 
 
 # ----------------------------------------------------------------------------------------------------- autores
@@ -267,6 +316,10 @@ def edicao(of: dict, finais_copa: list[dict], usadas: set) -> dict:
     if fim <= 1974:
         return edicao_antiga(r, of, finais_copa, usadas)
     tabs = F.rsssf_tabelas(fim)
+    for tab in tabs:   # clube que a página escreve errado (explicacoes.TABELA_CLUBE, com a prova)
+        for x in tab:
+            if (fim, x["nome"]) in TABELA_CLUBE:
+                x["clube"], x["nota_clube"] = TABELA_CLUBE[(fim, x["nome"])]
     n_tab = GRUPOS.get(fim, 1)
     tabs = tabs[:n_tab] if fim != 1986 else tabs
     grupos = {}
@@ -420,19 +473,25 @@ def edicao(of: dict, finais_copa: list[dict], usadas: set) -> dict:
     if camp:
         ordem = sorted(ordem, key=lambda x: (x["clube"] != camp, x["clube"] != vice))
     ordem_liga = [x["clube"] for x in ordem]   # a tabela publicada fica na ordem de antes (campeão e vice em cima)
-    ordem, nota_po = ordem_playoff(ordem, playoff, camp, vice)
+    ordem, nota_po = ordem_playoff(ordem, playoff, camp, vice, pv)
     for i, x in enumerate(ordem, 1):
         ajuste = ""
         if pv and x.get("v") is not None and x["pontos"] != pv * x["v"] + x["e"]:
             ajuste = x["pontos"] - (pv * x["v"] + x["e"])
             r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela da RSSSF (punição ou bônus)")
-        sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if re.search(r"(?i)relegat", x["obs"] or "") else ""
+        # RC5-600: "Relegated" na linha (não a "Relegation Playoff"), explicacoes.REBAIXADO e NAO_REBAIXADO
+        reb = (bool(re.search(r"(?i)\brelegated\b", x["obs"] or "")) or x["clube"] in REBAIXADO.get(fim, {})) \
+            and x["clube"] not in NAO_REBAIXADO.get(fim, {})
+        sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if reb else ""
+        nota_reb = ("rebaixado: " + REBAIXADO[fim][x["clube"]] if x["clube"] in REBAIXADO.get(fim, {}) else
+                    "não rebaixado: " + NAO_REBAIXADO[fim][x["clube"]] if x["clube"] in NAO_REBAIXADO.get(fim, {}) else "")
         r["clf"].append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"],
                          "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
                          "ajuste_pontos": ajuste, "situacao": sit, "fonte": "RSSSF (tabela da fase de liga)" +
                          ("; campeão e vice da lista oficial em cima" if camp else ""),
                          "observacao": "; ".join(o for o in ((f"grupo {grupos[x['clube']]}" if x["clube"] in grupos else ""),
-                                                             nota_po.get(x["clube"], "")) if o)})
+                                                             nota_po.get(x["clube"], ""), x.get("nota_clube", ""), nota_reb,
+                                                             NOTA_LINHA.get(fim, {}).get(x["clube"], "")) if o)})
         r["pub"].append({"fase": "Liga", "grupo": grupos.get(x["clube"], ""), "posicao": x["pos"], "nome_fonte": x["nome"],
                          "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                          "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "fonte": f"RSSSF (sau{fim})"})
@@ -466,11 +525,12 @@ def edicao(of: dict, finais_copa: list[dict], usadas: set) -> dict:
     return r
 
 
-def ordem_playoff(ordem: list[dict], playoff: list[dict], camp: str | None, vice: str | None) -> tuple[list[dict], dict]:
+def ordem_playoff(ordem: list[dict], playoff: list[dict], camp: str | None, vice: str | None,
+                  pv: int | None = None) -> tuple[list[dict], dict]:
     """Regra comum da ordem (D-02, D-263, D-268; bloco de 30/12/2026): abaixo do campeão e do vice, primeiro a fase
     alcançada no playoff do título (a disputa do 3º lugar decide o 3º e o 4º; quem perdeu na 2ª fase da escadinha fica
-    acima de quem perdeu na 1ª); entre os eliminados na mesma fase e os que não foram ao playoff, a ordem da fase de liga
-    (a última fase de liga que todos jogaram: pontos, e a ordem da tabela da RSSSF no empate). O campeão e o vice não
+    acima de quem perdeu na 1ª); entre os eliminados na mesma fase, a campanha toda (liga e playoff; sem isento, D-295,
+    recado de 02/01/2027), e os que não foram ao playoff pela ordem da liga (a ordem da tabela da RSSSF no empate). O campeão e o vice não
     mudam (D-262). Devolve a ordem e a nota de cada clube que mudou de lugar."""
     if not playoff:
         return ordem, {}
@@ -487,16 +547,32 @@ def ordem_playoff(ordem: list[dict], playoff: list[dict], camp: str | None, vice
         nota[p] = f"4º pela disputa do 3º lugar (perdeu para o {v}; D-02)"
     for c in semi - final - set(nivel):
         nivel[c] = 2
-        nota[c] = "eliminado na semifinal do playoff (fase alcançada, D-02; entre os eliminados, os pontos da liga)"
+        nota[c] = "eliminado na semifinal do playoff (fase alcançada, D-02; entre os eliminados, a campanha toda, D-295)"
     for c in seg - final:
         nivel[c] = 2
         nota[c] = "eliminado na 2ª fase do playoff, acima do eliminado na 1ª (fase alcançada, D-02)"
     for c in pri - seg - final:
         nivel[c] = 1
         nota[c] = "eliminado na 1ª fase do playoff (fase alcançada, D-02)"
+    # D-295 (recado de 02/01/2027, RC5-597): sem isento, entre os eliminados na mesma fase do playoff vale a campanha
+    # toda (a liga mais os jogos do playoff: pontos, saldo, gols pró); a ordem da liga só no empate completo. Os que não
+    # foram ao playoff jogaram só a liga: fica a ordem dela.
+    pv = pv or 2
+    camp_po = defaultdict(lambda: [0, 0, 0])
+    for j in playoff:
+        for c, gp, gc in ((j["mandante"], j["gm"], j["gv"]), (j["visitante"], j["gv"], j["gm"])):
+            camp_po[c][0] += pv if gp > gc else 1 if gp == gc else 0
+            camp_po[c][1] += gp - gc
+            camp_po[c][2] += gp
+
+    def campanha(x: dict) -> tuple:
+        if not nivel.get(x["clube"]) or x.get("v") is None:
+            return (0, 0, 0)
+        p = camp_po[x["clube"]]
+        return (-((x["pontos"] or 0) + p[0]), -((x["gp"] or 0) - (x["gc"] or 0) + p[1]), -((x["gp"] or 0) + p[2]))
     topo = [x for x in ordem if x["clube"] in (camp, vice)]
     resto = [x for x in ordem if x["clube"] not in (camp, vice)]
-    nova = topo + sorted(resto, key=lambda x: -nivel.get(x["clube"], 0))   # sort estável: a ordem da liga no empate
+    nova = topo + sorted(resto, key=lambda x: (-nivel.get(x["clube"], 0), campanha(x)))   # estável: a liga no empate
     antes = {x["clube"]: i for i, x in enumerate(ordem)}
     return nova, {x["clube"]: nota[x["clube"]] for i, x in enumerate(nova) if x["clube"] in nota and antes[x["clube"]] != i}
 
@@ -569,6 +645,10 @@ def main() -> None:
     finais, usadas = F.copa_do_rei(), set()
     res = [edicao(o, finais, usadas) for o in oficiais]
     geral = Counter((g["clube"], g["jogador"]) for r in res for j in r["jogos"] for g in j["gols"])   # unificar_nomes
+    for r in res:
+        unificar_nomes(r["jogos"], geral, r["of"]["temporada"])   # RC5-343, RC5-608
+    for cl, tot, anos in unificar_entre_temporadas(res):   # D-313
+        print("grafias entre temporadas:", cl, tot, anos)
     ed_l, fa_l, pa_l, go_l, ca_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -586,7 +666,6 @@ def main() -> None:
                                      "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores = 0
         jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["data"] or "", j.get("rodada") or 0))
-        unificar_nomes(jogos, geral)   # RC5-343
         for n, j in enumerate(jogos, 1):
             pid = f"{fim}-{n:04d}"
             obs = list(j["obs"])
