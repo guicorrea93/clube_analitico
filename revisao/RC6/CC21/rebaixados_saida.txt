@@ -1,0 +1,368 @@
+== mex-1
+-- [B] 1954/55: pacote ['Marte'] | a mais na página [] | sem fonte na obs: ['Marte']
+-- [A] 1968/69: pacote ['Jabatos de Nuevo León'] | a mais na página ['León']
+     mex69:735 {León,Jabatos de Nuevo León} Jabatos Nuevo León relegated
+-- [B] 1987/88: pacote ['Correcaminos UAT'] | a mais na página [] | sem fonte na obs: ['Correcaminos UAT']
+-- [A] 2001 Verano: pacote [] | a mais na página ['Atlante']
+     mex01:1173 {Atlante} 18. Atlante          104/102   1.0196  (relegated)
+-- [A] 2002 Verano: pacote ['León'] | a mais na página ['Veracruz']
+     mex02:1432 {Veracruz,León} León relegated, Veracruz promoted
+-- [A] 2004 Clausura: pacote [] | a mais na página ['San Luis FC']
+     mex04:1362 {San Luis FC} 20.San Luis 0.9605 ( 73/ 65)  Relegated
+-- [A] 2005 Clausura: pacote [] | a mais na página ['Puebla']
+     mex05:1215 {Puebla} 18.Puebla    1.0454 (115/110)  Relegated
+-- [A] 2006 Clausura: pacote [] | a mais na página ['Dorados']
+     mex06:666 {Dorados} [*] Dorados not qualified for quarterfinals as they are relegated;
+     mex06:1077 {Dorados} [*] Dorados not qualified for quarterfinals as they are relegated;
+     mex06:1158 {Dorados} 18.Dorados          1.2059 (82/68)  Relegated
+-- [A] 2007 Clausura: pacote [] | a mais na página ['Querétaro']
+     mex07:1157 {Querétaro} 18.Querétaro  1.0882  Relegated
+-- [A] 2008 Clausura: pacote ['Veracruz'] | a mais na página ['Morelia']
+     mex08:1197 {Morelia} Queretaro FC (relegated from Primera División 2006-07) changed name to Monarcas Morelia Primera A.
+-- [A] 2014 Clausura: pacote [] | a mais na página ['Atlante']
+     mex2014:1089 {Atlante} Atlante                 0.9608 relegated
+-- [A] 2015 Clausura: pacote [] | a mais na página ['Leones Negros']
+     mex2015:1068 {Leones Negros} Leones Negros           1.0294 relegated
+-- [A] 2016 Clausura: pacote [] | a mais na página ['Dorados']
+     mex2016:1083 {Dorados} Dorados                 0.8529 relegated
+-- [A] 2017 Clausura: pacote [] | a mais na página ['Jaguares de Chiapas']
+     mex2017:1087 {Jaguares de Chiapas} Jaguares               1.1471 [-49] (relegated)
+-- [A] 2018 Clausura: pacote [] | a mais na página ['Lobos BUAP']
+     mex2018:1065 {Lobos BUAP} Lobos BUAP             0.9412 (relegated)
+-- [A] 2019 Clausura: pacote [] | a mais na página ['Veracruz']
+     mex2019:1092 {Veracruz} Veracruz                0.7156 (relegated)
+== crc-1
+-- [B] 1955: pacote ['Moravia', 'Universidad de Costa Rica'] | a mais na página [] | sem fonte na obs: ['Universidad de Costa Rica']
+     cos55:23 {Moravia} 10.UD Moravia            18  2  4 12  14-50   8  Relegated
+-- [B] 1966: pacote ['Turrialba'] | a mais na página [] | sem fonte na obs: ['Turrialba']
+-- [A] 1974: pacote [] | a mais na página ['Ramonense']
+     cos74:30 {Ramonense} NB: San Ramón eventually were not relegated, the top level was
+-- [B] 1977: pacote ['San Carlos', 'Turrialba', 'Universidad de Costa Rica'] | a mais na página [] | sem fonte na obs: ['Universidad de Costa Rica']
+     cos77:31 {Turrialba} 10.Turrialba             51 17 11 23  62-76  45  Relegated
+     cos77:32 {San Carlos} 11.AD San Carlos         12  3  6  3  11-15  12  Relegated
+-- [B] 1979: pacote ['Barrio México'] | a mais na página [] | sem fonte na obs: ['Barrio México']
+-- [B] 1983: pacote ['Carmelita'] | a mais na página [] | sem fonte na obs: ['Carmelita']
+-- [A] 1989/90: pacote [] | a mais na página ['Palmares']
+     cos89:32 {Palmares} 10.AD Palmares              27   3 10 14  22-48  16  Relegated
+== hon-1
+-- [B] 1966/67: pacote ['Troya'] | a mais na página [] | sem fonte na obs: ['Troya']
+-- [B] 1968/69: pacote ['Atlético Español de Honduras'] | a mais na página [] | sem fonte na obs: ['Atlético Español de Honduras']
+-- [B] 1969/70: pacote ['Honduras Progreso'] | a mais na página [] | sem fonte na obs: ['Honduras Progreso']
+-- [B] 1970/71: pacote ['Victoria'] | a mais na página [] | sem fonte na obs: ['Victoria']
+-- [B] 1971/72: pacote ['Lempira'] | a mais na página [] | sem fonte na obs: ['Lempira']
+-- [B] 1973: pacote ['Troya'] | a mais na página [] | sem fonte na obs: ['Troya']
+-- [B] 1974: pacote ['Atlético Indio'] | a mais na página [] | sem fonte na obs: ['Atlético Indio']
+-- [B] 1975: pacote ['Atlántida de La Ceiba'] | a mais na página [] | sem fonte na obs: ['Atlántida de La Ceiba']
+-- [B] 1976: pacote ['Campamento'] | a mais na página [] | sem fonte na obs: ['Campamento']
+-- [B] 1977: pacote ['Federal'] | a mais na página [] | sem fonte na obs: ['Federal']
+-- [B] 1978/79: pacote ['Tiburones'] | a mais na página [] | sem fonte na obs: ['Tiburones']
+-- [B] 1979: pacote ['Atlético Portuario'] | a mais na página [] | sem fonte na obs: ['Atlético Portuario']
+-- [B] 1981: pacote ['Platense de Puerto Cortés', 'Universidad'] | a mais na página [] | sem fonte na obs: ['Platense de Puerto Cortés', 'Universidad']
+-- [B] 1983: pacote ['Dandy'] | a mais na página [] | sem fonte na obs: ['Dandy']
+-- [B] 1984: pacote ['Sula'] | a mais na página [] | sem fonte na obs: ['Sula']
+-- [B] 1986: pacote ['Tela Timsa'] | a mais na página [] | sem fonte na obs: ['Tela Timsa']
+-- [B] 1987: pacote ['EACI'] | a mais na página [] | sem fonte na obs: ['EACI']
+-- [B] 1988: pacote ['Universidad'] | a mais na página [] | sem fonte na obs: ['Universidad']
+-- [B] 1990/91: pacote ['Sula'] | a mais na página [] | sem fonte na obs: ['Sula']
+-- [B] 1991/92: pacote ['Atlético Indio'] | a mais na página [] | sem fonte na obs: ['Atlético Indio']
+-- [B] 1992/93: pacote ['Súper Estrella'] | a mais na página [] | sem fonte na obs: ['Súper Estrella']
+-- [B] 1993/94: pacote ['Petrotela'] | a mais na página [] | sem fonte na obs: ['Petrotela']
+-- [B] 1994/95: pacote ['Deportes Progreseño'] | a mais na página [] | sem fonte na obs: ['Deportes Progreseño']
+-- [A] 1999: pacote ['Real Maya'] | a mais na página ['Broncos']
+     hond99:257 {Broncos} 10.Broncos FC (Res.)      13  Relegated
+-- [B] 2012 Clausura: pacote ['Necaxa de Tegucigalpa'] | a mais na página [] | sem fonte na obs: ['Necaxa de Tegucigalpa']
+-- [B] 2013 Clausura: pacote ['Atlético Choloma'] | a mais na página [] | sem fonte na obs: ['Atlético Choloma']
+== gua-1
+-- [A C] 1957/58: pacote ['IRCA'] | a mais na página ['Escuintla'] | 'no relegation': ['guat58:31 NB: Escuintla not relegated as provincial team;']
+     guat58:31 {Escuintla} NB: Escuintla not relegated as provincial team;
+-- [A] 1972: pacote ['Escuintla'] | a mais na página ['USAC']
+     guat72:25 {USAC} NB: Universidad were also relegated but managed to buy
+-- [A] 1993/94: pacote ['Juventud Retalteca'] | a mais na página ['Amatitlán']
+     guat94:49 {Amatitlán,Juventud Retalteca} Relegated: Juventud Retalteca (after a playoff against Amatitlan).
+-- [A] 1995/96: pacote ['Cobán Imperial'] | a mais na página ['Mictlán']
+     guat96:66 {Mictlán,Cobán Imperial} Coban Imperial are relegated; Mictlan had to play off against runners-up
+-- [B] 1997/98: pacote ['Chimaltenango'] | a mais na página [] | sem fonte na obs: ['Chimaltenango']
+-- [A] 2008 Clausura: pacote ['Malacateco'] | a mais na página ['Heredia']
+     guat08:493 {Heredia} NB: Universidad promoted, Heredia relegated; however, Heredia had
+-- [B] 2011 Clausura: pacote ['USAC', 'Xinabajul'] | a mais na página [] | sem fonte na obs: ['USAC', 'Xinabajul']
+-- [B] 2012 Clausura: pacote ['Juventud Retalteca', 'Zacapa'] | a mais na página [] | sem fonte na obs: ['Juventud Retalteca', 'Zacapa']
+-- [B] 2015 Clausura: pacote ['Coatepeque', 'Peñarol La Mesilla'] | a mais na página [] | sem fonte na obs: ['Peñarol La Mesilla']
+     guat2015:630 {Coatepeque} 12.Coatepeque                 44   8 10 26  27-67  34  Relegated
+== slv-1
+-- [B] 1955: pacote ['Asturias Municipal'] | a mais na página [] | sem fonte na obs: ['Asturias Municipal']
+-- [B] 1955/56: pacote ['Leones de El Salvador'] | a mais na página [] | sem fonte na obs: ['Leones de El Salvador']
+-- [B] 1957/58: pacote ['Luis Ángel Firpo', 'Universidad de El Salvador'] | a mais na página [] | sem fonte na obs: ['Luis Ángel Firpo', 'Universidad de El Salvador']
+-- [B] 1959: pacote ['Independiente de San Vicente'] | a mais na página [] | sem fonte na obs: ['Independiente de San Vicente']
+-- [B] 1960/61: pacote ['Leones de El Salvador'] | a mais na página [] | sem fonte na obs: ['Leones de El Salvador']
+-- [B] 1961/62: pacote ['Santa Anita'] | a mais na página [] | sem fonte na obs: ['Santa Anita']
+-- [B] 1962: pacote ['Luis Ángel Firpo'] | a mais na página [] | sem fonte na obs: ['Luis Ángel Firpo']
+-- [B] 1963/64: pacote ['Dragón'] | a mais na página [] | sem fonte na obs: ['Dragón']
+-- [B] 1964: pacote ['Gatos de Monterrey'] | a mais na página [] | sem fonte na obs: ['Gatos de Monterrey']
+-- [B] 1965/66: pacote ['Quequeisque'] | a mais na página [] | sem fonte na obs: ['Quequeisque']
+-- [B] 1966/67: pacote ['Atlante de El Salvador'] | a mais na página [] | sem fonte na obs: ['Atlante de El Salvador']
+-- [B] 1967/68: pacote ['Luis Ángel Firpo'] | a mais na página [] | sem fonte na obs: ['Luis Ángel Firpo']
+-- [B] 1970: pacote ['Atlante de El Salvador', 'Once Municipal'] | a mais na página [] | sem fonte na obs: ['Atlante de El Salvador', 'Once Municipal']
+-- [B] 1971: pacote ['UCA'] | a mais na página [] | sem fonte na obs: ['UCA']
+-- [B] 1972: pacote ['Adler'] | a mais na página [] | sem fonte na obs: ['Adler']
+-- [B] 1973: pacote ['Excélsior de Santa Ana'] | a mais na página [] | sem fonte na obs: ['Excélsior de Santa Ana']
+-- [B] 1975/76: pacote ['Municipal Limeño'] | a mais na página [] | sem fonte na obs: ['Municipal Limeño']
+-- [B] 1976/77: pacote ['Fuerte Aguilares'] | a mais na página [] | sem fonte na obs: ['Fuerte Aguilares']
+-- [B] 1978/79: pacote ['Sonsonate FC'] | a mais na página [] | sem fonte na obs: ['Sonsonate FC']
+-- [B] 1979/80: pacote ['Once Municipal', 'Universidad de El Salvador'] | a mais na página [] | sem fonte na obs: ['Universidad de El Salvador']
+-- [B] 1980/81: pacote ['Dragón', 'Platense de Zacatecoluca'] | a mais na página [] | sem fonte na obs: ['Dragón', 'Platense de Zacatecoluca']
+-- [B] 1982: pacote ['Santiagueño'] | a mais na página [] | sem fonte na obs: ['Santiagueño']
+-- [B] 1983: pacote ['ADET'] | a mais na página [] | sem fonte na obs: ['ADET']
+-- [B] 1984: pacote ['Independiente de San Vicente'] | a mais na página [] | sem fonte na obs: ['Independiente de San Vicente']
+-- [B] 1986/87: pacote ['Soyapango', 'UCA', 'Universidad de El Salvador'] | a mais na página [] | sem fonte na obs: ['Universidad de El Salvador']
+     elsal87:28 {Soyapango} 11.Soyapango               33   7 11 15  33-53  25  Relegated
+     elsal87:29 {UCA} 12.UCA                     33   3 11 19  21-65  17  Relegated
+-- [B] 1987/88: pacote ['Once Lobos'] | a mais na página [] | sem fonte na obs: ['Once Lobos']
+-- [B] 1989/90: pacote ['Chalatenango'] | a mais na página [] | sem fonte na obs: ['Chalatenango']
+-- [B] 2011 Clausura: pacote ['Atlético Balboa'] | a mais na página [] | sem fonte na obs: ['Atlético Balboa']
+-- [B] 2012 Clausura: pacote ['Vista Hermosa'] | a mais na página [] | sem fonte na obs: ['Vista Hermosa']
+-- [B] 2017 Clausura: pacote ['Universidad de El Salvador'] | a mais na página [] | sem fonte na obs: ['Universidad de El Salvador']
+-- [A] 2020 Clausura: pacote [] | a mais na página ['El Vencedor']
+     elsal2020:475 {El Vencedor} NB: no clubs were relegated, but El Vencedor ceded their spot to Atlético Marte while
+== pan-1
+-- [A] 1998/99: pacote [] | a mais na página ['Pan de Azúcar']
+     panama99:36 {Pan de Azúcar} Worst team overall relegated (Pan de Azucar).
+     panama99:277 {Pan de Azúcar} Worst team overall relegated (Pan de Azucar).
+-- [B] 2011 Clausura: pacote ['Atlético Veragüense'] | a mais na página [] | sem fonte na obs: ['Atlético Veragüense']
+-- [B] 2012 Clausura: pacote ['Colón C-3'] | a mais na página [] | sem fonte na obs: ['Colón C-3']
+-- [A] 2014 Clausura: pacote [] | a mais na página ['Río Abajo']
+     panama2014:496 {Río Abajo} 10.Río Abajo FC            36   8 11 17  29-44  35  Relegated
+-- [A] 2015 Clausura: pacote [] | a mais na página ['CAI La Chorrera']
+     panama2015:460 {CAI La Chorrera} 10.C.A.I. FC               36   9  8 19  34-49  35  Relegated
+== jam-1
+-- [A] 1976/77: pacote [] | a mais na página ['Cavalier']
+     jam77:47 {Cavalier} NB: Cavalier reached championship final; Conquerors presumably relegated
+-- [B] 1998/99: pacote ['Constant Spring', 'Hazard United', 'Legend', 'White Horses'] | a mais na página [] | sem fonte na obs: ['Legend', 'White Horses']
+     jam99:249 {Constant Spring,Hazard United} Relegated: Constant Spring (Constant Spring), Hazard United (Clarendon),
+== tri-1
+
+== hai-1
+-- [B] 2011 Clôture: pacote ['AS Carrefour', 'AS Saint-Louis du Nord', 'Racing Club Haïtien', 'Racing des Gonaïves', 'Triomphe'] | a mais na página [] | sem fonte na obs: ['AS Carrefour', 'AS Saint-Louis du Nord', 'Racing Club Haïtien', 'Racing des Gonaïves', 'Triomphe']
+-- [B] 2016 Clôture: pacote ['Aigle Noir', 'Inter de Grand-Goâve', 'Roulado', 'Violette'] | a mais na página [] | sem fonte na obs: ['Inter de Grand-Goâve']
+     haiti2016:635 {Aigle Noir} 15.Aigle Noir AC (Port-au-Prince)         34   6 19  9  24-27  37       Relegated
+     haiti2016:636 {Roulado} 16.Roulado (La Gonâve)                    34   9 10 15  28-38  37       Relegated
+     haiti2016:638 {Violette} 18.Violette AC (Port-au-Prince)           34   4 17 13  17-28  29       Relegated
+== sur-1
+-- [A] 1926: pacote [] | a mais na página ['Excelsior de Paramaribo', 'Transvaal de Paramaribo']
+     suri26:79 {Excelsior de Paramaribo,Transvaal de Paramaribo} NB: Excelsior and Transvaal were relegated because of their withdrawals,
+-- [A] 1960: pacote [] | a mais na página ['M.V.V. de Paramaribo']
+     suri60:54 {M.V.V. de Paramaribo} -.M.V.V.             withdrew               Relegated
+-- [A] 1971: pacote [] | a mais na página ['Jai Hind']
+     suri71:93 {Jai Hind} Relegated: Jai Hind (later reprieved after a qualifying tournament before the
+-- [A] 1973/74: pacote ['Coronie Boys', 'Funmakers'] | a mais na página ['Jai Hind']
+     suri73:17 {Jai Hind} tournament was played between Jai-Hind (relegated 1971), Amarjoti
+-- [A] 1975/76: pacote [] | a mais na página ['Shanti Del']
+     suri75:245 {Shanti Del} NB: eventually Indramaju were promoted and Shanti Del relegated
+-- [B] 1992/93: pacote ['Santos de Nickerie', 'Tuna'] | a mais na página [] | sem fonte na obs: ['Tuna']
+     suri92:31 {Santos de Nickerie} 10.Santos                18   3  3 12  17-37   9  Relegated
+-- [A] 2002/03: pacote ['Kamal Dewaker', 'S.N.L.'] | a mais na página ['Jai Hind']
+     suri03:38 {Jai Hind} Jai Hind Nickerie will be relegated and will participate in the
+     suri03:306 {Jai Hind} Jai Hind Nickerie will be relegated and will participate in the
+-- [B] 2023: pacote ['S.N.L.', 'Santos de Nickerie', 'Slee Junior'] | a mais na página [] | sem fonte na obs: ['S.N.L.', 'Slee Junior']
+     suri2023:392 {Santos de Nickerie} NB: both remain at former level, but Santos were later relegated as well due to
+== cuw-1
+-- [B] 1976: pacote ['Deportivo Portugués de Willemstad', 'Vesta'] | a mais na página [] | sem fonte na obs: ['Deportivo Portugués de Willemstad']
+     nedant76:96 {Vesta} 9.Vesta                16  2  0 14  12-38   4  Relegated
+-- [B] 2001/02: pacote ['Hubentut Fortuna'] | a mais na página [] | sem fonte na obs: ['Hubentut Fortuna']
+-- [A] 2019/20: pacote ['Hubentut Fortuna'] | a mais na página ['Inter Willemstad']
+     curacao2020:391 {Inter Willemstad} 10.FC Inter Curaçao                    18   3  2 13  19-54  11      [P]  Relegated
+-- [A] 2022: pacote ['Sithoc'] | a mais na página ['Inter Willemstad']
+     curacao2022:490 {Inter Willemstad} 10.CVV Jong Inter Willemstad           18   3  3 12  18-48  12       Relegated
+-- [A] 2025/26: pacote ['S.U.B.T.'] | a mais na página ['Inter Willemstad']
+     curacao2026:365 {Inter Willemstad} 10.FC Inter Curaçao                    18   2  0 16  15-67   6       Relegated
+== dom-1
+
+== cub-1
+-- [B] 2014: pacote ['Holguín', 'Pinar del Río'] | a mais na página [] | sem fonte na obs: ['Pinar del Río']
+     cuba2014:216 {Holguín} 3.Holguín                             3   1  1  1   4- 4   4  [1-3]  Relegated
+== guy-1
+
+== pur-1
+
+== lca-1
+
+== atg-1
+-- [B] 1994/95: pacote ['Tryum'] | a mais na página [] | sem fonte na obs: ['Tryum']
+-- [B] 1999/00: pacote ['Liberta Black Hawks'] | a mais na página [] | sem fonte na obs: ['Liberta Black Hawks']
+== vin-1
+
+== usa-1
+
+== can-1
+
+== aru-1
+-- [B] 1969/70: pacote ['Sportboys (Aruba)'] | a mais na página [] | sem fonte na obs: ['Sportboys (Aruba)']
+-- [B] 1970/71: pacote ['Jong Aruba'] | a mais na página [] | sem fonte na obs: ['Jong Aruba']
+-- [B] 1974: pacote ['La Fama'] | a mais na página [] | sem fonte na obs: ['La Fama']
+-- [B] 2007/08: pacote ['Estudiantes (Aruba)', 'Independiente Caravel'] | a mais na página [] | sem fonte na obs: ['Independiente Caravel']
+     aruba08:30 {Estudiantes (Aruba)} 10.SV Estudiantes              18   1  1 16  17-83   4  Relegated  [Solito, Oranjestad]
+     aruba08:312 {Estudiantes (Aruba)} 10.SV Estudiantes              18   1  1 16  17-83   4  Relegated  [Solito, Oranjestad]
+-- [B] 2023/24: pacote ['Bubali', 'Caiquetio'] | a mais na página [] | sem fonte na obs: ['Bubali']
+     aruba2024:294 {Caiquetio} 4.SV Caiquetio                10   5  0  5  20-19  15  [P]  Relegated
+== bon-1
+
+== sxm-1
+
+== smn-1
+-- [A] 2010/11: pacote [] | a mais na página ['FC Marigot']
+     frant2011:1316 {FC Marigot} 14.JS Marigot                                 26  0  2 24  13-68  28  Relegated
+== tca-1
+
+== vir-1
+
+== bah-1
+-- [A] 2013: pacote ['VBS FC'] | a mais na página ['Boca FC (Bahamas)', 'Cavalier FC', 'Super Stars FC', 'United FC']
+     bahama2013:30 {Super Stars FC} 6.Super Stars FC       7   3  0  4  11-20   9  Relegated
+     bahama2013:31 {Cavalier FC} 7.Cavalier FC          7   2  2  3  12-13   8  Relegated
+     bahama2013:32 {Boca FC (Bahamas)} 8.Boca FC              7   1  3  3  16-17   6  Relegated
+     bahama2013:33 {United FC} 9.United FC            7   1  1  5   8-19   4  Relegated
+== vgb-1
+-- [B] 2013/14: pacote ['Rebels FC'] | a mais na página [] | sem fonte na obs: ['Rebels FC']
+== aia-1
+
+== msr-1
+
+== mtq-1
+-- [C] 1955/56: pacote ['Aigle Sportif', 'Aiglon du Lamentin', 'Olympique (Martinica)'] | a mais na página [] | 'no relegation': ["martinpre61:924 No relegation - All 3 teams promoted to Division d'Honneur for season 1955-56"]
+-- [C] 1956/57: pacote ['Club Franciscain', 'Renouveau'] | a mais na página [] | 'no relegation': ["martinpre61:924 No relegation - All 3 teams promoted to Division d'Honneur for season 1955-56"]
+-- [C] 1957/58: pacote ['Excelsior (Martinica)', 'La Gauloise de Trinité'] | a mais na página [] | 'no relegation': ["martinpre61:924 No relegation - All 3 teams promoted to Division d'Honneur for season 1955-56"]
+-- [A] 2010/11: pacote ['AC Vert-Pré', 'Rapid Club Lorrain', 'Samaritaine'] | a mais na página ['Etoile de Basse-Pointe']
+     frant2011:626 {Etoile de Basse-Pointe} 11.Etoile Filante (Ste.-Rose)                 26  9  4 13  24-40  57  Relegated
+-- [A C] 2012/13: pacote ['Assaut', 'Etoile de Basse-Pointe'] | a mais na página ['CS Bélimois', 'US Marinoise'] | 'no relegation': ['frant2013:1017 and Marinoise were not relegated']
+     frant2013:705 {CS Bélimois} 11.CS Bélimois (Lamentin)                     26   7  6 13  34-43  53  Relegated
+     frant2013:706 {US Marinoise} 12.US Marinoise (Marin)                       26   6  6 14  25-42  50  Relegated
+== glp-1
+-- [B] 2007/08: pacote ['AJSS', 'AS Gosier', 'Siroco'] | a mais na página [] | sem fonte na obs: ['AJSS']
+     guad08:28 {Siroco} 11.Siroco (Abymes)                     26  5 10 11  16-25  51  Relegated
+     guad08:29 {AS Gosier} 13.AS Gosier                           26  5 10 11  14-26  50  [-1]  Relegated
+     guad08:313 {Siroco} 11.Siroco (Abymes)                     26  5 10 11  16-25  51  Relegated
+     guad08:314 {AS Gosier} 13.AS Gosier                           26  5 10 11  14-26  50  [-1]  Relegated
+-- [B] 2008/09: pacote ['Camaz 89', 'Jeunesse Evolution', 'Racing Club (Guadalupe)'] | a mais na página [] | sem fonte na obs: ['Camaz 89']
+     guad09:26 {Racing Club (Guadalupe)} 12.Racing Club (Basse Terre)           26  7  8 11  20-27  54  [-1]  Relegated
+     guad09:27 {Jeunesse Evolution} 13.Jeunesse Evolution (Abymes)         26  5  9 12  13-30  50  Relegated
+     guad09:313 {Racing Club (Guadalupe)} 12.Racing Club (Basse Terre)           26  7  8 11  20-27  54  [-1]  Relegated
+     guad09:314 {Jeunesse Evolution} 13.Jeunesse Evolution (Abymes)         26  5  9 12  13-30  50  Relegated
+-- [A B] 2015/16: pacote ['CA Marquisat', "Etoile de Morne-à-l'Eau", 'Solidarité Scolaire'] | a mais na página ['Amical Club'] | sem fonte na obs: ['CA Marquisat']
+     frant2016:95 {Amical Club} 14.Club Amical Marquisat (C'terre Belle-Euve) 26   5  6 15  22-52  47  Relegated
+     frant2016:402 {Amical Club} 14.Club Amical Marquisat (C'terre Belle-Euve) 26   5  6 15  22-52  47  Relegated
+-- [B] 2025/26: pacote ['AO Gourbeyrienne', 'CA Marquisat', 'Stade Lamentinois'] | a mais na página [] | sem fonte na obs: ['CA Marquisat']
+     frant2026:43 {AO Gourbeyrienne} 12.AO Gourbeyrienne                           26   5  6 15  24-46  47            Relegated
+     frant2026:44 {Stade Lamentinois} 13.Stade Lamentinois                          26   3  5 18  17-54  40       [P]  Relegated
+== guf-1
+-- [A] 2009/10: pacote ['AS Oyapock', 'Cosma Foot'] | a mais na página ['Olympique de Cayenne']
+     frguy2010:41 {Olympique de Cayenne} 12.Olympique Cayenne  22   5  4 13  21-45  41  [2 1 0 1 2-2 5]  Relegated
+     frguy2010:43 {AS Oyapock,Olympique de Cayenne} NB: eventually Oyapock were relegated instead of Olympique
+     frguy2010:282 {Olympique de Cayenne} 12.Olympique Cayenne  22   5  4 13  21-45  41  [2 1 0 1 2-2 5]  Relegated
+     frguy2010:284 {AS Oyapock,Olympique de Cayenne} NB: eventually Oyapock were relegated instead of Olympique
+-- [B] 2012/13: pacote ['ASC Black Stars', 'ASC Remire', 'Olympique de Cayenne'] | a mais na página [] | sem fonte na obs: ['ASC Black Stars']
+     frguy2013:41 {ASC Remire} 11.ASC Remire         22   3 10  9  17-28  41  [2 0 1 1 0-1 3]  Relegated
+     frguy2013:42 {Olympique de Cayenne} 12.Olympique Cayenne  22   4  1 17  16-50  35  [*]  Relegated
+     frguy2013:291 {ASC Remire} 11.ASC Remire         22   3 10  9  17-28  41  [2 0 1 1 0-1 3]  Relegated
+     frguy2013:292 {Olympique de Cayenne} 12.Olympique Cayenne  22   4  1 17  16-50  35  [*]  Relegated
+-- [A] 2015/16: pacote ['EF Iracoubo', 'USL Montjoly'] | a mais na página ['Cosma Foot']
+     frguy2016:44 {EF Iracoubo,Cosma Foot} it is unclear why Cosma Foot remained at the top level and EF Iracoubo were relegated
+     frguy2016:286 {Cosma Foot} 11.Cosma Foot         22   3  7 12  24-38  38  Relegated
+     frguy2016:291 {EF Iracoubo,Cosma Foot} it is unclear why Cosma Foot remained at the top level and EF Iracoubo were relegated
+-- [A] 2022/23: pacote ['ASC Agouado', 'ASC Ouest', 'Dynamo de Soula', 'EF Iracoubo', 'FC Charvein', 'US Sinnamary', 'USL Montjoly'] | a mais na página ['Olympique de Cayenne']
+     frguy2023:47 {US Sinnamary,Olympique de Cayenne} NB: it is not clear why Sinnamary were relegated instead of Olympique
+     frguy2023:227 {US Sinnamary,Olympique de Cayenne} NB: it is not clear why Sinnamary were relegated instead of Olympique
+== cay-1
+-- [A] 1987: pacote ['Innkeepers'] | a mais na página ['Cayman National Bank', 'East End United']
+     cayman87:135 {Cayman National Bank,East End United,Innkeepers} NB: eventually only one team (DJ Lions) were relegated and both CNB and East End
+-- [A C B] 1989/90: pacote ['Soweto United'] | a mais na página ['Nissan United'] | sem fonte na obs: ['Soweto United'] | 'no relegation': ['cayman90:137 NB: Nissan United relegated but reprieved after Sunset House declined promotion']
+     cayman90:137 {Nissan United} NB: Nissan United relegated but reprieved after Sunset House declined promotion
+-- [B] 1990/91: pacote ['Hadsphaltic Eagles', "Ramoon's Rangers"] | a mais na página [] | sem fonte na obs: ['Hadsphaltic Eagles', "Ramoon's Rangers"]
+-- [A] 2008/09: pacote [] | a mais na página ['Roma United']
+     cayman09:26 {Roma United} 8.Roma FC                     21  5  4 12 24-37 19  Relegated
+     cayman09:252 {Roma United} 8.Roma FC                     21  5  4 12 24-37 19  Relegated
+-- [A] 2016/17: pacote [] | a mais na página ['Cayman Athletic SC']
+     cayman2017:35 {Cayman Athletic SC} 8.Cayman Athletic SC          21   4  4 13  22-39  16       Relegated
+     cayman2017:190 {Cayman Athletic SC} 8.Cayman Athletic SC          21   4  4 13  22-39  16       Relegated
+-- [A C] 2024/25: pacote ['Roma United'] | a mais na página ['Future SC'] | 'no relegation': ['cayman2025:57 NB: Cayman Athletic SC promoted, Future SC relegated but later reprieved']
+     cayman2025:57 {Future SC} NB: Cayman Athletic SC promoted, Future SC relegated but later reprieved
+== nca-1
+-- [A] 1999/00: pacote ['Barrio Cuba'] | a mais na página ['Chinandega FC']
+     nica00:25 {Chinandega FC} 7.FC Chinandega (Chinandega)          28  4  7 17 34-63 19  Relegated
+     nica00:230 {Chinandega FC} 7.FC Chinandega (Chinandega)          28  4  7 17 34-63 19  Relegated
+-- [B] 2007/08: pacote ['América de Managua', 'Deportivo Jalapa', 'San Marcos FC'] | a mais na página [] | sem fonte na obs: ['América de Managua']
+     nica08:352 {Deportivo Jalapa} [*] Jalapa excluded and relegated for failing to show on 3 occasions;
+     nica08:430 {Deportivo Jalapa} NB: Jalapa excluded for failing to show on 3 occasions; they are relegated
+     nica08:586 {Deportivo Jalapa} [*] Jalapa excluded and relegated for failing to show on 3 occasions;
+     nica08:645 {Deportivo Jalapa} 10.Deportivo Jalapa (Jalapa)           36  3  6 27 28-89 15  Relegated
+== blz-1
+-- [C] 1998/99: pacote ['Southern United (Belize)'] | a mais na página [] | 'no relegation': ['belize99:36 over a rules dispute with the league.  They eventually remained in the', 'belize99:247 over a rules dispute with the league.  They eventually remained in the']
+     belize99:363 {Southern United (Belize)} Relegated: Southern United.
+-- [A] 2000/01: pacote ['Juventud Benqueña', 'San Pedro Dolphins'] | a mais na página ['San Pedro Sea Hawks']
+     belize01:244 {San Pedro Sea Hawks,Juventud Benqueña,San Pedro Dolphins} Relegated: Juventud Benqueña and San Pedro Dolphins
+-- [B] 2001/02: pacote ['Acros', 'Jacintoville United', 'Lazio (Belize)'] | a mais na página [] | sem fonte na obs: ['Acros', 'Lazio (Belize)']
+     belize02:28 {Jacintoville United} 10.Jacintoville United                  18   1   1  16    9-43   4  Relegated
+     belize02:201 {Jacintoville United} 10.Jacintoville United                  18   1   1  16    9-43   4  Relegated
+== skn-1
+-- [B] 1999: pacote ["St. Peter's"] | a mais na página [] | sem fonte na obs: ["St. Peter's"]
+-- [B] 2002/03: pacote ['Blackburns'] | a mais na página [] | sem fonte na obs: ['Blackburns']
+-- [B] 2003/04: pacote ['Cayon Rockets'] | a mais na página [] | sem fonte na obs: ['Cayon Rockets']
+-- [B] 2009/10: pacote ['Clarence Fitzroy Bryant College', 'Washington Archibald High School'] | a mais na página [] | sem fonte na obs: ['Clarence Fitzroy Bryant College', 'Washington Archibald High School']
+-- [A] 2011/12: pacote [] | a mais na página ['Cayon Rockets', 'Mantab']
+     stkitts2012:40 {Cayon Rockets} 8.Cayon FC                             24  5  7 12 26-41 22  Relegated
+     stkitts2012:41 {Mantab} 9.Mantab FC (Tabernacle)               24  3  3 18 18-62 12  Relegated
+-- [A] 2017/18: pacote ['Dieppe Bay Eagles', 'St. Thomas Trinity Strikers'] | a mais na página ['Saddlers United']
+     stkitts2018:46 {St. Thomas Trinity Strikers,Saddlers United} NB: it is not clear why St. Thomas were relegated instead of Saddlers United
+     stkitts2018:316 {St. Thomas Trinity Strikers,Saddlers United} NB: it is not clear why St. Thomas were relegated instead of Saddlers United
+== ber-1
+-- [C B] 1998/99: pacote ['Devonshire Cougars', 'Hamilton Parish'] | a mais na página [] | sem fonte na obs: ['Devonshire Cougars'] | 'no relegation': ['berm99:186 NB: no relegation']
+-- [A] 1999/00: pacote ['Boulevard Blazers', "St. David's"] | a mais na página ['Southampton Rangers']
+     berm00:23 {Southampton Rangers} 8.Southampton Rangers        18  6  1 11  28-27  19  Relegated
+     berm00:103 {Southampton Rangers} 8.Southampton Rangers        18  6  1 11  28-27  19  Relegated
+-- [C] 2025/26: pacote ['Boulevard Blazers'] | a mais na página [] | 'no relegation': ['berm2026:36 NB: YMSC reprieved from relegation after Robin Hood renounced on promotion', 'berm2026:226 NB: YMSC reprieved from relegation after Robin Hood renounced on promotion']
+     berm2026:34 {Boulevard Blazers} 10.Boulevard Blazers      18   2  3 13  20-59   9  [P]  Relegated
+     berm2026:224 {Boulevard Blazers} 10.Boulevard Blazers      18   2  3 13  20-59   9  [P]  Relegated
+== brb-1
+-- [A] 1964: pacote ['Pickwick Rovers'] | a mais na página ['Carlton (Barbados)', 'Rangers (Barbados)']
+     barb64:42 {Rangers (Barbados)} 10.Rangers              15 [relegated]
+     barb64:57 {Carlton (Barbados)} 11.Carlton               9 [relegated]
+-- [B] 2001: pacote ['Pinelands'] | a mais na página [] | sem fonte na obs: ['Pinelands']
+-- [A] 2002: pacote [] | a mais na página ['Benfica (Barbados)']
+     barb02:85 {Benfica (Barbados)} Benfica are not relegated while Ivy Rovers, Ellerton and St John Sonnets
+-- [A] 2007: pacote ['Eden Stars'] | a mais na página ['Haggatt Hall']
+     barb07:25 {Haggatt Hall} 9.Haggatt Hall                 18  5  3 10 19-37 18  Relegated
+     barb07:309 {Haggatt Hall} 9.Haggatt Hall                 18  5  3 10 19-37 18  Relegated
+-- [A B] 2010: pacote ['Barbados Defence Force', 'Silver Sands'] | a mais na página ['Weymouth Wales'] | sem fonte na obs: ['Silver Sands']
+     barb2010:39 {Weymouth Wales} 9.Silver Sands                 17  2  4 11 16-37 10  Relegated  (Silver Sands, Christ Church)
+     barb2010:300 {Weymouth Wales} 9.Silver Sands                 17  2  4 11 16-37 10  Relegated  (Silver Sands, Christ Church)
+-- [A B] 2015: pacote ['Pride of Gall Hill', 'Silver Sands'] | a mais na página ['Weymouth Wales'] | sem fonte na obs: ['Silver Sands']
+     barb2015:34 {Weymouth Wales} 10.Silver Sands                  18   3  3 12  17-47  12  Relegated  (Silver Sands, Christ Church)
+     barb2015:240 {Weymouth Wales} 10.Silver Sands                  18   3  3 12  17-47  12  Relegated  (Silver Sands, Christ Church)
+-- [A B] 2018: pacote ['Rendezvous', 'Silver Sands', 'Waterford Compton'] | a mais na página ['Weymouth Wales'] | sem fonte na obs: ['Silver Sands']
+     barb2018:36 {Weymouth Wales} 6.Silver Sands                  16   3  2 11  17-53  11  [P]  Relegated
+     barb2018:232 {Weymouth Wales} 6.Silver Sands                  16   3  2 11  17-53  11  [P]  Relegated
+-- [A B] 2023: pacote ['Barbados Defence Force', 'Notre Dame SC', 'Silver Sands', 'St. Andrew Lions'] | a mais na página ['Weymouth Wales'] | sem fonte na obs: ['Silver Sands']
+     barb2023:42 {Weymouth Wales} 12.Silver Sands                  22   2  0 20  18-83   6  Relegated
+     barb2023:331 {Weymouth Wales} 12.Silver Sands                  22   2  0 20  18-83   6  Relegated
+-- [A B] 2025: pacote ['Deacons FC', 'Silver Sands'] | a mais na página ['Weymouth Wales'] | sem fonte na obs: ['Silver Sands']
+     barb2025:34 {Weymouth Wales} 10.Silver Sands                  18   0  1 17  11-70   1  [P]  Relegated
+     barb2025:210 {Weymouth Wales} 10.Silver Sands                  18   0  1 17  11-70   1  [P]  Relegated
+== grn-1
+-- [B] 1999: pacote ['Eagles Super Strikers', 'Happy Hill SC', 'Hurricanes FC', 'Police (Granada)'] | a mais na página [] | sem fonte na obs: ['Hurricanes FC']
+     grenada99:94 {Happy Hill SC,Eagles Super Strikers,Police (Granada)} Relegated: Police, Dano Eagles Superstrikers, Sunshine Flour Happy Hill
+-- [B] 2000: pacote ['Hard Rock (Granada)', 'Paradise FC'] | a mais na página [] | sem fonte na obs: ['Hard Rock (Granada)', 'Paradise FC']
+-- [B] 2017/18: pacote ['Chantimelle FC', 'SAB Spartans', 'TAMCC'] | a mais na página [] | sem fonte na obs: ['TAMCC']
+     grenada2017:35 {Chantimelle FC} 9.Chantimelle FC                20   5  4 11  22-39  19       Relegated
+     grenada2017:36 {SAB Spartans} 10.SAB Spartans SC               19   4  2 13  21-43  14  [P]  Relegated
+     grenada2017:289 {Chantimelle FC} 9.Chantimelle FC                20   5  4 11  22-39  19       Relegated
+     grenada2017:290 {SAB Spartans} 10.SAB Spartans SC               19   4  2 13  21-43  14  [P]  Relegated
+-- [A] 2021/22: pacote ['Chantimelle FC', 'Eagles Super Strikers'] | a mais na página ['SAB Spartans']
+     grenada2021:229 {SAB Spartans} 9.SAB Spartans SC               18   3  3 12  20-40  12  Relegated
+-- [B] 2023/24: pacote ['Happy Hill SC'] | a mais na página [] | sem fonte na obs: ['Happy Hill SC']
+== dma-1
+-- [B] 1988: pacote ['CJ Harve Stars'] | a mais na página [] | sem fonte na obs: ['CJ Harve Stars']
+-- [B] 2018/19: pacote ['Middleham United', 'Wacky Rollers'] | a mais na página [] | sem fonte na obs: ['Middleham United']
+     domi2019:31 {Wacky Rollers} 10.Wacky Rollers SC (Layou)                       17   1  1 15  14-67   4  Relegated
+     domi2019:237 {Wacky Rollers} 10.Wacky Rollers SC (Layou)                       17   1  1 15  14-67   4  Relegated
+-- [B] 2020: pacote ['Exodus FC', 'Mahaut Soca Strikers'] | a mais na página [] | sem fonte na obs: ['Mahaut Soca Strikers']
+     domi2020:37 {Exodus FC} 10.Exodus FC (Saint Joseph)                       18   0  1 17   9-70   1       Relegated
+     domi2020:250 {Exodus FC} 10.Exodus FC (Saint Joseph)                       18   0  1 17   9-70   1       Relegated
+TOTAL {'mex-1': 32, 'crc-1': 12, 'hon-1': 27, 'gua-1': 15, 'slv-1': 34, 'pan-1': 9, 'jam-1': 4, 'tri-1': 0, 'hai-1': 5, 'sur-1': 17, 'cuw-1': 9, 'dom-1': 0, 'cub-1': 2, 'guy-1': 0, 'pur-1': 0, 'lca-1': 0, 'atg-1': 2, 'vin-1': 0, 'usa-1': 0, 'can-1': 0, 'aru-1': 8, 'bon-1': 0, 'sxm-1': 0, 'smn-1': 2, 'tca-1': 0, 'vir-1': 0, 'bah-1': 5, 'vgb-1': 1, 'aia-1': 0, 'msr-1': 0, 'mtq-1': 8, 'glp-1': 16, 'guf-1': 17, 'cay-1': 13, 'nca-1': 8, 'blz-1': 7, 'skn-1': 10, 'ber-1': 7, 'brb-1': 24, 'grn-1': 11, 'dma-1': 7}

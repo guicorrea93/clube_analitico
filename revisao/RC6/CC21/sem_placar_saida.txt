@@ -1,0 +1,76 @@
+== mex-1: linhas com token {'awd': 37, 'w/o': 2}; problemas 0
+== crc-1: linhas com token {'awd': 26}; problemas 0
+== hon-1: linhas com token {'awd': 9}; problemas 0
+== gua-1: linhas com token {'awd': 22, 'bt': 1}; problemas 1
+  SEM JOGO  guat00:150 [bt] Sacachispas    bt  Coban            [Oct 13?]
+== slv-1: linhas com token {'bt': 1, 'awd': 9}; problemas 1
+  SEM JOGO  elsal98:298 [bt] FAS        bt  Aguila
+== pan-1: linhas com token {'bt': 1, 'awd': 14}; problemas 1
+  SEM JOGO  panama97:114 [bt] Arabe Unido    bt  Cosmos
+== jam-1: linhas com token {'awd': 35, 'bt': 4, 'lt': 2, 'drw': 1}; problemas 6
+  SEM JOGO  jam98:254 [bt] Black S      bt  Wadadah
+  SEM JOGO  jam01:80 [bt] Hazard          bt      Olympic G       [inferred]
+  wo (página bt)  2000-01-0102 Hazard United x Montego Bay United | Hazard U.               bt      Seba U.         [inferred (awarded 0-0 win?)] | obs: W.O.: vitória do Hazard United (a tabela conta a vitória sem gols); awarded to Hazard U. (
+  SEM JOGO  jam01:342 [lt] Olympic G.              lt      Reno            [1-2?]
+  SEM JOGO  jam01:370 [lt] Reno                    lt      Harbour View
+  SEM JOGO  jam03:228 [bt] Seba U.         bt  Bull Bay
+== tri-1: linhas com token {'drw': 1, 'bt': 2, 'awd': 10}; problemas 2
+  SEM JOGO  trin99:53 [bt] Police FC        bt  Defence Force
+  SEM JOGO  trin03:308 [bt] Tobago U.       bt      Joe Public
+== hai-1: linhas com token {'awd': 78}; problemas 0
+== sur-1: linhas com token {'awd': 6, 'drw': 12, 'bt': 32, 'lt': 8}; problemas 0
+== cuw-1: linhas com token {'drw': 3, 'lt': 1, 'bt': 1, 'awd': 11}; problemas 3
+  n/p (página drw)  1925-26-0013 Sparta x Stormvogels de Willemstad | Sparta           drw Stormvogels      [annulled; probably 1-1] | obs: jogo anulado; annulled; probably 1-1; data entre 08/11/1925 e 19/12/1925 (a página dá só o
+  SEM JOGO  nedant04:236 [lt] C.Dominguito    lt      Santa Cruz
+  SEM JOGO  nedant05:390 [bt] Victory Boys    bt       Jong Colombia
+== dom-1: linhas com token {'awd': 13, 'bt': 5, 'drw': 2}; problemas 0
+== cub-1: linhas com token {'lt': 28, 'bt': 54, 'w/o': 3, 'drw': 29, 'awd': 54}; problemas 1
+  wo (página bt)  2003-0033 Santiago de Cuba x Las Tunas | Santiago de Cuba  bt  Las Tunas                [Las Tunas dns; replayed or awarded] | obs: W.O.: vitória do Santiago de Cuba (a tabela conta a vitória sem gols); Las Tunas dns; repl
+== guy-1: linhas com token {'lt': 3, 'bt': 8, 'drw': 3, 'awd': 16, 'w/o': 1}; problemas 0
+== pur-1: linhas com token {'bt': 2, 'awd': 21}; problemas 0
+== lca-1: linhas com token {'drw': 1, 'lt': 1, 'bt': 6, 'awd': 15}; problemas 0
+== atg-1: linhas com token {'awd': 23, 'drw': 15, 'bt': 30, 'lt': 26}; problemas 2
+  vazio (página awd)  2000-01-0101 Empire x Bassa 5-2 | Empire          awd     Bassa              [awarded 0-3; originally 5-2; ineligible
+  vazio (página awd)  2000-01-0107 Empire x Lion Hill Spliff 9-1 | Empire          awd     Lion Hill          [awarded 0-3; originally 9-1; ineligible
+== vin-1: linhas com token {'awd': 6, 'lt': 5, 'bt': 5, 'drw': 1}; problemas 1
+  vazio c/placar (página lt)  2013-14-0025 Jebelle x Avenues United | Jebelle                     lt  Avenues United | obs: placar do Searchlight (21/01/2014); a página diz só que o Avenues United venceu
+== usa-1: linhas com token {}; problemas 0
+== can-1: linhas com token {}; problemas 0
+== aru-1: linhas com token {'awd': 19, 'bt': 8, 'lt': 6, 'drw': 5, 'w/o': 2}; problemas 1
+  SEM JOGO  aruba90:88 [drw] C.D.R.A.         drw Jong San Nicolas
+== bon-1: linhas com token {'drw': 1, 'lt': 1, 'awd': 21}; problemas 0
+== sxm-1: linhas com token {'bt': 7, 'lt': 7, 'drw': 1, 'awd': 9}; problemas 1
+  n/p (página lt)  2018-19-0004 Funmakers (Sint Maarten) x United Super Stars | Funmakers           lt  United Super Stars  [by 3 goals; later annulled] | obs: jogo anulado
+== smn-1: linhas com token {'bt': 7, 'awd': 31, 'lt': 9, 'drw': 2, 'w/o': 2}; problemas 0
+== tca-1: linhas com token {'drw': 1, 'lt': 2, 'bt': 3, 'awd': 28}; problemas 0
+== vir-1: linhas com token {'bt': 1, 'w/o': 1, 'awd': 1}; problemas 0
+== bah-1: linhas com token {'bt': 11, 'lt': 8, 'drw': 3, 'awd': 42}; problemas 0
+== vgb-1: linhas com token {'w/o': 1, 'awd': 65, 'lt': 2, 'bt': 2, 'drw': 1}; problemas 0
+== aia-1: linhas com token {'awd': 19}; problemas 0
+== msr-1: linhas com token {}; problemas 0
+== mtq-1: linhas com token {'bt': 12, 'drw': 9, 'lt': 1, 'awd': 19}; problemas 5
+  SEM JOGO  martinpre61:454 [bt] Club Colonial bt Excelsior
+  SEM JOGO  martinpre61:455 [bt] Intrépide bt Excelsior
+  SEM JOGO  martinpre61:747 [bt] Intrépide bt  Renouveau
+  SEM JOGO  martinpre61:748 [drw] Olympique drw Renouveau
+  SEM JOGO  martinpre61:749 [drw] Intrépide drw Olympique
+== glp-1: linhas com token {'awd': 30, 'lt': 2, 'drw': 3, 'bt': 2}; problemas 0
+== guf-1: linhas com token {'awd': 45, 'lt': 1, 'drw': 1, 'bt': 1}; problemas 0
+== cay-1: linhas com token {'awd': 62, 'drw': 14, 'bt': 22, 'w/o': 2, 'lt': 22}; problemas 3
+  vazio c/placar (página drw)  1970-71-0029 Scotia x Police (Ilhas Cayman) | Scotia                 drw Police                 [apparently replayed, possibly on Feb 17 | obs: apparently replayed, possibly on Feb 17; jogo repetido (o primeiro foi suspenso); a página
+  vazio c/placar (página drw)  1970-71-0057 Police (Ilhas Cayman) x Scotia | Police                 drw Scotia                 [the two draws in rounds 7 and 16 had an | obs: the two draws in rounds 7 and 16 had an aggregate; data entre 13/02/1971 e 14/02/1971 (a p
+  abd (página awd)  1985-86-0045 Innkeepers x East End United - | Innkeepers             awd East End United        [abandoned at 1-0; Innkepers walked off;
+== nca-1: linhas com token {'bt': 8, 'awd': 64, 'w/o': 3}; problemas 4
+  wo (página bt)  1998-99-0037 San Marcos FC x Barrio Cuba | San Marcos      bt    Barrio Cuba      [forfeit] | obs: W.O.: vitória do San Marcos FC (a tabela conta a vitória sem gols); forfeit
+  wo (página bt)  1998-99-0050 Deportivo Jalapa x Walter Ferretti | Jalapa          bt    Walter Ferretti  [forfeit] | obs: W.O.: vitória do Deportivo Jalapa (a tabela conta a vitória sem gols); forfeit
+  wo (página bt)  1998-99-0096 Diriangén x Matagalpa FC | Diriangén       bt    Matagalpa       [forfeit; Matagalpa did not show] | obs: W.O.: vitória do Diriangén (a tabela conta a vitória sem gols); forfeit; Matagalpa did not
+  wo (página bt)  1998-99-0098 Real Estelí x Deportivo Bautista | Estelí          bt    Bautista        [forfeit; Bautista did not show] | obs: W.O.: vitória do Real Estelí (a tabela conta a vitória sem gols); forfeit; Bautista did no
+== blz-1: linhas com token {'bt': 6, 'awd': 37, 'lt': 4, 'drw': 1, 'w/o': 3}; problemas 0
+== skn-1: linhas com token {'awd': 22, 'lt': 4, 'bt': 4, 'drw': 2}; problemas 0
+== ber-1: linhas com token {'drw': 7, 'lt': 9, 'bt': 5, 'awd': 13}; problemas 0
+== brb-1: linhas com token {'bt': 6, 'lt': 7, 'drw': 1, 'awd': 22}; problemas 3
+  emp (página bt)  1999-0005 Brittons Hill x Paradise (Barbados) | Britton's Hill  bt      Paradise        [5-4 on pen] | obs: empate sem placar conhecido (a página diz só drw); Britton's Hill on pen 5-4 /bt; data inc
+  emp (página lt)  2000-0031 Brittons Hill x Pride of Gall Hill | Brittons Hill   lt      Gall Hill      [on pen] | obs: empate sem placar conhecido; decidido nos pênaltis: venceu o Gall Hill (a página diz só qu
+  emp (página lt)  2000-0036 Notre Dame SC x Paradise (Barbados) | Notre Dame      lt      Paradise        [on pen] | obs: empate sem placar conhecido; decidido nos pênaltis: venceu o Paradise (a página diz só que
+== grn-1: linhas com token {'drw': 6, 'lt': 4, 'bt': 2, 'awd': 63}; problemas 0
+== dma-1: linhas com token {'bt': 16, 'lt': 6, 'drw': 4, 'awd': 45, 'w/o': 2}; problemas 0

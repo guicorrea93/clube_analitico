@@ -1,0 +1,182 @@
+crc-1 1997/98: antes [('9', 'Ramonense'), ('10', 'Carmelita')] | agora [('9', 'Carmelita'), ('10', 'Ramonense')]
+    Ramonense (total 34j 34p): Apertura: 16j 17p; Clausura: 16j 17p; Quartas de final do Clausura: 2j 0p
+    Carmelita (total 32j 33p): Apertura: 16j 16p; Clausura: 16j 17p
+crc-1 2025 Clausura: antes [('3', 'Saprissa'), ('4', 'Puntarenas FC')] | agora [('3', 'Puntarenas FC'), ('4', 'Saprissa')]
+    Saprissa (total 26j 43p): Fase final: 4j 4p; Primeira fase: 22j 39p
+    Puntarenas FC (total 24j 42p): Fase final: 2j 1p; Primeira fase: 22j 41p
+cub-1 2002/03: antes [('11', 'Matanzas'), ('12', 'Guantánamo')] | agora [('11', 'Guantánamo'), ('12', 'Matanzas')]
+    Matanzas (total 14j 16p): Primeira fase: 8j 11p; Primeira fase/B: 6j 4p
+    Guantánamo (total 13j 15p): Primeira fase: 7j 7p; Primeira fase/D: 6j 6p
+gua-1 2010 Clausura: antes [('3', 'Suchitepéquez'), ('4', 'Comunicaciones')] | agora [('3', 'Comunicaciones'), ('4', 'Suchitepéquez')]
+    Suchitepéquez (total 26j 43p): Primeira fase: 22j 36p; Quartas de final: 2j 4p; Semifinal: 2j 3p
+    Comunicaciones (total 24j 41p): Primeira fase: 22j 40p; Semifinal: 2j 1p
+gua-1 2015 Apertura: antes [('3', 'Comunicaciones'), ('4', 'Xelajú MC')] | agora [('3', 'Xelajú MC'), ('4', 'Comunicaciones')]
+    Comunicaciones (total 26j 42p): Primeira fase: 22j 37p; Quartas de final: 2j 4p; Semifinal: 2j 1p
+    Xelajú MC (total 24j 42p): Primeira fase: 22j 41p; Semifinal: 2j 1p
+gua-1 2017 Apertura: antes [('3', 'Cobán Imperial'), ('4', 'Petapa')] | agora [('3', 'Petapa'), ('4', 'Cobán Imperial')]
+    Cobán Imperial (total 26j 40p): Primeira fase: 22j 35p; Quartas de final: 2j 2p; Semifinal: 2j 3p
+    Petapa (total 24j 38p): Primeira fase: 22j 38p; Semifinal: 2j 0p
+gua-1 2019 Clausura: antes [('3', 'Guastatoya'), ('4', 'Cobán Imperial')] | agora [('3', 'Cobán Imperial'), ('4', 'Guastatoya')]
+    Guastatoya (total 26j 42p): Primeira fase: 22j 35p; Quartas de final: 2j 4p; Semifinal: 2j 3p
+    Cobán Imperial (total 24j 41p): Primeira fase: 22j 40p; Semifinal: 2j 1p
+gua-1 2019 Apertura: antes [('3', 'Comunicaciones'), ('4', 'Cobán Imperial')] | agora [('3', 'Cobán Imperial'), ('4', 'Comunicaciones')]
+    Comunicaciones (total 26j 45p): Primeira fase: 22j 39p; Quartas de final: 2j 3p; Semifinal: 2j 3p
+    Cobán Imperial (total 24j 42p): Primeira fase: 22j 41p; Semifinal: 2j 1p
+hai-1 2018 Clôture: antes [('3', 'Real Hope'), ('4', 'Tempête')] | agora [('3', 'Tempête'), ('4', 'Real Hope')]
+    Real Hope (total 19j 29p): Primeira fase: 15j 23p; Quartas de final: 2j 6p; Semifinal: 2j 0p
+    Tempête (total 17j 26p): Primeira fase: 15j 24p; Semifinal: 2j 2p
+hai-1 2020/21 Ouverture: antes [('3', 'AS Capoise'), ('4', 'Baltimore')] | agora [('3', 'Baltimore'), ('4', 'AS Capoise')]
+    AS Capoise (total 21j 33p): Fase final: 2j 4p; Primeira fase: 17j 27p; Semifinal: 2j 2p
+    Baltimore (total 19j 30p): Primeira fase: 17j 30p; Semifinal: 2j 0p
+hai-1 2025 Spécial: antes [('5', 'América des Cayes'), ('6', 'Tempête'), ('7', 'FICA')] | agora [('5', 'Tempête'), ('6', 'FICA'), ('7', 'América des Cayes')]
+    América des Cayes (total 11j 15p): Fase final: 3j 2p; Primeira fase/Groupe D (Sud): 8j 13p
+    Tempête (total 8j 11p): Primeira fase/Groupe B (Artibonité): 8j 11p
+    FICA (total 8j 11p): Fase final: 2j 2p; Primeira fase/Groupe A (Nord): 6j 9p
+hai-1 2025/26 Ouverture: antes [('3', 'Racing des Gonaïves'), ('4', 'Ouanaminthe'), ('5', 'AS Capoise'), ('6', 'Cavaly'), ('11', 'FICA'), ('12', 'Don Bosco')] | agora [('3', 'Cavaly'), ('4', 'Racing des Gonaïves'), ('5', 'Ouanaminthe'), ('6', 'AS Capoise'), ('11', 'Don Bosco'), ('12', 'FICA')]
+    Racing des Gonaïves (total 13j 20p): Fase final: 6j 8p; Primeira fase: 7j 12p
+    Ouanaminthe (total 13j 19p): Fase final: 6j 7p; Primeira fase: 7j 12p
+    AS Capoise (total 13j 19p): Fase final: 6j 8p; Primeira fase: 7j 11p
+    Cavaly (total 11j 17p): Fase final: 6j 9p; Primeira fase: 5j 8p
+    FICA (total 7j 5p): Primeira fase: 7j 5p
+    Don Bosco (total 5j 4p): Primeira fase: 5j 4p
+hon-1 2001 Clausura: antes [('5', 'Victoria'), ('6', 'Broncos'), ('7', 'Motagua'), ('8', 'Universidad'), ('9', 'Vida')] | agora [('5', 'Broncos'), ('6', 'Victoria'), ('7', 'Universidad'), ('8', 'Vida'), ('9', 'Motagua')]
+    Victoria (total 20j 21p): Grupo do rebaixamento: 2j 1p; Primeira fase: 18j 20p
+    Broncos (total 18j 21p): Primeira fase: 18j 21p
+    Motagua (total 20j 19p): Grupo do rebaixamento: 2j 1p; Primeira fase: 18j 18p
+    Universidad (total 18j 18p): Primeira fase: 18j 18p
+    Vida (total 18j 18p): Primeira fase: 18j 18p
+hon-1 2017 Apertura: antes [('3', 'Olimpia de Tegucigalpa'), ('4', 'Marathón')] | agora [('3', 'Marathón'), ('4', 'Olimpia de Tegucigalpa')]
+    Olimpia de Tegucigalpa (total 22j 38p): Primeira fase: 18j 31p; Quartas de final: 2j 4p; Semifinal: 2j 3p
+    Marathón (total 20j 37p): Primeira fase: 18j 34p; Semifinal: 2j 3p
+hon-1 2021 Apertura: antes [('3', 'Motagua'), ('4', 'Vida')] | agora [('3', 'Vida'), ('4', 'Motagua')]
+    Motagua (total 22j 42p): Primeira fase: 18j 35p; Quartas de final: 2j 6p; Semifinal: 2j 1p
+    Vida (total 20j 39p): Primeira fase: 18j 36p; Semifinal: 2j 3p
+jam-1 2017/18: antes [('3', 'Cavalier'), ('4', 'Arnett Gardens')] | agora [('3', 'Arnett Gardens'), ('4', 'Cavalier')]
+    Cavalier (total 37j 53p): Primeira fase: 33j 48p; Quartas de final: 2j 4p; Semifinal: 2j 1p
+    Arnett Gardens (total 35j 51p): Primeira fase: 33j 51p; Semifinal: 2j 0p
+mex-1 1994/95: antes [('5', 'Tecos'), ('6', 'Pumas')] | agora [('5', 'Pumas'), ('6', 'Tecos')]
+    Tecos (total 40j 44p): Primeira fase: 36j 42p; Quartas de final: 2j 0p; Repescagem: 2j 2p
+    Pumas (total 38j 43p): Primeira fase: 36j 41p; Quartas de final: 2j 2p
+mex-1 1995/96: antes [('3', 'América do México'), ('4', 'Veracruz')] | agora [('3', 'Veracruz'), ('4', 'América do México')]
+    América do México (total 40j 54p): Primeira fase: 34j 46p; Quartas de final: 2j 3p; Repescagem: 2j 4p; Semifinal: 2j 1p
+    Veracruz (total 38j 52p): Primeira fase: 34j 50p; Quartas de final: 2j 2p; Semifinal: 2j 0p
+mex-1 1996 Invierno: antes [('3', 'Toros Neza'), ('4', 'Puebla')] | agora [('3', 'Puebla'), ('4', 'Toros Neza')]
+    Toros Neza (total 23j 36p): Primeira fase: 17j 24p; Quartas de final: 2j 6p; Repescagem: 2j 6p; Semifinal: 2j 0p
+    Puebla (total 21j 35p): Primeira fase: 17j 31p; Quartas de final: 2j 4p; Semifinal: 2j 0p
+mex-1 1997 Verano: antes [('3', 'Morelia'), ('4', 'Necaxa')] | agora [('3', 'Necaxa'), ('4', 'Morelia')]
+    Morelia (total 23j 37p): Primeira fase: 17j 25p; Quartas de final: 2j 6p; Repescagem: 2j 3p; Semifinal: 2j 3p
+    Necaxa (total 21j 34p): Primeira fase: 17j 28p; Quartas de final: 2j 3p; Semifinal: 2j 3p
+mex-1 1998 Verano: antes [('3', 'América do México'), ('4', 'Atlas')] | agora [('3', 'Atlas'), ('4', 'América do México')]
+    América do México (total 23j 36p): Primeira fase: 17j 26p; Quartas de final: 2j 4p; Repescagem: 2j 6p; Semifinal: 2j 0p
+    Atlas (total 21j 34p): Primeira fase: 17j 30p; Quartas de final: 2j 3p; Semifinal: 2j 1p
+mex-1 1999 Verano: antes [('3', 'Santos Laguna'), ('4', 'Cruz Azul')] | agora [('3', 'Cruz Azul'), ('4', 'Santos Laguna')]
+    Santos Laguna (total 23j 36p): Liguilla: 2j 3p; Primeira fase: 17j 29p; Quartas de final: 2j 3p; Semifinal: 2j 1p
+    Cruz Azul (total 21j 35p): Primeira fase: 17j 31p; Quartas de final: 2j 4p; Semifinal: 2j 0p
+mex-1 2002 Verano: antes [('7', 'Morelia'), ('8', 'Atlas')] | agora [('7', 'Atlas'), ('8', 'Morelia')]
+    Morelia (total 22j 35p): Primeira fase: 18j 29p; Quartas de final: 2j 0p; Repescagem: 2j 6p
+    Atlas (total 20j 33p): Primeira fase: 18j 30p; Quartas de final: 2j 3p
+mex-1 2003 Clausura: antes [('6', 'Guadalajara'), ('7', 'Toluca'), ('8', 'Atlas')] | agora [('6', 'Toluca'), ('7', 'Atlas'), ('8', 'Guadalajara')]
+    Guadalajara (total 23j 35p): Primeira fase: 19j 31p; Quartas de final: 2j 1p; Repescagem: 2j 3p
+    Toluca (total 21j 34p): Primeira fase: 19j 33p; Quartas de final: 2j 1p
+    Atlas (total 21j 33p): Primeira fase: 19j 32p; Quartas de final: 2j 1p
+mex-1 2003 Apertura: antes [('3', 'Toluca'), ('4', 'Atlante'), ('6', 'Cruz Azul'), ('7', 'Necaxa')] | agora [('3', 'Atlante'), ('4', 'Toluca'), ('6', 'Necaxa'), ('7', 'Cruz Azul')]
+    Toluca (total 25j 37p): Primeira fase: 19j 27p; Quartas de final: 2j 4p; Repescagem: 2j 3p; Semifinal: 2j 3p
+    Atlante (total 23j 36p): Primeira fase: 19j 31p; Quartas de final: 2j 4p; Semifinal: 2j 1p
+    Cruz Azul (total 23j 36p): Primeira fase: 19j 27p; Quartas de final: 2j 3p; Repescagem: 2j 6p
+    Necaxa (total 21j 33p): Primeira fase: 19j 30p; Quartas de final: 2j 3p
+mex-1 2007 Clausura: antes [('6', 'Santos Laguna'), ('7', 'Tecos')] | agora [('6', 'Tecos'), ('7', 'Santos Laguna')]
+    Santos Laguna (total 21j 27p): Primeira fase: 17j 22p; Quartas de final: 2j 2p; Repescagem: 2j 3p
+    Tecos (total 19j 25p): Primeira fase: 17j 25p; Quartas de final: 2j 0p
+mex-1 2007 Apertura: antes [('6', 'Cruz Azul'), ('7', 'San Luis FC')] | agora [('6', 'San Luis FC'), ('7', 'Cruz Azul')]
+    Cruz Azul (total 21j 31p): Primeira fase: 17j 25p; Quartas de final: 2j 0p; Repescagem: 2j 6p
+    San Luis FC (total 19j 30p): Primeira fase: 17j 29p; Quartas de final: 2j 1p
+mex-1 2020 Apertura: antes [('3', 'Guadalajara'), ('4', 'Cruz Azul')] | agora [('3', 'Cruz Azul'), ('4', 'Guadalajara')]
+    Guadalajara (total 22j 36p): Primeira fase: 17j 26p; Quartas de final: 2j 6p; Repescagem: 1j 3p; Semifinal: 2j 1p
+    Cruz Azul (total 21j 35p): Primeira fase: 17j 29p; Quartas de final: 2j 3p; Semifinal: 2j 3p
+mex-1 2023 Apertura: antes [('3', 'Atlético de San Luis'), ('4', 'Pumas'), ('7', 'León'), ('8', 'Puebla')] | agora [('3', 'Pumas'), ('4', 'Atlético de San Luis'), ('7', 'Puebla'), ('8', 'León')]
+    Atlético de San Luis (total 22j 33p): Liguilla: 1j 3p; Primeira fase: 17j 23p; Quartas de final: 2j 4p; Semifinal: 2j 3p
+    Pumas (total 21j 32p): Primeira fase: 17j 28p; Quartas de final: 2j 3p; Semifinal: 2j 1p
+    León (total 21j 27p): Liguilla: 2j 3p; Primeira fase: 17j 23p; Quartas de final: 2j 1p
+    Puebla (total 19j 26p): Primeira fase: 17j 25p; Quartas de final: 2j 1p
+mex-1 2024 Clausura: antes [('5', 'Pachuca'), ('6', 'Toluca'), ('7', 'Tigres')] | agora [('5', 'Toluca'), ('6', 'Tigres'), ('7', 'Pachuca')]
+    Pachuca (total 21j 35p): Liguilla: 2j 4p; Primeira fase: 17j 29p; Quartas de final: 2j 2p
+    Toluca (total 19j 33p): Primeira fase: 17j 32p; Quartas de final: 2j 1p
+    Tigres (total 19j 32p): Primeira fase: 17j 31p; Quartas de final: 2j 1p
+mex-1 2024 Apertura: antes [('5', 'Tijuana'), ('6', 'Toluca'), ('7', 'Tigres')] | agora [('5', 'Toluca'), ('6', 'Tigres'), ('7', 'Tijuana')]
+    Tijuana (total 21j 36p): Liguilla: 2j 4p; Primeira fase: 17j 29p; Quartas de final: 2j 3p
+    Toluca (total 19j 35p): Primeira fase: 17j 35p; Quartas de final: 2j 0p
+    Tigres (total 19j 35p): Primeira fase: 17j 34p; Quartas de final: 2j 1p
+mex-1 2025 Clausura: antes [('5', 'Monterrey'), ('6', 'Necaxa')] | agora [('5', 'Necaxa'), ('6', 'Monterrey')]
+    Monterrey (total 21j 34p): Liguilla: 2j 3p; Primeira fase: 17j 28p; Quartas de final: 2j 3p
+    Necaxa (total 19j 33p): Primeira fase: 17j 31p; Quartas de final: 2j 2p
+mex-1 2025 Apertura: antes [('6', 'Tijuana'), ('7', 'Guadalajara')] | agora [('6', 'Guadalajara'), ('7', 'Tijuana')]
+    Tijuana (total 20j 30p): Liguilla: 1j 3p; Primeira fase: 17j 24p; Quartas de final: 2j 3p
+    Guadalajara (total 19j 30p): Primeira fase: 17j 29p; Quartas de final: 2j 1p
+nca-1 2005/06: antes [('3', 'Masatepe'), ('4', 'Scorpión')] | agora [('3', 'Scorpión'), ('4', 'Masatepe')]
+    Masatepe (total 36j 57p): Apertura: 18j 33p; Clausura: 9j 13p; Fase final do Clausura: 5j 7p; Semifinal do Apertura: 2j 1p; Semifinal do Clausura: 2j 3p
+    Scorpión (total 34j 57p): Apertura: 18j 31p; Clausura: 9j 18p; Fase final do Clausura: 5j 5p; Semifinal do Apertura: 2j 3p
+nca-1 2008/09: antes [('5', 'Xilotepelt'), ('6', 'VCP Chinandega')] | agora [('5', 'VCP Chinandega'), ('6', 'Xilotepelt')]
+    Xilotepelt (total 34j 49p): Apertura: 18j 23p; Clausura: 9j 18p; Fase final do Clausura: 5j 7p; Semifinal do Clausura: 2j 1p
+    VCP Chinandega (total 29j 48p): Apertura: 18j 35p; Clausura: 9j 10p; Semifinal do Apertura: 2j 3p
+nca-1 2012/13: antes [('3', 'Managua FC'), ('4', 'Diriangén')] | agora [('3', 'Diriangén'), ('4', 'Managua FC')]
+    Managua FC (total 40j 55p): Apertura: 14j 22p; Clausura: 14j 19p; Fase final do Apertura: 6j 8p; Fase final do Clausura: 6j 6p
+    Diriangén (total 34j 53p): Apertura: 14j 19p; Clausura: 14j 31p; Fase final do Clausura: 6j 3p
+pan-1 1997/98: antes [('6', 'Panamá Viejo'), ('7', 'Pan de Azúcar')] | agora [('6', 'Pan de Azúcar'), ('7', 'Panamá Viejo')]
+    Panamá Viejo (total 16j 17p): Primeira fase: 14j 17p; Quartas de final: 2j 0p
+    Pan de Azúcar (total 15j 16p): Primeira fase: 13j 16p; Quartas de final: 2j 0p
+pan-1 2020 Clausura: antes [('3', 'Costa del Este'), ('4', 'Tauro')] | agora [('3', 'Tauro'), ('4', 'Costa del Este')]
+    Costa del Este (total 12j 16p): Primeira fase: 9j 12p; Quartas de final: 1j 3p; Semifinal: 2j 1p
+    Tauro (total 11j 16p): Primeira fase: 9j 15p; Semifinal: 2j 1p
+pan-1 2025 Clausura: antes [('3', 'CAI La Chorrera'), ('4', 'San Francisco')] | agora [('3', 'San Francisco'), ('4', 'CAI La Chorrera')]
+    CAI La Chorrera (total 19j 27p): Fase preliminar: 1j 3p; Primeira fase: 16j 23p; Semifinal: 2j 1p
+    San Francisco (total 18j 26p): Primeira fase: 16j 25p; Semifinal: 2j 1p
+pan-1 2026 Clausura: antes [('3', 'Umecit'), ('4', 'Veraguas United')] | agora [('3', 'Veraguas United'), ('4', 'Umecit')]
+    Umecit (total 19j 27p): Fase preliminar: 1j 1p; Primeira fase: 16j 25p; Semifinal: 2j 1p
+    Veraguas United (total 18j 27p): Primeira fase: 16j 25p; Semifinal: 2j 2p
+tca-1 2019/20: antes [('4', 'Flamingo FC'), ('5', 'Blue Hills FC')] | agora [('4', 'Blue Hills FC'), ('5', 'Flamingo FC')]
+    Flamingo FC (total 14j 16p): Apertura: 12j 16p; Clausura: 2j 0p
+    Blue Hills FC (total 13j 15p): Apertura: 12j 15p; Clausura: 1j 0p
+tca-1 2023/24: antes [('3', 'Teachers FC'), ('4', 'Cheshire Hall'), ('5', 'Flamingo FC')] | agora [('3', 'Flamingo FC'), ('4', 'Teachers FC'), ('5', 'Cheshire Hall')]
+    Teachers FC (total 14j 9p): Apertura: 8j 6p; Clausura: 6j 3p
+    Cheshire Hall (total 14j 8p): Apertura: 8j 6p; Clausura: 6j 2p
+    Flamingo FC (total 8j 6p): Apertura: 8j 6p
+usa-1 2001: antes [('5', 'New York Red Bulls'), ('6', 'Columbus Crew'), ('9', 'New England Revolution'), ('10', 'DC United')] | agora [('5', 'Columbus Crew'), ('6', 'New York Red Bulls'), ('9', 'DC United'), ('10', 'New England Revolution')]
+    New York Red Bulls (total 29j 46p): Primeira fase: 26j 42p; Quartas de final: 3j 4p
+    Columbus Crew (total 28j 45p): Primeira fase: 26j 45p; Quartas de final: 2j 0p
+    New England Revolution (total 27j 27p): Primeira fase: 27j 27p
+    DC United (total 26j 26p): Primeira fase: 26j 26p
+usa-1 2011: antes [('7', 'New York Red Bulls'), ('8', 'Philadelphia Union')] | agora [('7', 'Philadelphia Union'), ('8', 'New York Red Bulls')]
+    New York Red Bulls (total 37j 49p): Primeira fase: 34j 46p; Repescagem: 1j 3p; Semifinal de conferência: 2j 0p
+    Philadelphia Union (total 36j 48p): Primeira fase: 34j 48p; Semifinal de conferência: 2j 0p
+usa-1 2013: antes [('7', 'Seattle Sounders'), ('8', 'New England Revolution')] | agora [('7', 'New England Revolution'), ('8', 'Seattle Sounders')]
+    Seattle Sounders (total 37j 55p): Primeira fase: 34j 52p; Repescagem: 1j 3p; Semifinal de conferência: 2j 0p
+    New England Revolution (total 36j 54p): Primeira fase: 34j 51p; Semifinal de conferência: 2j 3p
+usa-1 2016: antes [('6', 'Los Angeles Galaxy'), ('7', 'New York Red Bulls')] | agora [('6', 'New York Red Bulls'), ('7', 'Los Angeles Galaxy')]
+    Los Angeles Galaxy (total 37j 58p): Primeira fase: 34j 52p; Quartas de final: 1j 3p; Semifinal de conferência: 2j 3p
+    New York Red Bulls (total 36j 57p): Primeira fase: 34j 57p; Semifinal de conferência: 2j 0p
+usa-1 2020: antes [('3', 'New England Revolution'), ('4', 'Minnesota United'), ('5', 'Orlando City'), ('6', 'Sporting Kansas City'), ('13', 'Los Angeles FC'), ('14', 'New York Red Bulls'), ('15', 'San Jose Earthquakes'), ('16', 'Colorado Rapids'), ('21', 'Atlanta United'), ('22', 'Real Salt Lake'), ('23', 'Los Angeles Galaxy')] | agora [('3', 'Minnesota United'), ('4', 'New England Revolution'), ('5', 'Sporting Kansas City'), ('6', 'Orlando City'), ('13', 'Colorado Rapids'), ('14', 'Los Angeles FC'), ('15', 'New York Red Bulls'), ('16', 'San Jose Earthquakes'), ('21', 'Real Salt Lake'), ('22', 'Los Angeles Galaxy'), ('23', 'Atlanta United')]
+    New England Revolution (total 27j 41p): Primeira fase: 23j 32p; Primeira fase dos playoffs: 1j 3p; Quartas de final: 1j 3p; Repescagem: 1j 3p; Semifinal de conferência: 1j 0p
+    Minnesota United (total 24j 40p): Primeira fase: 21j 34p; Primeira fase dos playoffs: 1j 3p; Quartas de final: 1j 3p; Semifinal de conferência: 1j 0p
+    Orlando City (total 25j 42p): Primeira fase: 23j 41p; Primeira fase dos playoffs: 1j 1p; Quartas de final: 1j 0p
+    Sporting Kansas City (total 23j 40p): Primeira fase: 21j 39p; Primeira fase dos playoffs: 1j 1p; Quartas de final: 1j 0p
+    Los Angeles FC (total 23j 32p): Primeira fase: 22j 32p; Primeira fase dos playoffs: 1j 0p
+    New York Red Bulls (total 24j 32p): Primeira fase: 23j 32p; Primeira fase dos playoffs: 1j 0p
+    San Jose Earthquakes (total 24j 31p): Primeira fase: 23j 30p; Primeira fase dos playoffs: 1j 1p
+    Colorado Rapids (total 19j 28p): Primeira fase: 18j 28p; Primeira fase dos playoffs: 1j 0p
+    Atlanta United (total 23j 22p): Primeira fase: 23j 22p
+    Real Salt Lake (total 22j 22p): Primeira fase: 22j 22p
+    Los Angeles Galaxy (total 22j 22p): Primeira fase: 22j 22p
+usa-1 2021: antes [('6', 'Sporting Kansas City'), ('7', 'Colorado Rapids')] | agora [('6', 'Colorado Rapids'), ('7', 'Sporting Kansas City')]
+    Sporting Kansas City (total 36j 61p): Primeira fase: 34j 58p; Quartas de final: 1j 3p; Semifinal de conferência: 1j 0p
+    Colorado Rapids (total 35j 61p): Primeira fase: 34j 61p; Semifinal de conferência: 1j 0p
+usa-1 2023: antes [('14', 'FC Dallas'), ('15', 'Vancouver Whitecaps')] | agora [('14', 'Vancouver Whitecaps'), ('15', 'FC Dallas')]
+    FC Dallas (total 37j 49p): Primeira fase: 34j 46p; Quartas de final: 3j 3p
+    Vancouver Whitecaps (total 36j 48p): Primeira fase: 34j 48p; Quartas de final: 2j 0p
+usa-1 2024: antes [('14', 'Vancouver Whitecaps'), ('15', 'Charlotte FC')] | agora [('14', 'Charlotte FC'), ('15', 'Vancouver Whitecaps')]
+    Vancouver Whitecaps (total 38j 53p): Primeira fase: 34j 47p; Quartas de final: 3j 3p; Repescagem: 1j 3p
+    Charlotte FC (total 37j 53p): Primeira fase: 34j 51p; Quartas de final: 3j 2p
+usa-1 2025: antes [('5', 'FC Cincinnati'), ('6', 'Philadelphia Union'), ('14', 'Portland Timbers'), ('15', 'Austin FC')] | agora [('5', 'Philadelphia Union'), ('6', 'FC Cincinnati'), ('14', 'Austin FC'), ('15', 'Portland Timbers')]
+    FC Cincinnati (total 38j 71p): Primeira fase: 34j 65p; Quartas de final: 3j 6p; Semifinal de conferência: 1j 0p
+    Philadelphia Union (total 37j 70p): Primeira fase: 34j 66p; Quartas de final: 2j 4p; Semifinal de conferência: 1j 0p
+    Portland Timbers (total 38j 48p): Primeira fase: 34j 44p; Quartas de final: 3j 1p; Repescagem: 1j 3p
+    Austin FC (total 36j 47p): Primeira fase: 34j 47p; Quartas de final: 2j 0p

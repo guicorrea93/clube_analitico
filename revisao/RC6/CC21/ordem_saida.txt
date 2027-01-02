@@ -1,0 +1,55 @@
+== mex-1: 12
+  1972/73 | Semifinal | D-295 (sem isento; pontos crus da campanha toda) | pacote: 3 Necaxa (36j 38p); 4 Atlas (36j 44p) | esperado: 3 Atlas; 4 Necaxa | MUDA O 3º
+  1994/95 | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 Pumas (38j 43p); 6 Tecos (40j 44p); 7 Puebla (40j 43p); 8 Santos Laguna (38j 37p) | esperado: 5 Tecos; 6 Pumas; 7 Puebla; 8 Santos Laguna
+  1998 Verano | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 Tecos (21j 36p); 6 Cruz Azul (19j 31p); 7 Santos Laguna (19j 27p); 8 Atlante (19j 23p) | esperado: 5 Cruz Azul; 6 Tecos; 7 Santos Laguna; 8 Atlante
+  2001 Verano | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 Puebla (23j 38p); 4 América do México (21j 33p) | esperado: 3 América do México; 4 Puebla | MUDA O 3º
+  2003 Apertura | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 Pumas (21j 39p); 6 Necaxa (21j 33p); 7 Cruz Azul (23j 36p); 8 Santos Laguna (21j 32p) | esperado: 5 Pumas; 6 Santos Laguna; 7 Necaxa; 8 Cruz Azul
+  2007 Clausura | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 Atlas (21j 28p); 6 Tecos (19j 25p); 7 Santos Laguna (21j 27p); 8 Tigres (19j 23p) | esperado: 5 Tecos; 6 Atlas; 7 Tigres; 8 Santos Laguna
+  2008 Clausura | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 Guadalajara (19j 34p); 6 Jaguares de Chiapas (19j 29p); 7 Toluca (19j 29p); 8 Necaxa (21j 27p) | esperado: 5 Guadalajara; 6 Toluca; 7 Jaguares de Chiapas; 8 Necaxa
+  2020 Apertura | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 Tigres (20j 34p); 6 América do México (19j 32p); 7 Pachuca (20j 29p); 8 Puebla (20j 24p) | esperado: 5 América do México; 6 Tigres; 7 Pachuca; 8 Puebla
+  2021 Clausura | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 América do México (19j 41p); 6 Atlas (20j 31p); 7 Monterrey (19j 29p); 8 Toluca (20j 26p) | esperado: 5 América do México; 6 Monterrey; 7 Atlas; 8 Toluca
+  2022 Apertura | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 Tigres (20j 36p); 6 Santos Laguna (19j 33p); 7 Cruz Azul (20j 28p); 8 Puebla (20j 23p) | esperado: 5 Santos Laguna; 6 Tigres; 7 Cruz Azul; 8 Puebla
+  2024 Apertura | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 Toluca (19j 35p); 6 Tigres (19j 35p); 7 Tijuana (21j 36p); 8 Pumas (19j 31p) | esperado: 5 Toluca; 6 Tigres; 7 Pumas; 8 Tijuana
+  2025 Clausura | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 Necaxa (19j 33p); 6 Monterrey (21j 34p); 7 Pachuca (20j 32p); 8 León (19j 30p) | esperado: 5 Necaxa; 6 León; 7 Monterrey; 8 Pachuca
+== crc-1: 1
+  1997/98 | Semifinal | D-268 (isento; pontos da fase 'Clausura') | pacote: 3 Herediano (40j 66p); 4 Cartaginés (42j 64p) | esperado: 3 Cartaginés; 4 Herediano | MUDA O 3º
+== gua-1: 1
+  2009 Clausura | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 Suchitepéquez (22j 33p); 4 Heredia (20j 30p) | esperado: 3 Heredia; 4 Suchitepéquez | MUDA O 3º
+== slv-1: 1
+  2015 Clausura | Semifinal | D-295 (sem isento; pontos crus da campanha toda) | pacote: 4 FAS (20j 27p); 5 Juventud Independiente (20j 30p) | esperado: 4 Juventud Independiente; 5 FAS
+== pan-1: 5
+  1997/98 | Quartas de final | D-295 (sem isento; pontos crus da campanha toda) | pacote: 5 Atlético Nacional de Panamá (15j 24p); 6 Pan de Azúcar (15j 16p); 7 Panamá Viejo (16j 17p); 8 Chiriquí FC (15j 14p) | esperado: 5 Atlético Nacional de Panamá; 6 Panamá Viejo; 7 Pan de Azúcar; 8 Chiriquí FC
+  2018 Apertura | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 San Francisco (21j 31p); 4 Árabe Unido (20j 29p) | esperado: 3 Árabe Unido; 4 San Francisco | MUDA O 3º
+  2022 Apertura | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 Tauro (19j 31p); 4 Atlético Chiriquí (18j 29p) | esperado: 3 Atlético Chiriquí; 4 Tauro | MUDA O 3º
+  2022 Clausura | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 Sporting San Miguelito (19j 29p); 4 Árabe Unido (18j 26p) | esperado: 3 Árabe Unido; 4 Sporting San Miguelito | MUDA O 3º
+  2026 Clausura | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 Veraguas United (18j 27p); 4 Umecit (19j 27p) | esperado: 3 Umecit; 4 Veraguas United | MUDA O 3º
+== cub-1: 1
+  2002/03 | Semifinal | D-295 (sem isento; pontos crus da campanha toda) | pacote: 3 Cienfuegos (32j 51p); 4 Pinar del Río (33j 56p) | esperado: 3 Pinar del Río; 4 Cienfuegos | MUDA O 3º
+== pur-1: 1
+  2014 | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 Isabela SC (14j 26p); 4 Brazilian Soccer Academy (12j 22p) | esperado: 3 Brazilian Soccer Academy; 4 Isabela SC | MUDA O 3º
+== usa-1: 11
+  2001 | Quartas de final | D-295 (sem isento; pontos crus da campanha toda) | pacote: 5 Columbus Crew (28j 45p); 6 New York Red Bulls (29j 46p); 7 Sporting Kansas City (30j 39p); 8 FC Dallas (29j 36p) | esperado: 5 New York Red Bulls; 6 Columbus Crew; 7 Sporting Kansas City; 8 FC Dallas
+  2013 | Semifinal de conferência | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 New York Red Bulls (36j 60p); 6 Los Angeles Galaxy (36j 56p); 7 New England Revolution (36j 54p); 8 Seattle Sounders (37j 55p) | esperado: 5 New York Red Bulls; 6 Los Angeles Galaxy; 7 Seattle Sounders; 8 New England Revolution
+  2014 | Semifinal de conferência | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 DC United (36j 62p); 6 FC Dallas (37j 59p); 7 Real Salt Lake (36j 57p); 8 Columbus Crew (36j 52p) | esperado: 5 DC United; 6 Real Salt Lake; 7 FC Dallas; 8 Columbus Crew
+  2015 | Semifinal de conferência | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 Seattle Sounders (37j 57p); 6 CF Montréal (37j 57p); 7 Vancouver Whitecaps (36j 54p); 8 DC United (37j 54p) | esperado: 5 Vancouver Whitecaps; 6 Seattle Sounders; 7 CF Montréal; 8 DC United
+  2016 | Semifinal de conferência | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 FC Dallas (36j 63p); 6 New York Red Bulls (36j 57p); 7 Los Angeles Galaxy (37j 58p); 8 New York City FC (36j 54p) | esperado: 5 FC Dallas; 6 New York Red Bulls; 7 New York City FC; 8 Los Angeles Galaxy
+  2017 | Semifinal de conferência | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 New York City FC (36j 60p); 6 New York Red Bulls (37j 56p); 7 Vancouver Whitecaps (37j 56p); 8 Portland Timbers (36j 54p) | esperado: 5 New York City FC; 6 Portland Timbers; 7 Vancouver Whitecaps; 8 New York Red Bulls
+  2020 | Primeira fase dos playoffs | D-295 (sem isento; pontos crus da campanha toda) | pacote: 9 Philadelphia Union (24j 47p); 10 Toronto FC (24j 44p); 11 New York City FC (24j 40p); 12 Portland Timbers (24j 40p); 13 Colorado Rapids (19j 28p); 14 Los Angeles FC (23j 32p); 15 New York Red Bulls (24j 32p); 16 San Jose Earthquakes (24j 31p) | esperado: 9 Philadelphia Union; 10 Toronto FC; 11 New York City FC; 12 Portland Timbers; 13 Los Angeles FC; 14 New York Red Bulls; 15 San Jose Earthquakes; 16 Colorado Rapids
+  2020 | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 5 Sporting Kansas City (23j 40p); 6 Orlando City (25j 42p); 7 Nashville SC (26j 38p); 8 FC Dallas (24j 35p) | esperado: 5 Orlando City; 6 Sporting Kansas City; 7 FC Dallas; 8 Nashville SC
+  2024 | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 9 Inter Miami (37j 77p); 10 Columbus Crew (36j 67p); 11 FC Cincinnati (37j 63p); 12 Real Salt Lake (36j 61p); 13 Houston Dynamo (36j 56p); 14 Charlotte FC (37j 53p); 15 Vancouver Whitecaps (38j 53p); 16 Colorado Rapids (36j 50p) | esperado: 9 Inter Miami; 10 Columbus Crew; 11 Real Salt Lake; 12 FC Cincinnati; 13 Houston Dynamo; 14 Charlotte FC; 15 Colorado Rapids; 16 Vancouver Whitecaps
+  2025 | Quartas de final | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 9 Seattle Sounders (37j 60p); 10 Charlotte FC (37j 60p); 11 Nashville SC (37j 57p); 12 Chicago Fire (37j 57p); 13 Columbus Crew (37j 57p); 14 Austin FC (36j 47p); 15 Portland Timbers (38j 48p); 16 FC Dallas (36j 45p) | esperado: 9 Charlotte FC; 10 Seattle Sounders; 11 Nashville SC; 12 Columbus Crew; 13 Chicago Fire; 14 Austin FC; 15 FC Dallas; 16 Portland Timbers
+  2025 | Semifinal de conferência | D-295 (sem isento; pontos crus da campanha toda) | pacote: 5 Philadelphia Union (37j 70p); 6 FC Cincinnati (38j 71p); 7 Los Angeles FC (37j 67p); 8 Minnesota United (38j 60p) | esperado: 5 FC Cincinnati; 6 Philadelphia Union; 7 Los Angeles FC; 8 Minnesota United
+== aia-1: 1
+  2022 | Quartas de final | D-295 (sem isento; pontos crus da campanha toda) | pacote: 5 Kicks United (12j 19p); 6 Salsa Ballers (12j 19p) | esperado: 5 Salsa Ballers; 6 Kicks United
+TOTAL 34 {'mex-1': 12, 'crc-1': 1, 'gua-1': 1, 'slv-1': 1, 'pan-1': 5, 'cub-1': 1, 'pur-1': 1, 'usa-1': 11, 'aia-1': 1}
+MUDA O 3º: 10
+   mex-1 1972/73 | Semifinal | D-295 (sem isento; pontos crus da campanha toda) | pacote: 3 Necaxa (36j 38p); 4 Atlas (36j 44p) | esperado: 3 Atlas; 4 Necaxa | MUDA O 3º
+   mex-1 2001 Verano | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 Puebla (23j 38p); 4 América do México (21j 33p) | esperado: 3 América do México; 4 Puebla | MUDA O 3º
+   crc-1 1997/98 | Semifinal | D-268 (isento; pontos da fase 'Clausura') | pacote: 3 Herediano (40j 66p); 4 Cartaginés (42j 64p) | esperado: 3 Cartaginés; 4 Herediano | MUDA O 3º
+   gua-1 2009 Clausura | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 Suchitepéquez (22j 33p); 4 Heredia (20j 30p) | esperado: 3 Heredia; 4 Suchitepéquez | MUDA O 3º
+   pan-1 2018 Apertura | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 San Francisco (21j 31p); 4 Árabe Unido (20j 29p) | esperado: 3 Árabe Unido; 4 San Francisco | MUDA O 3º
+   pan-1 2022 Apertura | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 Tauro (19j 31p); 4 Atlético Chiriquí (18j 29p) | esperado: 3 Atlético Chiriquí; 4 Tauro | MUDA O 3º
+   pan-1 2022 Clausura | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 Sporting San Miguelito (19j 29p); 4 Árabe Unido (18j 26p) | esperado: 3 Árabe Unido; 4 Sporting San Miguelito | MUDA O 3º
+   pan-1 2026 Clausura | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 Veraguas United (18j 27p); 4 Umecit (19j 27p) | esperado: 3 Umecit; 4 Veraguas United | MUDA O 3º
+   cub-1 2002/03 | Semifinal | D-295 (sem isento; pontos crus da campanha toda) | pacote: 3 Cienfuegos (32j 51p); 4 Pinar del Río (33j 56p) | esperado: 3 Pinar del Río; 4 Cienfuegos | MUDA O 3º
+   pur-1 2014 | Semifinal | D-268 (isento; pontos da fase 'Primeira fase') | pacote: 3 Isabela SC (14j 26p); 4 Brazilian Soccer Academy (12j 22p) | esperado: 3 Brazilian Soccer Academy; 4 Isabela SC | MUDA O 3º

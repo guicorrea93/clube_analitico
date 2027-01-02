@@ -1,0 +1,12 @@
+RC6 / CC20 (02/01/2027) - CONCACAF, 41 ligas: os 6 abertos e a regressão do 430c1fe4 (origin/main) contra e0e2d069f (= site).
+Scripts: regressao.py (regressao_saida.txt, regressao_detalhe.txt), ids.py (ids_saida.txt), notas_pagina.py (RC5-227/231 na
+página), d246.py e d246_pagina.py (D-245/D-246), d247_podio.py e d247_regra.py (D-247 x D-263/D-268/D-295), gravar_saidas.py.
+
+Ids: RC5-227, RC5-228, RC5-231 corrigidos; BRB1-022, BLZ1-007, BLZ1-009 abertos (sem 3ª fonte; recomendo D-266).
+Iguais ao site: edições, clubes, jogos (138.237), partida_id (0 mudados), gols, artilheiros, campeões, vices, rebaixados (1.410).
+D-246: 455 jogos ganharam o dia, todos com "data incerta (a página: dd/mm?)" igual à data e ao "?" da página; 18 sem data por
+2 jogos no dia; nenhum clube novo com 2 jogos no dia. D-245: código nos 41 importar.py, nenhum jogo. RC5-227/231: 79 notas, 79 na página.
+D-247: 51 edições de 11 ligas mudaram de ordem; 27 terceiros: 21 certos pela D-268, 6 errados (crc-1 2025 C, hai-1 2025/26 O,
+nca-1 2005/06 e 2012/13, pan-1 2026 C, tca-1 2023/24); faixas piores em mex-1, usa-1, crc-1, nca-1, tca-1 (CC20-N07).
+D-280 não feita (glp-1 1996/97 com os 83 jogos da mtq-1): CC20-N01.
+Achados novos: CC20-N01 a N06 altos, N07 médio, N08 baixo.

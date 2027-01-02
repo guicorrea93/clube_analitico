@@ -258,6 +258,10 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-323 (Ásia, kuw-1 2020/21, 02/01/2027):** Al-Yarmouk e Al-Tadamon, que caíram para a First League na fase de classificação e subiram por ela na mesma temporada, ficam SEM a marca de rebaixado, com a nota (a D-319 não cobre: ninguém desistiu); como o Al-Arabi e o Al-Nasr de 1999/00. Ids: AS29-D1, AS29-N01.
 - **D-324 (regra comum, artilheiro, 02/01/2027):** A D-253 vale para todas as ligas: a soma dos gols jogo a jogo do pacote, conferida, mais uma lista que dá o mesmo número valem como as duas fontes da D-75, desde que a lista não seja a mesma página de onde vieram os jogos (ex.: hkg-1 2014/15 Giovane 17; tjk-1 2021 Manuchekhr Dzhalilov 18 pela en e a ru, a soma 19 na nota). Ids: AS28-D1, AS28-N05, AS31-N06.
 - **D-325 (Ásia, irn-1 rebaixados, 02/01/2027):** A D-312 (duas Wikipédias) vale só para artilheiro, não para rebaixamento: os 6 que só as Wikipédias en e fa dão como rebaixados (1976/77 Ararat e Aboomoslem, 1977/78 Sepahan e Rah Ahan, 1992/93 Polyacryl e Esteghlal) ficam sem a marca, com a nota. Ids: AS30-D1.
+- **D-326 (CONCACAF, mex-1, usa-1, hon-1, 02/01/2027):** Recarregar pelo 430c1fe4 mesmo com faixas do meio da tabela piores que as do site (a regra antiga de pontos por jogo): ganham 11 terceiros certos e nenhum pódio piora. Ids: CC20-D1 (Q1).
+- **D-327 (CONCACAF, glp-1, 02/01/2027):** Recarregar pelo 430c1fe4 com a D-280 ainda aberta: o erro já está no ar igual (como as D-293 e D-314). Ids: CC20-D1 (Q2).
+- **D-328 (CONCACAF, D-259, 02/01/2027):** Aplicar a D-259 agora aos ~75 jogos já coletados em 22 ligas (um jogo só, com a data do início e a nota; os 3 duplicados da usa-1 viram um), como a Oceania fez na D-261. Ids: CC21-D1.
+- **D-329 (regra comum, rebaixado que fica por outro meio, 02/01/2027):** O rebaixado que ficou na 1ª divisão comprando a vaga, pagando a multa ou ganhando um torneio de acesso fica COM a marca e a nota (a D-319 ao pé da letra): gua-1 1972 USAC, mex-1 2018 Lobos BUAP e 2019 Veracruz, atg-1 1999/00 Bassa. Ids: CC21-D2.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4235,6 +4239,17 @@ Respondidas em 02/01 pela recomendação. Provas: revisao/RC6/brutos/decisoes_AS
 | D-323 | Ásia, kuw-1 2020/21 | Al-Yarmouk e Al-Tadamon, que caíram para a First League na fase de classificação e subiram por ela na mesma temporada, ficam SEM a marca de rebaixado,... |
 | D-324 | regra comum, artilheiro | a D-253 vale para todas as ligas: a soma dos gols jogo a jogo do pacote, conferida, mais uma lista que dá o mesmo número valem como as duas fontes da ... |
 | D-325 | Ásia, irn-1 rebaixados | a D-312 (duas Wikipédias) vale só para artilheiro, não para rebaixamento: os 6 que só as Wikipédias en e fa dão como rebaixados (1976/77 Ararat e Aboo... |
+
+## Decisões novas (02/01/2027, CONCACAF: reconferência do 430c1fe4)
+
+Respondidas em 02/01 pela recomendação. Provas: revisao/RC6/brutos/decisoes_CC20.md e decisoes_CC21.md.
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-326 | CONCACAF, mex-1, usa-1, hon-1 | recarregar pelo 430c1fe4 mesmo com faixas do meio da tabela piores que as do site (a regra antiga de pontos por jogo): ganham 11 terceiros certos e ne... |
+| D-327 | CONCACAF, glp-1 | recarregar pelo 430c1fe4 com a D-280 ainda aberta: o erro já está no ar igual (como as D-293 e D-314) |
+| D-328 | CONCACAF, D-259 | aplicar a D-259 agora aos ~75 jogos já coletados em 22 ligas (um jogo só, com a data do início e a nota; os 3 duplicados da usa-1 viram um), como a Oc... |
+| D-329 | regra comum, rebaixado que fica por outro meio | o rebaixado que ficou na 1ª divisão comprando a vaga, pagando a multa ou ganhando um torneio de acesso fica COM a marca e a nota (a D-319 ao pé da let... |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

@@ -1,0 +1,1001 @@
+==============================================================================================================
+aia-1
+  DATA 2007/08 - -> 2007-11-07 [vazia->tem] Roaring Lions x Kicks United rsssf:anguilla08:19 obs='data incerta (a página: 07/11?)'
+  DATA 2007/08 - -> 2007-11-24 [vazia->tem] Roaring Lions x ALHCS Spartans rsssf:anguilla08:23 obs='data incerta (a página: 24/11?)'
+  DATA 2008/09 - -> 2008-12-06 [vazia->tem] ALHCS Spartans x Strikers FC rsssf:anguilla09:23 obs='data incerta (a página: 06/12?)'
+  DATA 2018 - -> 2018-04-22 [vazia->tem] Diamond FC x Salsa Ballers rsssf:anguilla2018:87 obs='data incerta (a página: 22/04?)'
+  ed 2007/08: jogos 14->14, gols 94->94, datas vazias 2->0
+  ed 2008/09: jogos 7->7, gols 21->21, datas vazias 1->0
+  ed 2018: jogos 27->27, gols 108->108, datas vazias 4->3
+==============================================================================================================
+aru-1
+  DATA 1933/34 - -> 1934-01-28 [vazia->tem] Lago FC x Aruba Juniors rsssf:aruba34:15 obs='data incerta (a página: 28/01?)'
+  DATA 1933/34 - -> 1934-01-28 [vazia->tem] Valeria x Republiek (Aruba) rsssf:aruba34:16 obs='data incerta (a página: 28/01?)'
+  DATA 1990 - -> 1990-06-20 [vazia->tem] Jong Aruba x Sportboys (Aruba) rsssf:aruba90:36 obs='data incerta (a página: 20/06?)'
+  DATA 1990 - -> 1990-07-11 [vazia->tem] Jong Aruba x CD Rooi Afo rsssf:aruba90:44 obs='data incerta (a página: 11/07?)'
+  DATA 1990 - -> 1990-07-18 [vazia->tem] SV Arsenal (Aruba) x Sportboys (Aruba) rsssf:aruba90:50 obs='data incerta (a página: 18/07?)'
+  DATA 1991 - -> 1991-09-01 [vazia->tem] Racing Club Aruba x Jong San Nicolas rsssf:aruba91:51 obs='data incerta (a página: 01/09?)'
+  DATA 1991 - -> 1991-11-19 [vazia->tem] Jong Aruba x SV Arsenal (Aruba) rsssf:aruba91:98 obs='data incerta (a página: 19/11?)'
+  DATA 1999 - -> 1999-06-15 [vazia->tem] Independiente Caravel x Racing Club Aruba rsssf:aruba99:28 obs='data incerta (a página: 15/06?)'
+  obs 1999  Estrella (Aruba) x Riverplate (Aruba) rsssf:aruba99:55: '' -> 'data provável 18/08/1999 (a página põe "?"; sem data: o Estrella teria 2 jogos no dia)'
+  DATA 1999 - -> 1999-08-18 [vazia->tem] Racing Club Aruba x Deportivo Nacional (Aruba) rsssf:aruba99:56 obs='data incerta (a página: 18/08?)'
+  obs 1999  Racing Club Aruba x Riverplate (Aruba) rsssf:aruba99:58: '' -> 'data provável 18/08/1999 (a página põe "?"; sem data: o Riverplate teria 2 jogos no dia)'
+  obs 1999  Deportivo Nacional (Aruba) x Estrella (Aruba) rsssf:aruba99:59: '' -> 'data provável 18/08/1999 (a página põe "?"; sem data: o Estrella teria 2 jogos no dia)'
+  obs 1999  Riverplate (Aruba) x Deportivo Nacional (Aruba) rsssf:aruba99:62: '' -> 'data provável 18/09/1999 (a página põe "?"; sem data: o Riverplate teria 2 jogos no dia)'
+  obs 1999  Estrella (Aruba) x Racing Club Aruba rsssf:aruba99:63: 'vitória do Estrella (Aruba) sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Estrella (Aruba) sem placar conhecido (a página diz só quem venceu); data provável 18/09/1999 (a página põe "?"; sem data: o Estrella teria 2 jogos n'
+  obs 1999  Riverplate (Aruba) x Estrella (Aruba) rsssf:aruba99:65: '' -> 'data provável 18/09/1999 (a página põe "?"; sem data: o Riverplate teria 2 jogos no dia)'
+  obs 1999  Deportivo Nacional (Aruba) x Racing Club Aruba rsssf:aruba99:66: 'vitória do Racing Club Aruba sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Racing Club Aruba sem placar conhecido (a página diz só quem venceu); data provável 18/09/1999 (a página põe "?"; sem data: o Nacional teria 2 jogos '
+  obs 1999  Riverplate (Aruba) x Racing Club Aruba rsssf:aruba99:69: '' -> 'data provável 18/09/1999 (a página põe "?"; sem data: o Riverplate teria 2 jogos no dia)'
+  DATA 2002 - -> 2002-08-18 [vazia->tem] Dakota x Estrella (Aruba) rsssf:aruba02:75 obs='data incerta (a página: 18/08?)'
+  DATA 2002 - -> 2002-08-25 [vazia->tem] Britannia x Racing Club Aruba rsssf:aruba02:79 obs='data incerta (a página: 25/08?)'
+  DATA 2002 - -> 2002-10-18 [vazia->tem] Estrella (Aruba) x Racing Club Aruba rsssf:aruba02:91 obs='data incerta (a página: 18/10?)'
+  DATA 2002 - -> 2002-10-22 [vazia->tem] Racing Club Aruba x Independiente Caravel rsssf:aruba02:131 obs='data incerta (a página: 22/10?)'
+  DATA 2002 - -> 2002-10-29 [vazia->tem] Racing Club Aruba x Dakota rsssf:aruba02:144 obs='data incerta (a página: 29/10?)'
+  DATA 2002 - -> 2002-11-21 [vazia->tem] Deportivo Nacional (Aruba) x Independiente Caravel rsssf:aruba02:170 obs='1-0?; data incerta (a página: 21/11?)'
+  DATA 2006/07 - -> 2007-04-27 [vazia->tem] Estrella (Aruba) x Independiente Caravel rsssf:aruba07:203 obs='data incerta (a página: 27/04?)'
+  ed 1933/34: jogos 23->23, gols 61->61, datas vazias 2->0
+  ed 1990: jogos 21->21, gols 63->63, datas vazias 14->11
+  ed 1991: jogos 32->32, gols 112->112, datas vazias 4->2
+  ed 1999: jogos 28->28, gols 97->97, datas vazias 25->23
+  ed 2002: jogos 45->45, gols 157->157, datas vazias 11->5
+  ed 2006/07: jogos 105->105, gols 419->419, datas vazias 1->0
+==============================================================================================================
+atg-1
+  POSIÇÃO VAZIA 1983/84 Empire jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; rebaixado: lista de campeões da RSSSF (antigchamp, [*5]: "they were first relegated in 1984 but im'
+  sem-posição 1983/84 Empire pos  (máx. com posição 1) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1994/95 Tryum jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; rebaixado: antig95 ("Tryum FC were relegated in spite of winning their first three matches")'
+  sem-posição 1994/95 Tryum pos  (máx. com posição 1) situação rebaixado -> OK
+  obs 1999/00 1999-10-17 Lion Hill Spliff x Old Road rsssf:antig00:115: 'vitória do Old Road sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Old Road sem placar conhecido (a página diz só quem venceu, com a nota "[?]")'
+  obs 1999/00  Aston Villa (Antígua) x Lion Hill Spliff rsssf:antig00:124: 'vitória do Lion Hill Spliff sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Lion Hill Spliff sem placar conhecido (a página diz só quem venceu, com a nota "[?]")'
+  obs 2000/01  English Harbour x Empire rsssf:antig01:97: 'vitória do Empire sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Empire sem placar conhecido (a página diz só quem venceu, com a nota "[inferred]")'
+  obs 2000/01  English Harbour x Lion Hill Spliff rsssf:antig01:168: 'vitória do English Harbour sem placar conhecido (a página diz só quem venceu); data entre 16/12/2000 e 18/12/2000 (a pág' -> 'vitória do English Harbour sem placar conhecido (a página diz só quem venceu, com a nota "[inferred]"); data entre 16/12/2000 e 18/12/2000 (a página dá só o int'
+  obs 2000/01 2001-01-07 Bullets x Lion Hill Spliff rsssf:antig01:194: 'vitória do Bullets sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Bullets sem placar conhecido (a página diz só quem venceu, com a nota "[inferred]")'
+  obs 2000/01  Empire x Parham FC rsssf:antig01:203: 'vitória do Empire sem placar conhecido (a página diz só quem venceu); data entre 12/01/2001 e 15/01/2001 (a página dá só' -> 'vitória do Empire sem placar conhecido (a página diz só quem venceu, com a nota "[inferred]"); data entre 12/01/2001 e 15/01/2001 (a página dá só o intervalo)'
+  DATA 2001/02 - -> 2001-10-20 [vazia->tem] English Harbour x Bullets rsssf:antig02:64 obs='data incerta (a página: 20/10?)'
+  obs 2001/02  Bassa x Empire rsssf:antig02:132: 'vitória do Empire sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Empire sem placar conhecido (a página diz só quem venceu, com a nota "[inferred]")'
+  obs 2001/02  Bullets x Parham FC rsssf:antig02:193: 'vitória do Parham FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Parham FC sem placar conhecido (a página diz só quem venceu, com a nota "[inferred]")'
+  obs 2002/03  Liberta Black Hawks x English Harbour rsssf:antig03:145: 'vitória do English Harbour sem placar conhecido (a página diz só quem venceu); data entre 14/12/2002 e 15/12/2002 (a pág' -> 'vitória do English Harbour sem placar conhecido (a página diz só quem venceu, com a nota "[inferred]"); data entre 14/12/2002 e 15/12/2002 (a página dá só o int'
+  DATA 2002/03 - -> 2003-01-17 [vazia->tem] Parham FC x Freemansville rsssf:antig03:190 obs='inferred; data incerta (a página: 17/01?)'
+  DATA 2002/03 - -> 2003-02-03 [vazia->tem] Aston Villa (Antígua) x Parham FC rsssf:antig03:216 obs='data incerta (a página: 03/02?)'
+  obs 2003/04 2004-01-07 Police (Antígua) x Bassa rsssf:antig04:156: 'vitória do Bassa sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Bassa sem placar conhecido (a página diz só quem venceu, com a nota "[Police scored 1 goal but lost]")'
+  obs 2005/06 2005-11-19 Aston Villa (Antígua) x Empire rsssf:antig06:193: 'vitória do Aston Villa (Antígua) sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Aston Villa (Antígua) sem placar conhecido (a página diz só quem venceu, com a nota "[by 2 goals]")'
+  obs 2005/06 2005-11-20 Hoppers x Wadadli rsssf:antig06:197: 'vitória do Hoppers sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Hoppers sem placar conhecido (a página diz só quem venceu, com a nota "[by 2 goals]")'
+  obs 2005/06  Empire x Wadadli rsssf:antig06:246: 'vitória do Empire sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Empire sem placar conhecido (a página diz só quem venceu, com a nota "[by 2 goals]")'
+  obs 2005/06 2005-12-30 West Ham (Antígua) x Old Road rsssf:antig06:272: 'vitória do Old Road sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Old Road sem placar conhecido (a página diz só quem venceu, com a nota "[by 4 goals?]")'
+  DATA 2006/07 - -> 2006-10-14 [vazia->tem] Freemansville x Empire rsssf:antig07:55 obs='data incerta (a página: 14/10?)'
+  ed 2001/02: jogos 91->91, gols 304->304, datas vazias 74->73
+  ed 2002/03: jogos 90->90, gols 313->313, datas vazias 5->3
+  ed 2006/07: jogos 91->91, gols 234->234, datas vazias 1->0
+==============================================================================================================
+bah-1
+  obs 2009/10 2010-01-03 Lyford Cay FC x Baha Juniors FC rsssf:bahama2010:83: 'vitória do Lyford Cay FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Lyford Cay FC sem placar conhecido (a página diz só quem venceu, com a nota "[5-0 or 6-1]")'
+  obs 2009/10 2010-01-10 Baha Juniors FC x Cavalier FC rsssf:bahama2010:103: 'vitória do Baha Juniors FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Baha Juniors FC sem placar conhecido (a página diz só quem venceu, com a nota "[2-1 or 1-0]")'
+  obs 2009/10 2010-01-13 United FC x Lyford Cay FC rsssf:bahama2010:106: 'vitória do Lyford Cay FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Lyford Cay FC sem placar conhecido (a página diz só quem venceu, com a nota "[2-4 or 1-3]")'
+  obs 2009/10 2010-01-27 Sharks FC x Baha Juniors FC rsssf:bahama2010:134: 'vitória do Sharks FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Sharks FC sem placar conhecido (a página diz só quem venceu, com a nota "[1-0, 2-0, 3-0 or 4-0]")'
+  obs 2009/10 2010-02-03 Baha Juniors FC x Dynamos FC rsssf:bahama2010:137: 'vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu, com a nota "[0-6, 0-5, 0-4 or 0-3]")'
+  obs 2009/10 2010-02-14 FC Nassau x Baha Juniors FC rsssf:bahama2010:142: 'vitória do FC Nassau sem placar conhecido (a página diz só quem venceu)' -> 'vitória do FC Nassau sem placar conhecido (a página diz só quem venceu, com a nota "[5-0, 4-0, 3-0 or 2-0]")'
+  obs 2009/10 2010-02-14 Sharks FC x Bears FC rsssf:bahama2010:143: 'vitória do Bears FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Bears FC sem placar conhecido (a página diz só quem venceu, com a nota "[3-12, 2-12, 1-12 or 0-12]")'
+  obs 2009/10 2010-02-28 Bears FC x FC Nassau rsssf:bahama2010:154: 'vitória do Bears FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Bears FC sem placar conhecido (a página diz só quem venceu, com a nota "[8-0, 8-1, 8-2 or 8-3]")'
+  obs 2009/10 2010-03-14 Dynamos FC x Bears FC rsssf:bahama2010:159: 'vitória do Bears FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Bears FC sem placar conhecido (a página diz só quem venceu, com a nota "[0-5, 1-5, 2-5 or 3-5]")'
+  DATA 2013/14 - -> 2014-05-04 [vazia->tem] University of the Bahamas FC x Dynamos FC rsssf:bahama2014:230 obs='data incerta (a página: 04/05?)'
+  DATA 2013/14 - -> 2014-05-04 [vazia->tem] United FC x Bears FC rsssf:bahama2014:231 obs='data incerta (a página: 04/05?)'
+  obs 2016/17 2017-01-08 Breezes Eagles x Bears FC rsssf:bahama2017:68: 'vitória do Bears FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Bears FC sem placar conhecido (a página diz só quem venceu, com a nota "[1-2 or 1-3]")'
+  obs 2016/17 2017-01-08 United FC x Dynamos FC rsssf:bahama2017:69: 'vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu, com a nota "[1-3 or 1-4]")'
+  obs 2016/17 2017-02-05 Western Warriors SC x Bears FC rsssf:bahama2017:159: 'vitória do Western Warriors SC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Western Warriors SC sem placar conhecido (a página diz só quem venceu, com a nota "[by 1 goal]")'
+  obs 2016/17  United FC x Lyford Cay FC rsssf:bahama2017:162: 'vitória do United FC sem placar conhecido (a página diz só quem venceu); jogado até 09/02/2017 (a página: "[until Feb 9]' -> 'vitória do United FC sem placar conhecido (a página diz só quem venceu, com a nota "[by 1 goal]"); jogado até 09/02/2017 (a página: "[until Feb 9]")'
+  obs 2016/17  Dynamos FC x Lyford Cay FC rsssf:bahama2017:163: 'vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu); jogado até 09/02/2017 (a página: "[until Feb 9' -> 'vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu, com a nota "[by 4 goals]"); jogado até 09/02/2017 (a página: "[until Feb 9]")'
+  ed 2013/14: jogos 96->96, gols 454->454, datas vazias 2->0
+==============================================================================================================
+ber-1
+  POSIÇÃO VAZIA 1997/98 Devonshire Colts jogos='' situação= fonte='RSSSF (jogos da página)' obs='posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)'
+  POSIÇÃO VAZIA 1997/98 Devonshire Cougars jogos='' situação= fonte='RSSSF (jogos da página)' obs='posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)'
+  POSIÇÃO VAZIA 1997/98 North Village Community Club jogos='' situação= fonte='RSSSF (jogos da página)' obs='posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)'
+  POSIÇÃO VAZIA 1997/98 Somerset Trojans jogos='' situação= fonte='RSSSF (jogos da página)' obs='posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)'
+  POSIÇÃO VAZIA 1997/98 Southampton Rangers jogos='' situação= fonte='RSSSF (jogos da página)' obs='posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)'
+  POSIÇÃO VAZIA 1997/98 Hotels International jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1997/98 PHC Zebras jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1997/98 Devonshire Colts pos  (máx. com posição 3) situação  -> OK
+  sem-posição 1997/98 Devonshire Cougars pos  (máx. com posição 3) situação  -> OK
+  sem-posição 1997/98 North Village Community Club pos  (máx. com posição 3) situação  -> OK
+  sem-posição 1997/98 Somerset Trojans pos  (máx. com posição 3) situação  -> OK
+  sem-posição 1997/98 Southampton Rangers pos  (máx. com posição 3) situação  -> OK
+  sem-posição 1997/98 Hotels International pos  (máx. com posição 3) situação rebaixado -> OK
+  sem-posição 1997/98 PHC Zebras pos  (máx. com posição 3) situação rebaixado -> OK
+  DATA 1963/64 - -> 1963-11-19 [vazia->tem] Young Men's Social Club x Dock Hill Rangers rsssf:berm64:45 obs='data incerta (a página: 19/11?)'
+  DATA 1963/64 - -> 1963-11-19 [vazia->tem] PHC Zebras x Southampton Rangers rsssf:berm64:46 obs='data incerta (a página: 19/11?)'
+  DATA 1963/64 - -> 1963-11-19 [vazia->tem] Wolves SC x National SC rsssf:berm64:47 obs='data incerta (a página: 19/11?)'
+  DATA 1963/64 - -> 1963-11-19 [vazia->tem] Somerset Trojans x Casuals SC rsssf:berm64:48 obs='data incerta (a página: 19/11?)'
+  DATA 1963/64 - -> 1963-11-19 [vazia->tem] Police RC x Wellington Rovers rsssf:berm64:49 obs='data incerta (a página: 19/11?)'
+  DATA 1963/64 - -> 1963-11-19 [vazia->tem] BAA x Pembroke Juniors rsssf:berm64:50 obs='data incerta (a página: 19/11?)'
+  DATA 1972/73 - -> 1972-10-08 [vazia->tem] Warwick x Devonshire Cougars rsssf:berm73:17 obs='data incerta (a página: 08/10?)'
+  DATA 1972/73 - -> 1972-10-08 [vazia->tem] PHC Zebras x Hotels International rsssf:berm73:18 obs='data incerta (a página: 08/10?)'
+  DATA 1972/73 - -> 1972-10-08 [vazia->tem] Young Men's Social Club x Somerset Trojans rsssf:berm73:19 obs='data incerta (a página: 08/10?)'
+  DATA 2001/02 - -> 2001-11-04 [vazia->tem] PHC Zebras x North Village Community Club rsssf:berm02:59 obs='vitória do PHC Zebras sem placar conhecido (a página diz só quem venceu); data incerta (a página: 04/11?)'
+  DATA 2001/02 - -> 2001-11-04 [vazia->tem] Devonshire Colts x Wolves SC rsssf:berm02:60 obs='data incerta (a página: 04/11?)'
+  DATA 2001/02 - -> 2001-11-04 [vazia->tem] St. George's Colts x Dandy Town Hornets rsssf:berm02:61 obs='vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu); data incerta (a página: 04/11?)'
+  obs 2001/02 2001-12-09 North Village Community Club x Dandy Town Hornets rsssf:berm02:77: 'vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu, com a nota "[inferred]")'
+  obs 2001/02 2001-12-09 St. George's Colts x Somerset Trojans rsssf:berm02:79: 'vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu, com a nota "[by 2 goals]")'
+  obs 2001/02 2002-01-06 Devonshire Cougars x North Village Community Club rsssf:berm02:85: 'vitória do North Village Community Club sem placar conhecido (a página diz só quem venceu)' -> 'vitória do North Village Community Club sem placar conhecido (a página diz só quem venceu, com a nota "[inferred, reported 4-1?]")'
+  DATA 2004/05 - -> 2004-12-09 [vazia->tem] Somerset Trojans x Devonshire Cougars rsssf:berm05:83 obs='5-1?; data incerta (a página: 09/12?)'
+  ed 1963/64: jogos 16->16, gols 64->64, datas vazias 6->0
+  ed 1972/73: jogos 3->3, gols 13->13, datas vazias 3->0
+  ed 2001/02: jogos 56->56, gols 145->145, datas vazias 26->23
+  ed 2004/05: jogos 56->56, gols 198->198, datas vazias 1->0
+==============================================================================================================
+blz-1
+  jogo 1998/99  Juventus (Belize) x Acros rsssf:belize99:179: resultado_especial: 'wo' -> 'vit_m'; obs: 'W.O.: vitória do Juventus (Belize) (a tabela conta a vitória sem gols); bt (4-1?)' -> 'vitória do Juventus (Belize) sem placar conhecido (a página diz só quem venceu, com a nota "(4-1?)")'
+  jogo 1998/99  Kulture Yabra x San Pedro Dolphins rsssf:belize99:180: resultado_especial: 'wo' -> 'vit_v'; obs: 'W.O.: vitória do San Pedro Dolphins (a tabela conta a vitória sem gols); lt (0-4?)' -> 'vitória do San Pedro Dolphins sem placar conhecido (a página diz só quem venceu, com a nota "(0-4?)")'
+  jogo 1998/99  Verdes FC x Sagitún rsssf:belize99:182: resultado_especial: 'wo' -> 'vit_v'; obs: 'W.O.: vitória do Sagitún (a tabela conta a vitória sem gols); lt (1-4?)' -> 'vitória do Sagitún sem placar conhecido (a página diz só quem venceu, com a nota "(1-4?)")'
+  DATA 2000/01 - -> 2001-02-18 [vazia->tem] Acros x Griga United rsssf:belize01:148 obs='data incerta (a página: 18/02?)'
+  DATA 2000/01 - -> 2001-02-18 [vazia->tem] Verdes FC x Metro Stars rsssf:belize01:149 obs='data incerta (a página: 18/02?)'
+  DATA 2000/01 - -> 2001-02-18 [vazia->tem] Lazio (Belize) x San Pedro Dolphins rsssf:belize01:150 obs='data incerta (a página: 18/02?)'
+  DATA 2000/01 - -> 2001-02-18 [vazia->tem] San Pedro Sea Hawks x Sagitún rsssf:belize01:151 obs='data incerta (a página: 18/02?)'
+  DATA 2000/01 - -> 2001-02-18 [vazia->tem] Belmopan Bandits x Juventud Benqueña rsssf:belize01:152 obs='data incerta (a página: 18/02?)'
+  DATA 2000/01 - -> 2001-02-18 [vazia->tem] Kulture Yabra x Juventus (Belize) rsssf:belize01:153 obs='data incerta (a página: 18/02?)'
+  DATA 2000/01 - -> 2001-03-04 [vazia->tem] Verdes FC x Lazio (Belize) rsssf:belize01:164 obs='data incerta (a página: 04/03?)'
+  DATA 2000/01 - -> 2001-03-04 [vazia->tem] Belmopan Bandits x Metro Stars rsssf:belize01:165 obs='data incerta (a página: 04/03?)'
+  DATA 2000/01 - -> 2001-03-04 [vazia->tem] Kulture Yabra x Griga United rsssf:belize01:166 obs='data incerta (a página: 04/03?)'
+  DATA 2000/01 - -> 2001-03-04 [vazia->tem] Juventus (Belize) x Sagitún rsssf:belize01:167 obs='data incerta (a página: 04/03?)'
+  DATA 2000/01 - -> 2001-03-04 [vazia->tem] Acros x San Pedro Dolphins rsssf:belize01:168 obs='data incerta (a página: 04/03?)'
+  DATA 2000/01 - -> 2001-03-04 [vazia->tem] San Pedro Sea Hawks x Juventud Benqueña rsssf:belize01:169 obs='data incerta (a página: 04/03?)'
+  DATA 2000/01 - -> 2001-03-10 [vazia->tem] Sagitún x Verdes FC rsssf:belize01:172 obs='data incerta (a página: 10/03?)'
+  DATA 2000/01 - -> 2001-03-10 [vazia->tem] Juventud Benqueña x Kulture Yabra rsssf:belize01:173 obs='data incerta (a página: 10/03?)'
+  DATA 2000/01 - -> 2001-03-10 [vazia->tem] Lazio (Belize) x Belmopan Bandits rsssf:belize01:174 obs='data incerta (a página: 10/03?)'
+  DATA 2000/01 - -> 2001-03-10 [vazia->tem] Griga United x Juventus (Belize) rsssf:belize01:175 obs='data incerta (a página: 10/03?)'
+  DATA 2000/01 - -> 2001-03-10 [vazia->tem] San Pedro Sea Hawks x San Pedro Dolphins rsssf:belize01:176 obs='data incerta (a página: 10/03?)'
+  DATA 2000/01 - -> 2001-03-10 [vazia->tem] Metro Stars x Acros rsssf:belize01:177 obs='data incerta (a página: 10/03?)'
+  DATA 2000/01 - -> 2001-06-10 [vazia->tem] Metro Stars x Kulture Yabra rsssf:belize01:291 obs='asdet, 1-0 pen; data incerta (a página: 10/06?)'
+  DATA 2000/01 - -> 2001-06-10 [vazia->tem] Juventus (Belize) x Belmopan Bandits rsssf:belize01:292 obs='data incerta (a página: 10/06?)'
+  DATA 2000/01 - -> 2001-06-10 [vazia->tem] Verdes FC x Sagitún rsssf:belize01:293 obs='data incerta (a página: 10/06?)'
+  VIT 1998/99  Juventus (Belize) x Acros wo->vit_m placar=''-'' obs='vitória do Juventus (Belize) sem placar conhecido (a página diz só quem venceu, com a nota "(4-1?)")' VER
+  VIT 1998/99  Kulture Yabra x San Pedro Dolphins wo->vit_v placar=''-'' obs='vitória do San Pedro Dolphins sem placar conhecido (a página diz só quem venceu, com a nota "(0-4?)")' VER
+  VIT 1998/99  Verdes FC x Sagitún wo->vit_v placar=''-'' obs='vitória do Sagitún sem placar conhecido (a página diz só quem venceu, com a nota "(1-4?)")' VER
+  ed 2000/01: jogos 164->164, gols 487->487, datas vazias 105->84
+==============================================================================================================
+bon-1
+  POSIÇÃO VAZIA 1967/68 Flamingo (Bonaire) jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1967/68 Uruguay (Bonaire) jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1967/68 Vespo jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1967/68 Flamingo (Bonaire) pos  (máx. com posição 4) situação rebaixado -> OK
+  sem-posição 1967/68 Uruguay (Bonaire) pos  (máx. com posição 4) situação rebaixado -> OK
+  sem-posição 1967/68 Vespo pos  (máx. com posição 4) situação rebaixado -> OK
+  DATA 1968/69 - -> 1969-02-02 [vazia->tem] Estrellas x S.U.N.T. rsssf:aruba68:382 obs='data incerta (a página: 02/02?)'
+  DATA 1968/69 - -> 1969-04-06 [vazia->tem] Vitesse (Bonaire) x S.U.N.T. rsssf:aruba68:394 obs='data incerta (a página: 06/04?)'
+  DATA 1968/69 - -> 1969-04-27 [vazia->tem] Estrellas x Vitesse (Bonaire) rsssf:aruba68:400 obs='data incerta (a página: 27/04?)'
+  DATA 1977 - -> 1977-11-20 [vazia->tem] Real Rincon x Juventus (Bonaire) rsssf:nedant77:324 obs='empate sem placar conhecido (a página diz só drw); data incerta (a página: 20/11?)'
+  DATA 2003/04 - -> 2003-12-21 [vazia->tem] Vespo x Estrellas rsssf:nedant04:413 obs='data incerta (a página: 21/12?)'
+  DATA 2004/05 - -> 2005-04-04 [vazia->tem] Uruguay (Bonaire) x Atlétiko Tera Corá rsssf:nedant05:441 obs='data incerta (a página: 04/04?)'
+  DATA 2004/05 - -> 2005-06-08 [vazia->tem] Juventus (Bonaire) x Uruguay (Bonaire) rsssf:nedant05:465 obs='data incerta (a página: 08/06?)'
+  DATA 2007/08 - -> 2008-06-13 [vazia->tem] Atlétiko Flamingo x Juventus (Bonaire) rsssf:nedant08:687 obs='data incerta (a página: 13/06?)'
+  ed 1968/69: jogos 19->19, gols 60->60, datas vazias 5->2
+  ed 1977: jogos 11->11, gols 29->29, datas vazias 4->3
+  ed 2003/04: jogos 55->55, gols 181->181, datas vazias 1->0
+  ed 2004/05: jogos 19->19, gols 37->37, datas vazias 11->9
+  ed 2007/08: jogos 79->79, gols 258->258, datas vazias 12->11
+==============================================================================================================
+brb-1
+  DATA 1999 - -> 1999-03-14 [vazia->tem] Pinelands x Youth Milan rsssf:barb99:31 obs='vitória do Pinelands sem placar conhecido (a página diz só quem venceu); data incerta (a página: 14/03?)'
+  DATA 1999 - -> 1999-03-21 [vazia->tem] Notre Dame SC x Benfica (Barbados) rsssf:barb99:33 obs='data incerta (a página: 21/03?)'
+  DATA 1999 - -> 1999-03-21 [vazia->tem] Pinelands x Brittons Hill rsssf:barb99:34 obs='4-2 pen; data incerta (a página: 21/03?)'
+  DATA 1999 - -> 1999-04-18 [vazia->tem] Notre Dame SC x Empire (Barbados) rsssf:barb99:37 obs='data incerta (a página: 18/04?)'
+  DATA 1999 - -> 1999-04-18 [vazia->tem] Brittons Hill x Paradise (Barbados) rsssf:barb99:38 obs="empate sem placar conhecido (a página diz só drw); Britton's Hill on pen 5-4 /bt; data incerta (a página: 18/04?)"
+  DATA 2000 - -> 2000-01-22 [vazia->tem] Paradise (Barbados) x Youth Milan rsssf:barb00:32 obs='5-4 on pen; data incerta (a página: 22/01?)'
+  DATA 2000 - -> 2000-01-22 [vazia->tem] Notre Dame SC x Pinelands rsssf:barb00:33 obs='data incerta (a página: 22/01?)'
+  DATA 2000 - -> 2000-01-22 [vazia->tem] Pride of Gall Hill x Brittons Hill rsssf:barb00:34 obs='data incerta (a página: 22/01?)'
+  DATA 2000 - -> 2000-01-22 [vazia->tem] Spooners Hill x Benfica (Barbados) rsssf:barb00:35 obs='data incerta (a página: 22/01?)'
+  obs 2003  Barbados Defence Force x Ellerton rsssf:barb03:68: 'data provável 09/02/2003 (a página põe "?")' -> 'data provável 09/02/2003 (a página põe "?"; sem data: o Ellerton teria 2 jogos no dia)'
+  DATA 2004 - -> 2004-05-14 [vazia->tem] Notre Dame SC x Youth Milan rsssf:barb04:128 obs='data incerta (a página: 14/05?)'
+  DATA 2004 - -> 2004-05-14 [vazia->tem] Haynesville United x Pride of Gall Hill rsssf:barb04:129 obs='data incerta (a página: 14/05?)'
+  ed 1999: jogos 18->18, gols 54->54, datas vazias 5->0
+  ed 2000: jogos 43->43, gols 71->71, datas vazias 32->28
+  ed 2004: jogos 82->82, gols 262->262, datas vazias 12->10
+==============================================================================================================
+can-1
+==============================================================================================================
+cay-1
+  DATA 1971/72 - -> 1972-03-01 [vazia->tem] The Cosmos x Scotia rsssf:cayman72:187 obs='data incerta (a página: 01/03?)'
+  DATA 1971/72 - -> 1972-04-08 [vazia->tem] The Cosmos x Police (Ilhas Cayman) rsssf:cayman72:237 obs='data incerta (a página: 08/04?)'
+  DATA 1971/72 - -> 1972-04-08 [vazia->tem] Saprissa (Ilhas Cayman) x Scotia rsssf:cayman72:238 obs='data incerta (a página: 08/04?)'
+  DATA 1971/72 - -> 1972-04-09 [vazia->tem] West Bay Lions x Hadsphaltic Eagles rsssf:cayman72:240 obs='data incerta (a página: 09/04?)'
+  DATA 1971/72 - -> 1972-04-09 [vazia->tem] The Aliens x By-Rite Stars rsssf:cayman72:241 obs='data incerta (a página: 09/04?)'
+  DATA 1973/74 - -> 1973-09-05 [vazia->tem] Juventus (Ilhas Cayman) x Saprissa (Ilhas Cayman) rsssf:cayman74:42 obs="replay or remaining 10'; data incerta (a página: 05/09?); jogo repetido (o primeiro foi suspenso)"
+  DATA 1973/74 - -> 1973-12-02 [vazia->tem] By-Rite Stars B x Scotia rsssf:cayman74:80 obs='data incerta (a página: 02/12?)'
+  DATA 1974/75 - -> 1974-09-21 [vazia->tem] Saprissa (Ilhas Cayman) x By-Rite Stars rsssf:cayman75:18 obs='data incerta (a página: 21/09?)'
+  DATA 1974/75 - -> 1974-09-21 [vazia->tem] McAlpine x Barclays (Ilhas Cayman) rsssf:cayman75:19 obs='data incerta (a página: 21/09?)'
+  DATA 1974/75 - -> 1974-09-21 [vazia->tem] Celtic (Ilhas Cayman) x Police (Ilhas Cayman) rsssf:cayman75:20 obs='data incerta (a página: 21/09?)'
+  DATA 1974/75 - -> 1974-09-21 [vazia->tem] West Bay Lions x Juventus (Ilhas Cayman) rsssf:cayman75:21 obs='Juventus retired; data incerta (a página: 21/09?)'
+  DATA 1974/75 - -> 1974-10-05 [vazia->tem] Saprissa (Ilhas Cayman) x Barclays (Ilhas Cayman) rsssf:cayman75:29 obs='data incerta (a página: 05/10?)'
+  DATA 1974/75 - -> 1974-10-05 [vazia->tem] McAlpine x West Bay Lions rsssf:cayman75:30 obs='data incerta (a página: 05/10?)'
+  DATA 1974/75 - -> 1974-10-05 [vazia->tem] Police (Ilhas Cayman) x Ajax (Ilhas Cayman) rsssf:cayman75:31 obs='vitória do Police (Ilhas Cayman) sem placar conhecido (a página diz só quem venceu); data incerta (a página: 05/10?)'
+  DATA 1974/75 - -> 1974-10-05 [vazia->tem] Celtic (Ilhas Cayman) x By-Rite Stars rsssf:cayman75:32 obs='data incerta (a página: 05/10?)'
+  DATA 1974/75 - -> 1974-10-12 [vazia->tem] By-Rite Stars x Police (Ilhas Cayman) rsssf:cayman75:35 obs='data incerta (a página: 12/10?)'
+  DATA 1974/75 - -> 1974-10-12 [vazia->tem] McAlpine x Ajax (Ilhas Cayman) rsssf:cayman75:36 obs='data incerta (a página: 12/10?)'
+  DATA 1974/75 - -> 1974-10-12 [vazia->tem] Saprissa (Ilhas Cayman) x West Bay Lions rsssf:cayman75:37 obs='data incerta (a página: 12/10?)'
+  DATA 1974/75 - -> 1974-10-12 [vazia->tem] Barclays (Ilhas Cayman) x Celtic (Ilhas Cayman) rsssf:cayman75:38 obs='data incerta (a página: 12/10?)'
+  DATA 1976/77 - -> 1977-02-20 [vazia->tem] Innkeepers x Cayman National Bank rsssf:cayman77:106 obs='data incerta (a página: 20/02?)'
+  DATA 1976/77 - -> 1977-02-20 [vazia->tem] West Bay Lions x Saprissa (Ilhas Cayman) rsssf:cayman77:107 obs='data incerta (a página: 20/02?)'
+  DATA 1976/77 - -> 1977-02-20 [vazia->tem] West Indian FC x MOM Rangers rsssf:cayman77:109 obs='data incerta (a página: 20/02?)'
+  DATA 1977/78 - -> 1978-05-07 [vazia->tem] West Bay Lions x Woods United rsssf:cayman78:178 obs='data incerta (a página: 07/05?)'
+  DATA 1977/78 - -> 1978-05-07 [vazia->tem] Cayman National Bank x Pearls rsssf:cayman78:179 obs='data incerta (a página: 07/05?)'
+  DATA 1977/78 - -> 1978-05-07 [vazia->tem] NETFA x Innkeepers rsssf:cayman78:180 obs='data incerta (a página: 07/05?)'
+  DATA 1977/78 - -> 1978-05-07 [vazia->tem] C.I. High School x East End United rsssf:cayman78:181 obs='data incerta (a página: 07/05?)'
+  DATA 1981/82 - -> 1981-11-28 [vazia->tem] Cayman National Bank x Celtic (Ilhas Cayman) rsssf:cayman82:74 obs='data incerta (a página: 28/11?)'
+  DATA 1983/84 - -> 1984-05-11 [vazia->tem] Cayman National Bank x C.I. High School rsssf:cayman84:91 obs='data incerta (a página: 11/05?)'
+  DATA 1983/84 - -> 1984-05-11 [vazia->tem] Celtic (Ilhas Cayman) x Sunset FC rsssf:cayman84:92 obs='data incerta (a página: 11/05?)'
+  DATA 1983/84 - -> 1984-05-11 [vazia->tem] Strikers FC (Ilhas Cayman) x Scholars International rsssf:cayman84:93 obs='data incerta (a página: 11/05?)'
+  DATA 1985/86 - -> 1986-01-01 [vazia->tem] Sunset FC x Cayman National Bank rsssf:cayman86:70 obs='data incerta (a página: 01/01?)'
+  DATA 1985/86 - -> 1986-01-18 [vazia->tem] East End United x Cayprod rsssf:cayman86:99 obs='data incerta (a página: 18/01?)'
+  DATA 1985/86 - -> 1986-01-31 [vazia->tem] Nissan United x Cayprod rsssf:cayman86:111 obs='data incerta (a página: 31/01?)'
+  DATA 1985/86 - -> 1986-01-31 [vazia->tem] Scholars International x East End United rsssf:cayman86:112 obs='abandonado ou suspenso; não vale na tabela; abandoned due to light failure; data incerta (a página: 31/01?)'
+  DATA 1985/86 - -> 1986-02-02 [vazia->tem] Strikers FC (Ilhas Cayman) x Traffic United rsssf:cayman86:115 obs='data incerta (a página: 02/02?)'
+  DATA 1991/92 - -> 1992-01-06 [vazia->tem] Strikers FC (Ilhas Cayman) x Nissan United rsssf:cayman92:62 obs='data incerta (a página: 06/01?)'
+  DATA 1991/92 - -> 1992-01-06 [vazia->tem] Scholars International x Cayman National Bank rsssf:cayman92:63 obs='data incerta (a página: 06/01?)'
+  DATA 1991/92 - -> 1992-01-06 [vazia->tem] Boca Juniors (Ilhas Cayman) x East End United rsssf:cayman92:64 obs='data incerta (a página: 06/01?)'
+  DATA 1991/92 - -> 1992-01-06 [vazia->tem] Hurlstone FC x Yobbo Rangers rsssf:cayman92:65 obs='data incerta (a página: 06/01?)'
+  DATA 1991/92 - -> 1992-02-02 [vazia->tem] Boca Juniors (Ilhas Cayman) x Cayman National Bank rsssf:cayman92:101 obs='data incerta (a página: 02/02?)'
+  DATA 1991/92 - -> 1992-02-02 [vazia->tem] Hurlstone FC x Nissan United rsssf:cayman92:102 obs='data incerta (a página: 02/02?)'
+  DATA 1991/92 - -> 1992-02-02 [vazia->tem] East End United x Scholars International rsssf:cayman92:103 obs='data incerta (a página: 02/02?)'
+  DATA 1991/92 - -> 1992-02-02 [vazia->tem] Strikers FC (Ilhas Cayman) x Yobbo Rangers rsssf:cayman92:104 obs='data incerta (a página: 02/02?)'
+  DATA 1995/96 - -> 1995-09-25 [vazia->tem] Cayman National Bank x Strikers FC (Ilhas Cayman) rsssf:cayman96:31 obs='data incerta (a página: 25/09?)'
+  DATA 1995/96 - -> 1995-09-25 [vazia->tem] Sunset FC x Police (Ilhas Cayman) rsssf:cayman96:32 obs='data incerta (a página: 25/09?)'
+  DATA 1995/96 - -> 1995-10-30 [vazia->tem] West Bay United x Cayman National Bank rsssf:cayman96:47 obs='data incerta (a página: 30/10?)'
+  DATA 1995/96 - -> 1995-11-30 [vazia->tem] Strikers FC (Ilhas Cayman) x FC International rsssf:cayman96:77 obs='data incerta (a página: 30/11?)'
+  DATA 1996/97 - -> 1997-01-31 [vazia->tem] Scholars International x East End United rsssf:cayman97:148 obs='data incerta (a página: 31/01?)'
+  DATA 1997/98 - -> 1997-09-24 [vazia->tem] Bodden Town FC x FC International rsssf:cayman98:35 obs='Bodden on pen; data incerta (a página: 24/09?)'
+  DATA 1997/98 - -> 1997-11-15 [vazia->tem] FC International x Cayman National Bank rsssf:cayman98:78 obs='data incerta (a página: 15/11?)'
+  DATA 1997/98 - -> 1997-11-15 [vazia->tem] George Town SC x East End United rsssf:cayman98:79 obs='data incerta (a página: 15/11?)'
+  DATA 1997/98 - -> 1998-01-04 [vazia->tem] Bodden Town FC x FC International rsssf:cayman98:115 obs='5-4 pen; data incerta (a página: 04/01?)'
+  DATA 1998/99 - -> 1998-10-06 [vazia->tem] Cayman National Bank x Scholars International rsssf:cayman99:44 obs='data incerta (a página: 06/10?)'
+  DATA 1998/99 - -> 1998-10-20 [vazia->tem] Cayman National Bank x Soweto United rsssf:cayman99:62 obs='data incerta (a página: 20/10?)'
+  DATA 1998/99 - -> 1998-12-01 [vazia->tem] FC International x Scholars International rsssf:cayman99:68 obs='empate sem placar conhecido (a página diz só drw); FC International on pen; data incerta (a página: 01/12?)'
+  DATA 1998/99 - -> 1998-12-09 [vazia->tem] Cayman National Bank x Soweto United rsssf:cayman99:123 obs='CNB on pen; data incerta (a página: 09/12?)'
+  DATA 2002/03 - -> 2003-03-30 [vazia->tem] George Town SC x Scholars International rsssf:cayman03:56 obs='data incerta (a página: 30/03?)'
+  DATA 2002/03 - -> 2003-03-30 [vazia->tem] Sunset FC x Western Union FC rsssf:cayman03:57 obs='data incerta (a página: 30/03?)'
+  DATA 2005/06 - -> 2006-01-25 [vazia->tem] Future SC x FC International rsssf:cayman06:47 obs='data incerta (a página: 25/01?)'
+  DATA 2005/06 - -> 2006-03-18 [vazia->tem] Western Union FC x Future SC rsssf:cayman06:104 obs='data incerta (a página: 18/03?)'
+  DATA 2006/07 - -> 2006-11-11 [vazia->tem] North Side SC x Western Union FC rsssf:cayman07:59 obs='jogo anulado (1-1); annulled; data incerta (a página: 11/11?)'
+  DATA 2006/07 - -> 2006-11-11 [vazia->tem] Tigers FC x Scholars International rsssf:cayman07:60 obs='data incerta (a página: 11/11?)'
+  DATA 2006/07 - -> 2006-11-11 [vazia->tem] George Town SC x FC International rsssf:cayman07:61 obs='data incerta (a página: 11/11?)'
+  DATA 2006/07 - -> 2007-04-21 [vazia->tem] Elite SC x Tigers FC rsssf:cayman07:254 obs='data incerta (a página: 21/04?)'
+  DATA 2006/07 - -> 2007-04-24 [vazia->tem] Scholars International x George Town SC rsssf:cayman07:266 obs='data incerta (a página: 24/04?)'
+  DATA 2006/07 - -> 2007-04-24 [vazia->tem] Latinos FC x East End United rsssf:cayman07:267 obs='data incerta (a página: 24/04?)'
+  obs 2007/08 2007-11-04 East End United x Roma United rsssf:cayman08:48: 'vitória do East End United sem placar conhecido (a página diz só quem venceu)' -> 'vitória do East End United sem placar conhecido (a página diz só quem venceu, com a nota "[inferred]")'
+  obs 2007/08 2007-11-25 Scholars International x Tigers FC rsssf:cayman08:97: 'vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Scholars International sem placar conhecido (a página diz só quem venceu, com a nota "[inferred]")'
+  obs 2007/08 2007-11-28 Scholars International x Roma United rsssf:cayman08:102: 'vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Scholars International sem placar conhecido (a página diz só quem venceu, com a nota "[inferred]")'
+  DATA 2007/08 - -> 2008-02-19 [vazia->tem] Tigers FC x George Town SC rsssf:cayman08:198 obs='data incerta (a página: 19/02?)'
+  obs 2007/08 2008-02-20 Bodden Town FC x Latinos FC rsssf:cayman08:218: 'vitória do Latinos FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Latinos FC sem placar conhecido (a página diz só quem venceu, com a nota "[0-4?]")'
+  obs 2007/08 2008-04-02 Scholars International x Bodden Town FC rsssf:cayman08:248: 'vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Scholars International sem placar conhecido (a página diz só quem venceu, com a nota "[9-1?]")'
+  obs 2007/08 2008-04-26 Elite SC x Future SC rsssf:cayman08:320: 'vitória do Future SC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Future SC sem placar conhecido (a página diz só quem venceu, com a nota "[1-2 or 0-2]")'
+  obs 2007/08 2008-04-29 Scholars International x Future SC rsssf:cayman08:327: 'vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Scholars International sem placar conhecido (a página diz só quem venceu, com a nota "[3-0 or 4-0]")'
+  obs 2007/08 2008-04-29 George Town SC x Tigers FC rsssf:cayman08:328: 'vitória do George Town SC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do George Town SC sem placar conhecido (a página diz só quem venceu, com a nota "[by 1 goal]")'
+  obs 2007/08 2008-05-04 East End United x Scholars International rsssf:cayman08:336: 'vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Scholars International sem placar conhecido (a página diz só quem venceu, com a nota "[0-3 or 0-2]")'
+  DATA 2008/09 - -> 2008-11-09 [vazia->tem] Future SC x Tigers FC rsssf:cayman09:53 obs='data incerta (a página: 09/11?)'
+  DATA 2008/09 - -> 2009-04-16 [vazia->tem] Sunset FC x Roma United rsssf:cayman09:226 obs='data incerta (a página: 16/04?)'
+  DATA 2008/09 - -> 2009-04-16 [vazia->tem] Latinos FC x Future SC rsssf:cayman09:227 obs='data incerta (a página: 16/04?)'
+  DATA 2008/09 - -> 2009-04-21 [vazia->tem] Elite SC x Scholars International rsssf:cayman09:229 obs='data incerta (a página: 21/04?)'
+  DATA 2010/11 - -> 2011-03-30 [vazia->tem] Roma United x Bodden Town FC rsssf:cayman2011:142 obs='data incerta (a página: 30/03?)'
+  DATA 2010/11 - -> 2011-04-17 [vazia->tem] Elite SC x Roma United rsssf:cayman2011:156 obs='data incerta (a página: 17/04?)'
+  DATA 2017/18 - -> 2018-02-09 [vazia->tem] Cayman Brac FC x Bodden Town FC rsssf:cayman2018:148 obs='data incerta (a página: 09/02?)'
+  ed 1971/72: jogos 80->80, gols 320->320, datas vazias 31->26
+  ed 1973/74: jogos 90->90, gols 454->454, datas vazias 4->2
+  ed 1974/75: jogos 37->37, gols 163->163, datas vazias 15->3
+  ed 1976/77: jogos 48->48, gols 274->274, datas vazias 16->13
+  ed 1977/78: jogos 54->54, gols 292->292, datas vazias 10->6
+  ed 1981/82: jogos 28->28, gols 105->105, datas vazias 1->0
+  ed 1983/84: jogos 25->25, gols 107->107, datas vazias 9->6
+  ed 1985/86: jogos 71->71, gols 266->266, datas vazias 11->6
+  ed 1991/92: jogos 44->44, gols 134->134, datas vazias 10->2
+  ed 1995/96: jogos 59->59, gols 304->304, datas vazias 12->8
+  ed 1996/97: jogos 40->40, gols 175->175, datas vazias 5->4
+  ed 1997/98: jogos 42->42, gols 170->170, datas vazias 13->9
+  ed 1998/99: jogos 84->84, gols 302->302, datas vazias 21->17
+  ed 2002/03: jogos 14->14, gols 62->62, datas vazias 11->9
+  ed 2005/06: jogos 69->69, gols 240->240, datas vazias 8->6
+  ed 2006/07: jogos 103->103, gols 371->371, datas vazias 29->23
+  ed 2007/08: jogos 106->106, gols 243->243, datas vazias 1->0
+  ed 2008/09: jogos 84->84, gols 276->276, datas vazias 4->0
+  ed 2010/11: jogos 84->84, gols 314->314, datas vazias 2->0
+  ed 2017/18: jogos 91->91, gols 379->379, datas vazias 1->0
+==============================================================================================================
+crc-1
+  classif 1997/98 Carmelita: posicao: '10' -> '9'
+  classif 1997/98 Ramonense: posicao: '9' -> '10'
+  classif 2025 Clausura Puntarenas FC: posicao: '4' -> '3'
+  classif 2025 Clausura Saprissa: posicao: '3' -> '4'
+  DATA 2000/01 - -> 2000-12-06 [vazia->tem] Alajuelense x Santa Bárbara rsssf:cos01:194 obs='data incerta (a página: 06/12?)'
+  DATA 2000/01 - -> 2000-12-06 [vazia->tem] Osa x Saprissa rsssf:cos01:195 obs='data incerta (a página: 06/12?)'
+  DATA 2000/01 - -> 2000-12-06 [vazia->tem] Herediano x Cartaginés rsssf:cos01:196 obs='data incerta (a página: 06/12?)'
+  DATA 2000/01 - -> 2000-12-06 [vazia->tem] Santos de Guápiles x Carmelita rsssf:cos01:197 obs='data incerta (a página: 06/12?)'
+  DATA 2000/01 - -> 2000-12-06 [vazia->tem] Municipal Puntarenas x San Carlos rsssf:cos01:198 obs='data incerta (a página: 06/12?)'
+  DATA 2000/01 - -> 2000-12-06 [vazia->tem] Pérez Zeledón x Limonense rsssf:cos01:199 obs='data incerta (a página: 06/12?)'
+  DATA 2002/03 - -> 2003-03-23 [vazia->tem] Carmelita x Cartaginés rsssf:cos03:350 obs='data incerta (a página: 23/03?)'
+  DATA 2002/03 - -> 2003-03-23 [vazia->tem] Pérez Zeledón x Herediano rsssf:cos03:351 obs='data incerta (a página: 23/03?)'
+  DATA 2002/03 - -> 2003-03-23 [vazia->tem] San Carlos x Saprissa rsssf:cos03:352 obs='data incerta (a página: 23/03?)'
+  DATA 2002/03 - -> 2003-03-23 [vazia->tem] Santa Bárbara x Osa rsssf:cos03:353 obs='data incerta (a página: 23/03?)'
+  DATA 2002/03 - -> 2003-03-23 [vazia->tem] Guanacasteca x Santos de Guápiles rsssf:cos03:354 obs='data incerta (a página: 23/03?)'
+  DATA 2003/04 - -> 2003-09-07 [vazia->tem] Ramonense x Carmelita rsssf:cos04:69 obs='data incerta (a página: 07/09?)'
+  obs 2003/04  Herediano x San Carlos rsssf:cos04:147: '' -> 'data provável 03/12/2003 (a página põe "?"; sem data: o Herediano teria 2 jogos no dia)'
+  DATA 2003/04 - -> 2003-12-03 [vazia->tem] Alajuelense x Santos de Guápiles rsssf:cos04:176 obs='data incerta (a página: 03/12?)'
+  obs 2003/04  Herediano x Santa Bárbara rsssf:cos04:178: '' -> 'data provável 03/12/2003 (a página põe "?"; sem data: o Herediano teria 2 jogos no dia)'
+  DATA 2003/04 - -> 2003-12-10 [vazia->tem] Guanacasteca x San Carlos rsssf:cos04:216 obs='data incerta (a página: 10/12?)'
+  DATA 2003/04 - -> 2003-12-10 [vazia->tem] Municipal Liberia x Santa Bárbara rsssf:cos04:217 obs='data incerta (a página: 10/12?)'
+  DATA 2003/04 - -> 2003-12-10 [vazia->tem] Cartaginés x Ramonense rsssf:cos04:218 obs='data incerta (a página: 10/12?)'
+  DATA 2003/04 - -> 2003-12-10 [vazia->tem] Alajuelense x Herediano rsssf:cos04:219 obs='data incerta (a página: 10/12?)'
+  DATA 2003/04 - -> 2003-12-10 [vazia->tem] Santos de Guápiles x Carmelita rsssf:cos04:220 obs='data incerta (a página: 10/12?)'
+  DATA 2003/04 - -> 2003-12-10 [vazia->tem] Pérez Zeledón x Saprissa rsssf:cos04:221 obs='data incerta (a página: 10/12?)'
+  ed 2000/01: jogos 230->230, gols 640->640, datas vazias 12->6
+  ed 2002/03: jogos 264->264, gols 759->759, datas vazias 176->171
+  ed 2003/04: jogos 265->265, gols 702->702, datas vazias 138->130
+==============================================================================================================
+cub-1
+  classif 2002/03 Guantánamo: posicao: '12' -> '11'
+  classif 2002/03 Matanzas: posicao: '11' -> '12'
+  classif 2005/06 Santiago de Cuba: observacao: '' -> '3º lugar pela lista de campeões da RSSSF (cubachamp.html)'
+  obs 2000/01  La Habana x Pinar del Río rsssf:cuba01:18: 'vitória do La Habana sem placar conhecido (a página diz só quem venceu)' -> 'vitória do La Habana sem placar conhecido (a página diz só quem venceu, com a nota "[in 2nd half of elimination phase]")'
+  obs 2000/01 2000-11-08 Ciego de Ávila x Pinar del Río rsssf:cuba01:108: 'vitória do Pinar del Río sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Pinar del Río sem placar conhecido (a página diz só quem venceu, com a nota "[by 1 goal]")'
+  obs 2000/01 2000-11-08 Sancti Spíritus x La Habana rsssf:cuba01:109: 'vitória do Sancti Spíritus sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Sancti Spíritus sem placar conhecido (a página diz só quem venceu, com a nota "[CHA did not score; by at least 2 goals]")'
+  obs 2000/01 2000-11-08 Santiago de Cuba x Industriales (1999) rsssf:cuba01:111: 'vitória do Santiago de Cuba sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Santiago de Cuba sem placar conhecido (a página diz só quem venceu, com a nota "[4-0?]")'
+  obs 2000/01 2000-11-08 Cienfuegos x Villa Clara rsssf:cuba01:112: 'vitória do Cienfuegos sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Cienfuegos sem placar conhecido (a página diz só quem venceu, com a nota "[1-0?]")'
+  obs 2001/02 2001-09-15 La Habana x Industriales (1999) rsssf:cuba02:88: 'vitória do Industriales (1999) sem placar conhecido (a página diz só quem venceu); jogo interzonal' -> 'vitória do Industriales (1999) sem placar conhecido (a página diz só quem venceu, com a nota "[0-1?]"); jogo interzonal'
+  obs 2001/02 2001-09-22 Cienfuegos x La Habana rsssf:cuba02:107: 'vitória do La Habana sem placar conhecido (a página diz só quem venceu); jogo interzonal' -> 'vitória do La Habana sem placar conhecido (a página diz só quem venceu, com a nota "[later]"); jogo interzonal'
+  DATA 2001/02 - -> 2001-11-14 [vazia->tem] Villa Clara x La Habana rsssf:cuba02:267 obs='data incerta (a página: 14/11?)'
+  DATA 2001/02 - -> 2001-11-14 [vazia->tem] Industriales (1999) x Pinar del Río rsssf:cuba02:268 obs='PRI on pen (?); data incerta (a página: 14/11?)'
+  DATA 2001/02 - -> 2001-11-14 [vazia->tem] Holguín x Sancti Spíritus rsssf:cuba02:269 obs='data incerta (a página: 14/11?)'
+  DATA 2001/02 - -> 2001-11-14 [vazia->tem] Granma x Santiago de Cuba rsssf:cuba02:270 obs='data incerta (a página: 14/11?)'
+  DATA 2001/02 - -> 2001-11-14 [vazia->tem] Ciego de Ávila x Cienfuegos rsssf:cuba02:271 obs='data incerta (a página: 14/11?)'
+  DATA 2001/02 - -> 2001-11-18 [vazia->tem] Villa Clara x Pinar del Río rsssf:cuba02:274 obs='data incerta (a página: 18/11?)'
+  DATA 2001/02 - -> 2001-11-18 [vazia->tem] La Habana x Industriales (1999) rsssf:cuba02:275 obs='data incerta (a página: 18/11?)'
+  DATA 2001/02 - -> 2001-11-18 [vazia->tem] Santiago de Cuba x Granma rsssf:cuba02:276 obs='GRM on pen; data incerta (a página: 18/11?)'
+  DATA 2001/02 - -> 2001-11-18 [vazia->tem] Sancti Spíritus x Cienfuegos rsssf:cuba02:277 obs='CFG on pen; data incerta (a página: 18/11?)'
+  DATA 2001/02 - -> 2001-11-18 [vazia->tem] Ciego de Ávila x Holguín rsssf:cuba02:278 obs='data incerta (a página: 18/11?)'
+  DATA 2001/02 - -> 2001-12-02 [vazia->tem] Pinar del Río x Holguín rsssf:cuba02:302 obs='data incerta (a página: 02/12?)'
+  DATA 2001/02 - -> 2001-12-02 [vazia->tem] La Habana x Cienfuegos rsssf:cuba02:303 obs='data incerta (a página: 02/12?)'
+  DATA 2001/02 - -> 2001-12-02 [vazia->tem] Santiago de Cuba x Industriales (1999) rsssf:cuba02:304 obs='data incerta (a página: 02/12?)'
+  DATA 2001/02 - -> 2001-12-02 [vazia->tem] Villa Clara x Granma rsssf:cuba02:305 obs='data incerta (a página: 02/12?)'
+  DATA 2001/02 - -> 2001-12-02 [vazia->tem] Ciego de Ávila x Sancti Spíritus rsssf:cuba02:306 obs='data incerta (a página: 02/12?)'
+  DATA 2002/03 - -> 2002-08-09 [vazia->tem] Granma x Holguín rsssf:cuba03:65 obs='data incerta (a página: 09/08?)'
+  DATA 2002/03 - -> 2002-11-02 [vazia->tem] Sancti Spíritus x Pinar del Río rsssf:cuba03:345 obs='empate sem placar conhecido (a página diz só drw); 5-6 pen; data incerta (a página: 02/11?)'
+  DATA 2002/03 - -> 2002-11-02 [vazia->tem] Holguín x Villa Clara rsssf:cuba03:346 obs='data incerta (a página: 02/11?)'
+  DATA 2002/03 - -> 2002-11-02 [vazia->tem] Provincia de La Habana x La Habana rsssf:cuba03:347 obs='data incerta (a página: 02/11?)'
+  DATA 2002/03 - -> 2002-11-02 [vazia->tem] Cienfuegos x Granma rsssf:cuba03:348 obs='data incerta (a página: 02/11?)'
+  DATA 2002/03 - -> 2002-11-02 [vazia->tem] Ciego de Ávila x Camagüey rsssf:cuba03:349 obs='vitória do Camagüey sem placar conhecido (a página diz só quem venceu); data incerta (a página: 02/11?)'
+  DATA 2002/03 - -> 2002-11-09 [vazia->tem] Ciego de Ávila x Villa Clara rsssf:cuba03:360 obs='CAV on pen; data incerta (a página: 09/11?)'
+  DATA 2002/03 - -> 2002-11-09 [vazia->tem] Camagüey x Cienfuegos rsssf:cuba03:361 obs='data incerta (a página: 09/11?)'
+  DATA 2002/03 - -> 2002-11-09 [vazia->tem] La Habana x Granma rsssf:cuba03:362 obs='data incerta (a página: 09/11?)'
+  DATA 2002/03 - -> 2002-11-09 [vazia->tem] Pinar del Río x Holguín rsssf:cuba03:363 obs='decidido fora de campo; awarded 0-3; data incerta (a página: 09/11?)'
+  DATA 2002/03 - -> 2002-12-17 [vazia->tem] Villa Clara x Sancti Spíritus rsssf:cuba03:410 obs='data incerta (a página: 17/12?)'
+  DATA 2002/03 - -> 2002-12-17 [vazia->tem] Holguín x Camagüey rsssf:cuba03:411 obs='2-4 pen; data incerta (a página: 17/12?)'
+  DATA 2002/03 - -> 2002-12-17 [vazia->tem] Granma x Ciego de Ávila rsssf:cuba03:412 obs='2-4 pen; data incerta (a página: 17/12?)'
+  DATA 2002/03 - -> 2002-12-17 [vazia->tem] Provincia de La Habana x Cienfuegos rsssf:cuba03:413 obs='data incerta (a página: 17/12?)'
+  obs 2002/03 2002-12-21 Villa Clara x Granma rsssf:cuba03:420: 'vitória do Villa Clara sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Villa Clara sem placar conhecido (a página diz só quem venceu, com a nota "[Villa Clara scored at least 3 goals]")'
+  obs 2002/03 2003-01-11 Sancti Spíritus x Provincia de La Habana rsssf:cuba03:438: 'vitória do Sancti Spíritus sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Sancti Spíritus sem placar conhecido (a página diz só quem venceu, com a nota "[awarded 3-0?]")'
+  DATA 2004/05 - -> 2004-08-09 [vazia->tem] Matanzas x Cienfuegos rsssf:cuba04:93 obs='data incerta (a página: 09/08?)'
+  DATA 2004/05 - -> 2005-01-26 [vazia->tem] Las Tunas x Holguín rsssf:cuba04:609 obs='at Manatí; data incerta (a página: 26/01?)'
+  DATA 2005/06 - -> 2006-01-04 [vazia->tem] Granma x Matanzas rsssf:cuba05:300 obs='data incerta (a página: 04/01?)'
+  DATA 2005/06 - -> 2006-01-04 [vazia->tem] Santiago de Cuba x La Habana rsssf:cuba05:301 obs='data incerta (a página: 04/01?)'
+  DATA 2007/08 - -> 2007-12-05 [vazia->tem] Pinar del Río x Guantánamo rsssf:cuba08:111 obs='data incerta (a página: 05/12?)'
+  DATA 2007/08 - -> 2007-11-07 [vazia->tem] Camagüey x La Habana rsssf:cuba08:210 obs='data incerta (a página: 07/11?)'
+  ed 2001/02: jogos 209->209, gols 358->358, datas vazias 102->87
+  ed 2002/03: jogos 202->202, gols 428->428, datas vazias 14->0
+  ed 2004/05: jogos 209->209, gols 459->459, datas vazias 9->7
+  ed 2005/06: jogos 148->148, gols 320->320, datas vazias 2->0
+  ed 2007/08: jogos 256->256, gols 648->648, datas vazias 4->2
+==============================================================================================================
+cuw-1
+  DATA 1969/70 - -> 1969-09-16 [vazia->tem] Veendam de Willemstad x S.U.B.T. rsssf:nedant70:324 obs='date of replay (cf. Apr 22) unconfirmed; data incerta (a página: 16/09?)'
+  DATA 2000 - -> 2000-08-06 [vazia->tem] Centro Dominguito x Victory Boys rsssf:nedant00:120 obs='data incerta (a página: 06/08?)'
+  DATA 2000 - -> 2000-08-06 [vazia->tem] Jong Holland x Santa Cruz de Curaçao rsssf:nedant00:121 obs='data incerta (a página: 06/08?)'
+  DATA 2000 - -> 2000-09-13 [vazia->tem] Jong Colombia x Santa Cruz de Curaçao rsssf:nedant00:158 obs='data incerta (a página: 13/09?)'
+  DATA 2000 - -> 2000-09-13 [vazia->tem] Sithoc x Centro Barber rsssf:nedant00:159 obs='data incerta (a página: 13/09?)'
+  obs 2000  Centro Dominguito x Victory Boys rsssf:nedant00:167: '' -> 'data provável 24/09/2000 (a página põe "?"; sem data: o Centro Dominguito teria 2 jogos no dia)'
+  obs 2000  Centro Dominguito x Hubentut Fortuna rsssf:nedant00:169: '' -> 'data provável 24/09/2000 (a página põe "?"; sem data: o Centro Dominguito teria 2 jogos no dia)'
+  DATA 2000 - -> 2000-09-24 [vazia->tem] Centro Barber x Jong Holland rsssf:nedant00:170 obs='data incerta (a página: 24/09?)'
+  DATA 2000 - -> 2000-10-07 [vazia->tem] Victory Boys x S.U.B.T. rsssf:nedant00:184 obs='data incerta (a página: 07/10?)'
+  DATA 2000 - -> 2000-10-07 [vazia->tem] Santa Cruz de Curaçao x Centro Dominguito rsssf:nedant00:185 obs='data incerta (a página: 07/10?)'
+  DATA 2001/02 - -> 2001-10-24 [vazia->tem] Centro Barber x Hubentut Fortuna rsssf:nedant02:89 obs='data incerta (a página: 24/10?)'
+  DATA 2001/02 - -> 2001-10-31 [vazia->tem] Jong Holland x Centro Dominguito rsssf:nedant02:91 obs='data incerta (a página: 31/10?)'
+  DATA 2001/02 - -> 2001-12-21 [vazia->tem] S.U.B.T. x Jong Colombia rsssf:nedant02:144 obs='data incerta (a página: 21/12?)'
+  DATA 2001/02 - -> 2002-01-06 [vazia->tem] Sithoc x Jong Holland rsssf:nedant02:147 obs='data incerta (a página: 06/01?)'
+  DATA 2001/02 - -> 2002-01-06 [vazia->tem] Jong Colombia x Centro Dominguito rsssf:nedant02:148 obs='data incerta (a página: 06/01?)'
+  DATA 2001/02 - -> 2002-01-06 [vazia->tem] Santa Cruz de Curaçao x Hubentut Fortuna rsssf:nedant02:149 obs='data incerta (a página: 06/01?)'
+  DATA 2001/02 - -> 2002-01-06 [vazia->tem] Undeba x Victory Boys rsssf:nedant02:150 obs='data incerta (a página: 06/01?)'
+  DATA 2001/02 - -> 2002-01-12 [vazia->tem] Sithoc x Undeba rsssf:nedant02:157 obs='inferred; data incerta (a página: 12/01?)'
+  DATA 2001/02 - -> 2002-02-24 [vazia->tem] Centro Dominguito x Jong Holland rsssf:nedant02:183 obs='data incerta (a página: 24/02?)'
+  DATA 2001/02 - -> 2002-02-24 [vazia->tem] S.U.B.T. x Hubentut Fortuna rsssf:nedant02:184 obs='data incerta (a página: 24/02?)'
+  DATA 2001/02 - -> 2002-03-01 [vazia->tem] Jong Holland x Hubentut Fortuna rsssf:nedant02:190 obs='data incerta (a página: 01/03?)'
+  DATA 2001/02 - -> 2002-03-15 [vazia->tem] Jong Colombia x Jong Holland rsssf:nedant02:210 obs='data incerta (a página: 15/03?)'
+  DATA 2001/02 - -> 2002-05-10 [vazia->tem] S.U.B.T. x Jong Holland rsssf:nedant02:308 obs='data incerta (a página: 10/05?)'
+  DATA 2002/03 - -> 2003-02-20 [vazia->tem] Santa Cruz de Curaçao x Undeba rsssf:nedant03:182 obs='data incerta (a página: 20/02?)'
+  DATA 2002/03 - -> 2003-04-19 [vazia->tem] Undeba x Victory Boys rsssf:nedant03:235 obs='data incerta (a página: 19/04?)'
+  DATA 2002/03 - -> 2003-06-22 [vazia->tem] Sithoc x Undeba rsssf:nedant03:347 obs='data incerta (a página: 22/06?)'
+  obs 2003/04  Jong Holland x Inter Willemstad rsssf:nedant04:258: 'inferred' -> 'inferred; data provável 02/04/2004 (a página põe "?"; sem data: o Inter teria 2 jogos no dia)'
+  DATA 2006/07 - -> 2007-01-21 [vazia->tem] S.U.B.T. x Undeba rsssf:nedant07:161 obs='data incerta (a página: 21/01?)'
+  DATA 2006/07 - -> 2007-01-21 [vazia->tem] Victory Boys x Centro Dominguito rsssf:nedant07:162 obs='inferred; data incerta (a página: 21/01?)'
+  ed 1969/70: jogos 69->69, gols 212->212, datas vazias 1->0
+  ed 2000: jogos 60->60, gols 137->137, datas vazias 13->6
+  ed 2001/02: jogos 113->113, gols 255->255, datas vazias 29->16
+  ed 2002/03: jogos 111->111, gols 260->260, datas vazias 3->0
+  ed 2006/07: jogos 111->111, gols 315->315, datas vazias 4->2
+==============================================================================================================
+dma-1
+  POSIÇÃO VAZIA 1986 Celtic United jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1986 Celtic United pos  (máx. com posição 1) situação rebaixado -> OK
+  POSIÇÃO VAZIA 2007/08 Kensborough United jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; rebaixado: RSSSF (domi08: "Relegated: RIC Kensbro")'
+  sem-posição 2007/08 Kensborough United pos  (máx. com posição 1) situação rebaixado -> OK
+  DATA 1969 - -> 1969-07-19 [vazia->tem] Saints SC x 7up Crusaders rsssf:domi69:19 obs='data incerta (a página: 19/07?)'
+  DATA 1971 - -> 1971-09-05 [vazia->tem] Spartans SC x Celtic United rsssf:domi71:28 obs='abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 2nd half; replay not played; data incerta (a página: 05/09?)'
+  DATA 1971 - -> 1971-09-11 [vazia->tem] Spartans SC x Harlem United rsssf:domi71:32 obs='data incerta (a página: 11/09?)'
+  DATA 1972 - -> 1972-08-15 [vazia->tem] Saints SC x Spartans SC rsssf:domi72:19 obs='data incerta (a página: 15/08?)'
+  DATA 1972 - -> 1972-09-03 [vazia->tem] Harlem United x Spartans SC rsssf:domi72:21 obs='data incerta (a página: 03/09?)'
+  DATA 1972 - -> 1972-09-09 [vazia->tem] Saints SC x Harlem United rsssf:domi72:27 obs='abandonado ou suspenso; não vale na tabela; to be replayed; data incerta (a página: 09/09?)'
+  DATA 1972 - -> 1972-09-09 [vazia->tem] Spartans SC x Celtic United rsssf:domi72:28 obs='data incerta (a página: 09/09?)'
+  DATA 1978 - -> 1978-08-19 [vazia->tem] ACS Kens x Harlem United rsssf:domi78:30 obs='data incerta (a página: 19/08?)'
+  DATA 1988 - -> 1988-07-31 [vazia->tem] Guinness Stars x Saints SC rsssf:domi88:28 obs='data incerta (a página: 31/07?)'
+  DATA 1988 - -> 1988-08-17 [vazia->tem] Saints SC x Bath Estate FC rsssf:domi88:40 obs='data incerta (a página: 17/08?)'
+  DATA 2005/06 - -> 2006-01-08 [vazia->tem] South East FC x Dublanc FC rsssf:domi06:44 obs='data incerta (a página: 08/01?)'
+  DATA 2005/06 - -> 2006-02-05 [vazia->tem] Itassi x Kensborough United rsssf:domi06:66 obs='data incerta (a página: 05/02?)'
+  DATA 2009 - -> 2009-04-19 [vazia->tem] Pointe Michel FC x Bath Road Ambassadors rsssf:domi09:32 obs='data incerta (a página: 19/04?)'
+  obs 2011/12  Harlem United x Wacky Rollers rsssf:domi2012:73: 'vitória do Harlem United sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Harlem United sem placar conhecido (a página diz só quem venceu, com a nota "[reported 3-1 in Oct 2011 but apparently not valid for league]")'
+  DATA 2018/19 - -> 2018-09-02 [vazia->tem] Exodus FC x Wacky Rollers rsssf:domi2019:51 obs='empate sem placar conhecido (a página diz só drw); data incerta (a página: 02/09?)'
+  DATA 2018/19 - -> 2018-09-16 [vazia->tem] Pointe Michel FC x Wacky Rollers rsssf:domi2019:68 obs='vitória do Pointe Michel FC sem placar conhecido (a página diz só quem venceu); data incerta (a página: 16/09?)'
+  DATA 2018/19 - -> 2018-09-22 [vazia->tem] Dublanc FC x Wacky Rollers rsssf:domi2019:73 obs='vitória do Dublanc FC sem placar conhecido (a página diz só quem venceu); data incerta (a página: 22/09?)'
+  DATA 2018/19 - -> 2018-09-29 [vazia->tem] South East FC x Wacky Rollers rsssf:domi2019:82 obs='vitória do South East FC sem placar conhecido (a página diz só quem venceu); data incerta (a página: 29/09?)'
+  ed 1969: jogos 18->18, gols 105->105, datas vazias 2->1
+  ed 1971: jogos 15->15, gols 65->65, datas vazias 2->0
+  ed 1972: jogos 12->12, gols 24->24, datas vazias 8->4
+  ed 1978: jogos 13->13, gols 66->66, datas vazias 7->6
+  ed 1988: jogos 36->36, gols 105->105, datas vazias 5->3
+  ed 2005/06: jogos 24->24, gols 70->70, datas vazias 3->1
+  ed 2009: jogos 8->8, gols 31->31, datas vazias 1->0
+  ed 2018/19: jogos 89->89, gols 295->295, datas vazias 4->0
+==============================================================================================================
+dom-1
+  DATA 2005 - -> 2005-10-05 [vazia->tem] Mao x Domingo Savio rsssf:domrep06:85 obs='data incerta (a página: 05/10?)'
+  DATA 2007 - -> 2007-07-04 [vazia->tem] Casa de España x Atlético Pantoja rsssf:domrep07a:98 obs='vitória do Casa de España sem placar conhecido (a página diz só quem venceu); data incerta (a página: 04/07?)'
+  ed 2005: jogos 50->50, gols 148->148, datas vazias 11->10
+  ed 2007: jogos 82->82, gols 230->230, datas vazias 1->0
+==============================================================================================================
+glp-1
+  DATA 2001/02 - -> 2002-05-01 [vazia->tem] Racing Club (Guadalupe) x AS Gosier rsssf:guad02:209 obs='data incerta (a página: 01/05?)'
+  DATA 2002/03 - -> 2003-01-08 [vazia->tem] Evolucas x Jeunesse Evolution rsssf:guad03:99 obs='data incerta (a página: 08/01?)'
+  jogo 2002/03  Red Star (Guadalupe) x Siroco rsssf:guad03:187: resultado_especial: 'wo' -> 'vit_m'; obs: 'W.O.: vitória do Red Star (Guadalupe) (a tabela conta a vitória sem gols); bt (1-0 or 2-0)' -> 'vitória do Red Star (Guadalupe) sem placar conhecido (a página diz só quem venceu, com a nota "(1-0 or 2-0)")'
+  DATA 2003/04 - -> 2004-03-10 [vazia->tem] Etoile de Morne-à-l'Eau x Fumerolles rsssf:guad04:148 obs='inferred; data incerta (a página: 10/03?)'
+  obs 2003/04  CS Moulien x AS Gosier rsssf:guad04:248: '' -> 'data provável 21/04/2004 (a página põe "?"; sem data: o CSM teria 2 jogos no dia)'
+  obs 2003/04  Phare du Canal x Red Star (Guadalupe) rsssf:guad04:249: '' -> 'data provável 21/04/2004 (a página põe "?"; sem data: o Red Star teria 2 jogos no dia)'
+  obs 2003/04  Etoile de Morne-à-l'Eau x Red Star (Guadalupe) rsssf:guad04:262: '' -> 'data provável 21/04/2004 (a página põe "?"; sem data: o Red Star teria 2 jogos no dia)'
+  DATA 2004/05 - -> 2004-11-29 [vazia->tem] Racing Club (Guadalupe) x Evolucas rsssf:guad05:64 obs='data incerta (a página: 29/11?)'
+  DATA 2004/05 - -> 2004-11-29 [vazia->tem] Juventus (Guadalupe) x CS Moulien rsssf:guad05:97 obs='data incerta (a página: 29/11?)'
+  DATA 2004/05 - -> 2005-03-25 [vazia->tem] Racing Club (Guadalupe) x Jeunesse Evolution rsssf:guad05:182 obs='data incerta (a página: 25/03?)'
+  DATA 2004/05 - -> 2005-03-25 [vazia->tem] Evolucas x AS Gosier rsssf:guad05:183 obs='inferred; reported 1-1; data incerta (a página: 25/03?)'
+  DATA 2004/05 - -> 2005-03-25 [vazia->tem] Etoile de Morne-à-l'Eau x CS Moulien rsssf:guad05:184 obs='data incerta (a página: 25/03?)'
+  DATA 2004/05 - -> 2005-04-06 [vazia->tem] Jeunesse Evolution x Evolucas rsssf:guad05:196 obs='data incerta (a página: 06/04?); jogo repetido (o primeiro foi suspenso)'
+  DATA 2005/06 - -> 2005-11-23 [vazia->tem] AS Gosier x Evolucas rsssf:guad06:83 obs='data incerta (a página: 23/11?)'
+  DATA 2006/07 - -> 2007-04-25 [vazia->tem] CS Moulien x Solidarité Scolaire rsssf:guad07:248 obs='data incerta (a página: 25/04?)'
+  DATA 2006/07 - -> 2007-04-25 [vazia->tem] JS Vieux-Habitants x Phare du Canal rsssf:guad07:249 obs='data incerta (a página: 25/04?)'
+  DATA 2006/07 - -> 2007-04-25 [vazia->tem] La Gauloise de Basse-Terre x AS Gosier rsssf:guad07:250 obs='data incerta (a página: 25/04?)'
+  DATA 2006/07 - -> 2007-04-25 [vazia->tem] Red Star (Guadalupe) x Juventus (Guadalupe) rsssf:guad07:251 obs='data incerta (a página: 25/04?)'
+  DATA 2006/07 - -> 2007-04-25 [vazia->tem] Siroco x Amical Club rsssf:guad07:252 obs='data incerta (a página: 25/04?)'
+  DATA 2006/07 - -> 2007-04-25 [vazia->tem] Frégate x Racing Club (Guadalupe) rsssf:guad07:253 obs='data incerta (a página: 25/04?)'
+  DATA 2007/08 - -> 2008-05-10 [vazia->tem] Etoile de Morne-à-l'Eau x Amical Club rsssf:guad08:282 obs='data incerta (a página: 10/05?)'
+  DATA 2007/08 - -> 2008-05-10 [vazia->tem] La Gauloise de Basse-Terre x Solidarité Scolaire rsssf:guad08:283 obs='data incerta (a página: 10/05?)'
+  DATA 2007/08 - -> 2008-05-10 [vazia->tem] AS Dragon (Guadalupe) x Camaz 89 rsssf:guad08:284 obs='data incerta (a página: 10/05?)'
+  DATA 2007/08 - -> 2008-05-10 [vazia->tem] Evolucas x AS Gosier rsssf:guad08:285 obs='data incerta (a página: 10/05?)'
+  DATA 2007/08 - -> 2008-05-10 [vazia->tem] Red Star (Guadalupe) x Racing Club (Guadalupe) rsssf:guad08:286 obs='data incerta (a página: 10/05?)'
+  DATA 2007/08 - -> 2008-05-10 [vazia->tem] Siroco x JS Vieux-Habitants rsssf:guad08:287 obs='data incerta (a página: 10/05?)'
+  DATA 2007/08 - -> 2008-05-10 [vazia->tem] AJSS x CS Moulien rsssf:guad08:288 obs='data incerta (a página: 10/05?)'
+  VIT 2002/03  Red Star (Guadalupe) x Siroco wo->vit_m placar=''-'' obs='vitória do Red Star (Guadalupe) sem placar conhecido (a página diz só quem venceu, com a nota "(1-0 or 2-0)")' VER
+  ed 2001/02: jogos 132->132, gols 297->297, datas vazias 20->19
+  ed 2002/03: jogos 162->162, gols 344->344, datas vazias 68->67
+  ed 2003/04: jogos 182->182, gols 459->459, datas vazias 34->33
+  ed 2004/05: jogos 183->183, gols 403->403, datas vazias 19->13
+  ed 2005/06: jogos 182->182, gols 350->350, datas vazias 21->20
+  ed 2006/07: jogos 182->182, gols 408->408, datas vazias 28->22
+  ed 2007/08: jogos 183->183, gols 367->367, datas vazias 10->3
+==============================================================================================================
+grn-1
+  POSIÇÃO VAZIA 2002 Eagles Super Strikers jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 2002 Eagles Super Strikers pos  (máx. com posição 1) situação rebaixado -> OK
+  DATA 2002 - -> 2002-06-08 [vazia->tem] Morne Jaloux x GBSS rsssf:grenada02:16 obs='data incerta (a página: 08/06?)'
+  obs 2003  Springs x Queens Park Rangers rsssf:grenada03:149: '' -> 'data provável 26/10/2003 (a página põe "?"; sem data: o QPR teria 2 jogos no dia)'
+  DATA 2003 - -> 2003-10-06 [vazia->tem] Hard Rock (Granada) x Carenage FC rsssf:grenada03:164 obs='5-1?; data incerta (a página: 06/10?)'
+  DATA 2003 - -> 2003-10-28 [vazia->tem] GBSS x Paradise FC rsssf:grenada03:166 obs='data incerta (a página: 28/10?)'
+  DATA 2012 - -> 2012-07-04 [vazia->tem] Paradise FC x GBSS rsssf:grenada2012:56 obs='data incerta (a página: 04/07?); sem data: a página põe "[Jul 4?]" e o ogol dá 17/06/2012 (as fontes divergem; GRN1-021)'
+  ed 2002: jogos 5->5, gols 15->15, datas vazias 5->4
+  ed 2003: jogos 77->77, gols 229->229, datas vazias 32->30
+  ed 2012: jogos 90->90, gols 263->263, datas vazias 1->0
+==============================================================================================================
+gua-1
+  classif 2010 Clausura Comunicaciones: posicao: '4' -> '3'
+  classif 2010 Clausura Suchitepéquez: posicao: '3' -> '4'
+  classif 2015 Apertura Xelajú MC: posicao: '4' -> '3'
+  classif 2015 Apertura Comunicaciones: posicao: '3' -> '4'
+  classif 2017 Apertura Petapa: posicao: '4' -> '3'
+  classif 2017 Apertura Cobán Imperial: posicao: '3' -> '4'
+  classif 2019 Apertura Cobán Imperial: posicao: '4' -> '3'
+  classif 2019 Apertura Comunicaciones: posicao: '3' -> '4'
+  classif 2019 Clausura Cobán Imperial: posicao: '4' -> '3'
+  classif 2019 Clausura Guastatoya: posicao: '3' -> '4'
+  DATA 1998/99 - -> 1998-11-22 [vazia->tem] Zacapa x Xelajú MC rsssf:guat99:92 obs='data incerta (a página: 22/11?)'
+  DATA 1998/99 - -> 1998-11-22 [vazia->tem] Comunicaciones x Aurora de Guatemala rsssf:guat99:93 obs='data incerta (a página: 22/11?)'
+  DATA 1998/99 - -> 1998-11-22 [vazia->tem] Azucareros x USAC rsssf:guat99:94 obs='data incerta (a página: 22/11?)'
+  DATA 1998/99 - -> 1998-11-22 [vazia->tem] Escuintla x Cobán Imperial rsssf:guat99:95 obs='data incerta (a página: 22/11?)'
+  DATA 1998/99 - -> 1998-11-22 [vazia->tem] Municipal x Carchá rsssf:guat99:96 obs='data incerta (a página: 22/11?)'
+  DATA 1998/99 - -> 1998-11-22 [vazia->tem] Suchitepéquez x Sacachispas rsssf:guat99:97 obs='4-0?; data incerta (a página: 22/11?)'
+  DATA 1999 Apertura - -> 1999-10-24 [vazia->tem] Cobán Imperial x Comunicaciones rsssf:guat00:169 obs='data incerta (a página: 24/10?)'
+  DATA 1999 Apertura - -> 1999-10-24 [vazia->tem] Escuintla x Sacachispas rsssf:guat00:170 obs='data incerta (a página: 24/10?)'
+  DATA 1999 Apertura - -> 1999-10-24 [vazia->tem] Municipal x Carchá rsssf:guat00:171 obs='data incerta (a página: 24/10?)'
+  DATA 1999 Apertura - -> 1999-10-24 [vazia->tem] Antigua GFC x Aurora de Guatemala rsssf:guat00:172 obs='data incerta (a página: 24/10?)'
+  DATA 1999 Apertura - -> 1999-10-24 [vazia->tem] Zacapa x Suchitepéquez rsssf:guat00:173 obs='data incerta (a página: 24/10?)'
+  DATA 1999 Apertura - -> 1999-10-24 [vazia->tem] USAC x Santa Lucía Cotzumalguapa rsssf:guat00:174 obs='data incerta (a página: 24/10?)'
+  DATA 1999 Apertura - -> 1999-10-27 [vazia->tem] Carchá x Zacapa rsssf:guat00:177 obs='data incerta (a página: 27/10?)'
+  DATA 1999 Apertura - -> 1999-10-27 [vazia->tem] USAC x Comunicaciones rsssf:guat00:178 obs='data incerta (a página: 27/10?)'
+  DATA 1999 Apertura - -> 1999-10-27 [vazia->tem] Cobán Imperial x Escuintla rsssf:guat00:179 obs='data incerta (a página: 27/10?)'
+  DATA 1999 Apertura - -> 1999-10-27 [vazia->tem] Santa Lucía Cotzumalguapa x Sacachispas rsssf:guat00:180 obs='data incerta (a página: 27/10?)'
+  DATA 1999 Apertura - -> 1999-10-27 [vazia->tem] Municipal x Antigua GFC rsssf:guat00:181 obs='data incerta (a página: 27/10?)'
+  DATA 1999 Apertura - -> 1999-10-27 [vazia->tem] Suchitepéquez x Aurora de Guatemala rsssf:guat00:182 obs='data incerta (a página: 27/10?)'
+  DATA 2004 Apertura - -> 2004-10-20 [vazia->tem] Xelajú MC x Marquense rsssf:guat05:129 obs='data incerta (a página: 20/10?)'
+  ed 1998/99: jogos 183->183, gols 499->499, datas vazias 113->107
+  ed 1999 Apertura: jogos 145->145, gols 402->402, datas vazias 16->4
+  ed 2004 Apertura: jogos 100->100, gols 319->319, datas vazias 1->0
+==============================================================================================================
+guf-1
+  POSIÇÃO VAZIA 2001/02 US Macouria jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; rebaixado: a página da temporada (frguy02: "Relegated: US Macouria")'
+  sem-posição 2001/02 US Macouria pos  (máx. com posição 1) situação rebaixado -> OK
+  DATA 2005/06 - -> 2006-04-27 [vazia->tem] ASC Agouado x Olympique de Cayenne rsssf:frguy06:153 obs='data incerta (a página: 27/04?)'
+  ed 2005/06: jogos 110->110, gols 356->356, datas vazias 1->0
+==============================================================================================================
+guy-1
+  DATA 2000/01 - -> 2000-08-05 [vazia->tem] Fruta Conquerors x Georgetown FC rsssf:guyana01:317 obs='data incerta (a página: 05/08?)'
+  obs 2000/01 2000-10-18 Camptown x Paradise rsssf:guyana01:404: 'vitória do Camptown sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Camptown sem placar conhecido (a página diz só quem venceu, com a nota "[?]")'
+  ed 2000/01: jogos 105->105, gols 317->317, datas vazias 6->5
+==============================================================================================================
+hai-1
+  classif 2018 Clôture Tempête: posicao: '4' -> '3'
+  classif 2018 Clôture Real Hope: posicao: '3' -> '4'
+  classif 2020/21 Ouverture Baltimore: posicao: '4' -> '3'
+  classif 2020/21 Ouverture AS Capoise: posicao: '3' -> '4'
+  classif 2025 Spécial Tempête: posicao: '6' -> '5'
+  classif 2025 Spécial FICA: posicao: '7' -> '6'
+  classif 2025 Spécial América des Cayes: posicao: '5' -> '7'
+  classif 2025/26 Ouverture Cavaly: posicao: '6' -> '3'
+  classif 2025/26 Ouverture Racing des Gonaïves: posicao: '3' -> '4'
+  classif 2025/26 Ouverture Ouanaminthe: posicao: '4' -> '5'
+  classif 2025/26 Ouverture AS Capoise: posicao: '5' -> '6'
+  classif 2025/26 Ouverture Don Bosco: posicao: '12' -> '11'
+  classif 2025/26 Ouverture FICA: posicao: '11' -> '12'
+  DATA 2003 Ouverture - -> 2003-03-03 [vazia->tem] FICA x AS Capoise rsssf:haiti03:103 obs='data incerta (a página: 03/03?)'
+  DATA 2003 Ouverture - -> 2003-04-15 [vazia->tem] Violette x Tempête rsssf:haiti03:180 obs='data incerta (a página: 15/04?)'
+  DATA 2003 Ouverture - -> 2003-04-15 [vazia->tem] Victory x Carioca rsssf:haiti03:181 obs='data incerta (a página: 15/04?)'
+  DATA 2003 Ouverture - -> 2003-04-15 [vazia->tem] FICA x Don Bosco rsssf:haiti03:182 obs='data incerta (a página: 15/04?)'
+  DATA 2003 Ouverture - -> 2003-04-15 [vazia->tem] Roulado x Racing des Gonaïves rsssf:haiti03:183 obs='data incerta (a página: 15/04?)'
+  DATA 2003 Ouverture - -> 2003-04-15 [vazia->tem] Valencia de Léogâne x Aigle Noir rsssf:haiti03:184 obs='data incerta (a página: 15/04?)'
+  DATA 2003 Ouverture - -> 2003-04-15 [vazia->tem] AS Capoise x Zénith rsssf:haiti03:185 obs='data incerta (a página: 15/04?)'
+  DATA 2003 Ouverture - -> 2003-04-15 [vazia->tem] Baltimore x AS Carrefour rsssf:haiti03:186 obs='data incerta (a página: 15/04?)'
+  DATA 2003 Clôture - -> 2003-12-07 [vazia->tem] Violette x FICA rsssf:haiti03:421 obs='data incerta (a página: 07/12?)'
+  DATA 2005/06 Troisième phase - -> 2006-08-27 [vazia->tem] US Frères x Baltimore rsssf:haiti06:573 obs='data incerta (a página: 27/08?)'
+  DATA 2005/06 Troisième phase - -> 2006-08-27 [vazia->tem] AS Mirebalais x Cavaly rsssf:haiti06:574 obs='data incerta (a página: 27/08?)'
+  DATA 2005/06 Troisième phase - -> 2006-08-27 [vazia->tem] Don Bosco x AS Carrefour rsssf:haiti06:575 obs='data incerta (a página: 27/08?)'
+  DATA 2007 Fermeture - -> 2007-11-16 [vazia->tem] AS Carrefour x Baltimore rsssf:haiti07:472 obs='data incerta (a página: 16/11?)'
+  DATA 2007 Fermeture - -> 2007-11-18 [vazia->tem] Baltimore x AS Grand-Goâve rsssf:haiti07:486 obs='data incerta (a página: 18/11?)'
+  ed 2003 Clôture: jogos 119->119, gols 212->212, datas vazias 9->8
+  ed 2003 Ouverture: jogos 125->125, gols 203->203, datas vazias 16->8
+  ed 2005/06 Troisième phase: jogos 122->122, gols 232->232, datas vazias 4->1
+  ed 2007 Fermeture: jogos 120->120, gols 215->215, datas vazias 2->0
+==============================================================================================================
+hon-1
+  classif 2001 Clausura Broncos: posicao: '6' -> '5'
+  classif 2001 Clausura Victoria: posicao: '5' -> '6'
+  classif 2001 Clausura Universidad: posicao: '8' -> '7'
+  classif 2001 Clausura Vida: posicao: '9' -> '8'
+  classif 2001 Clausura Motagua: posicao: '7' -> '9'
+  classif 2017 Apertura Marathón: posicao: '4' -> '3'
+  classif 2017 Apertura Olimpia de Tegucigalpa: posicao: '3' -> '4'
+  classif 2021 Apertura Vida: posicao: '4' -> '3'
+  classif 2021 Apertura Motagua: posicao: '3' -> '4'
+  DATA 2002 Apertura - -> 2002-11-27 [vazia->tem] Real España x Platense de Puerto Cortés rsssf:hond03:234 obs='data incerta (a página: 27/11?)'
+  DATA 2002 Apertura - -> 2002-11-27 [vazia->tem] Marathón x Olimpia de Tegucigalpa rsssf:hond03:235 obs='data incerta (a página: 27/11?)'
+  ed 2002 Apertura: jogos 97->97, gols 233->233, datas vazias 2->0
+==============================================================================================================
+jam-1
+  classif 2017/18 Arnett Gardens: posicao: '4' -> '3'
+  classif 2017/18 Cavalier: posicao: '3' -> '4'
+  DATA 1997/98 - -> 1998-02-18 [vazia->tem] Arnett Gardens x Constant Spring rsssf:jam98:214 obs='data incerta (a página: 18/02?)'
+  DATA 1997/98 - -> 1998-02-18 [vazia->tem] Tivoli Gardens x Legend rsssf:jam98:215 obs='data incerta (a página: 18/02?)'
+  DATA 1997/98 - -> 1998-02-18 [vazia->tem] Olympic Gardens x Montego Bay United rsssf:jam98:216 obs='data incerta (a página: 18/02?)'
+  DATA 1997/98 - -> 1998-02-18 [vazia->tem] Harbour View x Brazil rsssf:jam98:217 obs='data incerta (a página: 18/02?)'
+  DATA 1997/98 - -> 1998-02-18 [vazia->tem] Wadadah x Waterhouse rsssf:jam98:218 obs='data incerta (a página: 18/02?)'
+  DATA 1997/98 - -> 1998-02-18 [vazia->tem] Hazard United x Mile Gully rsssf:jam98:219 obs='data incerta (a página: 18/02?)'
+  DATA 1997/98 - -> 1998-02-18 [vazia->tem] Galaxy United x Black Stars rsssf:jam98:220 obs='data incerta (a página: 18/02?)'
+  DATA 1997/98 - -> 1998-03-24 [vazia->tem] Tivoli Gardens x Wadadah rsssf:jam98:245 obs='data incerta (a página: 24/03?)'
+  DATA 1997/98 - -> 1998-03-24 [vazia->tem] Arnett Gardens x Olympic Gardens rsssf:jam98:246 obs='data incerta (a página: 24/03?)'
+  DATA 1997/98 - -> 1998-03-29 [vazia->tem] Tivoli Gardens x Constant Spring rsssf:jam98:249 obs='data incerta (a página: 29/03?)'
+  DATA 1997/98 - -> 1998-03-29 [vazia->tem] Harbour View x Arnett Gardens rsssf:jam98:250 obs='data incerta (a página: 29/03?)'
+  DATA 1997/98 - -> 1998-03-29 [vazia->tem] Montego Bay United x Brazil rsssf:jam98:251 obs='data incerta (a página: 29/03?)'
+  DATA 1997/98 - -> 1998-03-29 [vazia->tem] Waterhouse x Hazard United rsssf:jam98:252 obs='data incerta (a página: 29/03?)'
+  DATA 1997/98 - -> 1998-03-29 [vazia->tem] Mile Gully x Olympic Gardens rsssf:jam98:253 obs='data incerta (a página: 29/03?)'
+  DATA 1998/99 - -> 1999-02-07 [vazia->tem] Waterhouse x Tivoli Gardens rsssf:jam99:174 obs='data incerta (a página: 07/02?)'
+  DATA 1998/99 - -> 1999-02-07 [vazia->tem] Arnett Gardens x Hazard United rsssf:jam99:175 obs='data incerta (a página: 07/02?)'
+  DATA 1998/99 - -> 1999-02-07 [vazia->tem] Jamaica Defence Force x Legend rsssf:jam99:176 obs='data incerta (a página: 07/02?)'
+  DATA 1998/99 - -> 1999-02-07 [vazia->tem] Constant Spring x White Horses rsssf:jam99:177 obs='data incerta (a página: 07/02?)'
+  DATA 1998/99 - -> 1999-02-07 [vazia->tem] Harbour View x Olympic Gardens rsssf:jam99:178 obs='data incerta (a página: 07/02?)'
+  DATA 1999/00 - -> 1999-12-22 [vazia->tem] Waterhouse x Reno rsssf:jam00:176 obs='data incerta (a página: 22/12?)'
+  DATA 1999/00 - -> 1999-12-22 [vazia->tem] Montego Bay United x Harbour View rsssf:jam00:179 obs='data incerta (a página: 22/12?)'
+  DATA 2000/01 - -> 2000-10-29 [vazia->tem] Olympic Gardens x Arnett Gardens rsssf:jam01:99 obs='inferred; data incerta (a página: 29/10?)'
+  DATA 2000/01 - -> 2000-10-29 [vazia->tem] Tivoli Gardens x Hazard United rsssf:jam01:100 obs='data incerta (a página: 29/10?)'
+  DATA 2000/01 - -> 2000-10-29 [vazia->tem] Reno x Waterhouse rsssf:jam01:101 obs='data incerta (a página: 29/10?)'
+  DATA 2000/01 - -> 2000-10-29 [vazia->tem] Harbour View x Wadadah rsssf:jam01:102 obs='data incerta (a página: 29/10?)'
+  DATA 2000/01 - -> 2000-10-29 [vazia->tem] Montego Bay United x Constant Spring rsssf:jam01:103 obs='data incerta (a página: 29/10?)'
+  DATA 2001/02 - -> 2002-02-02 [vazia->tem] Harbour View x Portmore United rsssf:jam02:153 obs='data incerta (a página: 02/02?)'
+  DATA 2001/02 - -> 2002-02-02 [vazia->tem] Constant Spring x Village United rsssf:jam02:154 obs='data incerta (a página: 02/02?)'
+  DATA 2001/02 - -> 2002-02-02 [vazia->tem] Arnett Gardens x Waterhouse rsssf:jam02:155 obs='data incerta (a página: 02/02?)'
+  DATA 2001/02 - -> 2002-02-02 [vazia->tem] Tivoli Gardens x Duhaney Park rsssf:jam02:156 obs='data incerta (a página: 02/02?)'
+  DATA 2001/02 - -> 2002-02-02 [vazia->tem] Wadadah x Reno rsssf:jam02:157 obs='data incerta (a página: 02/02?)'
+  DATA 2001/02 - -> 2002-02-20 [vazia->tem] Harbour View x Wadadah rsssf:jam02:166 obs='data incerta (a página: 20/02?)'
+  DATA 2005/06 - -> 2006-02-12 [vazia->tem] Village United x Harbour View rsssf:jam06:405 obs='data incerta (a página: 12/02?)'
+  DATA 2005/06 - -> 2006-02-12 [vazia->tem] Wadadah x Rivoli United rsssf:jam06:406 obs='data incerta (a página: 12/02?)'
+  ed 1997/98: jogos 149->149, gols 402->402, datas vazias 66->52
+  ed 1998/99: jogos 130->130, gols 358->358, datas vazias 5->0
+  ed 1999/00: jogos 130->130, gols 307->307, datas vazias 16->14
+  ed 2000/01: jogos 146->146, gols 309->309, datas vazias 10->5
+  ed 2001/02: jogos 149->149, gols 345->345, datas vazias 15->9
+  ed 2005/06: jogos 200->200, gols 530->530, datas vazias 6->4
+  repetido ('2001-02-04', 'Hazard United', 'Montego Bay United')
+==============================================================================================================
+lca-1
+  POSIÇÃO VAZIA 2016 Ciceron Seagulls jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 2016 Rovers United jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 2016 Ciceron Seagulls pos  (máx. com posição 3) situação rebaixado -> OK
+  sem-posição 2016 Rovers United pos  (máx. com posição 3) situação rebaixado -> OK
+  DATA 2011 - -> 2011-08-18 [vazia->tem] Northern United (Santa Lúcia) x Big Players rsssf:stlucia2012:85 obs='data incerta (a página: 18/08?)'
+  DATA 2012 - -> 2012-04-14 [vazia->tem] Square United x Challengers rsssf:stlucia2012b:38 obs='data incerta (a página: 14/04?)'
+  DATA 2012 - -> 2012-04-14 [vazia->tem] Northern United (Santa Lúcia) x VSADC rsssf:stlucia2012b:39 obs='data incerta (a página: 14/04?)'
+  ed 2011: jogos 38->38, gols 116->116, datas vazias 3->2
+  ed 2012: jogos 30->30, gols 99->99, datas vazias 2->0
+==============================================================================================================
+mex-1
+  POSIÇÃO VAZIA 1919/20 Tigres (1918) jogos='' situação= fonte='RSSSF (mex20, fora da tabela final)' obs='excluído ("ejected") depois de não comparecer aos três últimos jogos; todos os jogos dele foram anulados (RSSSF mex20)'
+  POSIÇÃO VAZIA 1919/20 España de Veracruz jogos='' situação= fonte='RSSSF (mex20, fora da tabela final)' obs='desistiu ("withdrew") com o Real Club España depois da 1ª rodada, que foi anulada (RSSSF mex20)'
+  sem-posição 1919/20 Tigres (1918) pos  (máx. com posição 6) situação  -> OK
+  sem-posição 1919/20 España de Veracruz pos  (máx. com posição 6) situação  -> OK
+  classif 1994/95 Pumas: posicao: '6' -> '5'
+  classif 1994/95 Tecos: posicao: '5' -> '6'
+  classif 1995/96 Veracruz: posicao: '4' -> '3'
+  classif 1995/96 América do México: posicao: '3' -> '4'
+  classif 1996 Invierno Puebla: posicao: '4' -> '3'
+  classif 1996 Invierno Toros Neza: posicao: '3' -> '4'
+  classif 1997 Verano Necaxa: posicao: '4' -> '3'
+  classif 1997 Verano Morelia: posicao: '3' -> '4'
+  classif 1998 Verano Atlas: posicao: '4' -> '3'
+  classif 1998 Verano América do México: posicao: '3' -> '4'
+  classif 1999 Verano Cruz Azul: posicao: '4' -> '3'
+  classif 1999 Verano Santos Laguna: posicao: '3' -> '4'
+  classif 2002 Verano Atlas: posicao: '8' -> '7'
+  classif 2002 Verano Morelia: posicao: '7' -> '8'
+  classif 2003 Apertura Atlante: posicao: '4' -> '3'
+  classif 2003 Apertura Toluca: posicao: '3' -> '4'
+  classif 2003 Apertura Necaxa: posicao: '7' -> '6'
+  classif 2003 Apertura Cruz Azul: posicao: '6' -> '7'
+  classif 2003 Clausura Toluca: posicao: '7' -> '6'
+  classif 2003 Clausura Atlas: posicao: '8' -> '7'
+  classif 2003 Clausura Guadalajara: posicao: '6' -> '8'
+  classif 2007 Apertura San Luis FC: posicao: '7' -> '6'
+  classif 2007 Apertura Cruz Azul: posicao: '6' -> '7'
+  classif 2007 Clausura Tecos: posicao: '7' -> '6'
+  classif 2007 Clausura Santos Laguna: posicao: '6' -> '7'
+  classif 2020 Apertura Cruz Azul: posicao: '4' -> '3'
+  classif 2020 Apertura Guadalajara: posicao: '3' -> '4'
+  classif 2023 Apertura Pumas: posicao: '4' -> '3'
+  classif 2023 Apertura Atlético de San Luis: posicao: '3' -> '4'
+  classif 2023 Apertura Puebla: posicao: '8' -> '7'
+  classif 2023 Apertura León: posicao: '7' -> '8'
+  classif 2024 Apertura Toluca: posicao: '6' -> '5'
+  classif 2024 Apertura Tigres: posicao: '7' -> '6'
+  classif 2024 Apertura Tijuana: posicao: '5' -> '7'
+  classif 2024 Clausura Toluca: posicao: '6' -> '5'
+  classif 2024 Clausura Tigres: posicao: '7' -> '6'
+  classif 2024 Clausura Pachuca: posicao: '5' -> '7'
+  classif 2025 Apertura Guadalajara: posicao: '7' -> '6'
+  classif 2025 Apertura Tijuana: posicao: '6' -> '7'
+  classif 2025 Clausura Necaxa: posicao: '6' -> '5'
+  classif 2025 Clausura Monterrey: posicao: '5' -> '6'
+==============================================================================================================
+msr-1
+==============================================================================================================
+mtq-1
+  DATA 2002/03 - -> 2003-02-05 [vazia->tem] RC Rivière-Pilote x Club Péléen rsssf:martin03:99 obs='data incerta (a página: 05/02?)'
+  DATA 2004/05 - -> 2005-03-08 [vazia->tem] Club Franciscain x RC Saint-Joseph rsssf:martin05:205 obs='data incerta (a página: 08/03?)'
+  DATA 2004/05 - -> 2005-03-08 [vazia->tem] CS Case-Pilote x RC Rivière-Pilote rsssf:martin05:206 obs='data incerta (a página: 08/03?)'
+  DATA 2006/07 - -> 2006-10-29 [vazia->tem] Aiglon du Lamentin x Assaut rsssf:martin07:80 obs='data incerta (a página: 29/10?)'
+  DATA 2006/07 - -> 2006-10-29 [vazia->tem] RC Saint-Joseph x RC Rivière-Pilote rsssf:martin07:81 obs='data incerta (a página: 29/10?)'
+  DATA 2006/07 - -> 2006-10-29 [vazia->tem] Club Péléen x Club Franciscain rsssf:martin07:82 obs='data incerta (a página: 29/10?)'
+  DATA 2006/07 - -> 2006-10-29 [vazia->tem] Gri-Gri x CS Case-Pilote rsssf:martin07:83 obs='data incerta (a página: 29/10?)'
+  DATA 2006/07 - -> 2006-10-29 [vazia->tem] Samaritaine x Good Luck rsssf:martin07:84 obs='data incerta (a página: 29/10?)'
+  DATA 2006/07 - -> 2006-10-29 [vazia->tem] US Diamantinoise x Réveil Sportif rsssf:martin07:85 obs='data incerta (a página: 29/10?)'
+  DATA 2006/07 - -> 2006-10-29 [vazia->tem] Club Colonial x Golden Star (Martinica) rsssf:martin07:86 obs='data incerta (a página: 29/10?)'
+  DATA 2006/07 - -> 2007-03-04 [vazia->tem] Golden Star (Martinica) x RC Rivière-Pilote rsssf:martin07:170 obs='data incerta (a página: 04/03?)'
+  DATA 2006/07 - -> 2007-03-17 [vazia->tem] Samaritaine x Club Franciscain rsssf:martin07:212 obs='data incerta (a página: 17/03?)'
+  DATA 2006/07 - -> 2007-03-17 [vazia->tem] Club Colonial x Good Luck rsssf:martin07:213 obs='data incerta (a página: 17/03?)'
+  DATA 2006/07 - -> 2007-03-17 [vazia->tem] US Diamantinoise x Golden Star (Martinica) rsssf:martin07:214 obs='data incerta (a página: 17/03?)'
+  DATA 2006/07 - -> 2007-03-17 [vazia->tem] Club Péléen x CS Case-Pilote rsssf:martin07:215 obs='data incerta (a página: 17/03?)'
+  DATA 2006/07 - -> 2007-03-17 [vazia->tem] Aiglon du Lamentin x RC Rivière-Pilote rsssf:martin07:216 obs='data incerta (a página: 17/03?)'
+  DATA 2006/07 - -> 2007-03-17 [vazia->tem] RC Saint-Joseph x Réveil Sportif rsssf:martin07:217 obs='abandonado ou suspenso; não vale na tabela; data incerta (a página: 17/03?)'
+  DATA 2006/07 - -> 2007-03-17 [vazia->tem] Gri-Gri x Assaut rsssf:martin07:218 obs='data incerta (a página: 17/03?)'
+  DATA 2006/07 - -> 2007-05-05 [vazia->tem] RC Saint-Joseph x Réveil Sportif rsssf:martin07:220 obs='data incerta (a página: 05/05?)'
+  DATA 2006/07 - -> 2007-03-24 [vazia->tem] CS Case-Pilote x Club Franciscain rsssf:martin07:224 obs='data incerta (a página: 24/03?)'
+  DATA 2006/07 - -> 2007-03-24 [vazia->tem] Club Colonial x Réveil Sportif rsssf:martin07:225 obs='data incerta (a página: 24/03?)'
+  DATA 2006/07 - -> 2007-03-24 [vazia->tem] US Diamantinoise x RC Rivière-Pilote rsssf:martin07:226 obs='data incerta (a página: 24/03?)'
+  DATA 2006/07 - -> 2007-03-24 [vazia->tem] Club Péléen x Good Luck rsssf:martin07:227 obs='abandonado ou suspenso; não vale na tabela; abandoned at 2-1; data incerta (a página: 24/03?)'
+  DATA 2006/07 - -> 2007-03-24 [vazia->tem] Gri-Gri x Aiglon du Lamentin rsssf:martin07:228 obs='data incerta (a página: 24/03?)'
+  DATA 2006/07 - -> 2007-03-24 [vazia->tem] RC Saint-Joseph x Assaut rsssf:martin07:229 obs='data incerta (a página: 24/03?)'
+  DATA 2006/07 - -> 2007-03-24 [vazia->tem] Samaritaine x Golden Star (Martinica) rsssf:martin07:230 obs='data incerta (a página: 24/03?)'
+  DATA 2006/07 - -> 2007-05-05 [vazia->tem] Club Péléen x Good Luck rsssf:martin07:232 obs='data incerta (a página: 05/05?); jogo repetido (o primeiro foi suspenso)'
+  DATA 2006/07 - -> 2007-04-28 [vazia->tem] Club Colonial x RC Saint-Joseph rsssf:martin07:279 obs='data incerta (a página: 28/04?)'
+  DATA 2006/07 - -> 2007-04-28 [vazia->tem] Samaritaine x Aiglon du Lamentin rsssf:martin07:280 obs='data incerta (a página: 28/04?)'
+  DATA 2006/07 - -> 2007-04-28 [vazia->tem] Club Péléen x Assaut rsssf:martin07:281 obs='inferred; reported 0-0; data incerta (a página: 28/04?)'
+  DATA 2006/07 - -> 2007-04-28 [vazia->tem] Club Franciscain x Réveil Sportif rsssf:martin07:282 obs='data incerta (a página: 28/04?)'
+  DATA 2006/07 - -> 2007-04-28 [vazia->tem] Gri-Gri x US Diamantinoise rsssf:martin07:283 obs='data incerta (a página: 28/04?)'
+  DATA 2006/07 - -> 2007-04-28 [vazia->tem] CS Case-Pilote x RC Rivière-Pilote rsssf:martin07:284 obs='data incerta (a página: 28/04?)'
+  DATA 2006/07 - -> 2007-05-16 [vazia->tem] Club Franciscain x Assaut rsssf:martin07:298 obs='data incerta (a página: 16/05?)'
+  DATA 2006/07 - -> 2007-05-16 [vazia->tem] Good Luck x RC Rivière-Pilote rsssf:martin07:299 obs='data incerta (a página: 16/05?)'
+  DATA 2006/07 - -> 2007-05-16 [vazia->tem] Club Péléen x RC Saint-Joseph rsssf:martin07:300 obs='data incerta (a página: 16/05?)'
+  DATA 2006/07 - -> 2007-05-16 [vazia->tem] Gri-Gri x Club Colonial rsssf:martin07:301 obs='data incerta (a página: 16/05?)'
+  DATA 2006/07 - -> 2007-05-16 [vazia->tem] Golden Star (Martinica) x Réveil Sportif rsssf:martin07:302 obs='data incerta (a página: 16/05?)'
+  DATA 2006/07 - -> 2007-05-16 [vazia->tem] Samaritaine x US Diamantinoise rsssf:martin07:303 obs='data incerta (a página: 16/05?)'
+  DATA 2006/07 - -> 2007-05-16 [vazia->tem] CS Case-Pilote x Aiglon du Lamentin rsssf:martin07:304 obs='data incerta (a página: 16/05?)'
+  DATA 2009/10 - -> 2010-05-14 [vazia->tem] Golden Lion x CS Case-Pilote rsssf:frant2010:1537 obs='data incerta (a página: 14/05?)'
+  DATA 2009/10 - -> 2010-05-14 [vazia->tem] Essor-Préchotain x RC Saint-Joseph rsssf:frant2010:1538 obs='data incerta (a página: 14/05?)'
+  DATA 2009/10 - -> 2010-05-14 [vazia->tem] Emulation x Réveil Sportif rsssf:frant2010:1539 obs='data incerta (a página: 14/05?)'
+  DATA 2009/10 - -> 2010-05-14 [vazia->tem] US Diamantinoise x AC Vert-Pré rsssf:frant2010:1540 obs='data incerta (a página: 14/05?)'
+  DATA 2009/10 - -> 2010-05-14 [vazia->tem] RC Rivière-Pilote x Club Colonial rsssf:frant2010:1541 obs='data incerta (a página: 14/05?)'
+  DATA 2009/10 - -> 2010-05-14 [vazia->tem] Club Franciscain x Golden Star (Martinica) rsssf:frant2010:1542 obs='data incerta (a página: 14/05?)'
+  DATA 2009/10 - -> 2010-05-14 [vazia->tem] US Robert x Aiglon du Lamentin rsssf:frant2010:1543 obs='data incerta (a página: 14/05?)'
+  DATA 2010/11 - -> 2011-02-20 [vazia->tem] CS Case-Pilote x Samaritaine rsssf:frant2011:858 obs='data incerta (a página: 20/02?)'
+  DATA 2010/11 - -> 2011-02-20 [vazia->tem] Emulation x US Robert rsssf:frant2011:859 obs='data incerta (a página: 20/02?)'
+  DATA 2010/11 - -> 2011-02-20 [vazia->tem] Essor-Préchotain x Golden Star (Martinica) rsssf:frant2011:860 obs='data incerta (a página: 20/02?)'
+  DATA 2010/11 - -> 2011-02-20 [vazia->tem] RC Rivière-Pilote x Etoile de Basse-Pointe rsssf:frant2011:861 obs='data incerta (a página: 20/02?)'
+  DATA 2010/11 - -> 2011-02-20 [vazia->tem] Rapid Club Lorrain x Club Franciscain rsssf:frant2011:862 obs='data incerta (a página: 20/02?)'
+  DATA 2010/11 - -> 2011-02-20 [vazia->tem] AC Vert-Pré x Aiglon du Lamentin rsssf:frant2011:863 obs='data incerta (a página: 20/02?)'
+  DATA 2010/11 - -> 2011-02-20 [vazia->tem] Club Colonial x Golden Lion rsssf:frant2011:864 obs='data incerta (a página: 20/02?)'
+  ed 2002/03: jogos 183->183, gols 423->423, datas vazias 90->89
+  ed 2004/05: jogos 182->182, gols 436->436, datas vazias 17->15
+  ed 2006/07: jogos 184->184, gols 442->442, datas vazias 91->54
+  ed 2009/10: jogos 182->182, gols 420->420, datas vazias 7->0
+  ed 2010/11: jogos 182->182, gols 484->484, datas vazias 21->14
+==============================================================================================================
+nca-1
+  POSIÇÃO VAZIA 1988 Xilotepelt jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1988 Xilotepelt pos  (máx. com posição 2) situação rebaixado -> OK
+  classif 2005/06 Scorpión: posicao: '4' -> '3'
+  classif 2005/06 Masatepe: posicao: '3' -> '4'
+  classif 2008/09 VCP Chinandega: posicao: '6' -> '5'
+  classif 2008/09 Xilotepelt: posicao: '5' -> '6'
+  classif 2012/13 Diriangén: posicao: '4' -> '3'
+  classif 2012/13 Managua FC: posicao: '3' -> '4'
+  obs 1998/99 1998-11-29 Deportivo Jalapa x Matagalpa FC rsssf:nica99:95: 'vitória do Deportivo Jalapa sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Deportivo Jalapa sem placar conhecido (a página diz só quem venceu, com a nota "[score unknown]")'
+  DATA 2001/02 - -> 2001-11-29 [vazia->tem] Chinandega FC x Diriangén rsssf:nica02:106 obs='data incerta (a página: 29/11?)'
+  ed 2001/02: jogos 126->126, gols 380->380, datas vazias 1->0
+==============================================================================================================
+pan-1
+  classif 1997/98 Pan de Azúcar: posicao: '7' -> '6'
+  classif 1997/98 Panamá Viejo: posicao: '6' -> '7'
+  classif 2020 Clausura Tauro: posicao: '4' -> '3'
+  classif 2020 Clausura Costa del Este: posicao: '3' -> '4'
+  classif 2025 Clausura San Francisco: posicao: '4' -> '3'
+  classif 2025 Clausura CAI La Chorrera: posicao: '3' -> '4'
+  classif 2026 Clausura Veraguas United: posicao: '4' -> '3'
+  classif 2026 Clausura Umecit: posicao: '3' -> '4'
+  DATA 1997/98 - -> 1997-10-08 [vazia->tem] Atlético Nacional de Panamá x Ejecutivo Jr rsssf:panama98:154 obs='data incerta (a página: 08/10?)'
+  DATA 2005 Apertura - -> 2005-05-04 [vazia->tem] Atlético Veragüense x Alianza de Panamá rsssf:panama05:154 obs='data incerta (a página: 04/05?)'
+  DATA 2005 Apertura - -> 2005-05-04 [vazia->tem] Plaza Amador x Atlético Chiriquí rsssf:panama05:155 obs='data incerta (a página: 04/05?)'
+  DATA 2005 Apertura - -> 2005-05-04 [vazia->tem] CD Universitario x Tauro rsssf:panama05:156 obs='data incerta (a página: 04/05?)'
+  DATA 2005 Apertura - -> 2005-05-04 [vazia->tem] Árabe Unido x Colón River rsssf:panama05:157 obs='data incerta (a página: 04/05?)'
+  DATA 2005 Apertura - -> 2005-05-04 [vazia->tem] San Francisco x Sporting San Miguelito rsssf:panama05:158 obs='data incerta (a página: 04/05?)'
+  DATA 2005 Clausura - -> 2005-10-19 [vazia->tem] Sporting San Miguelito x Atlético Chiriquí rsssf:panama05:348 obs='data incerta (a página: 19/10?)'
+  DATA 2005 Clausura - -> 2005-10-19 [vazia->tem] Árabe Unido x CD Universitario rsssf:panama05:349 obs='data incerta (a página: 19/10?)'
+  DATA 2005 Clausura - -> 2005-10-19 [vazia->tem] San Francisco x Alianza de Panamá rsssf:panama05:350 obs='data incerta (a página: 19/10?)'
+  DATA 2005 Clausura - -> 2005-10-19 [vazia->tem] Plaza Amador x Atlético Veragüense rsssf:panama05:351 obs='data incerta (a página: 19/10?)'
+  DATA 2006 Clausura - -> 2006-08-16 [vazia->tem] Atlético Veragüense x Sporting San Miguelito rsssf:panama06:287 obs='data incerta (a página: 16/08?)'
+  DATA 2006 Clausura - -> 2006-08-23 [vazia->tem] Alianza de Panamá x CD Universitario rsssf:panama06:289 obs='data incerta (a página: 23/08?)'
+  DATA 2006 Clausura - -> 2006-08-09 [vazia->tem] Árabe Unido x Policía Nacional rsssf:panama06:315 obs='data incerta (a página: 09/08?)'
+  DATA 2007 Clausura - -> 2007-10-31 [vazia->tem] Atlético Veragüense x Sporting San Miguelito rsssf:panama07:410 obs='data incerta (a página: 31/10?)'
+  ed 1997/98: jogos 95->95, gols 227->227, datas vazias 90->89
+  ed 2005 Apertura: jogos 95->95, gols 223->223, datas vazias 5->0
+  ed 2005 Clausura: jogos 77->77, gols 226->226, datas vazias 11->7
+  ed 2006 Clausura: jogos 95->95, gols 262->262, datas vazias 14->11
+  ed 2007 Clausura: jogos 96->96, gols 250->250, datas vazias 1->0
+==============================================================================================================
+pur-1
+  DATA 2009 - -> 2009-08-16 [vazia->tem] Guaynabo Fluminense x Tornados de Humacao rsssf:p-rico09:146 obs='data incerta (a página: 16/08?)'
+  ed 2009: jogos 78->78, gols 280->280, datas vazias 1->0
+==============================================================================================================
+skn-1
+  POSIÇÃO VAZIA 1999 St. Peter's jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; rebaixado: RSSSF stkitts00, abertura de 2000/01: "Relegated to First Division: St. Peter\'s FC"'
+  sem-posição 1999 St. Peter's pos  (máx. com posição 2) situação rebaixado -> OK
+  POSIÇÃO VAZIA 2001/02 St. Peter's jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 2001/02 St. Peter's pos  (máx. com posição 2) situação rebaixado -> OK
+  DATA 2005/06 - -> 2006-03-30 [vazia->tem] St. Peter's x Cayon Rockets rsssf:stkitts06:179 obs='data incerta (a página: 30/03?)'
+  DATA 2009/10 - -> 2009-11-19 [vazia->tem] Challengers United x Garden Hotspurs rsssf:stkitts2010:87 obs='data incerta (a página: 19/11?)'
+  DATA 2012/13 - -> 2013-07-10 [vazia->tem] St. Paul's United x St. Thomas Trinity Strikers rsssf:stkitts2013:206 obs='data incerta (a página: 10/07?)'
+  DATA 2013/14 - -> 2014-03-27 [vazia->tem] St. Peter's x St. Paul's United rsssf:stkitts2014:230 obs='data incerta (a página: 27/03?)'
+  DATA 2013/14 - -> 2014-03-27 [vazia->tem] Newtown United x Mantab rsssf:stkitts2014:231 obs='data incerta (a página: 27/03?)'
+  ed 2005/06: jogos 72->72, gols 201->201, datas vazias 6->5
+  ed 2009/10: jogos 98->98, gols 341->341, datas vazias 1->0
+  ed 2012/13: jogos 98->98, gols 274->274, datas vazias 1->0
+  ed 2013/14: jogos 143->143, gols 435->435, datas vazias 3->1
+==============================================================================================================
+slv-1
+  DATA 2001 Apertura - -> 2001-12-16 [vazia->tem] Luis Ángel Firpo x Águila rsssf:elsal02:177 obs='data incerta (a página: 16/12?)'
+  DATA 2001 Apertura - -> 2001-12-16 [vazia->tem] Alianza de El Salvador x Municipal Limeño rsssf:elsal02:178 obs='data incerta (a página: 16/12?)'
+  ed 2001 Apertura: jogos 95->95, gols 302->302, datas vazias 92->90
+  repetido ('2000-09-07', 'Águila', 'Atlético Marte')
+==============================================================================================================
+smn-1
+  obs 2010/11  FC Marigot x FC Concordia rsssf:frant2011:1409: 'vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)' -> 'vitória do FC Marigot sem placar conhecido (a página diz só quem venceu, com a nota "[by 3 goals]")'
+  obs 2010/11 2011-03-18 Junior Stars x FC Concordia rsssf:frant2011:1431: 'vitória do Junior Stars sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Junior Stars sem placar conhecido (a página diz só quem venceu, com a nota "[by 6 goals]")'
+  obs 2010/11 2011-03-18 Saint-Louis Stars x Orléans Attackers rsssf:frant2011:1432: 'vitória do Orléans Attackers sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Orléans Attackers sem placar conhecido (a página diz só quem venceu, com a nota "[by 3 goals]")'
+  obs 2010/11 2011-03-18 FC Marigot x Juventus de Saint-Martin rsssf:frant2011:1433: 'vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu, com a nota "[by 1 goal]")'
+  obs 2010/11 2011-04-09 Juventus de Saint-Martin x United Stars rsssf:frant2011:1446: 'vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu, com a nota "[by 3 goals]")'
+  repetido ('2016-03-19', 'FC Concordia', 'Orléans Attackers')
+==============================================================================================================
+sur-1
+  POSIÇÃO VAZIA 1953 Xerxes de Paramaribo jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1953 Xerxes de Paramaribo pos  (máx. com posição 2) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1964 Hercules de Paramaribo jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1964 Uruguay jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1964 Hercules de Paramaribo pos  (máx. com posição 3) situação rebaixado -> OK
+  sem-posição 1964 Uruguay pos  (máx. com posição 3) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1965 Sonny Boys jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1965 Sonny Boys pos  (máx. com posição 3) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1966 Barcelona de Paramaribo jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1966 Nautico de Paramaribo jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1966 Barcelona de Paramaribo pos  (máx. com posição 6) situação rebaixado -> OK
+  sem-posição 1966 Nautico de Paramaribo pos  (máx. com posição 6) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1967 N.A.K.S. jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1967 N.A.K.S. pos  (máx. com posição 3) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1968 Paramount jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1968 Paramount pos  (máx. com posição 3) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1979/80 Indramaju jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1979/80 Indramaju pos  (máx. com posição 2) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1980/81 Fortuna jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1980/81 Fortuna pos  (máx. com posição 3) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1981/82 Paloeloe jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1981/82 Paloeloe pos  (máx. com posição 3) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1982/83 Boxel jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1982/83 Boxel pos  (máx. com posição 2) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1983/84 Paraguay jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1983/84 Takdier Boys jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1983/84 Paraguay pos  (máx. com posição 2) situação rebaixado -> OK
+  sem-posição 1983/84 Takdier Boys pos  (máx. com posição 2) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1984 Producers jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1984 Producers pos  (máx. com posição 2) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1985/86 Jai Hind jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1985/86 Leo Victor jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1985/86 Jai Hind pos  (máx. com posição 2) situação rebaixado -> OK
+  sem-posição 1985/86 Leo Victor pos  (máx. com posição 2) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1986 Producers jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1986 Real Moengotapoe jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1986 Producers pos  (máx. com posição 2) situação rebaixado -> OK
+  sem-posição 1986 Real Moengotapoe pos  (máx. com posição 2) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1987/88 Santos de Nickerie jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1987/88 Voorwaarts jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1987/88 Santos de Nickerie pos  (máx. com posição 2) situação rebaixado -> OK
+  sem-posição 1987/88 Voorwaarts pos  (máx. com posição 2) situação rebaixado -> OK
+  POSIÇÃO VAZIA 1988 Jai Hind jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1988 P.V.V. jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1988 Jai Hind pos  (máx. com posição 2) situação rebaixado -> OK
+  sem-posição 1988 P.V.V. pos  (máx. com posição 2) situação rebaixado -> OK
+  DATA 1950/51 - -> 1951-05-27 [vazia->tem] P.V.V. x Spes Patriae rsssf:suri51:114 obs='data incerta (a página: 27/05?)'
+  DATA 1953 - -> 1953-06-21 [vazia->tem] Robinhood x Xerxes de Paramaribo rsssf:suri53:42 obs='data incerta (a página: 21/06?)'
+  DATA 1956 - -> 1956-05-16 [vazia->tem] Robinhood x Leo Victor rsssf:suri56:32 obs='uncertain whether for league; data incerta (a página: 16/05?)'
+  DATA 1961 - -> 1961-10-22 [vazia->tem] Sonny Boys x Leo Victor rsssf:suri61:145 obs='data incerta (a página: 22/10?)'
+  DATA 1970 - -> 1970-07-27 [vazia->tem] M.V.V. de Paramaribo x Coronie Boys rsssf:suri70:81 obs='data incerta (a página: 27/07?)'
+  DATA 1970 - -> 1970-08-23 [vazia->tem] Leo Victor x Funmakers rsssf:suri70:89 obs='data incerta (a página: 23/08?)'
+  DATA 1974 - -> 1974-12-04 [vazia->tem] M.V.V. de Paramaribo x Jai Hind rsssf:suri74:261 obs='data incerta (a página: 04/12?)'
+  DATA 1975/76 - -> 1975-03-29 [vazia->tem] Shanti Del x Fortuna rsssf:suri75:40 obs='data incerta (a página: 29/03?)'
+  DATA 1976/77 - -> 1977-04-09 [vazia->tem] Jai Hind x Transvaal de Paramaribo rsssf:suri76:86 obs='data incerta (a página: 09/04?)'
+  DATA 1977/78 - -> 1978-01-08 [vazia->tem] Leo Victor x Transvaal de Paramaribo rsssf:suri77:80 obs='data incerta (a página: 08/01?)'
+  DATA 1977/78 - -> 1978-02-05 [vazia->tem] Transvaal de Paramaribo x Voorwaarts rsssf:suri77:97 obs='vitória do Transvaal de Paramaribo sem placar conhecido (a página diz só quem venceu); data incerta (a página: 05/02?)'
+  DATA 1978 - -> 1978-11-04 [vazia->tem] Leo Victor x Transvaal de Paramaribo rsssf:suri78:75 obs='data incerta (a página: 04/11?)'
+  DATA 1982/83 - -> 1982-07-24 [vazia->tem] Robinhood x M.V.V. de Paramaribo rsssf:suri82:40 obs='data incerta (a página: 24/07?)'
+  obs 2005/06 2005-10-22 Boma Star x Inter Moengotapoe rsssf:suri06:81: 'vitória do Inter Moengotapoe sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Inter Moengotapoe sem placar conhecido (a página diz só quem venceu, com a nota "[0-1?]")'
+  obs 2005/06 2005-10-22 Boskamp x Randjiet Boys rsssf:suri06:82: 'vitória do Randjiet Boys sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Randjiet Boys sem placar conhecido (a página diz só quem venceu, com a nota "[1-2 or 2-3?]")'
+  obs 2005/06 2005-10-22 FCS Nacional x Transvaal de Paramaribo rsssf:suri06:83: 'vitória do FCS Nacional sem placar conhecido (a página diz só quem venceu)' -> 'vitória do FCS Nacional sem placar conhecido (a página diz só quem venceu, com a nota "[2-0 or 3-1?]")'
+  obs 2005/06 2005-10-23 Voorwaarts x Takdier Boys rsssf:suri06:86: 'vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu, com a nota "[3-1 or 4-2?]")'
+  obs 2005/06 2005-11-11 Leo Victor x Boma Star rsssf:suri06:118: 'vitória do Leo Victor sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Leo Victor sem placar conhecido (a página diz só quem venceu, com a nota "[inferred; reported 2-3]")'
+  obs 2005/06 2005-11-26 Inter Moengotapoe x FCS Nacional rsssf:suri06:146: 'vitória do Inter Moengotapoe sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Inter Moengotapoe sem placar conhecido (a página diz só quem venceu, com a nota "[3-2?]")'
+  obs 2005/06 2005-12-03 FCS Nacional x Takdier Boys rsssf:suri06:160: 'vitória do FCS Nacional sem placar conhecido (a página diz só quem venceu)' -> 'vitória do FCS Nacional sem placar conhecido (a página diz só quem venceu, com a nota "[8-1 or 7-0?]")'
+  obs 2005/06 2005-12-03 Transvaal de Paramaribo x Boskamp rsssf:suri06:161: 'vitória do Transvaal de Paramaribo sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Transvaal de Paramaribo sem placar conhecido (a página diz só quem venceu, com a nota "[2-1 or 1-0?]")'
+  obs 2005/06 2005-12-04 Randjiet Boys x Voorwaarts rsssf:suri06:163: 'vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Voorwaarts sem placar conhecido (a página diz só quem venceu, com a nota "[1-4 or 0-3?]")'
+  DATA 2009/10 - -> 2010-04-18 [vazia->tem] Leo Victor x Transvaal de Paramaribo rsssf:suri2010:215 obs='data incerta (a página: 18/04?)'
+  ed 1950/51: jogos 42->42, gols 212->212, datas vazias 2->1
+  ed 1953: jogos 21->21, gols 102->102, datas vazias 1->0
+  ed 1956: jogos 21->21, gols 90->90, datas vazias 1->0
+  ed 1961: jogos 58->58, gols 223->223, datas vazias 10->9
+  ed 1970: jogos 25->25, gols 91->91, datas vazias 2->0
+  ed 1974: jogos 92->92, gols 271->271, datas vazias 9->8
+  ed 1975/76: jogos 69->69, gols 229->229, datas vazias 3->2
+  ed 1976/77: jogos 24->24, gols 87->87, datas vazias 1->0
+  ed 1977/78: jogos 27->27, gols 81->81, datas vazias 2->0
+  ed 1978: jogos 25->25, gols 88->88, datas vazias 1->0
+  ed 1982/83: jogos 20->20, gols 46->46, datas vazias 1->0
+  ed 2009/10: jogos 91->91, gols 265->265, datas vazias 5->4
+==============================================================================================================
+sxm-1
+  obs 2018/19  758 Boyz x Veendam (Sint Maarten) rsssf:stmaarten2019:60: 'vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)' -> 'vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu, com a nota "[by 3 goals]")'
+  obs 2018/19 2018-12-09 Oualichi x Young Strikers rsssf:stmaarten2019:65: 'vitória do Young Strikers sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Young Strikers sem placar conhecido (a página diz só quem venceu, com a nota "[by 4 goals]")'
+  obs 2018/19 2018-12-15 Oualichi x Flames United rsssf:stmaarten2019:68: 'vitória do Flames United sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Flames United sem placar conhecido (a página diz só quem venceu, com a nota "[by 8 goals]")'
+  obs 2018/19 2018-12-22 C&D Connection x Oualichi rsssf:stmaarten2019:71: 'vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)' -> 'vitória do C&D Connection sem placar conhecido (a página diz só quem venceu, com a nota "[by 4 goals]")'
+  DATA 2018/19 - -> 2019-01-13 [vazia->tem] Flames United x Reggae Lions rsssf:stmaarten2019:74 obs='data incerta (a página: 13/01?)'
+  DATA 2022/23 - -> 2023-01-14 [vazia->tem] Hot Spurs (Sint Maarten) x Belvedere (Sint Maarten) rsssf:stmaarten2023:71 obs='vitória do Hot Spurs (Sint Maarten) sem placar conhecido (a página diz só quem venceu); data incerta (a página: 14/01?)'
+  ed 2018/19: jogos 51->51, gols 176->176, datas vazias 13->12
+  ed 2022/23: jogos 18->18, gols 42->42, datas vazias 1->0
+==============================================================================================================
+tca-1
+  classif 2019/20 Blue Hills FC: posicao: '5' -> '4'
+  classif 2019/20 Flamingo FC: posicao: '4' -> '5'
+  classif 2023/24 Flamingo FC: posicao: '5' -> '3'
+  classif 2023/24 Teachers FC: posicao: '3' -> '4'
+  classif 2023/24 Cheshire Hall: posicao: '4' -> '5'
+  obs 2001 2001-01-27 Johnston x Coxco rsssf:turkscaicos01:75: 'vitória do Coxco sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Coxco sem placar conhecido (a página diz só quem venceu, com a nota "[Johnston did not score]")'
+  obs 2001 2001-01-27 Allegro x BWIC rsssf:turkscaicos01:79: 'vitória do Allegro sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Allegro sem placar conhecido (a página diz só quem venceu, com a nota "[BWIC did not score]")'
+  DATA 2006/07 - -> 2007-03-21 [vazia->tem] Cost Right FC x Beaches FC rsssf:turkscaicos07:77 obs='data incerta (a página: 21/03?)'
+  ed 2006/07: jogos 29->29, gols 156->156, datas vazias 1->0
+==============================================================================================================
+tri-1
+  DATA 1998 - -> 1998-04-10 [vazia->tem] Joe Public x United Petrotrin rsssf:trin98:74 obs='data incerta (a página: 10/04?)'
+  DATA 2002 - -> 2002-06-28 [vazia->tem] Defence Force x San Juan Jabloteh rsssf:trin02:103 obs='data incerta (a página: 28/06?)'
+  ed 1998: jogos 90->90, gols 318->318, datas vazias 9->8
+  ed 2002: jogos 112->112, gols 378->378, datas vazias 10->9
+==============================================================================================================
+usa-1
+  classif 2001 Columbus Crew: posicao: '6' -> '5'
+  classif 2001 New York Red Bulls: posicao: '5' -> '6'
+  classif 2001 DC United: posicao: '10' -> '9'
+  classif 2001 New England Revolution: posicao: '9' -> '10'
+  classif 2011 Philadelphia Union: posicao: '8' -> '7'
+  classif 2011 New York Red Bulls: posicao: '7' -> '8'
+  classif 2013 New England Revolution: posicao: '8' -> '7'
+  classif 2013 Seattle Sounders: posicao: '7' -> '8'
+  classif 2016 New York Red Bulls: posicao: '7' -> '6'
+  classif 2016 Los Angeles Galaxy: posicao: '6' -> '7'
+  classif 2020 Minnesota United: posicao: '4' -> '3'
+  classif 2020 New England Revolution: posicao: '3' -> '4'
+  classif 2020 Sporting Kansas City: posicao: '6' -> '5'
+  classif 2020 Orlando City: posicao: '5' -> '6'
+  classif 2020 Colorado Rapids: posicao: '16' -> '13'
+  classif 2020 Los Angeles FC: posicao: '13' -> '14'
+  classif 2020 New York Red Bulls: posicao: '14' -> '15'
+  classif 2020 San Jose Earthquakes: posicao: '15' -> '16'
+  classif 2020 Real Salt Lake: posicao: '22' -> '21'
+  classif 2020 Los Angeles Galaxy: posicao: '23' -> '22'
+  classif 2020 Atlanta United: posicao: '21' -> '23'
+  classif 2021 Colorado Rapids: posicao: '7' -> '6'
+  classif 2021 Sporting Kansas City: posicao: '6' -> '7'
+  classif 2023 Vancouver Whitecaps: posicao: '15' -> '14'
+  classif 2023 FC Dallas: posicao: '14' -> '15'
+  classif 2024 Charlotte FC: posicao: '15' -> '14'
+  classif 2024 Vancouver Whitecaps: posicao: '14' -> '15'
+  classif 2025 Philadelphia Union: posicao: '6' -> '5'
+  classif 2025 FC Cincinnati: posicao: '5' -> '6'
+  classif 2025 Austin FC: posicao: '15' -> '14'
+  classif 2025 Portland Timbers: posicao: '14' -> '15'
+  repetido ('2000-10-06', 'Sporting Kansas City', 'Los Angeles Galaxy')
+==============================================================================================================
+vgb-1
+  DATA 2011/12 - -> 2012-02-26 [vazia->tem] One Love United x Sugar Boys FC rsssf:brmaagd2012:62 obs='data incerta (a página: 26/02?)'
+  DATA 2011/12 - -> 2012-02-26 [vazia->tem] St Lucian Stars x Panthers FC rsssf:brmaagd2012:63 obs='data incerta (a página: 26/02?)'
+  DATA 2011/12 - -> 2012-02-26 [vazia->tem] Old Madrid x Haitian Stars (Ilhas Virgens Britânicas) rsssf:brmaagd2012:64 obs='data incerta (a página: 26/02?)'
+  DATA 2011/12 - -> 2012-02-26 [vazia->tem] Islanders FC x Wolues FC rsssf:brmaagd2012:65 obs='data incerta (a página: 26/02?)'
+  DATA 2011/12 - -> 2012-03-19 [vazia->tem] Sugar Boys FC x VG Ballstars rsssf:brmaagd2012:88 obs='data incerta (a página: 19/03?)'
+  ed 2011/12: jogos 32->32, gols 124->124, datas vazias 14->9
+==============================================================================================================
+vin-1
+  DATA 2013/14 - -> 2014-01-12 [vazia->tem] Prospect United x Camdonia Chelsea rsssf:stvin2014:116 obs='replay; data incerta (a página: 12/01?); jogo repetido (o primeiro foi suspenso)'
+  obs 2017  Bequia United x Pride and Joy rsssf:stvin2017:68: 'jogado até 18/04/2017 (a página: "[before Apr 18; inferred from standings for Apr 19]")' -> 'jogado antes de 18/04/2017 (a página: "[before Apr 18; inferred from standings for Apr 19]")'
+  obs 2017  Volcanoes x Pride and Joy rsssf:stvin2017:111: 'jogado até 18/04/2017 (a página: "[before Apr 18; inferred from standings for Apr 19]")' -> 'jogado antes de 18/04/2017 (a página: "[before Apr 18; inferred from standings for Apr 19]")'
+  obs 2018/19 2019-01-18 Avenues United x Jebelle rsssf:stvin2018:158: 'vitória do Jebelle sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Jebelle sem placar conhecido (a página diz só quem venceu, com a nota "[0-1 or 0-2]")'
+  obs 2018/19 2019-01-20 Pride and Joy x Camdonia Chelsea rsssf:stvin2018:163: 'vitória do Pride and Joy sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Pride and Joy sem placar conhecido (a página diz só quem venceu, com a nota "[2-1?]")'
+  obs 2018/19 2019-03-17 Hope International x Avenues United rsssf:stvin2018:293: 'vitória do Avenues United sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Avenues United sem placar conhecido (a página diz só quem venceu, com a nota "[2-4?]")'
+  ed 2013/14: jogos 27->27, gols 91->91, datas vazias 9->8
+==============================================================================================================
+vir-1

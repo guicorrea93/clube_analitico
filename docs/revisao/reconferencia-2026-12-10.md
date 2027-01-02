@@ -961,3 +961,16 @@ Abertos por dono: coleta-europa 141, coleta-asia 123, banco-painel 77, coleta-br
 
 `achados.csv` em 02/01 (13): 4079 achados: 365 abertos (19 altos, 123 médios, 223 baixos), 3113 corrigidos, 589 `nao-e-erro`, 12 `sem-prova`.
 Abertos por dono: coleta-europa 141, banco-painel 77, coleta-brasil 65, coleta-asia 37, coleta-africa 20, coleta-sulamerica 18, coleta-concacaf 6, inventario 1.
+
+## 61. CONCACAF: reconferência do 430c1fe4 (CC20) e varredura das 41 (CC21), 02/01/2027
+
+- CC20: RC5-227, 228, 231 corrigidos; D-245 e D-246 aplicadas; a D-247 (de 26/12) usa pontos por jogo para todo eliminado e mudou o 3º
+  em 27 edições (6 erradas: RC5-680 a 684, regressões); D-280 não feita (RC5-679). CC21: 37 achados (6 altos: mex-1 rebaixados e 3º,
+  gua-1, pan-1 rebaixados e 3º, pur-1). **A CONCACAF fica com 48 abertos, 12 altos.**
+- **Decisões:** D-326 (mex, usa, hon recarregam), D-327 (glp-1 recarrega com a D-280 aberta), D-328 (a D-259 aos ~75 jogos já
+  coletados), D-329 (rebaixado que fica por multa, compra ou torneio de acesso: com a marca e a nota).
+- **Recarregam 33**; esperam crc, hai, nca, pan, tca. Roteiro: `revisao/RC6/brutos/brief-cc-02-01.md`. Recados: CONCACAF e agente 1 (23º).
+- Em curso: T22 (agente 1, 19c20a34).
+
+`achados.csv` em 02/01 (14): 4124 achados: 407 abertos (31 altos, 149 médios, 227 baixos), 3116 corrigidos, 589 `nao-e-erro`, 12 `sem-prova`.
+Abertos por dono: coleta-europa 141, banco-painel 77, coleta-brasil 65, coleta-concacaf 48, coleta-asia 37, coleta-africa 20, coleta-sulamerica 18, inventario 1.
