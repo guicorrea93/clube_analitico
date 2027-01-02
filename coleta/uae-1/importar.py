@@ -25,6 +25,11 @@ docs/coleta/uae-1.md.
 - 2003/04: o vice é o Shabab Al-Ahli (D-309, explicacoes.VICE).
 - 1996/97 (RC5-605, 02/01/2027): os 120 jogos da uae97 (90 da 1ª fase e 30 da 2ª), que o leitor marcava fora da liga pela
   nota "Bottom-4 enter second phase second division"; fecham as duas tabelas.
+- Conferência (RC5-663): nas edições de duas fases (DUAS_FASES: 1996/97 e 1997/98) os jogos esperados e as tabelas
+  conferidas são os das duas fases; tabelas_conferidas conta as tabelas da RSSSF de fato conferidas com os jogos.
+- Artilheiro (D-324, 02/01/2027; artilheiro_d324): a soma dos gols com autor conferida só fica com uma 2ª fonte que dê o
+  mesmo jogador e número (o site oficial, explicacoes.GOLDEN_BOOT, ou a Wikipédia en); o mesmo jogador com outro número
+  fica com o da lista oficial ou o da soma (D-253); uma fonte só sai, com a nota na edição.
 - Autores (RC5-344, RC5-609, D-313): as grafias do mesmo jogador que só diferem por apóstrofo, aspas, acento, hífen, espaço ou
   maiúscula ficam juntas no mesmo clube e temporada e em temporadas seguidas no mesmo clube.
 - 1998/99: a tabela da RSSSF dá 58 gols contra ao Sharjah e não soma (657 pró, 655 contra); os jogos dão 60
@@ -41,6 +46,7 @@ import sys
 import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
+from difflib import SequenceMatcher
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -58,6 +64,8 @@ PACOTE = DADOS / "pacote"
 ORDEM_FASE = {"Liga": 0, "Primeira fase": 0, "Segunda fase": 1, "Grupo final": 1, "Disputa do 5º lugar": 2,
               "Disputa do 7º lugar": 2, "Disputa do 9º lugar": 2, "Disputa do 11º lugar": 2, "Desempate do título": 3}
 DESEMPATE = {1990, 1994, 2006}   # jogo extra do título, fora da tabela
+DUAS_FASES = {1997, 1998}
+DESEMPATE_FASES = {"Desempate do título"}   # jogo extra, fora dos jogos esperados   # duas fases de pontos corridos, cada uma com a sua tabela na RSSSF
 TEXTO_TEMPORADA = {
     1996: "a \"Super League\" dos 6 primeiros, disputada depois da liga e ganha pelo Al-Nasr, é outro torneio: o campeão "
           "oficial de 1995/96 é o Sharjah, 1º da liga (lista oficial)",
@@ -190,7 +198,9 @@ def edicao(of: dict) -> dict:
             j["obs"].append(f"mando corrigido (o ogol dá {antes}): {cor['motivo']}")
             r["obs"].append(f"{j['mandante']} x {j['visitante']}: mando corrigido (o ogol dá {antes})")
     n = len({x["clube"] for x in tabs[0]}) if tabs else 0
-    esperados = {1974: 3, 1998: 146, 1999: 198, 2004: 80}.get(fim, n * (n - 1) if n else None)   # 1973/74: triangular
+    esperados = {1974: 3, 1999: 198, 2004: 80}.get(fim, n * (n - 1) if n else None)   # 1973/74: triangular
+    if fim in DUAS_FASES and len(tabs) >= 2:   # RC5-663: os jogos das duas fases (1996/97: 90 + 30; 1997/98: 90 + 56)
+        esperados = sum(len(t) * (len(t) - 1) for t in tabs[:2])
     r["esperados"] = esperados
     if fim == 1994:
         liga, r["fonte_jogos"] = F.rsssf_confrontos(fim), "RSSSF (tabela de confrontos)"
@@ -319,7 +329,11 @@ def edicao(of: dict) -> dict:
     # conferência da tabela (fase de liga de uma tabela só)
     tab_liga = [x for x in (tabs[0] if tabs else []) if x.get("v") is not None]
     jogos_tab = [j for j in liga if j["fase"] in ("Liga", "Primeira fase" if fim != 2004 else "")]
-    if tab_liga and jogos_tab and pv and fim not in (2004,) and len(jogos_tab) >= (esperados or 0):
+    r["tabs_conf"] = 0   # RC5-663: quantas tabelas da RSSSF foram conferidas com os jogos (conferencia.tabelas_conferidas)
+    esperados_tab = n * (n - 1) if fim in DUAS_FASES else (esperados or 0)
+    if tab_liga and jogos_tab and pv and fim not in (2004,) and (len(jogos_tab) >= esperados_tab or
+                                                                 sum(x["jogos"] for x in tab_liga) == 2 * len(jogos_tab)):
+        r["tabs_conf"] += 1
         calc = tabela(jogos_tab, pv)
         for x in tab_liga:
             c = calc.get(x["clube"])
@@ -327,7 +341,9 @@ def edicao(of: dict) -> dict:
                    "gols_contra": x["gc"], "pontos": pv * x["v"] + x["e"]}
             if not c or any(c[k] != v for k, v in pub.items()):
                 r["difs"].append(f"tabela, {x['clube']}: RSSSF {pub}, jogos { {k: (c or {}).get(k) for k in pub} }")
-    if fim == 1997 and pv:   # a 2ª fase (30 jogos) contra a tabela da 2ª fase (sem o bônus)
+    if fim in DUAS_FASES and pv and len(tabs) >= 2 and any(j["fase"] == "Segunda fase" for j in liga):
+        # a 2ª fase (1996/97: 30 jogos; 1997/98: 56) contra a tabela da 2ª fase (sem o bônus)
+        r["tabs_conf"] += 1
         calc = tabela([j for j in liga if j["fase"] == "Segunda fase"], pv)
         for x in tabs[1]:
             c = calc.get(x["clube"])
@@ -515,6 +531,102 @@ def _mesmo_jogador(a: str, b: str) -> bool:
     comuns = {"ali", "mohammed", "mohamed", "mohammad", "ahmed", "omar", "khalid", "abdullah", "saeed", "salem"}
     return bool((pa & pb) - comuns) and (pa <= pb or pb <= pa or max(len(pa), len(pb)) <= 2)
 
+
+# ----------------------------------------------------------------------------------------------------- artilheiro
+def mesmo_jogador(a: str, b: str) -> bool:
+    """_mesmo_jogador, ou o último sobrenome quase igual ("Mohammed Al-Anazi"/"Mohammed Al Enazi")."""
+    if _mesmo_jogador(a, b):
+        return True
+    ua, ub = (re.findall(r"[a-z]{4,}", unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower())
+              for x in (a, b))
+    return bool(ua and ub) and SequenceMatcher(None, ua[-1], ub[-1]).ratio() >= 0.8
+
+
+def en_lista_artilheiros() -> dict[int, tuple[list[str], int]]:
+    """A tabela "Top scorers by season" da página da liga na Wikipédia en (wikipedia/en_uae_pro_league.txt; as células com
+    rowspan valem para as linhas de baixo): fim -> ([jogadores], gols)."""
+    t = (DADOS / "wikipedia" / "en_uae_pro_league.txt").read_text(encoding="utf-8")
+    t = t[t.index("===Top scorers by season==="):]
+    t = t[:t.index("\n|}")]
+    t = re.sub(r"(?s)<ref[^>]*?/>|<ref[^>]*>.*?</ref>", "", t)
+    pend, saida = {}, {}
+    for bloco in t.split("\n|-")[1:]:
+        cels = []
+        for ln in bloco.strip("\n").split("\n"):
+            if ln.startswith("|"):
+                cels.append(ln[1:])
+            elif cels:
+                cels[-1] += "\n" + ln
+        linha, it = [], iter(cels)
+        for col in range(4):
+            if pend.get(col, (0, ""))[0] > 0:
+                pend[col] = (pend[col][0] - 1, pend[col][1])
+                linha.append(pend[col][1])
+                continue
+            c = next(it, "")
+            m = re.match(r'(?s)\s*rowspan="(\d+)"\s*\|(.*)', c)
+            if m:
+                c = m.group(2)
+                pend[col] = (int(m.group(1)) - 1, c)
+            linha.append(c)
+        m = re.search(r"(\d{4})[–-](\d{2,4})", linha[0])
+        g = re.findall(r"\d+", linha[3].split("|")[-1])
+        if not m or not g:
+            continue
+        nomes = []
+        for ln in linha[1].split("\n"):
+            ln = re.sub(r"\{\{[^}]*\}\}", "", ln).strip()
+            lk = re.findall(r"\[\[(?:[^|\]]*\|)?([^\]]+)\]\]", ln)
+            if lk or ln:
+                nomes.append(lk[0] if lk else ln)
+        saida[int(m.group(1)) + 1] = (nomes, int(g[-1]))
+    return saida
+
+
+EN_LISTA = en_lista_artilheiros()
+
+
+def artilheiro_d324(fim: int, tp: str, por: dict, soma: str, completa: bool) -> tuple[list[dict], str]:
+    """D-324 (02/01/2027, a D-253 para todas as ligas). Fontes: a soma dos gols com autor (conferida: 95%+ dos gols com
+    autor, que o chamador já exige, e a temporada com todos os jogos), o site oficial da liga (explicacoes.GOLDEN_BOOT, a
+    lista oficial) e a Wikipédia en (a ficha da temporada, explicacoes.ARTILHEIRO_WIKI, e a tabela da página da liga,
+    EN_LISTA: uma fonte só, a en, que vale quando uma das duas páginas bate). Fica o jogador que duas fontes dão com o
+    mesmo número; o mesmo jogador com números diferentes fica com o número da lista oficial ou, sem ela, o da soma
+    conferida (D-253); uma fonte só sai, com a nota na edição."""
+    tot = {p_: sum(c.values()) for p_, c in por.items()}
+    topo = max(tot.values())
+    meus = [p_ for p_ in por if tot[p_] == topo]
+    fontes = []   # (rótulo, [(jogador, gols)])
+    if fim in E.GOLDEN_BOOT:
+        fontes.append(("o site oficial da liga (Golden Boot)", [E.GOLDEN_BOOT[fim]]))
+    en = []
+    if fim in E.ARTILHEIRO_WIKI:
+        en.append(("a Wikipédia en (ficha da temporada)", [E.ARTILHEIRO_WIKI[fim]]))
+    if fim in EN_LISTA:
+        en.append(("a Wikipédia en (Top scorers by season)", [(n_, EN_LISTA[fim][1]) for n_ in EN_LISTA[fim][0]]))
+    linhas, notas = [], []
+    for p_ in meus:
+        bate = [rot for rot, lst in fontes + en if any(mesmo_jogador(n_, p_) and g == topo for n_, g in lst)]
+        if any(r_.startswith("a Wikipédia en") for r_ in bate):   # as duas páginas da en contam como uma fonte
+            bate = [r_ for r_ in bate if not r_.startswith("a Wikipédia en")] + \
+                   [next(r_ for r_ in bate if r_.startswith("a Wikipédia en"))]
+        outro = [f"{rot} dá {g}" for rot, lst in fontes + en for n_, g in lst if mesmo_jogador(n_, p_) and g != topo]
+        if bate and completa:
+            linhas.append({"temporada": tp, "jogador": p_, "clube": por[p_].most_common(1)[0][0], "gols": topo,
+                           "fonte": f"{soma}; confere com " + " e ".join(bate) + "".join(f"; {o}" for o in outro)})
+        elif outro and completa:   # D-253: o mesmo jogador; o número da lista oficial ou, sem ela, o da soma
+            of_g = next((g for n_, g in fontes[0][1] if mesmo_jogador(n_, p_)), None) if fontes else None
+            linhas.append({"temporada": tp, "jogador": p_, "clube": por[p_].most_common(1)[0][0],
+                           "gols": topo if of_g is None else of_g,
+                           "fonte": (f"{soma}; o mesmo jogador com outro número: " + "; ".join(outro) if of_g is None else
+                                     f"{fontes[0][0][2:]}; {soma} dá {topo}" +
+                                     "".join(f"; {o}" for o in outro if not o.startswith(fontes[0][0]))) + " (D-253)"})
+    if linhas:
+        return linhas, ""
+    dao = "; ".join(f"{rot} dá " + " e ".join(f"{n_} {g}" for n_, g in lst) for rot, lst in fontes + en)
+    return [], (f"artilheiro fora do pacote (D-324: sem duas fontes que confirmem o jogador e o número): a soma dos gols "
+                f"com autor dá {topo} a {' e '.join(meus)}" + ("" if completa else " (a temporada não tem todos os jogos)")
+                + (f"; {dao}" if dao else "; nenhuma outra fonte"))
 
 def autores(j: dict) -> tuple[list[dict], str]:
     a = F.ler_rsssf.autores(j["autores"], j["gm"], j["gv"])
@@ -782,19 +894,15 @@ def main() -> None:
                     r["obs"].append(msg)
                     ed_l[-1]["observacao"] = "; ".join(o for o in (ed_l[-1]["observacao"], msg) if o)
                     wk = None   # já conferido acima
-                else:
-                    for p_, c in por.items():
-                        if sum(c.values()) == topo:
-                            ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                         "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
-                if wk and (wk[1] != topo or not any(_mesmo_jogador(wk[0], p_) for p_ in meus)):
-                    msg = (f"artilheiro: a soma dos gols com autor dá {topo} a {' e '.join(meus)}; a ficha da Wikipédia en dá "
-                           f"{wk[0]}, {wk[1]}" + (f" (a soma dá {sum(por[x].values())} a ele)" if (x := next(
-                               (p_ for p_ in por if _mesmo_jogador(wk[0], p_)), None)) and x not in meus else ""))
-                    r["obs"].append(msg)
-                    ed_l[-1]["observacao"] = "; ".join(o for o in (ed_l[-1]["observacao"], msg) if o)
+                else:   # D-324: a soma só fica com uma 2ª fonte
+                    completa = bool(r["esperados"]) and sum(1 for j in jogos if j["fase"] not in DESEMPATE_FASES) >=                         r["esperados"] or (r.get("tabs_conf", 0) > 0 and not any(d.startswith("tabela") for d in r["difs"]))
+                    art, msg = artilheiro_d324(fim, tp, por, f"soma dos gols com autor ({autores_ed} de {gols_ed})", completa)
+                    ar_l += art
+                    if msg:
+                        r["obs"].append(msg)
+                        ed_l[-1]["observacao"] = "; ".join(o for o in (ed_l[-1]["observacao"], msg) if o)
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados"] or "") if r["jogos"] else "",
-                     "tabelas_conferidas": 1 if any(True for _ in r["pub"]) and r["jogos"] and fim not in (2004,) else 0,
+                     "tabelas_conferidas": r.get("tabs_conf", 0),
                      "tabelas_divergentes": 1 if any(d.startswith("tabela") for d in r["difs"]) else 0, "gols": gols_ed,
                      "gols_com_autor": autores_ed, "observacao": "; ".join(r["difs"][:3])})
     for arq in sorted((DADOS / "ogol").glob("*.json")):

@@ -111,6 +111,17 @@ ARTILHEIRO_OFICIAL = {
     2026: ("Kodjo Laba", 25, "o transfermarkt dá 23"),
 }
 
+# D-324 (02/01/2027): a lista oficial do artilheiro de cada temporada, do site da liga (a mesma notícia "Golden Boot
+# Legends", uaeproleague.ae, 11/08/2026; cópia em data/cache/uaepl-uae-1/noticia_golden_boot_legends.html), transcrita da
+# notícia: ano em que a temporada termina -> (jogador, gols). A notícia não dá 2019/20 (temporada cancelada pela covid).
+GOLDEN_BOOT = {
+    2009: ("Fernando Baiano", 25), 2010: ("José Sand", 24), 2011: ("André Senghor", 18), 2012: ("Asamoah Gyan", 22),
+    2013: ("Asamoah Gyan", 31), 2014: ("Asamoah Gyan", 29), 2015: ("Mirko Vučinić", 25), 2016: ("Sebastián Tagliabúe", 25),
+    2017: ("Ali Mabkhout", 33), 2018: ("Marcus Berg", 25), 2019: ("Sebastián Tagliabúe", 27), 2021: ("Ali Mabkhout", 25),
+    2022: ("Kodjo Laba", 26), 2023: ("Kodjo Laba", 28), 2024: ("Omar Khribin", 18), 2025: ("Kodjo Laba", 20),
+    2026: ("Kodjo Laba", 25),
+}
+
 # ----------------------------------------------------------------------------------------------------- rebaixamento
 # Recado da revisão de 02/01/2027 (RC5-601). O leitor só marca a linha com "Relegated" (não a "Relegation Playoff" nem o
 # "Playoff"); a repescagem, a "Promotion/Relegation League" e a temporada seguinte ficam aqui, cada um com a prova (a
@@ -156,6 +167,10 @@ NOTA_LINHA = {
                             "voltou em 1º (\"Promoted: Kalba Union, Al-Ahli, Jazeera, and Bani Yas\"): joga 1997/98",
            "Baniyas": "foi à 2ª fase da 2ª divisão (RSSSF uae97: \"Bottom-4 enter second phase second division\") e voltou "
                       "em 4º (\"Promoted: Kalba Union, Al-Ahli, Jazeera, and Bani Yas\"): joga 1997/98"},
+    # RC5-664 (revisão de 02/01/2027): sem a marca, por falta de prova (D-266; RSSSF uae93 e uae94 e Wikipédia en, ver
+    # docs/coleta/pedidos-asia.md, "Fechados por falta de prova"), com a nota
+    1993: dict.fromkeys(("Khor Fakkan", "Ittihad Kalba", "Al-Urooba de Fujairah"),
+                        "fora da 1ª divisão em 1993/94 (a liga passou de 12 para 10 clubes); as fontes não dizem se caíram"),
     2017: {"Al-Shabab de Dubai": "fora de 2017/18: fundiu-se com o Al-Ahli e o Dubai no Shabab Al-Ahli (RSSSF uae2018: "
                                  "\"Al-Ahli, Al-Shabab Al-Arabi and Dubai merged into Shabab Al-Ahli Dubai\")"},
 }

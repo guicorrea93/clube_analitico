@@ -291,14 +291,14 @@ tem os vermelhos).
 - Jogos: RSSSF.
 - fase de grupos (2 grupos de 6), grupo final dos 2 primeiros de cada grupo e playoffs de ida e volta pelo 5º, 7º, 9º e 11º lugares; sem rebaixamento.
 - vice: Shabab Al-Ahli (D-309, 02/01/2027), 2º da tabela do grupo do título na RSSSF (uae04: 13 pontos contra 7 do Al-Shabab; D-74) e um dos dois clubes da vaga na Liga dos Campeões da AFC de 2005 na Wikipédia en (2003–04 UAE Football League), com o Al-Ain; a lista de campeões da Wikipédia en dá o Al-Shabab.
-- Artilheiro: Farhad Majidi (Al-Wasl), 13.
+- artilheiro fora do pacote (D-324: sem duas fontes que confirmem o jogador e o número): a soma dos gols com autor dá 13 a Farhad Majidi; a Wikipédia en (Top scorers by season) dá Ali Karimi 14.
 
 ### 2004/05
 
 - Formato: pontos corridos, 14 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - a RSSSF tem 160 dos 182 jogos da fase de liga.
-- Artilheiro: Darko Metrovic (Al-Wahda de Abu Dhabi), 17.
+- artilheiro fora do pacote (D-324: sem duas fontes que confirmem o jogador e o número): a soma dos gols com autor dá 17 a Darko Metrovic (a temporada não tem todos os jogos); a Wikipédia en (Top scorers by season) dá Valdir 23 e Anderson Barbosa 23.
 
 ### 2005/06
 
@@ -350,7 +350,6 @@ tem os vermelhos).
 - Jogos: ogol.
 - site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 132, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
 - transfermarkt (rodadas): autores dos gols em 132 jogos.
-- artilheiro: a soma dos gols com autor dá 18 a André Senghor; a ficha da Wikipédia en dá André Senghor, 16.
 - site oficial: 132 placares iguais, 0 diferentes.
 - Artilheiro: André Senghor (Baniyas), 18.
 
@@ -496,7 +495,6 @@ tem os vermelhos).
 - 28 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 154, a 1 dia em 19 e a 2 ou 3 dias em 9 (o pacote fica com as suas).
 - site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube).
-- artilheiro: a soma dos gols com autor dá 18 a Omar Khribin; a ficha da Wikipédia en dá Omar Khribin, 19.
 - site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Diferenças: 2023-09-22 Al-Wahda de Abu Dhabi 1-0 Hatta: data do site oficial 2023-09-24; 2023-09-22 Al-Wasl 3-2 Baniyas: data do site oficial 2023-09-24; 2023-09-28 Al-Jazira 3-1 Al-Bataeh: data do site oficial 2023-09-30; 2023-09-28 Khor Fakkan 3-3 Al-Wasl: data do site oficial 2023-09-30; 2023-10-06 Emirates Club 1-3 Sharjah: data do site oficial 2023-10-08; 2023-10-06 Al-Nasr de Dubai 1-0 Al-Ain: data do site oficial 2023-10-08; 2024-02-16 Al-Wahda de Abu Dhabi 1-1 Sharjah: data do site oficial 2024-02-13; 2024-02-16 Ittihad Kalba 1-1 Khor Fakkan: data do site oficial 2024-02-13; 2024-02-16 Al-Wasl 1-0 Al-Nasr de Dubai: data do site oficial 2024-02-13.
