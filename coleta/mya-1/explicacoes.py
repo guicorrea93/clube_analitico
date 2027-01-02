@@ -95,7 +95,8 @@ ARTILHEIRO_CONFERE: dict = {
               + _TM.format(2016) + ": Keith Nah e Christopher Chizoba, 15")],
     "2019": [("Win Naing Soe", "Yadanarbon", 18,
               "Wikipédia en (Myanmar National League, Golden Boot: Win Naing Soe, 18) e " + _TM.format(2018) + ": Win Naing "
-              "Soe, 18")],
+              "Soe, 18; a soma dos gols com autor das caixas de jogo da Wikipédia en (372 de 389) dá 14 (D-324: as duas "
+              "listas independentes batem no número, caso 1)")],
     "2025/26": [("Sa Aung Pyae Ko", "Shan United", 17,
                  "Wikipédia en (Myanmar National League, Golden Boot: Sa Aung Pyae Ko, 17) e " + _TM.format(2025) + ": Sa "
                  "Aung Pyae Ko, 17")],
@@ -103,7 +104,9 @@ ARTILHEIRO_CONFERE: dict = {
 # o 1º da lista de artilheiros do transfermarkt (torschuetzenliste MYA1, lida em 02/01/2027; saison_id N = a temporada
 # seguinte: 2017 = 2018, 2021 = 2022, 2024 = 2024/25), a 2ª fonte da soma dos gols com autor (as caixas de jogo da
 # Wikipédia en; D-75): temporada -> [(jogador como a soma o escreve, como o transfermarkt escreve, gols)], os empatados
-# todos. Fora 2020 e 2023 (a lista do transfermarkt está incompleta) e 2024/25 (a soma cobre menos de 95% dos gols)
+# todos. Fora 2020 e 2023 (a lista do transfermarkt está incompleta) e 2024/25 (a soma cobre menos de 95% dos gols).
+# 2018 (D-324, caso 3, 02/01/2027): o transfermarkt dá Mpande e Sylla com 17 e a soma, Mpande com 18 (Sylla 17): o
+# jogador confirmado pelas duas fontes fica com o número da soma (importar.py); o Sylla, só do transfermarkt, fica fora
 ARTILHEIRO_TM: dict = {
     "2018": [("Joseph Mpande", "Joseph Mpande", 17), ("Sekou Sylla", "Sekou Sylla", 17)],
     "2022": [("Yan Kyaw Htwe", "Yan Kyaw Htwe", 14)],

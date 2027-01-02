@@ -64,8 +64,8 @@ só, com a data do início e "suspenso em ... e completado em ..." (D-259; 2018,
 temporada juntas (`importar.juntar_grafias_temporada` e `explicacoes.GRAFIAS`, 175 dos 182 pares; o nome mais
 completo); o número de homônimo da Wikipédia fora do nome ("Nyi Nyi Aung (Hantharwady, n. 2)"); o artilheiro só com duas
 fontes independentes (D-75): a Golden Boot da Wikipédia e o transfermarkt em 2017, 2019 e 2025/26, a soma dos gols com
-autor (as caixas da Wikipédia) e o transfermarkt em 2022 (2018 fica de fora: o transfermarkt dá 17 ao Mpande e ao
-Sylla); D-319: 2016 Southern Myanmar, 2018 Chinland e 2024/25 Rakhine United com a marca de rebaixado e a nota (ficaram
+autor (as caixas da Wikipédia) e o transfermarkt em 2022 e, pela D-324 (caso 3), em 2018 (o transfermarkt dá 17 ao
+Mpande e ao Sylla; fica o Mpande com os 18 da soma, que cobre 98,7% dos gols); D-319: 2016 Southern Myanmar, 2018 Chinland e 2024/25 Rakhine United com a marca de rebaixado e a nota (ficaram
 pela desistência de outro); a cidade de época do Shan United (o Kanbawza, em Yangon até 2008/09).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com todos os jogos); a tabela
@@ -294,6 +294,7 @@ da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, os da m
 - Wikipédia: 132 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 131 placares iguais, 0 diferentes.
 - Diferenças: 2018-03-04 Zwekapin United 3-2 Sagaing United (ogol 1-0); 2018-07-01 Sagaing United 0-1 Zwekapin United (ogol 2-3); tabela RSSSF x Wikipédia, Zwekapin United: 22 11-4-7 30-21 x 22 12-4-6 30-21; tabela RSSSF x Wikipédia, Yadanarbon: 22 9-7-6 47-30 x 22 9-7-6 37-30; tabela RSSSF x Wikipédia, Ayeyawady United: 22 8-5-9 38-45 x 22 8-6-8 38-45; tabela RSSSF x Wikipédia, Rakhine United: 22 8-4-10 34-36 x 22 8-4-10 34-30; tabela RSSSF x Wikipédia, Myawady: 22 0-2-20 12-68 x 22 0-2-20 12-66.
+- Artilheiro: Joseph Mpande (Hantharwady United), 18.
 
 ### 2019
 

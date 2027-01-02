@@ -975,7 +975,25 @@ def main() -> None:
                                      "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}; caixas de jogo da "
                                               f"Wikipédia en) e transfermarkt (M League, torschuetzenliste: {nome_tm}, {topo})"
                                               + ("; a Golden Boot da Wikipédia dá o mesmo" if bate_w else
-                                                 f"; a Golden Boot da Wikipédia dá {w[0]} ({w[1]})" if w else "") + " (D-75)"})
+                                                 f"; a Golden Boot da Wikipédia dá {w[0]} ({w[1]})" if w else "")
+                                              + " (a mesma Wikipédia das caixas: não conta como 2ª fonte) (D-75)"})
+                elif tm and all(p_ in [n for n, _, _ in tm] for p_ in lideres):
+                    # D-324 caso 3 (D-253), 02/01/2027: o transfermarkt confirma o jogador com outro número (ou empatado
+                    # com outro): fica o número da soma, que cobre 95% ou mais dos gols, com os outros números na fonte
+                    bate_w = w and _tipografia(w[0]) in [_tipografia(x) for x in lideres] and w[1] == topo
+                    outros = [x for n, x, _ in tm if n not in lideres]
+                    for p_ in lideres:
+                        nome_tm, n_tm = next((x, g_) for n, x, g_ in tm if n == p_)
+                        ar_l.append({"temporada": tp, "jogador": p_, "clube": por[p_].most_common(1)[0][0], "gols": topo,
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}; caixas de jogo da "
+                                              f"Wikipédia en): {p_}, {topo}; o transfermarkt (M League, torschuetzenliste) "
+                                              f"confere o jogador com outro número: {nome_tm}, {n_tm}"
+                                              + (f" (empatado com {', '.join(outros)}, que a soma dá com menos)" if outros
+                                                 else "")
+                                              + ("; a Golden Boot da Wikipédia dá o mesmo da soma" if bate_w else
+                                                 f"; a Golden Boot da Wikipédia dá {w[0]} ({w[1]})" if w else "")
+                                              + " (a mesma Wikipédia das caixas: não conta como 2ª fonte); fica o número "
+                                                "da soma, que cobre 95% ou mais dos gols (D-253, D-324)"})
                 else:
                     ed_l[-1]["observacao"] = "; ".join(x for x in (ed_l[-1]["observacao"], (
                         f"artilheiro: a soma dos gols com autor ({autores_ed} de {gols_ed}; caixas de jogo da Wikipédia en) "
