@@ -22,6 +22,11 @@
   página (explicacoes.REBAIXADO).
 - Artilheiros (D-75 e D-253, 30/12/2026): a soma dos gols com autor (com 95% ou mais dos gols) só fica onde outra fonte
   confirma o nome (explicacoes.ARTILHEIRO_CONFERE); as outras saem, com a nota (ARTILHEIRO_FORA).
+- Revisão de 02/01/2027: o TC Sports Club x Club Eagles de 30/11/2018 em 4-4 (D-315; explicacoes.PLACAR_CORRIGE), com
+  a tabela da RSSSF corrigida na classificação (TABELA_CORRIGE: vice Maziya, Club Eagles 3º; a tabela publicada fica
+  como a RSSSF dá; MDV1-001); o artilheiro de 2025/26 com o transfermarkt (ARTILHEIRO_SO, MDV1-002); o mando de 9 jogos
+  de 2023 pelo ogol e pelo Soccerway (MANDO_TROCA, MDV1-003); as grafias do mesmo jogador (GRAFIA_AUTOR) e a cidade de
+  época do Thoddoo FC (CIDADE_EPOCA), regras comuns (d) e (g).
 
 Uso: python coleta/mdv-1/importar.py [temporada ...]   (ex.: 2003 2019/20)
 """
@@ -40,7 +45,8 @@ sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 from campeoes import lista, nacional  # noqa: E402
 from clubes_mdv import CLUBES, PAISES  # noqa: E402
-from explicacoes import ARTILHEIRO_CONFERE, ARTILHEIRO_FORA, DATA_CAIXA, JOGO_CORRIGE, PUNICAO, REBAIXADO, TABELA_RSSSF, VICE  # noqa: E402
+from explicacoes import (ARTILHEIRO_CONFERE, ARTILHEIRO_FORA, ARTILHEIRO_SO, CIDADE_EPOCA, DATA_CAIXA, GRAFIA_AUTOR, JOGO_CORRIGE, MANDO_TROCA,  # noqa: E402
+                         PLACAR_CORRIGE, PUNICAO, REBAIXADO, TABELA_CORRIGE, TABELA_RSSSF, VICE)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -158,13 +164,40 @@ def edicao(of: dict) -> dict:
     r["obs"] += [v for k, v in TABELA_RSSSF.items() if k == tp or k.startswith(tp + "/")]
     if tp in ARTILHEIRO_FORA:
         r["obs"].append(ARTILHEIRO_FORA[tp])
+    if tp in ARTILHEIRO_SO:
+        r["obs"].append("artilheiro: " + ARTILHEIRO_CONFERE[tp])
     fid = F.ler_rsssf.ARQUIVO[tp][:-5]
     lidas = [(f, F.rsssf_fase(tp, f, tr)) for f, tr in F.trechos(tp)]
     finais = [(f, x["tabelas"][-1]) for f, x in lidas]
     pv = pontos_vitoria(finais[0][1])
     r["pv"] = pv
+    # a tabela publicada fica como a RSSSF dá; a classificação e a conferência com os números do placar corrigido
+    # (explicacoes.TABELA_CORRIGE), na ordem de novo pelos pontos, saldo e gols pró
+    finais_pub = finais
+    if tp in TABELA_CORRIGE:
+        novas = []
+        for f, tab in finais:
+            t2 = [dict(x, **TABELA_CORRIGE[tp].get(x["clube"], {})) for x in tab]
+            com = sorted((x for x in t2 if x["pos"] is not None),
+                         key=lambda x: (-x["pontos"], -(x["gp"] - x["gc"]), -x["gp"]))
+            t2 = [dict(x, pos=i) for i, x in enumerate(com, 1)] + [x for x in t2 if x["pos"] is None]
+            novas.append((f, t2))
+        finais = novas
     for f, x in lidas:
         r["jogos"] += x["jogos"]
+    for j in r["jogos"]:   # placar e mando da lista da RSSSF corrigidos com a prova (explicacoes.py)
+        c = PLACAR_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if c:
+            j["obs"].append(f"placar corrigido ({j['gm']}-{j['gv']} na lista da RSSSF): " + c["motivo"])
+            r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): {c['gm']}-{c['gv']}; " + c["motivo"])
+            j.update(gm=c["gm"], gv=c["gv"])
+        m = MANDO_TROCA.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if m:
+            j["obs"].append(f"{m} (RSSSF: {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']})")
+            j.update(mandante=j["visitante"], visitante=j["mandante"], gm=j["gv"], gv=j["gm"])
+    if any(k[0] == tp for k in MANDO_TROCA):
+        r["obs"].append(f"{sum(k[0] == tp for k in MANDO_TROCA)} jogos com o mando do ogol e do Soccerway (a RSSSF dá o "
+                        "outro clube como mandante; todos os jogos no Estádio Nacional de Malé)")
     og = F.ogol(tp)
     for j in og:   # correções com prova (explicacoes.JOGO_CORRIGE)
         c = JOGO_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
@@ -237,7 +270,7 @@ def edicao(of: dict) -> dict:
                     r["difs"].append(f"tabela, {f['fase']}, {x['clube']}: RSSSF {pub}, jogos { {kk: cc.get(kk) for kk in pub} }")
         else:
             _confere(r, f["fase"], tab, calc_js, pv)
-        for x in tab:
+        for x in finais_pub[k][1]:
             r["pub"].append({"fase": f["fase"], "grupo": "", "posicao": x["pos"], "nome_fonte": x["nome"], "clube": x["clube"],
                              "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                              "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
@@ -272,6 +305,16 @@ def edicao(of: dict) -> dict:
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
     caixas_wiki(tp, r["jogos"], r)
+    n_graf = 0
+    for j in r["jogos"]:   # duas grafias do mesmo jogador (explicacoes.GRAFIA_AUTOR; regra comum (d))
+        for g in j["gols"]:
+            x = GRAFIA_AUTOR.get((tp, g["clube"], g["jogador"]))
+            if x:
+                g["jogador"] = x[0]
+                n_graf += 1
+    if n_graf:
+        r["obs"].append(f"{n_graf} gol(s) com a grafia do autor juntada à outra do mesmo jogador no mesmo clube "
+                        "(letra trocada, espaço ou apóstrofo)")
     r["clf"] = classificacao(tp, of, finais, pv, r)
     r["n"] = len(r["clf"])
     r["fases"] = [(f["fase"], "liga", "pontos_corridos", "") for f, _ in finais]
@@ -434,6 +477,9 @@ def classificacao(tp: str, of: dict, finais: list[tuple[dict, list[dict]]], pv: 
         if (tp, x["clube"]) in REBAIXADO:   # a queda na repescagem ou numa nota (conferência de 30/12/2026)
             caiu = True
             obs = "; ".join(o for o in (obs, REBAIXADO[(tp, x["clube"])]) if o)
+        for de, ate, cid, prova in CIDADE_EPOCA.get(x["clube"], []):   # D-29 a
+            if de <= int(tp[:4]) <= ate:
+                obs = "; ".join(o for o in (obs, f"cidade do clube nesta temporada: {cid} ({prova})") if o)
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"],
                     "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
                     "ajuste_pontos": ajuste, "situacao": "campeao" if x["clube"] == camp else "rebaixado" if caiu else "",
@@ -553,7 +599,7 @@ def main() -> None:
             if por:
                 topo = max(sum(c.values()) for c in por.values())
                 for p_, c in por.items():
-                    if sum(c.values()) == topo:
+                    if sum(c.values()) == topo and (tp not in ARTILHEIRO_SO or p_ in ARTILHEIRO_SO[tp]):
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
                                      "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}); " + ARTILHEIRO_CONFERE[tp]})
         esp_tot = r["esperados"]

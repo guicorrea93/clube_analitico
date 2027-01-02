@@ -64,7 +64,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,3,Victory Sports Club,12,5,5,2,24,11,20,,,RSSSF (Segunda fase; a tabela da segunda fase soma as duas),
 2008,4,New Radiant,12,6,2,4,28,19,20,,,RSSSF (Segunda fase; a tabela da segunda fase soma as duas),
 2008,5,Vyansa,12,3,4,5,16,15,13,,rebaixado,RSSSF (Segunda fase; a tabela da segunda fase soma as duas),"rebaixado na repescagem (RSSSF, ""Promotion/Relegation Tournament"": ""4.Vyansa 3 0 1 2 2- 4 1 Relegated""); não joga a 2009"
-2008,6,Thoddoo FC,12,3,2,7,19,38,11,,,RSSSF (Segunda fase; a tabela da segunda fase soma as duas),
+2008,6,Thoddoo FC,12,3,2,7,19,38,11,,,RSSSF (Segunda fase; a tabela da segunda fase soma as duas),"cidade do clube nesta temporada: Kalhaidhoo (atol Laamu) (como Kalhaidhoo ZJ; a RSSSF de 2010: ""Kalhaidhoo ZJ were renamed Thoddoo FC"", e a Wikipédia dá o apelido ""Kalhaidhoo ZJ"" ao Thoddoo FC: o mesmo clube, D-29 a; em 2010, Thoddoo (atol Alif Alif))"
 2008,7,Maziya,7,2,1,4,9,14,7,,,RSSSF (Primeira fase),não passou da primeira fase (os números da primeira fase)
 2008,8,Thinadhoo ZC,7,0,0,7,5,31,0,,,RSSSF (Primeira fase),não passou da primeira fase (os números da primeira fase)
 2009,1,VB Addu FC,18,13,4,1,69,15,43,,campeao,RSSSF,
@@ -73,7 +73,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009,4,New Radiant,18,6,5,7,31,33,23,,,RSSSF,
 2009,5,Club All Youth Linkage,18,4,8,6,33,33,20,,,RSSSF,
 2009,6,Club Valencia,18,4,4,10,30,37,16,,,RSSSF,
-2009,7,Thoddoo FC,18,1,2,15,9,94,5,,,RSSSF,
+2009,7,Thoddoo FC,18,1,2,15,9,94,5,,,RSSSF,"cidade do clube nesta temporada: Kalhaidhoo (atol Laamu) (como Kalhaidhoo ZJ; a RSSSF de 2010: ""Kalhaidhoo ZJ were renamed Thoddoo FC"", e a Wikipédia dá o apelido ""Kalhaidhoo ZJ"" ao Thoddoo FC: o mesmo clube, D-29 a; em 2010, Thoddoo (atol Alif Alif))"
 2010,1,VB Addu FC,21,16,5,0,66,17,53,,campeao,RSSSF,
 2010,2,Victory Sports Club,21,12,6,3,35,16,42,,,RSSSF,
 2010,3,Maziya,21,10,8,3,35,17,38,,,RSSSF,
@@ -138,9 +138,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2017,6,SH. Milandhoo,14,3,5,6,18,26,14,,,RSSSF,
 2017,7,AA. Maalhos,14,2,3,9,18,40,9,,,RSSSF,
 2017,8,DH. Kudahuvadhoo,14,0,3,11,6,40,3,,,RSSSF,
-2018,1,TC Sports Club,16,13,0,3,52,12,39,,campeao,RSSSF,
-2018,2,Club Eagles,16,12,2,2,62,12,38,,,RSSSF,
-2018,3,Maziya,16,12,2,2,51,17,38,,,RSSSF,
+2018,1,TC Sports Club,16,13,1,2,53,12,40,,campeao,RSSSF,
+2018,2,Maziya,16,12,2,2,51,17,38,,,RSSSF,
+2018,3,Club Eagles,16,11,3,2,62,13,36,,,RSSSF,
 2018,4,New Radiant,16,8,4,4,44,22,28,,,RSSSF,
 2018,5,Club Green Streets,16,8,2,6,35,29,26,,,RSSSF,
 2018,6,Nilandhoo SC,16,4,1,11,20,60,13,,,RSSSF,

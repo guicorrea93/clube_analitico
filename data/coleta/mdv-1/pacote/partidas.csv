@@ -1036,7 +1036,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0070,2018,Liga,,16,2018-11-29,,Foakaidhoo FC,Nilandhoo SC,0,4,,,,,,,RSSSF,maled2018,,
 2018-0071,2018,Liga,,16,2018-11-29,,Club Green Streets,Victory Sports Club,4,2,,,,,,,RSSSF,maled2018,,
 2018-0072,2018,Liga,,16,2018-11-30,,Maziya,New Radiant,4,4,,,,,,,RSSSF,maled2018,,
-2018-0073,2018,Liga,,16,2018-11-30,,TC Sports Club,Club Eagles,3,4,,,,,,,RSSSF,maled2018,,
+2018-0073,2018,Liga,,16,2018-11-30,,TC Sports Club,Club Eagles,4,4,,,,,,,RSSSF,maled2018,,"placar corrigido (3-4 na lista da RSSSF): D-315: 4-4 pelo relatório do raajje.mv de 01/12/2018 (raajje.mv/45571, ""tying 4-4 in the last match with Club Eagles"", gol a gol), pelo Soccerway e pela caixa de jogo da Wikipédia; RSSSF: 3-4"
 201920-0001,2019/20,Primeira fase,,1,2019-06-14,,Nilandhoo SC,Da Grande SC,0,2,,,,,,,RSSSF,maled2019,,
 201920-0002,2019/20,Primeira fase,,1,2019-06-15,,TC Sports Club,Victory Sports Club,4,0,,,,,,,RSSSF,maled2019,,
 201920-0003,2019/20,Primeira fase,,1,2019-06-15,,Foakaidhoo FC,United Victory,2,1,,,,,,,RSSSF,maled2019,,
@@ -1294,22 +1294,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0028,2023,Liga,,7,2023-08-04,,Maziya,Club Eagles,2,2,,,,,,,RSSSF,maled2023,,
 2023-0029,2023,Liga,,8,2023-08-08,,United Victory,Club Valencia,2,1,,,,,,,RSSSF,maled2023,,
 2023-0030,2023,Liga,,8,2023-08-08,,TC Sports Club,Club Green Streets,2,0,,,awd,,,,RSSSF,maled2023,,decidido fora de campo: placar dado (RSSSF: awarded 2-0)
-2023-0031,2023,Liga,,8,2023-08-09,,Buru Sports Club,Super United Sports,0,2,,,,,,,RSSSF,maled2023,,
-2023-0032,2023,Liga,,9,2023-08-23,,Super United Sports,Maziya,0,3,,,,,,,RSSSF,maled2023,,
-2023-0033,2023,Liga,,9,2023-08-23,,Buru Sports Club,Club Eagles,0,5,,,,,,,RSSSF,maled2023,,
-2023-0034,2023,Liga,,9,2023-08-24,,United Victory,TC Sports Club,0,3,,,,,,,RSSSF,maled2023,,
+2023-0031,2023,Liga,,8,2023-08-09,,Super United Sports,Buru Sports Club,2,0,,,,,,,RSSSF,maled2023,,"mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: Buru Sports Club 0-2 Super United Sports)"
+2023-0032,2023,Liga,,9,2023-08-23,,Maziya,Super United Sports,3,0,,,,,,,RSSSF,maled2023,,"mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: Super United Sports 0-3 Maziya)"
+2023-0033,2023,Liga,,9,2023-08-23,,Club Eagles,Buru Sports Club,5,0,,,,,,,RSSSF,maled2023,,"mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: Buru Sports Club 0-5 Club Eagles)"
+2023-0034,2023,Liga,,9,2023-08-24,,TC Sports Club,United Victory,3,0,,,,,,,RSSSF,maled2023,,"mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: United Victory 0-3 TC Sports Club)"
 2023-0035,2023,Liga,,9,2023-08-24,,Club Green Streets,Club Valencia,2,2,,,,,,,RSSSF,maled2023,,
-2023-0036,2023,Liga,,10,2023-08-28,,Club Green Streets,Club Eagles,0,8,,,,,,,RSSSF,maled2023,,
+2023-0036,2023,Liga,,10,2023-08-28,,Club Eagles,Club Green Streets,8,0,,,,,,,RSSSF,maled2023,,"mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: Club Green Streets 0-8 Club Eagles)"
 2023-0037,2023,Liga,,10,2023-08-28,,Super United Sports,United Victory,2,0,,,,,,,RSSSF,maled2023,,
 2023-0038,2023,Liga,,10,2023-08-29,,Buru Sports Club,TC Sports Club,0,1,,,,,,,RSSSF,maled2023,,
 2023-0039,2023,Liga,,10,2023-08-29,,Club Valencia,Maziya,0,2,,,awd,,,,RSSSF,maled2023,,decidido fora de campo: placar dado (RSSSF: awarded 0-2)
-2023-0040,2023,Liga,,11,2023-11-16,,United Victory,Club Eagles,1,8,,,,,,,RSSSF,maled2023,,
-2023-0041,2023,Liga,,12,2023-11-19,,TC Sports Club,Club Eagles,1,2,,,,,,,RSSSF,maled2023,,
-2023-0042,2023,Liga,,12,2023-11-19,,United Victory,Maziya,0,11,,,,,,,RSSSF,maled2023,,
+2023-0040,2023,Liga,,11,2023-11-16,,Club Eagles,United Victory,8,1,,,,,,,RSSSF,maled2023,,"mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: United Victory 1-8 Club Eagles)"
+2023-0041,2023,Liga,,12,2023-11-19,,Club Eagles,TC Sports Club,2,1,,,,,,,RSSSF,maled2023,,"mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: TC Sports Club 1-2 Club Eagles)"
+2023-0042,2023,Liga,,12,2023-11-19,,Maziya,United Victory,11,0,,,,,,,RSSSF,maled2023,,"mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: United Victory 0-11 Maziya)"
 2023-0043,2023,Liga,,13,2023-11-23,,Super United Sports,Club Eagles,2,5,,,,,,,RSSSF,maled2023,,
 2023-0044,2023,Liga,,14,2023-12-01,,Super United Sports,TC Sports Club,5,0,,,,,,,RSSSF,maled2023,,
 2023-0045,2023,Liga,,14,2023-12-02,,Buru Sports Club,United Victory,3,4,,,,,,,RSSSF,maled2023,,
-2023-0046,2023,Liga,,11,2023-12-05,,Buru Sports Club,Maziya,0,6,,,,,,,RSSSF,maled2023,,
+2023-0046,2023,Liga,,11,2023-12-05,,Maziya,Buru Sports Club,6,0,,,,,,,RSSSF,maled2023,,"mando pelo ogol e pelo Soccerway (as duas fontes dão o outro clube como mandante; a RSSSF, este; todos os jogos no Estádio Nacional de Malé, o mando é só de nome) (RSSSF: Buru Sports Club 0-6 Maziya)"
 2023-0047,2023,Liga,,13,2023-12-15,,TC Sports Club,Maziya,0,4,,,,,,,RSSSF,maled2023,,
 2023-0048,2023,Liga,,8,2023-12-19,,Club Eagles,Maziya,0,1,,,,,,,RSSSF,maled2023,,
 2023-0049,2023,Liga,,11,,,TC Sports Club,Club Valencia,2,0,,,awd,,,,RSSSF,maled2023,,decidido fora de campo: placar dado (RSSSF: awarded 2-0)

@@ -18,7 +18,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0005,Veymandoo ZJ,Ibrahim Amir,54,,normal,RSSSF
 2001-0006,VB Addu FC,Adam Abdul Lathif,3,,normal,RSSSF
 2001-0006,VB Addu FC,Ibrahim Fazeel,67,,normal,RSSSF
-2001-0007,Victory Sports Club,Fridayb Grebni,11,,normal,RSSSF
+2001-0007,Victory Sports Club,Friday Grebni,11,,normal,RSSSF
 2001-0007,Victory Sports Club,Fidadi Mohamed,15,,normal,RSSSF
 2001-0007,Victory Sports Club,Fidadi Mohamed,25,,normal,RSSSF
 2001-0007,Victory Sports Club,Fidadi Mohamed,46,,normal,RSSSF
@@ -51,7 +51,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0012,Club Valencia,Ali Umar,89,,normal,RSSSF
 2001-0012,Hurriyya SC,Mausoom Abdul Ghafoor,47,,normal,RSSSF
 2001-0013,Victory Sports Club,Ibrahim Shiyam,55,,normal,RSSSF
-2001-0013,VB Addu FC,Hassan Thaufeeg,75,,normal,RSSSF
+2001-0013,VB Addu FC,Hassan Thaufeeq,75,,normal,RSSSF
 2001-0014,Club Valencia,Ahmed Naseem,1,,normal,RSSSF
 2001-0014,Club Valencia,Ali Umar,11,,normal,RSSSF
 2001-0014,Club Valencia,Ali Umar,66,,normal,RSSSF
@@ -183,7 +183,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0029,Hurriyya SC,Ali Hashim,,,normal,RSSSF
 2002-0029,Hurriyya SC,Ahmed Samah,,,normal,RSSSF
 2002-0029,Hurriyya SC,Adam Lareef,,,normal,RSSSF
-2002-0030,VB Addu FC,Adam Abdul Latheef,59,,normal,RSSSF
+2002-0030,VB Addu FC,Adam Abdul Lathif,59,,normal,RSSSF
 2002-0030,Veymandoo ZJ,Ahmed Riyaz,65,,normal,RSSSF
 2002-0031,Victory Sports Club,Nafiu Mohamed,6,,normal,RSSSF
 2002-0031,Victory Sports Club,Ibrahim Shiyam,72,,normal,RSSSF
@@ -212,7 +212,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0037,Club Valencia,Asad Abdul Ghany,90,1,normal,RSSSF
 2002-0037,Hurriyya SC,Adam Lareef,15,,normal,RSSSF
 2002-0037,Hurriyya SC,Adam Lareef,51,,normal,RSSSF
-2002-0037,Hurriyya SC,Irahim Saqib,38,,normal,RSSSF
+2002-0037,Hurriyya SC,Ibrahim Saqib,38,,normal,RSSSF
 2002-0038,Victory Sports Club,Segno Rafael,,,normal,RSSSF
 2002-0038,Victory Sports Club,Segno Rafael,,,normal,RSSSF
 2002-0038,Victory Sports Club,Segno Rafael,,,normal,RSSSF
@@ -416,15 +416,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0016,Club Valencia,Ali Ashfaq,70,,normal,RSSSF
 2004-0016,Club Valencia,Mukhtar Naseer,86,,normal,RSSSF
 2004-0017,VB Addu FC,Ali Umar,35,,normal,RSSSF
-2004-0017,Hurriyya SC,E.E.Efeanyi,5,,normal,RSSSF
-2004-0017,Hurriyya SC,E.E.Efeanyi,15,,normal,RSSSF
+2004-0017,Hurriyya SC,E.E. Efeanyi,5,,normal,RSSSF
+2004-0017,Hurriyya SC,E.E. Efeanyi,15,,normal,RSSSF
 2004-0017,Hurriyya SC,Ahmed Samaau,10,,normal,RSSSF
 2004-0017,Hurriyya SC,Atheef Ahmed,24,,normal,RSSSF
-2004-0018,New Radiant,Boykov Simeonov,9,,penalti,RSSSF
-2004-0018,New Radiant,Boykov Simeonov,33,,penalti,RSSSF
+2004-0018,New Radiant,Boykov Simeunov,9,,penalti,RSSSF
+2004-0018,New Radiant,Boykov Simeunov,33,,penalti,RSSSF
 2004-0018,Guraidhoo ZJ,Ali Shameem,6,,penalti,RSSSF
 2004-0018,Guraidhoo ZJ,Ahmed Wadeeu,40,,normal,RSSSF
-2004-0019,Victory Sports Club,Oronji O.Patrick,34,,normal,RSSSF
+2004-0019,Victory Sports Club,Oronji O. Patrick,34,,normal,RSSSF
 2004-0019,Victory Sports Club,Nafiu Mohamed,57,,normal,RSSSF
 2004-0019,Victory Sports Club,Ismail Shareef,90,1,normal,RSSSF
 2004-0020,Club Valencia,Anwar Abdul Ghanee,9,,normal,RSSSF
@@ -545,7 +545,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0006,Vyansa,Kofi Debrah,6,,normal,RSSSF
 2007-0006,Vyansa,Abdulla Muaz,82,,normal,RSSSF
 2007-0006,Foakaidhoo FC,Ibrahim Rasheed,90,,normal,RSSSF
-2007-0007,New Radiant,Ashfaag,67,,normal,RSSSF
+2007-0007,New Radiant,Ashfaaq,67,,normal,RSSSF
 2007-0007,New Radiant,Thoriq,88,,normal,RSSSF
 2007-0008,Maziya,Ahmed Rasheed,22,,normal,RSSSF
 2007-0008,FVD Vilufushi,Kelechi,60,,normal,RSSSF
@@ -634,9 +634,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0036,Club Valencia,Azim,33,,normal,RSSSF
 2007-0037,New Radiant,Shamveel,5,,normal,RSSSF
 2007-0037,New Radiant,Thoriq,30,,normal,RSSSF
-2007-0037,New Radiant,Ashfaag,44,,normal,RSSSF
-2007-0037,New Radiant,Ashfaag,55,,normal,RSSSF
-2007-0037,New Radiant,Ashfaag,58,,normal,RSSSF
+2007-0037,New Radiant,Ashfaaq,44,,normal,RSSSF
+2007-0037,New Radiant,Ashfaaq,55,,normal,RSSSF
+2007-0037,New Radiant,Ashfaaq,58,,normal,RSSSF
 2007-0037,New Radiant,Idris,77,,normal,RSSSF
 2007-0037,Maziya,Chandradasa,62,,normal,RSSSF
 2007-0037,Maziya,Chandradasa,79,,normal,RSSSF
@@ -730,7 +730,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0021,Thoddoo FC,Keneth Onu,17,,normal,RSSSF
 2008-0022,VB Addu FC,Adam Sipos,13,,normal,RSSSF
 2008-0022,VB Addu FC,Azim Hussain,18,,normal,RSSSF
-2008-0022,VB Addu FC,Peter Ogbodogbo Onome Peter,45,,normal,RSSSF
+2008-0022,VB Addu FC,Peter Ogbodogbo Onome,45,,normal,RSSSF
 2008-0022,VB Addu FC,Ahmed Nihal,76,,normal,RSSSF
 2008-0022,Maziya,Ibrahim Nimaz,80,,normal,RSSSF
 2008-0023,Club Valencia,Nkemi A Rim Marcelin,15,,normal,RSSSF
@@ -755,7 +755,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0027,Victory Sports Club,Ibrahim Fazeel,55,,normal,RSSSF
 2008-0027,Victory Sports Club,Hassan Adham,40,,normal,RSSSF
 2008-0027,Victory Sports Club,Ashad Ali,42,,normal,RSSSF
-2008-0028,Club Valencia,Mukhuthar Naseer,53,,normal,RSSSF
+2008-0028,Club Valencia,Mukhthar Naseer,53,,normal,RSSSF
 2008-0028,Club Valencia,Shafiu Ahmed,69,,normal,RSSSF
 2008-0028,Club Valencia,Mohamed Arif,77,,normal,RSSSF
 2008-0028,Club Valencia,Yameen Ibrahim,90,,normal,RSSSF
@@ -911,7 +911,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0031,Victory Sports Club,Hassan Adham,1,,normal,RSSSF
 2009-0031,Victory Sports Club,Ibrahim Fazeel,51,,normal,RSSSF
 2009-0031,Victory Sports Club,Ibrahim Abdulla,61,,normal,RSSSF
-2009-0031,Club All Youth Linkage,Ahmed Lateef,14,,normal,RSSSF
+2009-0031,Club All Youth Linkage,Ahmed Latheef,14,,normal,RSSSF
 2009-0031,Club All Youth Linkage,Abdulla Rasheed Mahir,18,,normal,RSSSF
 2009-0031,Club All Youth Linkage,Mohamed Fasir,23,,normal,RSSSF
 2009-0033,Maziya,Ali Nafiu,40,,normal,RSSSF
@@ -998,10 +998,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0050,VB Addu FC,Ahmed Niyaz,46,,normal,RSSSF
 2009-0050,VB Addu FC,Mohamed Hussain,57,,normal,RSSSF
 2009-0050,VB Addu FC,Ali Ashfaq,69,,normal,RSSSF
-2009-0050,Club Valencia,Ahmed Toriq,6,,normal,RSSSF
+2009-0050,Club Valencia,Ahmed Thoriq,6,,normal,RSSSF
 2009-0051,New Radiant,Samuel Tye Smith,31,,normal,RSSSF
 2009-0051,Club All Youth Linkage,Ahmed Latheef,1,,normal,RSSSF
-2009-0051,Club All Youth Linkage,Mohamid Fasir,15,,normal,RSSSF
+2009-0051,Club All Youth Linkage,Mohamed Fasir,15,,normal,RSSSF
 2009-0051,Club All Youth Linkage,Santosh Shahukhala,78,,normal,RSSSF
 2009-0051,Club All Youth Linkage,Santosh Shahukhala,90,,normal,RSSSF
 2009-0052,Maziya,Ali Nafiu,20,,normal,RSSSF
@@ -1022,7 +1022,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0053,VB Addu FC,Ali Ashfaq,50,,normal,RSSSF
 2009-0053,VB Addu FC,Ali Ashfaq,60,,normal,RSSSF
 2009-0053,VB Addu FC,Eysa Aleem,76,,normal,RSSSF
-2009-0053,VB Addu FC,Abu Demsond Mansaray,83,,normal,RSSSF
+2009-0053,VB Addu FC,Abu Desmond Mansaray,83,,normal,RSSSF
 2009-0054,Victory Sports Club,Mohamed Umair,50,,normal,RSSSF
 2009-0054,Victory Sports Club,Ibrahim Fazeel,51,,normal,RSSSF
 2009-0055,Club All Youth Linkage,Jumanu Rai,24,,normal,RSSSF
@@ -1033,7 +1033,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0057,New Radiant,Ahmed Mohamed,45,,normal,RSSSF
 2009-0057,New Radiant,Samuel Tye Smith,47,,normal,RSSSF
 2009-0058,VB Addu FC,Abdulla Haneef,34,,normal,RSSSF
-2009-0058,VB Addu FC,Abu Demsond Mansaray,38,,normal,RSSSF
+2009-0058,VB Addu FC,Abu Desmond Mansaray,38,,normal,RSSSF
 2009-0058,New Radiant,Akram Abdul Ghani,44,,penalti,RSSSF
 2009-0059,Club Valencia,Ibrahim Shiyam,12,,normal,RSSSF
 2009-0059,Club Valencia,Onu Keneth,22,,normal,RSSSF
@@ -1041,7 +1041,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0059,Club Valencia,Ahmed Thoriq,36,,normal,RSSSF
 2009-0059,Club Valencia,Ibrahim Rasheed,54,,contra,RSSSF
 2009-0059,Thoddoo FC,Ibrahim Saugath,64,,normal,RSSSF
-2009-0060,Victory Sports Club,Ismael Easa,54,,normal,RSSSF
+2009-0060,Victory Sports Club,Ismail Easa,54,,normal,RSSSF
 2009-0061,Club All Youth Linkage,Jumanu Rai,48,,normal,RSSSF
 2009-0061,Club All Youth Linkage,Abdul Muhaimin Mohamed,72,,normal,RSSSF
 2009-0061,Club Valencia,Mohamed Jameel,23,,normal,RSSSF
@@ -1072,8 +1072,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0003,Club Eagles,Shinaz Hilmy,75,,normal,Wikipédia
 2012-0004,Club Valencia,Salomon Wisdom,71,,normal,Wikipédia
 2012-0005,Maziya,Ahmed Rasheed,18,,normal,Wikipédia
-2012-0005,Maziya,Asadhulla Abdhulla,32,,normal,Wikipédia
-2012-0005,Maziya,Asadhulla Abdhulla,62,,normal,Wikipédia
+2012-0005,Maziya,Assadhulla Abdulla,32,,normal,Wikipédia
+2012-0005,Maziya,Assadhulla Abdulla,62,,normal,Wikipédia
 2012-0006,New Radiant,Ahmed Abdulla,34,,normal,Wikipédia
 2012-0006,New Radiant,Ali Ashfaq,43,,normal,Wikipédia
 2012-0006,New Radiant,Ibrahim Fazeel,50,,penalti,Wikipédia
@@ -1123,7 +1123,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0022,Club Valencia,Quincy Osei,55,,normal,Wikipédia
 2012-0022,Club Valencia,Quincy Osei,71,,normal,Wikipédia
 2012-0024,VB Addu FC,Nafiu,50,,normal,Wikipédia
-2012-0024,Maziya,Asadhulla Abdhulla,11,,normal,Wikipédia
+2012-0024,Maziya,Assadhulla Abdulla,11,,normal,Wikipédia
 2012-0024,Maziya,Ahmed Rasheed,65,,penalti,Wikipédia
 2012-0025,Club Eagles,Assad Abdul Ghanee,2,,normal,Wikipédia
 2012-0026,Vyansa,Abdul Muhaimin Mohamed,14,,normal,Wikipédia
@@ -1239,8 +1239,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0016,New Radiant,Ali Fasir,89,,normal,Wikipédia
 2014-0016,New Radiant,Ibrahim Fazeel,79,,normal,Wikipédia
 2014-0016,Club Eagles,Hassan Adhuham,33,,normal,Wikipédia
-2014-0017,Victory Sports Club,Hissain Shimaz,11,,normal,Wikipédia
-2014-0017,Victory Sports Club,Hissain Shimaz,13,,normal,Wikipédia
+2014-0017,Victory Sports Club,Hussain Shimaz,11,,normal,Wikipédia
+2014-0017,Victory Sports Club,Hussain Shimaz,13,,normal,Wikipédia
 2014-0017,Victory Sports Club,Chinda Chizi Kaka,48,,normal,Wikipédia
 2014-0018,BG Sports Club,Atapa Kazeem Adeolu,8,,normal,Wikipédia
 2014-0018,BG Sports Club,Ahmed Simhan,45,,normal,Wikipédia
@@ -1342,7 +1342,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0050,New Radiant,Dane Milovanović,80,,normal,Wikipédia
 2014-0050,BG Sports Club,Ahmed Wisham,74,,normal,Wikipédia
 2014-0051,Club Eagles,Hassan Adhuham,14,,normal,Wikipédia
-2014-0051,Club Eagles,Ahmed Imaz,50,,normal,Wikipédia
+2014-0051,Club Eagles,Ahmed Imaaz,50,,normal,Wikipédia
 2014-0051,Club Eagles,Mohamed Muslih,86,,normal,Wikipédia
 2014-0051,Mahibadhoo SC,Abdulla Midhuhath Fahmy,81,,normal,Wikipédia
 2014-0052,Victory Sports Club,Hansley Ambia Van Awilo,80,,normal,Wikipédia
@@ -1367,7 +1367,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0055,Club All Youth Linkage,Stephan Loga Bouga,90,,normal,Wikipédia
 2014-0056,Club Valencia,Ismail Ahmed,66,,normal,Wikipédia
 2014-0057,Club Eagles,Ibrahim Mubeen Ahmed Rasheed,26,,normal,Wikipédia
-2014-0057,Club Eagles,Yasfaad Habeeb,90,,normal,Wikipédia
+2014-0057,Club Eagles,Yasfaadh Habeeb,90,,normal,Wikipédia
 2014-0057,Club Eagles,Imran Nasheed,90,3,normal,Wikipédia
 2014-0058,Maziya,Ahmed Nashid,6,,normal,Wikipédia
 2014-0058,Maziya,Hassan Shifaz,20,,normal,Wikipédia
@@ -1382,7 +1382,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0060,Maziya,Assadhulla Abdulla,63,,normal,Wikipédia
 2014-0060,Maziya,Assadhulla Abdulla,79,,penalti,Wikipédia
 2014-0060,Maziya,Assadhulla Abdulla,90,2,normal,Wikipédia
-2014-0060,Mahibadhoo SC,Ismail Naseer,51,,normal,Wikipédia
+2014-0060,Mahibadhoo SC,Ismail Nazeer,51,,normal,Wikipédia
 2014-0061,Club Eagles,Ismail Easa,28,,normal,Wikipédia
 2014-0061,Club Eagles,Imran Nasheed,44,,normal,Wikipédia
 2014-0061,Club Eagles,Ahmed Nooman,90,,normal,Wikipédia
@@ -1427,7 +1427,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0002,BG Sports Club,Manuel David Carmona Escobedo,81,,normal,Wikipédia
 2015-0002,BG Sports Club,Abdulla Muaz,90,2,normal,Wikipédia
 2015-0003,TC Sports Club,Nafiu,20,,normal,Wikipédia
-2015-0003,TC Sports Club,Rafael Betim Mart,74,,normal,Wikipédia
+2015-0003,TC Sports Club,Rafael Betim Marti,74,,normal,Wikipédia
 2015-0004,Maziya,Asadhulla Abdulla,14,,normal,Wikipédia
 2015-0004,Club Eagles,Ismail Easa,45,1,normal,Wikipédia
 2015-0005,Victory Sports Club,Mohamed Thasneem,25,,normal,Wikipédia
@@ -1436,7 +1436,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0007,Club Valencia,Hussain Shimaz,36,,normal,Wikipédia
 2015-0008,Club Eagles,Hassan Adhuham,13,,normal,Wikipédia
 2015-0008,Club Eagles,Hassan Adhuham,18,,normal,Wikipédia
-2015-0008,Club Eagles,Ahmed Rizuwan,73,,normal,Wikipédia
+2015-0008,Club Eagles,Ahmed Rizuvan,73,,normal,Wikipédia
 2015-0009,Victory Sports Club,Hisam Saleem,52,,normal,Wikipédia
 2015-0009,Victory Sports Club,Ahmed Ziaan,90,,normal,Wikipédia
 2015-0010,Club Eagles,Imran Nasheed,54,,normal,Wikipédia
@@ -1593,7 +1593,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0029,Maziya,Mohamed Umair,85,,normal,Wikipédia
 2017-0029,Maziya,Ismail Easa,88,,normal,Wikipédia
 2017-0030,GDH. Thinadhoo,Ahmed Rizuvan,64,,normal,Wikipédia
-2017-0030,GDH. Thinadhoo,Alexander Hernandez Avila,76,,normal,Wikipédia
+2017-0030,GDH. Thinadhoo,Jose Alexander Hernandez Avila,76,,normal,Wikipédia
 2017-0030,TC Sports Club,Cornelius Stewart,51,,normal,Wikipédia
 2017-0030,TC Sports Club,Cornelius Stewart,57,,normal,Wikipédia
 2017-0030,TC Sports Club,Ibrahim Mahudhee,78,,normal,Wikipédia
@@ -1712,7 +1712,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0009,TC Sports Club,Haisham Hassan,22,,normal,Wikipédia
 2023-0009,TC Sports Club,Zuhair Lamaan,49,,contra,Wikipédia
 2023-0009,TC Sports Club,Aiham Hamdhoon,56,,normal,Wikipédia
-2023-0010,Buru Sports Club,Mohamed Tashmeen,14,,normal,Wikipédia
+2023-0010,Buru Sports Club,Mohamed Thashmeen,14,,normal,Wikipédia
 2023-0010,Buru Sports Club,Ahmed Rasheed,47,,normal,Wikipédia
 2023-0011,Club Green Streets,Ibrahim Hameed,45,1,normal,Wikipédia
 2023-0011,Club Green Streets,Ibrahim Hameed,62,,normal,Wikipédia
@@ -1759,7 +1759,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0022,Club Eagles,Ibrahim Mahudhee Hussain,37,,normal,Wikipédia
 2023-0022,Club Eagles,Ibrahim Mahudhee Hussain,79,,normal,Wikipédia
 2023-0022,Club Eagles,Ahmed Rizuvan,43,,normal,Wikipédia
-2023-0022,Club Green Streets,Ibrahim Hamid,90,5,normal,Wikipédia
+2023-0022,Club Green Streets,Ibrahim Hameed,90,5,normal,Wikipédia
 2023-0023,TC Sports Club,Zayan Naseer,62,,normal,Wikipédia
 2023-0023,Super United Sports,Ahmed Husaam,34,,normal,Wikipédia
 2023-0023,Super United Sports,Ali Nasooh,42,,normal,Wikipédia
@@ -1807,7 +1807,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0037,Super United Sports,Ahmed Hameed,31,,normal,Wikipédia
 2023-0037,Super United Sports,Ibrahim Atheeg Hassan,50,,normal,Wikipédia
 2023-0038,TC Sports Club,Zayan Naseer,33,,normal,Wikipédia
-2023-0040,United Victory,Shanaan Rashaad,80,,normal,Wikipédia
 2023-0040,Club Eagles,Ahmed Rizuvan,5,,normal,Wikipédia
 2023-0040,Club Eagles,Ahmed Rizuvan,18,,normal,Wikipédia
 2023-0040,Club Eagles,Ahmed Rizuvan,47,,normal,Wikipédia
@@ -1816,9 +1815,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0040,Club Eagles,Zuhaan,72,,normal,Wikipédia
 2023-0040,Club Eagles,Zain Zafar,79,,normal,Wikipédia
 2023-0040,Club Eagles,Ibrahim Mahudhee Hussain,90,2,normal,Wikipédia
-2023-0041,TC Sports Club,Zayan Naseer,55,,normal,Wikipédia
+2023-0040,United Victory,Shanaan Rashaad,80,,normal,Wikipédia
 2023-0041,Club Eagles,Ibrahim Mahudhee Hussain,40,,normal,Wikipédia
 2023-0041,Club Eagles,Ahmed Rizuvan,68,,normal,Wikipédia
+2023-0041,TC Sports Club,Zayan Naseer,55,,normal,Wikipédia
 2023-0042,Maziya,Tomoki Wada,19,,normal,Wikipédia
 2023-0042,Maziya,Vojislav Balabanovic,33,,normal,Wikipédia
 2023-0042,Maziya,Vojislav Balabanovic,39,,normal,Wikipédia
@@ -1880,7 +1880,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0004,Odi Sports Club,Ibrahim Waheed Hassan,52,,normal,Wikipédia
 202526-0004,Odi Sports Club,Ahzam Rasheed,76,,normal,Wikipédia
 202526-0004,Odi Sports Club,Muzdhan Hassan,89,,normal,Wikipédia
-202526-0005,Club Green Streets,Obaida Kadum Ahmed,90,6,normal,Wikipédia
+202526-0005,Club Green Streets,Obaida Kadhum Ahmed,90,6,normal,Wikipédia
 202526-0005,Club Valencia,Ethan Ibrahim Zaki,13,,normal,Wikipédia
 202526-0005,Club Valencia,Aboubacar Sylla Sylla,66,,normal,Wikipédia
 202526-0006,Club Eagles,Ibrahim Mahudhee Hussain,6,,normal,Wikipédia
@@ -1908,7 +1908,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0012,United Victory,Hussain Suhadh Suhan,48,,normal,Wikipédia
 202526-0012,United Victory,Hussain Suhadh Suhan,52,,normal,Wikipédia
 202526-0012,United Victory,Hussain Suhadh Suhan,58,,normal,Wikipédia
-202526-0012,United Victory,Ish Aafu Mohamed Firag,84,,normal,Wikipédia
+202526-0012,United Victory,Ish'aaf Mohamed Firaag,84,,normal,Wikipédia
 202526-0013,New Radiant,Ali Fasir,60,,normal,Wikipédia
 202526-0013,New Radiant,Ali Fasir,83,,penalti,Wikipédia
 202526-0014,Club Eagles,Katsuyoshi Kimishima,34,,normal,Wikipédia
@@ -1923,7 +1923,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0015,Victory Sports Club,Hussain Niyaz Mohamed,88,,normal,Wikipédia
 202526-0016,Buru Sports Club,Mohamed Naim,45,5,normal,Wikipédia
 202526-0016,Buru Sports Club,Abdulla Junaid,72,,normal,Wikipédia
-202526-0016,Club Green Streets,Obaida Kadhim Ahmed,90,7,normal,Wikipédia
+202526-0016,Club Green Streets,Obaida Kadhum Ahmed,90,7,normal,Wikipédia
 202526-0017,Maziya,Sergio Mendigutxia,6,,normal,Wikipédia
 202526-0017,Maziya,Sergio Mendigutxia,87,,normal,Wikipédia
 202526-0017,Maziya,Hamza Mohamed,35,,normal,Wikipédia
@@ -1998,7 +1998,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0042,Victory Sports Club,Vlademir Everton,8,,normal,Wikipédia
 202526-0042,Victory Sports Club,Ahmed Ali,16,,normal,Wikipédia
 202526-0043,Odi Sports Club,Karolis Laukžemis,13,,normal,Wikipédia
-202526-0043,Odi Sports Club,AMuzdhan Hassan,37,,normal,Wikipédia
+202526-0043,Odi Sports Club,Muzdhan Hassan,37,,normal,Wikipédia
 202526-0043,Odi Sports Club,Ahzam Rasheed,62,,normal,Wikipédia
 202526-0044,Buru Sports Club,Mohamed Naim,43,,normal,Wikipédia
 202526-0044,Buru Sports Club,Mohamed Naim,66,,normal,Wikipédia
@@ -2058,17 +2058,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0058,Victory Sports Club,Miloš Lačný,16,,normal,Wikipédia
 202526-0058,Victory Sports Club,Miloš Lačný,45,2,normal,Wikipédia
 202526-0058,Victory Sports Club,Ali Shamis,25,,normal,Wikipédia
-202526-0058,Victory Sports Club,Abdhulla Midhuhath Fahmy,49,,normal,Wikipédia
+202526-0058,Victory Sports Club,Abdulla Midhuhath Fahmy,49,,normal,Wikipédia
 202526-0058,Club Green Streets,Rilwan Waheed,77,,normal,Wikipédia
 202526-0059,Club Eagles,Zain Zafar,31,,normal,Wikipédia
-202526-0059,Club Eagles,Ibrahim Lebe,66,,normal,Wikipédia
+202526-0059,Club Eagles,Ibrahim Lebbie,66,,normal,Wikipédia
 202526-0060,New Radiant,Hassan Raif Ahmed,26,,normal,Wikipédia
 202526-0060,New Radiant,Ali Fasir,52,,normal,Wikipédia
 202526-0060,New Radiant,Ali Fasir,59,,normal,Wikipédia
 202526-0061,Maziya,Hamza Mohamed,30,,normal,Wikipédia
 202526-0061,Maziya,Naiz Hassan,82,,normal,Wikipédia
 202526-0061,United Victory,Mohamed Samir Mohamed Mohamed Mosleh Saad,90,5,normal,Wikipédia
-202526-0062,Victory Sports Club,Safraz Ibrahim,90,4,normal,Wikipédia
+202526-0062,Victory Sports Club,Shafraz Ibrahim,90,4,normal,Wikipédia
 202526-0062,Club Valencia,Stephane Blanc,58,,normal,Wikipédia
 202526-0063,Club Eagles,Ibrahim Lebbie,42,,normal,Wikipédia
 202526-0063,Club Eagles,Zain Zafar,45,,normal,Wikipédia
