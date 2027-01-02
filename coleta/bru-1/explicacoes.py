@@ -132,6 +132,19 @@ ARTILHEIRO_FORA: dict = {
     for tp in ("2002", "2003", "2012/13", "2014", "2015", "2017/18", "2018/19", "2021", "2023", "2024/25")
 }
 ARTILHEIRO_FORA["2003"] += " (a RSSSF só tem os da 1ª fase: 8 Rafael Patron Akakpo, Sabina, e Ajayi Olusey, DPMM)"
+# D-324 (02/01/2027): o número dos dois de 2007/08 e o de 2009/10 só pela Wikipédia; a soma dos autores da RSSSF não
+# cobre 95% dos gols (não conta como fonte) e a RSSSF não dá o número (2007/08) ou não tem a lista (2009/10)
+ARTILHEIRO_FORA["2007/08"] = (
+    "artilheiros fora (D-324: o número de uma fonte só): a Wikipédia (Brunei Premier League, \"Top scorers\") dá Viban "
+    "Francis Bayong (QAF) e Budiman Jumat (MS ABDB), 18 cada; a RSSSF (brunei08) confirma os dois nomes (\"Topscorers "
+    "(joint): Viban Francis Bayong (QAF FC) and Budiman Jumat (MS ABDB)\"), sem o número; a soma dos autores da RSSSF dá "
+    "17 e 15, com 384 dos 458 gols com autor (84%, menos de 95%); não há lista oficial; procurado em 02/01/2027 (busca na "
+    "web: só cópias da Wikipédia)")
+ARTILHEIRO_FORA["2009/10"] = (
+    "artilheiro fora (D-324: uma fonte só): a Wikipédia (Brunei Premier League, \"Top scorers\") dá Viban Francis Bayong "
+    "(QAF), 19; a soma dos autores da RSSSF (brunei09, sem lista de artilheiros) também dá 19, o maior, mas cobre 317 dos "
+    "364 gols (87%, menos de 95%: não conta como fonte); o artigo da temporada da Wikipédia não tem a lista; procurado em "
+    "02/01/2027 (busca na web: nada além da Wikipédia)")
 AUTORES_FORA: dict = {
     "Md Bahrain Hamidon Budiman Jumat 83, 84": "2007/08, 19ª rodada, Brunei Shell 0-5 MS ABDB: \"Md Bahrain Hamidon Budiman "
                                                "Jumat 83, 84\" parecem dois jogadores (Md Baharain Hamidon e Budiman Jumat, "
@@ -159,6 +172,7 @@ REBAIXADO: dict = {
 # prova de que são a mesma pessoa) e Hardi Anak Bujang e Mardi Anak Bujang (QAF 2007/08);
 # o "Md Bahrain Hamidon Budiman Jumat" fica em gols_texto (AUTORES_FORA)
 GRAFIA_AUTOR: dict = {
+    ("2007/08", "QAF", "Viban Bayong"): "Viban Francis Bayong",   # o nome do meio omitido (D-313, 02/01/2027)
     ("2007/08", "AH United", "Hj Radiman Abd Rahman"): "Radiman Abd Rahman",
     ("2007/08", "AH United", "Hj Rosaidi Kamis"): "Hj Rosaidi Hj Kamis",
     ("2007/08", "AH United", "Md Helmi Zambrin"): "Md Helmi Zambin",
@@ -229,4 +243,11 @@ GRAFIA_AUTOR: dict = {
     ("2009/10", "NBT", "Md Sufri Md Hussin"): "Md Sufri Md Husin",
     ("2009/10", "QAF", "Vivan Francis Bayong"): "Viban Francis Bayong",
     ("2009/10", "Wijaya", "Jamrin Hj Johar"): "Jamrin Haji Johari",
+}
+# o nome do jogador nas súmulas do transfermarkt (gols e cartões) -> o do pacote (D-313: a fonte com o id do jogador
+# confirma; RC5-677, 02/01/2027): (temporada, clube, nome no transfermarkt) -> o que fica. "Pedrinho" (Kasuka) é o perfil
+# 743181 do transfermarkt ("Full name: Pedro Conceição Alves", nascido em 06/01/1999), o "Pedro Alves" do artilheiro
+# (Wikipédia e a liga): um nome só nos gols e no artilheiros.csv
+NOME_TM: dict = {
+    ("2025/26", "Kasuka", "Pedrinho"): "Pedro Alves",
 }

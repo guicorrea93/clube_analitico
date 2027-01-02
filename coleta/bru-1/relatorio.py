@@ -72,7 +72,9 @@ completado em ..." (D-259); jogo repetido ("[replay]") no lugar do abandonado. J
 na frente nos dois jogos do par; a observação da edição diz quais). Classificação: a tabela final da RSSSF (ou a do
 abandono), com o campeão em cima; em 2002 e 2003, a 2ª fase e depois os eliminados na 1ª, pelos pontos da 1ª fase
 (grupos do mesmo tamanho), saldo e gols pró (D-263). Pontos por vitória: 3.
-Artilheiro: o publicado (RSSSF ou Wikipédia).
+Artilheiro: o publicado, só com duas fontes que dão o mesmo jogador e o mesmo número (D-75, D-324: a RSSSF, a Wikipédia,
+o transfermarkt; a soma dos autores só quando cobre 95% dos gols): 2004, 2005/06, 2016 e 2025/26; 2007/08 e 2009/10 fora
+(o número só pela Wikipédia; a soma cobre 84% e 87%).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições de tabela única; nas de
 fases, a diferença é só o jogo sem placar que a tabela conta); a tabela da RSSSF contra a da Wikipédia; os placares da

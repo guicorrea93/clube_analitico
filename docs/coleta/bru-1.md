@@ -55,7 +55,9 @@ completado em ..." (D-259); jogo repetido ("[replay]") no lugar do abandonado. J
 na frente nos dois jogos do par; a observação da edição diz quais). Classificação: a tabela final da RSSSF (ou a do
 abandono), com o campeão em cima; em 2002 e 2003, a 2ª fase e depois os eliminados na 1ª, pelos pontos da 1ª fase
 (grupos do mesmo tamanho), saldo e gols pró (D-263). Pontos por vitória: 3.
-Artilheiro: o publicado (RSSSF ou Wikipédia).
+Artilheiro: o publicado, só com duas fontes que dão o mesmo jogador e o mesmo número (D-75, D-324: a RSSSF, a Wikipédia,
+o transfermarkt; a soma dos autores só quando cobre 95% dos gols): 2004, 2005/06, 2016 e 2025/26; 2007/08 e 2009/10 fora
+(o número só pela Wikipédia; a soma cobre 84% e 87%).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições de tabela única; nas de
 fases, a diferença é só o jogo sem placar que a tabela conta); a tabela da RSSSF contra a da Wikipédia; os placares da
@@ -196,9 +198,9 @@ lista do artigo "Brunei Super League".
 - a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 2 par(es) (QAF x Majra United; Wijaya x Jerudong): o mando desses jogos não é conhecido (a liga joga em poucos estádios).
 - correção na página da RSSSF: 16ª rodada, Majra 2-1 Jerudong: o colchete dos autores não fecha antes da data do jogo seguinte ("[May 6]"), que se perderia.
 - correção na página da RSSSF: 22ª rodada, MS ABDB 2-2 QAF: um "l" solto entre o nome e o minuto do autor.
+- artilheiros fora (D-324: o número de uma fonte só): a Wikipédia (Brunei Premier League, "Top scorers") dá Viban Francis Bayong (QAF) e Budiman Jumat (MS ABDB), 18 cada; a RSSSF (brunei08) confirma os dois nomes ("Topscorers (joint): Viban Francis Bayong (QAF FC) and Budiman Jumat (MS ABDB)"), sem o número; a soma dos autores da RSSSF dá 17 e 15, com 384 dos 458 gols com autor (84%, menos de 95%); não há lista oficial; procurado em 02/01/2027 (busca na web: só cópias da Wikipédia).
 - Wikipédia: 11 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela da Wikipédia com Kasuka (sem os números), fora da tabela da RSSSF.
-- Artilheiro: Viban Francis Bayong (QAF), 18; Budiman Jumat (MS ABDB), 18.
 
 ### 2009/10
 
@@ -207,8 +209,8 @@ lista do artigo "Brunei Super League".
 - a Premier League de maio de 2009 a fevereiro de 2010, da FFBD, com o Brunei suspenso pela FIFA (desde 30/09/2009): conta normalmente, com o QAF campeão (decisão do Guilherme de 23/12/2026); o NBT perdeu a repescagem para o Penjara (fora do pacote).
 - sem placar na RSSSF, fora dos jogos (abandonado, "abd"): NBT x BSRC (2010-02-17) [abandoned at 0-0 in 35' due to floodlight failure].
 - correção na página da RSSSF: 2ª rodada, QAF 7-1 Wijaya: o ";" que separa os lados está também depois do 3º gol do Viban Francis Bayong; os 7 autores do QAF (Bayong 3, Mardi Mirza, Adie Arsham, Hardyman, Kamarul Ariffin) vêm antes do ";" do gol do Wijaya (Khairul Fitri Abd Wahab 67).
+- artilheiro fora (D-324: uma fonte só): a Wikipédia (Brunei Premier League, "Top scorers") dá Viban Francis Bayong (QAF), 19; a soma dos autores da RSSSF (brunei09, sem lista de artilheiros) também dá 19, o maior, mas cobre 317 dos 364 gols (87%, menos de 95%: não conta como fonte); o artigo da temporada da Wikipédia não tem a lista; procurado em 02/01/2027 (busca na web: nada além da Wikipédia).
 - Wikipédia: 10 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Viban Francis Bayong (QAF), 19.
 
 ### 2011
 

@@ -88,7 +88,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0031,Sengkurong,Muhd Fahmi Haj Masri,56,,normal,RSSSF
 200708-0031,QAF,Hamizan Aziz Sulaiman,2,,normal,RSSSF
 200708-0031,QAF,Hamizan Aziz Sulaiman,90,,normal,RSSSF
-200708-0031,QAF,Viban Bayong,4,,normal,RSSSF
+200708-0031,QAF,Viban Francis Bayong,4,,normal,RSSSF
 200708-0031,QAF,Riwandi Wahit,30,,normal,RSSSF
 200708-0031,QAF,Riwandi Wahit,35,,normal,RSSSF
 200708-0031,QAF,Sharul Sham Rizal bin Hj Awang,37,,normal,RSSSF
@@ -108,7 +108,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0040,QAF,Ito Dan,21,,normal,RSSSF
 200708-0040,QAF,Adie Arsham,73,,normal,RSSSF
 200708-0040,QAF,Adie Arsham,90,,normal,RSSSF
-200708-0040,QAF,Viban Bayong,84,,normal,RSSSF
+200708-0040,QAF,Viban Francis Bayong,84,,normal,RSSSF
 200708-0041,MS ABDB,Md Roy Suhardi,40,,normal,RSSSF
 200708-0041,MS ABDB,Ak Mahalie Pg Hj Sulaiman,68,,normal,RSSSF
 200708-0042,Wijaya,Ak Md Aleshahfezan Pg Metali,11,,normal,RSSSF
@@ -708,9 +708,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0002,Indera,Amir Abada,64,,normal,transfermarkt
 202526-0003,Wijaya,Bazli Aminuddin,8,,normal,transfermarkt
 202526-0003,Kasuka,Hugo,14,,normal,transfermarkt
-202526-0003,Kasuka,Pedrinho,18,,normal,transfermarkt
-202526-0003,Kasuka,Pedrinho,29,,penalti,transfermarkt
-202526-0003,Kasuka,Pedrinho,38,,normal,transfermarkt
+202526-0003,Kasuka,Pedro Alves,18,,normal,transfermarkt
+202526-0003,Kasuka,Pedro Alves,29,,penalti,transfermarkt
+202526-0003,Kasuka,Pedro Alves,38,,normal,transfermarkt
 202526-0003,Kasuka,Alinur Rashimy Jufri,44,,normal,transfermarkt
 202526-0003,Kasuka,Hugo,48,,normal,transfermarkt
 202526-0003,Kasuka,Adi Said,90,4,normal,transfermarkt
@@ -726,15 +726,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0005,MS ABDB,Shukry Salleh,50,,normal,transfermarkt
 202526-0005,MS ABDB,Rahimin Abdul Ghani,52,,normal,transfermarkt
 202526-0005,MS ABDB,Fathlinnur Ratano,78,,normal,transfermarkt
-202526-0006,Kasuka,Pedrinho,2,,normal,transfermarkt
+202526-0006,Kasuka,Pedro Alves,2,,normal,transfermarkt
 202526-0006,Kasuka,Danisyh Syariee,4,,normal,transfermarkt
-202526-0006,Kasuka,Pedrinho,14,,penalti,transfermarkt
+202526-0006,Kasuka,Pedro Alves,14,,penalti,transfermarkt
 202526-0006,Kasuka,Hugo,44,,normal,transfermarkt
 202526-0006,Kasuka,Haziq Syamra,45,,normal,transfermarkt
 202526-0006,Kasuka,Haziq Syamra,49,,normal,transfermarkt
-202526-0006,Kasuka,Pedrinho,54,,normal,transfermarkt
+202526-0006,Kasuka,Pedro Alves,54,,normal,transfermarkt
 202526-0006,Kasuka,Hugo,59,,normal,transfermarkt
-202526-0006,Kasuka,Pedrinho,78,,normal,transfermarkt
+202526-0006,Kasuka,Pedro Alves,78,,normal,transfermarkt
 202526-0006,Kasuka,Nazhan Zulkifle,79,,normal,transfermarkt
 202526-0007,Jerudong,Hakimi Abdullah,32,,normal,transfermarkt
 202526-0007,Jerudong,Haziq Asahrin,67,,normal,transfermarkt
@@ -764,7 +764,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0011,Kota Ranger,Abdul Aziz Tamit,57,,normal,transfermarkt
 202526-0011,Kota Ranger,Zainul Mahdinee,72,,normal,transfermarkt
 202526-0012,Kasuka,Hugo,35,,normal,transfermarkt
-202526-0012,Kasuka,Pedrinho,48,,normal,transfermarkt
+202526-0012,Kasuka,Pedro Alves,48,,normal,transfermarkt
 202526-0012,Kasuka,Syafiq Hilmi Shahrom,59,,normal,transfermarkt
 202526-0012,Kasuka,Hugo,65,,normal,transfermarkt
 202526-0012,Kasuka,Wafiq Danish,77,,normal,transfermarkt
@@ -801,8 +801,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0017,Kota Ranger,Aman Abdul Rahim,90,,normal,transfermarkt
 202526-0018,Kasuka,Jacob Njoku,4,,normal,transfermarkt
 202526-0018,Kasuka,Azwan Saleh,45,,normal,transfermarkt
-202526-0018,Kasuka,Pedrinho,49,,normal,transfermarkt
-202526-0018,Kasuka,Pedrinho,52,,penalti,transfermarkt
+202526-0018,Kasuka,Pedro Alves,49,,normal,transfermarkt
+202526-0018,Kasuka,Pedro Alves,52,,penalti,transfermarkt
 202526-0020,Jerudong,Ahmad Hafiz Said,32,,normal,transfermarkt
 202526-0021,MS ABDB,Wafiy Yazid,58,,normal,transfermarkt
 202526-0021,MS ABDB,Shukry Salleh,64,,normal,transfermarkt
@@ -836,12 +836,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0026,Kota Ranger,Sahfiq Sahrizam,90,8,normal,transfermarkt
 202526-0027,Kasuka,Syafiq Hilmi Shahrom,6,,normal,transfermarkt
 202526-0027,Kasuka,Haziq Syamra,10,,normal,transfermarkt
-202526-0027,Kasuka,Pedrinho,13,,normal,transfermarkt
+202526-0027,Kasuka,Pedro Alves,13,,normal,transfermarkt
 202526-0027,Kasuka,Alinur Rashimy Jufri,27,,normal,transfermarkt
 202526-0027,Kasuka,Alinur Rashimy Jufri,35,,normal,transfermarkt
 202526-0027,Kasuka,Haziq Syamra,40,,normal,transfermarkt
 202526-0027,Kasuka,Hugo,48,,normal,transfermarkt
-202526-0027,Kasuka,Pedrinho,55,,normal,transfermarkt
+202526-0027,Kasuka,Pedro Alves,55,,normal,transfermarkt
 202526-0027,Kasuka,Willian Santos,83,,normal,transfermarkt
 202526-0027,Kasuka,Oscar Onyeka,89,,normal,transfermarkt
 202526-0027,Kasuka,Jazimin Arbi,90,3,contra,transfermarkt
@@ -881,9 +881,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0033,Indera,Wafiy Yazid,83,,contra,transfermarkt
 202526-0034,Kasuka,Willian Santos,14,,normal,transfermarkt
 202526-0034,Kasuka,Hakimi Abdullah,36,,contra,transfermarkt
-202526-0034,Kasuka,Pedrinho,40,,normal,transfermarkt
+202526-0034,Kasuka,Pedro Alves,40,,normal,transfermarkt
 202526-0034,Kasuka,Khairil Shahme Suhaimi,53,,normal,transfermarkt
-202526-0034,Kasuka,Pedrinho,55,,normal,transfermarkt
+202526-0034,Kasuka,Pedro Alves,55,,normal,transfermarkt
 202526-0034,Jerudong,Ahmad Hafiz Said,65,,normal,transfermarkt
 202526-0034,Kasuka,Oscar Onyeka,82,,normal,transfermarkt
 202526-0035,Kuala Belait FC,Danish Bazli,13,,normal,transfermarkt
@@ -918,16 +918,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0040,Kasuka,Maududi Hilmi Kasmi,20,,normal,transfermarkt
 202526-0040,Kasuka,Haziq Syamra,22,,normal,transfermarkt
 202526-0040,Kasuka,Helmi Zambin,23,,normal,transfermarkt
-202526-0040,Kasuka,Pedrinho,23,,normal,transfermarkt
+202526-0040,Kasuka,Pedro Alves,23,,normal,transfermarkt
 202526-0040,Kasuka,Willian Santos,27,,normal,transfermarkt
-202526-0040,Kasuka,Pedrinho,35,,normal,transfermarkt
+202526-0040,Kasuka,Pedro Alves,35,,normal,transfermarkt
 202526-0040,Kasuka,Abdul Mu'iz Sisa,36,,normal,transfermarkt
 202526-0040,Kasuka,Haziq Syamra,38,,normal,transfermarkt
-202526-0040,Kasuka,Pedrinho,41,,normal,transfermarkt
+202526-0040,Kasuka,Pedro Alves,41,,normal,transfermarkt
 202526-0040,Kasuka,Maududi Hilmi Kasmi,44,,normal,transfermarkt
 202526-0040,Hawa,Danish Nor Emran,45,,normal,transfermarkt
 202526-0040,Kasuka,Oscar Onyeka,47,,normal,transfermarkt
-202526-0040,Kasuka,Pedrinho,53,,normal,transfermarkt
+202526-0040,Kasuka,Pedro Alves,53,,normal,transfermarkt
 202526-0040,Kasuka,Haziq Kasyful,54,,normal,transfermarkt
 202526-0040,Kasuka,Oscar Onyeka,54,,normal,transfermarkt
 202526-0040,Kasuka,Oscar Onyeka,56,,normal,transfermarkt
@@ -956,7 +956,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0044,Kota Ranger,Muhammed Sa'ad,79,,normal,transfermarkt
 202526-0045,Jerudong,Husaini Erwandy,46,,normal,transfermarkt
 202526-0046,Kasuka,Syafiq Hilmi Shahrom,30,,normal,transfermarkt
-202526-0046,Kasuka,Pedrinho,47,,normal,transfermarkt
+202526-0046,Kasuka,Pedro Alves,47,,normal,transfermarkt
 202526-0046,Kasuka,Willian Santos,79,,normal,transfermarkt
 202526-0047,Kuala Belait FC,Abee Gudang,35,,normal,transfermarkt
 202526-0047,Kuala Belait FC,Abee Gudang,53,,normal,transfermarkt
@@ -981,8 +981,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0051,MS ABDB,Alimuddin Jamaludin,90,4,normal,transfermarkt
 202526-0052,Kasuka,Hugo,15,,normal,transfermarkt
 202526-0052,Kasuka,Oscar Onyeka,34,,normal,transfermarkt
-202526-0052,Kasuka,Pedrinho,39,,normal,transfermarkt
-202526-0052,Kasuka,Pedrinho,45,,normal,transfermarkt
+202526-0052,Kasuka,Pedro Alves,39,,normal,transfermarkt
+202526-0052,Kasuka,Pedro Alves,45,,normal,transfermarkt
 202526-0052,Kasuka,Haziq Syamra,72,,normal,transfermarkt
 202526-0052,Kasuka,Adi Said,86,,penalti,transfermarkt
 202526-0053,Kuala Belait FC,Azizul Syafiee,4,,normal,transfermarkt
@@ -1027,7 +1027,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0059,Kota Ranger,Muhammed Sa'ad,76,,normal,transfermarkt
 202526-0059,Lun Bawang,Syafiq Elan,89,,normal,transfermarkt
 202526-0059,Kota Ranger,Sahfiq Sahrizam,90,2,normal,transfermarkt
-202526-0060,Kasuka,Pedrinho,16,,normal,transfermarkt
+202526-0060,Kasuka,Pedro Alves,16,,normal,transfermarkt
 202526-0060,Kasuka,Haziq Syamra,33,,normal,transfermarkt
 202526-0060,Kasuka,Syafiq Hilmi Shahrom,40,,normal,transfermarkt
 202526-0060,Kasuka,Afi Aminuddin,45,2,normal,transfermarkt

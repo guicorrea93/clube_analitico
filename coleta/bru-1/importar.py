@@ -25,7 +25,9 @@
 - Revisão de 02/01/2027: os autores dos gols e os cartões de 2025/26 pelas súmulas do transfermarkt (transfermarkt.py,
   BRU1-003); o artilheiro de 2025/26 com o transfermarkt como 2ª fonte (BRU1-001); os resultados sem placar ("bt")
   como jogo sem os gols, vitória do mandante, com o id no fim da temporada (fontes.SEM_PLACAR_JOGO, BRU1-002, regra
-  comum (a)); as grafias do mesmo jogador juntadas (explicacoes.GRAFIA_AUTOR, regra comum (d)).
+  comum (a)); as grafias do mesmo jogador juntadas (explicacoes.GRAFIA_AUTOR, regra comum (d)); o nome do transfermarkt
+  trocado pelo do pacote quando o perfil dele confirma ("Pedrinho" = "Pedro Alves", Kasuka 2025/26; explicacoes.NOME_TM,
+  RC5-677).
 
 Uso: python coleta/bru-1/importar.py [temporada ...]   (ex.: 2004 2023)
 """
@@ -47,7 +49,7 @@ import parte2  # noqa: E402
 import transfermarkt as TM  # noqa: E402
 from campeoes import lista, podio_wiki  # noqa: E402
 from clubes_bru import CLUBES, clube  # noqa: E402
-from explicacoes import (ARTILHEIRO, ARTILHEIRO_FORA, AUTORES_FORA, CONSERTA_TEXTO, GRAFIA_AUTOR, JOGO_CORRIGE,  # noqa: E402
+from explicacoes import (ARTILHEIRO, ARTILHEIRO_FORA, AUTORES_FORA, CONSERTA_TEXTO, GRAFIA_AUTOR, JOGO_CORRIGE, NOME_TM,  # noqa: E402
                          REBAIXADO, TABELA_RSSSF)
 from ler_rsssf import ARQUIVO, anos  # noqa: E402
 
@@ -353,6 +355,11 @@ def autores(j: dict, tp: str = "") -> tuple[list[dict], str]:
     return gols, ""
 
 
+def _nome_tm(tp: str, clube_: str, nome: str) -> str:
+    """O nome do transfermarkt -> o do pacote (explicacoes.NOME_TM, RC5-677: "Pedrinho" = "Pedro Alves", o artilheiro)."""
+    return NOME_TM.get((tp, clube_, nome), nome)
+
+
 def sumulas_tm(liga: list[dict], tp: str, r: dict) -> None:
     """Os autores dos gols e os cartões das súmulas do transfermarkt (BRU1-003, 02/01/2027; transfermarkt.py): o jogo do
     calendário do mesmo par, com o mesmo mando, na data mais perto, e com o mesmo placar; os gols só entram quando a
@@ -382,12 +389,12 @@ def sumulas_tm(liga: list[dict], tp: str, r: dict) -> None:
         lado = {"m": j["mandante"], "v": j["visitante"]}
         if not j["gols"] and len(s["gols"]) == j["gm"] + j["gv"] and \
                 sum(g["lado"] == "m" for g in s["gols"]) == j["gm"]:
-            j["gols"] = [{"clube": lado[g["lado"]], "jogador": g["jogador"], "minuto": g["minuto"], "acrescimo": g["acrescimo"],
+            j["gols"] = [{"clube": lado[g["lado"]], "jogador": _nome_tm(tp, lado[g["lado"]], g["jogador"]), "minuto": g["minuto"], "acrescimo": g["acrescimo"],
                           "tipo": g["tipo"], "fonte": "transfermarkt"} for g in s["gols"]]
             j.pop("gols_texto", None)
             n_j += 1
             n_g += len(j["gols"])
-        j["cartoes"] = [{"clube": lado[c["lado"]], "jogador": c["jogador"], "minuto": c["minuto"], "acrescimo": c["acrescimo"],
+        j["cartoes"] = [{"clube": lado[c["lado"]], "jogador": _nome_tm(tp, lado[c["lado"]], c["jogador"]), "minuto": c["minuto"], "acrescimo": c["acrescimo"],
                          "cor": c["cor"], "fonte": "transfermarkt"} for c in s["cartoes"]]
         n_c += len(j["cartoes"])
     r["conf"]["transfermarkt"] = {"jogos": len(cal), "iguais": len(cal) - len(livres) - dif, "diferentes": dif,
