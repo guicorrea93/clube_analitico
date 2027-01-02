@@ -360,12 +360,14 @@ def por_jogo(nivel: dict, fases: dict, n: int) -> bool:
 
 
 def _fases_comuns(nivel: dict, fases: dict, n: int) -> tuple[frozenset, bool] | None:
-    """D-268 (Guilherme, 30/12/2026): o clube isento de uma fase não perde por não tê-la jogado: entre os que chegaram à
-    mesma fase (o nível n), a ordem é pelos pontos da última fase de liga que todos jogaram, não pela campanha toda (as
-    fases de liga do mesmo nível somam: Apertura e Clausura). D-292 (30/12/2026): quando as fases que todos jogaram são só
-    mata-mata, contam só os jogos delas (a Repescagem fica fora: per-3 2015-2018, RC5-504).
-    Só quando os clubes do nível não jogaram todos as mesmas fases (fora desempates e o grupo do rebaixamento): com as
-    mesmas fases, a campanha toda, como antes (D-02). Devolve (as fases que contam, pontos por jogo?) ou None (a campanha).
+    """D-268 (Guilherme, 30/12/2026), com o alcance da D-295 (30/12/2026): só quando há isento, isto é, quando os clubes
+    comparados (os que chegaram à mesma fase, o nível n) não jogaram as mesmas fases (fora desempates e o grupo do
+    rebaixamento); aí contam só as fases que todos jogaram: a última fase de liga que todos jogaram, não a campanha toda (as
+    fases de liga do mesmo nível somam: Apertura e Clausura), e o isento não perde por não tê-la jogado; vale também para o
+    isento eliminado no mata-mata. D-292 (30/12/2026): quando as fases que todos jogaram são só mata-mata, contam só os jogos
+    delas (a Repescagem fica fora: per-3 2015-2018, RC5-504).
+    Sem isento (as mesmas fases), a D-02 A: a campanha toda, com os mata-matas de turno; a disputa do 3º lugar decide o 3º
+    antes de qualquer conta (fases.terceiro, na chave). Devolve (as fases que contam, pontos por jogo?) ou None (a campanha).
     Os pontos por jogo (D-247/D-263) só se, numa dessas fases, os clubes vêm de grupos de tamanhos diferentes."""
     cache = getattr(fases, "_d268", None)
     ch = (id(nivel), n)

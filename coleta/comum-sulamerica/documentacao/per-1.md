@@ -270,8 +270,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 65 edições
-- calculada: 44 edições
+- RSSSF: 68 edições
+- calculada: 41 edições
 
 **Observações das edições:**
 
@@ -440,6 +440,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1931: Universitario -1
 - 1931: Ciclista Lima -1
+- 1933: Sport Progreso -1
+- 1933: Circolo Sportivo Italiano -1
 - 1934: Circolo Sportivo Italiano -5
 - 1970: Sporting Cristal +26
 - 1970: Universitario +24
@@ -672,12 +674,13 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **1991:** Defensor Lima 2-1 CNI (Quartas de final do Regional II, rsssf:peru91:197) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
 - **1999:** Juan Aurich 2-0 Alianza Atlético (Apertura, wikipedia:Campeonato_Descentralizado_1999) jogo que falta na rodada 22 da RSSSF; placar da Wikipédia em espanhol, o único com que a tabela do Apertura da RSSSF fecha; data não publicada (a rodada foi de 16 a 20/06/1999)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 21)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 24)
 
 - **1932:** placar da RSSSF x Wikipédia em espanhol (PE-017): Ciclista Lima 2-2 Sporting Tabaco (es 0-0): fica a RSSSF, com a qual a tabela publicada fecha
 - **1932:** D-267 (30/12/2026): a tabela oficial (peru32) soma o bônus da liga de reservas; a ordem com o bônus é a mesma da tabela sem ele (Ciclista Lima 16,50, Sportivo Unión e Sport Progreso 15,25): nada muda; o bônus vai na observação de cada clube
 - **1933:** placar da RSSSF x Wikipédia em espanhol (PE-017): Sportivo Unión 1-6 Tarapacá (es 1-3): fica a RSSSF, com a qual a tabela publicada fecha para os dois clubes
 - **1933:** RC5-476 e D-267 (Guilherme, 30/12/2026): a ordem é a da tabela oficial (peru33, com o bônus da liga de reservas; D-74): 3º Ciclista Lima (17 + 5,50 = 22,50), 4º Mariscal Sucre (19 + 3,25), 5º Sport Boys (19 + 3). Os números continuam os dos jogos (a página dá 9 J ao Sport Progreso e ao Circolo, 8 no pacote); o bônus vai na observação de cada clube
+- **1933:** RC5-592 (02/01/2027; D-74 e D-229): J, V, E, D e gols da classificação pela tabela oficial (peru33): Sport Progreso 9 J 3-1-5 13-21 e Circolo 9 J 1-3-5 11-14 (jogos: 8 J, 12-20 e 10-13). A página conta o Circolo x Sport Progreso ("originally 1-1, considered W.O. per both") como derrota dos dois, com os gols de campo, e -1 ponto pelo W.O. ("walkover -1 pt"): ajuste -1 aos dois, pontos iguais (15 e 13). No jogo fica "awd" sem gols (D-229)
 - **1941:** placar da RSSSF x Wikipédia em espanhol (PE-017): Telmo Carbajo 0-0 Chalaco (es 1-1): fica a RSSSF, com a qual a tabela publicada fecha
 - **1975:** placar da RSSSF x Wikipédia em espanhol (PE-017): Melgar 1-1 Alianza Lima (07/12/1975): não há divergência de placar. A matriz da primeira fase da Wikipédia em espanhol também dá 1-1 (match_MEL_ALI=1—1); o 0-1 que a revisão comparou é o jogo da Liguilla Final, que a es escreve como Melgar 0-1 Alianza Lima e a RSSSF como Alianza Lima 1-0 Melgar (15/02/1976): mesmo resultado, só o mando muda. A linha do Alianza Lima na tabela publicada (34 19-12-3 62-25) fecha com o 1-1 (conferido 23/12/2026)
 - **1981:** placar da RSSSF x Wikipédia em espanhol (PE-017): Torino 0-2 Melgar (es 1-2): fica a RSSSF, com a qual as tabelas publicadas fecham
@@ -692,7 +695,9 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **1929:** a página da Wikipédia traz os jogos duas vezes (lista das rodadas 1-9 e tabela de confrontos); em três confrontos os placares das duas não batem (Universitario x Ciclista Lima, Universitario x Unión Buenos Aires, Hidroaviación x Ciclista Lima) e os dois jogos ficam; falta um jogo do Atlético Chalaco
 - **1931:** a tabela publicada soma pontos de bônus da liga de reservas (um quarto dos pontos dela); a conferência usa só J V E D GP GC
 - **1931:** RC5-476 e D-267 (Guilherme, 30/12/2026): a ordem é a da tabela oficial (peru31, "PT + bonus = PTS"; D-74): 3º Alianza Frigorífico (25 + 6,75 = 31,75), 4º Universitario (21 + 7,50), 5º Atlético Chalaco (25 + 3); abaixo, 7º Unión Buenos Aires, 8º Sportivo Unión, 9º Hidroaviación, 11º Lawn Tennis e 12º Ciclista Lima, como a página. Universitario e Ciclista Lima com -1 ponto (nota 2 da página: "deducted 1 point because of walk-over defeats"). Os números continuam os dos jogos (a tabela não fecha com eles: gols do Chalaco, do Tarapacá, do Unión Buenos Aires e do Sportivo Unión); o bônus, fracionário, vai na observação de cada clube
+- **1931:** RC5-592 (02/01/2027; D-74): J, V, E, D e gols da classificação pela tabela oficial (peru31): Atlético Chalaco 27-25 (jogos 26-24), Sportivo Tarapacá 20-25 (19-24), Unión Buenos Aires 19-25 (19-24) e Sportivo Unión 18-20 (18-21): diferença de 1 gol sem explicação na página (nenhum W.O. nem nota a explica); os jogos ficam como a página os dá
 - **1934:** RC5-501 (30/12/2026): Circolo Sportivo Italiano com 4 pontos, como a tabela oficial (ajuste -5): "their 5 remaining matches were awarded to their opponents, Circolo gaining 0 pts" (peru34); o 9º lugar não muda. D-267: a ordem já era a da tabela oficial, com o bônus da liga de reservas (ORDEM_DA_PAGINA); o bônus vai na observação de cada clube
+- **1934:** RC5-592 (02/01/2027; D-74 e D-229): gols da classificação pela tabela oficial (peru34): Universitario 14-8 (jogos 11-5), Sporting Tabaco 13-14 (11-12) e Ciclista Lima 6-20 (5-19): a página conta os gols de campo dos W.O. Sporting Tabaco x Universitario ("finished 2-2") e Universitario x Ciclista Lima ("finished 1-1"); nos jogos os W.O. ficam sem gols (D-229)
 - **1984:** RC5-395: os quatro jogos dos "Playoffs" do Regional (peru84, "U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)" e "Bolognesi - Atlético Chalaco 1-1, 2-1", ida e volta numa linha) entram como "Repechaje do Regional", com data, mando, estádio e gols da Wikipédia em espanhol. A classificação continua a tabela final do Descentralizado (CNI 3º, 2º da tabela e da Liguilla); Deportivo Municipal e Atlético Chalaco, eliminados no repechaje, vêm depois (15º e 16º). Numa versão anterior a linha "Bolognesi - Atlético Chalaco" era lida pela metade, como "Semifinal" (Coronel Bolognesi 2-1 Atlético Chalaco), e mexia no 3º lugar
 - **1986:** RC5-396: a preliminar e as quartas da Liguilla Regional são fases do Regional ("Fase preliminar do Regional", "Quartas de final do Regional"), não do Descentralizado; do 3º ao 6º fica a ordem da Liguilla do Descentralizado (peru86: 3. Dep. Municipal, 4. Sport Boys, 5. Sporting Cristal, 6. U.T.C.). RC5-397: a preliminar "[Oct 22, 24]" fica com 22/10 nos dois jogos do dia e 24/10 no replay San Agustín 1-0 Coronel Bolognesi (Wikipédia em espanhol); o 1º jogo, 0-1, anulado, não entra
 
@@ -745,8 +750,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-1.md`):
 
-- RC5-476 (media) A pódio (3º) sem os pontos de bônus da tabela da página (pergunta) — 1931; 1933: RSSSF peru31 e peru33 ('Final Table' com PT + bonus = PTS; 'Bonus points are the quarter part of the points of Reserve League teams'): 1931 3. Alianza Frigorífico 25 + 6.75 = 31.75, 5. Atlético Chalaco 25 + 3 = 28.00; 19
-- RC5-501 (baixa) C pontos de quem perdeu por W.O. no sistema 3-2-1 — 1934: RSSSF peru34 (Final Table): 'Circolo Sportivo Italiano 8 - 0 - 1 - 7 ... 4' e 'their 5 remaining matches were awarded to their opponents, Circolo gaining 0 pts' | SUGESTÃO: ajuste_pontos -5 com a nota (o lugar não muda, 
+- RC5-592 (baixa) C gols e jogos da classificação contra a Final Table — 1931; 1933; 1934: RSSSF peru31, peru33 e peru34, 'Final Table' (P, W, D, L, GF, GA) | SUGESTÃO: 1933 e 1934 são o caso da pergunta 2 da coleta (gols de campo que a página conta nos W.O.; decidir junto com o SA18, D-229); 1931: achar os jo
 
 ## 10. Arquivos e comandos
 

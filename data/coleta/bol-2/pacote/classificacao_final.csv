@@ -507,7 +507,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023,37,Huracán de Tupiza,6,0,1,5,0,19,1,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2023,38,Independiente de Camargo,8,0,0,8,6,27,0,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2023,39,Israel University,8,0,0,8,4,27,0,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-2023,40,Huayna Potosí Palcoco,8,0,0,8,7,42,0,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+2023,40,Huayna Potosí Palcoco,8,0,0,8,7,42,-3,-3,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","punição (-3): Primeira fase, grupo 4: RSSSF bol2023 (tabela da linha 1317): «8 0 0 8 7-42 -2 [-3]»; 0V 0E 8D = 0 - 3 = -3. A página publica -2, que não fecha com a própria linha (seria 1 ponto - 3: a Wikipédia es dá 0-1-7, 8-40, 1 ponto, sem punição); os jogos (os mesmos 0-0-8, 7-42 da RSSSF) dão 0"
 2024,1,ABB,22,12,4,6,63,30,40,0,campeao,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2024,2,Real Oruro,24,16,5,3,84,22,53,0,vice,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2024,3,Universitario de Sucre,24,16,2,6,62,26,50,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",

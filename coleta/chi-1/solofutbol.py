@@ -1,0 +1,196 @@
+"""CH-028 (02/01/2027): datas dos jogos de 1967, 1969 e 1970 pelo solofutbol.cl (cópia do Wayback Machine).
+
+O calendário do ogol dessas edições não tem os jogos (baixado de novo em 02/01/2027: 0 a 2 links de jogo por página em
+1951-1957, 1959, 1967 e 1970; 16 só da fase final em 1969), a RSSSF (chile67, chile69, chile70) não tem cabeçalho de data
+e a Wikipédia em espanhol só dá a data da final ou do desempate. O solofutbol.cl (Ricardo Gatica, planilhas do Excel
+exportadas para HTML, 2007-2008; o site não responde mais) traz cada jogo com data, estádio, placar e autores dos gols,
+rodada por rodada ("1º Fecha"). As páginas vêm do Wayback Machine (captura de agosto de 2026):
+http://web.archive.org/web/2026id_/http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/
+Campeonatos%20nacionales%20WEB/Temporada%20<ano>/<arquivo> (ARQUIVOS: o nome no site), guardadas em
+data/coleta/chi-1/solofutbol/<ano>_<parte>.htm. Dos anos 1951-1957 e 1959 o site só tem a tabela cruzada dos resultados
+("Resultados <ano>.htm"), sem data: esses anos ficam sem data (D-266).
+
+Só a data vem daqui, e só no jogo da RSSSF sem data (jogo com data de outra fonte não muda; a diferença vai para o
+relatório). A ligação é pelo par de clubes, nas fases da RSSSF que correspondem à parte do site (ARQUIVOS), com um
+candidato só dos dois lados, em três passos: 1) o par e a mesma rodada (placar diferente: aviso, fica o da RSSSF);
+2) sem a rodada (a liguilla final e os interzonais não têm "Fecha" no site; a RSSSF numera as rodadas da liguilla de 1969
+de outro jeito), o par com o mesmo mandante e o mesmo placar; 3) o par com o mando trocado e o placar espelhado. O mando
+e o placar ficam os da RSSSF (em 1967, 52 jogos vêm com o mando trocado no site, que dá o estádio do outro clube).
+A data fora da temporada (1970, Metropolitano, 14ª rodada: "1900-07-28"), mais de 14 dias antes da mediana (a de baixo)
+das datas da rodada ou mais de 28 dias antes da mediana da rodada seguinte, na mesma parte e seção, é erro de digitação do
+site e não entra (1970, liguilla final, 1ª rodada: "1970-09-12" em dois jogos, entre 9 e 16 de dezembro); o jogo fica
+ligado, sem data. Adiado depois da rodada vale (1967: o Magallanes x Universidad de Chile da 1ª rodada, em 4 de maio).
+
+Uso: jogos(ano) -> list[dict]; ligar(e, jogos_rsssf) -> (ligações, avisos); python coleta/chi-1/solofutbol.py <ano>
+"""
+from __future__ import annotations
+
+import html
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+PASTA = AQUI.parent.parent / "data" / "coleta" / "chi-1" / "solofutbol"
+URL = ("http://web.archive.org/web/2026id_/http://www.solofutbol.cl/futbol%20chileno/Campeonatos%20Nacionales/"
+       "Campeonatos%20nacionales%20WEB/Temporada%20{ano}/{arquivo}")
+
+# ano -> [(parte guardada, arquivo no site, fases da RSSSF a que os jogos da parte podem corresponder; "" = fase única)]
+ARQUIVOS: dict[int, list[tuple[str, str, set[str]]]] = {
+    1967: [("partidos", "Campeonato%20Nacional%201967%20-%20partidos.htm", {""})],
+    1969: [("metropolitano", "Partidos%201969%20-%20Torneo%20Metropolitano.htm", {"Metropolitano"}),
+           ("provincial", "Partidos%201969%20-%20Torneo%20Provincial.htm", {"Provincial"}),
+           ("liguilla_final", "Partidos%201969%20-%20Liguilla%20Final.htm", {"Fase final"})],
+    1970: [("metropolitano", "Partidos%201970%20-%20Metropolitano.htm", {"Metropolitano"}),
+           ("provincial", "Partidos%201970%20-%20Provincial.htm", {"Provincial"}),
+           ("2a_fase", "Partidos%201970%20-%202%C2%BA%20Fase.htm", {"Nacional", "Desempate do rebaixamento"}),
+           ("liguilla_final", "Partidos%201970%20-%20Liguilla%20Final.htm", {"Fase final"})],
+}
+MESES = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, "ago": 8, "sep": 9, "set": 9, "oct": 10,
+         "nov": 11, "dic": 12}
+_DATA = re.compile(r"^(\d{1,2})[-/](\d{1,2}|[a-z]{3})[-/](\d{2}|\d{4})$", re.I)
+
+
+def _celulas(linha: str) -> list[str]:
+    return [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", c))).strip()
+            for c in re.findall(r"<td\b.*?</td>", linha, flags=re.S | re.I)]
+
+
+def _data(s: str) -> str | None:
+    m = _DATA.match(s)
+    if not m:
+        return None
+    d, mes, a = m.groups()
+    mes = int(mes) if mes.isdigit() else MESES.get(mes.lower())
+    a = int(a) + 1900 if len(a) == 2 else int(a)
+    try:
+        return date(a, mes, int(d)).isoformat() if mes else None
+    except ValueError:
+        return None
+
+
+def jogos(ano: int) -> list[dict]:
+    """Jogos das partes do ano: {data, estadio, mandante, visitante, gm, gv, rodada, parte, secao, ref}. A linha da data
+    traz o mandante; a seguinte, o visitante."""
+    saida = []
+    for parte, _, fases in ARQUIVOS.get(ano, []):
+        arq = PASTA / f"{ano}_{parte}.htm"
+        if not arq.exists():
+            continue
+        t = arq.read_bytes().decode("cp1252", "replace")
+        rodada, secao, pend = None, "", None
+        for n, linha in enumerate(re.findall(r"<tr\b.*?</tr>", t, flags=re.S | re.I), 1):
+            cs = _celulas(linha)
+            ne = [c for c in cs if c]
+            if not ne:
+                continue
+            if (m := re.match(r"^(\d+)\D{0,3}\s*Fecha$", ne[0])) and len(ne) == 1:
+                rodada = int(m.group(1))
+                continue
+            dt = _data(cs[0]) if cs else None
+            if dt and len(cs) >= 4 and re.fullmatch(r"\d+", cs[3]):
+                pend = {"data": dt, "estadio": cs[1], "mandante": cs[2], "gm": int(cs[3]), "rodada": rodada, "linha": n}
+                continue
+            if pend and len(cs) >= 4 and not cs[0] and not cs[1] and cs[2] and re.fullmatch(r"\d+", cs[3]):
+                saida.append({**pend, "visitante": cs[2], "gv": int(cs[3]), "parte": parte, "fases": fases,
+                              "secao": secao, "ref": f"solofutbol:{ano}_{parte}:{pend['linha']}"})
+                pend = None
+                continue
+            if pend and not any(cs[:4]):   # continuação dos autores dos gols do mandante (1969: Unión Española 7-0)
+                continue
+            pend = None
+            if len(ne) == 1 and not re.search(r"Fecha|^Campe[oó]n\s*:", ne[0]):
+                secao = ne[0]
+                rodada = None   # seção nova sem "Fecha" (1970: os interzonais e a definição do descenso)
+    return saida
+
+
+# grafias erradas no site (1969 e 1970)
+GRAFIAS = {"Antofagsta": "Antofagasta", "Audax Italaiano": "Audax Italiano", "Conepción": "Concepción",
+           "Lota Scwager": "Lota Schwager"}
+
+
+def ligar(e, jogos_rsssf: list[dict]) -> tuple[dict[int, dict], list[str]]:
+    """Liga jogos do solofutbol a jogos da RSSSF (índice em jogos_rsssf), nos três passos do cabeçalho. Devolve
+    (ligações, avisos)."""
+    from clubes_chi import clube
+    fonte = jogos(e.ano_inicio)
+    if not fonte:
+        return {}, []
+    avisos: list[str] = []
+    for g in fonte:
+        for lado, nm in (("m", "mandante"), ("v", "visitante")):
+            g[lado] = clube(GRAFIAS.get(g[nm], g[nm]), e.ano_inicio)
+    nao = sorted({g[nm] for g in fonte for lado, nm in (("m", "mandante"), ("v", "visitante")) if not g[lado]})
+    if nao:
+        avisos.append(f"solofutbol: clubes não reconhecidos {nao}; esses jogos ficam de fora")
+    fonte = [g for g in fonte if g["m"] and g["v"]]
+    por_rodada: dict[tuple, list[int]] = {}
+    for g in fonte:
+        if g["rodada"] is not None:
+            por_rodada.setdefault((g["parte"], g["secao"], g["rodada"]), []).append(date.fromisoformat(g["data"]).toordinal())
+    mediana = lambda r, g: (lambda ds: ds[(len(ds) - 1) // 2] if ds else None)(
+        sorted(por_rodada.get((g["parte"], g["secao"], r), [])))
+    for g in fonte:
+        d = date.fromisoformat(g["data"]).toordinal()
+        m0 = mediana(g["rodada"], g) if g["rodada"] is not None else None
+        m1 = mediana(g["rodada"] + 1, g) if g["rodada"] is not None else None
+        if not e.ano_inicio - 1 <= int(g["data"][:4]) <= e.ano_fim + 1:
+            motivo = "fora da temporada"
+        elif m0 is not None and d < m0 - 14:
+            motivo = f"antes da rodada, em {date.fromordinal(m0)}"
+        elif m1 is not None and d < m1 - 28:
+            motivo = f"antes da rodada seguinte, em {date.fromordinal(m1)}"
+        else:
+            continue
+        avisos.append(f"data do solofutbol errada — {g['mandante']} {g['gm']}-{g['gv']} {g['visitante']} (rodada "
+                      f"{g['rodada']}: {g['data']}, {motivo}; {g['ref']}): erro de digitação do site, fica sem data")
+        g["data_errada"] = True
+    rs = {k: j for k, j in enumerate(jogos_rsssf) if j.get("j")}
+    ligado: dict[int, dict] = {}
+    usado: set[int] = set()
+
+    def par(g: dict, j: dict) -> bool:
+        return {g["m"], g["v"]} == {j["m"], j["v"]} and j["fase"] in g["fases"]
+
+    def placar(g: dict, j: dict) -> tuple[int | None, int | None]:   # o placar do site na ordem da RSSSF
+        return (g["gm"], g["gv"]) if g["m"] == j["m"] else (g["gv"], g["gm"])
+
+    passos = [
+        lambda g, j: par(g, j) and g["rodada"] is not None and j["j"].rodada == g["rodada"],
+        lambda g, j: par(g, j) and g["m"] == j["m"] and (g["gm"], g["gv"]) == (j["j"].gm, j["j"].gv),
+        lambda g, j: par(g, j) and g["m"] == j["v"] and (g["gv"], g["gm"]) == (j["j"].gm, j["j"].gv),
+    ]
+    for bate in passos:
+        for n, g in enumerate(fonte):
+            if n in usado:
+                continue
+            cands = [k for k, j in rs.items() if k not in ligado and bate(g, j)]
+            if len(cands) != 1 or sum(1 for n2, g2 in enumerate(fonte) if n2 not in usado and bate(g2, rs[cands[0]])) != 1:
+                continue
+            k = cands[0]
+            if not g.get("data_errada"):
+                ligado[k] = g
+            else:
+                ligado[k] = None   # ligado, mas sem data
+            usado.add(n)
+            x = rs[k]["j"]
+            if x.gm is not None and placar(g, rs[k]) != (x.gm, x.gv):
+                avisos.append(f"placar diferente no solofutbol — {rs[k]['m']} x {rs[k]['v']} (rodada {x.rodada}): RSSSF "
+                              f"{x.gm}-{x.gv}, solofutbol {g['mandante']} {g['gm']}-{g['gv']} {g['visitante']} "
+                              f"({g['ref']}); fica o da RSSSF")
+    for n, g in enumerate(fonte):
+        if n not in usado and any(j["fase"] in g["fases"] for j in rs.values()):
+            avisos.append(f"solofutbol sem jogo da RSSSF — {g['mandante']} {g['gm']}-{g['gv']} {g['visitante']} "
+                          f"({g['data']}, rodada {g['rodada']}, {g['ref']}); fica de fora")
+    return {k: g for k, g in ligado.items() if g}, avisos
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    for a in sys.argv[1:]:
+        js = jogos(int(a))
+        print(a, len(js), "jogos;", sum(1 for g in js if g["data"]), "com data")
+        for g in js[:5]:
+            print(" ", g["ref"], g["data"], g["rodada"], g["mandante"], g["gm"], "x", g["gv"], g["visitante"], "|", g["secao"])

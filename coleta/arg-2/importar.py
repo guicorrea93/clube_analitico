@@ -34,7 +34,7 @@ import ajustes_sul  # noqa: E402
 import ordem_final  # noqa: E402
 import rebaixados_sul  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, OBS_JOGO  # noqa: E402
+from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, OBS_JOGO, SEM_HORA  # noqa: E402
 from ler_rsssf import campeoes, fim_padrao, linhas as linhas_rsssf  # noqa: E402
 from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
 
@@ -214,7 +214,15 @@ MEDIA_DE_GOLS: dict[str, str] = {
 # dentro da fase alcançada, a ordem dela (fases.ordem_pagina); os números continuam os dos jogos
 # RC5-477 (30/12/2026; D-74 e D-263): 1971, a Table da página (arg2-71, linha 25) põe o Almirante Brown (27 pts, 32:35) em 7º e
 # o Deportivo Morón (27, 26:27) em 8º, sem dizer o critério (nem saldo nem média de gols dão essa ordem): a ordem da página
-ORDEM_DA_PAGINA: dict[str, str] = {"1959": "arg2-59", "1971": "arg2-71"}
+# RC5-498 (02/01/2027; D-74 e D-263, item 4): o mesmo nas edições em que a Table da página tem os mesmos J, V, E, D e pontos
+# do pacote em todos os clubes (só os gols diferem) e ordena empatados em pontos de outro jeito, sem dizer o critério:
+# 1941 (arg2-41:32-34, 13. Talleres, 14. Argentinos Juniors 66:79, 15. Quilmes 51:58, 29 pts), 1955 (arg2-55:23-26, 8. Quilmes,
+# 9. Nueva Chicago, 10. Temperley, 11. Sarmiento 56:49, 33 pts), 1960 (arg2-60:19-20, 4. Deportivo Morón 61:57, 5. Quilmes
+# 62:51, 40 pts: a média de gols dava o contrário; e arg2-60:29-31, 14. Central Córdoba, 15. El Porvenir, 16. Sarmiento 67:80,
+# 28 pts), 1962 (arg2-62:31-32, 12. All Boys 58:79, 13. Lanús 49:56, 32 pts). Fora: 1965 (arg2-65:32 e 35, o Deportivo
+# Italiano 12-9-23 33 pts e o Central Córdoba 13-8-23 24 na página, 11-10-23 32 e 13-9-22 25 no pacote)
+ORDEM_DA_PAGINA: dict[str, str] = {"1941": "arg2-41", "1955": "arg2-55", "1959": "arg2-59", "1960": "arg2-60", "1962": "arg2-62",
+                                   "1971": "arg2-71"}
 
 
 def ordem_da_pagina(e: Edicao, p: dict, clubes: list[str], calc: dict) -> dict | None:
@@ -610,6 +618,9 @@ def gravar(eds: list[dict]) -> None:
             # completado em outro dia: a data em que começou, com a nota em português no lugar do texto da página
             # (RC5-421); sem o "jogo adiado: data da ESPN" quando o jogo começou na data da página
             data, obs = suspenso(x, data, gm, esp, obs)
+            if x and (sh := SEM_HORA.get((e.temporada, x.texto))):   # RC5-589: a hora da ESPN é a do jogo em outro dia
+                hora = None
+                obs.append(sh)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,

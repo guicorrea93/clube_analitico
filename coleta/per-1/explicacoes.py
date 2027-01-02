@@ -361,6 +361,22 @@ EXPLICACOES.setdefault("1934", []).append(
     "RC5-501 (30/12/2026): Circolo Sportivo Italiano com 4 pontos, como a tabela oficial (ajuste -5): \"their 5 remaining "
     "matches were awarded to their opponents, Circolo gaining 0 pts\" (peru34); o 9º lugar não muda. D-267: a ordem já era a "
     "da tabela oficial, com o bônus da liga de reservas (ORDEM_DA_PAGINA); o bônus vai na observação de cada clube")
+# RC5-592 (revisão de 02/01/2027; D-74 e D-229): a classificação de 1931, 1933 e 1934 passa a ter também J, V, E, D e gols
+# da tabela oficial (importar.NUMEROS_DA_PAGINA); posições, campeão e vice iguais
+EXPLICACOES["1931"].append(
+    "RC5-592 (02/01/2027; D-74): J, V, E, D e gols da classificação pela tabela oficial (peru31): Atlético Chalaco 27-25 "
+    "(jogos 26-24), Sportivo Tarapacá 20-25 (19-24), Unión Buenos Aires 19-25 (19-24) e Sportivo Unión 18-20 (18-21): "
+    "diferença de 1 gol sem explicação na página (nenhum W.O. nem nota a explica); os jogos ficam como a página os dá")
+EXPLICACOES["1933"].append(
+    "RC5-592 (02/01/2027; D-74 e D-229): J, V, E, D e gols da classificação pela tabela oficial (peru33): Sport Progreso 9 J "
+    "3-1-5 13-21 e Circolo 9 J 1-3-5 11-14 (jogos: 8 J, 12-20 e 10-13). A página conta o Circolo x Sport Progreso "
+    "(\"originally 1-1, considered W.O. per both\") como derrota dos dois, com os gols de campo, e -1 ponto pelo W.O. "
+    "(\"walkover -1 pt\"): ajuste -1 aos dois, pontos iguais (15 e 13). No jogo fica \"awd\" sem gols (D-229)")
+EXPLICACOES["1934"].append(
+    "RC5-592 (02/01/2027; D-74 e D-229): gols da classificação pela tabela oficial (peru34): Universitario 14-8 (jogos "
+    "11-5), Sporting Tabaco 13-14 (11-12) e Ciclista Lima 6-20 (5-19): a página conta os gols de campo dos W.O. Sporting "
+    "Tabaco x Universitario (\"finished 2-2\") e Universitario x Ciclista Lima (\"finished 1-1\"); nos jogos os W.O. ficam "
+    "sem gols (D-229)")
 # RC5-395 e RC5-396 (revisão de 29/12/2026): o que muda na classificação
 EXPLICACOES.setdefault("1984", []).append(
     "RC5-395: os quatro jogos dos \"Playoffs\" do Regional (peru84, \"U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)\" e "

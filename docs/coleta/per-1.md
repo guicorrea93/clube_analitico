@@ -35,10 +35,10 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1928 | 19 | 93 (93) | 369 | 0 | 1 / 2 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1929 | 13 | 75 (75) | 259 | 0 | 0 / 1 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1930 | 12 | 24 (24) | 81 | 26 | 5 / 0 | Atlético Chalaco | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1931 | 12 | 66 (66) | 264 | 0 | 0 / 1 | Alianza Lima | calculada (números dos jogos; ordem da tabela oficial da RSSSF, peru31:18, com o bônus da liga de reservas) |
+| 1931 | 12 | 66 (66) | 264 | 0 | 0 / 1 | Alianza Lima | RSSSF (tabela oficial, peru31:18: ordem e números; a ordem com o bônus da liga de reservas) |
 | 1932 | 8 | 28 (28) | 116 | 0 | 1 / 0 | Alianza Lima | RSSSF (peru32) |
-| 1933 | 10 | 45 (45) | 191 | 0 | 0 / 1 | Alianza Lima | calculada (números dos jogos; ordem da tabela oficial da RSSSF, peru33:22, com o bônus da liga de reservas) |
-| 1934 | 9 | 37 (37) | 98 | 0 | 0 / 1 | Universitario | calculada (números dos jogos; ordem da tabela oficial da RSSSF, peru34:18, com o bônus da liga de reservas) |
+| 1933 | 10 | 45 (45) | 191 | 0 | 0 / 1 | Alianza Lima | RSSSF (tabela oficial, peru33:22: ordem e números; a ordem com o bônus da liga de reservas) |
+| 1934 | 9 | 37 (37) | 98 | 0 | 0 / 1 | Universitario | RSSSF (tabela oficial, peru34:18: ordem e números; a ordem com o bônus da liga de reservas) |
 | 1935 | 5 | 9 (6) | 31 | 12 | 1 / 0 | Sport Boys | RSSSF (peru35) |
 | 1937 | 10 | 45 (45) | 167 | 0 | 1 / 0 | Sport Boys | RSSSF (peru37) |
 | 1938 | 9 | 37 (37) | 133 | 0 | 1 / 0 | Deportivo Municipal | RSSSF (peru38) |
@@ -244,6 +244,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 - a tabela publicada soma pontos de bônus da liga de reservas (um quarto dos pontos dela); a conferência usa só J V E D GP GC
 - RC5-476 e D-267 (Guilherme, 30/12/2026): a ordem é a da tabela oficial (peru31, "PT + bonus = PTS"; D-74): 3º Alianza Frigorífico (25 + 6,75 = 31,75), 4º Universitario (21 + 7,50), 5º Atlético Chalaco (25 + 3); abaixo, 7º Unión Buenos Aires, 8º Sportivo Unión, 9º Hidroaviación, 11º Lawn Tennis e 12º Ciclista Lima, como a página. Universitario e Ciclista Lima com -1 ponto (nota 2 da página: "deducted 1 point because of walk-over defeats"). Os números continuam os dos jogos (a tabela não fecha com eles: gols do Chalaco, do Tarapacá, do Unión Buenos Aires e do Sportivo Unión); o bônus, fracionário, vai na observação de cada clube
+- RC5-592 (02/01/2027; D-74): J, V, E, D e gols da classificação pela tabela oficial (peru31): Atlético Chalaco 27-25 (jogos 26-24), Sportivo Tarapacá 20-25 (19-24), Unión Buenos Aires 19-25 (19-24) e Sportivo Unión 18-20 (18-21): diferença de 1 gol sem explicação na página (nenhum W.O. nem nota a explica); os jogos ficam como a página os dá
 - tabela publicada x jogos — peru31:18: Atlético Chalaco tabela [11, 6, 2, 3, 27, 25] jogos [11, 6, 2, 3, 26, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru31:18: Sportivo Tarapacá Ferrocarril tabela [11, 4, 2, 5, 20, 25] jogos [11, 4, 2, 5, 19, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru31:18: Unión Buenos Aires tabela [11, 4, 1, 6, 19, 25] jogos [11, 4, 1, 6, 19, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -260,6 +261,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 - placar da RSSSF x Wikipédia em espanhol (PE-017): Sportivo Unión 1-6 Tarapacá (es 1-3): fica a RSSSF, com a qual a tabela publicada fecha para os dois clubes
 - RC5-476 e D-267 (Guilherme, 30/12/2026): a ordem é a da tabela oficial (peru33, com o bônus da liga de reservas; D-74): 3º Ciclista Lima (17 + 5,50 = 22,50), 4º Mariscal Sucre (19 + 3,25), 5º Sport Boys (19 + 3). Os números continuam os dos jogos (a página dá 9 J ao Sport Progreso e ao Circolo, 8 no pacote); o bônus vai na observação de cada clube
+- RC5-592 (02/01/2027; D-74 e D-229): J, V, E, D e gols da classificação pela tabela oficial (peru33): Sport Progreso 9 J 3-1-5 13-21 e Circolo 9 J 1-3-5 11-14 (jogos: 8 J, 12-20 e 10-13). A página conta o Circolo x Sport Progreso ("originally 1-1, considered W.O. per both") como derrota dos dois, com os gols de campo, e -1 ponto pelo W.O. ("walkover -1 pt"): ajuste -1 aos dois, pontos iguais (15 e 13). No jogo fica "awd" sem gols (D-229)
 - tabela publicada x jogos — peru33:22: Sport Progreso tabela [9, 3, 1, 5, 13, 21] jogos [8, 3, 1, 4, 12, 20] — a diferença vem de Circolo Sportivo Italiano x Sport Progreso (1933-08-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru33:22: Circolo Sportivo Italiano tabela [9, 1, 3, 5, 11, 14] jogos [8, 1, 3, 4, 10, 13] — a diferença vem de Circolo Sportivo Italiano x Sport Progreso (1933-08-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - decidido fora de campo — Circolo Sportivo Italiano Sport Progreso (1933-08-13): originally 1-1, considered W.O. per both
@@ -267,6 +269,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 ### 1934
 
 - RC5-501 (30/12/2026): Circolo Sportivo Italiano com 4 pontos, como a tabela oficial (ajuste -5): "their 5 remaining matches were awarded to their opponents, Circolo gaining 0 pts" (peru34); o 9º lugar não muda. D-267: a ordem já era a da tabela oficial, com o bônus da liga de reservas (ORDEM_DA_PAGINA); o bônus vai na observação de cada clube
+- RC5-592 (02/01/2027; D-74 e D-229): gols da classificação pela tabela oficial (peru34): Universitario 14-8 (jogos 11-5), Sporting Tabaco 13-14 (11-12) e Ciclista Lima 6-20 (5-19): a página conta os gols de campo dos W.O. Sporting Tabaco x Universitario ("finished 2-2") e Universitario x Ciclista Lima ("finished 1-1"); nos jogos os W.O. ficam sem gols (D-229)
 - tabela publicada x jogos — peru34:18: Universitario tabela [8, 6, 1, 1, 14, 8] jogos [8, 6, 1, 1, 11, 5] — a diferença vem de Sporting Tabaco x Universitario (1934-09-30), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru34:18: Sporting Tabaco tabela [8, 3, 2, 3, 13, 14] jogos [8, 3, 2, 3, 11, 12] — a diferença vem de Sporting Tabaco x Universitario (1934-09-30), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru34:18: Ciclista Lima tabela [8, 1, 1, 6, 6, 20] jogos [8, 1, 1, 6, 5, 19] — a diferença vem de Universitario x Ciclista Lima (1934-11-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)

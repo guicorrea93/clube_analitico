@@ -331,6 +331,11 @@ AJUSTES: dict[tuple[str, str], tuple[int, str]] = {
     ("2012/13", "Sport Boys Warnes"): (2, "bônus (+2): Fase final: RSSSF bol2013, linhas 1043 e 1050: «[+2]»; o Flamengo x Sport "
                                           "Boys (1-1) contou como empate, mas os 3 pontos foram dados ao Sport Boys (o Flamengo "
                                           "usou estrangeiros demais): 5V 2E = 17 + 2 = 19, os pontos da tabela"),
+    # BOL2-003 (revisão de 02/01/2027): o ajustes_sul não aplica a marca porque a linha não fecha (0V 0E - 3 = -3, não -2)
+    ("2023", "Huayna Potosí Palcoco"): (-3, "punição (-3): Primeira fase, grupo 4: RSSSF bol2023 (tabela da linha 1317): "
+                                            "«8 0 0 8 7-42 -2 [-3]»; 0V 0E 8D = 0 - 3 = -3. A página publica -2, que não "
+                                            "fecha com a própria linha (seria 1 ponto - 3: a Wikipédia es dá 0-1-7, 8-40, 1 "
+                                            "ponto, sem punição); os jogos (os mesmos 0-0-8, 7-42 da RSSSF) dão 0"),
 }
 OBS_CLASSIF: dict[tuple[str, str], str] = {}
 REBAIXADOS: dict[str, set[str]] = {}

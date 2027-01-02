@@ -254,6 +254,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 2012/13: Sport Boys Warnes +2
 - 2012/13: Flamengo de Sucre -3
+- 2023: Huayna Potosí Palcoco -3
 
 ## 7. Correções e decisões (com o motivo)
 
@@ -348,7 +349,6 @@ notas da RSSSF ("(Beni)", "[Tarija]"); sem fonte para a cidade, só o departamen
 - BOL2-003 (media) B classificação (punições e bônus) — 2012/13; 2013/14; 2014/15; 2016/17; 2021; 2023; 2024: RSSSF bol2013 l.1041-1051: 'the match Flamengo-Sport Boys finished 1-1 and counted as a draw but Sport Boys were awarded 3 points and Flamengo 0 as Flamengo used too many foreign players; in addition, Flamengo had 2 more
 - BOL2-010 (baixa) C datas diferentes do Soccerway — 2012/13; 2013/14; 2014/15; 2017: Soccerway: Universidad Cruceña 9-0 Yacuiba em 29/11/2013, PSJ 0-2 Universitario de Pando em 18/11/2013, Yacuiba 1-7 PSJ em 13/11/2013; 2012/13 Flamengo 0-0 Oruro Royal 04/04/2013 (pacote 23/03); 2014/15 Universitario de 
 - BOL2-021 (baixa) C fases e grupos — 1998-2000; 2006-2010; 2024: RSSSF bol98 l.768-798, bol09 (Group A com as tabelas 'Grupo A1' e 'Grupo A2'), bol08. Mesmo tipo do PAR2-007 (acerta_grupos). | SUGESTÃO: 1998-2000 como mata_mata ida_volta; 2006-2010 grupo 'A' (e 'B') para os 18 jogos d
-- RC5-494 (baixa) B ordem: fase alcançada (D-02) no Quadrangular departamental — 2026: fases.csv 2026: Primeira fase (18 grupos) -> Quadrangular departamental (9 grupos, só os classificados de cada departamento) -> Segunda fase; o Kivón passou da Primeira fase e os 5 acima dele não (Wikipédia es Copa Simón
 
 ## 10. Arquivos e comandos
 

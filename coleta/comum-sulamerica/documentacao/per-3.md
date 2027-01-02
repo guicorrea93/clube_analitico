@@ -92,8 +92,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021: mata-mata + pontos corridos + mata-mata
 - 2022: mata-mata + pontos corridos
 - 2023 a 2024: mata-mata
-- 2025: 4 grupos + mata-mata + 4 grupos + mata-mata + desempate
-- 2026: 4 grupos + mata-mata + 4 grupos + mata-mata
+- 2025: 4 grupos + 4 grupos + mata-mata + desempate
+- 2026: 4 grupos + 4 grupos + mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -115,8 +115,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2022: Dezesseis avos de final (mata_mata, ida_volta); Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Fase final (liga)
 - 2023: Dezesseis avos de final (mata_mata, ida_volta); Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2024: Dezesseis avos de final (mata_mata, ida_volta); Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2025: Primeira fase (grupos, 4 grupos); Quartas de final (mata_mata, ida_volta); Liguillas (grupos, 4 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate do acesso (mata_mata, ida_volta)
-- 2026: Primeira fase (grupos, 4 grupos); Quartas de final (mata_mata, ida_volta); Liguillas (grupos, 4 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2025: Primeira fase (grupos, 4 grupos); Liguillas (grupos, 4 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate do acesso (mata_mata, ida_volta)
+- 2026: Primeira fase (grupos, 4 grupos); Liguillas (grupos, 4 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
@@ -297,8 +297,7 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Peru)"; conf
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-3.md`):
 
 - PER3-011 (baixa) C placares — 2006; 2007; 2014: Wikipédia es 'Copa Perú 2006/2007/2014' (não usada pela coleta nesses anos): 3-1, 2-1, 0-1, 2-0 e 0-0; o classificado de cada série é o mesmo nas duas fontes | SUGESTÃO: procurar 3ª fonte (dechalaca.com, imprensa regiona
-- RC5-497 (media) B classificação abaixo do pódio contra a Tabla Acumulada (grupos das Liguillas) — 2025; 2026: Wikipédia es Liga 3 2026, Tabla Acumulada (orden_equipo: MEL, ASA, USD, ALI, PAC, CAU, CRI, ECO, NAC, CPY, VSA, UNI, UCR, AUR, ANB, VOL, UDA...) e os grupos da Fase Final (A: CRI, PAC, USD, VOL; B: ALI, CAU, UNI, AUR; C:
-- RC5-504 (baixa) B ordem: D-292 (a D-268 nas fases em comum só de mata-mata) — 2015; 2016; 2017; 2018: D-292 (Guilherme, 30/12, pergunta SA17-D1): a D-268 vale também quando as fases que todos jogaram são só mata-mata: entre os eliminados na mesma fase, contam só os jogos das fases que todos jogaram (a Repescagem fica for
+- RC5-591 (baixa) B ordem das fases — 2025; 2026: Wikipédia es Liga 3 2025 e 2026: 'Fase Regional' -> 'Fase Final' (Grupos A a D) -> 'Play-offs' (Cuartos de final, Semifinales, Final) (data/coleta/per-3/wikipedia/es_2025.txt l.3929 e 4719-4813) | SUGESTÃO: ordenar as fa
 
 ## 10. Arquivos e comandos
 

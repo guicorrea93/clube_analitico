@@ -232,6 +232,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile60:416: Ñublense tabela [22, 9, 6, 7, 27, 29] jogos [22, 9, 6, 7, 30, 26] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile60:416: Universidad Técnica del Estado tabela [22, 5, 4, 13, 26, 47] jogos [22, 5, 4, 13, 23, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- RC5-590/D-74: ordem dentro da fase alcançada pela tabela da página (chile60:607)
 - rebaixados: Alianza de Curicó (fontes: Wikipédia e RSSSF)
 
 ### 1961
@@ -266,6 +267,8 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — chile67:438: Deportes Concepción tabela [26, 18, 6, 2, 50, 21] jogos [25, 18, 5, 2, 49, 20] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — chile67:438: Deportes Antofagasta tabela [26, 8, 12, 6, 30, 30] jogos [27, 8, 13, 6, 31, 31] — sobram 1 jogo(s) do clube na página
+- RC5-590/D-74: tabela da página não usada inteira (chile67:438: jogos diferentes (Deportes Antofagasta 26 x 27; Deportes Concepción 26 x 25))
+- RC5-590/D-74: empatados nos jogos e pontos na ordem da tabela da página (chile67:691): 11º-14º: Trasandino, Ferrobádminton, Iberia, Deportes Ovalle
 - rebaixados: Deportes Ovalle (fontes: Wikipédia e RSSSF)
 
 ### 1968

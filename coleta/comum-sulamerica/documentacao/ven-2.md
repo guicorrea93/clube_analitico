@@ -408,7 +408,6 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Venezuela)";
 - VEN2-012 (media) C placares — 2020: Soccerway: 1-1, 2-0 e 2-1; a tabela do grupo A da própria es_2020 fecha com o Soccerway (Academia Rey 3-3-4 7-8, Angostura 1-5-4 6-9, UCV 10-4, Llaneros 14-8) e não com o pacote (3-2-5 5-8; 2-4-4 6-8; 9-4; 14-6); a mesma
 - VEN2-018 (baixa) B ordem das fases — 2001/02; 2005/06; 2007/08; 2010/11; 2017; 2023: Pelas datas: Apertura (ago-dez) antes do Clausura (jan-mai) e a final do Apertura (dez) antes do Clausura (revisao/VEN2/varredura_saida.txt, 'fase fora de ordem') | SUGESTÃO: ordenar as fases pela data do 1º jogo (Apertu
 - VEN2-020 (baixa) C mando — 2021: Soccerway: 20/10 AIFI 2-1 Real Frontera ('1/8-finals'), 28/08 Yaracuy 2-1 Llaneros, 16/10 Llaneros 1-2 Yaracuy: o mesmo resultado com o mando trocado; a Wikipédia (base do pacote) dá o outro mando; sem 3ª fonte | SUGESTÃ
-- RC5-495 (baixa) C jogo anulado gravado como 'awd' (pergunta do item 8 do recado) — 2007/08: RSSSF venez08:1468-1469 ('[awarded 3-0, America dns; annulled, América withdrew]') e a tabela do Clausura, venez08:1446: 'AC Minervén FC Bolívar 14 8 4 2 37-15 28' e 'América FC withdrew': os 14 jogos do Minervén no paco
 
 ## 10. Arquivos e comandos
 

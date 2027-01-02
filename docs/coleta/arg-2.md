@@ -828,6 +828,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-41:21: Temperley tabela [34, 12, 6, 16, 62, 76] jogos [34, 12, 6, 16, 60, 78] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-41:21: Defensores de Belgrano tabela [34, 13, 4, 17, 58, 81] jogos [34, 13, 4, 17, 57, 81] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-41:21: Argentinos Juniors tabela [34, 10, 9, 15, 66, 79] jogos [34, 10, 9, 15, 67, 80] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- RC5-475/D-74: ordem dentro da fase alcançada pela tabela da página (arg2-41:557)
 - rebaixados: Argentino de Quilmes, Barracas Central, Los Andes (fontes: RSSSF)
 
 ### 1942
@@ -942,6 +943,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - corrigido — Almagro x Temperley (1955-09-10): Almagro 3-1 Temperley, como diz a Wikipédia em espanhol (a página da RSSSF dá 3-0): só assim a tabela publicada da página fecha com os jogos (Almagro 61-86 e Temperley 71-77) (ARG2-012)
 - corrigido — Colón x Sarmiento (1955-09-11): Colón 0-3 Sarmiento, como diz a Wikipédia em espanhol (a página da RSSSF dá 0-2): só assim a tabela publicada da página fecha com os jogos (Sarmiento 56-49; o Colón (59-63) só fecha com esta troca e a de El Porvenir 2-0 Colón juntas) (ARG2-012)
 - corrigido — El Porvenir x Colón (1955-12-22): El Porvenir 2-0 Colón, como diz a Wikipédia em espanhol (a página da RSSSF dá 3-0): só assim a tabela publicada da página fecha com os jogos (El Porvenir 71-47; o Colón (59-63) só fecha com esta troca e a de Colón 0-3 Sarmiento juntas) (ARG2-012)
+- RC5-475/D-74: ordem dentro da fase alcançada pela tabela da página (arg2-55:576)
 - rebaixados: Defensores de Belgrano (fontes: RSSSF)
 - W.O./pontos para o visitante — Temperley 2-2 Banfield (1955-11-19): Suspended in 67'; Banfield won points
 - W.O./pontos para o visitante — Nueva Chicago 1-1 Argentinos Juniors (1955-11-26): Suspended in 80'; Argentinos won points
@@ -997,6 +999,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 - tabela publicada x jogos — arg2-60:21: Temperley tabela [34, 12, 5, 17, 66, 75] jogos [34, 12, 5, 17, 62, 75] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-60:21: Central Córdoba de Rosario tabela [34, 11, 6, 17, 49, 72] jogos [34, 11, 6, 17, 49, 68] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- RC5-475/D-74: ordem dentro da fase alcançada pela tabela da página (arg2-60:518)
 - rebaixados: Talleres de Remedios de Escalada (fontes: RSSSF)
 
 ### 1961
@@ -1011,6 +1014,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 - tabela publicada x jogos — arg2-62:25: Banfield tabela [34, 21, 10, 3, 86, 31] jogos [34, 21, 10, 3, 85, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-62:25: Unión tabela [34, 12, 10, 12, 48, 51] jogos [34, 12, 10, 12, 48, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- RC5-475/D-74: ordem dentro da fase alcançada pela tabela da página (arg2-62:584)
 - rebaixados: All Boys, Almagro, Excursionistas (fontes: RSSSF)
 - W.O./pontos para o mandante — Lanús Newell's Old Boys (1962-03-24)
 

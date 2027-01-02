@@ -470,6 +470,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 - tabela publicada x jogos — uru65:14: Nacional tabela [18, 12, 3, 3, 33, 14] jogos [18, 11, 4, 3, 33, 14] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — uru65:14: Cerro tabela [18, 11, 3, 4, 31, 18] jogos [18, 11, 4, 3, 31, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- RC5-590/D-74: ordem dentro da fase alcançada pela tabela da página (uru65:153)
 
 ### 1966
 

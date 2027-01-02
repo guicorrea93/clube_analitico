@@ -144,11 +144,26 @@ EXPLICACOES: dict[str, list[str]] = {
     "1984": ["duas zonas (Norte e Sul) de 13 clubes e um quadrangular final. As tabelas das zonas (chilehist.html) dão 26 jogos "
              "por clube: os 24 da zona e 2 interzonais. O calendário do ogol, a base deste ano, não tem os 26 jogos "
              "interzonais; nenhuma outra fonte que baixamos os traz. A classificação é calculada com os jogos que há"],
-    **{a: ["CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da "
-           "temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de "
-           "novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a "
-           "RSSSF desses anos não traz as datas"]
-       for a in ("1951", "1952", "1953", "1954", "1955", "1956", "1957", "1959", "1967", "1969", "1970")},
+    # CH-028 (02/01/2027): o ogol baixado de novo (igual: 0 a 2 links de jogo por página); 1967, 1969 e 1970 com as datas
+    # do solofutbol.cl (solofutbol.py); os outros anos fecham sem data por falta de prova (D-266)
+    **{a: ["CH-028 (23/12/2026 e 02/01/2027): os jogos ficam sem data, por falta de prova (D-266). O calendário do ogol "
+           "desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o "
+           "desempate do fim; baixada de novo em 23/12/2026 e em 02/01/2027, igual); a RSSSF não traz as datas; a Wikipédia "
+           "em espanhol só dá a data da final ou do desempate; o solofutbol.cl (cópia do Wayback Machine) só tem a tabela "
+           "cruzada dos resultados, sem data; o La Nación (arpa.udp.cl) e a revista Estadio são páginas escaneadas, dia a "
+           "dia. A pendência reabre com fonte nova"]
+       for a in ("1951", "1952", "1953", "1954", "1955", "1956", "1957", "1959")},
+    **{a: ["CH-028 (02/01/2027): o calendário do ogol desta edição não tem os jogos da temporada (baixado de novo em "
+           "02/01/2027, igual) e a RSSSF não traz as datas; as datas vêm do solofutbol.cl (cópia do Wayback Machine, "
+           "solofutbol.py), rodada por rodada, só nos jogos sem data" +
+           (". Ficam sem data, por falta de prova (D-266), os 162 jogos da 2ª fase (Nacional; a página do solofutbol dela "
+            "não está no Wayback Machine), os 2 do desempate do rebaixamento (fora do solofutbol) e 2 da 10ª rodada do "
+            "Metropolitano, que o solofutbol traz com outros pares de clubes (Universidad Católica 4-3 Magallanes e Unión "
+            "Española 3-3 Santiago Morning; na RSSSF, Santiago Morning 3-4 Universidad Católica e Magallanes 3-3 Unión "
+            "Española)" if a == "1969" else
+            ". Ficam sem data 4 jogos com a data errada no solofutbol (\"1900-07-28\" na 14ª rodada do Metropolitano e "
+            "\"1970-09-12\" na 1ª da liguilla final, jogada de 9 a 16 de dezembro)" if a == "1970" else "")]
+       for a in ("1967", "1969", "1970")},
     "1999": ["o octogonal final (\"Championship Playoff\") somou aos clubes um quarto dos pontos e todos os gols da 1ª fase: "
              "a tabela publicada mostra esses gols acumulados. Vitórias, empates e derrotas fecham com os jogos"],
 }

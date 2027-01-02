@@ -321,6 +321,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
     final = classificacao(e, p, calc, nivel, campeao, clubes)
     log += p.pop("log_punicoes", [])   # parecer de 23/12/2026, item 2 (ajustes_sul)
+    log += p.pop("log_ordem", [])   # RC5-590: a ordem da tabela da página (ordem_da_pagina, empates_da_pagina)
     p["datas_anexo"] = datas_anexo(e, p["jogos"], log) if e.temporada in DATAS_ANEXO else {}   # CHI2-025 (parte 3b)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
             "final": final, "fases": fases}
@@ -383,7 +384,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv,
                                         fases_tabela={tb["t"].fase for tb in p.get("so_tabela", [])})
+        if e.temporada in ORDEM_DA_PAGINA:   # RC5-590 (D-74; D-263, item 4): a ordem da tabela da página
+            fases.ordem_pagina = ordem_da_pagina(e, p, clubes, calc)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
+        if e.temporada in ORDEM_DA_PAGINA and not fases.ordem_pagina:
+            empates_da_pagina(e, p, linhas)
         # o vencedor do desempate do título, do 2º lugar ou do rebaixamento fica acima do perdedor (não o da promoção nem
         # o do acesso, que são contra clubes de fora ou de outra posição)
         ordem_final.aplica_desempates(linhas, p["jogos"], lambda f: ordem_final.eh_desempate(f) and
@@ -409,6 +414,62 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     return linhas
+
+
+# RC5-590 (D-74; D-263, item 4; como o RC5-477 da arg-2 1971): a ordem da tabela da página entre os clubes empatados com
+# os mesmos jogos e pontos. 1960: 5º Trasandino, 6º Unión La Calera (22 J e 23 pontos; a tabela não fecha com os jogos em
+# Ñublense e na UTE, nos gols, e a classificação é calculada); 1967: 13º Iberia, 14º Deportes Ovalle (26 J e 20 pontos; a
+# página os separa pela média de gols, 30:52 e 24:42, não pelo saldo). Pelo ordem_final.ordem_publicada (todos os clubes,
+# os mesmos jogos; a ordem da página vale dentro da fase alcançada, fases.ordem_pagina); quando ela não serve (1967: a
+# página dá 26 J ao Deportes Concepción e ao Deportes Antofagasta, 25 e 27 nos jogos, porque a RSSSF põe o Colchagua x
+# Deportes Antofagasta duas vezes, nas rodadas 23 e 25), só entre os empatados: empates_da_pagina
+ORDEM_DA_PAGINA: dict[str, str] = {"1960": "chile60", "1967": "chile67"}
+
+
+def _tabela_da_pagina(e: Edicao, p: dict) -> list:
+    pg = ORDEM_DA_PAGINA[e.temporada]
+    return [tb["t"] for tb in p["tabelas"] if tb.get("fonte") == pg and "t" in tb and not tb["t"].fase]
+
+
+def ordem_da_pagina(e: Edicao, p: dict, clubes: list[str], calc: dict) -> dict | None:
+    """A ordem da tabela da página ORDEM_DA_PAGINA (ordem_final.ordem_publicada: todos os clubes, os mesmos jogos)."""
+    pg = ORDEM_DA_PAGINA[e.temporada]
+    ordem, prova = ordem_final.ordem_publicada(_tabela_da_pagina(e, p), lambda n: clube(n, e.ano_inicio), clubes,
+                                               {c: x[0] for c, x in calc.items()})
+    p.setdefault("log_ordem", []).append(f"RC5-590/D-74: ordem dentro da fase alcançada pela tabela da página ({pg}{prova})"
+                                         if ordem else f"RC5-590/D-74: tabela da página não usada inteira ({pg}{prova})")
+    return ordem
+
+
+def empates_da_pagina(e: Edicao, p: dict, linhas: list[dict]) -> None:
+    """RC5-590, quando a tabela da página não serve inteira (ordem_da_pagina): entre os clubes seguidos da classificação com
+    os mesmos jogos e pontos, e com esses mesmos jogos e pontos na tabela da página (a última que traz todos eles), a ordem
+    da página, nas mesmas posições. Os outros clubes não mudam."""
+    pg = ORDEM_DA_PAGINA[e.temporada]
+    for t in reversed(_tabela_da_pagina(e, p)):
+        pos = {}
+        for r in t.linhas:
+            c = clube(r["nome"], e.ano_inicio)
+            if c:
+                pos[c] = r
+        k = 0
+        feito = []
+        while k < len(linhas):
+            fim = k + 1
+            while fim < len(linhas) and (linhas[fim]["j"], linhas[fim]["pts"]) == (linhas[k]["j"], linhas[k]["pts"]):
+                fim += 1
+            grupo = linhas[k:fim]
+            if len(grupo) > 1 and all(r["clube"] in pos and (pos[r["clube"]]["j"], pos[r["clube"]]["pts"]) == (r["j"], r["pts"])
+                                      for r in grupo):
+                novo = sorted(grupo, key=lambda r: int(pos[r["clube"]]["pos"]))
+                if novo != grupo:
+                    linhas[k:fim] = novo
+                    feito.append(f"{k + 1}º-{fim}º: {', '.join(r['clube'] for r in novo)}")
+            k = fim
+        if feito:
+            p.setdefault("log_ordem", []).append(f"RC5-590/D-74: empatados nos jogos e pontos na ordem da tabela da página "
+                                                 f"({pg}:{t.linha}): {'; '.join(feito)}")
+        return
 
 
 VICES: dict[str, str] = {}

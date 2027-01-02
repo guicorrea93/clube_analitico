@@ -367,7 +367,22 @@ def gravar(eds: list[dict]) -> None:
         fases = d["fases"]
         ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate"), nivel_fase(f),
                                                min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
-        for k, f in enumerate(ordem_f, 1):
+        # RC5-591 (02/01/2027): o ordem_f (pelo NIVEL_FASE) numera os jogos e fica; no fases.csv a ordem é a cronológica: uma
+        # fase que acaba antes de a fase de cima começar passa para cima (2025 e 2026: as Liguillas, nível 4, são jogadas antes
+        # das Quartas, nível 3). Os desempates ficam no fim. A fase alcançada (NIVEL_FASE) não muda.
+        ordem_fc = list(ordem_f)
+        datas_f = {f: sorted(dt for j in p["jogos"] if j["fase"] == f
+                             if (dt := (j["j"].data if j["j"] else (j.get("extra") or {}).get("data")))) for f in fases}
+        mudou = True
+        while mudou:
+            mudou = False
+            for i in range(len(ordem_fc) - 1):
+                a, b = ordem_fc[i], ordem_fc[i + 1]
+                if not a.startswith("Desempate") and not b.startswith("Desempate") and datas_f[a] and datas_f[b] and \
+                        datas_f[b][-1] < datas_f[a][0]:
+                    ordem_fc[i], ordem_fc[i + 1] = b, a
+                    mudou = True
+        for k, f in enumerate(ordem_fc, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]
             grupos = sorted({j["grupo"] for j in js if j["grupo"] and j["grupo"] != "Interzonal"})
             # (quadrangulares, hexagonais, octogonais etc. são grupos de pontos corridos, não mata-mata: CO-011)
@@ -653,7 +668,8 @@ def formato(ordem_f: list[str], linhas_fases: list[list], temporada: str) -> str
         t = {"liga": "pontos corridos", "grupos": f"{r[4]} grupos", "mata_mata": "mata-mata"}[r[3]]
         if r[2].startswith("Desempate"):
             t = "desempate"
-        if not desc or desc[-1] != t:
+        # RC5-591: duas fases de grupos seguidas (2025 e 2026: a 1ª fase e as Liguillas) ficam as duas na descrição
+        if not desc or desc[-1] != t or r[3] == "grupos":
             desc.append(t)
     return "mata-mata" if all(x == "mata-mata" for x in desc) else " + ".join(desc)
 

@@ -3504,3 +3504,67 @@ recomendação):
    partida_id iguais ao 76d1f5d49 (nenhum id trocou, sumiu ou é novo).
 4. **Teste de carga:** ven-3 e ven-copa passam nos dois testes, com 0 clubes novos.
 5. **Commit:** o deste recado (`RC5-564: um nome só para 4 clubes na ven-3 e na ven-copa`).
+
+## Recado — recado da revisão de 02/01/2027: RC5-498 (resto), 589 a 592, BOL2-003, CH-028 e D-295 — 02/01/2027
+
+1. **O que foi feito:**
+   - **RC5-498 (o resto), ordem da página nos empates (D-74, só quando jogos e pontos batem com a página):**
+     - arg-2 1941 (Argentinos Juniors 14º, Quilmes 15º; arg2-41:33-34), 1955 (Quilmes 8º, Nueva Chicago 9º, Temperley 10º,
+       Sarmiento 11º; arg2-55:23-26), 1960 (Deportivo Morón 4º, Quilmes 5º; Central Córdoba 14º, El Porvenir 15º,
+       Sarmiento 16º; arg2-60:19-31) e 1962 (All Boys 12º, segue rebaixado pelo "worst average", Lanús 13º; arg2-62:31-32),
+       pelo `ORDEM_DA_PAGINA`;
+     - **não aplicado, arg-2 1965:** os pontos não batem em dois clubes (Deportivo Italiano 12-9-23 33 pts na página,
+       arg2-65:32, e 11-10-23 32 no pacote; Central Córdoba 13-8-23 24, :35, e 13-9-22 25 com ajuste -10). Opções: A) ordem
+       da página só dentro dos blocos empatados que batem (inverte Defensores de Belgrano x Sarmiento, 43 pts, e Sportivo
+       Dock Sud x El Porvenir; pede código novo); B) fica como está;
+     - **não aplicado, arg-1 1930:** os pontos não batem em dois clubes (Sportivo Buenos Aires 18-5-12 41 na página e 17-6-12
+       40 no pacote; Argentino del Sud 1-2-32 4 e 1-3-31 5; arg30:18-59); só o par 25/26 bate (Defensores x El Porvenir, 28
+       pts, arg30:47-48), e inverteria se liberado;
+     - **não é erro, arg-1 1959:** a tabela do topo (arg59:10-30) troca os números de 8/9 e 13/14, mas a Table final
+       (arg59:394-411) dá 8 Huracán, 9 Boca, 13 Gimnasia, 14 Argentinos, como o pacote, pelo critério da página
+       (arg59:425-436, Art. 118.c, pontos contra os empatados: Huracán 6 x Boca 4, Gimnasia 7 x Argentinos 5).
+   - **RC5-589 (arg-2 2009-10-0361 Atlético Rafaela x CAI):** 11/05/2010 sem hora, com a nota "a ESPN dá 12/05/2010, 15:30;
+     fica a data da RSSSF (11/05/2010), sem a hora".
+   - **RC5-590 (ordem da página nos empates, D-74):** uru-1 1965 Rampla Juniors 6º, Danubio 7º (uru65:153); chi-1 1964
+     Palestino 16º, San Luis de Quillota 17º (chile64:411); chi-2 1960 Trasandino 5º, Unión La Calera 6º (chile60:607);
+     chi-2 1967 Iberia 13º, Deportes Ovalle 14º, segue rebaixado (chile67:691, "Ovalle were relegated on goal average"). Na
+     chi-2 1967 a tabela inteira não serve (a RSSSF põe Colchagua x Antofagasta duas vezes, rodadas 23 e 25), então a ordem
+     da página vale só entre clubes seguidos com os mesmos J e pontos (`empates_da_pagina`, local).
+   - **RC5-591 (per-3 2025 e 2026):** fases.csv na ordem das datas (Primeira fase, Liguillas, Quartas, Semifinal, Final e o
+     Desempate do acesso em 2025); a fase alcançada e a classificação não mudam; o formato da edição diz "4 grupos + 4
+     grupos + mata-mata (+ desempate)".
+   - **RC5-592 (per-1 1931, 1933 e 1934):** J, V, E, D e gols da classificação pela Final Table, com nota dos números dos
+     jogos em cada clube que muda (`NUMEROS_DA_PAGINA`); as posições já seguiam a página. 1931: 4 clubes com 1 gol de
+     diferença sem explicação na página (nota); 1933: Sport Progreso e Circolo com 9 J e o 1-1 de campo do "W.O. per both",
+     e o ajuste -1 de cada um que a página dá ("walkover -1 pt"; o jogo segue "awd" sem gols); 1934: os gols de campo dos
+     W.O. 1934-0009 (2-2) e 0032 (1-1) na classificação (Universitario 14-8, Sporting Tabaco 13-14, Ciclista Lima 6-20); os
+     jogos "wo" seguem sem gols (D-229). O bônus fracionário segue na observação (D-308).
+   - **BOL2-003 (bol-2 2023):** Huayna Potosí Palcoco com ajuste -3 e nota (8 J 0-0-8 7-42, -3 pts; segue 40º, último). A
+     página escreve "-2 [-3]", mas 0 - 3 dá -3 (o -2 é a conta da Wikipédia es, 0-1-7, 1 ponto, sem punição); ficou a marca
+     da página. Os outros casos do BOL2-003 seguem abertos (ex.: 2024 grupo 9A 3-1-2 com 11 pts, sem nota).
+   - **CH-028 (chi-1):** o ogol, baixado de novo em 02/01 com pausa, devolve as páginas certas, mas vazias (1952, 1953, 1957,
+     1959, 1967, 1969 p2, 1970); ceroacero.es deu 403; 1964, 1971, 1977 e 1982 já estavam completos. Fonte nova:
+     **solofutbol.cl** (cópia do Wayback Machine; só a data entra, em jogo sem data; mando e placar ficam da RSSSF): **791
+     datas** (1967 306/306; 1969 de 9 para 159/325, faltam 162 da 2ª fase Nacional, fora do Wayback, 2 do desempate e 2 da
+     rodada 10; 1970 335/339, 4 com data errada no site). **1951-1957 e 1959 fecham "sem-prova" (D-266)**, fontes tentadas:
+     ogol (calendário vazio); RSSSF chile5x (sem data); Wikipédia es (só a final ou o desempate); solofutbol (só a tabela
+     cruzada); arpa.udp.cl, La Nación (escaneado, um dia por arquivo); Revista Estadio, memoriachilena (escaneada).
+   - **D-295:** o docstring de `ordem_final._fases_comuns` diz "só quando há isento" (sem mudar o comportamento).
+2. **Títulos, terceiros e rebaixados:** nenhum campeão, vice, terceiro ou rebaixado mudou (contra o 29166d9b6). Posições
+   que mudaram: arg-2 1941 (2), 1955 (4), 1960 (5), 1962 (2); uru-1 1965 (2); chi-1 1964 (2); chi-2 1960 (2) e 1967 (2).
+3. **partida_id:** nenhum trocou de jogo, sumiu ou é novo.
+4. **Achados novos, não mexidos (para a revisão):**
+   - chi-1 1970: a final de 27/01/1971 (Colo Colo 2-1 Unión Española) está na chile70 ("- 1-71") e no solofutbol, mas não
+     no pacote (o campeão já é o Colo Colo);
+   - chi-1: placares diferentes entre a RSSSF e o solofutbol (fica a RSSSF): 1969 Magallanes x U. Católica rodada 8 (0-1 x
+     3-1), 1970 Temuco x Everton rodada 11 (0-3 x 2-3), 1970 Wanderers x Temuco rodada 16 (2-1 x 1-1); 1967: 52 jogos com
+     o mando trocado no site (fica o da RSSSF);
+   - chi-2 1967: a RSSSF põe Colchagua x Antofagasta duas vezes (rodadas 23 e 25).
+5. **Commit:** o deste recado (`Recado de 02/01, América do Sul: RC5-498, 589 a 592, BOL2-003, CH-028, D-295`).
+   **Teste de carga:** arg-1, arg-2, uru-1, chi-1, chi-2, per-1, per-3 e bol-2 passam nos dois testes; a arg-1 segue com as
+   2 travas aceitas.
+6. **Competições que mudaram (7):** arg-2, bol-2, chi-1, chi-2, per-1, per-3, uru-1.
+7. **Abertos:** RC5-498 (arg-2 1965 e arg-1 1930, acima), BOL2-003 (o resto), CO-016 (agente 1), CO-020, CO-022, EC-017,
+   ARG2-012, ECU2-006, PAR2-020, VEN2-012, VEN2-018, VEN2-020, BOL2-010, BOL2-021, PAR3-006, CHI2-013, CHI2-022, PER3-011,
+   BOL3-006. CH-028 fecha: feito em 1967, 1969 e 1970 e "sem-prova" em 1951-1957 e 1959.
+8. **Próximo:** esperar a reconferência. Campeonato novo só com a ordem do Guilherme.

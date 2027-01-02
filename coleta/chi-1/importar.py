@@ -7,6 +7,7 @@ Fontes, na ordem em que entram:
   faltam, conferência de placar e o nome de cada clube no ogol.
 - ESPN (liga chi.1, 2001 em diante): base da fase de pontos corridos do Clausura 2011 e de 2012; hora, estádio, público,
   gols com minuto e cartões.
+- solofutbol.cl (cópia do Wayback Machine; solofutbol.py): a data dos jogos sem data de 1967, 1969 e 1970 (CH-028).
 
 Uso: python coleta/chi-1/importar.py
 """
@@ -25,6 +26,7 @@ sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
 import ordem_final  # noqa: E402
 import outras_fontes  # noqa: E402
+import solofutbol  # noqa: E402
 from clubes_chi import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
@@ -227,6 +229,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     if not campeao and camp_txt:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
     final = classificacao(e, p, calc, nivel, campeao, clubes)
+    log += p.pop("log_ordem", [])   # RC5-590: a ordem da tabela da página (ordem_da_pagina)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
             "final": final, "fases": fases}
 
@@ -302,8 +305,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "pts": x[1] * pv + x[2] + aj.get(c, 0), "ajuste": aj.get(c, 0), "obs": notas.get(c, ""),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         ultima = {} if e.temporada in PONTOS_ACUMULADOS else _pontos_ultima_fase(p, nivel, pv)
-        linhas.sort(key=lambda r: (-nivel[r["clube"]], ultima.get(r["clube"], (1, 0, 0, 0)), -r["pts"], -(r["gp"] - r["gc"]), -r["gp"],
-                                   r["clube"]))
+        # RC5-590 (D-74; D-263, item 4): a ordem da tabela da página dentro da fase alcançada (ORDEM_DA_PAGINA)
+        op = ordem_da_pagina(e, p, clubes, calc) if e.temporada in ORDEM_DA_PAGINA else None
+        pg = (lambda c: (op.get(c, 999),)) if op else (lambda c: ())
+        linhas.sort(key=lambda r: (-nivel[r["clube"]], ultima.get(r["clube"], (1, 0, 0, 0)), *pg(r["clube"]), -r["pts"],
+                                   -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -319,6 +325,24 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     return linhas
+
+
+# RC5-590 (D-74; D-263, item 4; como o RC5-477 da arg-2 1971): a ordem da tabela da página entre os clubes empatados com
+# os mesmos jogos e pontos (1964: 16º Palestino, 17º San Luis de Quillota, os dois com 34 J e 25 pontos; a página os
+# separa pela média de gols, 44:68 e 22:43, não pelo saldo; a tabela não fecha com os jogos em Colo Colo, 52 gols contra
+# na página e 51 nos jogos, e a classificação é calculada). Pelo ordem_final.ordem_publicada: todos os clubes, os mesmos
+# jogos; a ordem da página vale dentro da fase alcançada, antes dos pontos
+ORDEM_DA_PAGINA: dict[str, str] = {"1964": "chile64"}
+
+
+def ordem_da_pagina(e: Edicao, p: dict, clubes: list[str], calc: dict) -> dict | None:
+    """A ordem da tabela da página ORDEM_DA_PAGINA (ordem_final.ordem_publicada: todos os clubes, os mesmos jogos)."""
+    pg = ORDEM_DA_PAGINA[e.temporada]
+    ts = [tb["t"] for tb in p["tabelas"] if tb.get("fonte") == pg and "t" in tb and not tb["t"].fase]
+    ordem, prova = ordem_final.ordem_publicada(ts, lambda n: clube(n, e.ano_inicio), clubes, {c: x[0] for c, x in calc.items()})
+    p.setdefault("log_ordem", []).append(f"RC5-590/D-74: ordem dentro da fase alcançada pela tabela da página ({pg}{prova})"
+                                         if ordem else f"RC5-590/D-74: tabela da página não usada ({pg}{prova})")
+    return ordem
 
 
 VICES: dict[str, str] = {}
@@ -416,6 +440,9 @@ def gravar(eds: list[dict]) -> None:
         og = outras_fontes.ogol(e, p["jogos"])
         es = outras_fontes.espn(e, p["jogos"])
         d["ogol"], d["espn"] = og, es
+        sf, sf_avisos = solofutbol.ligar(e, p["jogos"])   # CH-028 (02/01/2027): a data do solofutbol.cl
+        d["log"] += sf_avisos
+        sf_datas = 0
         idx = {id(j): k for k, j in enumerate(p["jogos"])}
         for k, g in og["ligado"].items():
             j = p["jogos"][k]
@@ -523,6 +550,15 @@ def gravar(eds: list[dict]) -> None:
                 rodada = rodada or gi.get("rodada")
                 obs.append(f"data do ogol, que traz o jogo com o mando trocado ({gi['mandante']} {gi['gols_mandante']}-"
                            f"{gi['gols_visitante']} {gi['visitante']})")
+            gs = sf.get(k)   # CH-028 (02/01/2027): só a data, e só no jogo ainda sem data
+            if gs:
+                if not data and e.ano_inicio - 1 <= int(gs["data"][:4]) <= e.ano_fim + 1:
+                    fonte_id += f" {gs['ref']}"
+                    data = gs["data"]
+                    sf_datas += 1
+                elif data and abs(outras_fontes._dia(data) - outras_fontes._dia(gs["data"])) > 3:
+                    d["log"].append(f"data diferente no solofutbol — {j['m']} x {j['v']}: {data}, solofutbol {gs['data']} "
+                                    f"({gs['ref']}); fica a de antes")
             ge = es["ligado"].get(k)
             if ge:
                 fonte_id += f" espn:{ge['id']}"
@@ -609,7 +645,10 @@ def gravar(eds: list[dict]) -> None:
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
                               formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) +
-                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else [])), e.obs])
+                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else []) +
+                                       (["solofutbol.cl (Wayback Machine)"] if sf_datas else [])), e.obs])
+        if sf_datas:
+            d["log"].append(f"CH-028: {sf_datas} datas do solofutbol.cl (Wayback Machine) em jogos sem data")
         n_tab = 0 if e.sem_jogos else len(vistas)   # sem jogos: a tabela não tem com o que ser conferida
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,

@@ -169,6 +169,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     if not campeao and camp_txt:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
     final = classificacao(e, p, calc, nivel, campeao, clubes)
+    log += p.pop("log_ordem", [])   # RC5-590: a ordem da tabela da página (ordem_da_pagina)
     podio_oficial(e, final, campeao, log)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
             "final": final, "fases": fases}
@@ -199,6 +200,21 @@ def artilheiros_rsssf() -> dict[str, list[tuple[str, str, int]]]:
 
 # UY-006: 2003 (a RSSSF não tem a tabela anual) e 2008/09 (a "Aggregate Table" de 29 J não é lida): calculadas pela D-02
 CALCULADA = {"2003", "2008/09"}
+# RC5-590 (D-74; D-263, item 4; como o RC5-477 da arg-2 1971): a ordem da tabela da página entre os clubes empatados com
+# os mesmos jogos e pontos (1965: 6º Rampla Juniors, 7º Danubio, os dois com 18 J e 17 pontos; a tabela não fecha com os
+# jogos em Nacional e Cerro, e a classificação é calculada). Pelo ordem_final.ordem_publicada: todos os clubes, os mesmos
+# jogos; a ordem da página vale dentro da fase alcançada (fases.ordem_pagina)
+ORDEM_DA_PAGINA: dict[str, str] = {"1965": "uru65"}
+
+
+def ordem_da_pagina(e: Edicao, p: dict, clubes: list[str], calc: dict) -> dict | None:
+    """A ordem da tabela da página ORDEM_DA_PAGINA (ordem_final.ordem_publicada: todos os clubes, os mesmos jogos)."""
+    pg = ORDEM_DA_PAGINA[e.temporada]
+    ts = [tb["t"] for tb in p["tabelas"] if tb.get("fonte") == pg and "t" in tb and not tb["t"].fase]
+    ordem, prova = ordem_final.ordem_publicada(ts, lambda n: clube(n, e.ano_inicio), clubes, {c: x[0] for c, x in calc.items()})
+    p.setdefault("log_ordem", []).append(f"RC5-590/D-74: ordem dentro da fase alcançada pela tabela da página ({pg}{prova})"
+                                         if ordem else f"RC5-590/D-74: tabela da página não usada ({pg}{prova})")
+    return ordem
 
 
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
@@ -249,6 +265,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "ajuste": 0, "obs": notas.get(c) or queda.get(c, ""),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        if e.temporada in ORDEM_DA_PAGINA:   # RC5-590 (D-74; D-263, item 4): a ordem da tabela da página
+            fases.ordem_pagina = ordem_da_pagina(e, p, clubes, calc)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
         ordem_final.ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv, fases)   # RC5-469
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):

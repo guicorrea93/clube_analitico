@@ -224,6 +224,26 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                     r["fonte"] = (f"calculada (números dos jogos; ordem da tabela oficial da RSSSF, {ORDEM_DA_PAGINA[e.temporada]}, "
                                   "com o bônus da liga de reservas)" if e.temporada in BONUS_RESERVAS else
                                   f"calculada (números dos jogos; ordem da tabela da RSSSF, {ORDEM_DA_PAGINA[e.temporada]})")
+                # RC5-592 (02/01/2027; D-74 e D-229): também J, V, E, D e gols são os da tabela oficial; onde diferem dos
+                # jogos, a nota diz o motivo (NUMEROS_DA_PAGINA). Pontos = PT da tabela (sem o bônus), ajuste = PT - conta
+                tab_ = {t["clube"]: t for t in tb_["linhas"]}
+                for r in linhas:
+                    t = tab_.get(r["clube"])
+                    if not t or None in (t["j"], t["v"], t["e"], t["d"], t["gp"], t["gc"], t["pts"]):
+                        continue
+                    r["fonte"] = (f"RSSSF (tabela oficial, {ORDEM_DA_PAGINA[e.temporada]}: ordem e números; a ordem com o "
+                                  "bônus da liga de reservas)")
+                    antes = (r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"])
+                    depois = (t["j"], t["v"], t["e"], t["d"], t["gp"], t["gc"])
+                    aj_t = t["pts"] - pontos(t["v"], t["e"], t["d"])
+                    if antes == depois and aj_t == r["ajuste"] and t["pts"] == r["pts"]:
+                        continue
+                    motivo = NUMEROS_DA_PAGINA.get((e.temporada, r["clube"]), "diferença de 1 gol sem explicação na página")
+                    nota = (f"números da tabela oficial ({ORDEM_DA_PAGINA[e.temporada].split(':')[0]}): {t['j']} J, "
+                            f"{t['v']}-{t['e']}-{t['d']}, {t['gp']}-{t['gc']}; pelos jogos do pacote {antes[0]} J, "
+                            f"{antes[1]}-{antes[2]}-{antes[3]}, {antes[4]}-{antes[5]} ({motivo})")
+                    r.update(j=t["j"], v=t["v"], e=t["e"], d=t["d"], gp=t["gp"], gc=t["gc"], pts=t["pts"], ajuste=aj_t)
+                    r["nota_ajuste"] = f"{r['nota_ajuste']}; {nota}" if r.get("nota_ajuste") else nota
         if e.temporada in D02_FASE_FINAL:   # na fase alcançada, a ordem da tabela publicada da fase final (D-02)
             sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
             fases_o = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
@@ -301,16 +321,35 @@ POR_PONTOS = {"2009", "2012"}
 # têm o bônus que os jogos não dão. 1934: a "Final Table" (peru34:18) soma os pontos de bônus da liga de reservas (o Sucre
 # 3º com 19 + 3,75, o Sport Boys 4º com 19 + 3); com o W.O. do Sport Boys sobre o Circolo (RC5-407) os dois ficam com 19
 # e, pelo saldo, o Sport Boys subia a 3º. A tabela não fecha com os jogos (o Circolo, que desistiu, tem 0 ponto nos W.O.;
-# o Sporting Tabaco 13-14 na página, 11-12 nos jogos), por isso os números continuam os dos jogos.
+# o Sporting Tabaco 13-14 na página, 11-12 nos jogos), por isso os números eram os dos jogos (desde o RC5-592, 02/01/2027,
+# são os da tabela: NUMEROS_DA_PAGINA).
 # D-267 (Guilherme, 30/12/2026; RC5-476): vale a tabela oficial publicada (D-74) também em 1931 e 1933, com o bônus da liga
 # de reservas: 1931 3º Alianza Frigorífico (25 + 6,75 = 31,75; o Atlético Chalaco, 25 + 3, cai a 5º), 1933 3º Ciclista
 # Lima (17 + 5,50 = 22,50; Sucre 22,25, Sport Boys 22). As duas tabelas não fecham com os jogos (1931: gols do Chalaco e
-# de outros três; 1933: Sport Progreso e Circolo com 9 J, 8 no pacote), por isso também os números continuam os dos jogos.
+# de outros três; 1933: Sport Progreso e Circolo com 9 J, 8 no pacote), por isso também os números eram os dos jogos (desde
+# o RC5-592, os da tabela).
 # Em 1932 a tabela publicada já é a classificação, e a ordem com o bônus é a mesma; em 1934 a ordem já era a da página.
 # O bônus é fracionário (um quarto dos pontos da liga de reservas: 6,75) e o banco guarda pontos e ajuste_pontos inteiros
 # (carregar_pacotes.num faz int()): ele vai na observação de cada clube (BONUS_RESERVAS), não no ajuste_pontos
 ORDEM_DA_PAGINA = {"1931": "peru31:18", "1933": "peru33:22", "1934": "peru34:18"}
 BONUS_RESERVAS = {"1931": "peru31", "1932": "peru32", "1933": "peru33", "1934": "peru34"}
+# RC5-592 (revisão de 02/01/2027; D-74 e D-229): nas edições de ORDEM_DA_PAGINA, J, V, E, D e gols da classificação são os
+# da tabela oficial (a ordem já era a dela). Nos jogos, o W.O. fica sem gols (D-229); a página conta os gols de campo e,
+# em 1933, o W.O. como derrota dos dois ("walkover -1 pt"). Sem motivo aqui: "diferença de 1 gol sem explicação na página"
+# (1931: Atlético Chalaco, Sportivo Tarapacá, Unión Buenos Aires e Sportivo Unión; nenhum W.O. nem nota da página explica)
+_WO33 = ("a página conta o Circolo x Sport Progreso, \"originally 1-1, considered W.O. per both\" (peru33), como derrota "
+         "dos dois, com os gols de campo, e -1 ponto pelo W.O. (\"walkover -1 pt\"): ajuste -1; nos jogos ele é \"awd\" sem "
+         "gols e sem vencedor (D-229)")
+NUMEROS_DA_PAGINA: dict[tuple[str, str], str] = {
+    ("1933", "Sport Progreso"): _WO33,
+    ("1933", "Circolo Sportivo Italiano"): _WO33,
+    ("1934", "Universitario"): "a página conta os gols de campo dos W.O. Sporting Tabaco x Universitario (\"finished 2-2\") "
+                               "e Universitario x Ciclista Lima (\"finished 1-1\"); nos jogos os W.O. ficam sem gols (D-229)",
+    ("1934", "Sporting Tabaco"): "a página conta os gols de campo do W.O. Sporting Tabaco x Universitario (\"The match "
+                                 "finished 2-2\"); nos jogos o W.O. fica sem gols (D-229)",
+    ("1934", "Ciclista Lima"): "a página conta os gols de campo do W.O. Universitario x Ciclista Lima (\"The match finished "
+                               "1-1\"); nos jogos o W.O. fica sem gols (D-229)",
+}
 # (temporada, clube) -> (ajuste inteiro, motivo): os pontos da tabela oficial que os jogos não dão (3-2-1)
 AJUSTE_PONTOS: dict[tuple[str, str], tuple[int, str]] = {
     # RC5-476 e D-267: nota 2 da página ("Federación Universitaria and Ciclista Lima were both deducted 1 point because of

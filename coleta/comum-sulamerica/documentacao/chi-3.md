@@ -446,10 +446,6 @@ mundo (plano de coleta): cidade antes; sem cidade, "(Chile)"; conferido com todo
 - Identidade a conferir: o Atlético Caupolicán como o Deportes Rengo (nota da RSSSF); "Unión Comercio" (1981-1982) como o Deportes Santa Cruz e "Deportes Los Náuticos" (1991) como o Naval (links da Wikipédia); o Green Cross da Tercera (1990-2010) como o UDE Temuco (RSSSF: "aka Green Cross"), e não o Deportes Temuco da chi-2; os times da 1ª sem o "B" na Tercera como reservas.
 - 11 clubes sem cidade.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/chi-3.md`):
-
-- RC5-503 (baixa) C ordem que mudou sem id — 2008: Pela D-263 (números crus fora do caso dos grupos desiguais) o Mejillones (49) fica acima | SUGESTÃO: explicar a troca ou voltar à ordem do 95cd0159e; conferir os grupos da 2008 na página; fonte: data/coleta/chi-1/rsssf/c
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/chi-3/`:

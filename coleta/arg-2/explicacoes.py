@@ -304,6 +304,14 @@ for _t, _tx, _w, _fonte in _ARG2_012_PLACARES_FICAM:
                     f"mesmo, a tabela não decide); fica o placar da RSSSF, sem 3ª fonte (ARG2-012)",
     }.get(_fonte, f"a Wikipédia em espanhol dá {_w}; fica o placar da RSSSF, sem 3ª fonte: com ele a tabela publicada da "
                   f"página fecha, ou nenhuma troca a fecha melhor (ARG2-012)")
+# RC5-589 (02/01/2027): jogo casado com a ESPN em outro dia: fica a data da RSSSF (fonte-base) e a hora da ESPN sai (é a do
+# jogo da ESPN, no outro dia), com a nota da data e da hora da ESPN. Chave: (temporada, "página:linha"), como a OBS_JOGO
+SEM_HORA: dict[tuple[str, str], str] = {
+    # arg2-2010:594-597, "[May 11]" sobre "Atl. Rafaela 2-1 C.A.I. [remaining 45']" (o resto do jogo suspenso em 04/05);
+    # ESPN juegoId 283891 (https://espndeportes.espn.com/futbol/partido/_/juegoId/283891/cai-atletico-rafaela):
+    # 12/05/2010, 18:30 UTC (15:30 em Buenos Aires), 2-1; sem 3ª fonte
+    ("2009/10", "arg2-2010:597"): "a ESPN dá 12/05/2010, 15:30; fica a data da RSSSF (11/05/2010), sem a hora (RC5-589)",
+}
 
 # ARG2-013 (23/12/2026): Primera Nacional 2026 pela Wikipédia em espanhol (D-30; a página arg2026 da RSSSF, atualizada em
 # 16/12/2026, ainda não tem a 2ª divisão)

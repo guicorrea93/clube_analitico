@@ -320,7 +320,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1951
 
-- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- CH-028 (23/12/2026 e 02/01/2027): os jogos ficam sem data, por falta de prova (D-266). O calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; baixada de novo em 23/12/2026 e em 02/01/2027, igual); a RSSSF não traz as datas; a Wikipédia em espanhol só dá a data da final ou do desempate; o solofutbol.cl (cópia do Wayback Machine) só tem a tabela cruzada dos resultados, sem data; o La Nación (arpa.udp.cl) e a revista Estadio são páginas escaneadas, dia a dia. A pendência reabre com fonte nova
 - ogol: 1 jogos casados (edição 37094 do ogol, 1 jogos)
 - tabela publicada x jogos — chile51:18: Colo Colo tabela [22, 11, 6, 5, 45, 35] jogos [22, 11, 6, 5, 45, 34] — a outra tabela publicada (chile51) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile51:18: Santiago Wanderers tabela [22, 6, 6, 10, 35, 39] jogos [22, 6, 6, 10, 34, 39] — a outra tabela publicada (chile51) fecha com os jogos: o erro é desta tabela
@@ -336,28 +336,28 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1952
 
-- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- CH-028 (23/12/2026 e 02/01/2027): os jogos ficam sem data, por falta de prova (D-266). O calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; baixada de novo em 23/12/2026 e em 02/01/2027, igual); a RSSSF não traz as datas; a Wikipédia em espanhol só dá a data da final ou do desempate; o solofutbol.cl (cópia do Wayback Machine) só tem a tabela cruzada dos resultados, sem data; o La Nación (arpa.udp.cl) e a revista Estadio são páginas escaneadas, dia a dia. A pendência reabre com fonte nova
 
 ### 1953
 
-- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- CH-028 (23/12/2026 e 02/01/2027): os jogos ficam sem data, por falta de prova (D-266). O calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; baixada de novo em 23/12/2026 e em 02/01/2027, igual); a RSSSF não traz as datas; a Wikipédia em espanhol só dá a data da final ou do desempate; o solofutbol.cl (cópia do Wayback Machine) só tem a tabela cruzada dos resultados, sem data; o La Nación (arpa.udp.cl) e a revista Estadio são páginas escaneadas, dia a dia. A pendência reabre com fonte nova
 - tabela publicada x jogos — chile53:16: Green Cross de Santiago tabela [26, 11, 5, 10, 49, 49] jogos [26, 10, 7, 9, 49, 49] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 
 ### 1954
 
-- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- CH-028 (23/12/2026 e 02/01/2027): os jogos ficam sem data, por falta de prova (D-266). O calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; baixada de novo em 23/12/2026 e em 02/01/2027, igual); a RSSSF não traz as datas; a Wikipédia em espanhol só dá a data da final ou do desempate; o solofutbol.cl (cópia do Wayback Machine) só tem a tabela cruzada dos resultados, sem data; o La Nación (arpa.udp.cl) e a revista Estadio são páginas escaneadas, dia a dia. A pendência reabre com fonte nova
 
 ### 1955
 
-- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- CH-028 (23/12/2026 e 02/01/2027): os jogos ficam sem data, por falta de prova (D-266). O calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; baixada de novo em 23/12/2026 e em 02/01/2027, igual); a RSSSF não traz as datas; a Wikipédia em espanhol só dá a data da final ou do desempate; o solofutbol.cl (cópia do Wayback Machine) só tem a tabela cruzada dos resultados, sem data; o La Nación (arpa.udp.cl) e a revista Estadio são páginas escaneadas, dia a dia. A pendência reabre com fonte nova
 
 ### 1956
 
-- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- CH-028 (23/12/2026 e 02/01/2027): os jogos ficam sem data, por falta de prova (D-266). O calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; baixada de novo em 23/12/2026 e em 02/01/2027, igual); a RSSSF não traz as datas; a Wikipédia em espanhol só dá a data da final ou do desempate; o solofutbol.cl (cópia do Wayback Machine) só tem a tabela cruzada dos resultados, sem data; o La Nación (arpa.udp.cl) e a revista Estadio são páginas escaneadas, dia a dia. A pendência reabre com fonte nova
 
 ### 1957
 
-- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- CH-028 (23/12/2026 e 02/01/2027): os jogos ficam sem data, por falta de prova (D-266). O calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; baixada de novo em 23/12/2026 e em 02/01/2027, igual); a RSSSF não traz as datas; a Wikipédia em espanhol só dá a data da final ou do desempate; o solofutbol.cl (cópia do Wayback Machine) só tem a tabela cruzada dos resultados, sem data; o La Nación (arpa.udp.cl) e a revista Estadio são páginas escaneadas, dia a dia. A pendência reabre com fonte nova
 
 ### 1958
 
@@ -370,7 +370,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1959
 
-- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- CH-028 (23/12/2026 e 02/01/2027): os jogos ficam sem data, por falta de prova (D-266). O calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; baixada de novo em 23/12/2026 e em 02/01/2027, igual); a RSSSF não traz as datas; a Wikipédia em espanhol só dá a data da final ou do desempate; o solofutbol.cl (cópia do Wayback Machine) só tem a tabela cruzada dos resultados, sem data; o La Nación (arpa.udp.cl) e a revista Estadio são páginas escaneadas, dia a dia. A pendência reabre com fonte nova
 - ogol: 1 jogos casados (edição 36398 do ogol, 1 jogos)
 
 ### 1960
@@ -451,6 +451,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 - ogol: 306 jogos casados (edição 36400 do ogol, 306 jogos)
 - tabela publicada x jogos — chile64:16: Colo Colo tabela [34, 18, 4, 12, 75, 52] jogos [34, 18, 4, 12, 75, 51] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile64:16: Unión San Felipe tabela [34, 8, 10, 16, 51, 70] jogos [34, 8, 10, 16, 50, 70] — o ogol traz os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- RC5-590/D-74: ordem dentro da fase alcançada pela tabela da página (chile64:411)
 - placar diferente no ogol — Unión La Calera x Santiago Wanderers (None): RSSSF 1-2, ogol 1-3; fica o da RSSSF
 - placar diferente no ogol — Rangers de Talca x Colo Colo (None): RSSSF 2-5, ogol 2-3; fica o da RSSSF
 - placar diferente no ogol — Everton de Viña del Mar x Unión Española (None): RSSSF 3-2, ogol 3-1; fica o da RSSSF
@@ -500,7 +501,8 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1967
 
-- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- CH-028 (02/01/2027): o calendário do ogol desta edição não tem os jogos da temporada (baixado de novo em 02/01/2027, igual) e a RSSSF não traz as datas; as datas vêm do solofutbol.cl (cópia do Wayback Machine, solofutbol.py), rodada por rodada, só nos jogos sem data
+- CH-028: 306 datas do solofutbol.cl (Wayback Machine) em jogos sem data
 
 ### 1968
 
@@ -518,15 +520,21 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 1969
 
-- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- CH-028 (02/01/2027): o calendário do ogol desta edição não tem os jogos da temporada (baixado de novo em 02/01/2027, igual) e a RSSSF não traz as datas; as datas vêm do solofutbol.cl (cópia do Wayback Machine, solofutbol.py), rodada por rodada, só nos jogos sem data. Ficam sem data, por falta de prova (D-266), os 162 jogos da 2ª fase (Nacional; a página do solofutbol dela não está no Wayback Machine), os 2 do desempate do rebaixamento (fora do solofutbol) e 2 da 10ª rodada do Metropolitano, que o solofutbol traz com outros pares de clubes (Universidad Católica 4-3 Magallanes e Unión Española 3-3 Santiago Morning; na RSSSF, Santiago Morning 3-4 Universidad Católica e Magallanes 3-3 Unión Española)
 - ogol: 8 jogos casados (edição 36403 do ogol, 11 jogos)
 - tabela publicada x jogos — chile69:297: Deportes La Serena tabela [18, 6, 5, 7, 24, 25] jogos [18, 6, 5, 7, 25, 29] — a outra tabela publicada (chile69) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile69:297: Magallanes tabela [18, 5, 5, 8, 27, 34] jogos [18, 5, 5, 8, 26, 30] — a outra tabela publicada (chile69) fecha com os jogos: o erro é desta tabela
 - corrigido — Audax Italiano x Universidad Católica (None): Fifth Place Playoff, Audax Italiano bt U. Católica: vitória sem placar ("bt") num desempate, que o leitor comum passou a ler como W.O. (revisão de 23/12/2026): fica fora, como antes, porque sem placar ela tira do ogol as datas dos outros jogos do mesmo par na edição (outras_fontes); pendência: entrar com o vencedor quando o casamento com o ogol aceitar o 3º jogo
+- placar diferente no solofutbol — Magallanes x Universidad Católica (rodada 8): RSSSF 0-1, solofutbol Universidad Católica 1-3 Magallanes (solofutbol:1969_metropolitano:92); fica o da RSSSF
+- solofutbol sem jogo da RSSSF — Universidad Católica 4-3 Magallanes (1969-05-13, rodada 10, solofutbol:1969_metropolitano:112); fica de fora
+- solofutbol sem jogo da RSSSF — Unión Española 3-3 Santiago Morning (1969-05-13, rodada 10, solofutbol:1969_metropolitano:114); fica de fora
+- solofutbol sem jogo da RSSSF — Universidad de Chile 1-0 Rangers (1969-06-29, rodada None, solofutbol:1969_metropolitano:163); fica de fora
+- solofutbol sem jogo da RSSSF — Rangers 1-1 Universidad de Chile (1969-07-08, rodada None, solofutbol:1969_metropolitano:165); fica de fora
+- CH-028: 150 datas do solofutbol.cl (Wayback Machine) em jogos sem data
 
 ### 1970
 
-- CH-028 (23/12/2026): os jogos ficam sem data porque o calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; conferida de novo em 23/12/2026, igual; em 1951 e 1955 o ogol devolveu páginas de outras edições e vale a de 21/11/2026); a RSSSF desses anos não traz as datas
+- CH-028 (02/01/2027): o calendário do ogol desta edição não tem os jogos da temporada (baixado de novo em 02/01/2027, igual) e a RSSSF não traz as datas; as datas vêm do solofutbol.cl (cópia do Wayback Machine, solofutbol.py), rodada por rodada, só nos jogos sem data. Ficam sem data 4 jogos com a data errada no solofutbol ("1900-07-28" na 14ª rodada do Metropolitano e "1970-09-12" na 1ª da liguilla final, jogada de 9 a 16 de dezembro)
 - tabela publicada x jogos — chile70:293: Universidad Católica tabela [18, 10, 2, 6, 32, 27] jogos [18, 10, 2, 6, 35, 27] — a outra tabela publicada (chile70) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile70:293: Audax Italiano tabela [18, 7, 2, 9, 18, 21] jogos [18, 6, 4, 8, 18, 21] — a outra tabela publicada (chile70) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile70:304: Everton de Viña del Mar tabela [18, 11, 3, 4, 34, 22] jogos [18, 11, 3, 4, 33, 19] — a outra tabela publicada (chile70) fecha com os jogos: o erro é desta tabela
@@ -535,6 +543,14 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 - tabela publicada x jogos — chilehist:909: Everton de Viña del Mar tabela [18, 11, 3, 4, 34, 22] jogos [18, 11, 3, 4, 33, 19] — a outra tabela publicada (chile70) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chilehist:909: Deportes Temuco tabela [18, 6, 6, 6, 24, 21] jogos [18, 6, 6, 6, 22, 21] — a outra tabela publicada (chile70) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chilehist:909: Magallanes tabela [18, 6, 5, 7, 29, 30] jogos [18, 6, 5, 7, 28, 29] — a outra tabela publicada (chile70) fecha com os jogos: o erro é desta tabela
+- data do solofutbol errada — Palestino 3-2 O'Higgins (rodada 14: 1900-07-28, fora da temporada; solofutbol:1970_metropolitano:155): erro de digitação do site, fica sem data
+- data do solofutbol errada — Magallanes 2-1 Universidad Católica (rodada 14: 1900-07-28, fora da temporada; solofutbol:1970_metropolitano:157): erro de digitação do site, fica sem data
+- data do solofutbol errada — Unión Española 2-0 Lota Schwager (rodada 1: 1970-09-12, antes da rodada seguinte, em 1970-12-16; solofutbol:1970_liguilla_final:11): erro de digitação do site, fica sem data
+- data do solofutbol errada — Colo Colo 2-1 Universidad de Chile (rodada 1: 1970-09-12, antes da rodada seguinte, em 1970-12-16; solofutbol:1970_liguilla_final:13): erro de digitação do site, fica sem data
+- placar diferente no solofutbol — Deportes Temuco x Everton de Viña del Mar (rodada 11): RSSSF 0-3, solofutbol Green Cross 2-3 Everton (solofutbol:1970_2a_fase:324); fica o da RSSSF
+- placar diferente no solofutbol — Santiago Wanderers x Deportes Temuco (rodada 16): RSSSF 2-1, solofutbol Wanderers 1-1 Green Cross (solofutbol:1970_2a_fase:381); fica o da RSSSF
+- solofutbol sem jogo da RSSSF — Colo Colo 2-1 Unión Española (1971-01-27, rodada None, solofutbol:1970_liguilla_final:84); fica de fora
+- CH-028: 335 datas do solofutbol.cl (Wayback Machine) em jogos sem data
 
 ### 1971
 
