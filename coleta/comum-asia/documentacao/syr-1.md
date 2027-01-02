@@ -453,14 +453,6 @@ Al-Soori]") e pelos artigos dos clubes na Wikipédia em inglês (data/coleta/syr
 
 - 2011/12 e 2025/26 sem todos os jogos: o Soccerway tem só parte (cerca de 109 jogos de 2011/12, a partir da 3ª rodada, e as rodadas 18 a 30 de 2025/26) e não fecha a tabela; os anos antigos fecharam por falta de prova em 30/12.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/syr-1.md`):
-
-- SYR1-001 (media) B rebaixados — 2001/02; 2015/16: a RSSSF chama de queda: syr02 "Al-Jihad (Qameshli) and Teshrin (Latakia) were excluded from the championship ... are relegated and all their matches declared void" ("-.Al-Jihad 21 ... Relegated", "-.Teshrin 21 ... Relega
-- SYR1-002 (media) B classificação — 1994/95: a RSSSF syr95 só tem o campeão do quadrangular e "Relegated: Al Wathba and Al Jazira"; a liga tinha 12 clubes ("League extended from 12 to 14 clubs"): os rebaixados não são o 4º e o 5º (é o caso "rebaixado sem posição co
-- SYR1-003 (media) D artilheiros — 1987/88; 1990/91; 1995/96; 1996/97; 2003/04: a "List of Syrian Premier League top scorers" da Wikipédia en (fonte que a coleta não usou) dá o mesmo jogador com 11, 11, 17, 25 e 21 gols; bate em 6 (1988/89 Kdaymati 15, 1989/90 Birini 13, 1991/92 Afash 19, 1998/99 Ka
-- SYR1-004 (baixa) C datas (D-228) — 1998/99: a RSSSF syr99 dá "Round 17 [Feb 31-Mar 2]", dia que não existe; as rodadas são semanais, às quintas e sextas: a 16ª em 18 e 19/02 e a 18ª em 4 e 5/03 (o padrão dá 25 e 26/02). O intervalo que a página garante é o entre a
-- SYR1-008 (baixa) D autores (grafias) — 1998/99 a 2004/05: a regra da coleta e a D-313 juntam as grafias do mesmo jogador no mesmo clube e temporada (apóstrofo, "Al-", letra trocada); há falsos positivos (2003/04 Umayya "Saeed" x "Samer Al-Yaziji"). Os artilheiros da syr-1 são o
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/syr-1/`:

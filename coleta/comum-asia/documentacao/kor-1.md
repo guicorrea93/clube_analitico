@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 7391 (7389 com placar); **gols:** 18693; **gols com autor:** 18659 (100%); **cartões:** 25492.
 - **Clubes:** 26; **artilheiros:** 44 edições com artilheiro (44 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** e3706d73.
+- **No banco:** sim; **último commit do pacote:** d33fd793.
 - **Observação da competição:** K League (1983-2012) e K League 1 (2013 em diante)
 
 ## 2. Edições, fontes e regras
@@ -158,7 +158,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições:**
 
-- nenhuma
+- 2010: autores e cartões: 1 jogador(es) com 2 grafias no mesmo clube (acento, hífen ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam)
+- 2011: autores e cartões: 2 jogador(es) com 2 grafias no mesmo clube (acento, hífen ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -348,6 +349,11 @@ CLUBES: código -> (nome de exibição, cidade, província). Código que falta a
 - 150 estrangeiros de antes de 2013 seguem com o nome romanizado do hangul (aproximação; a maioria só com cartões, ou sem artigo em inglês na Wikipédia em coreano). Lista no relatório. Fonte que resolveria: a página de jogador do site da K League (não achei a chamada de dados) ou a súmula com os cartões.
 - 958 jogos de antes de 2013 sem rodada (o portal não dá; a rodada sai da ordem dos jogos de cada clube quando os dois batem); classificacao_rodada só de 2013 em diante. A Wikipédia em coreano tem a rodada do calendário de 1984 a 2012, mas ela difere da rodada por ordem em 647 jogos: falta decidir qual regra vale.
 - Estádios: nome traduzido por regra do hangul do portal (cidade + tipo: 월드컵 World Cup Stadium, 종합 Sports Complex...); cidade dos jogos em branco (o portal só dá o estádio; dá para fazer uma tabela estádio -> cidade com os 85 estádios, mas falta decidir os nomes antigos de cidade: Masan, Jinhae, Iri, Chungmu). O Sangmu de 1985 fica sem cidade (time do Exército, sem sede).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/kor-1.md`):
+
+- RC5-661 (baixa) D autores x cartões (acento) — 2010, 2011: revisao/RC6/AS30/gols_x_cartoes.txt | SUGESTÃO: um nome por jogador no mesmo clube e temporada nos gols e nos cartões (D-313); fonte: data/coleta/kor-1/pacote/cartoes.csv; mexer em: coleta/kor-1 (nomes dos cartões)
+- RC5-665 (baixa) E zona da classificação por rodada — 2026: Wikipédia en, modelo 2026 K League 1 table (data/coleta/kor-1/wikipedia/en_Template_2026_K_League_1_table.txt): 'result12=RPO' (relegation play-offs) e 'result10=REL', com a nota do Gimcheon | SUGESTÃO: zona de repescage
 
 ## 10. Arquivos e comandos
 

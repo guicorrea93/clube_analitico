@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2170 (2150 com placar); **gols:** 6339; **gols com autor:** 140 (2%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 8 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 363 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 591b94de.
+- **No banco:** sim; **último commit do pacote:** 11072cd6.
 - **Observação da competição:** a 1ª divisão do Sri Lanka de 1985 a 2021/22: as 35 edições da lista de campeões da RSSSF (Colombo Football League 1985-1988, Bristol League 1989-1998/99, Premier League 1999/00-2008/09, Champions League 2009/10-2018/19, Super League 2021); os anos antigos só com o campeão ou com parte da tabela; a Super League de 2026 entra quando acabar
 
 ## 2. Edições, fontes e regras
@@ -353,10 +353,7 @@ Uso: clube(nome, temporada) -> nome de exibição ou None; CLUBES[exibição] = 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sri-1.md`):
 
-- SRI1-001 (alta) B rebaixados (D-269) — 2003: RSSSF srilanka04, Final Table de 2003: "14.Matara SC 28 ... 21 Relegated", "15.Hyline SC ... Relegated"; a página não diz que o rebaixamento foi anulado (não há "annulled"/"revoked"); a liga foi de 15 (o Pettah United "w
-- SRI1-002 (media) A vice (pergunta SRI1-D1) — 1997: RSSSF srilanka97 (Bristol League 1997): "Playoff Semifinals Saunders 2-1 Police, Renown 1-0 Ratnams; Final [Mar 1] Saunders SC bt Renown SC"; "Top of table: 1.Saunders 46, 2.Ratnams 45, 3.Renown 42, 4.Police 42"; "Relega
-- SRI1-003 (media) B ordem (D-295, RC5-597) — 2007: sem isento, vale a campanha toda com os mata-matas (D-295): Negombo 10 jogos 22 pts 22-9 + semifinal 2-2 com o Saunders (4-5 nos pênaltis) = 11 jogos, 23 pts, 24-11 (+13); New Young's 23 pts 23-11 + semifinal 1-3 com o R
-- SRI1-004 (baixa) C awd sem placar — 1989; 2003: o plano de coleta (Jogos especiais): em "awd" os gols vazios são a "derrota para os dois"; aqui a página dá a vitória a um lado ("awarded to Saunders as Ratnam refused to (continue?) play"; "awarded to Saunders due to in
+- RC5-673 (baixa) B ordem (D-263: pontos por jogo) — 2013: os dois grupos de 2013 têm o mesmo tamanho (10); o Saunders tem 16 jogos porque os jogos que faltavam no grupo A não foram jogados ("remaining (abandoned) matches apparently not played"); a D-263 só aceita pontos por jog
 
 ## 10. Arquivos e comandos
 

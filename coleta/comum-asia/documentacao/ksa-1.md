@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 5968 (5968 com placar); **gols:** 17193; **gols com autor:** 15474 (90%); **cartões:** 4801.
 - **Clubes:** 43; **artilheiros:** 27 edições com artilheiro (29 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 670 linhas.
-- **No banco:** sim; **último commit do pacote:** fdd6edc9.
+- **No banco:** sim; **último commit do pacote:** cee5d5e0.
 - **Observação da competição:** His Majesty's League (1957/58-1973/74, mata-mata), Liga de Classificação (1974/75), Premier League (1975/76-2006/07) e Pro League (2007/08 em diante), como o relatório oficial da federação (2025)
 
 ## 2. Edições, fontes e regras
@@ -380,8 +380,7 @@ CLUBES: nome de exibição -> (cidade, província). REGRAS: (regex sobre a grafi
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ksa-1.md`):
 
-- RC5-600 (alta) B rebaixados (repescagem e 'Relegated:' não lidos) — 1985/86, 1992/93, 1993/94, 1994/95, 1996/97, 1998/99, 2008/09, 2015/16, 2016/17, 2018/19: RSSSF: sau99, sau09, sau2016, sau2017 e sau2019 dão esses clubes em 'Relegation Playoff' (ganharam: estão na temporada seguinte); sau86 (linha de corte depois do 10º e 'Promoted: Al-Raed and Al-Ansar'); sau94 (linha depo
-- RC5-608 (baixa) D autores (acento) — 1980/81, 2002/03, 2003/04: a regra do RC5-343 compara sem apóstrofo, aspas e maiúscula, mas não sem acento (revisao/RC6/AS22/grafias.txt) | SUGESTÃO: comparar também sem acento e unificar pela grafia mais usada; Baldivieso/Balivieso pela lista da 
+- RC5-656 (media) D artilheiros (D-75: as duas fontes não batem) — 1983/84, 1995/96, 2002/03, 2005/06: Wikipédia en, Saudi Pro League, 'Top scorers by season' (data/coleta/ksa-1/wikipedia/en_spl.txt): 1983–84 Hussam Abu Dawood 14; 1995–96 Ohene Kennedy (Al-Nassr) 14; 2002–03 Carlos Tenorio 15; 2005–06 Essa Al-Mehyani 16; 
 
 ## 10. Arquivos e comandos
 

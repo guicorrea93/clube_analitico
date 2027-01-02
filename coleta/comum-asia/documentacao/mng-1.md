@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1725 (1724 com placar); **gols:** 7413; **gols com autor:** 195 (3%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 58 edições; **tabelas publicadas guardadas para conferência:** 241 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 1fd86ade.
+- **No banco:** sim; **último commit do pacote:** 1fd86ade.
 - **Observação da competição:** o campeonato nacional desde 1955 (National Championship até 1995, só com os campeões e alguns pódios) e a MFF League desde 1996 (Niislel Lig de 2012 a 2014, National Premier League desde 2015); 2006 sem campeão (a MFF não conta o título); a temporada de transição de 2026 não entra
 
 ## 2. Edições, fontes e regras
@@ -389,12 +389,6 @@ e com a tabela da Wikipédia pelos números:
 ## 9. Pendências e próximos passos
 
 - nenhuma
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mng-1.md`):
-
-- MNG1-001 (alta) B rebaixados — 2015: a tabela da 2ª divisão de 2016 na página seguinte da RSSSF marca o clube como rebaixado da 1ª ("3.Soëmbyn Barsuud 17 10 1 6 47-27 31 [R]"); a liga de 2016 tem 10 clubes sem ele (os 8 de cima de 2015 mais Khangarid City/U
-- MNG1-002 (media) C mando — 2024/25: o ogol (Selenge Press 0-0 FC Ulaanbaatar; Khoromkhon 3-0 Brera Ilch FC; Khovd Broncos FC 1-3 Khangarid, jogos 10814377/76/78) e o Soccerway (results da 2024-2025) dão o outro mando nos três; são os únicos jogos da tempor
-- MNG1-003 (baixa) C jogos — 2007: é o que a página dá ("[Jul 28] Ulaanbaatar College 6-1 UB United / Khoromkhon 7-0 UB United"; "[Aug 24] ... 10-0 ... / 6-1 ..."): limite da fonte, não há outra com as datas de 2007 | SUGESTÃO: nota nos 4 jogos "a página 
 
 ## 10. Arquivos e comandos
 

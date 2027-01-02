@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4427 (4427 com placar); **gols:** 12736; **gols com autor:** 6741 (53%); **cartões:** 0.
 - **Clubes:** 42; **artilheiros:** 17 edições com artilheiro (18 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 550 linhas.
-- **No banco:** sim; **último commit do pacote:** 52999cf7.
+- **No banco:** sim; **último commit do pacote:** cb416830.
 - **Observação da competição:** Liga Malaysia (1982-1988), Liga Semi-Pro Divisyen 1 (1989-1993), Liga Perdana (1994-1997), Liga Perdana 1 (1998-2003) e Malaysia Super League (2004 em diante)
 
 ## 2. Edições, fontes e regras
@@ -344,10 +344,6 @@ na Wikipédia em inglês (data/coleta/mas-1/wikipedia/clubes/, consulta de 16/12
 - Sem os jogos de 1982 a 1986, 1988 e 1990 a 1993: a RSSSF só tem as tabelas, e o arquivo dimos (1986, 1988, 1990 a 1992) não fecha com a tabela da RSSSF e fica fora (D-98). 1994, 1995 e 1996 com parte dos jogos; 1982 só com os 3 primeiros; 1991 só com os pontos. 2011 tem 69 jogos sem data (rodadas 1 a 10: as matrizes da Wikipédia não têm data, e o Soccerway só tem as rodadas 7 e 11 a 26). Fonte que resolveria: o arquivo da FAM (fam.org.my), o New Straits Times (arquivo) ou o Utusan.
 - Os mandos repetidos de 1997 e 1998 (4 pares, MAS1-018) só têm a RSSSF. Fonte que resolveria: um arquivo de jornal da época (New Straits Times, Utusan) ou da federação do Brunei. O artilheiro de 2023 vem da soma dos autores do transfermarkt (22); a Wikipédia ms dá 23.
 - Sem autores de 1982 a 2008 fora dos jogos da RSSSF que os têm, e de 2010, 2011, 2013, 2014 e 2015 (o transfermarkt não tem o "Course of play" antes de 2016, e a Wikipédia ms só tem as caixas de 2009, 2012 e 2016 em diante; a de 2015 só tem 36, com sobrenomes); 2009 com 514 de 544. Sem cartões (o transfermarkt por rodada só tem as expulsões) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários jeitos). Fonte que resolveria: o site da Malaysian Football League (malaysianfootballleague.com) ou o FBref.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mas-1.md`):
-
-- RC5-612 (baixa) D autores (grafias que sobraram) — 1997, 2002, 2003, 2009, 2025/26: revisao/RC6/AS22/grafias.txt; fora dos 27 pares do RC5-352 | SUGESTÃO: juntar o Saufi Sa'adi (só o apóstrofo) e os outros só com prova, como no RC5-352; fonte: https://ms.wikipedia.org/wiki/Liga_Super_Malaysia_2009 ; mex
 
 ## 10. Arquivos e comandos
 

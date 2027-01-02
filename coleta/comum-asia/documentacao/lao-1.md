@@ -382,14 +382,6 @@ Uso: clube(nome, temporada) -> nome de exibição ou None; CLUBES[exibição] = 
 
 - Autores e cartões: o ogol não os tem; de 2013 em diante só as fichas do transfermarkt, jogo a jogo (não feito); antes de 2013 não há fonte.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/lao-1.md`):
-
-- LAO1-001 (baixa) B rebaixado readmitido (D-18 d x D-269) — 2012: RSSSF laos2012: "10.Eastern Star FC ... Relegated" e "as Eastern Star FC were readmitted, this left the league with 8 clubs". Pela D-269 (30/12) o rebaixado em campo que fica pela desistência de outro fica marcado, com a
-- LAO1-002 (baixa) B rebaixados só na observação (classificação parcial) — 2003; 2005/06: RSSSF laos03 ("Relegated: National Radio and Education Ministry") e laos06 ("Relegated: Vilakone FC") | SUGESTÃO: linha na classificação com situacao=rebaixado e sem números (se o formato aceitar linha sem posição; senão
-- LAO1-003 (baixa) C placares, mando e datas x transfermarkt — 2013; 2015; 2017; 2019; 2022; 2025/26: transfermarkt (LAO1, 12 temporadas de 2013 a 2025/26; fonte que a coleta usou só para hora e artilheiro): 902 jogos casados, 884 iguais. Diferenças: placar 2022 Master 7 2-2 Ezra; mando trocado em 11 (nos 3 do ogol o TM 
-- LAO1-004 (baixa) C jogos (resultado sem placar "bt"/"lt" fora) — 2001; 2002; 2006/07: RSSSF laos01, laos02, laos07. A regra das outras coletas (RC5-084) e da nmi-1: "bt"/"lt" = vit_m/vit_v; o painel já mostra esses códigos. Em 2001 a classificação (3º Vientiane Municipality pela disputa do 3º) usa um jogo
-- LAO1-005 (baixa) E clubes (identidade a confirmar) — 2025/26: transfermarkt: id novo em 2025/26 ("BIS Master FC" 133178; o Master 7 é o 66242 de 2018 a 2024/25); Wikipédia en "BIS Football Club": "formerly known as Master", mas "founded = 2025" no quadro. O mesmo vale para o "GB Fo
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/lao-1/`:

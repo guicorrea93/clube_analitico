@@ -293,11 +293,6 @@ de datas de fundação da RSSSF (rsssf/nkorfound.html) e pelas tabelas das tempo
 
 - nenhuma
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/prk-1.md`):
-
-- PRK1-001 (media) B rebaixados — 2013: a Wikipédia en (2013 DPR Korea Football League, infobox: "relegated = Myohyangsan") é a mesma prova, de uma fonte só, que pôs o Kalmaegi rebaixado em 2018/19 (explicacoes.REBAIXADO); o critério ficou diferente nas duas t
-- PRK1-002 (media) B rebaixados — 2009; 2014; 2015; 2021/22; 2022/23; 2023/24; 2024/25: rebaixados conhecidos: 2021/22 Jebi (RSSSF nkor2022: "NB: Jebi were apparently relegated and Ponghwasan promoted") e 2022/23 Ponghwasan (RSSSF nkor2023: "NB: Ponghwasan were apparently relegated and Jebi promoted"); pela
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/prk-1/`:

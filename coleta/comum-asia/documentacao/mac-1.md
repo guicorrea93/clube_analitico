@@ -331,16 +331,6 @@ País: todos MAC (o código da FIFA).
 
 - Autores e cartões: só em 2007/08, 2009, parte de 2005 e 2011 (RSSSF) e nas caixas de 2014 a 2016; os PDFs da AFM existem (baixado o de 2014/1), mas o texto sai embaralhado por coluna.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mac-1.md`):
-
-- MAC1-001 (media) C jogos sem placar sem código — 2001/02; 2002/03; 2003/04: RSSSF macao02, macao03, macao04 ("bt", "lt", "drw", "[inferred]"). A regra das outras coletas (RC5-084) e da nmi-1: "bt"/"lt" = vit_m/vit_v, "drw" = emp; sem o código o painel mostra o jogo sem resultado nenhum (painel/i
-- MAC1-002 (media) C W.O. que é vitória sem gols ("w/o goals") — 2006: RSSSF macao06: os jogos são "Kin Chong lt Vá Luen", "Macao U-18 lt Vá Luen" e "Heng Tai bt Kuan Tai", e a nota "[*16] w/o goals rd 16" quer dizer "sem os gols" (a tabela conta o resultado sem o placar), não walkover: é o
-- MAC1-009 (media) C datas (rodada com o mês errado na RSSSF) — 2018: RSSSF macao2018, 9ª rodada: "[May 13]", "[May 14]", "[Mar 15]", entre a 8ª (6 a 8/04) e a 10ª (27 a 29/04): o mês está errado. As caixas de jogo da Wikipédia en 2018 (cada uma com o relatório da federação, macaufa.com/pd
-- MAC1-003 (media) B ajuste de pontos sem causa (fechado por falta de prova, D-266) — 2024: Wikipédia zh "2024年澳門甲組足球聯賽" (tabela do grupo do rebaixamento, fonte: o PDF da federação, macaufa.com/uploads/ueditor/file/20240805/1722841139483099.pdf): Sporting 3-3-11, 23-54, sem adjust_points (12 pontos); a Wikipédi
-- MAC1-004 (baixa) B classificação vazia (texto x pacote) — 2003/04: RSSSF macao04 ("Monte Carlo won championship"; a tabela de 14/03 dá a Polícia em 2º); Wikipédia pt (vice Polícia) | SUGESTÃO: duas linhas sem números (1 Monte Carlo campeão; 2 Polícia de Segurança Pública, vice, com a no
-- MAC1-005 (baixa) B rebaixados só na observação (classificação parcial) — 2002/03: RSSSF macao03: "Relegated: Hoi Fan and Kuan Tai" | SUGESTÃO: como a LAO1-002 (linha com situacao=rebaixado sem números, se o formato aceitar), ou deixar como limite; fonte: https://www.rsssf.org/tablesm/macao03.html ; me
-- MAC1-006 (baixa) B rebaixados readmitidos (D-18 d x D-269) — 2005; 2007/08: RSSSF macao05 ("Kuan Tai later spared relegation due to extension top level to 10") e macao08 ("Macao U-21 eventually were not relegated as Monte Carlo and Vá Luen were excluded"): caíram na tabela e ficaram. Pela D-269 
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/mac-1/`:

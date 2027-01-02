@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 35, de 1992 a 2026; 5 sem jogos.
 - **Jogos:** 2960 (2941 com placar); **gols:** 8925; **gols com autor:** 2641 (30%); **cartões:** 1939.
-- **Clubes:** 57; **artilheiros:** 27 edições com artilheiro (28 linhas, com empates).
+- **Clubes:** 57; **artilheiros:** 28 edições com artilheiro (29 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 417 linhas.
-- **No banco:** sim; **último commit do pacote:** d1b9e423.
+- **No banco:** sim; **último commit do pacote:** f3db934e.
 - **Observação da competição:** Higher League (Ligai Olii Tojikiston), a liga nacional desde a independência, em 1992; o campeonato da RSS Tajique (1937 a 1991), uma liga regional sem os clubes das divisões soviéticas, não entra
 
 ## 2. Edições, fontes e regras
@@ -398,10 +398,7 @@ tabelas da Wikipédia (casado com a tabela da RSSSF pelos números) e pelo códi
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tjk-1.md`):
 
-- TJK1-001 (baixa) B rebaixado no campo que ficou (D-269) — 1999; 2008: RSSSF taji99: "11.Lokomotiv Dushanbe ... Relegated", "12.Nuri Vakhsh Kurgan-Tyube ... Relegated"; taji00: os dois na 1ª divisão ("NB: There is no promotion nor relegation this season. But the Federation declared that any
-- TJK1-002 (baixa) B saídas da liga sem nota — 1998; 2003; 2008: RSSSF taji03: "[*] league reduced to 10 teams 2004; the clubs marked * disappeared from the top level" (os 8 marcados); taji98: "Shodmon and SKA Pamir Dushanbe were excluded from the 1999 league for not ..."; taji08: "Di
-- TJK1-003 (baixa) D grafias entre temporadas (D-313) — 2020 a 2026: D-313 (02/01/2027): juntar entre temporadas quando o jogador está no mesmo clube em temporadas seguidas; os dois ficam no Istiqlol de 2020 a 2026 sem interrupção (a coleta pediu para a revisão olhar este caso) | SUGESTÃO
-- TJK1-004 (baixa) D artilheiro: fonte nova (D-312) — 2016 (e 1992 a 2021): Wikipédia ru (Чемпионат Таджикистана по футболу 2016, "Бомбардиры": Манучехр Джалилов, Истиклол, 22) e Wikipédia en (2016 Tajik League, "top_goalscorer = Manuchekhr Dzhalilov (22)") batem; a en tem o artilheiro de quase 
+- RC5-672 (baixa) D artilheiro (D-312, D-253) — 2021: Wikipédia en (Tajikistan Higher League, lista de artilheiros: 'Manuchekhr Dzhalilov, 18 (Istiklol)', com a referência da federação, fft.tj, 05/12/2021) e Wikipédia ru (Высшая лига Таджикистана, lista de artilheiros: 2021
 
 ## 10. Arquivos e comandos
 

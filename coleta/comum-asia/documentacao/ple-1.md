@@ -325,11 +325,6 @@ casando a tabela da RSSSF com os jogos, com a tabela da Wikipédia e com os jogo
 
 - nenhuma
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ple-1.md`):
-
-- PLE1-001 (media) C datas — 2021/22: a página dá "Round 12 [Feb 28]" e logo abaixo "[Jan 29]" para os outros 3 jogos da rodada: erro de digitação do mês; o ogol e o Soccerway dão 28/01/2022 aos três (e 29/01 aos outros), e 28/02 cai depois da rodada 16 (25 
-- PLE1-002 (media) C jogos (fonte nova) — 2010/11; 2011/12: o Soccerway mostra os jogos no formato novo: 2011/12 os 90 (a tabela que eles dão é igual à da RSSSF no pacote, clube a clube: Jabal Al-Mukaber 6-4-8 18-29, Thaqafi Tulkarm 3-3-12 19-38, o que decide a divergência com a 
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/ple-1/`:

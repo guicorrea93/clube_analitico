@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 30, de 1995/96 a 2025/26; 9 sem jogos.
 - **Jogos:** 2192 (2192 com placar); **gols:** 6627; **gols com autor:** 4052 (61%); **cartões:** 0.
-- **Clubes:** 45; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
+- **Clubes:** 45; **artilheiros:** 5 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 24 edições; **tabelas publicadas guardadas para conferência:** 301 linhas.
-- **No banco:** sim; **último commit do pacote:** 05cf28f9.
+- **No banco:** sim; **último commit do pacote:** 11a6229a.
 - **Observação da competição:** a Premier League de Rangum (1995/96 a 2008/09, liga dos clubes dos ministérios, a 1ª divisão do país) e a Myanmar National League (2009/10 em diante, profissional); 2021 não foi disputada (o golpe militar); de 1995/96 a 2001/02 e em 2006/07 só o campeão
 
 ## 2. Edições, fontes e regras
@@ -133,7 +133,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2015: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 42 jogo(s) pelas caixas de jogo do artigo da Wikipédia (152 gols)
 - 2016: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 114 jogo(s) pelas caixas de jogo do artigo da Wikipédia (339 gols)
 - 2017: o Nay Pyi Taw abandonou a liga no 2º turno: os 5 jogos que faltavam dele foram dados ao adversário por 3-0 (RSSSF: "awarded 0-3, Nay Pyi Taw forfeited"); o GFA x Yadanarbon também foi dado (0-3); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 108 jogo(s) pelas caixas de jogo do artigo da Wikipédia (306 gols); autor homônimo: as caixas da Wikipédia escrevem "Nyi Nyi Aung(2)" para separar dois jogadores de mesmo nome; fica "Nyi Nyi Aung (Hantharwady, n. 2)"
-- 2018: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando); autores dos gols de 123 jogo(s) pelas caixas de jogo do artigo da Wikipédia (387 gols); artilheiro: a soma dos gols com autor (387 de 392; caixas de jogo da Wikipédia en) dá Joseph Mpande (18), a Golden Boot da Wikipédia en (Myanmar National League), Joseph Mpande (18), e o transfermarkt, Joseph Mpande, Sekou Sylla (17); sem duas fontes independentes iguais, fica de fora (D-75)
+- 2018: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando); autores dos gols de 123 jogo(s) pelas caixas de jogo do artigo da Wikipédia (387 gols)
 - 2019: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 117 jogo(s) pelas caixas de jogo do artigo da Wikipédia (372 gols); autor homônimo: as caixas da Wikipédia escrevem "Nyi Nyi Aung(2)" para separar dois jogadores de mesmo nome; fica "Nyi Nyi Aung (Hantharwady, n. 2)"
 - 2020: a liga parou de 24/03 a 21/08/2020 pela covid-19; na parada, o Chin United e o Zwekapin United desistiram e os jogos deles foram anulados (RSSSF: "withdrew; all results annulled", 21 jogos): a tabela válida tem 10 clubes e 90 jogos, e o Shan United é o campeão (decisão do Guilherme de 23/12/2026); os jogos anulados ficam fora; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 84 jogo(s) pelas caixas de jogo do artigo da Wikipédia (275 gols); autor homônimo: as caixas da Wikipédia escrevem "Aung Moe Htwe(2)" para separar dois jogadores de mesmo nome; fica "Aung Moe Htwe (Hantharwady, n. 2)"; artilheiro: a soma dos gols com autor (275 de 284; caixas de jogo da Wikipédia en) dá Patrick Edubat, Success (14), a Golden Boot da Wikipédia en (Myanmar National League), Raphael Success (16), e o transfermarkt não tem a lista completa; sem duas fontes independentes iguais, fica de fora (D-75)
 - 2022: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 80 jogo(s) pelas caixas de jogo do artigo da Wikipédia (264 gols); autor homônimo: as caixas da Wikipédia escrevem "Aung Moe Htwe(1)" para separar dois jogadores de mesmo nome; fica "Aung Moe Htwe (Hantharwady, n. 1)"
@@ -293,12 +293,6 @@ País: todos MYA.
 ## 9. Pendências e próximos passos
 
 - nenhuma
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mya-1.md`):
-
-- MYA1-001 (media) D autores (grafias) — 2013 a 2025/26: as caixas de jogo da Wikipédia escrevem o mesmo jogador de vários jeitos; a regra da coleta e a D-313 juntam as grafias no mesmo clube e temporada. Muda a soma: em 2023 o Bello juntado dá 13, o mesmo da "Golden Boot" da 
-- MYA1-002 (baixa) D artilheiros — 2017; 2019; 2025/26: a "Golden Boot" da Wikipédia en e a lista de artilheiros do transfermarkt (torschuetzenliste MYA1, fonte que a coleta não usou) dão o mesmo: 2017 Keith Martu Nah (Ayeyawady) e Christopher Chizoba (Shan United), 15 (trans
-- MYA1-003 (baixa) D autores (homônimos) — 2017; 2019; 2020; 2022: as caixas da Wikipédia escrevem "Nyi Nyi Aung(2)" / "Nyi Nyi Aung2" para separar dois jogadores de mesmo nome; o "(1)" de 2022 não tem par no mesmo jogo e pode ser o jogador sem número. Separar está certo, mas o "(2)" nã
 
 ## 10. Arquivos e comandos
 

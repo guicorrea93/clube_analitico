@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 44, de 1970/71 a 2025/26; 11 sem jogos.
 - **Jogos:** 6756 (6755 com placar); **gols:** 14960; **gols com autor:** 13468 (90%); **cartões:** 0.
-- **Clubes:** 108; **artilheiros:** 21 edições com artilheiro (23 linhas, com empates).
+- **Clubes:** 108; **artilheiros:** 22 edições com artilheiro (24 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 737 linhas.
-- **No banco:** sim; **último commit do pacote:** 072e8456.
+- **No banco:** sim; **último commit do pacote:** a902fbc2.
 - **Observação da competição:** Local League (1970/71-1971/72), Takht Jamshid Cup (1973/74-1978/79), Qods League (1989/90), Azadegan League (1991/92-2000/01) e Iran Pro League (Persian Gulf Pro League; 2001/02 em diante)
 
 ## 2. Edições, fontes e regras
@@ -146,12 +146,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2014/15: 8 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
 - 2015/16: 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
 - 2017/18: 29 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); Shahr Khodro: -6 ponto(s) na tabela da RSSSF (punição ou bônus)
-- 2018/19: Machine Sazi x Persepolis: placar da RSSSF (o ogol dá 0-3); 40 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); Esteghlal Khuzestan: -6 ponto(s) na tabela da RSSSF (punição ou bônus); sem artilheiro: a soma dos autores dá Kiros com 16 e a Wikipédia en dá Kiros e Pereira com 16 (faltam autores ou a grafia muda entre as fichas)
+- 2018/19: Machine Sazi x Persepolis: placar da RSSSF (o ogol dá 0-3); 40 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); Esteghlal Khuzestan: -6 ponto(s) na tabela da RSSSF (punição ou bônus)
 - 2019/20: 1 jogo(s) sem placar no ogol entraram pela RSSSF
 - 2020/21: 2 jogo(s) sem placar no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
 - 2021/22: 2 jogo(s) sem placar no ogol entraram pela RSSSF; Persepolis x Mes Rafsanjan: placar da RSSSF (o ogol dá 2-1); 3 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
 - 2022/23: 2 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
-- 2025/26: temporada não concluída (sem campeão); temporada abandonada pela guerra de 2026 (ataques americanos e israelenses; lista oficial: não concluída); jogos e tabela até a parada, sem campeão; A tabela da RSSSF na parada conta o Chadormalou 5-1 Gol Gohar de campo (20/02/2026); o jogo foi dado por 0-3 ao Gol Gohar (transfermarkt e Wikipédia en, IRN1-003), e por isso os dois diferem da tabela. O Esteghlal x Malavan dado por 3-0 fecha com ela.; 22 jogos marcados para depois da parada (adiados no ogol) não foram jogados; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); sem artilheiro: a soma dos autores dá Amirhossein Hosseinzadeh com 10 e a Wikipédia en dá Hosseinzadeh com 11 (faltam autores ou a grafia muda entre as fichas)
+- 2025/26: temporada não concluída (sem campeão); temporada abandonada pela guerra de 2026 (ataques americanos e israelenses; lista oficial: não concluída); jogos e tabela até a parada, sem campeão; A tabela da RSSSF na parada conta o Chadormalou 5-1 Gol Gohar de campo (20/02/2026); o jogo foi dado por 0-3 ao Gol Gohar (transfermarkt e Wikipédia en, IRN1-003), e por isso os dois diferem da tabela. O Esteghlal x Malavan dado por 3-0 fecha com ela.; 22 jogos marcados para depois da parada (adiados no ogol) não foram jogados; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); sem artilheiro: a soma dos autores dá Amirhossein Hosseinzadeh com 10, mas a temporada não tem todos os jogos (D-324)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -348,9 +348,8 @@ sem regra é erro (de propósito).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/irn-1.md`):
 
-- RC5-603 (alta) B rebaixados (faltam) — 1975/76, 1992/93, 1995/96 (e a conferir 1976/77, 1977/78): Wikipédia en: 1975–76 Takht Jamshid Cup ('relegated = Rah Ahan, Tractor Sazi'), 1995–96 Azadegan League (status R nos 4; e a RSSSF iran97: 'Promoted: Fajr Sepasi, Saypa (Tehran), Foulad (Ahvaz; formerly Jonoob), Shahrdar
-- RC5-607 (baixa) D nomes (autor) — 2005/06: Wikipédia en 'Enes Mešanović' (nascido em Tuzla, 1975; Bargh Shiraz, 2 gols; seleção da Bósnia): Anis é a transliteração da RSSSF | SUGESTÃO: 'Enes Mešanović', com nota 'a RSSSF escreve Anis Mešanovic'; fonte: https://en
-- RC5-610 (baixa) D autores (apóstrofo e hífen) — 2000/01 a 2003/04: revisao/RC6/AS22/grafias.txt (grafias da própria RSSSF) | SUGESTÃO: a normalização do RC5-343 (sem apóstrofo, hífen e espaço) no mesmo clube e temporada; fonte: https://www.rsssf.org/tablesi/iran01.html ; mexer em: colet
+- RC5-657 (media) D artilheiro e grafias (Enayati) — 2001/02, 2004/05: Wikipédia en, lista de campeões (data/coleta/irn-1/wikipedia/en_campeoes.txt): 2001–02 Reza Enayati (Aboomoslem) 17; 2004–05 Reza Enayati (Esteghlal) 20; 2005–06 Reza Enayati (Esteghlal) 21; 15 + 2 = 17 no mesmo clube e 
+- RC5-666 (baixa) B saídas da liga sem nota — 1973/74, 1974/75, 1999/00, 2006/07, 2007/08, 2017/18: RSSSF iran01: '[*] Peykan Tehran took over the license from Bahman Kardaj who went bankrupt'; iran74 e iran75 marcam 'Relegated' só os 2 últimos; os outros casos são mudança de cidade ou venda de vaga (D-18: não é queda)
 
 ## 10. Arquivos e comandos
 

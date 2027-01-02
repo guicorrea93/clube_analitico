@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1386 (1327 com placar); **gols:** 9174; **gols com autor:** 12 (0%); **cartões:** 0.
 - **Clubes:** 59; **artilheiros:** 10 edições com artilheiro (12 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 302 linhas.
-- **No banco:** sim; **último commit do pacote:** 2f7f5c9f.
+- **No banco:** sim; **último commit do pacote:** 4356fc67.
 - **Observação da competição:** a Guam Soccer League (G-League; a Håya Division desde 2025), de 1990 a 2026: as 35 edições da lista de campeões da RSSSF (34 títulos e 2019/20 abandonada); de 1990 a 1999 só o campeão; de 2000 a 2006 a Spring League e a Fall League na mesma edição, com os dados que houver
 
 ## 2. Edições, fontes e regras

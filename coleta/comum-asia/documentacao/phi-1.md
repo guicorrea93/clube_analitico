@@ -226,10 +226,6 @@ País: todos PHI (nenhum convidado de fora na PFL).
 
 - nenhuma
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/phi-1.md`):
-
-- PHI1-001 (baixa) C mando — 2024/25: a matriz da Wikipédia en da temporada dá "match_MAH_DHC=0–1" (Maharlika em casa) e "match_DHC_MAH=3–0", como a RSSSF; o ogol e o transfermarkt (PFL1, saison 2024) põem o Cebu em casa nos dois jogos, o que não fecha num t
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/phi-1/`:

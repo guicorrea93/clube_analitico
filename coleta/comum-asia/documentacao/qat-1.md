@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 3606 (3606 com placar); **gols:** 11200; **gols com autor:** 8751 (78%); **cartões:** 0.
 - **Clubes:** 20; **artilheiros:** 43 edições com artilheiro (49 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 370 linhas.
-- **No banco:** sim; **último commit do pacote:** 2e07122a.
+- **No banco:** sim; **último commit do pacote:** 7283441b.
 - **Observação da competição:** Qatar League (1963/64 em diante; não oficial até 1971/72) e Qatar Stars League (2009/10 em diante)
 
 ## 2. Edições, fontes e regras
@@ -324,10 +324,6 @@ fica com a história dele). Decisões do escopo (Guilherme, 02/12/2026): Al-Duha
 - Só o campeão em 26 edições (1963/64 a 1978/79, 1980/81 a 1982/83, 1985/86 a 1990/91, 1992/93, 1994/95): a RSSSF não tem a página da temporada. 1979/80 só com o jogo de desempate do título; 1993/94 só com os dois primeiros. Sem os jogos também em 1983/84, 1984/85, 1991/92, 1995/96 e 1997/98, e 1996/97 com 4 rodadas. Procurado em 25/12/2026, sem achar: Wikipédia en e ar, ogol, transfermarkt (desde 2011/12), qsl.qa (desde 2008/09), qfa.qa e Kooora. Em 2010/11, 5 datas ficaram as do ogol (jogo adiado ou o mesmo clube em dois jogos no mesmo dia no qsl.qa), com a do qsl.qa na observação.
 - Mando não confiável onde a RSSSF repete o mandante nos dois jogos do par (2001/02, 2002/03, 2003/04, 2006/07 e 1 confronto em outros anos; muitos clubes dividem estádio). 2003/04: 1 gol a mais do Al-Sadd contra o Al-Khor nos jogos da RSSSF (a tabela e a Wikipédia en dão 1 a menos). Nenhuma outra fonte tem os jogos desses anos (procurado em 25/12/2026: Wikipédia en e ar, ogol, transfermarkt, qsl.qa, qfa.qa).
 - Autores dos gols de 2006/07 a 2010/11 e de 1996/97 (16 dos 42) só onde a RSSSF tem. O transfermarkt começa em 2011/12. O "Match Summary" do qsl.qa (2008/09 em diante) é um PDF por jogo, 132 por temporada, e não foi baixado. De 2011/12 em diante faltam os autores de 24 jogos (84 gols), em que o transfermarkt não soma o placar. Sem cartões: o transfermarkt só tem os vermelhos. Sem artilheiro em 1973/74, 1976/77, 1977/78 e 1979/80 (só a Wikipédia, ou a RSSSF sem os gols). Também sem artilheiro em 1991/92, 1993/94 e 1997/98 (a RSSSF e a Wikipédia discordam entre si) e em 2006/07 e 2007/08 (só a Wikipédia).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/qat-1.md`):
-
-- RC5-615 (baixa) D texto (observação) — 2010/11: partidas.csv do mesmo commit (2011-0077 em 2011-03-13) | SUGESTÃO: 'Qatar SC x Al-Khor (13/03/2011): data do site da liga (qsl.qa); o ogol dá 13/02/2011'; fonte: data/coleta/qat-1/pacote/edicoes.csv ; mexer em: coleta/qa
 
 ## 10. Arquivos e comandos
 

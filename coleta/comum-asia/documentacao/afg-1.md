@@ -320,10 +320,6 @@ Uso: clube(nome, temporada) -> nome de exibição ou None; CLUBES[exibição] = 
 
 - nenhuma
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/afg-1.md`):
-
-- AFG1-001 (baixa) B rebaixados só na observação (classificação parcial) — 2021: RSSSF afgh2021: "Relegated: Jabal Siraj (Parwan), Jawanan (Laghman)" | SUGESTÃO: como a LAO1-002 (linha com situacao=rebaixado sem números, se o formato aceitar), ou deixar como limite; fonte: https://www.rsssf.org/table
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/afg-1/`:

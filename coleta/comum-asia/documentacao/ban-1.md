@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 3421 (3410 com placar); **gols:** 9887; **gols com autor:** 2878 (29%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 11 edições com artilheiro (12 linhas, com empates).
 - **Classificação final:** 43 edições; **tabelas publicadas guardadas para conferência:** 538 linhas.
-- **No banco:** ainda não; **último commit do pacote:** b7e5bbae.
+- **No banco:** sim; **último commit do pacote:** b7e5bbae.
 - **Observação da competição:** a liga de Dhaka de 1948 a 2005 (Dhaka First Division League até 1991/92, Dhaka Premier Division League de 1993 em diante; a 1ª divisão do país, com os anos do Paquistão Oriental) e a liga nacional desde 2007 (B.League, Bangladesh League, Bangladesh Premier League, Bangladesh Football League): a contagem oficial de 69 títulos; de 1949 a 1983 quase só os campeões
 
 ## 2. Edições, fontes e regras
@@ -451,15 +451,6 @@ campeões da RSSSF (bangchamp.html), conferida casando a tabela da RSSSF com os 
 
 - Só o campeão em 29 edições da liga de Dhaka (1949 a 1961, 1967, 1968, 1970 e 1973 a 1983) e só a tabela de 1984 a 1996, sem jogos: o arquivo do Pakistan Observer e do Bangladesh Observer no gpa.eastview.com, que a Wikipédia já usa para as fichas de 1962 a 1969, resolveria.
 - 1969 tem 121 fichas para 124 jogos da tabela da Wikipédia e não fecha em 11 clubes; 1964 a 1966 não têm tabela publicada (a classificação é a calculada dos jogos); faltam fichas de 1967, 1968 e 1970 (o mesmo arquivo de jornais).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ban-1.md`):
-
-- BAN1-001 (alta) B rebaixados — 1991/92: a Premier Division de 1993 ficou com os 10 primeiros da 1991/92 e a First Division virou o 2º nível: "The inaugural Premier Division season featured the ten highest-placed clubs from the 1991–92 First Division" (Wikipédi
-- BAN1-002 (media) B classificação — 1999: a RSSSF dá a posição final dos rebaixados: "9.Fakirerpool SC 17 14" e "10.Mirpur Chalantika SC 17 4", logo depois de "Fakirerpool SC and Mirpur Chalantika SC relegated." (o Rahmatganj termina com 23): o rebaixado não fic
-- BAN1-003 (media) C resultado especial — 1962; 1963; 1964; 2000; 2002; 2003/04: a regra da coleta Ásia (coleta/comum-asia/COMECE-AQUI.md, regras de leitura): "bt"/"lt" = vit_m/vit_v, "drw" = emp, "w/o" e "[awarded to X]" = wo_m/wo_v; "awd" só com o placar dado; a observação do próprio pacote já diz 
-- BAN1-004 (baixa) D artilheiros — 1987; 1989/90; 1993; 1995; 1997/98; 2001; 2002; 2003/04; 2007: a RSSSF e a Wikipédia en da temporada dão o mesmo artilheiro com os mesmos gols (D-75): 1987 Sheikh Mohammad Aslam (Abahani) 14; 1989/90 Sheikh Mohammad Aslam (Abahani) 11; 1993 Oleg Zhivotnikov ("Jivotnikov" na RSSSF; M
-- BAN1-005 (baixa) A vice — 1953; 1954; 1960: a lista da Wikipédia en dá 1953 Azad, 1954 EBG Press e 1960 Mohammedan; a RSSSF bangchamp não tem vice em 1953 e 1954 e dá o Victoria em 1960 | SUGESTÃO: fica como está (uma fonte só em 1953 e 1954; em 1960 as duas diver
-- BAN1-009 (baixa) D autores (grafias) — 1962 a 1969; 2008/09; 2009/10: a regra da coleta (explicacoes.GRAFIA_AUTOR) e a D-313 juntam as grafias do mesmo jogador no mesmo clube e temporada; há falsos positivos na lista (Yousuf Jr. x Yousuf Sr. e Selim Jr. x Sr. são dois jogadores). Os artilh
 
 ## 10. Arquivos e comandos
 

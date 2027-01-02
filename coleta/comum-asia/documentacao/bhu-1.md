@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1084 (1077 com placar); **gols:** 4825; **gols com autor:** 31 (1%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 178 linhas.
-- **No banco:** ainda não; **último commit do pacote:** f4497fbf.
+- **No banco:** sim; **último commit do pacote:** f0f9ddf8.
 - **Observação da competição:** a A-Division de Thimphu (1986 e de 1996 a 2011, a 1ª divisão de fato) e a liga nacional (National League de 2012/13 a 2018, Premier League de 2019 em diante); de 1987 a 1995 não há edição; de 1996 a 2008 e em 2011 só o campeão ou dados parciais
 
 ## 2. Edições, fontes e regras
@@ -312,11 +312,6 @@ Uso: clube(nome, temporada) -> nome de exibição ou None; CLUBES[exibição] = 
 ## 9. Pendências e próximos passos
 
 - nenhuma
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bhu-1.md`):
-
-- BHU1-001 (alta) B rebaixados — 2019; 2021; 2022: o mesmo caso de 2023-2025, com a mesma prova: 2019 Phuentsholing United 10º (Wikipédia en, 2019 Bhutan Premier League: "result10=REL", "Relegated to 2020 Bhutan Super League"; não jogou a Super League 2020 nem a Premier 
-- BHU1-002 (media) D artilheiros (D-75) — 2007; 2015; 2017; 2019; 2021; 2022; 2024: a D-75 pede duas fontes que se conferem (o recado de 30/12 diz "a regra dos 95% sozinha saiu: o artilheiro só com 2 fontes"). 2007: a tabela "Topscorers" da Wikipédia cita a RSSSF (ref RSSSF2007): mesma linhagem; 2022: a
 
 ## 10. Arquivos e comandos
 

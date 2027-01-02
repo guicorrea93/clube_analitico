@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4121 (4121 com placar); **gols:** 10520; **gols com autor:** 1836 (17%); **cartões:** 0.
 - **Clubes:** 40; **artilheiros:** 15 edições com artilheiro (15 linhas, com empates).
 - **Classificação final:** 54 edições; **tabelas publicadas guardadas para conferência:** 529 linhas.
-- **No banco:** sim; **último commit do pacote:** 330ac261.
+- **No banco:** sim; **último commit do pacote:** efc101ff.
 - **Observação da competição:** liga nacional desde 1944 (Jordan League e, desde 2020, Jordanian Pro League); de 1944 a 1966 só os campeões
 
 ## 2. Edições, fontes e regras
@@ -339,10 +339,6 @@ artigos dos clubes na Wikipédia em inglês (data/coleta/jor-1/wikipedia/clubes/
 - Jogos de 1980 a 1990 sem data (só a tabela de confrontos da RSSSF); 2011/12, 31 jogos sem data: os das rodadas 1 a 5, que a página do Soccerway não mostra, e os dois Al-Ramtha x Al-Jazeera de Amman (o Soccerway dá os dois com o Al-Ramtha em casa e 1-0, em 26/11/2011 e 03/05/2012: não dá para saber qual é qual).
 - Diferenças da tabela da RSSSF com os jogos dela (1984: Al-Nasr e Ain Karem; 1998: Shabab Al-Hussein, 13 jogos com 3-4-5), sem outra fonte (o Soccerway e o kooora só têm de 2004/05 e 2007/08 em diante; os artigos ar não têm a tabela).
 - Identidade sem fonte depois das pesquisas de 24 e 25/12/2026 (onde se procurou está na docstring do clubes_jor.py): Shabab Al-Ordon; Al-Qadisiya (Amman, 1968).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/jor-1.md`):
-
-- RC5-593 (baixa) E grafia do mesmo jogador (gols.csv) — 2004/05; 1999; 2001; 2002/03; 2005/06: A artilharia por jogador no site vai mostrar o artilheiro de 2004/05 com 10 gols (e o Mustapha Shahda, 12, na frente), contra o artilheiros.csv; lista em revisao/RC6/AS21/grafias.txt | SUGESTÃO: gravar no gols.csv a graf
 
 ## 10. Arquivos e comandos
 

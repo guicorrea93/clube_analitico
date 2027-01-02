@@ -3227,3 +3227,53 @@ Os dois recados de 02/01 juntos. Push pelo hash, um commit por liga (às vezes d
 - **LIB1-005** (`lib-1`): também o transfermarkt. **HKG1-005** (`hkg-1`): também o transfermarkt e o Soccerway (o Soccerway dá 1-1, como a RSSSF).
 
 **Reabertos e resolvidos em 02/01 (saem da lista de 30/12):** `hkg-1` 2010/11 (Tuen Mun 0-3 Tai Po pelo transfermarkt; datas e rodadas dos 90 jogos); `ple-1` 2010/11 e 2011/12 (Soccerway; faltam 27 jogos de 2010/11, da 1ª à 4ª rodada); `lib-1` 2012/13 (3 datas pelo transfermarkt + Soccerway); `mdv-1` 2018 e 2023 (Soccerway); `bru-1` autores de 2025/26 (súmulas do transfermarkt); `lao-1` 2022-0058 e 2025/26 (Soccerway); `mng-1` 2024/25 (3 mandos); `mac-1` 2024 (o -3 do Sporting, pela Wikipédia zh com o PDF da federação); `tjk-1` os artilheiros de 1992-2019 (Wikipédia ru).
+
+## 3º recado da revisão de 02/01/2027 (reconferência das 47; RC5-643 a 678, D-321, D-323 a D-325) — 02/01/2027
+
+A revisão reconferiu as 47 (nenhum alto, 37 abertos). Feito tudo o que o recado pediu, cada liga no seu código e pacote, push pelo hash.
+
+**Commit do pacote de cada liga (agora):** irq 8ae4b45f8 | jor efc101ffb | vie e572b6587 | sgp 69e811ddd | idn c9a251e98 | cam ea5040590 | oma 797e123c (sem mudança) | kuw eb571d425 | bhr 68345d37b (ficha 2bf7dc309) | tkm 36983b38a | qat 7283441b0 | ksa cee5d5e0e | uae 0bfcd6969 | irn a902fbc25 | tha 70a046d1 (sem mudança) | mas cb4168301 | uzb 4cf284df4 | kor d33fd793d | aus 2ef9a97c1 | chn ccfd14c17 | jpn 9e9b94b0a | hkg caecf1f9e | lib 6be5b45d1 | ind 3d38291d1 | kgz 0b34d09c8 | tjk f3db934e1 | ban b7e5bbae (sem mudança) | phi 28521e8f (sem mudança) | tpe d4410b445 | syr 627a1225 (sem mudança) | mya 11a6229a3 | mng 1fd86ade (sem mudança) | bhu f0f9ddf85 | prk 7e5b683b (sem mudança) | mdv 63cdfad2f | ple 0b5f5f8b (sem mudança) | bru 47119da13 | lao 296bc2c8 (sem mudança) | mac 72ce36bd (sem mudança) | afg fd110e04 (sem mudança) | nep 33dce4be4 | tls 00a0b2a2e | sri 11072cd63 | yem 9dfe64c81 | pak 01d545695 | gum 4356fc673 | nmi 0b347abd (sem mudança).
+
+**Campeão e vice:** nenhum mudou. **3º:** `pak-1` 1960 Pakistan Railways (era Punjab): por jogo só com grupos de tamanhos diferentes (D-263, RC5-673); os dois semifinalistas pelos pontos crus da campanha (o Railways empatou a semifinal e perdeu o desempate). **Rebaixados:** `kuw-1` 2020/21 Al-Yarmouk e Al-Tadamon sem a marca (D-323); `tkm-1` 2015 e 2016 Turan Daşoguz com a marca (D-319, RC5-650); `irn-1` os 6 da D-325 seguem sem a marca, agora com a nota; nenhum outro.
+
+**Partida_id:** nenhum id antigo trocou de jogo (difpartidas). Jogos novos no fim da temporada: `cam-1` 2008-0087 a 0090 (os 4 dados 0-3 contra o Moha Garuda, RC5-652); `irq-1` 197778-0091 (Amanat Baghdad 0-1 Al-Sinaa, que faltava: a página escreve "[Oct 289"). Códigos trocados em jogos que já existiam: `tkm-1` 75 awd -> wo_m/wo_v; `kgz-1` 24; `uzb-1` 7 (Obod 2017) + 2001-0146 (era awd 3-0 inventado; a tabela da RSSSF fecha sem gols); `kuw-1` 200304-0095. `irq-1` 1977/78: 3 mandos pela matriz da Wikipédia (0005, 0015, 0017; a tabela fecha) e 7 rodadas/datas pela data lida.
+
+**Por id:**
+- **RC5-643** (`vie-1` 1986): a tabela da última fase, num grupo só, vale como está (regra do `irq-1`): Sở Công nghiệp 4º, Nam Định 5º, Công An TP HCM 6º.
+- **RC5-644** (grafias D-313): `vie-1` 54 (81 gols), `irq-1` 10 (16), `idn-1` 56 (91); "Hilton Mauro Moreira" sem o caractere de controle. O grafias.py da revisão dá 0 grupos nas três.
+- **RC5-645** (`idn-1` 1998/99): a conta na linha (PSMS 27 em 15 = 1,800, com a semifinal; Persija 23 em 13 = 1,769); a mesma nota nos semifinalistas de 9 outras temporadas.
+- **RC5-646** (`idn-1` Galatama): a fonte diz que o Arsip e a en são uma fonte só; 1983/84, 1985 e 1986/87 ficam pelo Arsip com o número da id (13, 13, 8) na fonte (D-253); 1992/93 com uma 2ª fonte nova, o bola.com (01/04/2016; `data/coleta/idn-1/noticias/`).
+- **RC5-647 / D-324 nas 47:** auditado cada artilheiro. Saem: `idn-1` 1997/98 (Kurniawan: só a RSSSF; o artigo en cita a RSSSF), `uae-1` 2003/04 (a en dá outro jogador) e 2004/05 (a soma sem todos os jogos; a en dá outro), `bru-1` 2007/08 (2) e 2009/10 (só a Wikipédia; a soma cobre 84% e 87%). Entram: `tjk-1` 2021 Manuchekhr Dzhalilov 18 (en + ru, RC5-672), `irn-1` 2018/19 Kiros 16 (soma + en), `tpe-1` 2022 Marc Fenelus 19, `mya-1` 2018 Joseph Mpande 18, `nep-1` 2010 Santosh Saukhala 20; `bhu-1` 2024 Richard Gadze ganha clube e número (27). Mudam de número ou de jogador: `ksa-1` (RC5-656) 1983/84 Abo Dawood 14, 2002/03 Tenorio 15, 2005/06 Al-Mahyani 16 e 1995/96 Ohene Kennedy 14, pelas Wikipédias en e ar (D-312: divergem em 2001/02), com a soma e a RSSSF na fonte. Ficam pela D-253 (o jogador confirmado, o número da soma de 95%): `vie-1` 2005 Kesley 19, `sgp-1` 2002 e 2003, `jor-1` 2000 Tadros 23, `uae-1` 2002/03 Montecinos 17, `lib-1` 2003/04 e 2004/05, `uzb-1` 1993; pela lista oficial: `kor-1` 2021 Joo Min-kyu 22, `qat-1` 2011/12 e 2012/13. `irq-1` 2005/06, 2009/10 e 2010/11: a lista da mesma RSSSF não conta; ficam pela soma + o top_goalscorer da en (cita o Goalzz). Nos outros, a 2ª fonte escrita na coluna fonte (chn 20, uzb 10, mas 5, ksa 25, uae 14, qat, sgp, jor, vie, gum, mdv, mya).
+- **RC5-648** (mesmo clube, dois jogos no dia): `irq-1` 1977/78 (a data "[Oct 289" = 28/10, que resolveu o Salahaddin); 2002/03 0268 sem data ("Mar ? (after Mar 21)"); 2004/05 0121, 0122, 0124 e 0125 sem data, com a nota (D-266 abaixo); 2007/08 0316 fica: é o desempate no mesmo dia, com a nota. `idn-1` 1990/92 0125 a 0127 sem data (o bloco "29/02/1991", dia que não existe) e 1998/99 0119 sem data.
+- **RC5-649 / D-323** (`kuw-1` 2020/21): sem a marca, com a nota "caiu para a First League na fase de classificação e subiu por ela (RSSSF kuw2021: Promoted); joga 2021/22".
+- **RC5-650** (`tkm-1` 2015 e 2016): Turan Daşoguz com a marca e a nota (D-319; cópia da Wikipédia ru de 2016 em `data/coleta/tkm-1/wikipedia/temporadas_ru/`).
+- **RC5-651** (`tkm-1`, `kuw-1`): os 75 da tkm-1 e o 200304-0095 da kuw-1 = wo_m/wo_v, no leitor; só o tkm 2011-0089 segue "awd" sem gols.
+- **RC5-652** (`cam-1` 2008): os 4 jogos entram "awd" 0-3, sem data, com a nota da RSSSF; 90 de 90 e a tabela fecha. O mando é o contrário do outro jogo do par (a página não diz).
+- **RC5-653** (`tkm-1` 199899-0053): rodada vazia, nota "rodada entre 20 e 22 (a página dá só o intervalo)"; os outros 22 jogos sem placar conferidos.
+- **RC5-654:** `cam-1` N.S. Ahiem, Chhun Kirivatharo, Oladiji N. Olatunde; `tkm-1` Witaliý Alikperow (e, pela mesma chave v/w, Dawid Aýrumýan e Rowsan Meredow).
+- **RC5-655** (`bhr-1`): a ficha cita os 4 artilheiros da D-312.
+- **RC5-656:** ver RC5-647 (o `ksa-1/importar.py` faz a conferência com a en e a ar; 11 páginas ar novas).
+- **RC5-657** (`irn-1`): Reza Enayati de 2001/02 a 2004/05 (48 gols); artilheiro 2001/02 Reza Enayati 17 (soma + en) e 2004/05 "Reza Enayati".
+- **RC5-658** (`uzb-1` 2017): os 7 do Obod = wo_m/wo_v.
+- **RC5-659** (`aus-1`): gols 112 linhas em 40 grupos e cartões 96 em 22; 0 grupos no teste da revisão.
+- **RC5-660** (`chn-1`): 6 pares (8 gols), com a regra geral (apóstrofo, acento, espaço).
+- **RC5-661** (`kor-1`): Lúcio e Eder com um nome só nos gols e nos cartões.
+- **RC5-662** (`jpn-1`): o artilheiro com o nome dos gols nos 11 casos e em mais 5 (Diaz, Mboma, Kennedy 2x, Olunga); Otze = Frank Ordenewitz (1994: a soma passa a 30, a da lista).
+- **RC5-663** (`uae-1` 1996/97): jogos_esperados 120, tabelas_conferidas 2; tabelas_conferidas agora conta só as conferidas (1989/90 e 2004/05 passam a 0).
+- **RC5-664** (`uae-1` 1992/93): a nota nos 3, sem a marca.
+- **RC5-665** (`kor-1` 2026): o 12º passa de "rebaixamento" a "meio" nas 38 rodadas (o pacote não tem zona de repescagem).
+- **RC5-666** (`irn-1`): a nota do motivo em cada saída (1973/74 "as fontes não dizem por quê"; 1974/75 Oghab excluído pela federação; Ab-o-Bargh; 1999/00 Bahman; 2006/07 Pas Tehran; 2007/08 Saba Battery; 2017/18 Gostaresh Foolad).
+- **RC5-667** (`hkg-1`): o "*" sai de 36 autores; os 9 pares juntados; Mingazov 2022/23 soma 17.
+- **RC5-668** (`kgz-1`): 24 jogos = wo_m/wo_v (16 wo_m, 8 wo_v); ficam "awd" 1994-0181 e 2004-0143.
+- **RC5-669 a 671** (uma letra): `lib-1` 53 juntadas (62 gols), `ind-1` 31 (35), `kgz-1` 36 (52); os que ficaram separados (iniciais ou prenomes diferentes, dois sobrenomes reais) estão no explicacoes.py de cada liga.
+- **RC5-672:** ver RC5-647.
+- **RC5-673** (`sri-1` 2013): Upcountry Lions 11º, Saunders 12º. A mesma correção (por jogo só com grupos de tamanhos diferentes) em `pak-1`, `idn-1`, `vie-1` e `bhr-1`.
+- **RC5-674** (`pak-1` 1999): WAPDA 12º, NWFP 13º. O mesmo trecho corrigido em `sri-1`, `yem-1`, `idn-1`, `vie-1` e `bhr-1` (kuw, tkm e oma comparam só pela tabela do grupo, no caminho da D-268: ali a tabela é a oficial). Mudam posições do meio: `idn-1` 1993/94, 1995/96, 1996/97, 1998/99, 2001 e 2014 (o Persepam, rebaixado, de 16º a 14º); `vie-1` 1991 e 1996 (Cần Thơ e Huế, os dois rebaixados, trocam); pódio e rebaixados iguais.
+- **D-321** (com isento, vitórias e saldo nas fases comuns): só a `pak-1` tem isento: 1960 Karachi B 5º, NWFP 6º, Balochistan 7º; 1961/62 e 1984 mudam no meio.
+- **RC5-675, 676:** `yem-1` 2010/11 e 2023/24 e `pak-1` 2018/19: posição vazia, a marca e a nota ficam.
+- **RC5-677** (`bru-1`): Pedrinho = Pedro Alves nos 22 gols.
+- **RC5-678** (`tls-1`): a ficha tira 2026 dos anos sem artilheiro e cita a Rafa FM.
+
+**Fechado por falta de prova (D-266):** `irq-1` 2004/05 0121, 0122, 0124, 0125 (qual das duas rodadas tem a data errada): RSSSF, matriz da Wikipédia en (sem datas), Goalzz e kooora pela busca, ogol (não cobre 2004/05). `idn-1` 1997/98 artilheiro: RSSSF indo98, artigo en da temporada (cita a RSSSF), lista de campeões da en (sem artilheiro), busca na web. `bru-1` 2007/08 e 2009/10 artilheiros: RSSSF (só os nomes), Wikipédia en, busca na web (só cópias da Wikipédia). Aceitos pela revisão: AUS1-019, AUS1-020, UZB1-016, UZB1-017, YEM1-001.
+
+**Testes:** as 47 refeitas e iguais às dos agentes (verificar.sh contra o origin/main); teste de carga OK; difpartidas: nenhum id antigo trocou de jogo; titulos.py: campeão e vice iguais. Pasta = GitHub nas 47.

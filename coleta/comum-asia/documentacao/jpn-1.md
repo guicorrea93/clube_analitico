@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 12390 (12390 com placar); **gols:** 34614; **gols com autor:** 28086 (81%); **cartões:** 31790.
 - **Clubes:** 41; **artilheiros:** 61 edições com artilheiro (72 linhas, com empates).
 - **Classificação final:** 61 edições; **tabelas publicadas guardadas para conferência:** 1058 linhas.
-- **No banco:** sim; **último commit do pacote:** bed3578d.
+- **No banco:** sim; **último commit do pacote:** 9e9b94b0.
 - **Observação da competição:** Japan Soccer League (JSL, amadora, 1965 a 1991/92) e J.League/J1 (1993 em diante); 1992 sem liga
 
 ## 2. Edições, fontes e regras
@@ -168,14 +168,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1980: a tabela da RSSSF (igual à soma da tabela de confrontos) tem 1 gol a mais de cada lado num jogo entre a Fujita (Shonan Bellmare) e o Furukawa (JEF United Chiba): o livro oficial da JSL (日本サッカーリーグ全史, pela Wikipédia em japonês) dá 33-19 e 26-21, e a média de 2,92 gols por jogo (263 em 90) que ele publica só fecha assim. Nenhuma fonte pública tem o placar; os jogos ficam como a RSSSF escreve e a classificação usa os gols do livro (revisão de 03/12/2026, JPN1-001)
 - 1981: a tabela da RSSSF (igual à soma da tabela de confrontos) tem 1 gol a mais do Hitachi (Kashiwa Reysol) contra a Mazda (Sanfrecce Hiroshima): o livro oficial da JSL (日本サッカーリーグ全史, pela Wikipédia em japonês) dá 22-27 e 15-27, e a média de 2,38 gols por jogo (214 em 90) que ele publica só fecha assim. Nenhuma fonte pública tem o placar; os jogos ficam como a RSSSF escreve e a classificação usa os gols do livro (revisão de 03/12/2026, JPN1-001)
 - 1988/89: rodada e data dos 132 jogos pela lista de rodadas da página; mando invertido na lista de rodadas, vale o da tabela de confrontos (que fecha com a tabela final): Yomiuri Nippon 2-0 Honda (rodada 9): na tabela de confrontos o mandante é o Honda FC
+- 1993: autores e cartões: o Frank Ordenewitz vem também pelo apelido "Otze" no site da J.League e fica "Ordenewitz" (Wikipédia en, Frank Ordenewitz: o apelido e os gols no JEF, D-313)
+- 1994: autores e cartões: o Frank Ordenewitz vem também pelo apelido "Otze" no site da J.League e fica "Ordenewitz" (Wikipédia en, Frank Ordenewitz: o apelido e os gols no JEF, D-313)
 - 2004: fora do pacote: 2 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
 - 2005: fora do pacote: 2 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
 - 2006: fora do pacote: 2 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
 - 2007: fora do pacote: 2 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
 - 2008: fora do pacote: 2 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
+- 2012: autores e cartões: 1 jogador(es) com 2 grafias no mesmo clube (acento, hífen ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam)
 - 2018: fora do pacote: 3 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
 - 2019: fora do pacote: 4 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
-- 2022: fora do pacote: 4 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
+- 2022: fora do pacote: 4 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão); autores e cartões: 1 jogador(es) com 2 grafias no mesmo clube (acento, hífen ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols e cartões não mudam)
 - 2026: torneio especial do 1º semestre de 2026, entre a J1 de 2025 e a de 2026/27 (a liga passou ao calendário europeu): edição não oficial, com aviso e sem contar título até a J.League dizer se conta (decisão D-53 do Guilherme); sem rebaixamento; a classificação vem do playoff, com os números da fase regional
 
 ## 6. Campeões, rebaixados e ajustes de pontos
@@ -374,7 +377,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição). A chave é o nome em 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/jpn-1.md`):
 
-- RC5-606 (baixa) C data (D-259) — 2009, 2024: Wikipédia ja 'Jリーグの試合中止例' (cache data/cache/revisao/RC6/AS22/jawiki_Jleague_chushi.txt): 2009 rodada 25 em 12/09/2009 19:04 (1-3, 22.323, parado aos 74' pela chuva) e completado em 07/10/2009 (3.895); 2024 rodada 28 em 2
+- RC5-662 (baixa) D artilheiros x autores (grafia) — 1999, 2005, 2012 a 2015, 2017 a 2019, 2021, 2025: revisao/RC6/AS30/gols_x_cartoes.txt (o mesmo caso do RC5-348 da uzb-1) | SUGESTÃO: o mesmo nome no artilheiros.csv e no gols.csv e cartoes.csv (a grafia dos gols ou a do artilheiro nos dois); fonte: data/coleta/jpn-1/pac
 
 ## 10. Arquivos e comandos
 

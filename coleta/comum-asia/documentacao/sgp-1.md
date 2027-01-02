@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4197 (4197 com placar); **gols:** 13707; **gols com autor:** 10737 (78%); **cartões:** 0.
 - **Clubes:** 45; **artilheiros:** 18 edições com artilheiro (18 linhas, com empates).
 - **Classificação final:** 45 edições; **tabelas publicadas guardadas para conferência:** 480 linhas.
-- **No banco:** sim; **último commit do pacote:** 0a05ebaa.
+- **No banco:** sim; **último commit do pacote:** 69e811dd.
 - **Observação da competição:** liga nacional desde 1975: National Football League Division One (1975-1987), FAS Premier League (1988-1995, semiprofissional), S.League (1996-2017, profissional) e Singapore Premier League (desde 2018); a liga da FAS de 1904 a 1974 não entra
 
 ## 2. Edições, fontes e regras
@@ -416,10 +416,6 @@ Cubs AUS. O Sporting Afrique (2006, jogadores de quatro países africanos) fica 
 - 1975, 1977, 1978, 1980, 1981, 1988 e 1990 seguem só com o campeão (e o vice, quando há). Há tabelas do GIFFA para esses anos (em data/coleta/sgp-1/giffa/tabelas.json), mas não fecham. 1975: GP 419 x GC 425. 1977: 23 empates, V 79 x D 78, um clube com os pontos errados. 1978: GP 351 x GC 345. 1980: GP 334 x GC 330. 1981: a tabela não é a final. 1990: o SAFSA com 15 jogos em 14, V 46 x D 47. 1988 fecha, mas traz um vice novo (espera o Guilherme). O Straits Times no NewspaperSG resolveria; ele barra a leitura automática.
 - 2003: o Singapore Armed Forces x Tampines Rovers adiado ("p-p", 13/08) não tem placar na RSSSF (pela tabela, 1-3). O transfermarkt só tem a 1ª rodada de 2003 e a Wikipédia não tem a matriz. O Straits Times de agosto a outubro de 2003 (NewspaperSG, que barra a leitura automática) resolveria.
 - Faltam autores em: 2007 (271 de 619; o transfermarkt da saison 2006 não tem o 'Course of play'); 2013 e 2014 na 2ª fase (o transfermarkt só tem a fase regular); 1996 a 2001 (o transfermarkt não tem; a RSSSF só tem parte de 1999); 2003 e 2004, onde faltam 12 gols cada. Sem cartões: o transfermarkt só mostra os vermelhos. Os boletins da spl.sg (Web Archive) dariam os cartões e o resto.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sgp-1.md`):
-
-- RC5-594 (baixa) E grafia do mesmo jogador (gols.csv) — 2003 a 2009: Mesmo defeito da OMA1-004 e da QAT1-005: a artilharia por jogador divide o jogador (os artilheiros.csv do pacote não mudam: a soma usada neles não depende desses grupos); lista em revisao/RC6/AS21/grafias.txt | SUGESTÃO:
 
 ## 10. Arquivos e comandos
 
