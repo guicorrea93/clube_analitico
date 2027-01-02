@@ -67,7 +67,7 @@ campeão em cima; em 1999/00, o mata-mata e depois cada fase. Pontos por vitóri
 1995/96 em diante). Rebaixado: o marcado na tabela e os de `explicacoes.REBAIXADO` (repescagem perdida e abaixo da linha
 cheia: 2003/04, 2004/05, 2006/07, 2008/09, 2023/24); sem a marca os readmitidos (1998/99 e 2005/06, rebaixamento
 anulado); conferido com a temporada seguinte. Mando do Soccerway em 5 jogos (`explicacoes.MANDO_SW`). Artilheiro: a soma
-dos gols com autor quando ao menos 95% dos gols têm autor e a temporada tem todos os jogos (nenhuma temporada). Hora (só em 2025/26): a do Bahrein (o ogol dá a de Brasília; conferida com o Soccerway,
+dos gols com autor quando ao menos 95% dos gols têm autor e a temporada tem todos os jogos (nenhuma temporada); e, pela D-312, a Wikipédia en e a ar quando batem (2006/07 Rico, 2019/20 Kamil Al-Aswad, 2020/21 e 2021/22 Mahdi Abduljabbar). Hora (só em 2025/26): a do Bahrein (o ogol dá a de Brasília; conferida com o Soccerway,
 96 de 96 iguais em UTC). Data (D-228, 25/12/2026): o jogo de um cabeçalho com vários dias ("Round 2 [Dec 2-4]") fica
 sem data, com "data entre 2 e 4/12 (a página dá só o intervalo)" na observação: {n_d228} jogos, todos de 1998/99 (os
 outros cabeçalhos de vários dias das páginas são de copas).
