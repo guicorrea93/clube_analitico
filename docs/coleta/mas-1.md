@@ -221,6 +221,7 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 - Jogos: RSSSF.
 - Brunei FA x Kelantan (1997-08-09): corrigido: a RSSSF (malay97) dá o Brunei FA em casa nos dois jogos do par; o arquivo dimos dá Kelantan 0-1 Brunei FA (Stadium Sultan Muhammad IV, Kota Bharu), com a mesma data e o mesmo placar.
 - Selangor x Perak (1997-09-02): corrigido: a RSSSF (malay97) dá o Selangor em casa nos dois jogos do par; o arquivo dimos dá Perak 2-1 Selangor (Stadium Perak, Ipoh), com a mesma data e o mesmo placar.
+- autores: 1 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (1 com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que é o mesmo jogador, ou o da temporada vizinha no mesmo clube, D-313) (os gols não mudam).
 - 40 jogos de rodada com vários dias na RSSSF ("[Apr 5,6]", "[23/24.03]") ficam sem data, com "data entre ..." na observação (D-228); nenhuma outra fonte dá o dia.
 - Artilheiro: Laszlo Repasi (Perak), 19.
 
@@ -263,7 +264,7 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 
 - Formato: pontos corridos, 13 clubes.
 - Jogos: RSSSF.
-- autores: 4 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (os gols não mudam).
+- autores: 5 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (1 com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que é o mesmo jogador, ou o da temporada vizinha no mesmo clube, D-313) (os gols não mudam).
 - Artilheiro: Phillimon Chipeta (Perlis), 23.
 
 ### 2004
@@ -277,6 +278,7 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
 - a matriz de resultados da Wikipédia en tem uma célula por mando, e a temporada teve 3 turnos: em 28 jogos a célula é o placar de outro jogo do mesmo par (antes listados como diferenças).
+- autores: 1 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (1 com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que é o mesmo jogador, ou o da temporada vizinha no mesmo clube, D-313) (os gols não mudam).
 - o calendário do transfermarkt (saison 2004) dá 84 dos 84 jogos com a mesma data, o mesmo mando e o mesmo placar da RSSSF.
 - Wikipédia: 56 placares iguais, 0 diferentes.
 - transfermarkt: 84 placares iguais, 0 diferentes.
@@ -306,7 +308,7 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 - UPB-MyTeam x Kuala Muda Naza: placar da RSSSF (o ogol dá 1-2).
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - autores dos gols de 162 jogos e público de 6 pelas caixas de jogo da Wikipédia ms (Liga Super Malaysia 2009; 172 placares iguais, 4 diferentes) (pendência de fonte de 25/12/2026: só nos jogos com os gols somando o placar).
-- autores: 10 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (5 com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que é o mesmo jogador) (os gols não mudam).
+- autores: 11 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (5 com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que é o mesmo jogador, ou o da temporada vizinha no mesmo clube, D-313) (os gols não mudam).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 181 placares iguais, 1 diferentes.
 - Wikipédia ms: 172 placares iguais, 4 diferentes.
@@ -341,7 +343,7 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 - Jogos: Wikipédia.
 - jogos de 2012 pelas fontes novas (as matrizes de resultados da Wikipédia en e ms, as caixas de jogo da ms (data, hora e placar) e o calendário do transfermarkt (saison 2011)): os 182 refazem a tabela da RSSSF dos 14 clubes (critério da D-98; pendência de fonte de 25/12/2026); 7 placar(es) com uma fonte contra; 179 datas com duas fontes iguais, 3 com uma, 0 sem data; 18 data(s) com uma fonte contra.
 - autores dos gols de 171 jogos e público de 69 pelas caixas de jogo da Wikipédia ms (Liga Super Malaysia 2012; 182 placares iguais, 0 diferentes) (pendência de fonte de 25/12/2026: só nos jogos com os gols somando o placar).
-- autores: 8 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (5 com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que é o mesmo jogador) (os gols não mudam).
+- autores: 8 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (5 com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que é o mesmo jogador, ou o da temporada vizinha no mesmo clube, D-313) (os gols não mudam).
 - Wikipédia: 182 placares iguais, 0 diferentes.
 - Wikipédia ms: 182 placares iguais, 0 diferentes.
 
@@ -374,7 +376,7 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 - Jogos: ogol.
 - 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - autores dos gols de 11 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2015; 132 placares iguais, 0 diferentes); em 112 os gols da página não somam o placar; autores dos gols de 111 jogos e público de 122 pelas caixas de jogo da Wikipédia ms (Liga Super Malaysia 2016; 131 placares iguais, 0 diferentes) (pendência de fonte de 25/12/2026: só nos jogos com os gols somando o placar).
-- autores: 19 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (10 com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que é o mesmo jogador) (os gols não mudam).
+- autores: 19 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (10 com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que é o mesmo jogador, ou o da temporada vizinha no mesmo clube, D-313) (os gols não mudam).
 - RSSSF: 131 placares iguais, 0 diferentes.
 - Wikipédia: 131 placares iguais, 0 diferentes.
 - transfermarkt: 132 placares iguais, 0 diferentes.

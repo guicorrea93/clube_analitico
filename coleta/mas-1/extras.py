@@ -224,6 +224,22 @@ MESMO_JOGADOR.update({
     ("2016", "Perak", "Mohd Fazrul Hazli Mohd Kadri"): "Fazrul Hazli Kadri",  # lista da en: 7 = 5+2; en 32149881
     ("2016", "T-Team", "Muhammad Safawi Rasid"): "Safawi Rasid",             # mesmo artigo (en 51494487)
 })
+# parecer da revisão de 02/01/2027 (RC5-612, D-313): os que sobraram, juntos só com prova. 1997 Perak: a RSSSF (malay97)
+# escreve "Repasi" (3 gols), "Laszlo Repasi" (1) e "Rapasi" (4) e dá na lista de artilheiros um só, "19 Laszlo Repasi
+# (Perak; Hungary)"; a Wikipédia en (László Répási, pageid 12115075; "Laszlo Repasi" redireciona para ele) dá o húngaro
+# no Perak em 1997 (26 jogos, 19 gols), artilheiro da liga: fica "Laszlo Repasi". O "G.Rapasi" (2 gols, 06/09/1997)
+# fica à parte: a inicial G não é a do László (na dúvida, separados). 2003 Selangor: "Nizaruddin Yusof" (2) e
+# "Nizaruddin Yusoff" (2) são o Mohd Nizaruddin Yusof da Wikipédia en (pageid 12161548; Selangor de 2000 a 2003, o único
+# com esse nome): fica o nome do artigo. Sem prova, ficam separados: 2002 Melaka United "Armi Sharif" / "Armi Shariff"
+# (nenhum artigo nem lista) e 2025/26 DPMM "Jordan" / "Jordan Murray" (o transfermarkt dá dois jogadores: 979727 e 603438)
+MESMO_JOGADOR.update({
+    ("1997", "Perak", "Repasi"): "Laszlo Repasi",
+    ("1997", "Perak", "Rapasi"): "Laszlo Repasi",
+    ("2003", "Selangor", "Nizaruddin Yusoff"): "Nizaruddin Yusof",
+    # D-313 (entre temporadas seguidas, no mesmo clube): Perak 2004 "K.Nantha Kumar" (2) e 2005 "K.Nanthakumar" (1) ficam
+    # com a mais usada no trecho; o "K.Nanthakumar" de 2002 fica (2003 no meio, sem gol dele: não são seguidas)
+    ("2005", "Perak", "K.Nanthakumar"): "K.Nantha Kumar",
+})
 
 
 def _chave(nome: str) -> str:
@@ -231,7 +247,9 @@ def _chave(nome: str) -> str:
     "K Rajan", "Md Azamuddin Akil" = "Azamuddin Md Akil"."""
     import re
     import unicodedata
-    n = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    # RC5-612 (02/01/2027, D-313): o apóstrofo sai sem virar espaço ("Saufi Sa'adi" = "Saufi Saadi")
+    n = re.sub(r"['’‘`ʻʼ]", "", nome)
+    n = unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower()
     return " ".join(sorted(re.sub(r"[^a-z]+", " ", n).split()))
 
 
@@ -262,7 +280,8 @@ def grafias(tp: str, liga: list[dict], r: dict) -> None:
         r["obs"].append(f"autores: {len(juntos)} jogador(es) com 2 ou 3 grafias no mesmo clube ficam com "
                         "uma só, a mais usada na temporada" +
                         (f" ({len(provados)} com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que "
-                         "é o mesmo jogador)" if provados else "") + " (os gols não mudam)")
+                         "é o mesmo jogador, ou o da temporada vizinha no mesmo clube, D-313)" if provados else "") +
+                        " (os gols não mudam)")
 
 
 def autores(tp: str, liga: list[dict], r: dict) -> None:
