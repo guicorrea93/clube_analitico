@@ -72,7 +72,8 @@ de verão); vazia de 1994 a 1999, em 2005 e onde o ogol tem a hora padrão. Clas
 Wikipédia em 2026, com as punições do início da temporada), com o campeão em cima; 2020 pelas disputas de colocação;
 2021 pelas tabelas da segunda fase; empatados pelo confronto direto (2014). Rebaixado: o marcado na tabela ("Relegated",
 "Demoted"; 2026 pela Wikipédia) e as quedas que a tabela final não marca (2000, 2003, 2021); quem caiu em campo e ficou na
-liga fica sem a marca, com a nota (D-18 d). Na observação de cada linha: o motivo das punições, as saídas da liga
+liga pela desistência, dissolução ou exclusão de outro fica com a marca e a nota (D-319; 1992, o Guangdong Hongyuan,
+anfitrião do torneio de 1993, fica sem a marca). Na observação de cada linha: o motivo das punições, as saídas da liga
 (desfeito, fundido, excluído), os resultados cassados pela CFA em 2013 (D-157 A) e a cidade de cada época (D-29 a 1).
 Artilheiro: a lista publicada onde duas fontes se conferem e a soma erra (2001, 2002, 2005, 2009; D-75 A); nas outras, a
 soma dos gols com autor quando ao menos 95% dos gols têm autor.

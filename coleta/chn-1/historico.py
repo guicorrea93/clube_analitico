@@ -207,11 +207,12 @@ REBAIXADO = {
     "1992": {"Guangzhou City": "rebaixado para a Jia B: último (Wikipédia zh 中国足球甲级A组联赛, 1993: \"92年的甲A第八名降组的沈阳"
                                "...则参加了甲B联赛\")"},
 }
-# caiu em campo e ficou na liga: sem a marca de rebaixado, com a nota (D-18 d); saiu sem ser pelo rebaixamento: com a nota
+# caiu em campo e ficou na liga sem ser pela desistência ou exclusão de outro (1992: a queda não valeu, anfitrião do
+# torneio de 1993): sem a marca de rebaixado, com a nota (D-319); saiu sem ser pelo rebaixamento: com a nota
 NOTA_LINHA = {
     ("1992", "Guangdong Hongyuan"): "7º, em tese rebaixado (Wikipédia zh 中国足球甲级A组联赛, 1993: \"理论上已经降组的92年甲A第七名"
-                                    "广东队\"), ficou: jogou o campeonato experimental de 1993, em Guangdong, e a Jia A de "
-                                    "1994 (D-18 d)",
+                                    "广东队\"), ficou como anfitrião do campeonato experimental de 1993, em Guangdong, e "
+                                    "jogou a Jia A de 1994: a queda não valeu, não foi pela desistência de outro (D-319)",
     ("1991", "China Olympic XI"): "saiu da liga sem ser pelo rebaixamento: a seleção olímpica não jogou a Jia A de 1992 "
                                   "(RSSSF china91: \"China Olympic XI and Tianjin did not participate in 1992\")",
     # D-310: dos 19 dos torneios de cidade de 1961, só o Tianjin B não está na liga de 1962

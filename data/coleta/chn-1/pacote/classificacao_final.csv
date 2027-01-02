@@ -501,7 +501,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992,4,Bayi,14,6,3,5,22,17,15,,,RSSSF (china92: Jia A),
 1992,5,Shanghai Shenhua,14,6,2,6,18,15,14,,,RSSSF (china92: Jia A),
 1992,6,Beijing Guoan,14,5,3,6,21,20,13,,,RSSSF (china92: Jia A),
-1992,7,Guangdong Hongyuan,14,4,5,5,18,24,13,,,RSSSF (china92: Jia A),"7º, em tese rebaixado (Wikipédia zh 中国足球甲级A组联赛, 1993: ""理论上已经降组的92年甲A第七名广东队""), ficou: jogou o campeonato experimental de 1993, em Guangdong, e a Jia A de 1994 (D-18 d)"
+1992,7,Guangdong Hongyuan,14,4,5,5,18,24,13,,,RSSSF (china92: Jia A),"7º, em tese rebaixado (Wikipédia zh 中国足球甲级A组联赛, 1993: ""理论上已经降组的92年甲A第七名广东队""), ficou como anfitrião do campeonato experimental de 1993, em Guangdong, e jogou a Jia A de 1994: a queda não valeu, não foi pela desistência de outro (D-319)"
 1992,8,Guangzhou City,14,1,1,12,8,36,3,,rebaixado,RSSSF (china92: Jia A),"rebaixado para a Jia B: último (Wikipédia zh 中国足球甲级A组联赛, 1993: ""92年的甲A第八名降组的沈阳...则参加了甲B联赛"")"
 1993,1,Liaoning Whowin,6,2,2,2,9,8,8,,campeao,RSSSF (china93: Final Table),2 1 0 1 4-3 2
 1993,2,Guangdong Hongyuan,6,2,2,2,9,9,8,,,RSSSF (china93: Final Table),2 1 0 1 3-4 2
@@ -642,7 +642,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,10,Tianjin Jinmen Tiger,28,8,12,8,32,33,36,,,RSSSF,"resultados da temporada cassados pela CFA em 18/02/2013 (manipulação de resultados; Wikipédia zh 2003年中国足球甲A联赛: ""中国足协2013年2月18日收回...全部奖项""); a posição fica, como na RSSSF e na Wikipédia en"
 2003,11,Qingdao Hainiu,28,10,5,13,40,50,35,,,RSSSF,
 2003,12,Shandong Taishan,28,8,9,11,42,46,33,,,RSSSF,
-2003,13,Chongqing Liangjiang Athletic,28,6,8,14,21,34,26,,,RSSSF,"rebaixado em campo (13º da classificação combinada de 2002 e 2003; RSSSF china03), readmitido: comprou o registro do Yunnan Hongta e ficou na Super League de 2004 (RSSSF china04: ""Chongqing Lifan bought out Yunnan Hongta to preserve their place"")"
+2003,13,Chongqing Liangjiang Athletic,28,6,8,14,21,34,26,,rebaixado,RSSSF,"rebaixado em campo (13º da classificação combinada de 2002 e 2003; RSSSF china03), readmitido: comprou o registro do Yunnan Hongta e ficou na Super League de 2004 (RSSSF china04: ""Chongqing Lifan bought out Yunnan Hongta to preserve their place"")"
 2003,14,Bayi,28,6,4,18,23,59,22,,rebaixado,RSSSF,"rebaixado pela classificação combinada de 2002 e 2003 (RSSSF china03: ""Army August 1st Xiangtan ... Relegated""; ""3 teams are relegated to form a 12-team Chinese Super League 2004"")"
 2003,15,Harbin Guoli,28,3,5,20,28,62,14,,rebaixado,RSSSF,"rebaixado pela classificação combinada de 2002 e 2003 (RSSSF china03: ""Shaanxi Lijun Guoli ... Relegated""); resultados da temporada cassados pela CFA em 18/02/2013 (manipulação de resultados; Wikipédia zh 2003年中国足球甲A联赛: ""中国足协2013年2月18日收回...全部奖项""); a posição fica, como na RSSSF e na Wikipédia en; cidade do clube nesta temporada: Xi'an (Wikipédia en Harbin_Guoli_F.C.: ""Founded ... as Shaanxi National Power F.C. in Xi'an""; RSSSF: ""Shaanxi Guoli"")"
 2004,1,Shenzhen FC,22,11,9,2,30,13,42,,campeao,RSSSF (com o campeão da lista em cima),
@@ -731,8 +731,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009,12,Beijing Chengfeng,30,9,10,11,26,24,37,,,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Xi'an (Wikipédia en Beijing_Chengfeng_F.C.: ""relocate the team to Shaanxi"")"
 2009,13,Qingdao Hainiu,30,8,12,10,36,36,36,,,RSSSF (com o campeão da lista em cima),
 2009,14,Guangzhou City,30,6,15,9,23,31,33,,,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Changsha (Wikipédia en Guangzhou_City_F.C.: ""moved to Changsha, Hunan in 2007"")"
-2009,15,Zhejiang FC,30,8,8,14,30,43,32,,,RSSSF (com o campeão da lista em cima),"rebaixado em campo (15º), readmitido: o Chengdu e o Guangzhou foram rebaixados por manipulação de resultados (RSSSF china09: ""Hangzhou and Chongqing escaped relegation due to the forced demotions of Chengdu and Guangzhou"")"
-2009,16,Chongqing Liangjiang Athletic,30,7,8,15,27,51,29,,,RSSSF (com o campeão da lista em cima),"rebaixado em campo (16º), readmitido: o Chengdu e o Guangzhou foram rebaixados por manipulação de resultados (RSSSF china09)"
+2009,15,Zhejiang FC,30,8,8,14,30,43,32,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado em campo (15º), readmitido: o Chengdu e o Guangzhou foram rebaixados por manipulação de resultados (RSSSF china09: ""Hangzhou and Chongqing escaped relegation due to the forced demotions of Chengdu and Guangzhou"")"
+2009,16,Chongqing Liangjiang Athletic,30,7,8,15,27,51,29,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado em campo (16º), readmitido: o Chengdu e o Guangzhou foram rebaixados por manipulação de resultados (RSSSF china09)"
 2010,1,Shandong Taishan,30,18,9,3,59,34,63,,campeao,RSSSF (com o campeão da lista em cima),
 2010,2,Tianjin Jinmen Tiger,30,13,11,6,37,29,50,,,RSSSF (com o campeão da lista em cima),
 2010,3,Shanghai Shenhua,30,14,6,10,44,41,48,,,RSSSF (com o campeão da lista em cima),
@@ -779,7 +779,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012,12,Shandong Taishan,30,8,12,10,46,43,36,,,RSSSF (com o campeão da lista em cima),
 2012,13,Qingdao Hainiu,30,10,6,14,26,34,36,,,RSSSF (com o campeão da lista em cima),
 2012,14,Dalian Shide,30,8,10,12,39,49,34,,,RSSSF (com o campeão da lista em cima),"desfeito depois da temporada (RSSSF china2012: ""Disbanded""; Wikipédia zh 中国足球超级联赛, ""歷屆降級或取消資格的球隊"", nota 5)"
-2012,15,Shanghai Shenxin,30,6,12,12,36,35,30,,,RSSSF (com o campeão da lista em cima),"rebaixado em campo (15º), readmitido: o Dalian Shide foi desfeito (RSSSF china2012: ""Dalian Shide were disbanded; because of this, Shanghai Shenxin were not relegated"")"
+2012,15,Shanghai Shenxin,30,6,12,12,36,35,30,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado em campo (15º), readmitido: o Dalian Shide foi desfeito (RSSSF china2012: ""Dalian Shide were disbanded; because of this, Shanghai Shenxin were not relegated"")"
 2012,16,Henan FC,30,7,5,18,28,56,26,,rebaixado,RSSSF (com o campeão da lista em cima),
 2013,1,Guangzhou FC,30,24,5,1,78,18,77,,campeao,RSSSF (com o campeão da lista em cima),
 2013,2,Shandong Taishan,30,18,5,7,55,35,59,,,RSSSF (com o campeão da lista em cima),
@@ -891,7 +891,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019,12,Guangzhou City,30,9,5,16,54,72,32,,,RSSSF (com o campeão da lista em cima),
 2019,13,Shanghai Shenhua,30,8,6,16,43,57,30,,,RSSSF (com o campeão da lista em cima),
 2019,14,Tianjin Tianhai,30,4,13,13,40,53,25,,,RSSSF (com o campeão da lista em cima),"desfeito em maio de 2020 (RSSSF china2019: ""Dissolved"")"
-2019,15,Shenzhen FC,30,4,9,17,31,57,21,,,RSSSF (com o campeão da lista em cima),"rebaixado em campo (15º), readmitido: o Tianjin Tianhai foi desfeito em maio de 2020 (RSSSF china2019: ""saving Shenzhen FC from relegation"")"
+2019,15,Shenzhen FC,30,4,9,17,31,57,21,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado em campo (15º), readmitido: o Tianjin Tianhai foi desfeito em maio de 2020 (RSSSF china2019: ""saving Shenzhen FC from relegation"")"
 2019,16,Beijing Chengfeng,30,3,5,22,26,65,14,,rebaixado,RSSSF (com o campeão da lista em cima),
 2020,1,Jiangsu FC,20,10,8,2,30,19,,,campeao,calculada: disputas de colocação da segunda fase (RSSSF); números da temporada toda,"campeão, desfeito em fevereiro de 2021 (RSSSF china2020; Wikipédia zh 中国足球超级联赛, ""歷屆降級或取消資格的球隊"", nota 5)"
 2020,2,Guangzhou FC,20,14,3,3,43,16,,,,calculada: disputas de colocação da segunda fase (RSSSF); números da temporada toda,
@@ -908,7 +908,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020,13,Shenzhen FC,20,8,4,8,28,26,,,,calculada: disputas de colocação da segunda fase (RSSSF); números da temporada toda,
 2020,14,Qingdao FC,20,3,5,12,20,36,,,,calculada: disputas de colocação da segunda fase (RSSSF); números da temporada toda,
 2020,15,Wuhan Yangtze River,20,7,4,9,22,22,,,,calculada: disputas de colocação da segunda fase (RSSSF); números da temporada toda,
-2020,16,Cangzhou Mighty Lions,20,5,7,8,23,29,,,,calculada: disputas de colocação da segunda fase (RSSSF); números da temporada toda,"rebaixado em campo (16º, como Shijiazhuang Ever Bright), readmitido: o Jiangsu Suning foi desfeito em fevereiro de 2021 (RSSSF china2020; Wikipédia en 2021: ""reprieved from relegation ... due to the dissolution of Jiangsu""); cidade do clube nesta temporada: Shijiazhuang (Wikipédia en Cangzhou_Mighty_Lions_F.C.: ""moved to ... Shijiazhuang""; RSSSF: ""Shijiazhuang Yongchang/Ever Bright"")"
+2020,16,Cangzhou Mighty Lions,20,5,7,8,23,29,,,rebaixado,calculada: disputas de colocação da segunda fase (RSSSF); números da temporada toda,"rebaixado em campo (16º, como Shijiazhuang Ever Bright), readmitido: o Jiangsu Suning foi desfeito em fevereiro de 2021 (RSSSF china2020; Wikipédia en 2021: ""reprieved from relegation ... due to the dissolution of Jiangsu""); cidade do clube nesta temporada: Shijiazhuang (Wikipédia en Cangzhou_Mighty_Lions_F.C.: ""moved to ... Shijiazhuang""; RSSSF: ""Shijiazhuang Yongchang/Ever Bright"")"
 2021,1,Shandong Taishan,22,15,6,1,47,16,51,,campeao,RSSSF (com o campeão da lista em cima),
 2021,2,Shanghai Port,22,13,6,3,42,14,45,,,RSSSF (com o campeão da lista em cima),
 2021,3,Guangzhou FC,22,13,5,4,47,17,44,,,RSSSF (com o campeão da lista em cima),
@@ -923,7 +923,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2021,12,Tianjin Jinmen Tiger,22,5,6,11,18,35,21,,,RSSSF (com o campeão da lista em cima),
 2021,13,Chongqing Liangjiang Athletic,22,5,5,12,21,36,20,,,RSSSF (com o campeão da lista em cima),"desfeito depois da temporada (Wikipédia en 2021: ""Dissolved after season""; Wikipédia zh 中国足球超级联赛, ""歷屆降級或取消資格的球隊"", nota 5)"
 2021,14,Wuhan Yangtze River,22,3,11,8,23,30,20,,,RSSSF (com o campeão da lista em cima),
-2021,15,Dalian Professional,22,6,1,15,21,37,19,,,RSSSF (com o campeão da lista em cima),"rebaixado em campo (perdeu a repescagem para o Chengdu Rongcheng, 1-1 e 0-1), readmitido: o Chongqing Liangjiang e o Qingdao foram desfeitos (Wikipédia en 2022: ""Dalian Pro were reprieved from relegation after losing the relegation play-off ties"")"
+2021,15,Dalian Professional,22,6,1,15,21,37,19,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado em campo (perdeu a repescagem para o Chengdu Rongcheng, 1-1 e 0-1), readmitido: o Chongqing Liangjiang e o Qingdao foram desfeitos (Wikipédia en 2022: ""Dalian Pro were reprieved from relegation after losing the relegation play-off ties"")"
 2021,16,Qingdao FC,22,3,2,17,13,52,11,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: perdeu a repescagem para o Zhejiang (0-1 e 0-0; Wikipédia en 2021, ""Relegation play-offs"", status RD) e foi desfeito depois (Wikipédia zh 中国足球超级联赛, ""歷屆降級或取消資格的球隊"")"
 2022,1,Wuhan Three Towns,34,25,3,6,91,28,78,,campeao,RSSSF (com o campeão da lista em cima),
 2022,2,Shandong Taishan,34,25,3,6,87,29,78,,,RSSSF (com o campeão da lista em cima),
@@ -973,7 +973,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2024,12,Qingdao Hainiu,30,8,5,17,28,55,29,,,RSSSF (com o campeão da lista em cima),
 2024,13,Cangzhou Mighty Lions,30,7,8,15,33,57,29,,,RSSSF (com o campeão da lista em cima),"desfeito depois da temporada (RSSSF china2024: ""Cangzhou Mighty Lions were dissolved after the season""; Wikipédia zh 中国足球超级联赛, ""歷屆降級或取消資格的球隊"", nota 5)"
 2024,14,Shenzhen Peng City,30,7,8,15,29,55,29,,,RSSSF (com o campeão da lista em cima),
-2024,15,Meizhou Hakka,30,6,9,15,29,55,27,,,RSSSF (com o campeão da lista em cima),"rebaixado em campo (15º), readmitido: o Cangzhou Mighty Lions foi desfeito (RSSSF china2024: ""Meizhou Hakka were reprieved from relegation"")"
+2024,15,Meizhou Hakka,30,6,9,15,29,55,27,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado em campo (15º), readmitido: o Cangzhou Mighty Lions foi desfeito (RSSSF china2024: ""Meizhou Hakka were reprieved from relegation"")"
 2024,16,Nantong Zhiyun,30,5,7,18,32,66,22,,rebaixado,RSSSF (com o campeão da lista em cima),
 2025,1,Shanghai Port,30,20,6,4,72,44,66,,campeao,RSSSF (com o campeão da lista em cima),
 2025,2,Shanghai Shenhua,30,19,7,4,67,35,64,,,RSSSF (com o campeão da lista em cima),

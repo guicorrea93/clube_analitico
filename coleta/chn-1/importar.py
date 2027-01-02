@@ -542,7 +542,7 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             notas.append(f"{ajuste:+d} pontos: " + (motivo or "punição ou bônus, sem o motivo na fonte"))
         nota = x.get("obs_bruta") or x.get("obs") or ""   # "[Relegated]" (1994 a 2005) vem entre colchetes
         caiu = re.search(r"(?i)relegat|demot", nota) and not re.search(r"(?i)playoff|not relegated|spared", nota)
-        caiu = (caiu or (tp, x["clube"]) in REBAIXADO) and (tp, x["clube"]) not in READMITIDO
+        caiu = caiu or (tp, x["clube"]) in REBAIXADO or (tp, x["clube"]) in READMITIDO   # D-319: o readmitido fica com a marca
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         gp, gc = x["gp"], x["gc"]
         if (tp, x["clube"]) in TABELA_CORRIGE:   # gols com o placar corrigido (o tabelas_publicadas fica com os da RSSSF)
@@ -559,7 +559,7 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
 
 def notas_da_linha(tp: str, c: str) -> list[str]:
     """As notas da linha da classificação (revisão de 16/12/2026; provas no explicacoes.py): rebaixado sem a marca na
-    tabela (CHN1-002), caiu em campo e ficou (CHN1-003, D-18 d), saiu da liga (CHN1-004, CHN1-016), resultados cassados
+    tabela (CHN1-002), caiu em campo e ficou (CHN1-003, D-319), saiu da liga (CHN1-004, CHN1-016), resultados cassados
     (CHN1-007, D-157 A) e a cidade da época (CHN1-017, D-29 a 1)."""
     notas = [d[(tp, c)] for d in (REBAIXADO, READMITIDO, SAIDA, CASSADO) if (tp, c) in d]
     for de, ate, cidade, prova in CIDADE_EPOCA.get(c, []):
@@ -593,9 +593,9 @@ def classificacao_2020(liga: list, r: dict) -> tuple[list, list]:
     clf = []
     for pos in sorted(ordem):
         c = ordem[pos]
-        # o 16º caiu em campo e ficou (explicacoes.READMITIDO; revisão de 16/12/2026, CHN1-003): sem a marca
+        # o 16º caiu em campo e ficou pela dissolução do Jiangsu (explicacoes.READMITIDO): com a marca e a nota (D-319)
         clf.append(dict(total[c], posicao=pos, clube=c, pontos=None, ajuste_pontos="",
-                        situacao="campeao" if pos == 1 else "rebaixado" if pos == 16 and ("2020", c) not in READMITIDO else "",
+                        situacao="campeao" if pos == 1 else "rebaixado" if pos == 16 else "",
                         fonte="calculada: disputas de colocação da segunda fase (RSSSF); números da temporada toda",
                         observacao="; ".join(notas_da_linha("2020", c))))
     r["obs"].append("classificação pelas disputas de colocação da segunda fase (é a classificação oficial: a RSSSF não dá a "

@@ -14,7 +14,8 @@
 - TABELA_CORRIGE: números da classificação que mudam por um placar corrigido: chave (temporada, clube) -> {"gp", "gc",
   "motivo"}; o tabelas_publicadas.csv continua com os números da RSSSF.
 - Revisão de 16/12/2026 (docs/revisao/chn-1.md), na classificação: PUNICAO (motivo de cada ajuste de pontos), REBAIXADO
-  (queda que a tabela final não marca), READMITIDO (caiu em campo e ficou na liga: sem a marca, com a nota; D-18 d),
+  (queda que a tabela final não marca), READMITIDO (caiu em campo e ficou na liga pela desistência,
+  dissolução ou exclusão de outro: COM a marca e a nota; D-319, 02/01/2027, no lugar da D-18 d),
   SAIDA (saiu da liga sem ser pelo rebaixamento), CASSADO (resultados cassados pela CFA em 2013; D-157 A),
   CIDADE_EPOCA (cidade de cada época; D-29 a 1), ORDEM_CORRIGE (empatados fora da ordem do confronto direto).
 - ARTILHEIROS: a lista publicada no lugar da soma dos gols com autor, onde duas fontes se conferem (D-75 A; 2023 e 2026
@@ -241,7 +242,7 @@ REBAIXADO = {   # (temporada, clube) -> nota; a tabela final da RSSSF não marca
     ("2009", "Guangzhou FC"): "rebaixado pela CFA por manipulação de resultados, não pela posição (9º; RSSSF china09: "
                               "\"Demoted\"; " + _ZH + ", nota 4: \"被处罚降级\")",
 }
-READMITIDO = {   # (temporada, clube) -> nota; sem a marca de rebaixado (D-18 d; CHN1-003)
+READMITIDO = {   # (temporada, clube) -> nota; com a marca de rebaixado (D-319; antes sem a marca pela D-18 d, CHN1-003)
     ("2003", "Chongqing Liangjiang Athletic"): "rebaixado em campo (13º da classificação combinada de 2002 e 2003; RSSSF "
                                                "china03), readmitido: comprou o registro do Yunnan Hongta e ficou na Super "
                                                "League de 2004 (RSSSF china04: \"Chongqing Lifan bought out Yunnan Hongta "
