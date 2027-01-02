@@ -235,7 +235,28 @@ REBAIXADOS = {
     #                                                                           Wollongong Makedonia and St. George"
     "1991/92": ["APIA Leichhardt"],   # ozfootball: "relegated ... after having financial issues"
     "1992/93": ["Preston Lions"],   # ozfootball: "Preston was relegated to the 1994 Victorian Mens Premier League"
-    "1993/94": ["Newcastle Breakers"],   # ozfootball: "Newcastle Breakers was relegated due to financial issues"
+    # RC5-602 (revisão de 02/01/2027): a reforma de 1987 (uma liga só, de 14 clubes) mandou 10 clubes às ligas estaduais;
+    # ozfootball 1986 ("Newcastle Rosebud United, Wollongong City, Blacktown City, Canberra City Olympians, Canterbury
+    # Marrickville & Inter Monaro relegated to the 1987 New South Wales State League First Division"; "Brisbane Lions &
+    # Brisbane City relegated to the 1987 Queensland State League"; West Adelaide e Green Gully idem) e Wikipédia en 1986
+    # (status R nos 10); nenhum deles está na 1987. O Hakoah Sydney City East ficou na liga e desistiu depois da 1ª rodada
+    # de 1987 (ozfootball e Wikipédia en 1987): sem a marca
+    "1986": ["Newcastle Rosebud United", "Wollongong Wolves", "Blacktown City", "Canberra City", "Canterbury-Marrickville",
+             "Inter Monaro", "Brisbane Lions", "Brisbane City", "West Adelaide", "Green Gully"],
+}
+# 02/01/2027: o rebaixamento conferido edição a edição (RSSSF aushist, ozfootball e Wikipédia en da temporada): a prova
+# de cada edição, na observação da linha. 1993/94: o Newcastle Breakers sai da lista (era só o ozfootball, "relegated due
+# to financial issues"; a RSSSF aus94 e a Wikipédia en 1994-95 dizem que desistiu, e ele voltou em 1995/96): ver SAIDAS
+REBAIXADOS_PROVA = {
+    "1979": "rebaixado (ozfootball; Wikipédia en 1979)",
+    "1981": "rebaixado (RSSSF aushist e ozfootball)",
+    "1984": "rebaixado (ozfootball; Wikipédia en 1984)",
+    "1985": "rebaixado (ozfootball; Wikipédia en 1985)",
+    "1986": "rebaixado: a NSL de 1987 voltou a uma liga só, de 14 clubes (Wikipédia en 1986 e 1987; ozfootball 1986)",
+    "1989/90": "rebaixado (RSSSF aushist e ozfootball)",
+    "1990/91": "rebaixado (RSSSF aushist e ozfootball)",
+    "1991/92": "rebaixado (ozfootball: \"after having financial issues\"; Wikipédia en 1991-92)",
+    "1992/93": "rebaixado (ozfootball; Wikipédia en 1992-93)",
 }
 # AUS1-008 e AUS1-025: clubes que saem da liga (ou mudam no meio dela) sem ser pela tabela, com a prova
 SAIDAS = {
@@ -244,9 +265,15 @@ SAIDAS = {
     "1984": "o Newcastle KB United jogou as 7 primeiras rodadas e o Adamstown Rosebud assumiu o time, que seguiu como Newcastle "
             "Rosebud United (ozfootball, tabela de 1984; Wikipédia en Newcastle KB United); a linha e os jogos ficam com o "
             "Rosebud (D-29 e B)",
-    "1986": "a liga cortou 11 clubes para 1987 (Wikipédia en, National Soccer League: \"the league dumped 11 teams\"; ozfootball): "
-            "Hakoah Sydney City East, Newcastle Rosebud United, Wollongong Wolves, Blacktown City, Canberra City, "
-            "Canterbury-Marrickville, Inter Monaro, Brisbane Lions, Brisbane City, West Adelaide e Green Gully",
+    "1986": "a NSL de 1987 voltou a uma liga só, de 14 clubes (Wikipédia en 1987: \"returned to a single league of fourteen "
+            "teams\"): 10 clubes foram rebaixados às ligas estaduais (ozfootball 1986; Wikipédia en 1986): Newcastle Rosebud "
+            "United, Wollongong Wolves, Blacktown City, Canberra City, Canterbury-Marrickville, Inter Monaro, Brisbane Lions, "
+            "Brisbane City, West Adelaide e Green Gully; o Hakoah Sydney City East ficou e desistiu depois da 1ª rodada de 1987 "
+            "(o jogo foi anulado; ozfootball e Wikipédia en 1987)",
+    "1993/94": "o Newcastle Breakers desistiu da liga depois da temporada, por dificuldades financeiras (RSSSF aus94: \"Newcastle "
+               "Breakers withdrew after the season\"; Wikipédia en 1994-95: \"withdrew from the competition citing financial "
+               "difficulties\"; o ozfootball diz \"relegated due to financial issues\"), e voltou em 1995/96: sem a marca de "
+               "rebaixado",
     "1994/95": "Parramatta FC, Brunswick Zebras (Melbourne SC) e Heidelberg United foram excluídos da liga depois da temporada "
                "(Wikipédia en 1995-96: \"Parramatta Eagles, Melbourne SC and Heidelberg United were excluded from the national "
                "league\")",

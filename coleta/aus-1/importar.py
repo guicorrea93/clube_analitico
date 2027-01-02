@@ -9,9 +9,10 @@
   1984 a 1993/94; 1994/95 e 1995/96 estendida pelo Guilherme em 24/12/2026) e da RSSSF (1987 em parte, 1996/97 a
   2003/04). A fase final vem da RSSSF (1986, 1989/90 e 1990/91: do ozfootball).
 - Classificação (D-02, revisão de 16/12/2026, AUS1-001): o campeão e o vice; depois a última fase de liga (2002/03: o
-  grupo dos 6, pela tabela publicada dele, D-74); depois os eliminados por fase alcançada e, na mesma fase, pelos pontos
-  da fase regular, que todos jogaram (D-263, D-268; tabela única: a posição dela; conferências: pontos crus, por jogo só
-  se os tamanhos diferem, D-247); depois os outros pela tabela. Os números somam a fase regular (tabela da RSSSF) e a fase final.
+  grupo dos 6, pela tabela publicada dele, D-74); depois os eliminados por fase alcançada e, na mesma fase, pela campanha
+  toda (fase regular e fase final; pontos, saldo e gols pró; D-02 A, D-295); só quando um deles foi isento de uma rodada
+  (A-League: os 2 primeiros direto na semifinal), pelos pontos da fase regular, que todos jogaram (D-268; tabela única:
+  a posição dela desempata); conferências: por jogo só se os tamanhos diferem (D-247); depois os outros pela tabela. Os números somam a fase regular (tabela da RSSSF) e a fase final.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol
   nos placares; os placares que ficam contra a matriz de resultados da Wikipédia.
 - Pendências de fonte de 25/12/2026: 1984 entra com os jogos do ozfootball (a página repetia 3 blocos de jogo; sem as
@@ -49,7 +50,7 @@ from clubes_aus import CLUBES, clube  # noqa: E402
 from explicacoes import (AJUSTE_MOTIVO, ARTILHEIROS, AWD, AWD_FONTE, CARTOES_CORRIGE, DATA_OGOL_FICA, FASE_SEM_TITULO,  # noqa: E402
                          JOGO_CORRIGE,
                          NOTA_DATAS, NOTA_MATRIZ, OZ_GOLS_COPIADOS, REBAIXADOS, RSSSF_CORRIGE, SAIDAS, TABELA_RSSSF,
-                         DATA_INCERTA, SUSPENSOS)
+                         DATA_INCERTA, SUSPENSOS, REBAIXADOS_PROVA)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -1140,20 +1141,34 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
     if camp or vice or finais or gt:
         tam = Counter(x.get("conferencia", "") for x in tab)
         ppj = len(set(tam.values())) > 1   # conferências de tamanhos diferentes (D-247)
+        # quantas rodadas da fase final cada clube jogou: na mesma rodada, quem foi dispensado de uma (o isento, A-League:
+        # os 2 primeiros direto na semifinal) jogou menos rodadas que os outros (D-268, D-295). A semifinal maior e a
+        # menor do sistema de Page são a mesma rodada (os 2 ramos da chave): não é isenção
+        fases_de = defaultdict(set)
+        for j in finais:
+            for c in (j["mandante"], j["visitante"]):
+                fases_de[c].add(j["fase"])
+        isento = {a for a in set(alc.values())
+                  if len({len(fases_de[c]) for c in alc if alc[c] == a and c not in (camp, vice)}) > 1}
 
         def chave(t):
             x, n = t
             c = x["clube"]
             if not alc.get(c) and tp not in F.CONFERENCIAS:   # fora da fase final: a ordem da tabela publicada
                 return (c != camp, c != vice, ordem_gt.get(c, 99), 0, 0, 0, 0, x["pos"])
-            # na mesma rodada (D-263, D-268): os pontos da fase regular, que todos jogaram (não a campanha toda); tabela
-            # única: o desempate oficial é a posição dela; conferências: pontos por jogo só se os tamanhos diferem (D-247)
-            pts, jg = x["pontos"] or 0, x["jogos"] or 1
-            sg, gp = (x["gp"] or 0) - (x["gc"] or 0), x["gp"] or 0
-            if tp in F.CONFERENCIAS and ppj:
+            if alc.get(c) in isento:
+                # com isento na rodada (D-268, D-295): os pontos da fase regular, que todos jogaram; tabela única: o
+                # desempate oficial é a posição dela
+                pts, jg = x["pontos"] or 0, x["jogos"] or 1
+                sg, gp = (x["gp"] or 0) - (x["gc"] or 0), x["gp"] or 0
+                if tp not in F.CONFERENCIAS:
+                    sg = gp = 0
+            else:
+                # sem isento (D-02 A, D-295): a campanha toda (fase regular e jogos da fase final), depois saldo e gols pró
+                pts, jg = n["pontos"] or 0, n["jogos"] or 1
+                sg, gp = (n["gols_pro"] or 0) - (n["gols_contra"] or 0), n["gols_pro"] or 0
+            if tp in F.CONFERENCIAS and ppj:   # conferências de tamanhos diferentes: por jogo (D-247, D-263)
                 pts, sg, gp = pts / jg, sg / jg, gp / jg
-            if tp not in F.CONFERENCIAS:
-                sg = gp = 0
             return (c != camp, c != vice, ordem_gt.get(c, 99), -alc.get(c, 0), -pts, -sg, -gp, x["pos"])
         linhas.sort(key=chave)
     clf = []
@@ -1173,7 +1188,7 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
         caiu = (re.search(r"(?i)relegat", x.get("obs") or "") and not re.search(r"(?i)playoff", x.get("obs") or "")) \
             or c in REBAIXADOS.get(tp, [])
         if c in REBAIXADOS.get(tp, []) and not re.search(r"(?i)relegat", x.get("obs") or ""):
-            obs_linha[c].append("rebaixado (RSSSF aushist e ozfootball)")
+            obs_linha[c].append(REBAIXADOS_PROVA.get(tp, "rebaixado (RSSSF aushist e ozfootball)"))
         if final and c == camp:
             obs_linha[c].insert(0, "campeão (venceu a Grand Final)")
         elif final and c == vice:
