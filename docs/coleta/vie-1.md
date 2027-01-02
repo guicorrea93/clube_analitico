@@ -159,9 +159,9 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: Wikipédia e RSSSF.
 - Thể Công-Viettel: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Hải Quan: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- Công An TP Hồ Chí Minh (1979): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Sở Công nghiệp TP Hồ Chí Minh: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Nam Định: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Công An TP Hồ Chí Minh (1979): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Đà Nẵng: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Phòng Không: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Công An Hà Nội (1956): -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
@@ -169,7 +169,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Khánh Hòa (1976): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Quân Khu Thủ Đô: -4 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Lương Thực Thực Phẩm: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - primeira fase, Grupo A: 0 dos 42 jogos.
 - primeira fase, Grupo B: 0 dos 42 jogos.
 - primeira fase, Grupo C: 0 dos 30 jogos.
@@ -202,7 +202,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Quân Khu 3: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Long An: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Phòng Không: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - primeira fase, Grupo A: 0 dos 72 jogos.
 - primeira fase, Grupo B: 72 dos 72 jogos.
 - primeira fase, Grupo C: 0 dos 72 jogos.
@@ -215,7 +215,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: primeira fase (3 grupos), segunda fase (3 grupos), semifinais, disputa do 3º lugar, final.
 - Jogos: Wikipédia e VFF.
 - primeira fase, Grupo B: os jogos pelo PDF da federação (VFF), que fecham a tabela do grupo da Wikipédia.
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - primeira fase, Grupo A: 0 dos 55 jogos.
 - primeira fase, Grupo B: 45 dos 45 jogos.
 - primeira fase, Grupo C: 0 dos 55 jogos.
@@ -227,7 +227,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: primeira fase (3 grupos), segunda fase (2 grupos), semifinais, final.
 - Jogos: Wikipédia.
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); sem os números da fase (primeira fase, segunda fase): pela posição no grupo; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); sem os números da fase (primeira fase, segunda fase): pela posição no grupo; os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 1991
 
@@ -238,12 +238,12 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Điện Hải Phòng: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Thể Công-Viettel: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Long An: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- Hà Nội (1956): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Công An Hà Nội (1956): -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Hà Nội (1956): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Đồng Tháp: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Than Quảng Ninh (1956): -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Sông Lam Nghệ An: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - primeira fase, Grupo A: 0 dos 30 jogos.
 - primeira fase, Grupo B: 0 dos 42 jogos.
 - primeira fase, Grupo C: 0 dos 30 jogos.
@@ -253,7 +253,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: semifinais, final.
 - Jogos: Wikipédia.
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 1993/94
 
@@ -263,7 +263,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - primeira fase, Grupo B: a Wikipédia só lista os clubes, sem a ordem.
 - segunda fase, Grupo 1: a Wikipédia só lista os clubes, sem a ordem.
 - segunda fase, Grupo 2: a Wikipédia só lista os clubes, sem a ordem.
-- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); sem os números da fase (primeira fase, segunda fase): pela posição no grupo; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); sem os números da fase (primeira fase, segunda fase): pela posição no grupo; os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 1995
 
@@ -275,7 +275,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: primeira fase, fase final (2 grupos), disputa do 3º lugar, final.
 - Jogos: Wikipédia.
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - primeira fase: 0 dos 132 jogos.
 - fase final, Grupo A: 0 dos 6 jogos.
 - fase final, Grupo B: 0 dos 6 jogos.
@@ -288,6 +288,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - a classificação é a tabela final impressa no PDF da VFF ("Bảng xếp hạng chung cuộc", pág. 2), que a Wikipédia vi copia e que fecha por dentro (103 vitórias e 103 derrotas, 29 empates; 314 gols pró, os "314 bàn thắng" do texto do PDF, e 315 contra): decisão D-287 (30/12/2026), pela D-74; a da Wikipédia en (a soma dos jogos) ficava antes. Os 132 jogos do PDF (317 gols) não fecham essa tabela: dão a da Wikipédia en em 11 clubes, e o Lâm Đồng fecha com a impressa (com o 0-2 do An Giang x Lâm Đồng da grade da Wikipédia vi, VFF_CORRIGE); sem fonte dos jogos que a fecham, ficam os jogos do PDF e a tabela impressa. Campeão, vice, 3º e os dois rebaixados não mudam (o Vĩnh Long passa a 11º e o An Giang a 12º).
 - Hải Quan na tabela do PDF: pontos 31 (o PDF imprime 21 pontos; 9-4-9 dá 31, e com 31 os pontos fecham a tabela; impresso: pontos 21).
 - An Giang x Lâm Đồng (2ª rodada): 0-2, placar da grade de jogos da Wikipédia vi (2ª rodada, "An Giang - Lâm Đồng 0-2"; as outras 109 partidas da grade batem com o PDF); o PDF da VFF dá 2-0, e a tabela de junho da RSSSF conta o 2-0 (talvez o placar de campo, mudado depois); o 0-2 fecha a tabela final do Lâm Đồng (a impressa no PDF) e a do An Giang na Wikipédia en (VIE1-002).
+- 1 gol(s) com a grafia do jogador unificada no clube (D-313: Tuán Thành -> Tuấn Thành).
 - Wikipédia vi: 14 placares iguais, 0 diferentes.
 - Diferenças: tabela, Thành phố Hồ Chí Minh: VFF {'jogos': 22, 'vitorias': 11, 'empates': 4, 'derrotas': 7, 'gols_pro': 20, 'gols_contra': 17}, jogos {'jogos': 22, 'vitorias': 12, 'empates': 4, 'derrotas': 6, 'gols_pro': 22, 'gols_contra': 15}; tabela, Công An TP Hồ Chí Minh (1979): VFF {'jogos': 22, 'vitorias': 9, 'empates': 6, 'derrotas': 7, 'gols_pro': 35, 'gols_contra': 29}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 7, 'derrotas': 7, 'gols_pro': 36, 'gols_contra': 31}; tabela, Hải Phòng: VFF {'jogos': 22, 'vitorias': 10, 'empates': 2, 'derrotas': 10, 'gols_pro': 39, 'gols_contra': 37}, jogos {'jogos': 22, 'vitorias': 9, 'empates': 2, 'derrotas': 11, 'gols_pro': 38, 'gols_contra': 38}; tabela, Công An Hà Nội (1956): VFF {'jogos': 22, 'vitorias': 9, 'empates': 4, 'derrotas': 9, 'gols_pro': 33, 'gols_contra': 37}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 4, 'derrotas': 10, 'gols_pro': 32, 'gols_contra': 38}; tabela, Thể Công-Viettel: VFF {'jogos': 22, 'vitorias': 7, 'empates': 8, 'derrotas': 7, 'gols_pro': 26, 'gols_contra': 23}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 8, 'derrotas': 6, 'gols_pro': 28, 'gols_contra': 21}; tabela, Vĩnh Long: VFF {'jogos': 22, 'vitorias': 4, 'empates': 11, 'derrotas': 7, 'gols_pro': 18, 'gols_contra': 23}, jogos {'jogos': 22, 'vitorias': 3, 'empates': 12, 'derrotas': 7, 'gols_pro': 18, 'gols_contra': 26}; tabela, An Giang: VFF {'jogos': 22, 'vitorias': 6, 'empates': 4, 'derrotas': 12, 'gols_pro': 25, 'gols_contra': 41}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 4, 'derrotas': 11, 'gols_pro': 25, 'gols_contra': 40}.
 - Artilheiro: Lê Huỳnh Đức (Công An TP Hồ Chí Minh (1979)), 16.
@@ -301,6 +302,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Thể Công-Viettel x Công An TP Hồ Chí Minh (1979) (25ª rodada): 3-1, placar da Wikipédia vi (11/6/1998, gols de Mạnh Dũng, Minh Tiến e Việt Hoàng; Sỹ Thành); o PDF da VFF dá o placar ao contrário (1-3); com o 3-1, o Thể Công e o Công An TP Hồ Chí Minh fecham a tabela.
 - Công An Hà Nội (1956): -3 ponto(s) na tabela (Wikipédia; punição ou bônus).
 - Bình Dương: -2 ponto(s) na tabela (Wikipédia; punição ou bônus).
+- 4 gol(s) com a grafia do jogador unificada no clube (D-313: Sỹ Thuỷ -> Sỹ Thủy; Ðặng Ðạo -> Đặng Đạo; Đại Ninh -> Ðại Ninh; Đức Thắng -> Ðức Thắng).
 - Wikipédia vi: 179 placares iguais, 0 diferentes.
 - Artilheiro: Nguyễn Văn Dũng (Nam Định), 17.
 
@@ -312,6 +314,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - a RSSSF dá os dois jogos entre Đà Nẵng e Công An Hà Nội (1956) com o Đà Nẵng em casa (1-1 em 8/12 e 0-3 em 19/3, "earlier erroneously reported 3-0"); a Wikipédia vi dá o de 19/3 em Hanói (Công An Hà Nội 3-0 Đà Nẵng, estádio Hàng Đẫy): fica o mando dela (MANDO_CORRIGE), com o mesmo placar.
 - Công An Hà Nội (1956) x Đà Nẵng (2000-03-19): mando da Wikipédia vi (17ª rodada, 19/3/2000, Công An Hà Nội 3-0 Đà Nẵng no estádio Hàng Đẫy, de Hanói); a RSSSF dá os dois jogos do par com o Đà Nẵng em casa ("Da Nang 0-3 Cong An Hanoi", "earlier erroneously reported 3-0"); a ida foi em Đà Nẵng (1-1, 8/12/1999, estádio Chi Lăng).
 - ordem dos empatados com 34 pontos pelo confronto direto (o critério do regulamento depois dos pontos, como na Wikipédia vi; D-263): Nam Định (4 pontos, saldo +1, 3 gols), Đồng Tháp (1 pontos, saldo -1, 2 gols); a RSSSF dá Đồng Tháp, Nam Định.
+- 1 gol(s) com a grafia do jogador unificada no clube (D-313: Xuân Thành -> Xuân Thanh).
 - Wikipédia vi: 154 placares iguais, 1 diferentes.
 - Diferenças: 2000-04-23 Công An Hà Nội (1956) 2-1 Thành phố Hồ Chí Minh (Wikipédia vi 1-1).
 
@@ -331,6 +334,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
 - os jogos da RSSSF dão ao Ngân hàng Đông Á (o Công An TP Hồ Chí Minh) 23-25 nos gols, e a tabela dela, 22-24 (um empate por 1-1 na lista que seria 0-0 na tabela); sem outra fonte, ficam os jogos.
+- 18 gol(s) com a grafia do jogador unificada no clube (D-313: Bảo Khanh -> Bao Khanh; Bảo Tâm -> Bao Tâm; Minh Hải -> Minh Hai; Trọng Lộc -> Trong Loc; Tân Thịnh -> Tân Thinh; Văn Quyến -> Van Quyen; Văn Tâm -> Van Tâm; Văn Đàn -> Van Ðàn).
 - Wikipédia vi: 86 placares iguais, 6 diferentes.
 - Diferenças: tabela, Công An TP Hồ Chí Minh (1979): RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 22, 'gols_contra': 24}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 7, 'derrotas': 8, 'gols_pro': 23, 'gols_contra': 25}; 2003-03-09 Đồng Tháp 1-1 Thể Công-Viettel (Wikipédia vi 0-1); 2003-03-23 Đà Nẵng 2-0 Công An TP Hồ Chí Minh (1979) (Wikipédia vi 1-0); 2003-04-20 Bình Định 2-0 Đà Nẵng (Wikipédia vi 0-0); 2003-04-20 Công An TP Hồ Chí Minh (1979) 0-1 Thành phố Hồ Chí Minh (Wikipédia vi 1-0); 2003-05-14 Công An TP Hồ Chí Minh (1979) 1-1 Nam Định (Wikipédia vi 0-0); 2003-06-15 Đà Nẵng 1-1 Thể Công-Viettel (Wikipédia vi 3-2).
 
@@ -338,6 +342,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
+- 25 gol(s) com a grafia do jogador unificada no clube (D-313: Anh Tuan -> Anh Tuấn; Hoang Hung -> Hoàng Hùng; Huỳnh Ðiep -> Huynh Ðiep; Huỳnh Ðuc -> Huynh Ðuc; Liem Thanh -> Liêm Thanh; Minh Hài -> Minh Hai; Ngoc Tho -> Ngọc Thọ; Phuong Nam -> Phương Nam; Quoc Trung -> Quốc Trung; Tai Em -> Tài Em; Thanh Thuong -> Thanh Thưởng; Thanh Xuan -> Thanh Xuân; Trung Kien -> Trung Kiên; Van Ngan -> Van Ngân; Viet Hoàng -> Việt Hoàng; uc Thang -> Đức Thắng).
 - Wikipédia vi: 5 placares iguais, 1 diferentes.
 - Diferenças: 2004-01-04 Long An 2-1 Đồng Tháp (Wikipédia vi 4-0).
 - Artilheiro: Amaobi Honest (Nam Định), 15.
@@ -346,6 +351,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
+- 9 gol(s) com a grafia do jogador unificada no clube (D-313: Hái Lâm -> Hai Lâm; Hô Van Loi -> Ho Van Loi; Hông Minh -> Hong Minh; Hông Viêt -> Hong Viet; Nguyên Van Linh -> Nguyen Van Linh; Quôc Vuong -> Quoc Vuong; Truòng Giang -> Truong Giang; Van Tam -> Van Tâm).
 - Wikipédia vi: 0 placares iguais, 0 diferentes.
 - Artilheiro: Kesley (Bình Dương), 19.
 
@@ -353,6 +359,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 13 clubes.
 - Jogos: RSSSF.
+- 12 gol(s) com a grafia do jogador unificada no clube (D-313: Hong Viêt -> Hong Viet; Lê Công Vinh -> Le Cong Vinh; Lê Huynh Ðúc -> Lê Huynh Ðuc; Tan Tài -> Tan Tai; Thiên Hao -> Thien Hao; Tran Ðúc Duong -> Tran Ðuc Duong; Tràn Trong Lôc -> Tran Trong Loc; Tân Tài -> Tan Tai; Viêt Hoàng -> Viet Hoàng).
 - Wikipédia vi: 0 placares iguais, 0 diferentes.
 
 ### 2007
@@ -360,6 +367,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
 - ordem dos empatados com 34 pontos pelo confronto direto (o critério do regulamento depois dos pontos, como na Wikipédia vi; D-263): Thành phố Hồ Chí Minh (8 pontos, saldo +4, 8 gols), Thanh Hóa (5 pontos, saldo -1, 5 gols), Khánh Hòa (1976) (2 pontos, saldo -3, 4 gols); a RSSSF dá Thành phố Hồ Chí Minh, Khánh Hòa (1976), Thanh Hóa.
+- 11 gol(s) com a grafia do jogador unificada no clube (D-313: Cong Vinh -> Công Vinh; Helio D.S.Assis -> Helio D.S. Assis; Kim Bình -> Kim Binh; Minh Minh -> Minh Mính; Ngu Chi Thang -> Ngu Chí Thang; Tai Em -> Tài Em; Thanh Thong -> Thành Thông).
 
 ### 2008
 

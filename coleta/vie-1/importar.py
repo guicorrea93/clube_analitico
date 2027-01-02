@@ -25,6 +25,9 @@
   o ANO_INICIO (RC5-599: os de 2012 voltam a 2012). 2º recado de 02/01/2027: D-319 (o que caiu no campo e ficou pela
   vaga de outro fica com a marca também quando a linha da tabela não a dá: 2012 Hải Phòng, explicacoes.REBAIXADO_FICOU);
   código comum a (o "drw" de 1986, Cảng Sài Gòn x Nam Định, fica "emp" sem gols, com os pênaltis; wiki_fases.JOGOS_RSSSF).
+- Recado 3 da revisão (02/01/2027): grafias do mesmo jogador juntas (juntar_grafias, D-313, RC5-644, o modelo do
+  jor-1); artilheiro pela D-324 (RC5-647: a soma só com uma lista de outra página, ARTILHEIRO_NOTA ou
+  ARTILHEIRO_CONFERIDO, e a temporada com todos os jogos); 1986 pela tabela da segunda fase (parte2, RC5-643).
 
 Uso: python coleta/vie-1/importar.py [temporada ...]   (ex.: 2003 2011)
 """
@@ -34,6 +37,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -83,9 +87,11 @@ ARTILHEIRO_CONFERIDO = {"2019", "2020", "2021", "2022", "2023/24", "2024/25", "2
 # o artilheiro de uma fonte: temporada -> ([(jogador, clube, gols)], fonte)
 ARTILHEIRO_FONTE = {
     "1997": ([("Lê Huỳnh Đức", "Công An TP Hồ Chí Minh (1979)", 16)],
-             "PDF da VFF (\"Cầu thủ ghi nhiều bàn thắng nhất: Lê Huỳnh Đức (CA TPHCM) 16 bàn\") e Wikipédia vi"),
+             "PDF da VFF (\"Cầu thủ ghi nhiều bàn thắng nhất: Lê Huỳnh Đức (CA TPHCM) 16 bàn\"; a lista oficial) e "
+             "Wikipédias vi e en (\"16 bàn\", \"16 goals\"): o mesmo jogador e os mesmos gols (D-324)"),
     "1998": ([("Nguyễn Văn Dũng", "Nam Định", 17)],
-             "PDF da VFF (\"Cầu thủ ghi nhiều bàn thắng nhất: Nguyễn Văn Dũng (Nam Định) 17 bàn\") e Wikipédia vi"),
+             "PDF da VFF (\"Cầu thủ ghi nhiều bàn thắng nhất: Nguyễn Văn Dũng (Nam Định) 17 bàn\"; a lista oficial) e "
+             "Wikipédias vi e en (\"17 bàn\", \"17 goals\"): o mesmo jogador e os mesmos gols (D-324)"),
 }
 # a data de uma rodada inteira dos jogos da VFF pela RSSSF: temporada -> {rodada: (data, cabeçalho da RSSSF)}
 DATA_RODADA_RSSSF = {"1997": {8: ("1997-06-29", "Round 8 [Jun 29, 1997]")}}
@@ -98,8 +104,14 @@ DATA_VFF = {("1997", "Công An Hà Nội (1956)", "An Giang"): (
 ANO_INICIO = {"2012": (2011, "de 31/12/2011 a 19/08/2012 (Wikipédia en, \"started on 31 December 2011\"; vi, \"khởi tranh "
                              "vào ngày 31 tháng 12 năm 2011\")")}
 # a nota do artilheiro pela soma quando outra fonte dá outro número (D-253): temporada -> nota (VIE1-010)
-ARTILHEIRO_NOTA = {"2004": "igual à Wikipédia en (\"top_goalscorer = Amaobi Uzowuru (15 goals)\"; D-75)",
-                   "2005": "a Wikipédia en dá 21 (\"top_goalscorer = Huỳnh Kesley Alves (21 goals)\"); fica a soma (D-253)"}
+# (D-324, 02/01/2027, RC5-647: a soma dos autores da RSSSF só fica com uma lista que não seja a da página dos jogos;
+# sem a nota, a soma da RSSSF sozinha não entra)
+ARTILHEIRO_NOTA = {"2004": "igual à Wikipédia en (\"top_goalscorer = Amaobi Uzowuru (15 goals)\") e à vi (\"Amaobi Honest "
+                           "(Nam Định – 15 bàn)\") (D-324)",
+                   "2005": "as Wikipédias en e vi dão 21 (\"top_goalscorer = Huỳnh Kesley Alves (21 goals)\"; \"Kesley Alves "
+                           "(Bình Dương – 21 bàn)\"): o mesmo jogador, fica a soma, que cobre 95% (D-324, D-253); a soma tem "
+                           "mais 2 gols do Bình Dương com a grafia \"Kesley Alves\", que a D-313 não junta (o prenome x o "
+                           "nome inteiro): com eles seriam 21"}
 TEXTO_TEMPORADA = {
     "1987": "as tabelas impressas no PDF da VFF dos grupos A e C da primeira fase não fecham por dentro (A: o Quân Đội "
             "com 3-6-2, 11 jogos, e 40 vitórias para 45 derrotas; C: 166 gols pró e 168 contra): ficam as da Wikipédia "
@@ -840,6 +852,65 @@ def nome_oficial(tp: str, titulos: dict[str, str]) -> str:
     return f"{nome} {tp}"
 
 
+def _chave_grafia(nome: str) -> str:
+    """A chave da grafia: sem acento, apóstrofo, hífen, espaço e ponto, em minúsculas (como no jor-1; "Đại Ninh" =
+    "Ðại Ninh", com a letra Ð islandesa)."""
+    s = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[\s'`´\-.]", "", s)
+
+
+def juntar_grafias(res: list[dict]) -> None:
+    """D-313 (02/01/2027; RC5-644, o modelo do jor-1/importar.py): tira os caracteres de controle do nome ("Hilton
+    \x93Mauro Moreira") e junta as grafias do mesmo jogador (a mesma _chave_grafia) no mesmo clube, na mesma temporada e
+    nas temporadas seguidas da lista em que ele marcou pelo clube (uma cadeia); a que fica é a mais usada no clube (no
+    empate, a mais usada na cadeia, depois a ordem alfabética). Temporadas não seguidas ficam separadas (D-313)."""
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                if g["jogador"] and re.search(r"[\x00-\x1f\x7f-\x9f]", g["jogador"]):
+                    g["jogador"] = re.sub(r"\s+", " ", re.sub(r"[\x00-\x1f\x7f-\x9f]", "", g["jogador"])).strip()
+                    r["obs"].append(f"o nome \"{g['jogador']}\" vinha com um caractere de controle da página (tirado)")
+    pos = {r["tp"]: i for i, r in enumerate(res)}
+    uso = defaultdict(lambda: defaultdict(Counter))   # (clube, chave) -> temporada -> grafia -> gols
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                if g["jogador"]:
+                    uso[(g["clube"], _chave_grafia(g["jogador"]))][r["tp"]][g["jogador"]] += 1
+    troca_: dict[tuple, str] = {}   # (temporada, clube, grafia) -> a grafia que fica
+    for (cl, _), por in uso.items():
+        if len({n for c in por.values() for n in c}) < 2:
+            continue
+        no_clube = sum(por.values(), Counter())
+        tps = sorted(por, key=pos.get)
+        cadeias = [[tps[0]]]
+        for t in tps[1:]:
+            if pos[t] == pos[cadeias[-1][-1]] + 1:
+                cadeias[-1].append(t)
+            else:
+                cadeias.append([t])
+        for cad in cadeias:
+            cnt = sum((por[t] for t in cad), Counter())
+            if len(cnt) < 2:
+                continue
+            fica = min(cnt, key=lambda n: (-no_clube[n], -cnt[n], n))
+            for t in cad:
+                for n in por[t]:
+                    if n != fica:
+                        troca_[(t, cl, n)] = fica
+    for r in res:
+        n = 0
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                novo = troca_.get((r["tp"], g["clube"], g["jogador"]))
+                if novo:
+                    g["jogador"] = novo
+                    n += 1
+        if n:
+            ex = sorted({f"{a} -> {b}" for (t, _, a), b in troca_.items() if t == r["tp"]})
+            r["obs"].append(f"{n} gol(s) com a grafia do jogador unificada no clube (D-313: {'; '.join(ex)})")
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -857,6 +928,7 @@ def main() -> None:
         if r["of"].get("vice_motivo"):
             r["obs"].append("vice: " + r["of"]["vice_motivo"])
         outras_fontes(r)
+    juntar_grafias(res)   # D-313 (RC5-644)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -924,7 +996,7 @@ def main() -> None:
         if tp in ARTILHEIRO_FONTE:
             for jogador, clube_, gols_ in ARTILHEIRO_FONTE[tp][0]:
                 ar_l.append({"temporada": tp, "jogador": jogador, "clube": clube_, "gols": gols_, "fonte": ARTILHEIRO_FONTE[tp][1]})
-        elif gols_ed and autores_ed >= 0.95 * gols_ed and (so_rsssf or tp in ARTILHEIRO_CONFERIDO):
+        elif gols_ed and autores_ed >= 0.95 * gols_ed and (tp in ARTILHEIRO_NOTA or tp in ARTILHEIRO_CONFERIDO) and                 r["esperados_total"] and len(jogos) >= r["esperados_total"]:   # D-324: a soma conferida e uma lista
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:
@@ -936,7 +1008,7 @@ def main() -> None:
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
                                      "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})" +
-                                              ("" if so_rsssf else "; igual à lista da Wikipédia en") +
+                                              ("" if so_rsssf else "; igual à lista da Wikipédia en (D-324)") +
                                               (f"; {ARTILHEIRO_NOTA[tp]}" if tp in ARTILHEIRO_NOTA else "")})
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]

@@ -9,7 +9,8 @@ D-263 e D-295 (02/01/2027, RC5-597): entre os eliminados na mesma fase (e os per
 sem disputa do 3º lugar), pela campanha toda (_campanha: todos os jogos da edição, com os do mata-mata; por jogo quando
 vêm de grupos de tamanhos diferentes, D-247), o saldo e os gols pró, e a ordem da tabela do grupo só desempata; com
 isento (quem não jogou as mesmas fases), pelos pontos da última fase de liga que todos jogaram (D-268); quem saiu no meio
-da fase fica abaixo dos que a jogaram toda (_ordem_eliminados)); os números somam as tabelas das fases.
+da fase fica abaixo dos que a jogaram toda (_ordem_eliminados); a tabela da última fase, num grupo só, vale como está
+(D-02 A, D-74; RC5-643, como no irq-1)); os números somam as tabelas das fases.
 
 Uso: chamado pelo importar.py (edicao(of, I), com I o módulo do importar).
 """
@@ -412,38 +413,45 @@ def _chave(x: dict, por_jogo: bool) -> tuple:
 
 
 def _ordem_eliminados(grupos: list[tuple[list[dict], list[dict]]], antiga: bool = False,
-                      campanha: dict | None = None) -> tuple[list[dict], str]:
+                      campanha: dict | None = None, tabela: bool = False) -> tuple[list[dict], str]:
     """A ordem dos eliminados na mesma fase (D-02, D-247, D-263, D-268, D-295). grupos: (a tabela inteira do grupo, as
     linhas dos clubes a ordenar). Com "campanha" (clube -> os números de todos os jogos da edição, _campanha; sem isento,
     D-295): pelos pontos da campanha toda (por jogo quando eles vêm de grupos de tamanhos diferentes), depois o saldo e os
     gols pró (por jogo também); a ordem da tabela do grupo só desempata. Sem "campanha" (com isento: D-268): pelos pontos
     da fase, o saldo e os gols pró; no mesmo grupo, a ordem da tabela (a posição). Quem saiu no meio da fase (_desistente)
-    fica abaixo dos que a jogaram toda. Sem os números (só a ordem), ou em ORDEM_ANTIGA: pela posição no grupo, como
-    antes. Devolve as linhas e o critério ("campanha", "campanha por jogo", "pontos", "pontos por jogo" ou "posição")."""
+    fica abaixo dos que a jogaram toda. A tabela da última fase da edição, num grupo só, vale como está (tabela=True;
+    D-02 A, D-74; RC5-643, 02/01/2027: 1986, a segunda fase que decide o título; a mesma regra do irq-1/parte2.py).
+    Sem os números (só a ordem), ou em ORDEM_ANTIGA: pela posição no grupo, como antes. Devolve as linhas e o critério
+    ("campanha", "campanha por jogo", "pontos", "pontos por jogo", "tabela" ou "posição")."""
     linhas = [x for _, ls in grupos for x in ls]
     if not linhas:
         return [], ""
+    if tabela:
+        return sorted(linhas, key=lambda x: x["pos"] if x["pos"] is not None else 99), "tabela"
     if antiga or any(x[k] is None for x in linhas for k in ("pontos", "jogos", "gp", "gc")) or             (campanha is not None and any(campanha.get(x["clube"]) is None for x in linhas)):
         return sorted(linhas, key=lambda x: (x["pos"] or 99, -(x["pontos"] or 0), -((x["gp"] or 0) - (x["gc"] or 0)),
                                              -(x["gp"] or 0))), "posição"
     na_ordem = [(t, sorted(ls, key=lambda x: x["pos"] if x["pos"] is not None else 99)) for t, ls in grupos]
-    if campanha is not None:   # D-295: a campanha toda; no empate em pontos, a ordem da tabela do grupo desempata
+    if campanha is not None:   # D-295: a campanha toda; a ordem da tabela do grupo só desempata
+        # por jogo só quando vêm de grupos de tamanhos diferentes (D-263, RC5-673), não pelo número de jogos
+        tam = lambda xs: len({len(na_ordem[i][0]) for i, _ in xs}) > 1
+
         def ordenar(xs: list[tuple[int, dict]]) -> list[dict]:
-            pj = len({campanha[x["clube"]]["jogos"] for _, x in xs}) > 1
+            pj = tam(xs)
             ch = lambda ix: _chave(campanha[ix[1]["clube"]], pj)
 
             def cmp(a, b):
                 if ch(a)[0] != ch(b)[0]:   # os pontos (por jogo, com grupos de tamanhos diferentes)
                     return -1 if ch(a)[0] > ch(b)[0] else 1
-                if a[0] == b[0]:   # no mesmo grupo, a ordem da tabela (o critério de desempate dela)
-                    return (a[1]["pos"] if a[1]["pos"] is not None else 99) - (b[1]["pos"] if b[1]["pos"] is not None else 99)
-                if ch(a)[1:] != ch(b)[1:]:   # entre grupos, o saldo e os gols pró
+                if ch(a)[1:] != ch(b)[1:]:   # D-295 (RC5-674): o saldo e os gols pró, também no mesmo grupo
                     return -1 if ch(a)[1:] > ch(b)[1:] else 1
+                if a[0] == b[0]:   # no mesmo grupo, a ordem da tabela só quando a campanha empata em tudo
+                    return (a[1]["pos"] if a[1]["pos"] is not None else 99) - (b[1]["pos"] if b[1]["pos"] is not None else 99)
                 return a[0] - b[0]   # o grupo de cima
             return [x for _, x in sorted(xs, key=cmp_to_key(cmp))]
         cheios = [(i, x) for i, (t, ls) in enumerate(na_ordem) for x in ls if not _desistente(x, t)]
         sairam = [(i, x) for i, (t, ls) in enumerate(na_ordem) for x in ls if _desistente(x, t)]
-        pj = len({campanha[x["clube"]]["jogos"] for _, x in cheios}) > 1
+        pj = tam(cheios)
         return ordenar(cheios) + ordenar(sairam), "campanha por jogo" if pj else "campanha"
     por_jogo = len({len(t) for t, ls in grupos if ls}) > 1
 
@@ -571,7 +579,8 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
         if not sem and len(fora) > 1:
             com_isento.append(f["fase"].lower())
         resto, crit_f = _ordem_eliminados([(t, [x for x in t if x["clube"] not in ordem]) for t in tabs.values()],
-                                     antiga=tp in ORDEM_ANTIGA, campanha=campanha if sem else None)
+                                     antiga=tp in ORDEM_ANTIGA, campanha=campanha if sem else None,
+                                     tabela=f["fase"] == FASES[tp][-1]["fase"] and len(tabs) == 1)
         if crit_f == "posição" and tp not in ORDEM_ANTIGA:
             pela_posicao.insert(0, f["fase"].lower())
         for x in resto:
@@ -617,7 +626,8 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
     crit = ("pela posição no grupo e pelos pontos" if tp in ORDEM_ANTIGA else
             "entre os eliminados na mesma fase, pela campanha toda (D-295: os pontos de todos os jogos da edição, com os do "
             "mata-mata; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a ordem da tabela do "
-            "grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda)" +
+            "grupo desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, "
+            "num grupo só, vale como está)" +
             (f"; com isento ({', '.join(com_isento)}): pelos pontos da última fase que todos jogaram (D-268)"
              if com_isento else "") +
             (f"; sem os números da fase ({', '.join(pela_posicao)}): pela posição no grupo" if pela_posicao else ""))
