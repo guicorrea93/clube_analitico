@@ -898,3 +898,13 @@ Abertos por dono: coleta-europa 141, banco-painel 74, coleta-brasil 70, coleta-a
 
 `achados.csv` em 02/01 (7): 4023 achados: 458 abertos (33 altos, 153 médios, 272 baixos), 2970 corrigidos, 588 `nao-e-erro`, 7 `sem-prova`.
 Abertos por dono: coleta-europa 141, coleta-asia 122, banco-painel 74, coleta-brasil 70, coleta-sulamerica 24, coleta-africa 20, coleta-concacaf 6, inventario 1.
+
+## 55. América do Sul: reconferência do ec0e20ca (SA21), 02/01/2027
+
+- Os 6 ids corrigidos (RC5-498, 618 a 622); nenhuma regressão; os 2 rebaixados novos da arg-1 1930 confirmados (página e Wikipédia es).
+  Novo RC5-623 (baixo). arg-1, arg-2, chi-1, chi-2 recarregam pelo ec0e20ca. A coleta fica com 19 abertos, nenhum alto. Roteiro:
+  `revisao/RC6/brutos/brief-sa-02-01-c.md`. Recados: 02/01 à América do Sul (3º) e ao agente 1 (19º).
+- Em curso: T21 (agente 1 5e06f2ecc e 2b63eff0c).
+
+`achados.csv` em 02/01 (8): 4024 achados: 453 abertos (33 altos, 150 médios, 270 baixos), 2976 corrigidos, 588 `nao-e-erro`, 7 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 122, banco-painel 74, coleta-brasil 70, coleta-africa 20, coleta-sulamerica 19, coleta-concacaf 6, inventario 1.

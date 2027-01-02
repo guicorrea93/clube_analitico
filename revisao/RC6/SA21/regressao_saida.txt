@@ -1,0 +1,150 @@
+NOVO ec0e20ca BASE bcba5894
+==================== arg-1
+  CLASS 1930: 46 difs; top3 base ['Boca Juniors', 'Estudiantes', 'River Plate'] novo ['Boca Juniors', 'Estudiantes', 'River Plate']
+      Almagro fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Argentino de Lomas fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Argentino de Quilmes fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Argentino del Sud: 36->36 [sit ''->'rebaixado']
+      Argentino del Sud empates '3'->'2'
+      Argentino del Sud derrotas '31'->'32'
+      Argentino del Sud pontos '5'->'4'
+      Argentino del Sud fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Argentinos Juniors fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Atlanta fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Banfield fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Barracas Central fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Boca Juniors fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Chacarita Juniors fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Colegiales fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Defensores de Belgrano: 26->25
+      Defensores de Belgrano fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      El Porvenir: 25->26
+      El Porvenir fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Estudiantes fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Estudiantes de Buenos Aires fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Estudiantil Porteño fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Excursionistas fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Ferro Carril Oeste fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Gimnasia La Plata fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Honor y Patria: 35->35 [sit ''->'rebaixado']
+      Honor y Patria fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Huracán fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Independiente fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Lanús fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Platense fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Quilmes fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Racing Club fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      River Plate fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      San Fernando fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      San Isidro fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      San Lorenzo fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Sportivo Barracas fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Sportivo Buenos Aires vitorias '17'->'18'
+      Sportivo Buenos Aires empates '6'->'5'
+      Sportivo Buenos Aires pontos '40'->'41'
+      Sportivo Buenos Aires fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Sportivo Palermo fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Talleres de Remedios de Escalada fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Tigre fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+      Vélez Sarsfield fonte 'calculada (fase alcançada, pontos, saldo, gols pró)'->'RSSSF (arg30)'
+  jogos base 43695 novo 43695; ids sumidos []; ids novos []
+  partida_id com outro par/temporada: 0; mando invertido: 0
+  inversões com placar que não acompanha ou outro campo mudado: []
+   campo gols_mandante: 1
+        1930-0257: '0' -> ''
+   campo gols_visitante: 1
+        1930-0257: '0' -> ''
+   campo resultado_especial: 1
+        1930-0257: '' -> 'wo'
+   campo observacao: 1
+        1930-0257: 'Suspended at 10; not continued, Argentino del Sud lost points' -> 'pontos para o Sportivo Buenos Aires (decisão fora de campo); placar em campo 0-0; Suspended at 10; not continued, Argentino del Sud lost points'
+==================== arg-2
+  CLASS 1965: 4 difs; top3 base ['Colón', 'Quilmes', 'Deportivo Morón'] novo ['Colón', 'Quilmes', 'Deportivo Morón']
+      Defensores de Belgrano: 15->14
+      El Porvenir: 19->18
+      Sarmiento: 14->15
+      Sportivo Dock Sud: 18->19
+  jogos base 39168 novo 39168; ids sumidos []; ids novos []
+  partida_id com outro par/temporada: 0; mando invertido: 0
+  inversões com placar que não acompanha ou outro campo mudado: []
+==================== chi-1
+  EDICAO 1970 formato: 'pontos corridos + desempate + 2 grupos + pontos corridos' -> 'pontos corridos + desempate + 2 grupos + pontos corridos + mata-mata'
+  EDICAO 1970 fontes: 'RSSSF; solofutbol.cl (Wayback Machine)' -> 'RSSSF; ogol; solofutbol.cl (Wayback Machine)'
+  CLASS 1970: 11 difs; top3 base ['Colo Colo', 'Unión Española', 'Universidad de Chile'] novo ['Colo Colo', 'Unión Española', 'Universidad de Chile']
+      Colo Colo jogos '39'->'40'
+      Colo Colo vitorias '19'->'20'
+      Colo Colo gols_pro '65'->'67'
+      Colo Colo gols_contra '48'->'49'
+      Colo Colo pontos '50'->'52'
+      Deportes Temuco gols_pro '61'->'63'
+      Everton de Viña del Mar gols_contra '54'->'56'
+      Unión Española jogos '39'->'40'
+      Unión Española derrotas '4'->'5'
+      Unión Española gols_pro '75'->'76'
+      Unión Española gols_contra '33'->'35'
+  jogos base 22586 novo 22587; ids sumidos []; ids novos ['1970-0340']
+    NOVO {'id': '1970-0340', 'temporada': '1970', 'fase': 'Final', 'data': '1971-01-27', 'mandante': 'Colo Colo', 'visitante': 'Unión Española', 'gols_mandante': '2', 'gols_visitante': '1', 'cidade': 'Santiago', 'fonte': 'RSSSF', 'fonte_id': 'rsssf:chile70:667 ogol:7416012'}
+  partida_id com outro par/temporada: 0; mando invertido: 244
+  inversões com placar que não acompanha ou outro campo mudado: []
+    inv ('1967', 'Fase única') 52
+    inv ('1969', 'Fase final') 6
+    inv ('1969', 'Metropolitano') 22
+    inv ('1969', 'Provincial') 80
+    inv ('1970', 'Desempate do rebaixamento') 2
+    inv ('1970', 'Fase final') 2
+    inv ('1970', 'Metropolitano') 31
+    inv ('1970', 'Nacional') 10
+    inv ('1970', 'Provincial') 39
+   campo observacao: 246
+        1967-0001 (inv): '' -> 'mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 2-2 Everton de Viña del Mar)'
+        1967-0002 (inv): '' -> 'mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Morning 1-4 Deportes La Serena)'
+        1967-0003 (inv): '' -> 'mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 3-2 Magallanes)'
+        1967-0004 (inv): '' -> 'mando pelo solofutbol.cl; a RSSSF dá ao contrário (Colo Colo 5-2 Universidad Católica)'
+        1967-0005 (inv): '' -> 'mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 2-2 Unión San Felipe)'
+        1967-0006 (inv): '' -> "mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 2-5 O'Higgins)"
+        1967-0007 (inv): '' -> 'mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 2-0 San Luis de Quillota)'
+        1967-0008 (inv): '' -> 'mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 1-1 Audax Italiano)'
+        1967-0009 (inv): '' -> 'mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 2-1 Unión Española)'
+        1967-0010 (inv): '' -> 'mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad Católica 1-1 Santiago Morning)'
+        1967-0013 (inv): '' -> 'mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 1-1 Unión La Calera)'
+        1967-0014 (inv): '' -> 'mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 1-1 Deportes La Serena)'
+        1969-0029: '' -> 'sem data: o solofutbol.cl dá Universidad Católica 1-3 Magallanes em 04/06/1969 (Santa Laura), com outro placar e 6 semanas depois da 8ª rodada (26-27/04); pode ser outro jogo (RC5-622)'
+        1970-0246: '' -> 'placar do solofutbol.cl (2-3), que fecha a tabela do Nacional da RSSSF e a da chilehist; a RSSSF dá 0-3 (RC5-622)'
+   campo data: 1
+        1969-0029: '1969-06-04' -> ''
+   campo fonte_id: 3
+        1969-0029: 'rsssf:chile69:80 solofutbol:1969_metropolitano:92' -> 'rsssf:chile69:80'
+        1969-0314 (inv): 'rsssf:chile69:626 ogol:8308589' -> 'rsssf:chile69:626 ogol:8308589 solofutbol:1969_liguilla_final:10'
+        1970-0053 (inv): 'rsssf:chile70:116' -> 'rsssf:chile70:116 solofutbol:1970_metropolitano:155'
+   campo gols_mandante: 1
+        1970-0246: '0' -> '2'
+==================== chi-2
+  CLASS 1967: 24 difs; top3 base ['Deportes Concepción', 'Lota Schwager', 'Ñublense'] novo ['Deportes Concepción', 'Lota Schwager', 'Ñublense']
+      Colchagua fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      Coquimbo Unido fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      Deportes Antofagasta jogos '27'->'26'
+      Deportes Antofagasta empates '13'->'12'
+      Deportes Antofagasta gols_pro '31'->'30'
+      Deportes Antofagasta gols_contra '31'->'30'
+      Deportes Antofagasta pontos '29'->'28'
+      Deportes Antofagasta fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      Deportes Concepción jogos '25'->'26'
+      Deportes Concepción empates '5'->'6'
+      Deportes Concepción gols_pro '49'->'50'
+      Deportes Concepción gols_contra '20'->'21'
+      Deportes Concepción pontos '41'->'42'
+      Deportes Concepción fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      Deportes Linares fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      Deportes Ovalle fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      Ferrobádminton fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      Iberia fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      Lota Schwager fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      Municipal de Santiago fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      San Antonio Unido fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      Trasandino fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      Universidad Técnica del Estado fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+      Ñublense fonte 'calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)'->'RSSSF (chile67)'
+  jogos base 14339 novo 14339; ids sumidos []; ids novos []
+  partida_id com outro par/temporada: 1; mando invertido: 0
+    TROCOU 1967-0173 Colchagua 1 1 Deportes Antofagasta -> Colchagua 1 1 Deportes Concepción
+  inversões com placar que não acompanha ou outro campo mudado: []
