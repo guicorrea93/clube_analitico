@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 718 (671 com placar); **gols:** 3316; **gols com autor:** 104 (3%); **cartões:** 0.
 - **Clubes:** 35; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 32 edições; **tabelas publicadas guardadas para conferência:** 192 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 0b347abd.
+- **No banco:** sim; **último commit do pacote:** 0b347abd.
 - **Observação da competição:** a liga nacional da NMIFA: o Invitational Championship e a Men's League (2006/07 a 2011), a M-League Division 1 (2012 a 2020) e a Marianas Soccer League 1 (2021 em diante); um torneio (Spring ou Fall) por edição, dois por ano de 2012 a 2025; 2018 Fall e 2020 Spring abandonadas, sem campeão
 
 ## 2. Edições, fontes e regras

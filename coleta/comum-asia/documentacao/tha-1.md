@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 5867 (5867 com placar); **gols:** 15909; **gols com autor:** 10334 (65%); **cartões:** 0.
 - **Clubes:** 54; **artilheiros:** 29 edições com artilheiro (32 linhas, com empates).
 - **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 441 linhas.
-- **No banco:** sim; **último commit do pacote:** df4383a9.
+- **No banco:** sim; **último commit do pacote:** 70a046d1.
 - **Observação da competição:** Thailand Soccer League (1996/97-1997), Thai Premier League (1998-2000, 2009-2016), Thai League (2001/02-2004/05), Thailand Premier League (2006-2008) e Thai League 1 (2017 em diante)
 
 ## 2. Edições, fontes e regras
@@ -185,7 +185,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Buriram United | Bangkok United |
 | 2025/26 | Buriram United | Port |
 
-**Rebaixados marcados na classificação:** 76 em 27 edições (só onde a tabela publicada marca a queda); quem mais caiu: Navy (6), Police United (4), BBCU (4), Army United (3), TOT (3).
+**Rebaixados marcados na classificação:** 78 em 27 edições (só onde a tabela publicada marca a queda); quem mais caiu: Navy (6), Police United (4), BBCU (4), Army United (3), TOT (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

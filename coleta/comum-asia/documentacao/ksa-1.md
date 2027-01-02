@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 5968 (5968 com placar); **gols:** 17193; **gols com autor:** 15474 (90%); **cartões:** 4801.
 - **Clubes:** 43; **artilheiros:** 27 edições com artilheiro (29 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 670 linhas.
-- **No banco:** sim; **último commit do pacote:** 7130102d.
+- **No banco:** sim; **último commit do pacote:** fdd6edc9.
 - **Observação da competição:** His Majesty's League (1957/58-1973/74, mata-mata), Liga de Classificação (1974/75), Premier League (1975/76-2006/07) e Pro League (2007/08 em diante), como o relatório oficial da federação (2025)
 
 ## 2. Edições, fontes e regras
@@ -42,7 +42,7 @@ cartões, estádio, público e hora).
 
 **Clubes:** 43. Nome árabe com hífen; Al-Hilal, Al-Ittihad, Al-Nassr e Al-Shabab com o nome puro (combinado entre os agentes); os homônimos de clubes de outros países com a cidade (Al-Ahli de Jeddah, Al-Wehda de Meca, Al-Qadsiah de Khobar, Al-Faisaly de Harmah, Al-Khaleej de Saihat, Al-Nahda de Dammam, Al-Ansar de Medina, Al-Najma de Unaizah, Al-Orobah de Sakakah, Al-Arabi de Unaizah, Al-Ain de Al-Baha). As grafias de cada fonte estão no `nomes_fonte` do `clubes.csv` (regras em `coleta/ksa-1/clubes_ksa.py`).
 
-**Regras:** placar oficial, com a prorrogação; jogos decididos fora de campo (`awd`) com o placar dado e o de campo na observação. Os jogos da fase de liga vêm da RSSSF até 2005/06 quando ela tem a fase completa e do ogol nos outros anos (1999/00 em diante); o playoff do título vem sempre da RSSSF. Anos sem os jogos na RSSSF nem no ogol (1977/78-1979/80, 1984/85, 1985/86, 1987/88-1996/97): só a tabela final (e os jogos do playoff que a RSSSF tem). Classificação final: a tabela da fase de liga da RSSSF, com o campeão e o vice oficiais em cima; os números são só da fase de liga (sem o playoff); nos anos em que a RSSSF dá só jogos e pontos (1977/78-1981/82) ou só a ordem (1985/86), o resto fica vazio. Pontos por vitória: 2 até 1992/93, 3 de 1993/94 em diante (tirado das tabelas). `ajuste_pontos`: punições e bônus da tabela da RSSSF. Rebaixado: o marcado na tabela da RSSSF. 1957/58-1973/74: campeão e vice da lista oficial; o jogo da final da Copa do Rei da RSSSF quando ela tem o mesmo par (o rótulo da temporada às vezes é o anterior). Artilheiro: o da lista da página da RSSSF; sem ela, a soma dos gols com autor quando ao menos 95% dos gols têm autor. Datas (D-228, 25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 2 [Oct 20,21]", "[Oct 27,29,30]"; 1997/98 e 1999/00) fica sem data, com "data entre ... (a página dá só o intervalo)" na observação (126 jogos), ou com o dia do ogol quando ele tem o mesmo par e placar dentro do intervalo (78 jogos de 1999/00; em 13 o dia do ogol não é o 1º do intervalo).
+**Regras:** placar oficial, com a prorrogação; jogos decididos fora de campo (`awd`) com o placar dado e o de campo na observação. Os jogos da fase de liga vêm da RSSSF até 2005/06 quando ela tem a fase completa e do ogol nos outros anos (1999/00 em diante); o playoff do título vem sempre da RSSSF. Anos sem os jogos na RSSSF nem no ogol (1977/78-1979/80, 1984/85, 1985/86, 1987/88-1996/97): só a tabela final (e os jogos do playoff que a RSSSF tem). Classificação final: a tabela da fase de liga da RSSSF, com o campeão e o vice oficiais em cima; os números são só da fase de liga (sem o playoff); nos anos em que a RSSSF dá só jogos e pontos (1977/78-1981/82) ou só a ordem (1985/86), o resto fica vazio. Pontos por vitória: 2 até 1992/93, 3 de 1993/94 em diante (tirado das tabelas). `ajuste_pontos`: punições e bônus da tabela da RSSSF. Rebaixado (RC5-600, 02/01/2027): a linha "Relegated" da tabela da RSSSF (a "Relegation Playoff" não conta), o perdedor da repescagem, o "Relegated: X" depois da tabela e a linha de corte com a temporada seguinte (`explicacoes.REBAIXADO`); sem a marca quem ganhou a repescagem (`explicacoes.NAO_REBAIXADO`), com a prova na observação. 1993/94: a 12ª linha da RSSSF ("Al-Ta'ee") é o Ohod (`explicacoes.TABELA_CLUBE`). Nos anos de playoff, os eliminados na mesma fase pela campanha toda (liga e playoff; D-295). Autores: as grafias do mesmo jogador que só diferem por acento, hífen, apóstrofo ou maiúscula ficam juntas no mesmo clube e temporada e em temporadas seguidas no mesmo clube (D-313). 1957/58-1973/74: campeão e vice da lista oficial; o jogo da final da Copa do Rei da RSSSF quando ela tem o mesmo par (o rótulo da temporada às vezes é o anterior). Artilheiro: o da lista da página da RSSSF; sem ela, a soma dos gols com autor quando ao menos 95% dos gols têm autor. Datas (D-228, 25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 2 [Oct 20,21]", "[Oct 27,29,30]"; 1997/98 e 1999/00) fica sem data, com "data entre ... (a página dá só o intervalo)" na observação (126 jogos), ou com o dia do ogol quando ele tem o mesmo par e placar dentro do intervalo (78 jogos de 1999/00; em 13 o dia do ogol não é o 1º do intervalo).
 
 ## 3. Conferência
 
@@ -251,7 +251,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Al-Ittihad | Al-Hilal |
 | 2025/26 | Al-Nassr | Al-Hilal |
 
-**Rebaixados marcados na classificação:** 111 em 43 edições (só onde a tabela publicada marca a queda); quem mais caiu: Ohod (9), Al-Wehda de Meca (9), Al-Raed (8), Al-Ansar de Medina (7), Al-Tai (6).
+**Rebaixados marcados na classificação:** 114 em 47 edições (só onde a tabela publicada marca a queda); quem mais caiu: Ohod (10), Al-Wehda de Meca (9), Al-Ansar de Medina (8), Al-Tai (6), Al-Raed (6).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -380,7 +380,8 @@ CLUBES: nome de exibição -> (cidade, província). REGRAS: (regex sobre a grafi
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ksa-1.md`):
 
-- RC5-343 (baixa) D autores (nomes) — 1998/99 a 2005/06: Mesma página da RSSSF (sau99 a sau06), mesmo jogador | SUGESTÃO: normalizar o nome antes de gravar (comparar sem apóstrofo e aspas; 'al-' -> 'Al-') e unificar pela grafia mais frequente no clube; fonte: https://www.rsssf
+- RC5-600 (alta) B rebaixados (repescagem e 'Relegated:' não lidos) — 1985/86, 1992/93, 1993/94, 1994/95, 1996/97, 1998/99, 2008/09, 2015/16, 2016/17, 2018/19: RSSSF: sau99, sau09, sau2016, sau2017 e sau2019 dão esses clubes em 'Relegation Playoff' (ganharam: estão na temporada seguinte); sau86 (linha de corte depois do 10º e 'Promoted: Al-Raed and Al-Ansar'); sau94 (linha depo
+- RC5-608 (baixa) D autores (acento) — 1980/81, 2002/03, 2003/04: a regra do RC5-343 compara sem apóstrofo, aspas e maiúscula, mas não sem acento (revisao/RC6/AS22/grafias.txt) | SUGESTÃO: comparar também sem acento e unificar pela grafia mais usada; Baldivieso/Balivieso pela lista da 
 
 ## 10. Arquivos e comandos
 

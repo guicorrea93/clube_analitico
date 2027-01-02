@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 694 (694 com placar); **gols:** 2804; **gols com autor:** 1795 (64%); **cartões:** 1343.
 - **Clubes:** 21; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 8 edições; **tabelas publicadas guardadas para conferência:** 81 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 2a055650.
+- **No banco:** sim; **último commit do pacote:** 28521e8f.
 - **Observação da competição:** Philippines Football League (PFL), a liga nacional profissional, desde 2017 (8 edições até 2025/26; 2021 não houve); a UFL (liga de Manila, 2009/10 a 2016), a lista antiga de campeões nacionais (1911 a 2014/15) e as copas não entram
 
 ## 2. Edições, fontes e regras
@@ -225,6 +225,10 @@ País: todos PHI (nenhum convidado de fora na PFL).
 ## 9. Pendências e próximos passos
 
 - nenhuma
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/phi-1.md`):
+
+- PHI1-001 (baixa) C mando — 2024/25: a matriz da Wikipédia en da temporada dá "match_MAH_DHC=0–1" (Maharlika em casa) e "match_DHC_MAH=3–0", como a RSSSF; o ogol e o transfermarkt (PFL1, saison 2024) põem o Cebu em casa nos dois jogos, o que não fecha num t
 
 ## 10. Arquivos e comandos
 

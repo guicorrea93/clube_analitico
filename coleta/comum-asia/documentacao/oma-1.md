@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4087 (4087 com placar); **gols:** 10124; **gols com autor:** 680 (7%); **cartões:** 0.
 - **Clubes:** 40; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 435 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 43947e98.
+- **No banco:** sim; **último commit do pacote:** 797e123c.
 - **Observação da competição:** liga nacional desde 1975/76 pela lista de campeões da RSSSF (Omani League; Oman Mobile League, Oman Elite League e, desde 2013/14, Oman Professional League); de 1975/76 a 1993/94 quase só os campeões
 
 ## 2. Edições, fontes e regras
@@ -25,7 +25,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Clubes:** 40, todos de Omã. Nome na grafia da Wikipédia em inglês, sem "SC"/"Club", com a cidade quando o nome é também de um clube de outro país (Al-Nasr de Salalah, Al-Ittihad de Salalah, Al-Oruba de Sur, Al-Wahda de Sur, Al-Shabab de Barka, Al-Nahda de Buraimi, Al-Salam de Sohar, Al-Shorta de Muscat, Al-Bashaer de Omã). Identidade pela regra D-29 a (motivos no `coleta/oma-1/clubes_oma.py`): Salalah = Al-Hilal (renomeado em 2010; a nota da RSSSF de 2010/11, "Al-Itihad were renamed Salalah", está errada) e o Al-Ittihad de Salalah é outro clube; Muscat = Rowi/Ruwi (fusão com o Al-Bustan no meio de 2003/04; o Muscat fica com a história do Ruwi); Ahli Sidab = Al-Ahli (fusão com o Sidab em 2004; fica com o título de 1981/82); Nizwa = o "Nazwa" de 2002/03 (fusão com o Barkat Al-Moz); Al-Nahda de Buraimi (fusão de 2003 do Buraimi com o Mehdha) separado do Buraimi; confirmados em 24/12: Muscat = Rowi, Ahli Sidab = Al-Ahli, Nizwa = Nazwa.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora ("abd" com a "[replay]" depois, 2014/15). Jogos: a RSSSF (as rodadas, com a data); o ogol em 2025/26 e para conferir; a matriz da Wikipédia em 2010/11 e 2011/12 (sem jogos na RSSSF nem no ogol), com a data e a rodada do Soccerway nos jogos que ele tem (207 dos 264) e dois placares de 2010/11 corrigidos por ele (`explicacoes.MATRIZ_CORRIGE`: com eles a tabela da RSSSF fecha nos 12 clubes). D-228 (25/12/2026): os 15 jogos das rodadas de vários dias da RSSSF ("Round 12 [Feb 20,21]" de 1996/97; "[Jan 27,28]" e "Round 14 [Mar 10-13]" de 1999/00) ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação; nenhuma outra fonte tem esses anos. O mando dos pares que a lista da RSSSF dá com o mesmo clube na frente: pela matriz da Wikipédia ou pelo ogol, quando eles têm o jogo. Os desempates (1994/95, 2011/12, 2012/13 do título; 1998/99 do 2º lugar) e a decisão de 1975/76 em fases próprias. Correções com prova em `coleta/oma-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; 1985/86 em fases (`parte2.py`, só as tabelas). Pontos por vitória tirados da tabela (2 até 1991/92, 3 desde 1994/95). Rebaixado: o marcado na tabela (e o excluído, Dhofar 2023/24). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora ("abd" com a "[replay]" depois, 2014/15). Jogos: a RSSSF (as rodadas, com a data); o ogol em 2025/26 e para conferir; a matriz da Wikipédia em 2010/11 e 2011/12 (sem jogos na RSSSF nem no ogol), com a data e a rodada do Soccerway nos jogos que ele tem (207 dos 264) e dois placares de 2010/11 corrigidos por ele (`explicacoes.MATRIZ_CORRIGE`: com eles a tabela da RSSSF fecha nos 12 clubes). D-228 (25/12/2026): os 15 jogos das rodadas de vários dias da RSSSF ("Round 12 [Feb 20,21]" de 1996/97; "[Jan 27,28]" e "Round 14 [Mar 10-13]" de 1999/00) ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação; nenhuma outra fonte tem esses anos. O mando dos pares que a lista da RSSSF dá com o mesmo clube na frente: pela matriz da Wikipédia ou pelo ogol, quando eles têm o jogo. Os desempates (1994/95, 2011/12, 2012/13 do título; 1998/99 do 2º lugar) e a decisão de 1975/76 em fases próprias. Correções com prova em `coleta/oma-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; 1985/86 em fases (`parte2.py`, só as tabelas). Pontos por vitória tirados da tabela (2 até 1991/92, 3 desde 1994/95). Rebaixado: o marcado na tabela (e o excluído, Dhofar 2023/24); quem caiu no campo e ficou pela desistência ou exclusão de outro fica rebaixado, com a nota (D-319: 2019/20 Oman Club, 2023/24 Bahla); o salvo pela ampliação da liga fica sem a marca, com a nota (2011/12). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
 ## 3. Conferência
 
@@ -246,7 +246,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Al-Seeb | Al-Nahda de Buraimi |
 | 2025/26 | Al-Seeb | Al-Shabab de Barka |
 
-**Rebaixados marcados na classificação:** 71 em 28 edições (só onde a tabela publicada marca a queda); quem mais caiu: Al-Khaburah (5), Ahli Sidab (4), Muscat (4), Oman Club (4), Al-Ittihad de Salalah (4).
+**Rebaixados marcados na classificação:** 73 em 28 edições (só onde a tabela publicada marca a queda); quem mais caiu: Al-Khaburah (5), Oman Club (5), Ahli Sidab (4), Muscat (4), Al-Ittihad de Salalah (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -362,13 +362,6 @@ das páginas da RSSSF e pela lista de campeões da RSSSF (rsssf/omanchamp.html):
 - De 1998/99 a 2002/03 ficam 32 pares com o mesmo mando nos dois jogos (19 em 2002/03). Não há matriz nem ogol nessas temporadas, e o Soccerway e o transfermarkt começam depois. 2001/02 tem só 58 dos 90 jogos, e a tabela final só dos 3 primeiros. Faltaria uma fonte da época: jornais omanenses (Times of Oman, Oman Daily) ou o arquivo do Kooora.
 - As 15 temporadas sem página na RSSSF (1975/76 a 1982/83, 1984/85, 1986/87, 1988/89 a 1990/91, 1992/93 e 1993/94) têm só o campeão. As tabelas de 1987/88, 1991/92, 1995/96 e 1997/98 não têm jogos. A de 1997/98 tem erro na linha do Al-Oruba (a Wikipédia en e a ar dão 9-6-1, que também não fecha). Faltaria o arquivo da Oman Football Association.
 - Falta a cidade (a sede) do Al-Bashaer. Ele é a fusão de 2002 dos clubes de Adam e de Manah, e a região Ad Dakhiliyah já está no pacote (Oman Daily). A assembleia aprovou desfazer a fusão em 21/11/2026: se ela sair, a identidade dos clubes novos terá de ser vista. (Muscat = Rowi, Ahli Sidab = Al-Ahli e Nizwa = Nazwa confirmados em 24/12: jornal Al-Jazirah de 2006, site da federação e Oman Daily; docstring do clubes_oma.py.)
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/oma-1.md`):
-
-- OMA1-001 (alta) B rebaixados sem marca — 2000/01; 2007/08; 2010/11; 2012/13; 2015/16; 2016/17: RSSSF: oman01 "Relegated: Rowi and Boshar" (a tabela não marca); oman08 "NB: Al-Wahda lost promotion/relegation playoff against Sohar"; oman2011 "Fanja 0-1 Muscat / Muscat 1-2 Fanja [aet] NB: Muscat relegated"; oman2013 
-- OMA1-002 (alta) B rebaixado a mais — 2011/12: RSSSF oman2012: "NB: afterwards it was decided to extend the top level to 14 clubs; due to this, Salalah and Al-Masnaa regained their place at the top level". No kuw-1 o caso igual (Kazma 2012/13, "not relegated as top l
-- OMA1-003 (media) D artilheiro de um jogo só — 1994/95: A edição tem 26 jogos por clube e o pacote só tem o desempate do título (Sur 2-1 Al-Seeb): os 3 gols são os do desempate. A regra dos 95% (importar.py, "if gols_ed and autores_ed >= 0.95 * gols_ed") conta só os gols dos 
-- OMA1-004 (media) D grafias do mesmo jogador — 1998/99 a 2004/05: Na página da RSSSF o mesmo jogador aparece com grafias diferentes de uma rodada para outra; a artilharia por clube no painel vai dividir o jogador (como na QAT1-005) | SUGESTÃO: dicionário de grafias (variante -> nome) p
 
 ## 10. Arquivos e comandos
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 7391 (7389 com placar); **gols:** 18693; **gols com autor:** 18659 (100%); **cartões:** 25492.
 - **Clubes:** 26; **artilheiros:** 44 edições com artilheiro (44 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** 579d7606.
+- **No banco:** sim; **último commit do pacote:** e3706d73.
 - **Observação da competição:** K League (1983-2012) e K League 1 (2013 em diante)
 
 ## 2. Edições, fontes e regras
@@ -223,7 +223,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Jeonbuk Hyundai Motors | Daejeon Hana Citizen |
 | 2026 | FC Seoul | Daejeon Hana Citizen |
 
-**Rebaixados marcados na classificação:** 24 em 14 edições (só onde a tabela publicada marca a queda); quem mais caiu: Gwangju FC (3), Sangju Sangmu (3), Daegu FC (2), Daejeon Hana Citizen (2), Gyeongnam FC (2).
+**Rebaixados marcados na classificação:** 25 em 15 edições (só onde a tabela publicada marca a queda); quem mais caiu: Gwangju FC (3), Sangju Sangmu (3), Daegu FC (2), Daejeon Hana Citizen (2), Gyeongnam FC (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -293,7 +293,7 @@ Registradas em `coleta/kor-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **1998_1_29:** 1-1 na prorrogação e 5-5 nos pênaltis; o estádio de Cheonan não tinha refletores para seguir com as cobranças e o jogo foi decidido no sorteio, que o Chunan Ilhwa Chunma (Seongnam FC) ganhou (Wikipédia em coreano, 1998년 K리그 e 1998년 K리그의 경기 결과; RSSSF: "5TK5", e a tabela dá a vitória ao Chunan)
 
-### Saídas da liga que não foram rebaixamento comum (`OBS_CLASSIFICACAO`, 8)
+### Saídas da liga que não foram rebaixamento comum (`OBS_CLASSIFICACAO`, 9)
 
 - **1984 · Kookmin Bank:** saiu da liga depois de 1984 (time amador de banco)
 - **1985 · Hallelujah FC:** saiu da liga depois de 1985 (virou amador)
@@ -303,6 +303,7 @@ Registradas em `coleta/kor-1/explicacoes.py`; cada uma também aparece no relat�
 - **2010 · Gwangju Sangmu:** o time do Exército mudou para Sangju em 2011 (Sangju Sangmu, outro código na K League)
 - **2012 · Sangju Sangmu:** rebaixado por decisão da liga (o time do Exército não cumpria as regras de clube); abandonou o resto da temporada (14 derrotas por W.O.)
 - **2020 · Sangju Sangmu:** rebaixado por decisão da liga: o time do Exército mudou para Gimcheon e recomeçou na K League 2 (Gimcheon Sangmu, outro código na K League)
+- **2026 · Gwangju FC:** 12º; ganhou a repescagem contra o Seoul E-Land (2º da repescagem da K League 2): 1-1 em 09/12 e 2-1 na prorrogação em 12/12/2026, e ficou na K League 1 (Wikipédia en, 2026 K League 1, e ko, 2026년 K리그1)
 
 ### Jogos decididos fora de campo (placar oficial; o de campo no gols_texto) (`AWD`, 2)
 
@@ -347,11 +348,6 @@ CLUBES: código -> (nome de exibição, cidade, província). Código que falta a
 - 150 estrangeiros de antes de 2013 seguem com o nome romanizado do hangul (aproximação; a maioria só com cartões, ou sem artigo em inglês na Wikipédia em coreano). Lista no relatório. Fonte que resolveria: a página de jogador do site da K League (não achei a chamada de dados) ou a súmula com os cartões.
 - 958 jogos de antes de 2013 sem rodada (o portal não dá; a rodada sai da ordem dos jogos de cada clube quando os dois batem); classificacao_rodada só de 2013 em diante. A Wikipédia em coreano tem a rodada do calendário de 1984 a 2012, mas ela difere da rodada por ordem em 647 jogos: falta decidir qual regra vale.
 - Estádios: nome traduzido por regra do hangul do portal (cidade + tipo: 월드컵 World Cup Stadium, 종합 Sports Complex...); cidade dos jogos em branco (o portal só dá o estádio; dá para fazer uma tabela estádio -> cidade com os 85 estádios, mas falta decidir os nomes antigos de cidade: Masan, Jinhae, Iri, Chungmu). O Sangmu de 1985 fica sem cidade (time do Exército, sem sede).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/kor-1.md`):
-
-- RC5-353 (media) C data — 1987: a RSSSF dá '1987/04/25 POSCO Atoms 1-5 Yukong Elephants [Pohang]' e '1987/04/22 Lucky-Goldstar 1-0 POSCO Atoms [Olympic Stadium, Seoul]'; a Wikipédia ko também dá 25/04 (a coleta avisou no recado) | SUGESTÃO: 1987-0017 e
-- RC5-354 (baixa) D autores (fonte do gol) — 1990: o mesmo caso do RC5-332, que não estava na lista dos 24 (a coleta avisou no recado) | SUGESTÃO: fonte 'RSSSF e Wikipédia ko (1990년 K리그의 경기 결과)' nesse gol; fonte: https://ko.wikipedia.org/wiki/1990년_K리그의_경기_결과 ; mexer em:
 
 ## 10. Arquivos e comandos
 

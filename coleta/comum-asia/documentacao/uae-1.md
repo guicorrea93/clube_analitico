@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ## 1. O que temos
 
-- **Edições:** 53, de 1973/74 a 2025/26; 21 sem jogos.
-- **Jogos:** 4581 (4581 com placar); **gols:** 14679; **gols com autor:** 11693 (80%); **cartões:** 5209.
+- **Edições:** 53, de 1973/74 a 2025/26; 20 sem jogos.
+- **Jogos:** 4701 (4701 com placar); **gols:** 14969; **gols com autor:** 11693 (78%); **cartões:** 5209.
 - **Clubes:** 23; **artilheiros:** 21 edições com artilheiro (21 linhas, com empates).
 - **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 528 linhas.
-- **No banco:** sim; **último commit do pacote:** 9f1d5512.
+- **No banco:** sim; **último commit do pacote:** 9b8f6fc4.
 - **Observação da competição:** UAE Football League (1973/74-2007/08) e UAE Pro League (2008/09 em diante); 1973/74 declarado oficial em 2001
 
 ## 2. Edições, fontes e regras
@@ -19,22 +19,22 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ```
 
-**Edições:** 53, de 1973/74 a 2025/26 (escopo aprovado pelo Guilherme em 25/11/2026): UAE Football League até 2007/08 e UAE Pro League depois. O título de 1973/74 (Al-Oroba, hoje Sharjah) era "experimental" e foi declarado oficial pela federação em 2001. 1990/91 (Guerra do Golfo) e 2019/20 (covid) sem campeão. Os torneios regionais de antes de 1973 ficam de fora. Campeão e vice: a lista da Wikipédia em inglês ("UAE Pro League"), igual à da RSSSF (`uaechamp.html`) nas 53 temporadas. Títulos: Al-Ain 15, Shabab Al-Ahli 9, Al-Wasl 8, Sharjah 6, Al-Wahda 4, Al-Nasr 3, Al-Shabab 3, Al-Jazira 3.
+**Edições:** 53, de 1973/74 a 2025/26 (escopo aprovado pelo Guilherme em 25/11/2026): UAE Football League até 2007/08 e UAE Pro League depois. O título de 1973/74 (Al-Oroba, hoje Sharjah) era "experimental" e foi declarado oficial pela federação em 2001. 1990/91 (Guerra do Golfo) e 2019/20 (covid) sem campeão. Os torneios regionais de antes de 1973 ficam de fora. Campeão e vice: a lista da Wikipédia em inglês ("UAE Pro League"), igual à da RSSSF (`uaechamp.html`) nas 53 temporadas; em 2003/04 o vice é o Shabab Al-Ahli, 2º do grupo do título (D-309, 02/01/2027; a lista dá o Al-Shabab). Títulos: Al-Ain 15, Shabab Al-Ahli 9, Al-Wasl 8, Sharjah 6, Al-Wahda 4, Al-Nasr 3, Al-Shabab 3, Al-Jazira 3.
 
-**Fontes:** RSSSF (`data/coleta/uae-1/rsssf/`, pasta `tablesu/` do site: tabelas de vários anos de 1973/74 a 1996/97, a tabela de confrontos de 1993/94 e os jogos de 1997/98 a 2024/25, com autores dos gols até 2005/06); ogol (competição "liga-emiradense", jogos de 2006/07 a 2025/26: `data/coleta/uae-1/ogol/` e `data/cache/ogol-uae-1/`, para os escudos); Wikipédia em inglês (campeões e vices; identidade dos clubes); site oficial da liga (uaeproleague.ae, 2008/09 em diante: `data/coleta/uae-1/uaepl/` e `data/cache/uaepl-uae-1/`, `baixar_uaepl.py`): estádio dos jogos de 2020/21 em diante (até 2019/20 o site repete em todos os jogos o estádio de hoje de cada clube, como o Hazza bin Zayed, inaugurado em 2014, para o Al-Ain de 2008/09: fica sem), gols com autor e cartões de 2018/19 em diante (a linha do tempo de cada jogo; antes as páginas vêm vazias) e conferência de placares, mandos e datas; transfermarkt (datas, `data/coleta/uae-1/transfermarkt/<ano>.json`, e as rodadas, `gols_<ano>.json` e `baixar_tm_gols.py`: autores dos gols de 2010/11 a 2017/18; o transfermarkt não tem a liga antes de 2010/11). A ESPN não tem a liga; o FBref e o worldfootball bloqueiam o download (403), e o Kooora novo não tem os anos antigos.
+**Fontes:** RSSSF (`data/coleta/uae-1/rsssf/`, pasta `tablesu/` do site: tabelas de vários anos de 1973/74 a 1996/97, a tabela de confrontos de 1993/94 e os jogos de 1996/97 a 2024/25 (1996/97: as 18 rodadas da 1ª fase, sem o dia, e as 10 da 2ª, que fecham as duas tabelas; RC5-605), com autores dos gols até 2005/06); ogol (competição "liga-emiradense", jogos de 2006/07 a 2025/26: `data/coleta/uae-1/ogol/` e `data/cache/ogol-uae-1/`, para os escudos); Wikipédia em inglês (campeões e vices; identidade dos clubes); site oficial da liga (uaeproleague.ae, 2008/09 em diante: `data/coleta/uae-1/uaepl/` e `data/cache/uaepl-uae-1/`, `baixar_uaepl.py`): estádio dos jogos de 2020/21 em diante (até 2019/20 o site repete em todos os jogos o estádio de hoje de cada clube, como o Hazza bin Zayed, inaugurado em 2014, para o Al-Ain de 2008/09: fica sem), gols com autor e cartões de 2018/19 em diante (a linha do tempo de cada jogo; antes as páginas vêm vazias) e conferência de placares, mandos e datas; transfermarkt (datas, `data/coleta/uae-1/transfermarkt/<ano>.json`, e as rodadas, `gols_<ano>.json` e `baixar_tm_gols.py`: autores dos gols de 2010/11 a 2017/18; o transfermarkt não tem a liga antes de 2010/11). A ESPN não tem a liga; o FBref e o worldfootball bloqueiam o download (403), e o Kooora novo não tem os anos antigos.
 
 **Clubes:** 23. Nome árabe com hífen, na grafia do ogol; homônimos com a cidade (Al-Wahda de Abu Dhabi, Al-Nasr de Dubai, Al-Shabab de Dubai, Al-Arabi de Umm Al Quwain, Al-Urooba de Fujairah). Identidade (decisão do Guilherme, 25/11): o Shabab Al-Ahli continua o Al-Ahli de Dubai (fusão de 2017 com o Al-Shabab e o Dubai CSC, que ficam separados); Sharjah = Al-Oroba; Emirates Club = Oman Club (Ras Al Khaimah, 1969); Khor Fakkan = Al-Khaleej (1981); o Al-Shaab fica separado. Regras em `coleta/uae-1/clubes_uae.py`.
 
-**Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação. Jogos: da RSSSF até 2005/06 e do ogol de 2006/07 em diante; onde os dois discordam, fica o placar que fecha a tabela da RSSSF (e o `awd` da RSSSF vale sobre o ogol); mando corrigido onde o ogol põe o mesmo clube em casa nos dois turnos e o site oficial dá o outro (`OGOL_MANDO`: 1 jogo em 2008/09 e 5 em 2009/10; a RSSSF confirma 5); data do ogol trocada pela do site oficial quando a RSSSF dá a mesma (26 jogos de 2008/09). Rodada com intervalo de datas na RSSSF ("[Sep 11-15]", "[Dec 5,6]"; 1997/98 e 1999/00): jogo sem data, com "data entre ... (a página dá só o intervalo)" (D-228, 25/12/2026). Classificação: a tabela da RSSSF, com o campeão e o vice oficiais em cima (1997/98: a 2ª fase e depois a 1ª; 2003/04: o grupo final e os playoffs de classificação). Pontos por vitória tirados da tabela: 2 até 1994/95 (a tabela de 1987/88 fecha com 3) e 3 de 1995/96 em diante; bônus e punições em `ajuste_pontos`. Desempate do título (fase "Desempate do título", fora da tabela) em 1989/90, 1993/94 e 2005/06. Rebaixado: o marcado na tabela da RSSSF. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor, conferida com a ficha da temporada na Wikipédia en (2008/09 em diante; a diferença vai para a observação da edição); em 2011/12, 2016/17, 2020/21, 2022/23 e 2025/26, o do site oficial da liga (notícia "Golden Boot Legends"), que confere com a Wikipédia en (D-75, `ARTILHEIRO_OFICIAL`). 1998/99: a tabela da RSSSF dá 58 gols contra ao Sharjah e não soma (657 pró, 655 contra); a classificação fica com os 60 dos jogos (`TABELA_RSSSF`).
+**Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação. Jogos: da RSSSF até 2005/06 e do ogol de 2006/07 em diante; onde os dois discordam, fica o placar que fecha a tabela da RSSSF (e o `awd` da RSSSF vale sobre o ogol); mando corrigido onde o ogol põe o mesmo clube em casa nos dois turnos e o site oficial dá o outro (`OGOL_MANDO`: 1 jogo em 2008/09 e 5 em 2009/10; a RSSSF confirma 5); data do ogol trocada pela do site oficial quando a RSSSF dá a mesma (26 jogos de 2008/09). Rodada com intervalo de datas na RSSSF ("[Sep 11-15]", "[Dec 5,6]"; 1997/98 e 1999/00): jogo sem data, com "data entre ... (a página dá só o intervalo)" (D-228, 25/12/2026). Classificação: a tabela da RSSSF, com o campeão e o vice oficiais em cima (1997/98: a 2ª fase e depois a 1ª; 2003/04: o grupo final e os playoffs de classificação). Pontos por vitória tirados da tabela: 2 até 1994/95 (a tabela de 1987/88 fecha com 3) e 3 de 1995/96 em diante; bônus e punições em `ajuste_pontos`. Desempate do título (fase "Desempate do título", fora da tabela) em 1989/90, 1993/94 e 2005/06. Rebaixado (RC5-601, 02/01/2027): a linha "Relegated" da tabela da RSSSF (a "Relegation Playoff" não conta), o perdedor da repescagem e quem ficou na 2ª divisão pela 2ª fase de 1996/97 (`explicacoes.REBAIXADO`); sem a marca quem ganhou a repescagem (`explicacoes.NAO_REBAIXADO`), com a prova na observação. Autores: as grafias do mesmo jogador que só diferem por acento, hífen, espaço, apóstrofo ou maiúscula ficam juntas no mesmo clube e temporada e em temporadas seguidas no mesmo clube (D-313). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor, conferida com a ficha da temporada na Wikipédia en (2008/09 em diante; a diferença vai para a observação da edição); em 2011/12, 2016/17, 2020/21, 2022/23 e 2025/26, o do site oficial da liga (notícia "Golden Boot Legends"), que confere com a Wikipédia en (D-75, `ARTILHEIRO_OFICIAL`). 1998/99: a tabela da RSSSF dá 58 gols contra ao Sharjah e não soma (657 pró, 655 contra); a classificação fica com os 60 dos jogos (`TABELA_RSSSF`).
 
 ## 3. Conferência
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 31.
+- **Edições em que todas as tabelas fecham com os jogos:** 32.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
-- **Edições sem tabela para conferir** (22): 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97, 2003/04.
-- **Edições com menos jogos que o esperado:** 1989/90 (1 de 182), 1993/94 (91 de 90), 2004/05 (160 de 182), 2005/06 (133 de 132), 2019/20 (133 de 182).
+- **Edições sem tabela para conferir** (21): 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 2003/04.
+- **Edições com menos jogos que o esperado:** 1989/90 (1 de 182), 1993/94 (91 de 90), 1996/97 (120 de 90), 2004/05 (160 de 182), 2005/06 (133 de 132), 2019/20 (133 de 182).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -44,7 +44,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 7 | 3 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 567 | 53% | 0% | 84% | 0% | 0% | 0% | 55% | 0.0 |
+| 1990s | 10 | 687 | 45% | 0% | 87% | 0% | 0% | 0% | 47% | 0.0 |
 | 2000s | 10 | 1297 | 100% | 0% | 95% | 0% | 0% | 0% | 51% | 0.0 |
 | 2010s | 10 | 1621 | 100% | 0% | 100% | 0% | 0% | 0% | 99% | 0.6 |
 | 2020s | 6 | 1092 | 100% | 0% | 100% | 100% | 0% | 0% | 100% | 3.9 |
@@ -111,7 +111,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1992/93: pontos corridos, 12 clubes (sem jogos: só a tabela final)
 - 1993/94: pontos corridos, 10 clubes; desempate do título
 - 1994/95 a 1995/96: pontos corridos, 10 clubes (sem jogos: só a tabela final)
-- 1996/97: duas fases de pontos corridos (10 clubes e depois 6, com bônus; sem jogos: só as tabelas)
+- 1996/97: duas fases de pontos corridos (10 clubes e depois 6, com bônus)
 - 1997/98: duas fases de pontos corridos (10 clubes e depois 8, com bônus)
 - 1998/99 a 2002/03: pontos corridos, 12 clubes
 - 2003/04: dois grupos de 6, grupo final de 4 e playoffs de classificação
@@ -147,7 +147,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997/98: duas fases: a 1ª com 10 clubes; os 8 primeiros foram à 2ª com bônus de 3, 2 e 1 ponto aos três primeiros da 1ª fase (o bônus está no ajuste_pontos); Al-Ain: +1 ponto(s) na tabela da RSSSF (bônus da 1ª fase); Sharjah: +2 ponto(s) na tabela da RSSSF (bônus da 1ª fase); Al-Wahda de Abu Dhabi: +3 ponto(s) na tabela da RSSSF (bônus da 1ª fase)
 - 1999/00: Al-Ain: +1 ponto(s) na tabela da RSSSF (punição ou bônus); Al-Nasr de Dubai: +4 ponto(s) na tabela da RSSSF (punição ou bônus); Al-Wahda de Abu Dhabi: +3 ponto(s) na tabela da RSSSF (punição ou bônus); Al-Wasl: +2 ponto(s) na tabela da RSSSF (punição ou bônus)
 - 2000/01: Ittihad Kalba: -1 ponto(s) na tabela da RSSSF (punição ou bônus)
-- 2003/04: fase de grupos (2 grupos de 6), grupo final dos 2 primeiros de cada grupo e playoffs de ida e volta pelo 5º, 7º, 9º e 11º lugares; sem rebaixamento
+- 2003/04: fase de grupos (2 grupos de 6), grupo final dos 2 primeiros de cada grupo e playoffs de ida e volta pelo 5º, 7º, 9º e 11º lugares; sem rebaixamento; vice: Shabab Al-Ahli (D-309, 02/01/2027), 2º da tabela do grupo do título na RSSSF (uae04: 13 pontos contra 7 do Al-Shabab; D-74) e um dos dois clubes da vaga na Liga dos Campeões da AFC de 2005 na Wikipédia en (2003–04 UAE Football League), com o Al-Ain; a lista de campeões da Wikipédia en dá o Al-Shabab
 - 2004/05: a RSSSF tem 160 dos 182 jogos da fase de liga
 - 2007/08: Hatta x Al-Dhafra: placar da RSSSF (o ogol dá 2-1)
 - 2008/09: Al-Wahda de Abu Dhabi x Al-Jazira: mando corrigido (o ogol dá Al-Jazira 1-1 Al-Wahda de Abu Dhabi em 2008-09-19); Al-Shabab de Dubai x Al-Wasl: placar da RSSSF (o ogol dá 3-2); site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 92, a 1 dia em 11 e a 2 ou 3 dias em 3 (o pacote fica com as suas); 26 data(s) do ogol trocadas pela do site, igual à da RSSSF
@@ -217,7 +217,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2000/01 | Al-Wahda de Abu Dhabi | Shabab Al-Ahli |
 | 2001/02 | Al-Ain | Al-Jazira |
 | 2002/03 | Al-Ain | Al-Wahda de Abu Dhabi |
-| 2003/04 | Al-Ain | Al-Shabab de Dubai |
+| 2003/04 | Al-Ain | Shabab Al-Ahli |
 | 2004/05 | Al-Wahda de Abu Dhabi | Al-Ain |
 | 2005/06 | Shabab Al-Ahli | Al-Wahda de Abu Dhabi |
 | 2006/07 | Al-Wasl | Al-Wahda de Abu Dhabi |
@@ -241,7 +241,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Shabab Al-Ahli | Sharjah |
 | 2025/26 | Al-Ain | Shabab Al-Ahli |
 
-**Rebaixados marcados na classificação:** 66 em 32 edições (só onde a tabela publicada marca a queda); quem mais caiu: Emirates Club (9), Ittihad Kalba (8), Al-Fujairah (5), Baniyas (5), Al-Shaab (4).
+**Rebaixados marcados na classificação:** 67 em 34 edições (só onde a tabela publicada marca a queda); quem mais caiu: Emirates Club (9), Ittihad Kalba (7), Al-Shaab (5), Al-Fujairah (5), Baniyas (5).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -304,9 +304,9 @@ minúsculas) -> nome. Grafia sem regra é erro (de propósito).
 ## 8. O que não deu para coletar
 
 - **Fora do pacote:** a Copa do Presidente, a Copa da Liga, a Supercopa, a 2ª divisão, a repescagem e a "Super League" de 1995/96 (torneio dos 6 primeiros depois da liga, ganho pelo Al-Nasr; o campeão oficial é o Sharjah, 1º da liga).
-- **Edições sem jogos:** 21 (1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97).
-- **Edições sem jogos** (21): 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97.
-- **Décadas com menos da metade dos gols com autor:** 1970s, 1980s.
+- **Edições sem jogos:** 20 (1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96).
+- **Edições sem jogos** (20): 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96.
+- **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 1990s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s.
 - Estatísticas de jogo (chutes, faltas, escanteios): não coletadas.
 
@@ -319,7 +319,9 @@ minúsculas) -> nome. Grafia sem regra é erro (de propósito).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uae-1.md`):
 
-- RC5-344 (baixa) D autores (nomes) — 1998/99 a 2004/05: Mesma página da RSSSF (uae99 a uae05) e o site oficial | SUGESTÃO: a mesma normalização do AS11-N02; fonte: https://www.rsssf.org/tablesu/uae05.html ; mexer em: coleta/uae-1/ler_rsssf.py e coleta/uae-1/importar.py (nomes
+- RC5-601 (alta) B rebaixados (repescagem não lida) — 1991/92, 1997/98, 1999/00, 2000/01: RSSSF uae92 ('Relegation Playoff: Kalba Utd. 1-1 Al Emirates [aet, 5-4 pen]': o Kalba fica, o Emirates cai), uae98 ('Promoted: Al-Khaleej, Bani Yas (remain in first division)', pela Promotion/Relegation League), uae00 (E
+- RC5-605 (media) C jogos (edição sem jogos) — 1996/97: a RSSSF uae97 (data/coleta/uae-1/rsssf/uae97.html) tem as 18 rodadas da 1ª fase (90 jogos) e as 10 da 2ª fase (30 jogos, com os dias das rodadas), que fecham as duas tabelas; algumas marcadas '[inferred]' | SUGESTÃO: imp
+- RC5-609 (baixa) D autores (acento e hífen) — 1998/99 a 2025/26: revisao/RC6/AS22/grafias.txt; a regra do RC5-344 não compara sem acento e hífen | SUGESTÃO: comparar também sem acento, hífen e espaço; fonte: https://www.rsssf.org/tablesu/uae99.html ; mexer em: coleta/uae-1/importar.py
 
 ## 10. Arquivos e comandos
 

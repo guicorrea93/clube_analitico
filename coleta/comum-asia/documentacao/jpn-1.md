@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 12390 (12390 com placar); **gols:** 34614; **gols com autor:** 28086 (81%); **cartões:** 31790.
 - **Clubes:** 41; **artilheiros:** 61 edições com artilheiro (72 linhas, com empates).
 - **Classificação final:** 61 edições; **tabelas publicadas guardadas para conferência:** 1058 linhas.
-- **No banco:** sim; **último commit do pacote:** 5e73b311.
+- **No banco:** sim; **último commit do pacote:** bed3578d.
 - **Observação da competição:** Japan Soccer League (JSL, amadora, 1965 a 1991/92) e J.League/J1 (1993 em diante); 1992 sem liga
 
 ## 2. Edições, fontes e regras
@@ -371,6 +371,10 @@ REGRAS: (regex sobre a chave do nome, nome de exibição). A chave é o nome em 
 - 1966, 1971 e 1973: a tabela de confrontos da RSSSF não fecha com a tabela final por 1 a 4 gols num confronto (há duas células possíveis; explicado na edição). A Wikipédia ja confirma a tabela final, mas não tem os placares. Só o livro oficial da JSL ou jornais da época resolveriam.
 - 1977 e 1979: em 38 empates (21 em 1977 e 17 em 1979) a página não diz quem ganhou a disputa de pênaltis, e as vitórias e derrotas nos pênaltis da tabela final permitem mais de uma resposta. Nos 25 decididos pela tabela (1978 inteiro), falta o placar da disputa. Fonte que resolveria: o livro oficial da JSL ou jornais da época.
 - J1: de 1993 a 2005 a ESPN não tem lances, e de 2006 a 2015 marca pouquíssimos pênaltis. Por isso os pênaltis desses anos seguem quase todos como 'normal', e 280 gols contra seguem sem o nome (188 de 1993 a 2005, 92 de 2006 a 2018). De 2016 em diante faltam só os jogos em que a lista de gols da ESPN não fecha com a da J.League (0 a 19 por ano). Fonte que resolveria: a página de cada jogo no ogol (marca pênalti e o autor do gol contra; tem 1993-1996 e 2004-2025, uns 8 mil jogos, não baixados) ou no transfermarkt.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/jpn-1.md`):
+
+- RC5-606 (baixa) C data (D-259) — 2009, 2024: Wikipédia ja 'Jリーグの試合中止例' (cache data/cache/revisao/RC6/AS22/jawiki_Jleague_chushi.txt): 2009 rodada 25 em 12/09/2009 19:04 (1-3, 22.323, parado aos 74' pela chuva) e completado em 07/10/2009 (3.895); 2024 rodada 28 em 2
 
 ## 10. Arquivos e comandos
 

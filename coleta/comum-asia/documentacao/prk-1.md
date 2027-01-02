@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 41, de 1985 a 2025/26; 34 sem jogos.
 - **Jogos:** 419 (419 com placar); **gols:** 1086; **gols com autor:** 18 (2%); **cartões:** 0.
-- **Clubes:** 23; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
-- **Classificação final:** 19 edições; **tabelas publicadas guardadas para conferência:** 86 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 33bc7e5a.
+- **Clubes:** 26; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Classificação final:** 20 edições; **tabelas publicadas guardadas para conferência:** 86 linhas.
+- **No banco:** sim; **último commit do pacote:** 7e5b683b.
 - **Observação da competição:** liga nacional desde 1985 (Technical Innovation Contest até 2009, Highest Class Football League de 2010 a 2017, DPR Korea Premier Football League desde 2017/18); a maioria das edições só com o campeão; 2019/20 abandonada; 2020/21 não disputada; 1984 (só na Wikipédia) e a era 1947-1960 fora
 
 ## 2. Edições, fontes e regras
@@ -23,7 +23,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/prk-1/rsssf/`, pasta `tablesn/`: a lista de campeões, 24 páginas de temporada e a lista de datas de fundação `nkorfound.html`; nenhuma página tem autores de gol); Wikipédia em inglês (artigo da liga, com a lista de campeões e os artilheiros; artigos das temporadas: tabelas em 1995, 2011, 2012, 2013, 2014 e de 2017/18 a 2019/20, a matriz de resultados de 2017/18, caixas de jogo em 2007, 2012, 2013 e nos anos recentes; os artigos dos clubes, em `data/coleta/prk-1/wikipedia/clubes/`); ogol (competição "campeonato-da-coreia-do-norte", id 3037: só os campeões, nenhuma edição tem jogos; `data/coleta/prk-1/ogol/` e `data/cache/ogol-prk-1/`).
 
-**Clubes:** 23, todos da Coreia do Norte (país novo no banco: PRK). Nome na romanização da RSSSF e da Wikipédia, sem "Sports Club" e sem os sinais do McCune-Reischauer. Identidade pela regra D-29 a (motivos no `coleta/prk-1/clubes_prk.py`): April 25 = Central Sports Training School SC (o time do Exército); Pyongyang City = Pyongyang Club (1991) = Pyongyang Municipal = Pyongyang SC; Kyonggongopsong = Kyonggongop = Ministry of Light Industry; Kigwancha = Locomotive (Sinuiju); Amnokgang = Amrokgang = Amrokkang; Chadongcha = Jadongcha (1995) = Chandongcha, o campeão de 1989 (mesmo nome em coreano, 자동차, e mesma cidade, Chongjin; confirmado pela RSSSF da Copa da Ásia de 1989/90). Sobaeksu, Ryomyong e Jebi (também militares) ficam separados do April 25.
+**Clubes:** 26, todos da Coreia do Norte (país novo no banco: PRK). Nome na romanização da RSSSF e da Wikipédia, sem "Sports Club" e sem os sinais do McCune-Reischauer. Identidade pela regra D-29 a (motivos no `coleta/prk-1/clubes_prk.py`): April 25 = Central Sports Training School SC (o time do Exército); Pyongyang City = Pyongyang Club (1991) = Pyongyang Municipal = Pyongyang SC; Kyonggongopsong = Kyonggongop = Ministry of Light Industry; Kigwancha = Locomotive (Sinuiju); Amnokgang = Amrokgang = Amrokkang; Chadongcha = Jadongcha (1995) = Chandongcha, o campeão de 1989 (mesmo nome em coreano, 자동차, e mesma cidade, Chongjin; confirmado pela RSSSF da Copa da Ásia de 1989/90). Sobaeksu, Ryomyong e Jebi (também militares) ficam separados do April 25.
 
 **Regras:** placar da RSSSF; jogos sem placar ("-", "bt", "probably won") ficam de fora, contados na observação da edição. Data: só quando a página dá um dia; os dois dias do fim de semana ("[Dec 2,3]") e os intervalos ("[Sep 1-16]") ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação (D-228); o dia com "?" ("[Mar 20?]") fica, com "data incerta (a página: 20/03?)" (D-246; sem data se põe um clube com 2 jogos no mesmo dia). Em 2017/18 o mando dos jogos que a lista da RSSSF dá com o mesmo clube em casa nos dois turnos e os 10 jogos que ela não tem saem da matriz de resultados da Wikipédia. Autores dos gols: as caixas de jogo da Wikipédia (2012 e 2013), só quando estão todos (os incompletos ficam em `gols_texto`). Classificação: a tabela da RSSSF, com o pódio da lista de campeões em cima; nas edições só com o pódio, o pódio sem números (menos o campeão, quando a página os dá). Pontos por vitória tirados da tabela (3 em todas as que têm números). Artilheiros: o artigo da liga na Wikipédia (de 2017/18 em diante; sem o número de gols em 2021/22 e 2024/25). Correções com prova em `coleta/prk-1/explicacoes.py`.
 
@@ -132,7 +132,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2005: a RSSSF tem só a "second phase" ("Regional Football Games", de 2 de maio a 25 de junho), com o April 25, o Amnokgang e o Pyongyang City nos três primeiros; o título do ano é do Pyongyang City (lista da RSSSF, Wikipédia e ogol)
 - 2006: a RSSSF só tem o campeão e o 3º (Kigwancha); o Kyonggongopsong "reportedly finished 6th"
 - 2007: decisão do Guilherme (23/12/2026): campeão o Pyongyang City, como a lista da RSSSF, a Wikipédia e o ogol (a final do "technical innovation contest of the A class teams", de fevereiro a março: Pyongyang 2-0 Amnokgang). A página da RSSSF de 2007 traz também uma fase final de 19 de maio, com 6 clubes, e diz "Champions: Amnokgang Sports Group"; a semifinal Amnokgang x Kyonggongopsong ("Amrokgang bt Ministry of Light Industry") só tem o vencedor, o Amnokgang: fica de fora; dos grupos só se sabe "Group A 2. Pyongyang City" e "Group B 1. Amrokgang"
-- 2009: a página da RSSSF de 2009 só tem as copas; a Wikipédia diz que o Chadongcha e o Wolmido caíram
+- 2009: a página da RSSSF de 2009 só tem as copas; o Chadongcha e o Wolmido caíram (Wikipédia; as linhas deles ficam sem posição e sem números, regra comum (e))
 - 2010: a liga teve seis "rounds" (torneios) ao longo do ano; a lista da RSSSF dá o pódio do 4º (April 25, Sobaeksu, Amnokgang; junho e julho). Os 20 resultados conhecidos do 3º (maio, parte do Pochonbo Torch Prize) ficam de fora
 - 2011: a liga teve seis "rounds" e um quadrangular final dos 4 primeiros em novembro (a tabela da RSSSF e da Wikipédia, sem os jogos). A "Final Ranking" da página da RSSSF e o artigo da liga na Wikipédia põem o Kigwancha em 2º; a lista de campeões da RSSSF segue o quadrangular (Sobaeksu 2º, Amnokgang 3º)
 - 2012: 12º Festival Esportivo do Povo, em outubro: dois grupos (8 e 9 clubes), semifinais, 3º lugar e final, pela Wikipédia (a página da RSSSF de 2012 só tem os outros torneios do ano: Mangyongdae Prize, Pochonbo Torch Prize e o Technical Innovation Contest de junho e julho, ganho pelo Rimyongsu). As tabelas dos grupos são as dos resultados conhecidos (13 e 15 jogos), sem as datas; as tabelas dos grupos da Wikipédia ("update 1 November 2012", fonte KCTV) são a soma dos resultados conhecidos, menos os gols pró do Maebong (12; os 8 jogos dão 17) e do Rimyongsu (13; os jogos dão 18): os gols contra de todos e os pró dos outros 15 clubes fecham com os jogos, então os dois números são erro de digitação da tabela. A classificação usa a soma dos jogos; tabelas_publicadas fica com o número da Wikipédia
@@ -209,7 +209,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | April 25 | Sobaeksu |
 | 2025/26 | Ryomyong | — |
 
-**Rebaixados marcados na classificação:** 1 em 1 edições (só onde a tabela publicada marca a queda); quem mais caiu: Kalmaegi (1).
+**Rebaixados marcados na classificação:** 10 em 9 edições (só onde a tabela publicada marca a queda); quem mais caiu: Chadongcha (1), Wolmido (1), Myohyangsan (1), Ryongaksan (1), Chobyong (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -292,6 +292,11 @@ de datas de fundação da RSSSF (rsssf/nkorfound.html) e pelas tabelas das tempo
 ## 9. Pendências e próximos passos
 
 - nenhuma
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/prk-1.md`):
+
+- PRK1-001 (media) B rebaixados — 2013: a Wikipédia en (2013 DPR Korea Football League, infobox: "relegated = Myohyangsan") é a mesma prova, de uma fonte só, que pôs o Kalmaegi rebaixado em 2018/19 (explicacoes.REBAIXADO); o critério ficou diferente nas duas t
+- PRK1-002 (media) B rebaixados — 2009; 2014; 2015; 2021/22; 2022/23; 2023/24; 2024/25: rebaixados conhecidos: 2021/22 Jebi (RSSSF nkor2022: "NB: Jebi were apparently relegated and Ponghwasan promoted") e 2022/23 Ponghwasan (RSSSF nkor2023: "NB: Ponghwasan were apparently relegated and Jebi promoted"); pela
 
 ## 10. Arquivos e comandos
 

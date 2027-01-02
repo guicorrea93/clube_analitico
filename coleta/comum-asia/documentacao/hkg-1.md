@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 115, de 1908/09 a 2025/26; 76 sem jogos.
 - **Jogos:** 2707 (2707 com placar); **gols:** 9294; **gols com autor:** 4055 (44%); **cartões:** 0.
-- **Clubes:** 122; **artilheiros:** 12 edições com artilheiro (15 linhas, com empates).
+- **Clubes:** 122; **artilheiros:** 14 edições com artilheiro (22 linhas, com empates).
 - **Classificação final:** 98 edições; **tabelas publicadas guardadas para conferência:** 1091 linhas.
-- **No banco:** ainda não; **último commit do pacote:** bcec07cb.
+- **No banco:** sim; **último commit do pacote:** c7d97a96.
 - **Observação da competição:** liga desde 1908/09 (Hong Kong First Division League até 2013/14; Hong Kong Premier League de 2014/15 em diante); de 1942 a 1945 não houve campeonato (a guerra); antes de 1995/96 só as tabelas (e o campeão nos anos sem tabela); a federação só reconhece os títulos desde 1945 (RSSSF), mas os de antes da guerra entram, como na Wikipédia e no South China
 
 ## 2. Edições, fontes e regras
@@ -25,14 +25,14 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Clubes:** 122. Nome sem o patrocinador, com "(Hong Kong)" quando o nome é genérico ou já é de um clube de outro país (Police, Army, Rangers, Royal Navy, Royal Air Force, Royal Engineers, Eastern, Citizen...). Antes da guerra cada regimento e cada navio é um clube. Identidade pela regra D-29 a (motivos no `coleta/hkg-1/clubes_hkg.py`): Sun Hei = Michelotti = Voicelink = Golden (o Michelotti confirmado na Wikipédia zh); Double Flower = Instant-Dict; Sea Bee = Ernest Borel; Po Chai Pills = Lai Sun; Rangers (Hong Kong) = Buler/Bulova/Biu Chun Rangers (o clube de 1958); Fourway Rangers (Fourway Athletics, 2008/09 a 2011/12) ≠ Rangers; Metro Gallery (Yokohama FC Hong Kong, YFCMD, Dreams Metro Gallery; a compra da vaga do Fourway em 2012) ≠ Fourway Rangers; Hong Kong Pegasus = TSW/Sun Pegasus; Tai Po = Wofoo Tai Po; Southern District = Royal/KC Southern; Resources Capital = Tai Chung; Dreams (Hong Kong) = Biu Chun Glory Sky ≠ Hong Kong Sapling (2011/12); os três times chineses "Xiangxue Pharmaceutical" (2001/02, 2002/03 e 2003/04, 2004/05) são clubes à parte. Os times de clubes da China continental levam o país CHN.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados ficam de fora (2009/10, 2013/14 e 2019/20, os de quem foi excluído ou desistiu); jogo abandonado e jogado de novo: fica o novo. Jogos: a RSSSF; o ogol em 2011/12 (conferido com as caixas de jogo da Wikipédia); a matriz da Wikipédia em 2010/11 (sem a data). Correções com prova em `coleta/hkg-1/explicacoes.py` (placares virados nas tabelas de confrontos de 1997/98 e 1999/2000 e na rodada 7 de 2000/01, que fecham as tabelas da RSSSF). Classificação: a tabela final da RSSSF, com o campeão e o vice da lista em cima; nas temporadas em fases, a final e os grupos (parte2.py). Pontos por vitória tirados da tabela (2 até 1986/87, 3 de 1987/88 em diante; em 1987/88 e 1988/89 o empate decidido nos pênaltis valia 2 pontos ao vencedor, que ficam em `ajuste_pontos`). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados ficam de fora (2009/10, 2013/14 e 2019/20, os de quem foi excluído ou desistiu); jogo abandonado e jogado de novo: fica o novo. Jogos: a RSSSF; o ogol em 2011/12 (conferido com as caixas de jogo da Wikipédia); a matriz da Wikipédia em 2010/11, com a data e a rodada do transfermarkt (e o Tuen Mun 0-3 Tai Po dele, que fecha a tabela da RSSSF). Correções com prova em `coleta/hkg-1/explicacoes.py` (placares virados nas tabelas de confrontos de 1997/98 e 1999/2000 e na rodada 7 de 2000/01, que fecham as tabelas da RSSSF). Classificação: a tabela final da RSSSF, com o campeão e o vice da lista em cima; nas temporadas em fases, a final e os grupos (parte2.py). Pontos por vitória tirados da tabela (2 até 1986/87, 3 de 1987/88 em diante; em 1987/88 e 1988/89 o empate decidido nos pênaltis valia 2 pontos ao vencedor, que ficam em `ajuste_pontos`). Rebaixado: o marcado na página, conferido contra a temporada seguinte (quem caiu e ficou pela vaga de outro clube fica com a marca e a nota, D-319; o salvo pela ampliação da liga fica sem a marca, com a nota). Artilheiro só com duas fontes que batem no nome e nos gols (D-75): a soma dos gols com autor (ao menos 95% dos gols com autor) conferida com a Wikipédia zh, ou as listas das Wikipédias en e zh (D-312). Grafias do mesmo autor no mesmo clube e temporada juntas (acento, caixa, apóstrofo, hífen, a sobra "*" da página).
 
 ## 3. Conferência
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 27.
-- **Edições com alguma tabela divergente** (5; motivo no relatório, na edição): 1995/96, 1996/97, 1997/98, 1998/99, 2010/11.
+- **Edições em que todas as tabelas fecham com os jogos:** 28.
+- **Edições com alguma tabela divergente** (4; motivo no relatório, na edição): 1995/96, 1996/97, 1997/98, 1998/99.
 - **Edições sem tabela para conferir** (83): 1908/09, 1909/10, 1910/11, 1911/12, 1912/13, 1913/14, 1914/15, 1915/16, 1916/17, 1917/18, 1918/19, 1919/20, 1920/21, 1921/22, 1922/23, 1923/24, 1924/25, 1925/26, 1926/27, 1927/28, 1928/29, 1929/30, 1930/31, 1931/32, 1932/33, 1933/34, 1934/35, 1935/36, 1936/37, 1937/38, 1938/39, 1939/40, 1940/41, 1941/42, 1945/46, 1946/47, 1947/48, 1948/49, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1954/55, 1955/56, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95.
 - **Edições com menos jogos que o esperado:** 1947/48 (1 de 209), 1982/83 (1 de 90), 1989/90 (1 de 72), 1990/91 (2 de 90).
 
@@ -53,7 +53,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 10 | 2 | 0% | 0% | 50% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 420 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 823 | 100% | 0% | 73% | 59% | 0% | 54% | 54% | 0.0 |
-| 2010s | 10 | 824 | 89% | 4% | 89% | 75% | 0% | 71% | 69% | 0.0 |
+| 2010s | 10 | 824 | 100% | 4% | 100% | 75% | 0% | 71% | 69% | 0.0 |
 | 2020s | 6 | 501 | 100% | 0% | 100% | 41% | 0% | 41% | 40% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
@@ -304,23 +304,23 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2003/04: Nancheng Real Estate x Buler Rangers foi abandonado aos 31 minutos com 0-1, por violência, e a derrota por 0-3 foi dada aos dois ("awarded 0-3 loss to both"); a lista da RSSSF põe o Nancheng Real Estate como mandante nos dois jogos com o Sunray Cave (0-0 e 3-0); fica a lista
 - 2004/05: autores dos gols de 44 jogo(s) pelas caixas de jogo do artigo da Wikipédia (118 gols)
 - 2006/07: autores dos gols de 74 jogo(s) pelas caixas de jogo do artigo da Wikipédia (246 gols)
-- 2007/08: autores dos gols de 77 jogo(s) pelas caixas de jogo do artigo da Wikipédia (282 gols)
-- 2008/09: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando); autores dos gols de 137 jogo(s) pelas caixas de jogo do artigo da Wikipédia (502 gols)
-- 2009/10: o Tuen Mun Progoal foi desclassificado em novembro de 2009 e os jogos dele foram anulados (RSSSF: "disqualified; all results annulled"): fica fora da tabela e dos jogos; a tabela e a caixa de jogo da Wikipédia dão Tai Chung (Resources Capital) 0-3 South China em 16/05/2010 (South China 13-3-2, 51-21; Tai Chung 4-6-8, 14-27); a RSSSF, o ogol e a matriz de resultados da Wikipédia dão 1-1, que fica (talvez um jogo dado depois; nenhuma fonte diz); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 84 jogo(s) pelas caixas de jogo do artigo da Wikipédia (275 gols)
-- 2010/11: jogos da matriz de resultados da Wikipédia: a tabela da RSSSF dá ao Tai Po 37-21 e ao Tuen Mun 16-30; a matriz dá 36-22 e 17-29 (um gol a mais para o Tuen Mun num dos dois Tai Po x Tuen Mun, sem mudar o resultado); fica a matriz; jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data
-- 2011/12: Hong Kong Sapling x Hong Kong Pegasus: placar da Wikipédia (o ogol dá 2-0); Tai Po x South China: placar da Wikipédia (o ogol dá 0-0); autores dos gols de 54 jogo(s) pelas caixas de jogo do artigo da Wikipédia (191 gols)
-- 2012/13: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 84 jogo(s) pelas caixas de jogo do artigo da Wikipédia (317 gols)
+- 2007/08: autores dos gols de 77 jogo(s) pelas caixas de jogo do artigo da Wikipédia (282 gols); autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
+- 2008/09: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando); autores dos gols de 137 jogo(s) pelas caixas de jogo do artigo da Wikipédia (502 gols); autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
+- 2009/10: o Tuen Mun Progoal foi desclassificado em novembro de 2009 e os jogos dele foram anulados (RSSSF: "disqualified; all results annulled"): fica fora da tabela e dos jogos; a tabela e a caixa de jogo da Wikipédia dão Tai Chung (Resources Capital) 0-3 South China em 16/05/2010 (South China 13-3-2, 51-21; Tai Chung 4-6-8, 14-27); o transfermarkt também dá 0-3 (20ª rodada); a RSSSF, o ogol, a matriz de resultados da Wikipédia e o Soccerway (int.soccerway.com, premier-league-2009-2010) dão 1-1, que fica (a tabela da RSSSF fecha com ele; talvez um jogo dado depois; nenhuma fonte diz); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 84 jogo(s) pelas caixas de jogo do artigo da Wikipédia (275 gols)
+- 2010/11: jogos da matriz de resultados da Wikipédia, com a data e a rodada do transfermarkt (HKG1-004); o Tuen Mun x Tai Po de 25/09/2010 é 0-3 pelo transfermarkt (a matriz dá 1-2), e com ele os jogos fecham a tabela da RSSSF (Tai Po 37-21, Tuen Mun 16-30; HKG1-003); o Tai Po x Hong Kong FC é 0-0 no transfermarkt, mas o 1-1 da matriz fecha a tabela da RSSSF e fica; jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data; 90 jogo(s) com a data e a rodada do transfermarkt (a matriz da Wikipédia não tem a data)
+- 2011/12: Hong Kong Sapling x Hong Kong Pegasus: placar da Wikipédia (o ogol dá 2-0); Tai Po x South China: placar da Wikipédia (o ogol dá 0-0); autores dos gols de 54 jogo(s) pelas caixas de jogo do artigo da Wikipédia (191 gols); autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
+- 2012/13: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 84 jogo(s) pelas caixas de jogo do artigo da Wikipédia (317 gols); autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
 - 2013/14: o Tuen Mun e o Happy Valley foram excluídos em janeiro de 2014 e os jogos deles foram anulados (RSSSF: "excluded; all results annulled"): ficam fora da tabela e dos jogos; o "Season Playoff" das vagas da Ásia fica fora; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 73 jogo(s) pelas caixas de jogo do artigo da Wikipédia (264 gols)
-- 2014/15: o "Season Playoff" das vagas da Ásia fica fora; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 65 jogo(s) pelas caixas de jogo do artigo da Wikipédia (228 gols)
-- 2015/16: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 68 jogo(s) pelas caixas de jogo do artigo da Wikipédia (213 gols)
+- 2014/15: o "Season Playoff" das vagas da Ásia fica fora; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 65 jogo(s) pelas caixas de jogo do artigo da Wikipédia (228 gols); autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
+- 2015/16: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 68 jogo(s) pelas caixas de jogo do artigo da Wikipédia (213 gols); autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
 - 2016/17: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
-- 2017/18: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 90 jogo(s) pelas caixas de jogo do artigo da Wikipédia (302 gols)
-- 2018/19: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 85 jogo(s) pelas caixas de jogo do artigo da Wikipédia (325 gols)
+- 2017/18: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 90 jogo(s) pelas caixas de jogo do artigo da Wikipédia (302 gols); autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
+- 2018/19: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 85 jogo(s) pelas caixas de jogo do artigo da Wikipédia (325 gols); autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
 - 2019/20: a liga parou em março de 2020 pela covid-19 e voltou em 19/09/2020; Wofoo Tai Po, HK Pegasus, Yuen Long e BC Rangers desistiram (Tai Po em 29/05, os outros em 30/04) e os jogos deles foram anulados (RSSSF: "all their results were annulled"): a tabela oficial tem 6 clubes e 10 jogos cada, e o Kitchee é o campeão; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 28 jogo(s) pelas caixas de jogo do artigo da Wikipédia (99 gols)
 - 2020/21: autores dos gols de 64 jogo(s) pelas caixas de jogo do artigo da Wikipédia (221 gols); classificação: o grupo do título (1º ao 4º) e o de baixo (5º ao 8º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo
 - 2021/22: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 15 jogo(s) pelas caixas de jogo do artigo da Wikipédia (65 gols); sem campeão: abandonada em 25/02/2022 pela covid-19 depois de 4 rodadas (RSSSF: "abandoned"); a classificação é a tabela no momento do abandono
-- 2022/23: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 85 jogo(s) pelas caixas de jogo do artigo da Wikipédia (286 gols)
-- 2023/24: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 31 jogo(s) pelas caixas de jogo do artigo da Wikipédia (110 gols)
+- 2022/23: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 85 jogo(s) pelas caixas de jogo do artigo da Wikipédia (286 gols); autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 5 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
+- 2023/24: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 31 jogo(s) pelas caixas de jogo do artigo da Wikipédia (110 gols); autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 11 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
 - 2024/25: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2025/26: classificação: o grupo do título (1º ao 5º) e o de baixo (6º ao 10º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo
 
@@ -482,7 +482,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Tai Po | Lee Man |
 | 2025/26 | Kitchee | Tai Po |
 
-**Rebaixados marcados na classificação:** 98 em 55 edições (só onde a tabela publicada marca a queda); quem mais caiu: Hong Kong FC (15), Police (Hong Kong) (7), Caroline Hill (5), Army (Hong Kong) (4), Rangers (Hong Kong) (4).
+**Rebaixados marcados na classificação:** 100 em 56 edições (só onde a tabela publicada marca a queda); quem mais caiu: Hong Kong FC (15), Police (Hong Kong) (7), Caroline Hill (5), Army (Hong Kong) (4), Rangers (Hong Kong) (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -526,8 +526,8 @@ Registradas em `coleta/hkg-1/explicacoes.py`; cada uma também aparece no relat�
 - **1998/99:** a tabela da primeira fase da RSSSF dá ao South China 6-4-4, 24-15, e ao Instant-Dict 4-4-6, 22-28; a tabela de confrontos dá 5-5-4, 23-17, e 4-5-5, 24-27: a diferença é o Instant-Dict x South China de 30/08/1998, 2-2 na tabela de confrontos, que a tabela conta como vitória do South China por 3-0 (talvez um jogo dado, sem a marca); fica o 2-2
 - **2000/01:** na primeira fase a lista da RSSSF põe o mesmo mandante nos dois jogos do Instant-Dict com o Orient & Yee Hope Union e nos dois do South China com o Orient & Yee Hope Union; fica a lista (a Wikipédia não tem a matriz de resultados)
 - **2003/04:** a lista da RSSSF põe o Nancheng Real Estate como mandante nos dois jogos com o Sunray Cave (0-0 e 3-0); fica a lista
-- **2009/10:** a tabela e a caixa de jogo da Wikipédia dão Tai Chung (Resources Capital) 0-3 South China em 16/05/2010 (South China 13-3-2, 51-21; Tai Chung 4-6-8, 14-27); a RSSSF, o ogol e a matriz de resultados da Wikipédia dão 1-1, que fica (talvez um jogo dado depois; nenhuma fonte diz)
-- **2010/11:** jogos da matriz de resultados da Wikipédia: a tabela da RSSSF dá ao Tai Po 37-21 e ao Tuen Mun 16-30; a matriz dá 36-22 e 17-29 (um gol a mais para o Tuen Mun num dos dois Tai Po x Tuen Mun, sem mudar o resultado); fica a matriz
+- **2009/10:** a tabela e a caixa de jogo da Wikipédia dão Tai Chung (Resources Capital) 0-3 South China em 16/05/2010 (South China 13-3-2, 51-21; Tai Chung 4-6-8, 14-27); o transfermarkt também dá 0-3 (20ª rodada); a RSSSF, o ogol, a matriz de resultados da Wikipédia e o Soccerway (int.soccerway.com, premier-league-2009-2010) dão 1-1, que fica (a tabela da RSSSF fecha com ele; talvez um jogo dado depois; nenhuma fonte diz)
+- **2010/11:** jogos da matriz de resultados da Wikipédia, com a data e a rodada do transfermarkt (HKG1-004); o Tuen Mun x Tai Po de 25/09/2010 é 0-3 pelo transfermarkt (a matriz dá 1-2), e com ele os jogos fecham a tabela da RSSSF (Tai Po 37-21, Tuen Mun 16-30; HKG1-003); o Tai Po x Hong Kong FC é 0-0 no transfermarkt, mas o 1-1 da matriz fecha a tabela da RSSSF e fica
 
 ### Identidade dos clubes
 
@@ -630,6 +630,17 @@ inglês (data/coleta/hkg-1/wikipedia/clubes/, consulta de 23/12/2026) e pelas ta
 
 - Faltam os autores dos gols antes de 2004/05 e em parte de 2004/05, 2006/07, 2011/12, 2013/14 e 2023/24. 2016/17, 2024/25 e 2025/26 ficam sem nenhum, porque a Wikipédia não tem caixas de jogo. As súmulas da HKFA (hkfa.com) resolveriam, e trariam os cartões.
 - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Po Chai Pills; Lai Sun.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/hkg-1.md`):
+
+- HKG1-001 (media) D artilheiro (grafia) — 2012/13: Wikipédia zh (香港甲組足球聯賽, 歷屆神射手): 2012－13 麥基 (McKee), 太陽飛馬 (Sun Pegasus), 16 gols; juntando as duas grafias, a soma do pacote também dá 16 | SUGESTÃO: juntar "Mckee" em "McKee" (os 2 gols) e o artilheiro de 2012/13 = McKee
+- HKG1-002 (baixa) D artilheiros de uma fonte só (D-75) — 2007/08 a 2022/23 (12 edições): Wikipédia zh (a lista 歷屆神射手 até 2012/13 e o 射手榜 de cada temporada da Premier League, com a referência do hkfa.com): confere nome e número em 13 das 15 linhas (2007/08 Detinho 19; 2008/09 Giovane 18; 2009/10 Cahê 14; 2015
+- HKG1-003 (media) C placar (fonte nova) — 2010/11: transfermarkt (gesamtspielplan, saison_id 2010): Tuen Mun 0-3 Tai Po em 25/09/2010; com o 0-3 o Tai Po fica 37-21 e o Tuen Mun 16-30, exatamente a tabela da RSSSF (hk2011). O transfermarkt não foi tentado | SUGESTÃO: 201
+- HKG1-004 (baixa) C datas (fonte nova) — 2010/11: transfermarkt (saison_id 2010): os 90 jogos com data e rodada (de 04/09/2010 a 23/05/2011); 72 casados pelo par de clubes e pelo placar, 70 com o mesmo placar (o 201011-0086 é a HKG1-003; o Tai Po 1-1 Hong Kong FC da mat
+- HKG1-005 (baixa) C placar em aberto (4ª fonte) — 2009/10: transfermarkt (saison_id 2009, 20ª rodada): Tai Chung 0-3 South China em 16/05/2010. Ficam 3 fontes para cada lado; a RSSSF fecha a tabela dela com o 1-1 e a Wikipédia fecha a dela com o 0-3. Não muda campeão nem rebaixa
+- HKG1-006 (baixa) B rebaixado no campo que ficou (D-269) — 1982/83; 1990/91: RSSSF hk83: "NB: South China not relegated after Police refused promotion"; hk91: "9.Sing Tao ... Relegated" e "NB: Lai Sun withdrew for 1991/92". Os dois caíram no campo e ficaram pela vaga de outro clube (recusa do ace
+- HKG1-007 (baixa) B salvo pela ampliação, sem nota — 2005/06; 2012/13: RSSSF hk06: "South China were originally relegated (Hong Kong 08 being exempt from relegation) but reprieved due to the extension"; hk2013: linha de corte depois do 8º e "NB: Yokohama FC not relegated as top level extend
+- HKG1-008 (baixa) D grafias do mesmo jogador — 2007/08 a 2025/26: a regra de juntar grafias no mesmo clube e temporada (e a D-313 entre temporadas); o caso do McKee muda o artilheiro (HKG1-001) | SUGESTÃO: juntar os 27 pares (fica a grafia mais usada); os 20 "nome dentro do outro" só c
 
 ## 10. Arquivos e comandos
 

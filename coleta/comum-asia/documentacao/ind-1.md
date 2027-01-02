@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 38, de 1996/97 a 2025/26; 0 sem jogos.
 - **Jogos:** 4295 (4294 com placar); **gols:** 11105; **gols com autor:** 3083 (28%); **cartões:** 0.
-- **Clubes:** 56; **artilheiros:** 10 edições com artilheiro (10 linhas, com empates).
+- **Clubes:** 56; **artilheiros:** 11 edições com artilheiro (11 linhas, com empates).
 - **Classificação final:** 38 edições; **tabelas publicadas guardadas para conferência:** 467 linhas.
-- **No banco:** ainda não; **último commit do pacote:** c542cfbd.
+- **No banco:** sim; **último commit do pacote:** 09fd3c0e.
 - **Observação da competição:** a liga nacional desde 1996/97: a National Football League (1996/97 a 2006/07), a I-League (2007/08 a 2021/22) e a Indian Super League (desde 2014; não oficial de 2014 a 2016); de 2017/18 a 2021/22 as duas ligas dividiram o 1º nível e cada uma é uma edição da temporada ("2017/18 I-League" e "2017/18 ISL"); desde 2022/23 a ISL é a única 1ª divisão
 
 ## 2. Edições, fontes e regras
@@ -39,9 +39,9 @@ Uso como biblioteca: EDICOES (lista de dicts), por_temporada(tp).
 
 **Fontes:** - RSSSF (`data/coleta/ind-1/rsssf/`, pasta `tablesi/`): uma página por temporada, com a NFL/I-League (âncora `nfl1`; em 2020/21 e 2021/22 `nflreg`, `nflch`/`champ` e `nflrel`/`releg`) e a ISL (`circreg` e `circpo`). Têm a tabela e os jogos com a data. Os autores vêm de 1997/98 a 2008/09, com o local de 2006/07 em diante. 2010/11, 2011/12 e a ISL de 2025/26 só têm a tabela. - ogol: as competições "i-league" (id 643) e "liga-indiana" (id 2732), em `data/coleta/ind-1/ogol/` e `data/cache/ogol-ind-1/`. São a base de 2010/11, 2011/12 e 2025/26 e conferem as outras edições. - Wikipédia em inglês: os artigos das temporadas, com as tabelas e, na maioria, a matriz de resultados; os artigos dos clubes (`wikipedia/clubes/`); a lista de campeões.
 
-**Clubes:** 56, todos da Índia. A identidade segue a regra D-29 a; os motivos estão no `coleta/ind-1/clubes_ind.py`: - fusão (D-29 a 4, decisão do Guilherme): Mohun Bagan = Mohun Bagan AC = ATK Mohun Bagan = Mohun Bagan Super Giant; - clube à parte: o ATK (Atlético de Kolkata, 2014-2020), encerrado em 2020, com os 3 títulos dele; - troca de nome ou de dono (o mesmo clube): East Bengal (Quess, SC e Emami East Bengal); Punjab FC = Minerva Punjab; United SC = Chirag United = Prayag United; Viva Kerala = Chirag Kerala; JCT = JCT Mills; Mahindra United = Mahindra & Mahindra; - mudança de cidade (D-29 a 1, o mesmo clube): Odisha FC = Delhi Dynamos; Sporting Club Delhi = Hyderabad FC; Indian Arrows = AIFF XI = Pailan Arrows; - outro clube: FC Pune City ≠ Hyderabad FC; Pune FC ≠ FC Pune City; Mumbai FC ≠ Mumbai City; Chennai City FC ≠ Chennaiyin FC; - o Mohammedan leva a cidade ("Mohammedan de Calcutá"), porque o de Daca (Bangladesh) é outro clube.
+**Clubes:** 56, todos da Índia. A identidade segue a regra D-29 a; os motivos estão no `coleta/ind-1/clubes_ind.py`: - fusão (D-29 a 4, decisão do Guilherme): Mohun Bagan = Mohun Bagan AC = ATK Mohun Bagan = Mohun Bagan Super Giant; - clube à parte: o ATK (Atlético de Kolkata, 2014-2020), encerrado em 2020, com os 3 títulos dele; - troca de nome ou de dono (o mesmo clube): East Bengal (Quess, SC e Emami East Bengal); Punjab FC = Minerva Punjab; United SC = Chirag United = Prayag United; Viva Kerala = Chirag Kerala; JCT = JCT Mills; Mahindra United = Mahindra & Mahindra; - mudança de cidade (D-29 a 1, o mesmo clube, com o nome e a cidade de época na observação das linhas): Odisha FC = Delhi Dynamos (Nova Délhi, 2014 a 2018/19); Sporting Club Delhi = Hyderabad FC (Hyderabad, 2019/20 a 2024/25); Indian Arrows = AIFF XI = Pailan Arrows; - outro clube: FC Pune City ≠ Hyderabad FC; Pune FC ≠ FC Pune City; Mumbai FC ≠ Mumbai City; Chennai City FC ≠ Chennaiyin FC; - o Mohammedan leva a cidade ("Mohammedan de Calcutá"), porque o de Daca (Bangladesh) é outro clube.
 
-**Regras:** - Placar oficial. O jogo dado (`awd`) fica com o placar dado. O abandonado com derrota aos dois (Salgaocar x Air India, 1996/97) fica sem placar, com `awd` e a derrota contada aos dois. - Pênaltis e prorrogação do playoff pelo colchete da RSSSF ("[aet, 2-4 pen]", na ordem mandante-visitante). - Classificação: a tabela final da RSSSF. - Nas edições de playoff, é a da fase de liga, com o campeão e o vice em cima. - NFL 1996/97 e 1998/99: a última fase em cima e os eliminados abaixo; os números somam as fases. - I-League 2020/21 e 2021/22: o grupo do título e o do rebaixamento, com os pontos acumulados, como a RSSSF. - Pontos: 3 por vitória. - Artilheiro: o que a RSSSF publica (`explicacoes.ARTILHEIRO_RSSSF`); nas outras edições, a soma dos gols com autor quando ao menos 95% dos gols têm autor. - Correções com prova: `coleta/ind-1/explicacoes.py`.
+**Regras:** - Placar oficial. O jogo dado (`awd`) fica com o placar dado. O abandonado com derrota aos dois (Salgaocar x Air India, 1996/97) fica sem placar, com `awd` e a derrota contada aos dois. - Pênaltis e prorrogação do playoff pelo colchete da RSSSF ("[aet, 2-4 pen]", na ordem mandante-visitante). - Classificação: a tabela final da RSSSF. - Nas edições de playoff, é a da fase de liga, com o campeão e o vice em cima. - NFL 1996/97 e 1998/99: a última fase em cima e os eliminados abaixo; os números somam as fases. - I-League 2020/21 e 2021/22: o grupo do título e o do rebaixamento, com os pontos acumulados, como a RSSSF. - Pontos: 3 por vitória. - Rebaixado: o marcado na tabela, conferido contra a temporada seguinte; o rebaixamento revogado pela AIFF (Aizawl 2015/16, Churchill Brothers 2017/18, NEROCA 2020/21) fica sem a marca, com a nota (D-319). - Artilheiro só com duas fontes (D-75): o que a RSSSF publica (`explicacoes.ARTILHEIRO_RSSSF`, e a lista de artilheiros da RSSSF, indiatops); nas outras edições, a soma dos gols com autor quando ao menos 95% dos gols têm autor; as duas conferidas com a caixa da temporada na Wikipédia en (`explicacoes.ARTILHEIRO_CONFERE`). - Grafias do mesmo autor no mesmo clube e temporada juntas (acento, caixa, espaço, apóstrofo, hífen). - Correções com prova: `coleta/ind-1/explicacoes.py`.
 
 ## 3. Conferência
 
@@ -172,14 +172,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Observações das edições:**
 
 - 1996/97: primeira liga nacional ("Philips National League"): dois grupos de 6 em turno único (de dezembro de 1996 a janeiro de 1997; a RSSSF dá só os dias de cada rodada) e a segunda fase com os 4 primeiros de cada grupo, em turno e returno, sem os pontos da primeira; Segunda fase: em 13 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (Dempo x Salgaocar, JCT x Churchill Brothers, JCT x Indian Bank, JCT x Dempo...); o ogol também (13 deles); sem outra fonte do mando, fica a ordem da RSSSF
-- 1997/98: Churchill Brothers x Mahindra United (1998-01-08): divergência: a RSSSF e o ogol dão 08/01/1998, o mesmo dia do FC Kochin x Mahindra United (4ª rodada); pela rodada (a 9ª, de 25 a 30/01) deve ser 28/01, mas fica a data das duas fontes; Liga: em 17 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (JCT x Churchill Brothers, Salgaocar x Mahindra United, Air India x Mohun Bagan, JCT x East Bengal...); o ogol também (17 deles); sem outra fonte do mando, fica a ordem da RSSSF
-- 1998/99: dois grupos de 6 em turno e returno e a "Super League" com os 3 primeiros de cada, em turno e returno (o primeiro turno em Margao e o segundo em Calcutá), sem os pontos da primeira fase; Segunda fase: em 2 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (Salgaocar x FC Kochin, JCT x FC Kochin); o ogol também (2 deles); sem outra fonte do mando, fica a ordem da RSSSF
-- 1999/00: Liga: em 2 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (East Bengal x Tollygunge Agragami, FC Kochin x State Bank of Travancore); sem outra fonte do mando, fica a ordem da RSSSF
-- 2002/03: Liga: em 1 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (East Bengal x Tollygunge Agragami); o ogol também (1 deles); sem outra fonte do mando, fica a ordem da RSSSF
+- 1997/98: Churchill Brothers x Mahindra United (1998-01-08): divergência: a RSSSF e o ogol dão 08/01/1998, o mesmo dia do FC Kochin x Mahindra United (4ª rodada); pela rodada (a 9ª, de 25 a 30/01) deve ser 28/01, mas fica a data das duas fontes; Liga: em 17 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (JCT x Churchill Brothers, Salgaocar x Mahindra United, Air India x Mohun Bagan, JCT x East Bengal...); o ogol também (17 deles); sem outra fonte do mando, fica a ordem da RSSSF; autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 4 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
+- 1998/99: dois grupos de 6 em turno e returno e a "Super League" com os 3 primeiros de cada, em turno e returno (o primeiro turno em Margao e o segundo em Calcutá), sem os pontos da primeira fase; Segunda fase: em 2 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (Salgaocar x FC Kochin, JCT x FC Kochin); o ogol também (2 deles); sem outra fonte do mando, fica a ordem da RSSSF; autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
+- 1999/00: Liga: em 2 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (East Bengal x Tollygunge Agragami, FC Kochin x State Bank of Travancore); sem outra fonte do mando, fica a ordem da RSSSF; autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
+- 2001/02: autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
+- 2002/03: Liga: em 1 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (East Bengal x Tollygunge Agragami); o ogol também (1 deles); sem outra fonte do mando, fica a ordem da RSSSF; autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
+- 2003/04: autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
 - 2005/06: o Fransa-Pax abandonou o campeonato depois do primeiro turno (o dono acusou a federação de querer rebaixar o clube; o artigo do clube dá 30/01/2006): o jogo com o Air-India de 03/02/2006 foi dado 0-3 ("Fransa dns") e os 9 do returno não foram disputados (RSSSF: "n/p"); o Fransa-Pax fica na tabela com os 9 jogos; Liga: em 2 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (Dempo x Mahindra United, Dempo x Air India); o ogol também (2 deles); sem outra fonte do mando, fica a ordem da RSSSF
-- 2006/07: a última NFL (a RSSSF já conta como I-League, a Wikipédia ainda como NFL)
+- 2006/07: a última NFL (a RSSSF já conta como I-League, a Wikipédia ainda como NFL); autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)
 - 2007/08: primeira I-League (a RSSSF chama de "12th National Football League")
-- 2008/09: Mahindra United x Dempo (2009-01-19): corrigido: a RSSSF dá "19-Jan-08", mas a temporada começou em 26/09/2008; o worldfootball.net (calendário do Mahindra United na I-League 2008/2009) dá 19/01/2009, Mahindra United 3-1 Dempo; Mumbai FC x Mohammedan de Calcutá (2009-01-20): corrigido: a RSSSF dá "20-Jan-08", mas a temporada começou em 26/09/2008 (e os dois clubes subiram para a I-League de 2008/09); o worldfootball.net dá 20/01/2009, Mumbai FC 3-0 Mohammedan; Vasco Sports Club: +9 ponto(s) na tabela (RSSSF; punição)
+- 2008/09: Mahindra United x Dempo (2009-01-19): corrigido: a RSSSF dá "19-Jan-08", mas a temporada começou em 26/09/2008; o worldfootball.net (calendário do Mahindra United na I-League 2008/2009) dá 19/01/2009, Mahindra United 3-1 Dempo; Mumbai FC x Mohammedan de Calcutá (2009-01-20): corrigido: a RSSSF dá "20-Jan-08", mas a temporada começou em 26/09/2008 (e os dois clubes subiram para a I-League de 2008/09); o worldfootball.net dá 20/01/2009, Mumbai FC 3-0 Mohammedan
 - 2010/11: jogos pelo ogol (a RSSSF só tem a tabela final)
 - 2011/12: jogos pelo ogol (a RSSSF só tem a tabela final)
 - 2012/13: o Mohun Bagan perdeu 12 pontos pelo jogo contra o East Bengal (9 de dezembro de 2012), abandonado com 1-0 para o East Bengal no intervalo, quando um jogador do Mohun Bagan foi atingido por um objeto atirado pela própria torcida e o time não voltou: o jogo foi dado ao East Bengal por 3-0 (o Mohun Bagan foi excluído e readmitido em 15/01/2013, com a perda dos pontos); Mohun Bagan: -12 ponto(s) na tabela (RSSSF; punição)
@@ -269,7 +271,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
-- 2008/09: Vasco Sports Club +9
 - 2012/13: Mohun Bagan -12
 - 2018/19 I-League: Real Kashmir +1
 - 2018/19 I-League: Punjab FC +1
@@ -278,9 +279,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/ind-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 1)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
 
 - **india98.html · nfl1 · 1:** «1.Mohun Bagan        18  9  6  2 20-10 34» → «1.Mohun Bagan        18  9  7  2 20-10 34»: a tabela da RSSSF dá 9-6-2 (17 jogos) com 18 jogos e 34 pontos: são 7 empates (9 x 3 + 7 = 34; os 18 jogos da página dão 9-7-2, como a tabela da Wikipédia)
+- **india09.html · nfl1 · 1:** «12.Vasco Sports Club             22  2  4 16 14-49 19  Relegated» → «12.Vasco Sports Club             22  2  4 16 14-49 10  Relegated»: a tabela da RSSSF dá ao Vasco 19 pontos com 2 vitórias e 4 empates: erro de digitação (2-4-16 são 10 pontos, como a tabela da Wikipédia, 2008–09 I-League; não houve punição nem bônus)
 
 ### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 6)
 
@@ -358,6 +360,14 @@ como "Mohun Bagan Super Giant" (o ogol junta os dois).
 
 - Autores de 2009/10 em diante (I-League e ISL) e cartões de todas as edições: a RSSSF não tem. Resolveriam as páginas de jogo do ogol (não baixadas) ou o site oficial da ISL e da AIFF.
 - 26 jogos de 1997/98 a 2008/09 têm os autores só no gols_texto (marca de clube ambígua, "2x" sem minuto, minuto com "?"). Resolveria a revisão à mão contra o ogol ou o Sportstar.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ind-1.md`):
+
+- IND1-001 (media) B ajuste de pontos sem base — 2008/09: RSSSF india09: "12.Vasco Sports Club 22 2 4 16 14-49 19 Relegated" (2 vitórias e 4 empates são 10 pontos: erro de digitação da página); a Wikipédia en (2008–09 I-League, tabela do módulo): win 2, draw 4, loss 16, gf 14, 
+- IND1-002 (baixa) B rebaixamento revogado e isento, sem nota — 2015/16: RSSSF india2016: "NB: as direct entry club DSK Shivajians are given immunity from relegation for three seasons, Aizawl are relegated; however, the AIFF reinstated Aizawl on Sep 27" (o Aizawl foi campeão em 2016/17). Reba
+- IND1-003 (baixa) D artilheiros: a 2ª fonte não está escrita (D-75) — 1996/97 a 2007/08: Wikipédia en (infobox das temporadas, "top_goalscorer", com a referência "From the History Book" do the-aiff.com): confere nome e número nos 9 da NFL (1996/97 Bhaichung Bhutia 14, 1998/99 Philip Mensah 11, 1999/00 Igor S
+- IND1-004 (baixa) E nome e cidade de época (D-29 a 1) — 2014 a 2024/25: D-29 a (1): mudança de cidade do mesmo clube = mesmo clube, "com a cidade de cada época na observação"; o clubes.csv já tem os nomes da RSSSF (Delhi Dynamos FC 2014-2018; Hyderabad FC 2019-2024); a tjk-1 faz isso com o C
+- IND1-005 (baixa) D grafias do mesmo jogador — 1997/98 a 2008/09: a regra de juntar grafias no mesmo clube e temporada | SUGESTÃO: juntar os 11 pares; os 17 só com prova; lista em revisao/IND1/grafias.txt; mexer em: a junção de grafias do código comum
 
 ## 10. Arquivos e comandos
 

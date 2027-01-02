@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ## 1. O que temos
 
-- **Edições:** 26, de 1976/77 a 2023/24; 11 sem jogos.
-- **Jogos:** 1902 (1902 com placar); **gols:** 5341; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Edições:** 26, de 1976/77 a 2023/24; 9 sem jogos.
+- **Jogos:** 2097 (2097 com placar); **gols:** 5873; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 250 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 82833e40.
+- **No banco:** sim; **último commit do pacote:** 0b5f5f8b.
 - **Observação da competição:** a liga da Cisjordânia (West Bank Premier League, a que dá a vaga na AFC), de 1976/77 a 2023/24, pela lista de campeões da RSSSF; as temporadas antigas (até 1997 e 2006/07) só com o campeão ou os primeiros; 1986/87, 2005/06 e 2023/24 sem campeão; a liga de Gaza, o "Palestine Championship" de 1996 a 2002 e o campeonato do Mandato não entram
 
 ## 2. Edições, fontes e regras
@@ -31,10 +31,10 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 15.
+- **Edições em que todas as tabelas fecham com os jogos:** 16.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
-- **Edições sem tabela para conferir** (11): 1976/77, 1979, 1980, 1981/82, 1984, 1985/86, 1986/87, 1997, 2006/07, 2010/11, 2011/12.
-- **Edições com menos jogos que o esperado:** 2008/09 (232 de 231).
+- **Edições sem tabela para conferir** (10): 1976/77, 1979, 1980, 1981/82, 1984, 1985/86, 1986/87, 1997, 2006/07, 2010/11.
+- **Edições com menos jogos que o esperado:** 2008/09 (232 de 231), 2010/11 (105 de 132).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -46,7 +46,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 5 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 1 | 0 | — | — | — | — | — | — | — | — |
 | 2000s | 4 | 432 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2010s | 10 | 1056 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 1251 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 4 | 414 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
@@ -90,8 +90,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2006/07: só o campeão (a RSSSF não tem a tabela)
 - 2008/09: pontos corridos, 22 clubes, turno único, com desempate pelo 10º lugar
 - 2009/10: pontos corridos, 12 clubes, dois turnos
-- 2010/11: pontos corridos, 12 clubes, dois turnos (sem jogos: só a tabela final)
-- 2011/12: pontos corridos, 10 clubes, dois turnos (sem jogos: só a tabela final)
+- 2010/11: pontos corridos, 12 clubes, dois turnos (jogos incompletos)
+- 2011/12: pontos corridos, 10 clubes, dois turnos
 - 2012/13 a 2022/23: pontos corridos, 12 clubes, dois turnos
 - 2023/24: pontos corridos, 12 clubes, dois turnos (abandonada)
 
@@ -117,8 +117,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2006/07: a RSSSF só tem o campeão, na lista de campeões (a página da temporada só tem as copas e o "West Bank Club Championship", em mata-mata, que é outro torneio)
 - 2008/09: 22 clubes em turno único: os 10 primeiros foram para a nova 1ª divisão ("Division A") de 2009/10, do 11º ao 20º para a 2ª ("Division B") e os 2 últimos para a 3ª. O Shabab Al-Khalil e o Markaz Askar empataram em 10º com 32 pontos e jogaram um desempate (2-1), que fica em fase própria; a tabela do artigo da Wikipédia dá 35 gols contra ao Ahli Al-Khalil (a RSSSF, 32): os jogos da RSSSF fecham com 32; as rodadas 1 e 2 (de 21 a 31 de agosto, 22 jogos) são de 2008 (a página não dá o ano; até 30/12/2026 iam para 2009, porque o desempate do 10º lugar, de janeiro, vem antes das rodadas na página, e caíam em cima das rodadas de agosto de 2009 da temporada seguinte); a tabela do artigo da Wikipédia difere da da RSSSF em 1 clube(s); a da RSSSF fecha com os jogos e fica; correção na página da RSSSF: 17ª rodada, Silwan x Shabab Al-Am'ari: a nota do jogo abandonado continua na coluna da direita da linha de baixo, a da data de 14/12: a nota volta para o jogo dela
 - 2009/10: 12 clubes (a "Division A", os 10 primeiros de 2008/09 e os 2 que subiram); na lista da RSSSF o Jabal Al-Mukaber x Hilal Al-Quds tem o mesmo mandante nos dois turnos (2-1 na 6ª rodada e 1-1 na 17ª); não há outra fonte com o mando (o ogol não tem os jogos e o artigo da Wikipédia não tem a matriz): fica o da lista; a tabela do artigo da Wikipédia dá ao Thaqafi Tulkarm 11 vitórias, 2 empates e 6 derrotas (19 jogos, e não 22): erro do artigo; a RSSSF fecha com os jogos; a tabela do artigo da Wikipédia difere da da RSSSF em 1 clube(s); a da RSSSF fecha com os jogos e fica
-- 2010/11: a primeira temporada da liga profissional; a RSSSF só tem a tabela final (sem os jogos; o ogol e a Wikipédia também não têm); sem acesso da 2ª divisão: a 1ª caiu para 10 clubes
-- 2011/12: 10 clubes; a RSSSF só tem a tabela final (sem os jogos; o ogol e a Wikipédia também não têm); sem os jogos: a tabela do artigo da Wikipédia troca um resultado entre o Jabal Al-Mukaber e o Thaqafi Tulkarm (Jabal Al-Mukaber 5-4-9 e 17-30, Thaqafi Tulkarm 4-3-11 e 20-37; a RSSSF, 6-4-8 e 18-29, 3-3-12 e 19-38): fica a da RSSSF, que é a fonte da lista de campeões (não muda o rebaixamento: o Thaqafi Tulkarm cai nas duas)
+- 2010/11: a primeira temporada da liga profissional; a RSSSF só tem a tabela final (o ogol e a Wikipédia não têm os jogos); os jogos são os 105 do Soccerway (a página mostra só os últimos, da 5ª rodada em diante; faltam 27 das rodadas 1 a 5); sem acesso da 2ª divisão: a 1ª caiu para 10 clubes; jogos pelo Soccerway (105, com a data; a RSSSF, o ogol e a Wikipédia não têm os jogos), conferidos com a tabela da RSSSF; 105 dos 132 jogos da tabela (o Soccerway só mostra estes)
+- 2011/12: 10 clubes; a RSSSF só tem a tabela final (o ogol e a Wikipédia não têm os jogos); os 90 jogos do Soccerway, com a data, fecham a tabela da RSSSF clube a clube; a tabela do artigo da Wikipédia troca um resultado entre o Jabal Al-Mukaber e o Thaqafi Tulkarm (Jabal Al-Mukaber 5-4-9 e 17-30, Thaqafi Tulkarm 4-3-11 e 20-37; a RSSSF, 6-4-8 e 18-29, 3-3-12 e 19-38): fica a da RSSSF, que os 90 jogos do Soccerway fecham clube a clube (o Soccerway confirma a tabela da RSSSF); jogos pelo Soccerway (90, com a data; a RSSSF, o ogol e a Wikipédia não têm os jogos), conferidos com a tabela da RSSSF; a tabela do artigo da Wikipédia difere da da RSSSF em 2 clube(s); a da RSSSF fecha com os jogos e fica
 - 2012/13: correção na página da RSSSF: Al-Thahriyeh x Ahli Al-Khalil: a nota do jogo dado continua na coluna da direita da linha de baixo, a de outro jogo: a nota volta para o jogo dela
 - 2014/15: jogos pela RSSSF; o ogol confere os placares
 - 2015/16: a tabela do artigo da Wikipédia é de antes do fim (126 jogos, contra 132 da RSSSF): não confere; correção na página da RSSSF: Shabab Al-Khalil x Silwan: a nota do jogo dado continua na coluna da direita da linha de baixo, a de outro jogo: a nota volta para o jogo dela
@@ -127,7 +127,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2018/19: o Markaz Balata x Thaqafi Tulkarm (2-1 em campo, abandonado aos 80 minutos quando o Markaz Balata saiu de campo) foi dado 0-3; com isso o Hilal Al-Quds foi campeão com 45 pontos, um à frente do Shabab Al-Khalil e dois do Markaz Balata. O ogol traz o 2-1 de campo e dá o título ao Markaz Balata; jogos pela RSSSF; o ogol confere os placares; Thaqafi Tulkarm 2-0 Markaz Shabab Al-Am'ari (2018-11-08): o ogol dá 1-3; fica o 2-0 da RSSSF, que fecha a tabela dela (com o 1-3 o Thaqafi Tulkarm teria 7 vitórias, e não 8, e o Markaz Shabab Al-Am'ari 8, e não 7) e a do artigo da Wikipédia, igual à da RSSSF nos 12 clubes; correção na página da RSSSF: Markaz Balata x Thagafi Tulkarm: a nota do jogo dado continua na coluna da direita da linha de baixo, a de outro jogo: a nota volta para o jogo dela
 - 2019/20: jogos pela RSSSF; o ogol confere os placares
 - 2020/21: jogos pela RSSSF; o ogol confere os placares
-- 2021/22: jogos pela RSSSF; o ogol confere os placares
+- 2021/22: 3 jogos com a data corrigida: a 12ª rodada de 2021/22 em 28/01/2022, não em 28/02 (erro de digitação do mês na página da RSSSF; o ogol e o Soccerway dão 28/01); jogos pela RSSSF; o ogol confere os placares
 - 2022/23: jogos pela RSSSF; o ogol confere os placares; Taraji Wadi Al-Nes 1-1 Mosaset Al-Bireh (2023-01-20): o ogol dá 1-3; fica o 1-1 da RSSSF, que fecha a tabela dela (com o 1-3 o Taraji Wadi Al-Nes teria 9 derrotas, e não 8, e o Mosaset Al-Bireh uma vitória a mais); a temporada não tem artigo na Wikipédia
 - 2023/24: a liga parou depois de 4 rodadas (de 17/8 a 7/10/2023) por causa da guerra; a RSSSF tem os jogos e a tabela do abandono ("Table at abandonment"); 6 jogos da 4ª rodada ficaram sem data ("tba") e não foram jogados; jogos pela RSSSF; o ogol confere os placares; Taraji Wadi Al-Nes 1-2 Hilal Al-Quds (2023-10-06): o ogol dá Hilal Al-Quds 1-2 Taraji Wadi Al-Nes, com o mando e o vencedor trocados; fica o da RSSSF, que fecha a tabela do abandono (Hilal Al-Quds 1-1-1 e 3-6, Taraji Wadi Al-Nes 1-1-2 e 3-7); o ogol tem 6 jogo(s) adiado(s) sem placar ("ADI"), os mesmos que a RSSSF dá sem placar (" - ", "tba"): não foram jogados; a tabela do artigo da Wikipédia é de antes do fim (10 jogos, contra 18 da RSSSF): não confere; sem campeão: a liga parou depois de 4 rodadas por causa da guerra de outubro de 2023 (RSSSF: "league abandoned due to Israeli invasion and destruction of Gaza Strip"); o ogol põe um campeão, que não houve; a classificação é a tabela no momento da parada
 
@@ -209,7 +209,7 @@ Shabab Al-Khalil     0-0 Ahli Al-Khalil»: Markaz Balata x Thagafi Tulkarm: a no
 
 - **2008/09:** a tabela do artigo da Wikipédia dá 35 gols contra ao Ahli Al-Khalil (a RSSSF, 32): os jogos da RSSSF fecham com 32; as rodadas 1 e 2 (de 21 a 31 de agosto, 22 jogos) são de 2008 (a página não dá o ano; até 30/12/2026 iam para 2009, porque o desempate do 10º lugar, de janeiro, vem antes das rodadas na página, e caíam em cima das rodadas de agosto de 2009 da temporada seguinte)
 - **2009/10:** a tabela do artigo da Wikipédia dá ao Thaqafi Tulkarm 11 vitórias, 2 empates e 6 derrotas (19 jogos, e não 22): erro do artigo; a RSSSF fecha com os jogos
-- **2011/12:** sem os jogos: a tabela do artigo da Wikipédia troca um resultado entre o Jabal Al-Mukaber e o Thaqafi Tulkarm (Jabal Al-Mukaber 5-4-9 e 17-30, Thaqafi Tulkarm 4-3-11 e 20-37; a RSSSF, 6-4-8 e 18-29, 3-3-12 e 19-38): fica a da RSSSF, que é a fonte da lista de campeões (não muda o rebaixamento: o Thaqafi Tulkarm cai nas duas)
+- **2011/12:** a tabela do artigo da Wikipédia troca um resultado entre o Jabal Al-Mukaber e o Thaqafi Tulkarm (Jabal Al-Mukaber 5-4-9 e 17-30, Thaqafi Tulkarm 4-3-11 e 20-37; a RSSSF, 6-4-8 e 18-29, 3-3-12 e 19-38): fica a da RSSSF, que os 90 jogos do Soccerway fecham clube a clube (o Soccerway confirma a tabela da RSSSF)
 - **2017/18:** a tabela do artigo da Wikipédia dá ao Ahli Al-Khalil 12-9-1 e 51-20 e ao Mosaset Al-Bireh 9-5-8 e 28-29 (a RSSSF, 11-10-1 e 48-19, 9-6-7 e 27-26): é o Ahli Al-Khalil 2-2 Mosaset Al-Bireh da 11ª rodada dado como 5-3; o ogol dá 2-2, como a RSSSF, e os jogos da RSSSF fecham com a tabela dela
 
 ### Identidade dos clubes
@@ -315,8 +315,8 @@ casando a tabela da RSSSF com os jogos, com a tabela da Wikipédia e com os jogo
 ## 8. O que não deu para coletar
 
 - **Fora do pacote:** a liga de Gaza (Gaza Strip League; pode virar competição à parte, com 19 edições e os jogos de 2012/13 a 2022/23 na RSSSF); o "Palestine Championship" nacional de 1996 a 2002; o campeonato do Mandato (APSF/PSF: 1938 e de 1944/45 a 1946/47); as copas (West Bank Cup, Yassir Arafat Cup, Super Cup, Palestine Cup, FA Cup); a 2ª divisão e as de baixo; o "West Bank Club Championship" de 2007 (mata-mata); a temporada 2026/27, que recomeçou em setembro de 2026 depois de três anos parada (2024/25 e 2025/26 não foram disputadas).
-- **Edições sem jogos:** 11 (1976/77, 1979, 1980, 1981/82, 1984, 1985/86, 1986/87, 1997, 2006/07, 2010/11, 2011/12).
-- **Edições sem jogos** (11): 1976/77, 1979, 1980, 1981/82, 1984, 1985/86, 1986/87, 1997, 2006/07, 2010/11, 2011/12.
+- **Edições sem jogos:** 9 (1976/77, 1979, 1980, 1981/82, 1984, 1985/86, 1986/87, 1997, 2006/07).
+- **Edições sem jogos** (9): 1976/77, 1979, 1980, 1981/82, 1984, 1985/86, 1986/87, 1997, 2006/07.
 - **Décadas com menos da metade dos gols com autor:** 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 2000s, 2010s, 2020s.
 - Estatísticas de jogo (chutes, faltas, escanteios): não coletadas.
@@ -324,6 +324,11 @@ casando a tabela da RSSSF com os jogos, com a tabela da Wikipédia e com os jogo
 ## 9. Pendências e próximos passos
 
 - nenhuma
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ple-1.md`):
+
+- PLE1-001 (media) C datas — 2021/22: a página dá "Round 12 [Feb 28]" e logo abaixo "[Jan 29]" para os outros 3 jogos da rodada: erro de digitação do mês; o ogol e o Soccerway dão 28/01/2022 aos três (e 29/01 aos outros), e 28/02 cai depois da rodada 16 (25 
+- PLE1-002 (media) C jogos (fonte nova) — 2010/11; 2011/12: o Soccerway mostra os jogos no formato novo: 2011/12 os 90 (a tabela que eles dão é igual à da RSSSF no pacote, clube a clube: Jabal Al-Mukaber 6-4-8 18-29, Thaqafi Tulkarm 3-3-12 19-38, o que decide a divergência com a 
 
 ## 10. Arquivos e comandos
 
